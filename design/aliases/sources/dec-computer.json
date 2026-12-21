@@ -1,5 +1,74 @@
 {
  "articles": {
+  "AlphaServer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AlphaServer</b> is a series of server computers, produced from 1994 onwards by Digital Equipment Corporation, and later by Compaq and HP. AlphaServers were based on the DEC Alpha 64-bit microprocessor. Supported operating systems for AlphaServers are Tru64 UNIX (formerly Digital UNIX), OpenVMS, MEDITECH MAGIC and Windows NT (on earlier systems, with AlphaBIOS ARC firmware), while enthusiasts have provided alternative operating systems such as Linux, NetBSD, OpenBSD and FreeBSD.",
+   "missing": false,
+   "qid": "Q4033818",
+   "redirects": {
+    "AlphaServer GS1280": [],
+    "Alphaserver": [
+     "Redirects from other capitalisations"
+    ],
+    "DEC AlphaServer": []
+   },
+   "title": "AlphaServer",
+   "wikidata": [
+    "DEC AXP"
+   ]
+  },
+  "DEC Alpha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Alpha</b> (originally <b>Alpha AXP</b>) is a 64-bit reduced instruction set computer (RISC) instruction set architecture (ISA) developed by Digital Equipment Corporation (DEC). Alpha was designed to replace 32-bit VAX complex instruction set computers (CISC) and to be a highly competitive RISC processor for Unix workstations and similar markets.",
+   "missing": false,
+   "qid": "Q858065",
+   "redirects": {
+    "ALPHA processor": [],
+    "Alpha (microprocessor)": [],
+    "Alpha AXP": [],
+    "Alpha CPU": [],
+    "Alpha axp": [],
+    "Alpha chip": [],
+    "Alpha processor": [],
+    "DEC alpha": [
+     "Redirects from other capitalisations"
+    ],
+    "Dec Alpha": [
+     "Redirects from other capitalisations"
+    ],
+    "Dec alpha": [],
+    "Digital Alpha": [],
+    "Digital Equipment Corp. vs. Intel": [],
+    "Motion Video Instructions": []
+   },
+   "title": "DEC Alpha",
+   "wikidata": [
+    "Alpha processor",
+    "alpha"
+   ]
+  },
+  "DEC Firefly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Firefly</b> was a shared memory asymmetric multiprocessor workstation, developed by the Systems Research Center, a research organization within Digital Equipment Corporation. The first version built contained up to seven MicroVAX 78032 microprocessors. The cache from each of the microprocessors kept a consistent view of the same main memory using a cache coherency algorithm, the Firefly protocol. The second version of the Firefly used faster CVAX 78034 microprocessors. It was later introduced as a product by DEC as the VAXstation 3520/3540 codenamed <i>Firefox</i>.",
+   "missing": false,
+   "qid": "Q5204782",
+   "redirects": {},
+   "title": "DEC Firefly",
+   "wikidata": []
+  },
+  "DEC Multia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Multia</b>, later re-branded the <b>Universal Desktop Box</b>, was a line of desktop computers introduced by Digital Equipment Corporation on 7 November 1994.  The line is notable in that units were offered with either an Alpha AXP or Intel Pentium processor as the CPU, and most hardware other than the backplane and CPU were interchangeable.  Both the Alpha and Intel versions were intended to run Windows NT.",
+   "missing": false,
+   "qid": "Q5204785",
+   "redirects": {},
+   "title": "DEC Multia",
+   "wikidata": []
+  },
   "DEC Professional": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -26,6 +95,79 @@
     "Professional 380"
    ]
   },
+  "DEC Rainbow 100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Rainbow 100</b> is a microcomputer introduced by Digital Equipment Corporation (DEC) in 1982. This desktop unit had a monitor similar to the VT220 and a dual-CPU box with both <span>4 MHz</span> Zilog Z80 and <span>4.81 MHz</span> Intel 8088 CPUs.\nThe Rainbow 100 was a triple-use machine: VT100 mode (industry standard terminal for interacting with DEC's own VAX), 8-bit CP/M mode (using the Z80), and CP/M-86 or MS-DOS mode using the 8088.\nIt ultimately failed to succeed in the marketplace which became dominated by the simpler IBM PC and its clones which established the industry standard as compatibility with CP/M became less important than IBM PC compatibility. Writer David Ahl called it a disastrous foray into the personal computer market.\n\nThe Rainbow was launched along with the similarly packaged DEC Professional and DECmate II which were also not successful. The failure of DEC to gain a significant foothold in the high-volume PC market would be the beginning of the end of the computer hardware industry in New England, as nearly all computer companies located there were focused on minicomputers for large organizations, from DEC to Data General, Wang, Prime, Computervision, Honeywell, and Symbolics.",
+   "missing": false,
+   "qid": "Q3822750",
+   "redirects": {
+    "DEC Rainbow": [],
+    "DEC Rainbow 100": [],
+    "Digital Rainbow": [
+     "Redirects to related topics"
+    ],
+    "Rainbow-100": []
+   },
+   "title": "Rainbow 100",
+   "wikidata": []
+  },
+  "DECSYSTEM-20": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>DECSYSTEM-20</b> was a family of 36-bit Digital Equipment Corporation PDP-10 mainframe computers running the TOPS-20 operating system and was introduced in 1977.",
+   "missing": false,
+   "qid": "Q3011188",
+   "redirects": {
+    "DEC-20": [],
+    "DECSYSTEM 20": [],
+    "DECSYSTEM 2020": [],
+    "DECSYSTEM 2040": [],
+    "DECSystem-20": [
+     "Redirects from other capitalisations"
+    ],
+    "DECsystem-20": [
+     "Redirects from other capitalisations"
+    ],
+    "Decsystem 20": [],
+    "PDP-20": []
+   },
+   "title": "DECSYSTEM-20",
+   "wikidata": [
+    "DEC-20"
+   ]
+  },
+  "DECmate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DECmate</b> was the name of a series of PDP-8-compatible computers produced by the Digital Equipment Corporation in the late 1970s and early 1980s. All of the models used an Intersil 6100 (later known as the Harris 6100) or Harris 6120 (an improved Intersil 6100) microprocessor which emulated the 12-bit DEC PDP-8 CPU. They were text-only and used the OS/78 or OS/278 operating systems, which were extensions of OS/8 for the PDP-8.  Aimed at the word processing market, they typically ran the WPS-8 word-processing program. Later models optionally had Intel 8080 or Z80 microprocessors which allowed them to run CP/M. The range was a development of the VT78 which was introduced in July 1977.",
+   "missing": false,
+   "qid": "Q5204792",
+   "redirects": {
+    "DECmate II": [],
+    "DECmate III": [],
+    "DECmate-II": [],
+    "DECmateII": [],
+    "Decmate": [
+     "Redirects from other capitalisations"
+    ],
+    "VT-78": [],
+    "VT278": [],
+    "VT78": []
+   },
+   "title": "DECmate",
+   "wikidata": []
+  },
+  "DECpc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DECpc</b> was a wide-ranging family of desktop computers, laptops, servers, and workstations sold by Digital Equipment Corporation. The vast majority in the family are based on x86 processors, although the AXP 150 uses DEC's own Alpha processor.",
+   "missing": false,
+   "qid": "Q111954032",
+   "redirects": {},
+   "title": "DECpc",
+   "wikidata": []
+  },
   "DECstation": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -40,15 +182,536 @@
    },
    "title": "DECstation",
    "wikidata": []
+  },
+  "Digital HiNote": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Digital HiNote</b> was a series of laptop computers manufactured by Digital Equipment Corporation (DEC) from 1994 until 1998 and by Compaq from 1998 until 2002. It was generally positively reviewed by technology journalists. The series consisted of the VP and Ultra models which were based on the i486, Pentium, Pentium MMX and Pentium II. After Digital was acquired by Compaq in 1998, the series was phased out.",
+   "missing": false,
+   "qid": "Q11195843",
+   "redirects": {
+    "DEC HiNote": [
+     "Redirects from moves"
+    ],
+    "HiNote": [
+     "Redirects from moves"
+    ],
+    "HiNote laptop": []
+   },
+   "title": "Digital HiNote",
+   "wikidata": []
+  },
+  "Digital Personal Workstation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Digital Personal Workstation</b>, code named \"sports car\", is a family of entry-level to mid-range workstation computers developed and manufactured by Digital Equipment Corporation (DEC). These workstations are based on the DEC Alpha and Intel Pentium Pro or Pentium II microprocessors. Members of this family can run the Digital UNIX, OpenVMS, and Windows NT operating systems.\nThe i-Series, based on Pentium Pro, was introduced first, on September 23, 1996.",
+   "missing": false,
+   "qid": "Q4037347",
+   "redirects": {},
+   "title": "Digital Personal Workstation",
+   "wikidata": []
+  },
+  "Itsy Pocket Computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Itsy Pocket Computer</b> is a small, low-power, handheld device with a highly flexible interface. It was designed at Digital Equipment Corporation's Western Research Laboratory in Palo Alto to encourage novel user interface development—for example, it had accelerometers to detect movement and orientation as early as 1999.",
+   "missing": false,
+   "qid": "Q6094963",
+   "redirects": {},
+   "title": "Itsy Pocket Computer",
+   "wikidata": []
+  },
+  "LINC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>LINC</b> (<b>Laboratory INstrument Computer</b>) is a 12-bit, 2048-word transistorized computer. The LINC is considered by some to be the first minicomputer and a forerunner to the personal computer. Originally named the Linc, suggesting the project's origins at MIT's Lincoln Laboratory, it was renamed LINC after the project moved from the Lincoln Laboratory. The LINC was designed by Wesley A. Clark and Charles Molnar.",
+   "missing": false,
+   "qid": "Q6458736",
+   "redirects": {
+    "LINC computer": [],
+    "Laboratory Instrument Computer": []
+   },
+   "title": "LINC",
+   "wikidata": [
+    "Laboratory Instrument Computer"
+   ]
+  },
+  "LINC-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LINC-8</b> is the name of a minicomputer manufactured by Digital Equipment Corporation between 1966 and 1969. It combines a LINC computer with a PDP-8 in one cabinet, thus being able to run programs written for either of the two architectures.",
+   "missing": false,
+   "qid": "Q3206057",
+   "redirects": {
+    "Linc8": []
+   },
+   "title": "LINC-8",
+   "wikidata": []
+  },
+  "LSI-11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-11</b> is a series of 16-bit minicomputers originally sold by Digital Equipment Corporation (DEC) from 1970 into the late 1990s, one of a set of products in the Programmed Data Processor (PDP) series. In total, around 600,000 PDP-11s of all models were sold, making it one of DEC's most successful product lines. The PDP-11 is considered by some experts to be the most popular minicomputer.",
+   "missing": false,
+   "qid": "Q1327833",
+   "redirects": {
+    "CR11": [],
+    "DEC PCP-11": [],
+    "DEC PDP-11": [],
+    "DEC PDP-11/45": [
+     "Redirects to related topics"
+    ],
+    "DECSA": [
+     "Redirects to sections"
+    ],
+    "DL11": [],
+    "DL11-W": [],
+    "Decsa": [
+     "Redirects from other capitalisations"
+    ],
+    "KL11": [],
+    "LP11": [],
+    "LSI-11": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "LSI–11": [
+     "Redirects to sections"
+    ],
+    "Micro PDP-11": [],
+    "Micro pdp-11": [],
+    "OS/45": [
+     "Redirects to list entries",
+     "Redirects to related topics"
+    ],
+    "PC11": [],
+    "PDP 11": [],
+    "PDP 11/23": [],
+    "PDP 11/45": [],
+    "PDP eleven": [],
+    "PDP-11/03": [
+     "Redirects to sections"
+    ],
+    "PDP-11/20": [],
+    "PDP-11/23": [],
+    "PDP-11/40": [
+     "Redirects with possibilities"
+    ],
+    "PDP-11/44": [],
+    "PDP-11/45": [],
+    "PDP-11/70": [],
+    "PDP11": [
+     "Redirects from modifications"
+    ],
+    "PR11": [],
+    "Pdp-11": [
+     "Redirects from other capitalisations"
+    ],
+    "RX01": []
+   },
+   "title": "PDP-11",
+   "wikidata": []
+  },
+  "MicroVAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MicroVAX</b> is a discontinued family of low-cost minicomputers developed and manufactured by Digital Equipment Corporation (DEC). The first model, the MicroVAX I, shipped in 1984. The series uses processors that implement the VAX instruction set architecture (ISA) and were succeeded by the VAX 4000. Many members of the MicroVAX family have corresponding VAXstation variants, which primarily differ by the addition of graphics hardware. The MicroVAX family supports Digital's VMS, ULTRIX, and VAXELN operating systems. Prior to VMS V5.0, MicroVAX hardware required a dedicated version of VMS named MicroVMS.",
+   "missing": false,
+   "qid": "Q13586528",
+   "redirects": {
+    "DEC MicroVAX": [],
+    "Micro-VAX": [
+     "Redirects from alternative hyphenations"
+    ],
+    "MicroVAX II": [
+     "Redirects to sections"
+    ],
+    "MicroVax": [],
+    "Microvax": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MicroVAX",
+   "wikidata": []
+  },
+  "PDP-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-1</b> (<b>Programmed Data Processor-1</b>) is the first computer in Digital Equipment Corporation's PDP series and was first produced in 1959. It is known for being the most important computer in the creation of hacker culture at the Massachusetts Institute of Technology, Bolt, Beranek and Newman, and elsewhere. The PDP-1 is the original hardware for one of the first video games, Steve Russell's 1962 game <i>Spacewar!.</i>",
+   "missing": false,
+   "qid": "Q1758866",
+   "redirects": {
+    "DEC PDP-1": [],
+    "PDP 1": []
+   },
+   "title": "PDP-1",
+   "wikidata": [
+    "Programmed Data Processor-1"
+   ]
+  },
+  "PDP-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Digital Equipment Corporation (DEC)'s <b>PDP-10</b>, later marketed as the <b>DECsystem-10</b>, is a mainframe computer family manufactured from 1966, delivered from December 1967, and discontinued in 1983. 1970s models and beyond were marketed under the DECsystem-10 name, especially as the TOPS-10 operating system became widely used.",
+   "missing": false,
+   "qid": "Q1568240",
+   "redirects": {
+    "DEC 10": [],
+    "DEC PDP-10": [],
+    "DEC-10": [],
+    "DECSystem-10": [],
+    "DECsystem 10": [],
+    "DECsystem-10": [],
+    "DecSystem-10": [
+     "Redirects from other capitalisations"
+    ],
+    "KA-10": [],
+    "KA10": [],
+    "KI-10": [],
+    "KI10": [],
+    "KL-10": [],
+    "KL10": [],
+    "KS-10": [],
+    "KS10": [],
+    "MAXC": [],
+    "PDP 10": [],
+    "PDP10": [
+     "Redirects from modifications"
+    ],
+    "Pdp 10": [],
+    "Pdp10": []
+   },
+   "title": "PDP-10",
+   "wikidata": [
+    "DEC-10",
+    "decstation-10"
+   ]
+  },
+  "PDP-11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-11</b> is a series of 16-bit minicomputers originally sold by Digital Equipment Corporation (DEC) from 1970 into the late 1990s, one of a set of products in the Programmed Data Processor (PDP) series. In total, around 600,000 PDP-11s of all models were sold, making it one of DEC's most successful product lines. The PDP-11 is considered by some experts to be the most popular minicomputer.",
+   "missing": false,
+   "qid": "Q1327833",
+   "redirects": {
+    "CR11": [],
+    "DEC PCP-11": [],
+    "DEC PDP-11": [],
+    "DEC PDP-11/45": [
+     "Redirects to related topics"
+    ],
+    "DECSA": [
+     "Redirects to sections"
+    ],
+    "DL11": [],
+    "DL11-W": [],
+    "Decsa": [
+     "Redirects from other capitalisations"
+    ],
+    "KL11": [],
+    "LP11": [],
+    "LSI-11": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "LSI–11": [
+     "Redirects to sections"
+    ],
+    "Micro PDP-11": [],
+    "Micro pdp-11": [],
+    "OS/45": [
+     "Redirects to list entries",
+     "Redirects to related topics"
+    ],
+    "PC11": [],
+    "PDP 11": [],
+    "PDP 11/23": [],
+    "PDP 11/45": [],
+    "PDP eleven": [],
+    "PDP-11/03": [
+     "Redirects to sections"
+    ],
+    "PDP-11/20": [],
+    "PDP-11/23": [],
+    "PDP-11/40": [
+     "Redirects with possibilities"
+    ],
+    "PDP-11/44": [],
+    "PDP-11/45": [],
+    "PDP-11/70": [],
+    "PDP11": [
+     "Redirects from modifications"
+    ],
+    "PR11": [],
+    "Pdp-11": [
+     "Redirects from other capitalisations"
+    ],
+    "RX01": []
+   },
+   "title": "PDP-11",
+   "wikidata": []
+  },
+  "PDP-11/73": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-11/73</b> (strictly speaking, the <b>MicroPDP-11/73</b>) was the third generation of the PDP-11 series of 16-bit minicomputers produced by Digital Equipment Corporation to use LSI processors. Introduced in 1983, this system used the DEC J-11 chip set and the Q-Bus, with a clock speed of 15.2 MHz.",
+   "missing": false,
+   "qid": "Q7118842",
+   "redirects": {
+    "PDP11/73": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "PDP-11/73",
+   "wikidata": []
+  },
+  "PDP-12": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-12</b> (Programmed Data Processor) is a computer that was created by Digital Equipment Corporation (DEC) in 1969 and marketed specifically for science and engineering. It is the third in the LINC family and its main uses were for applications in chemistry, applied psychology, patient monitoring and industrial testing. It is the combination of the LINC computer and the PDP-8 and can run programs for either computer. It features a single central processor with two distinct operating modes, each with its own instruction set that allows it to run both computers' programs. A PDP-12 Basic System weighs about 600 pounds (270 kg).",
+   "missing": false,
+   "qid": "Q3359637",
+   "redirects": {},
+   "title": "PDP-12",
+   "wikidata": [
+    "DEC PDP-12",
+    "Programmed Data Processor 12"
+   ]
+  },
+  "PDP-14": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-14</b> was a specialized computer from Digital Equipment Corporation’s Industrial Products Group designed to replace industrial level relay controls for machinery and machine tools that performed repetitive tasks. It was specifically designed to function in the harsh electrical environment encountered in facilities where electric motors, solenoids and arc welders were present, a significant adversity for normal computer electronics. The PDP-14 was specifically designed to be the first level of factory automation, functioning as a programmable logic controller (PLC), through its ability to communicate with a standard DEC PDP-8 minicomputer.",
+   "missing": false,
+   "qid": "Q48834229",
+   "redirects": {
+    "PDP 14": []
+   },
+   "title": "PDP-14",
+   "wikidata": []
+  },
+  "PDP-15": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-15</b> was an 18-bit minicomputer by Digital Equipment Corporation that first shipped in February 1970. It was the fifth and last of DEC's 18-bit machines, a series that had started in December 1959 with the PDP-1. More than 400 were ordered within the first eight months. A later model, the PDP-15/76, was bundled with a complete PDP-11, allowing the PDP-15 to use peripherals for the PDP-11's popular Unibus system. The last PDP-15 was produced in 1979, with total sales of about 790 units.",
+   "missing": false,
+   "qid": "Q40887513",
+   "redirects": {
+    "RSX-15": []
+   },
+   "title": "PDP-15",
+   "wikidata": []
+  },
+  "PDP-16": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-16</b> (Programmed Data Processor-16) was mainly intended for industrial control systems, but with more capability than DEC's PDP-14.",
+   "missing": false,
+   "qid": "Q104840857",
+   "redirects": {},
+   "title": "PDP-16",
+   "wikidata": []
+  },
+  "PDP-4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-4</b> is an 18-bit computer system that was introducted in 1962 as a successor to the Digital Equipment Corporation's PDP-1. However, this was a completely new system, incompatible with the PDP-1. For example, the PDP-1 used ones' complement arithmetic whereas the PDP-4 used two's complement, a much faster way to implement multiple precision and floating-point operations.",
+   "missing": false,
+   "qid": "Q44931498",
+   "redirects": {},
+   "title": "PDP-4",
+   "wikidata": []
+  },
+  "PDP-5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-5</b> was Digital Equipment Corporation's first 12-bit computer, introduced in 1963.",
+   "missing": false,
+   "qid": "Q48834226",
+   "redirects": {
+    "PDP 5": []
+   },
+   "title": "PDP-5",
+   "wikidata": []
+  },
+  "PDP-6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-6</b>, short for Programmed Data Processor model 6, is a computer developed by Digital Equipment Corporation (DEC) during 1963 and first delivered in the summer of 1964. It was an expansion of DEC's existing 18-bit systems to use a 36-bit data word, which was at that time a common word size for large machines like IBM mainframes. The system was constructed using the same germanium individual transistor-based System Module layout as DEC's earlier machines, like the PDP-1 and PDP-4.",
+   "missing": false,
+   "qid": "Q2755264",
+   "redirects": {
+    "DEC PDP-6": [
+     "Redirects from long names"
+    ],
+    "PDP 6": []
+   },
+   "title": "PDP-6",
+   "wikidata": []
+  },
+  "PDP-7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-7</b> is an 18-bit minicomputer produced by Digital Equipment Corporation as part of the PDP series. Introduced in 1964, shipped starting in 1965, it was the first to use their Flip-Chip technology. With a cost of <span>US$72,000</span>, it was cheap but powerful by the standards of the time. The PDP-7 is the third of Digital's 18-bit machines, with essentially the same instruction set architecture as the PDP-4 and the PDP-9.",
+   "missing": false,
+   "qid": "Q1270176",
+   "redirects": {
+    "DEC PDP-7": [
+     "Redirects from alternative names"
+    ],
+    "DECsys": [
+     "Redirects to sections"
+    ],
+    "PDP 7": []
+   },
+   "title": "PDP-7",
+   "wikidata": []
+  },
+  "PDP-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-8</b> is a family of 12-bit minicomputers that was produced by Digital Equipment Corporation (DEC). Launched in 1965, it was the first minicomputer to sell for under $20,000, and the $25,000 mark for a complete system would later be a defining characteristic of the minicomputer class. Over 50,000 units were sold during the model's lifetime.",
+   "missing": false,
+   "qid": "Q911888",
+   "redirects": {
+    "DEC PDP-8": [],
+    "Digital Equipment Corporation PDP-8": [],
+    "KL8E": [],
+    "KL8J": [],
+    "PAL-8": [],
+    "PAL-III": [],
+    "PDP 8": [],
+    "PDP-8/S": [
+     "Redirects to related topics"
+    ],
+    "Pdp8": []
+   },
+   "title": "PDP-8",
+   "wikidata": []
+  },
+  "PDP-9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PDP-9</b>, the fourth of the five 18-bit minicomputers produced by Digital Equipment Corporation, was introduced in 1966. A total of 445 PDP-9 systems were produced, of which 40 were the compact, low-cost PDP-9/L units.",
+   "missing": false,
+   "qid": "Q40887508",
+   "redirects": {},
+   "title": "PDP-9",
+   "wikidata": []
+  },
+  "VAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VAX</b> (an acronym for <b>virtual address extension</b>) is a series of computers featuring a 32-bit instruction set architecture (ISA) and virtual memory that was developed and sold by Digital Equipment Corporation (DEC) in the late 20th century. The VAX-11/780, introduced October 25, 1977, was the first of a range of popular and influential computers implementing the VAX ISA. The VAX family was a huge success for DEC, with the last members arriving in the early 1990s. The VAX was succeeded by the DEC Alpha, which included several features from VAX machines to make porting from the VAX easier.",
+   "missing": false,
+   "qid": "Q960616",
+   "redirects": {
+    "DEC VAX": [],
+    "VAX Security Kernel": [],
+    "VAX VMS": [],
+    "VAXen": [],
+    "Vax": [
+     "Redirects from other capitalisations"
+    ],
+    "Vaxen": []
+   },
+   "title": "VAX",
+   "wikidata": [
+    "Virtual Address eXtension"
+   ]
+  },
+  "VAX 6000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>VAX 6000</b> is a discontinued family of minicomputers developed and manufactured by Digital Equipment Corporation (DEC) using processors implementing the VAX instruction set architecture (ISA). Originally, the VAX 6000 was intended to be a mid-range VAX product line complementing the VAX 8000, but with the introduction of the VAX 6000 Model 400 series, the older VAX 8000 was discontinued in favor of the VAX 6000, which offered slightly higher performance for half the cost. The VAX 6000 family supports Digital's VMS and ULTRIX operating systems.",
+   "missing": false,
+   "qid": "Q7906551",
+   "redirects": {},
+   "title": "VAX 6000",
+   "wikidata": []
+  },
+  "VAX 7000 and VAX 10000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>VAX 7000</b> and <b>VAX 10000</b> are a discontinued family of high-end multiprocessor minicomputers developed and manufactured by Digital Equipment Corporation (DEC), introduced in July 1992. These systems use NVAX microprocessors implementing the VAX instruction set architecture, and run the OpenVMS operating system.",
+   "missing": false,
+   "qid": "Q7906553",
+   "redirects": {
+    "VAX 10000": [],
+    "VAX 7000": [],
+    "VAX 7000/10000": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "VAX 7000 and VAX 10000",
+   "wikidata": []
+  },
+  "VAXft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>VAXft</b> was a family of fault-tolerant minicomputers developed and manufactured by Digital Equipment Corporation (DEC) using processors implementing the VAX instruction set architecture (ISA). \"VAXft\" stood for \"Virtual Address Extension, fault tolerant\". These systems ran the OpenVMS operating system, and were first supported by VMS 5.4. Two layered software products, VAXft System Services and VMS Volume Shadowing, were required to support the fault-tolerant features of the VAXft and for the redundancy of data stored on hard disk drives.",
+   "missing": false,
+   "qid": "Q7906557",
+   "redirects": {},
+   "title": "VAXft",
+   "wikidata": []
+  },
+  "VAXmate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VAXmate</b> was an IBM PC/AT compatible personal computer introduced by Digital Equipment Corporation in September, 1986. The replacement to the Rainbow 100, in its standard form it was the first commercial diskless personal computer.",
+   "missing": false,
+   "qid": "Q7906559",
+   "redirects": {},
+   "title": "VAXmate",
+   "wikidata": []
+  },
+  "VAXserver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>VAXserver</b> was a family of minicomputers developed and manufactured by Digital Equipment Corporation (DEC) using processors implementing the VAX instruction set architecture (ISA). The VAXserver models were variants of various VAX-based computers which were configured to only run operating systems which were licensed for network server use and not interactive time-sharing use. This was accomplished with different CPU modules and firmware.",
+   "missing": false,
+   "qid": "Q7906560",
+   "redirects": {},
+   "title": "VAXserver",
+   "wikidata": []
   }
  },
  "names": {
+  "11/73": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "3MAX+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "500/300": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "AlphaServer DS10L": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AlphaServer GS1280": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AlphaServer"
   },
   "AlphaStation 500/300": {
    "disambiguation": false,
@@ -57,9 +720,106 @@
    "redirect": false,
    "to": null
   },
+  "CR11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "DEC AXP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DEC HiNote": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Digital HiNote"
+  },
+  "DEC MicroVAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MicroVAX"
+  },
+  "DEC PCP-11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "DEC PDP-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-1"
+  },
+  "DEC PDP-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-10"
+  },
+  "DEC PDP-11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "DEC PDP-12": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DEC PDP-6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "PDP-6"
+  },
+  "DEC PDP-7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "PDP-7"
+  },
+  "DEC PDP-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-8"
+  },
   "DEC Pro 350": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DEC Professional 325": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -71,12 +831,189 @@
    "redirect": true,
    "to": "DEC Professional"
   },
+  "DEC Professional 380": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DEC Rainbow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rainbow 100"
+  },
+  "DEC-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-10"
+  },
   "DECstation": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "DECstation"
+  },
+  "DL11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "DL11-W": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "DPWS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Devices Profile for Web Services"
+  },
+  "Digital Equipment Corporation PDP-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-8"
+  },
+  "HiNote laptop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Digital HiNote"
+  },
+  "KA-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-10"
+  },
+  "KI10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-10"
+  },
+  "KL-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-10"
+  },
+  "KL11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "KL8E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-8"
+  },
+  "KL8J": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-8"
+  },
+  "KS10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-10"
+  },
+  "LP11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "Laboratory INstrument Computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MAXC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-10"
+  },
+  "MINC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MINC"
+  },
+  "PAL-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-8"
+  },
+  "PAL-III": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-8"
+  },
+  "PC11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "PDP eleven": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "PDP-20": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DECSYSTEM-20"
+  },
+  "PR11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
   },
   "Professional 325": {
    "disambiguation": false,
@@ -88,6 +1025,132 @@
   "Professional 380": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Programmed Data Processor 12": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Programmed Data Processor-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RSX-15": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-15"
+  },
+  "RX01": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PDP-11"
+  },
+  "Universal Desktop Box": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VAX Security Kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VAX"
+  },
+  "VAX VMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VAX"
+  },
+  "VAX fault tolerant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VAX fault tolerant 3000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VAXen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VAX"
+  },
+  "VAXstation 4000 M30": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VT278": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DECmate"
+  },
+  "VT78": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DECmate"
+  },
+  "decstation-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "uVAX 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "uVAX I": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "virtual address extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "μVAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

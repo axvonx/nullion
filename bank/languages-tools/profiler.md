@@ -9,10 +9,10 @@ id: profiler · domain: languages-tools · status: approved
 ## Works on my machine
 
 ## Null pointer exception
-- perf | Perf (Linux) | linux perf | perf tools (auto)
+- perf | Perf (Linux) | linux perf | perf tools | perf_events | Performance Counters for Linux (auto)
 - flame graph (auto)
 - JProfiler (auto)
-- VisualVM | jvisualvm (auto)
+- VisualVM | jvisualvm | Java VisualVM (auto)
 - Firefox Profiler | Gecko Profiler (auto)
 - Java Flight Recorder | JFR | jdk flight recorder (auto)
 - DTrace | Dynamic Tracing (auto)
@@ -20,7 +20,7 @@ id: profiler · domain: languages-tools · status: approved
 - AddressSanitizer | ASan (auto)
 - heaptrack (auto)
 - gprof | GNU gprof | gnu profiler (auto)
-- Instruments | Instruments (software) | Xcode Instruments (auto)
+- Instruments | Instruments (software) | Xcode Instruments | Apple Instruments | Xray (auto)
 - pprof | go pprof | google pprof (auto)
 - OProfile (auto)
 - Memcheck (auto)
@@ -67,7 +67,7 @@ id: profiler · domain: languages-tools · status: approved
 - PyCharm Profiler (auto)
 - Pyroscope (auto)
 - PyTorch Profiler (auto)
-- Rational PurifyPlus (auto)
+- Rational PurifyPlus | PurifyPlus (auto)
 - JDK Mission Control | JMC (auto)
 
 ## Race condition
@@ -99,10 +99,10 @@ id: profiler · domain: languages-tools · status: approved
 - PyTorch Memory Profiler (auto)
 - BCC | https://github.com/iovisor/bcc | BPF Compiler Collection (auto)
 - GlowCode | GlowCode by Electric Software (auto)
-- Intel Parallel Studio (auto)
+- Intel Parallel Studio | Parallel Studio XE | Parallel Studio (auto)
 - Adobe Scout (auto)
 - CodeXL (auto)
-- Performance Analyzer (auto)
+- Performance Analyzer | Oracle Developer Studio Performance Analyzer (auto)
 
 ## Heisenbug
 - Bootchart (auto)
@@ -137,7 +137,7 @@ id: profiler · domain: languages-tools · status: approved
 - CodeAnalyst (auto)
 - GPUView (auto)
 - HWPMC (auto)
-- LTTng (auto)
+- LTTng | Linux Trace Toolkit next generation (auto)
 - magic-trace (auto)
 - Omniperf (auto)
 - Oracle Solaris Studio Performance Analyzer (auto)

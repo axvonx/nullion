@@ -15,7 +15,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - reduce-side join | reducer-side join | repartition join (auto)
 - broadcast hash join | BHJ (auto)
 - index nested-loop join | INLJ | index nested loops join | Index nested loop (auto)
-- shuffled hash join (auto)
+- shuffled hash join | shuffle hash join (auto)
 - Simple hash join (auto)
 - hash-merge join (auto)
 

@@ -1,5 +1,416 @@
 {
  "articles": {
+  "Advanced Configuration and Power Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Advanced Configuration and Power Interface</b> (<b>ACPI</b>) is an open standard for operating systems, directed configuration and power management. Launched in December 1996 and first available in Windows 98 and Windows 2000, ACPI replaced Advanced Power Management (APM), the MultiProcessor Specification, and the Plug and Play BIOS (PnP) Specification. ACPI brings power management under the control of the operating system, as opposed to the previous BIOS-centric system that relied on platform-specific firmware to determine power management and configuration policies. The specification is central to the <b>Operating System-directed configuration and Power Management</b> (<b>OSPM</b>) system. ACPI defines hardware abstraction interfaces between the device's firmware (e.g. BIOS, UEFI), the computer hardware components, and the operating systems.",
+   "missing": false,
+   "qid": "Q379523",
+   "redirects": {
+    "ACPI 1.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 1.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 1.0b": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0b": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0c": [
+     "Redirects to related topics"
+    ],
+    "ACPI 3.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 3.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 3.0b": [
+     "Redirects to related topics"
+    ],
+    "ACPI 4.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 4.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 5.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 5.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 5.1": [
+     "Redirects to related topics"
+    ],
+    "ACPI 6.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 6.5": [
+     "Redirects to related topics"
+    ],
+    "ACPI Away": [
+     "Redirects to related topics"
+    ],
+    "ACPI Away mode": [
+     "Redirects to related topics"
+    ],
+    "ACPI Awaymode": [
+     "Redirects to related topics"
+    ],
+    "ACPI Component Architecture": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPI G1": [
+     "Redirects to related topics"
+    ],
+    "ACPI G2": [
+     "Redirects to related topics"
+    ],
+    "ACPI G3": [
+     "Redirects to related topics"
+    ],
+    "ACPI Machine Language": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPI Mechanical Off": [
+     "Redirects to related topics"
+    ],
+    "ACPI Platform Error Interface": [
+     "Redirects to sections"
+    ],
+    "ACPI S0": [
+     "Redirects to related topics"
+    ],
+    "ACPI S1": [
+     "Redirects to related topics"
+    ],
+    "ACPI S2": [
+     "Redirects to related topics"
+    ],
+    "ACPI S3": [
+     "Redirects to related topics"
+    ],
+    "ACPI S4": [
+     "Redirects to related topics"
+    ],
+    "ACPI S5": [
+     "Redirects to related topics"
+    ],
+    "ACPI Sleeping": [
+     "Redirects to related topics"
+    ],
+    "ACPI Soft Off": [
+     "Redirects to related topics"
+    ],
+    "ACPI Source Language": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPI Working": [
+     "Redirects to related topics"
+    ],
+    "ACPI power states": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPICA": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "APEI": [
+     "Redirects to sections"
+    ],
+    "Acpi": [],
+    "Acpi error": [],
+    "Acpi errors": [],
+    "Advanced Configuration Power Interface": [],
+    "Advanced Configuration and Power Interface": [
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "Advanced configuration and power interface": [
+     "Redirects from other capitalisations"
+    ],
+    "Away (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Away (power state)": [
+     "Redirects to related topics"
+    ],
+    "Away mode (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Away mode (power state)": [
+     "Redirects to related topics"
+    ],
+    "Awaymode (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Awaymode (power state)": [
+     "Redirects to related topics"
+    ],
+    "C state": [],
+    "C states": [
+     "Redirects to sections"
+    ],
+    "C-states": [
+     "Redirects to sections"
+    ],
+    "C. States": [],
+    "C1E": [
+     "Redirects to sections"
+    ],
+    "CPU power state": [
+     "Redirects to sections"
+    ],
+    "CPU power states": [
+     "Redirects to sections"
+    ],
+    "CPU sleep state": [],
+    "CPU state": [
+     "Redirects to sections"
+    ],
+    "Computer system power states": [],
+    "D state": [],
+    "DSDT": [
+     "Redirects to sections"
+    ],
+    "Differentiated System Description Table": [
+     "Redirects to sections"
+    ],
+    "G state": [],
+    "G0 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G0 (power state)": [
+     "Redirects to related topics"
+    ],
+    "G1 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G1 (power state)": [
+     "Redirects to related topics"
+    ],
+    "G2 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G2 (power state)": [
+     "Redirects to related topics"
+    ],
+    "G3 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G3 (power state)": [
+     "Redirects to related topics"
+    ],
+    "Global System Interrupt": [],
+    "Global states": [],
+    "Legacy state (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical Off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical Off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Multiple APIC Description Table": [],
+    "Operating System-directed configuration and Power Management": [],
+    "P state": [],
+    "POS (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "POS (power state)": [
+     "Redirects to related topics"
+    ],
+    "Performance state": [
+     "Redirects to sections"
+    ],
+    "Power on Suspend": [
+     "Redirects to related topics"
+    ],
+    "Quick Resume": [],
+    "S state": [],
+    "S0 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S0 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S0i1": [
+     "Redirects to related topics"
+    ],
+    "S0i3": [
+     "Redirects to related topics"
+    ],
+    "S0ix": [
+     "Redirects to related topics"
+    ],
+    "S1 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S1 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S2 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S2 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S3 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S3 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S3-Cold": [
+     "Redirects to related topics"
+    ],
+    "S3-Hot": [
+     "Redirects to related topics"
+    ],
+    "S4 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S4 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S5 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S5 (power state)": [
+     "Redirects to related topics"
+    ],
+    "SRAT": [
+     "Redirects to sections"
+    ],
+    "STR (power state)": [
+     "Redirects to related topics"
+    ],
+    "Secondary System Description Table": [
+     "Redirects to sections"
+    ],
+    "Sleeping (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Sleeping (power state)": [
+     "Redirects to related topics"
+    ],
+    "Soft Off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Soft Off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Soft off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Soft off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Standby (computers)": [],
+    "Static Resource Affinity Table": [
+     "Redirects to sections"
+    ],
+    "Suspend to RAM": [
+     "Redirects to sections"
+    ],
+    "Working (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Working (power state)": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ACPI",
+   "wikidata": [
+    "ACPI"
+   ]
+  },
+  "Asynchronous I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Asynchronous I/O</b> is a form of input/output processing that allows a program to initiate an I/O operation and continue processing other tasks before the I/O operation completes. Unlike non‑blocking I/O, which returns control immediately but may require repeated polling, asynchronous I/O enables the system or API to notify the program when the operation finishes. The term “overlapped I/O” is used for asynchronous I/O in the Windows API.",
+   "missing": false,
+   "qid": "Q752741",
+   "redirects": {
+    "Async I/O": [],
+    "Async IO": [],
+    "Async Input/Output": [],
+    "Async i/o": [],
+    "Async input/output": [],
+    "Async io": [],
+    "Asynchronous IO": [],
+    "Asynchronous Input Output": [],
+    "Asynchronous Input-Output": [],
+    "Asynchronous Input/Output": [],
+    "Asynchronous i/o": [
+     "Redirects from other capitalisations"
+    ],
+    "Asynchronous input output": [],
+    "Asynchronous input-output": [],
+    "Asynchronous input/output": [],
+    "Asynchronous io": [],
+    "Asynchronous read": [],
+    "Asynchronous write": [],
+    "Blocking I/O": [],
+    "Non-blocking I/O": [
+     "Redirects from alternative names"
+    ],
+    "Non-blocking IO": [
+     "Redirects from alternative names"
+    ],
+    "Synchronous I/O": []
+   },
+   "title": "Asynchronous I/O",
+   "wikidata": [
+    "non-blocking I/O"
+   ]
+  },
+  "Btrfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Btrfs</b> (pronounced as \"better F S\", \"butter F S\", \"b-tree F S\", or \"B.T.R.F.S.\") is a computer storage format that combines a file system based on the copy-on-write (COW) principle with a logical volume manager (distinct from Linux's LVM), developed together. It was created by Chris Mason in 2007 for use in Linux, and since November 2013 (Linux 3.13), the file system's on-disk format has been declared stable in the Linux kernel.",
+   "missing": false,
+   "qid": "Q283820",
+   "redirects": {
+    "BTRFS": [
+     "Redirects from other capitalisations"
+    ],
+    "BTRfs": [
+     "Redirects from other capitalisations"
+    ],
+    "Better fs": [],
+    "Btfrs file system": [
+     "Redirects from alternative names",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "BtrFS": [
+     "Redirects from other capitalisations"
+    ],
+    "Butter fs": [],
+    "Copy-on-write B-tree": []
+   },
+   "title": "Btrfs",
+   "wikidata": [
+    "B-tree file system"
+   ]
+  },
   "Device mapper": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -30,15 +441,235 @@
     "Dmraid",
     "DM"
    ]
+  },
+  "Distributed lock manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>distributed lock manager</b> (<b>DLM</b>) runs in every machine in a cluster, with an identical copy of a cluster-wide lock database. Operating systems use lock managers to organise and serialise the access to resources. In this way a DLM provides software applications which are distributed across a cluster on multiple machines with a means to synchronize their accesses to shared resources.",
+   "missing": false,
+   "qid": "Q5283161",
+   "redirects": {
+    "Chubby (Google)": []
+   },
+   "title": "Distributed lock manager",
+   "wikidata": []
+  },
+  "ECryptfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>eCryptfs</b> (<i>enterprise cryptographic filesystem</i>) is a package of disk encryption software for Linux. Its implementation is a POSIX-compliant filesystem-level encryption layer, aiming to offer functionality similar to that of GnuPG at the operating system level, and has been part of the Linux kernel since version 2.6.19.",
+   "missing": false,
+   "qid": "Q1103264",
+   "redirects": {
+    "Ecryptfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ECryptfs",
+   "wikidata": [
+    "Enterprise Cryptographic Filesystem"
+   ]
+  },
+  "Global File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>Global File System 2</b> (<b>GFS2</b>) is a shared-disk file system for Linux computer clusters. GFS2 allows all members of a cluster to have direct concurrent access to the same shared block storage, in contrast to distributed file systems which distribute data throughout the cluster. GFS2 can also be used as a local file system on a single computer.",
+   "missing": false,
+   "qid": "Q5486715",
+   "redirects": {
+    "Global File System": [],
+    "Global File System (Red Hat)": [],
+    "Global File System 2": [],
+    "Global File System Two": [],
+    "Global File System two": [],
+    "Global Filesystem 2": [],
+    "Global file system 2": [],
+    "Global file system two": [],
+    "Global filesystem 2": []
+   },
+   "title": "GFS2",
+   "wikidata": []
+  },
+  "JFS (file system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Journaled File System</b> (<b>JFS</b>) is a 64-bit journaling file system created by IBM. There are versions for AIX, OS/2, eComStation, ArcaOS and Linux operating systems. The latter is available as free software under the terms of the GNU General Public License (GPL). HP-UX has another, different filesystem named JFS that is actually an OEM version of Veritas Software's VxFS.",
+   "missing": false,
+   "qid": "Q1455872",
+   "redirects": {
+    "IBM Journaled File System": [],
+    "IBM Journaled File System 2 (JFS2)": [],
+    "JFS file system": [
+     "Redirects from modifications"
+    ],
+    "JFS2": [],
+    "Journaled File System": []
+   },
+   "title": "JFS (file system)",
+   "wikidata": [
+    "JFS"
+   ]
+  },
+  "Journaling file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>journaling file system</b> is a file system that keeps track of changes not yet committed to the file system's main part by recording the goal of such changes in a data structure known as a \"journal\", which is usually a circular log.  In the event of a system crash or power failure, such file systems can be brought back online more quickly with a lower likelihood of becoming corrupted.",
+   "missing": false,
+   "qid": "Q579047",
+   "redirects": {
+    "Block journaling (file systems)": [],
+    "File system journaling": [],
+    "Filesystem journaling": [],
+    "Journaled file system": [],
+    "Journaled filesystem": [],
+    "Journaling filesystem": [],
+    "Journalled file system": [],
+    "Journalled filesystem": [],
+    "Journalling Filesystem": [],
+    "Journalling file system": [],
+    "Journalling filesystem": [],
+    "Logging file system": [],
+    "Meta-data only journaling": [],
+    "Meta-data-only journaling": [],
+    "Metadata-only journaling": [],
+    "Wandering log": []
+   },
+   "title": "Journaling file system",
+   "wikidata": []
+  },
+  "Kernel same-page merging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>kernel same-page merging</b> (<b>KSM</b>), also known as <b>kernel shared memory</b>, <b>memory merging</b>, <b>memory deduplication</b>, and <b>page deduplication</b> is a kernel feature that makes it possible for a hypervisor system to share memory pages that have identical contents between multiple processes or virtualized guests. While not directly linked, Kernel-based Virtual Machine (KVM) can use KSM to merge memory pages occupied by virtual machines.",
+   "missing": false,
+   "qid": "Q4042168",
+   "redirects": {
+    "Kernel SamePage Merging": [],
+    "Kernel SamePage Merging (KSM)": [
+     "Redirects from moves"
+    ],
+    "Kernel Samepage Merging": [
+     "Redirects from alternative hyphenations",
+     "Redirects from other capitalisations"
+    ],
+    "Memory deduplication": [],
+    "Page deduplication": []
+   },
+   "title": "Kernel same-page merging",
+   "wikidata": [
+    "KSM"
+   ]
+  },
+  "Read-copy-update": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>read-copy-update</b> (<b>RCU</b>) is a synchronization mechanism that avoids the use of lock primitives while multiple threads concurrently read and update elements that are linked through pointers and that belong to shared data structures (e.g., linked lists, trees, hash tables).",
+   "missing": false,
+   "qid": "Q7300340",
+   "redirects": {
+    "RCU lookup": [],
+    "Read copy update": [],
+    "Read-Copy-Update": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Read-copy-update",
+   "wikidata": [
+    "RCU"
+   ]
+  },
+  "XFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XFS</b> is a high-performance 64-bit journaling file system created by Silicon Graphics, Inc (SGI) in 1993. It was the default file system in SGI's IRIX operating system starting with its version 5.3. XFS was ported to the Linux kernel in 2001; as of June 2014, XFS is supported by most Linux distributions. Red Hat Enterprise Linux uses it as its default file system.",
+   "missing": false,
+   "qid": "Q394011",
+   "redirects": {
+    "Logical Volume Manger XFS": [],
+    "XFS (filesystem)": [],
+    "XFS delayed logging": [
+     "Redirects to sections"
+    ],
+    "Xfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "XFS",
+   "wikidata": []
   }
  },
  "names": {
+  "Async I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous I/O"
+  },
+  "Async input/output": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous I/O"
+  },
+  "Asynchronous Input/Output": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous I/O"
+  },
+  "Asynchronous read": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous I/O"
+  },
+  "Asynchronous write": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous I/O"
+  },
+  "Blocking I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous I/O"
+  },
+  "Synchronous I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous I/O"
+  },
+  "idle task": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Idle (CPU)"
+  },
   "kmpathd": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "non-blocking I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Asynchronous I/O"
   }
  }
 }

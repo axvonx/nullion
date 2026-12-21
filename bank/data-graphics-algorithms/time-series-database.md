@@ -57,7 +57,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Chronix (auto)
 - TsFile (auto)
 - Ceres (auto)
-- Timestream for InfluxDB (auto)
+- Timestream for InfluxDB | Amazon Timestream for InfluxDB (auto)
 - Proficy Historian | GE Proficy Historian (auto)
 - PHD Historian | Honeywell PHD | Process History Database (auto)
 - ModelarDB (auto)
@@ -74,7 +74,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Wonderware Historian | AVEVA Historian (auto)
 - IRONdb | Circonus IRONdb (auto)
 - QuasarDB (auto)
-- Whisper (auto)
+- Whisper | Graphite Whisper (auto)
 - Gorilla | Facebook Gorilla (auto)
 - BigGraphite (auto)
 - Khronus (auto)
@@ -92,7 +92,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Seriesly | https://github.com/dustin/seriesly (auto)
 - TempoIQ | https://www.tempoiq.com/ (auto)
 - Lindorm | Alibaba Lindorm (auto)
-- μts (auto)
+- μts | mu ts (auto)
 
 ## Bit Flip
 - FAME | FAME (database)

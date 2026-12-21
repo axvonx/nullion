@@ -3,10 +3,10 @@ id: linux-system-call · domain: os-systems · status: approved
 > Any system call listed in the Linux man-pages section 2 or the kernel syscall table for any architecture.
 
 ## Off-by-one
-- fork (auto)
-- open (auto)
-- read (auto)
-- write (auto)
+- fork | fork syscall (auto)
+- open | sys_open (auto)
+- read | sys_read (auto)
+- write | sys_write (auto)
 
 ## Works on my machine
 - futex
@@ -53,7 +53,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - recvfrom (auto)
 - rename (auto)
 - sched_yield (auto)
-- select (auto)
+- select | sys_select (auto)
 - sendto (auto)
 - seteuid (auto)
 - sethostname (auto)
@@ -76,15 +76,15 @@ id: linux-system-call · domain: os-systems · status: approved
 - connect (auto)
 - execve | exec (auto)
 - getpid (auto)
-- ioctl (auto)
+- ioctl | input/output control (auto)
 - kill (auto)
 - listen (auto)
 - lseek (auto)
-- mkdir (auto)
+- mkdir | Make directory (auto)
 - mmap (auto)
 - pipe (auto)
 - recv (auto)
-- rmdir (auto)
+- rmdir | Remove directory (auto)
 - send (auto)
 - socket (auto)
 - stat (auto)
@@ -105,8 +105,8 @@ id: linux-system-call · domain: os-systems · status: approved
 - syscall (auto)
 
 ## Memory leak
-- seccomp (auto)
-- umask (auto)
+- seccomp | secure computing (auto)
+- umask | File mode creation mask (auto)
 - _sysctl (auto)
 - sysfs (auto)
 - stty (auto)

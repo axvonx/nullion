@@ -1,12 +1,2196 @@
 {
- "articles": {},
+ "articles": {
+  "ARccOS protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ARccOS</b> (Advanced Regional Copy Control Operating Solution) is a copy-protection system made by Sony that is used on some DVDs. Designed as an additional layer to be used in conjunction with Content Scramble System (CSS), the system deliberately creates corrupted sectors on the DVD, which cause copying software to produce errors (see bad sector). The corrupted sectors are in areas of the disc that most DVD players do not access, but most copying software does.",
+   "missing": false,
+   "qid": "Q296957",
+   "redirects": {
+    "ARccOS": [
+     "Redirects from alternative names"
+    ],
+    "ARccOS Protection": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ARccOS protection",
+   "wikidata": [
+    "Advanced Regional Copy Control Operating Solution",
+    "ARccOS Protection"
+   ]
+  },
+  "Adobe Content Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adobe Content Server</b> is software developed by Adobe Systems to add digital rights management to e-books. It is designed to protect and distribute Adobe e-books in PDF or EPUB format through Adobe Digital Editions, or applications and devices developed using Adobe's Adobe Reader Mobile SDK, covering a wide range of tablets, smartphones, and dedicated devices.  Adobe Content Server also works in conjunction with Adobe Digital Experience Protection Technology (ADEPT), Adobe's digital rights management scheme.",
+   "missing": false,
+   "qid": "Q2824685",
+   "redirects": {
+    ".acsm": [
+     "Redirects from file extensions"
+    ]
+   },
+   "title": "Adobe Content Server",
+   "wikidata": []
+  },
+  "Adobe Digital Editions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adobe Digital Editions</b> (abbreviated <b>ADE</b>) is an e-book reader software program from Adobe. It is used for acquiring, managing, and reading e-books, digital newspapers, and other digital publications. The software supports EPUB and PDF (nonproprietary file format for reflowable text, or fixed layout e-books; respectively). It implements a proprietary scheme of digital rights management (DRM) which, since the version 1.5 release in May 2008, allows document sharing among multiple devices and user authentication via an Adobe ID. Digital Editions is a successor to the <b>Acrobat eBook Reader</b> application.",
+   "missing": false,
+   "qid": "Q144858",
+   "redirects": {
+    "Adobe Digital Editions Protection Technology": [],
+    "Adobe ID": [],
+    "Digital Editions": []
+   },
+   "title": "Adobe Digital Editions",
+   "wikidata": [
+    "ADE"
+   ]
+  },
+  "Advanced Access Content System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Advanced Access Content System</b> (<b>AACS</b>) is a standard for content distribution and digital rights management, intended to restrict access to and copying of the post-DVD generation of optical discs. The specification was publicly released in April 2005. The standard has been adopted as the access restriction scheme for HD DVD and Blu-ray Disc (BD). It is developed by Advanced Access Content System Licensing Administrator, LLC (AACS LA), a consortium that includes Disney, Intel, Microsoft, Panasonic, Warner Bros., IBM, Toshiba and Sony. AACS has been operating under an \"interim agreement\" since the final specification (including provisions for Managed Copy) has not yet been finalized.",
+   "missing": false,
+   "qid": "Q284247",
+   "redirects": {
+    "AACS encryption key": [],
+    "AACS key": [],
+    "Managed Copy": [],
+    "Volume ID": [
+     "Redirects to sections"
+    ],
+    "Volume Identifier": [
+     "Redirects to sections"
+    ],
+    "Volume Unique Key": []
+   },
+   "title": "Advanced Access Content System",
+   "wikidata": [
+    "AACS"
+   ]
+  },
+  "Analog Protection System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Analog Protection System</b> (APS), also known as <b>Analog Copy Protection</b> (ACP) or <b>Macrovision</b>,  is a VHS and DVD copy protection system originally developed by the Macrovision Corporation. Video tapes copied from DVDs encoded with APS become garbled and unwatchable. The process works by adding pulses to analog video signals to negatively impact the AGC circuit of a recording device. In digital devices, changes to the analog video signal are created by a chip that converts the digital video to analog within the device. In DVD players, trigger bits are created during DVD authoring to inform the APS that it should be applied to DVD players' analog outputs or analog video outputs on a PC while playing back a protected DVD-Video disc. In set top boxes trigger bits are incorporated into Conditional Access Entitlement Control Messages (ECM) in the stream delivered to the STB.",
+   "missing": false,
+   "qid": "Q4751048",
+   "redirects": {
+    "Analog Copy Protection": [],
+    "Analog protection system (APS)": []
+   },
+   "title": "Analog Protection System",
+   "wikidata": []
+  },
+  "BD+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BD+</b> is a component of the Blu-ray digital rights management system designed to prevent unauthorized copying or playback of Blu-ray discs.",
+   "missing": false,
+   "qid": "Q795742",
+   "redirects": {},
+   "title": "BD+",
+   "wikidata": []
+  },
+  "Basic Interoperable Scrambling System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Basic Interoperable Scrambling System</b>, usually known as <b>BISS</b>, is a satellite signal scrambling system developed by the European Broadcasting Union, Eurovision Media Services and a consortium of hardware manufacturers.",
+   "missing": false,
+   "qid": "Q810008",
+   "redirects": {
+    "BISS": []
+   },
+   "title": "Basic Interoperable Scrambling System",
+   "wikidata": []
+  },
+  "Broadcast flag": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>broadcast flag</b> is a bit field sent in the data stream of a digital television program that indicates whether or not the data stream can be recorded, or if there are any restrictions on recorded content. Possible restrictions include the inability to save an unencrypted digital program to a hard disk or other non-volatile storage, inability to make secondary copies of recorded content (in order to share or archive), forceful reduction of quality when recording (such as reducing high-definition video to the resolution of standard TVs), and inability to skip over commercials.",
+   "missing": false,
+   "qid": "Q922410",
+   "redirects": {
+    "Broadcast Flag": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Broadcast flag",
+   "wikidata": []
+  },
+  "Burst cutting area": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>burst cutting area</b> (<b>BCA</b>) or <b>narrow burst cutting area</b> (<b>NBCA</b>) is the circular area near the center of a DVD, HD DVD or Blu-ray Disc, where a barcode can be written for additional information such as ID codes, manufacturing information, and serial numbers. The BCA can be written during mastering and will be common for all discs from that master or, more usually, will be written using a YAG laser to \"cut\" the barcode into the aluminum reflective layer of the finished disc, potentially adding a unique barcode to each manufactured disc.",
+   "missing": false,
+   "qid": "Q1639240",
+   "redirects": {
+    "Burst Cutting Area": [
+     "Redirects from other capitalisations"
+    ],
+    "Narrow Burst Cutting Area": []
+   },
+   "title": "Burst cutting area",
+   "wikidata": [
+    "NBCA",
+    "BCA",
+    "Narrow burst cutting area"
+   ]
+  },
+  "CD-Cops": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CD-Cops</b> was the first CD-ROM protection system to use the geometry of the CD-ROM media rather than a hidden \"mark\". It was invented in 1996 by Danish Link Data Security, known for its Cops Copylock key-diskette security used in the 1990s by Lotus 1-2-3.",
+   "missing": false,
+   "qid": "Q5009770",
+   "redirects": {
+    "DVD-Cops": [],
+    "Webcops": []
+   },
+   "title": "CD-Cops",
+   "wikidata": []
+  },
+  "CGMS-A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Copy Generation Management System – Analog</b> (<b>CGMS-A</b>) is a copy protection mechanism for analog television signals. It consists of a waveform inserted into the non-picture vertical blanking interval (VBI) of an analogue video signal. If a compatible recording device (for example, a DVD recorder) detects this waveform, it may block or restrict recording of the video content.",
+   "missing": false,
+   "qid": "Q502901",
+   "redirects": {},
+   "title": "CGMS-A",
+   "wikidata": [
+    "Copy Generation Management System"
+   ]
+  },
+  "CableCARD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CableCARD</b> is a special-use PC Card device that allows consumers in the United States to view and record digital cable television channels on digital video recorders, personal computers and television sets on equipment such as a set-top box not provided by a cable television company. The card is usually provided by the local cable operator, typically for a nominal monthly fee.",
+   "missing": false,
+   "qid": "Q5015616",
+   "redirects": {
+    "Cable card": [],
+    "CableCard": [
+     "Redirects from other capitalisations"
+    ],
+    "Cablecard": [
+     "Redirects from other capitalisations"
+    ],
+    "M card": [
+     "Redirects from alternative spellings"
+    ],
+    "M-CARD": [],
+    "M-Card": [],
+    "Mcard": [],
+    "Multi-Stream CableCARD": [],
+    "OCUR": []
+   },
+   "title": "CableCARD",
+   "wikidata": []
+  },
+  "Cactus Data Shield": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cactus Data Shield</b> (<b>CDS</b>) is a form of CD/DVD copy protection for audio compact discs developed by Israeli company Midbar Technologies. It has been used extensively by EMI (subsequently acquired by Sony Music), BMG and their subsidiaries. CDS relies on two components: Erroneous Disc Navigation and Data Corruption.",
+   "missing": false,
+   "qid": "Q4020610",
+   "redirects": {
+    "Macrovision CDS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Macrovision CDS-100": [],
+    "Macrovision CDS-200": [],
+    "Macrovision CDS-300": []
+   },
+   "title": "Cactus Data Shield",
+   "wikidata": [
+    "CDS"
+   ]
+  },
+  "Cinavia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cinavia</b>, originally called <b>Verance Copy Management System for Audiovisual Content</b> (<b>VCMS/AV</b>), is an audio watermarking and steganography system under development by Verance since 1999, and released in 2010. In conjunction with the existing Advanced Access Content System (AACS) digital rights management (DRM) inclusion of Cinavia watermarking detection support became mandatory for all consumer Blu-ray Disc players from 2012.",
+   "missing": false,
+   "qid": "Q2972700",
+   "redirects": {
+    "Cinvia": []
+   },
+   "title": "Cinavia",
+   "wikidata": []
+  },
+  "Code wheel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>code wheel</b> is a type of copy protection used on older computer games, often those published in the late 1980s and early 1990s. The wheels were sold with physical games, and upon starting the game or reaching a particular point in it the software would ask its player to look up a particular value on the wheel. A user playing a pirated copy, who did not have access to a wheel, would be unable to proceed.",
+   "missing": false,
+   "qid": "Q5140110",
+   "redirects": {
+    "Codewheel": []
+   },
+   "title": "Code wheel",
+   "wikidata": []
+  },
+  "Content Protection for Recordable Media": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Content Protection for Recordable Media and Pre-Recorded Media</b> (<b>CPRM / CPPM</b>) is a mechanism for restricting the copying, moving, and deletion of digital media on a host device, such as a personal computer, or other player. It is a form of digital rights management (DRM) developed by The 4C Entity, LLC (consisting of IBM, Intel, Matsushita, and Toshiba).",
+   "missing": false,
+   "qid": "Q1362187",
+   "redirects": {
+    "4C Entity": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "CPRM": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "CPRM/CPPM": [
+     "Redirects from abbreviations"
+    ],
+    "Content Protection for Prerecorded Media": [],
+    "Content protection for recordable media": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Content Protection for Recordable Media",
+   "wikidata": [
+    "Content Protection for Recordable Media and Pre-Recorded Media",
+    "CPRM",
+    "CPPM",
+    "CPRM/CPPM"
+   ]
+  },
+  "Content Scramble System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Content Scramble System</b> (<b>CSS</b>) is a digital rights management (DRM) and encryption system employed on many commercially produced DVD-Video discs. CSS utilizes a proprietary 40-bit stream cipher algorithm. The system was introduced around 1996 and was first compromised in 1999.",
+   "missing": false,
+   "qid": "Q1128675",
+   "redirects": {
+    "CSS copy protection": [],
+    "Content Scrambling System": [],
+    "Content scrambling system": [],
+    "Content-scrambling system": []
+   },
+   "title": "Content Scramble System",
+   "wikidata": [
+    "CSS",
+    "CSS encryption",
+    "Content Scrambling System",
+    "DVD CSS"
+   ]
+  },
+  "Copy Control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Copy Control</b> was the generic name of a copy prevention system, used from 2001 until 2006 on several digital audio disc releases by EMI Group and Sony BMG Music Entertainment in several regions (Europe, Canada, United States, and Australia). It should not be confused with the CopyControl computer software copy protection system introduced by Microcosm Ltd in 1989.",
+   "missing": false,
+   "qid": "Q664889",
+   "redirects": {
+    "CCCD": [],
+    "Copy Control CD": [],
+    "Copy control": [
+     "Redirects from other capitalisations"
+    ],
+    "CopyControl": [],
+    "Corrupt disc": []
+   },
+   "title": "Copy Control",
+   "wikidata": []
+  },
+  "Copyguard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Copyguard</b> (originally trademarked as <b>Copy Guard</b>) was the first embedded videotape copy protection scheme, originally developed by Trans-American Video, Inc. (later Video Duplication, Inc.) in 1975. Copyguard-encoded tapes have their video signals altered in such a way that the tape's video signal is capable of normal playback on any videocassette recorder and television set, but when this signal is copied onto another tape, the result is a loss of vertical synchronization and an unwatchable picture that appears to roll.",
+   "missing": false,
+   "qid": "Q138779938",
+   "redirects": {
+    "Copy Guard": [],
+    "Stop Copy": []
+   },
+   "title": "Copyguard",
+   "wikidata": []
+  },
+  "Coral Consortium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Coral Consortium</b> was founded in 2004 by Hewlett-Packard Corporation, InterTrust Technologies, Koninklijke Philips Electronics N.V., Matsushita Electric Industrial Co., Ltd. (Panasonic), Samsung Electronics Co., Ltd, Sony Corporation and Twentieth Century Fox Film Corp. The Coral Consortium was dissolved in December 2012. Its last specification was available until April 1, 2013.",
+   "missing": false,
+   "qid": "Q5169453",
+   "redirects": {},
+   "title": "Coral Consortium",
+   "wikidata": []
+  },
+  "DVB-CPCM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DVB Content Protection &amp; Copy Management</b> (<b>DVB-CPCM</b> or <b>CPCM</b>) is a digital rights management standard being developed by the DVB Project. Its main application is interoperable rights management of European digital television, though other countries may also adopt the standard.",
+   "missing": false,
+   "qid": "Q819108",
+   "redirects": {},
+   "title": "DVB-CPCM",
+   "wikidata": []
+  },
+  "Data position measurement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Data position measurement</b> (<b>DPM</b>) is a CD and DVD copy protection mechanism that operates by measuring the physical location of data on an optical disc. Stamped CDs are perfect clones and always have the data at the expected location, while a burned copy would exhibit physical differences. DPM detects these differences to identify user-made copies. DPM was first used publicly in 1996 by Link Data Security's CD-Cops. It was used in volume on Lademans Leksikon published by Egmont in November 1996.",
+   "missing": false,
+   "qid": "Q1172232",
+   "redirects": {
+    "Data Position Measurement": [
+     "Redirects from other capitalisations"
+    ],
+    "RMPS": [
+     "Redirects from acronyms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Recordable media physical signature": []
+   },
+   "title": "Data position measurement",
+   "wikidata": []
+  },
+  "DigiCipher 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DigiCipher 2</b>, or simply <b>DCII</b>, is a proprietary standard format of digital signal transmission and it doubles as an encryption standard with MPEG-2/MPEG-4 signal video compression used on many communications satellite television and audio signals. The DCII standard was originally developed in 1997 by General Instrument, which then became the Home and Network Mobility division of Motorola, then bought by Google in Aug 2011, and lastly became the Home portion of the division to Arris.",
+   "missing": false,
+   "qid": "Q5275705",
+   "redirects": {
+    "DigiCipher": [],
+    "DigiCipher 1": [],
+    "DigiCipher HDTV system": [],
+    "DigiCipher II": [],
+    "Digicipher": [],
+    "Digicipher 2": [
+     "Redirects from other capitalisations"
+    ],
+    "Digicipher II": []
+   },
+   "title": "DigiCipher 2",
+   "wikidata": []
+  },
+  "Digital Transmission Content Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Digital Transmission Content Protection</b> (<b>DTCP</b>) is a digital rights management (DRM) technology that restricts digital home technologies including DVD players and televisions by encrypting interconnections between devices. This permits the distribution of content through other devices such as personal computers or portable media players, if they also implement the DTCP standards. DTCP has also been referred to as \"5C\" content protection, a reference to the five companies that created DTCP; Hitachi, Intel, Matsushita, Sony, and Toshiba.",
+   "missing": false,
+   "qid": "Q1224831",
+   "redirects": {
+    "DTCP": [
+     "Redirects from initialisms"
+    ],
+    "DTCP-IP": [],
+    "Digital Transmission Licensing Administrator": []
+   },
+   "title": "Digital Transmission Content Protection",
+   "wikidata": [
+    "DTCP"
+   ]
+  },
+  "Encrypted Media Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Encrypted Media Extensions</b> (<b>EME</b>) is a W3C specification for providing a communication channel between web browsers and the Content Decryption Module (CDM) software which implements digital rights management (DRM). This allows the use of HTML video to play back DRM-wrapped content such as streaming video services without the use of heavy third-party media plugins like Adobe Flash or Microsoft Silverlight (both discontinued). The use of a third-party key management system may be required, depending on whether the publisher chooses to scramble the keys.",
+   "missing": false,
+   "qid": "Q18353538",
+   "redirects": {
+    "Content Decryption Module": []
+   },
+   "title": "Encrypted Media Extensions",
+   "wikidata": [
+    "EME"
+   ]
+  },
+  "EuroCrypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EuroCrypt</b> is a conditional access system for Multiplexed Analogue Components-encoded analogue satellite television. It had several versions (M, S and S2). It supported receivers with card slots and those with embedded keys. Its most widespread use was in Scandinavia, where the only EuroCrypt protected broadcasts remained until July 2006 (in France, they stopped in 1998).",
+   "missing": false,
+   "qid": "Q3060522",
+   "redirects": {},
+   "title": "EuroCrypt",
+   "wikidata": []
+  },
+  "Extended Copy Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Extended Copy Protection</b> (<b>XCP</b>) is a software package developed by the British company First 4 Internet (which on 20 November 2006, changed its name to Fortium Technologies Ltd) and sold as a copy protection or digital rights management (DRM) scheme for Compact Discs. It was used on some CDs distributed by Sony BMG and sparked the 2005 Sony BMG CD copy protection scandal; in that context it is also known as the <b>Sony rootkit</b>.",
+   "missing": false,
+   "qid": "Q1724649",
+   "redirects": {
+    "Extended copy protection": [],
+    "Sony CD Copy Protection": [],
+    "Sony root kit": [],
+    "Sony root kits": [],
+    "Sony rootkits": [],
+    "XCP-Aurora": []
+   },
+   "title": "Extended Copy Protection",
+   "wikidata": [
+    "Sony rootkit",
+    "XCP rootkit"
+   ]
+  },
+  "FairPlay": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FairPlay</b> is a family of digital rights management (DRM) technologies developed by Apple Inc. for protecting videos, books, apps and music.",
+   "missing": false,
+   "qid": "Q1366507",
+   "redirects": {
+    "Apple DRM": [],
+    "FairPlay (DRM)": [],
+    "Fairplay drm": [],
+    "Harmony (RealNetworks)": [],
+    "Hymn (software)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Hymn-project": [],
+    "Protected AAC": [],
+    "QTFairUse": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects with history"
+    ],
+    "QTFairUse6": [
+     "Redirects from alternative names"
+    ],
+    "Qtfairuse": [
+     "Redirects from other capitalisations"
+    ],
+    "Thoughts on Music": [
+     "Redirects to sections"
+    ],
+    "Thoughts on music": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "FairPlay",
+   "wikidata": []
+  },
+  "Fast loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>fast loader</b> is a software program for a home computer, such as the Commodore 64 or ZX Spectrum, that accelerates the speed of file loading from floppy disk or compact cassette.",
+   "missing": false,
+   "qid": "Q2460495",
+   "redirects": {
+    "Fast loaders": [
+     "Redirects from plurals"
+    ],
+    "Fastloader": [
+     "Redirects from alternative spacings"
+    ],
+    "Invade-a-Load": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Speedlock": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Turbo Tape": [],
+    "Turbo tape": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Fast loader",
+   "wikidata": []
+  },
+  "FlashCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FlashCP</b> was a copy prevention technology for the storage of electronic materials (e.g. e-books). Originally developed under the trademark <i>\"BookLocker\"</i>, SanDisk acquired the technology in 2005 with the purchase of Israeli-based privately held company <i>\"MDRM\".</i>",
+   "missing": false,
+   "qid": "Q5457483",
+   "redirects": {
+    "Flashcp": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "FlashCP",
+   "wikidata": []
+  },
+  "FlexNet Publisher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FlexNet Publisher</b> (formerly known as FLEXlm) is a software license manager from Flexera Software which implements license management and is intended to be used in corporate environments to provide floating licenses to multiple end users of computer software.",
+   "missing": false,
+   "qid": "Q673951",
+   "redirects": {
+    "FLEXlm": [],
+    "FLEXnet": [],
+    "FLEXnet Publisher": [
+     "Redirects from other capitalisations"
+    ],
+    "FlexNet": [
+     "Redirects to related topics"
+    ],
+    "FlexNet (Flexera)": [
+     "Redirects to related topics"
+    ],
+    "Flexera FlexNet": [
+     "Redirects to related topics"
+    ],
+    "Flexlm": [
+     "Redirects from other capitalisations"
+    ],
+    "Flexnet": [
+     "Redirects from other capitalisations",
+     "Redirects from short names"
+    ]
+   },
+   "title": "FlexNet Publisher",
+   "wikidata": []
+  },
+  "Flexplay": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flexplay</b> is a trademark for a discontinued DVD-compatible optical video disc format with a time-limited (usually 48-hour) playback. They are often described as \"self-destructing\", although the disc merely turns black or dark red and does not physically disintegrate. The technology launched in August 2003 as a joint-venture with Disney's Buena Vista Home Entertainment under the name <b>eZ-D</b>. The Flexplay concept was invented by two professors, Yannis Bakos and Erik Brynjolfsson, who founded Flexplay Technologies in 1999. The technology was developed by Flexplay Technologies and General Electric.",
+   "missing": false,
+   "qid": "Q264006",
+   "redirects": {
+    "48DVD": [],
+    "EZ-D": [],
+    "SpectraDisc": []
+   },
+   "title": "Flexplay",
+   "wikidata": []
+  },
+  "High-bandwidth Digital Content Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>High-bandwidth Digital Content Protection</b> (<b>HDCP</b>) is a form of digital copy protection developed by Intel Corporation to prevent copying of digital audio and video content as it travels across connections. Types of connections include DisplayPort (DP), Digital Visual Interface (DVI), and High-Definition Multimedia Interface (HDMI), as well as less popular or now deprecated protocols like Gigabit Video InterFace (GVIF) and Unified Display Interface (UDI).",
+   "missing": false,
+   "qid": "Q1063710",
+   "redirects": {
+    "HDCP": [
+     "Redirects from initialisms"
+    ],
+    "HDCP 1.1": [
+     "Redirects from initialisms"
+    ],
+    "HDCP stripper": [],
+    "HDCP strippers": [],
+    "Hdcp": [],
+    "High-Bandwidth Digital Content Protection": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "High-bandwidth Digital Content Protection",
+   "wikidata": [
+    "HDCP"
+   ]
+  },
+  "Janus (DRM)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Janus</b> was the codename of a version of Windows Media DRM primarily for portable devices, whose marketing name was <b>Windows Media DRM for Portable Devices</b> (or in short form <b>WMDRM-PD</b>). It was introduced by Microsoft in 2004 for use on portable media devices which store and access content offline. Napster To Go was the first online music store to require the Janus technology. Supporting Janus often implies that the device also makes use of Media Transfer Protocol (MTP).",
+   "missing": false,
+   "qid": "Q6155931",
+   "redirects": {
+    "Janus DRM": [
+     "Redirects from modifications"
+    ],
+    "WMDRM-PD": []
+   },
+   "title": "Janus (DRM)",
+   "wikidata": [
+    "Windows Media DRM for Portable Devices"
+   ]
+  },
+  "Key2Audio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>key2audio</b> is a copy restriction system for Audio CDs, developed by Sony DADC. The system gained notoriety after it was discovered that one can effectively disable the system by tracing the outer edge of a CD with a felt-tip marker.",
+   "missing": false,
+   "qid": "Q6397995",
+   "redirects": {},
+   "title": "Key2Audio",
+   "wikidata": []
+  },
+  "LaserLock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LaserLock</b> is a copy restriction system for CD-ROMs with 32-bit Windows applications introduced by MLS LaserLock International Inc. in 1995. LaserLock is supposed to check whether the original storage medium of a program is inserted. This check can be done regularly or only once during the installation of the program. If the disk is not accessible, an error window is displayed.",
+   "missing": false,
+   "qid": "Q6492959",
+   "redirects": {
+    "Laserlock": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "LaserLock",
+   "wikidata": [
+    "MLS LaserLock",
+    "LaserLok"
+   ]
+  },
+  "MPEG Common Encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MPEG Common Encryption</b> (abbreviated <b>MPEG-CENC</b>) refers to a set of two MPEG standards governing different container formats:",
+   "missing": false,
+   "qid": "Q25106484",
+   "redirects": {
+    "ISO/IEC 23001-7": [],
+    "ISO/IEC 23001-9": [],
+    "MPEG-CENC": [
+     "Redirects from abbreviations"
+    ]
+   },
+   "title": "MPEG Common Encryption",
+   "wikidata": [
+    "MPEG-CENC"
+   ]
+  },
+  "MV-Gard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MV-Gard</b> (stylized in uppercase) was an early videotape copy protection scheme developed by Magnetic Video Corporation (MVC) in 1978 for use with their home video tapes. MVC, which was the first company to release motion pictures on standalone videotapes for the general public, developed MV-Gard to deter video piracy. It works similarly to Copyguard, the first ever videotape copy protection scheme which was introduced earlier in 1975.",
+   "missing": false,
+   "qid": "Q139039989",
+   "redirects": {},
+   "title": "MV-Gard",
+   "wikidata": []
+  },
+  "MagicGate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MagicGate</b> (MG) was a copy-protection technology introduced by Sony in 1999 as part of the Secure Digital Music Initiative (SDMI). It worked by encrypting the content on the device and using MagicGate chips in both the storage device and the reader to enforce control over how files could be copied.",
+   "missing": false,
+   "qid": "Q1153019",
+   "redirects": {
+    "Magic Gate": [
+     "Redirects from alternative spellings"
+    ],
+    "Magic gate": [
+     "Redirects from alternative spellings"
+    ],
+    "Magicgate": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "MagicGate",
+   "wikidata": []
+  },
+  "Marlin (DRM)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Marlin</b> is a DRM platform, created by an open-standards community initiative called the Marlin Developer Community (MDC). The MDC develops the necessary technology, partners, and services for enabling the creation of interoperable digital content distribution services.",
+   "missing": false,
+   "qid": "Q6771832",
+   "redirects": {},
+   "title": "Marlin (DRM)",
+   "wikidata": []
+  },
+  "MediaMax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MediaMax</b>, sometimes referred to as <b>MediaMax CD-3</b> is a software package created by SunnComm which was sold as a form of copy protection for compact discs.  It was used by the record label RCA Records/BMG, and targets both Microsoft Windows and Mac OS X.  Elected officials and computer security experts regard the software as a form of malware since its purpose is to intercept and inhibit normal computer operation without the user's authorization. MediaMax received media attention in late 2005 in fallout from the Sony XCP copy protection scandal.",
+   "missing": false,
+   "qid": "Q6805402",
+   "redirects": {
+    "MediaMax CD-3": [
+     "Redirects from moves"
+    ],
+    "MediaMax CD3": [
+     "Redirects from modifications"
+    ],
+    "Mediamax CD-3": [
+     "Redirects from other capitalisations"
+    ],
+    "Mediamax CD3": [],
+    "SunnComm": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "MediaMax",
+   "wikidata": []
+  },
+  "Microsoft Product Activation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft Product Activation</b> is a DRM technology used by Microsoft in several of its computer software programs, most notably its Windows operating system and its Office productivity suite. The procedure enforces compliance with the program's end-user license agreement by transmitting information about both the product key used to install the program and the user's computer hardware to Microsoft, inhibiting or completely preventing the use of the program until the validity of its license is confirmed.",
+   "missing": false,
+   "qid": "Q3048265",
+   "redirects": {
+    "Microsoft activation": [],
+    "Reduced functionality mode": [
+     "Redirects to sections"
+    ],
+    "This copy of Windows is not genuine": [
+     "Redirects to sections"
+    ],
+    "Windows Activation": [],
+    "Windows Product Activation": [
+     "Redirects from merges"
+    ],
+    "Windows activation": []
+   },
+   "title": "Microsoft Product Activation",
+   "wikidata": [
+    "Microsoft Product Activation"
+   ]
+  },
+  "MultiSwap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>MultiSwap</b> is a block cipher/MAC created by Microsoft in 1999 as part of its Windows Media DRM service (WMDRM). Microsoft's internal name for the algorithm is not publicly known; it was dubbed MultiSwap in a 2001 report on WMDRM under the pseudonym \"Beale Screamer\".",
+   "missing": false,
+   "qid": "Q6934537",
+   "redirects": {},
+   "title": "MultiSwap",
+   "wikidata": []
+  },
+  "Office Genuine Advantage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Office Genuine Advantage</b> (<b>OGA</b>) was a program by Microsoft, similar to Windows Genuine Advantage (WGA), which required users of the Microsoft Office software to validate their copy of Microsoft Office to download non-critical updates and other downloads such as addons and samples.",
+   "missing": false,
+   "qid": "Q3026201",
+   "redirects": {},
+   "title": "Office Genuine Advantage",
+   "wikidata": []
+  },
+  "OpenMG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenMG</b> is a digital rights management (DRM) system developed by Sony for managing and protecting digital music data on a personal computer. It was originally designed for audio files in ATRAC3 format; the compliant software, e.g. Sony SonicStage, is usually capable of transcoding MP3 and WAV files to OpenMG/ATRAC3. The file extensions OpenMG-encrypted files use are <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">.omg</code> and <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">.oma</code>.",
+   "missing": false,
+   "qid": "Q464649",
+   "redirects": {
+    ".omg": [],
+    "Open MG": [],
+    "Open mg": [],
+    "OpenMG Audio": [],
+    "Openmg": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenMG",
+   "wikidata": [
+    "omg"
+   ]
+  },
+  "PlayReady": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PlayReady</b> is a media file copy prevention technology from Microsoft that includes encryption, output prevention and digital rights management (DRM). It was announced in February 2008.",
+   "missing": false,
+   "qid": "Q3278704",
+   "redirects": {
+    "ContentGuard": []
+   },
+   "title": "PlayReady",
+   "wikidata": []
+  },
+  "Project DReaM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Project DReaM</b> was a Sun Microsystems project aimed at developing an open interoperable DRM architecture that implements standardized interfaces. Its primary goal was the creation of a royalty-free digital rights management industry standard. On 22 August 2005, Sun announced that it was opening up Project DReaM, which had started as an internal research project, as part of their Open Media Commons initiative. It was released under the Common Development and Distribution License (CDDL). Due to inactivity on the project, it was closed and archived in August 2008. DReaM is an acronym that stands for \"DRM everywhere/available\".",
+   "missing": false,
+   "qid": "Q7249048",
+   "redirects": {
+    "DReaM": []
+   },
+   "title": "Project DReaM",
+   "wikidata": []
+  },
+  "Prolok": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Prolok</b> was a copy protection system developed by W. Krag Brotby and Vault Corporation in 1982. Prolok was involved in the copyright law case Vault Corp. v. Quaid Software Ltd. which allowed software to be used in certain situations that the copyright holder did not originally intend.",
+   "missing": false,
+   "qid": "Q22907958",
+   "redirects": {},
+   "title": "Prolok",
+   "wikidata": []
+  },
+  "Protected Media Path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Protected Media Path</b> is a set of technologies creating a \"Protected Environment,\" first included in Microsoft's Windows Vista operating system, that is used to enforce digital rights management (DRM) protections on content.\nIts subsets are <i>Protected Video Path (PVP)</i> and <i>Protected User Mode Audio (PUMA)</i>. Any application that uses Protected Media Path in Windows uses Media Foundation.",
+   "missing": false,
+   "qid": "Q7251262",
+   "redirects": {
+    "Media Foundation Protected Pipeline": [],
+    "Output Protection Management": [],
+    "PVP-OPM": [],
+    "PVP-UAB": [],
+    "Protected User Mode Audio": [],
+    "Protected Video Path": [],
+    "Protected Video Path - Output Protection Management": [],
+    "Protected video path": []
+   },
+   "title": "Protected Media Path",
+   "wikidata": [
+    "PMP"
+   ]
+  },
+  "Qflix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Qflix</b> is a proprietary technology developed and licensed by Sonic Solutions and Pioneer Corporation to add Content Scramble System (CSS) to recordable DVD-R discs.",
+   "missing": false,
+   "qid": "Q17042791",
+   "redirects": {
+    "CSS Managed Recording": [],
+    "DVD-Download": [],
+    "Recordable CSS": []
+   },
+   "title": "Qflix",
+   "wikidata": []
+  },
+  "ROM Mark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>ROM Mark</b> or <b>BD-ROM Mark</b> is a serialization technology designed to guard against mass production piracy or the mass duplication and sale of unauthorized copies of pre-recorded Blu-ray Discs. Only licensed BD-ROM manufacturers have access to the equipment that can make these unique ROM Marks, thus allowing authentic BD-ROM media like movies and music to be identified.",
+   "missing": false,
+   "qid": "Q7277399",
+   "redirects": {
+    "BD ROM-Mark": [],
+    "BD-ROM Mark": [],
+    "ROM-Mark": []
+   },
+   "title": "ROM Mark",
+   "wikidata": []
+  },
+  "Readium LCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Readium LCP</b> is an open standard for a digital rights management (DRM) system for ebooks by Readium Foundation. It supports the EPUB publication format. It uses AES-256 encryption with SHA-2 hashing. It uses X.509 digital certificates. It has SDK for Swift and Kotlin.",
+   "missing": false,
+   "qid": "Q130395447",
+   "redirects": {
+    ".lcpl": []
+   },
+   "title": "Readium LCP",
+   "wikidata": [
+    "Readium Licensed Content Protection"
+   ]
+  },
+  "Region lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>region lock</b> (or <b>region coding</b>) is a class of digital rights management preventing the use of a certain product or service, such as multimedia or a hardware device, outside a certain region or territory. A regional lockout may be enforced through physical means, through technological means such as detecting the user's IP address or using an identifying code, or through unintentional means introduced by devices only supporting certain regional technologies (such as video formats, i.e., NTSC and PAL).",
+   "missing": false,
+   "qid": "Q1351306",
+   "redirects": {
+    "Import game": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Import gamer": [],
+    "Import gamers": [
+     "Redirects from moves"
+    ],
+    "Import games": [],
+    "Import gaming": [],
+    "Import video game": [],
+    "Import video games": [],
+    "Import video gaming": [],
+    "NTSC U/C": [
+     "Redirects to sections"
+    ],
+    "NTSC-U": [],
+    "NTSC-U/C": [
+     "Redirects to sections"
+    ],
+    "NTSC-US": [
+     "Redirects to sections"
+    ],
+    "Ntsc u/c": [],
+    "Parallel importing in video games": [
+     "Redirects from moves"
+    ],
+    "Printer regionalization": [],
+    "Region Coding": [],
+    "Region Free DVD Player": [],
+    "Region code": [],
+    "Region code enhancement": [],
+    "Region codes": [],
+    "Region coding": [],
+    "Region encoding": [],
+    "Region free": [],
+    "Region lock-out": [],
+    "Region locked": [],
+    "Region locking": [],
+    "Region lockout": [],
+    "Region-free": [],
+    "Region-free DVD player": [],
+    "Region-locked": [],
+    "Regional Lockout": [
+     "Redirects from other capitalisations"
+    ],
+    "Regional code": [],
+    "Regional encoding": [],
+    "Regional lock": [],
+    "Regional lock out": [],
+    "Regional lock-out": [],
+    "Regional locking": [],
+    "Regional lockout": [
+     "Redirects from moves"
+    ],
+    "Regionfree": [],
+    "Regionless": [],
+    "Territorial lockout": []
+   },
+   "title": "Region lock",
+   "wikidata": [
+    "region coding",
+    "region encoding",
+    "regional coding",
+    "regional encoding"
+   ]
+  },
+  "Rights Object Acquisition Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rights Object Acquisition Protocol</b> is a suite of XML-based digital rights management (DRM) security protocols which enables Open Mobile Alliance-conformant user devices to request and acquire viewing and/or editing rights, permissions, privileges and other attributes from a Rights Issuer. This protocol has been specified in the OMA DRM Specification v2.0.",
+   "missing": false,
+   "qid": "Q7333760",
+   "redirects": {},
+   "title": "Rights Object Acquisition Protocol",
+   "wikidata": []
+  },
+  "Rob Northen copylock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rob Northen Copylock</b> (also known simply as <b>Copylock</b>) is a copy-protection system designed  to prevent disk duplication with standard floppy disk drives on the Amiga, Atari ST, and IBM PC compatibles. It was created by British programmer Rob Northen after founding his own company Copylock Software. It was used mainly to prevent games from being copied by regular users.",
+   "missing": false,
+   "qid": "Q7340429",
+   "redirects": {
+    "Rob Northen": []
+   },
+   "title": "Rob Northen copylock",
+   "wikidata": []
+  },
+  "SafeDisc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<i><b>SafeDisc</b></i> is a copy protection program for Microsoft Windows applications and games distributed on optical disc. Created by Macrovision Corporation, it was aimed to hinder disc duplication. The program was first introduced in 1998 and was discontinued on March 31, 2009.",
+   "missing": false,
+   "qid": "Q1753835",
+   "redirects": {
+    "SafeDisk": [],
+    "Safedisc": [
+     "Redirects from other capitalisations"
+    ],
+    "Safedisk": [],
+    "Secdrv.sys": []
+   },
+   "title": "SafeDisc",
+   "wikidata": []
+  },
+  "SecuROM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SecuROM</b> is a CD/DVD copy protection and digital rights management (DRM) system developed by Sony DADC and introduced in 1998. It aims to prevent unauthorised copying and reverse engineering of software, primarily commercial computer games running on Windows. The method of disc protection in later versions is data position measurement, which may be used in conjunction with online activation DRM. SecuROM gained prominence in the late 2000s but generated controversy because of its requirement for frequent online authentication and strict key activation limits. A 2008 class-action lawsuit was filed against Electronic Arts for its use of SecuROM in the video game <i>Spore</i>. Opponents, including the Electronic Frontier Foundation, believe that fair-use rights are restricted by DRM applications such as SecuROM.",
+   "missing": false,
+   "qid": "Q1151360",
+   "redirects": {
+    "SECURom": [
+     "Redirects from other capitalisations"
+    ],
+    "SecuRom": [
+     "Redirects from other capitalisations"
+    ],
+    "Securom": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SecuROM",
+   "wikidata": []
+  },
+  "Serial Copy Management System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Serial Copy Management System</b> (<b>SCMS</b>) is a copy protection scheme that was created in response to the digital audio tape (DAT) invention, in order to prevent DAT recorders from making second-generation or serial copies.  SCMS sets a \"copy\" bit in all copies, which prevents anyone from making further copies of those first copies.  It does not, however, limit the number of first-generation copies made from a master.",
+   "missing": false,
+   "qid": "Q1900359",
+   "redirects": {
+    "Serial copy management system": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Serial Copy Management System",
+   "wikidata": []
+  },
+  "Software protection dongle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>software protection dongle</b> (commonly known as a <b>dongle</b> or <b>key</b>) is an electronic copy protection and content protection device. When connected to a computer or other electronics, they unlock software functionality or decode content. The hardware key is programmed with a product key or other cryptographic protection mechanism and functions via an electrical connector to an external bus of the computer or appliance.",
+   "missing": false,
+   "qid": "Q614239",
+   "redirects": {
+    "Hardware key": [],
+    "Hardware lock": [],
+    "Hasp key": [],
+    "PC Card dongle": [],
+    "PCMCIA dongle": [],
+    "Software protection dongles": []
+   },
+   "title": "Software protection dongle",
+   "wikidata": [
+    "hardware lock",
+    "dongle",
+    "hardware key"
+   ]
+  },
+  "Spiradisc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spiradisc</b> (often misspelled as \"Spiradisk\") was a copy protection scheme used by Sierra On-Line on their floppy disk releases for the Apple II.\nThe technique, developed by Mark Duchaineau, involved writing the data on spiralling paths on the disk rather than in concentric circles.  Initially, no commercial copying software or bit nibbler could successfully copy the disks it was applied to.",
+   "missing": false,
+   "qid": "Q7577704",
+   "redirects": {
+    "Spiradisk": []
+   },
+   "title": "Spiradisc",
+   "wikidata": []
+  },
+  "StarForce": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>StarForce Technologies</b> (previously known as <i>Protection Technology</i>) is a Russian software developer with headquarters in Moscow. Its main activities are information security, protection against unauthorized copying, modification, and analysis (decompilation).",
+   "missing": false,
+   "qid": "Q1888449",
+   "redirects": {},
+   "title": "StarForce",
+   "wikidata": []
+  },
+  "Tagès": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tagès</b> was a software copy protection system, jointly developed, at first, by MPO and the Thales Group (formerly known as Thomson-CSF) starting in 1999. Its method of protection has since been described as twin sectors.",
+   "missing": false,
+   "qid": "Q1667753",
+   "redirects": {
+    "TAGES": [
+     "Redirects from other capitalisations",
+     "Redirects from titles without diacritics"
+    ],
+    "Tages copy protection": []
+   },
+   "title": "Tagès",
+   "wikidata": [
+    "Tages"
+   ]
+  },
+  "Ubisoft Connect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ubisoft Connect</b> (formerly <b>Ubisoft Game Launcher</b> and <b>Uplay</b>) is a service for digital distribution, digital rights management, multiplayer and communication developed by Massive Entertainment to provide an experience similar to the achievements/trophies offered by various other game companies. The service is provided across various platforms. Ubisoft Connect is used exclusively by first-party Ubisoft Entertainment games, and although some third-party ones are sold through the Ubisoft store, they do not use the Ubisoft Connect platform.",
+   "missing": false,
+   "qid": "Q7898372",
+   "redirects": {
+    "UPlay": [
+     "Redirects from other capitalisations"
+    ],
+    "Ubisoft Club": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Ubisoft Game Launcher": [],
+    "Uplay": [
+     "Redirects from moves"
+    ],
+    "Uplay Club": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Ubisoft Connect",
+   "wikidata": []
+  },
+  "Video Content Protection System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Video Content Protection System</b> (<b>VCPS</b>) is a standard for digital rights management, intended to enforce protection or DVD+R/+RW content and related media.\nIt was designed to protect video recordings broadcast terrestrially with the broadcast flag used for\ndigital high-definition programming, but its use has been expanded to \ncover programming obtained in other ways, such as via cable and satellite delivery. This standard is promoted by Philips and is included in latest Scsi MMC-6 specification.",
+   "missing": false,
+   "qid": "Q7927818",
+   "redirects": {
+    "VCPS": []
+   },
+   "title": "Video Content Protection System",
+   "wikidata": []
+  },
+  "VideoCrypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VideoCrypt</b> is a cryptographic, smartcard-based conditional access television encryption system that scrambles analogue pay-TV signals. It was introduced in 1989 by News Datacom and was used initially by Sky TV and subsequently by several other broadcasters on SES' Astra satellites at 19.2° east.",
+   "missing": false,
+   "qid": "Q3029083",
+   "redirects": {},
+   "title": "VideoCrypt",
+   "wikidata": []
+  },
+  "Videocipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VideoCipher</b> is a brand name of analog scrambling and de-scrambling equipment for cable and satellite television invented primarily to enforce Television receive-only (TVRO) satellite equipment to only receive TV programming on a subscription basis.",
+   "missing": false,
+   "qid": "Q3822785",
+   "redirects": {
+    "VCII": [],
+    "VideoCipher": [
+     "Redirects from other capitalisations"
+    ],
+    "VideoCipher 1": [],
+    "VideoCipher 2": [],
+    "VideoCipher I": [],
+    "VideoCipher II": [],
+    "Videocipher 1": [],
+    "Videocipher 2": [],
+    "Videocipher I": [],
+    "Videocipher II": []
+   },
+   "title": "Videocipher",
+   "wikidata": []
+  },
+  "Widevine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Widevine</b> is a proprietary digital rights management (DRM) system that is included in most Chromium-based web browsers and in the Android operating system. It is used by streaming services (including Netflix, Amazon Prime Video, Peacock, and Hulu) to allow authorized users to view media while preventing them from creating unauthorized copies.",
+   "missing": false,
+   "qid": "Q48770824",
+   "redirects": {},
+   "title": "Widevine",
+   "wikidata": [
+    "Google Widevine"
+   ]
+  },
+  "Windows Media DRM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows Media DRM</b> (<b>WMDRM</b>) is a digital rights management service for the Windows Media platform. It is designed to provide delivery of audio or video content over an IP network to a PC or other playback device in such a way that the distributor can control how that content is used.",
+   "missing": false,
+   "qid": "Q844772",
+   "redirects": {
+    "Cardea (DRM)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "FairUse4WM": [
+     "Redirects with possibilities"
+    ],
+    "FairUse4wm": [],
+    "Fairuse4wm": [],
+    "WM-DRM": [],
+    "WMDRM": [],
+    "Windows Media Rights Manager": [],
+    "Windows media drm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Windows Media DRM",
+   "wikidata": []
+  },
+  "Xtraview Encryption System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xtraview Video Encryption System</b> refers to the now-defunct patented \"encryption\" system used on Xtraview and a number of other Top Up TV services, including Setanta Sports, Television X, Babestation and Red Hot TV.",
+   "missing": false,
+   "qid": "Q8045062",
+   "redirects": {},
+   "title": "Xtraview Encryption System",
+   "wikidata": [
+    "Xtraview Video Encryption System"
+   ]
+  }
+ },
  "names": {
+  ".lcpl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Readium LCP"
+  },
+  "48DVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flexplay"
+  },
+  "4C Entity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Content Protection for Recordable Media"
+  },
+  "AACS encryption key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Access Content System"
+  },
+  "AACS key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Access Content System"
+  },
+  "Acrobat eBook Reader": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adobe Digital Editions Protection Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adobe Digital Editions"
+  },
+  "Adobe ID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adobe Digital Editions"
+  },
+  "Advanced Regional Copy Control Operating Solution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Analog Copy Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Analog Protection System"
+  },
+  "Apple DRM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FairPlay"
+  },
+  "BD-ROM Mark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ROM Mark"
+  },
+  "CCCD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Copy Control"
+  },
   "CEG": {
    "disambiguation": true,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": "CEG"
+  },
+  "CPRM / CPPM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CSS Managed Recording": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qflix"
+  },
+  "CSS copy protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Content Scramble System"
+  },
+  "CSS encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cardea": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Cardea"
+  },
+  "Cinvia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cinavia"
+  },
+  "Conax CAS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Content Decryption Module": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Encrypted Media Extensions"
+  },
+  "Content Protection for Recordable Media and Pre-Recorded Media": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Content Scrambling System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Content Scramble System"
+  },
+  "ContentGuard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PlayReady"
+  },
+  "Copy Generation Management System – Analog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Corrupt disc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Copy Control"
+  },
+  "DCII": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DCII"
+  },
+  "DVB Content Protection & Copy Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DVD-Cops": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CD-Cops"
+  },
+  "DVD-Download": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qflix"
+  },
+  "DigiCipher 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DigiCipher 2"
+  },
+  "DigiCipher HDTV system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DigiCipher 2"
+  },
+  "Digital Editions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adobe Digital Editions"
+  },
+  "Digital Transmission Licensing Administrator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Digital Transmission Content Protection"
+  },
+  "FairUse4WM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Windows Media DRM"
+  },
+  "Fairplay drm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FairPlay"
+  },
+  "Feitian Rockey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Genuine Advantage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Genuine Advantage"
+  },
+  "HDCP stripper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-bandwidth Digital Content Protection"
+  },
+  "HDCP strippers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-bandwidth Digital Content Protection"
+  },
+  "Harmony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Harmony"
+  },
+  "Hasp key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software protection dongle"
+  },
+  "Hymn-project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FairPlay"
+  },
+  "ISO/IEC 23001-7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MPEG Common Encryption"
+  },
+  "ISO/IEC 23001-9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MPEG Common Encryption"
+  },
+  "Import gamer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Import gamers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Import games": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Import gaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Import video game": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Import video games": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Import video gaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "KMS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "KMS"
+  },
+  "MLS LaserLock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MPEG-CENC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "MPEG Common Encryption"
+  },
+  "Macrovision CDS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Cactus Data Shield"
+  },
+  "Macrovision CDS-100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cactus Data Shield"
+  },
+  "Macrovision CDS-200": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cactus Data Shield"
+  },
+  "Macrovision CDS-300": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cactus Data Shield"
+  },
+  "Managed Copy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Access Content System"
+  },
+  "Media Foundation Protected Pipeline": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protected Media Path"
+  },
+  "Microsoft activation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Product Activation"
+  },
+  "Multi-Stream CableCARD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CableCARD"
+  },
+  "NBCA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NBCA"
+  },
+  "NTSC-U": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Ntsc u/c": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "OCUR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CableCARD"
+  },
+  "OpenMG Audio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenMG"
+  },
+  "Output Protection Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protected Media Path"
+  },
+  "PC Card dongle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software protection dongle"
+  },
+  "PCMCIA dongle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software protection dongle"
+  },
+  "PVP-OPM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protected Media Path"
+  },
+  "PVP-UAB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protected Media Path"
+  },
+  "Parallel importing in video games": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Printer regionalization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Protected AAC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FairPlay"
+  },
+  "Protected User Mode Audio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protected Media Path"
+  },
+  "Protected Video Path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protected Media Path"
+  },
+  "Protected Video Path - Output Protection Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protected Media Path"
+  },
+  "QTFairUse6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "FairPlay"
+  },
+  "RMPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Data position measurement"
+  },
+  "RMS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RMS"
+  },
+  "RPC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RPC"
+  },
+  "Readium Licensed Content Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Recordable CSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qflix"
+  },
+  "Recordable media physical signature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data position measurement"
+  },
+  "Region Free DVD Player": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Region code enhancement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Region codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Region locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Region lockout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Region-locked": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Regional code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Regional lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Regional locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Regionfree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Regionless": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Rob Northen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rob Northen copylock"
+  },
+  "SLP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SLP"
+  },
+  "SOC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SOC"
+  },
+  "SPDC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SPDC"
+  },
+  "SafeDisk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SafeDisc"
+  },
+  "SafeNet Sentinel LDK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Secdrv.sys": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SafeDisc"
+  },
+  "Sony CD Copy Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extended Copy Protection"
+  },
+  "Sony rootkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Sony BMG copy protection rootkit scandal"
+  },
+  "Sony rootkits": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extended Copy Protection"
+  },
+  "SpectraDisc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flexplay"
+  },
+  "Spiradisk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spiradisc"
+  },
+  "StarForce Technologies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Stop Copy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Copyguard"
+  },
+  "Tages copy protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tagès"
+  },
+  "Territorial lockout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "Ubisoft Game Launcher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubisoft Connect"
+  },
+  "VCAS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VCII": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Videocipher"
+  },
+  "VCMS/AV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Verance Copy Management System for Audiovisual Content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Volume Unique Key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Access Content System"
+  },
+  "WAT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Wat (disambiguation)"
+  },
+  "WEI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Wei"
+  },
+  "WMDRM-PD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Janus (DRM)"
+  },
+  "Webcops": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CD-Cops"
+  },
+  "Windows Media DRM for Portable Devices": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Media Rights Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Media DRM"
+  },
+  "Windows activation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Product Activation"
+  },
+  "XCP rootkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "XCP-Aurora": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extended Copy Protection"
+  },
+  "Xtraview Video Encryption System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "hardware lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software protection dongle"
+  },
+  "narrow burst cutting area": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "omg": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "OMG"
+  },
+  "region encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
+  },
+  "regional coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "regional encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Region lock"
   }
  }
 }

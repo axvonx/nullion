@@ -3,19 +3,19 @@ id: socket-address-family · domain: os-systems · status: approved
 > Any AF_ constant defined in the Linux or BSD socket headers for a socket domain.
 
 ## Off-by-one
-- AF_UNIX | Unix domain | Unix domain socket | AF_LOCAL | PF_UNIX | unix | Unix socket (auto)
-- AF_INET | IPv4 | PF_INET | inet | Internet (auto)
+- AF_UNIX | Unix domain | Unix domain socket | AF_LOCAL | PF_UNIX | unix | Unix socket | UDS | local socket | IPC socket (auto)
+- AF_INET | IPv4 | PF_INET | inet | Internet | Internet Protocol version 4 | IP Version 4 | Internet protocol version four (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- AF_INET6 | IPv6 | PF_INET6 | inet6 | AF_INET6 (IPv6) (auto)
+- AF_INET6 | IPv6 | PF_INET6 | inet6 | AF_INET6 (IPv6) | Internet Protocol version 6 | IP version 6 | IPng | IP Next Generation | IP Version Six | Internet protocol version six | Internet Protocol Next Generation (auto)
 
 ## Memory leak
 - AF_BLUETOOTH | bluetooth | PF_BLUETOOTH (auto)
 - AF_CAN | PF_CAN | SocketCAN (auto)
 - AF_NETLINK | netlink | netlink family | PF_NETLINK | Linux netlink (auto)
-- AF_NETBIOS | NetBIOS (auto)
+- AF_NETBIOS | NetBIOS | Network Basic Input/Output System (auto)
 - AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_ALG | PF_ALG (auto)
 - AF_BRIDGE (auto)
@@ -44,12 +44,12 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_NATM | PF_NATM | Native ATM (auto)
 - AF_ECMA (auto)
 - AF_PUP | PF_PUP (auto)
-- AF_NS | PF_NS | XNS (auto)
+- AF_NS | PF_NS | XNS | Xerox Network Systems Architecture | Xerox XNS | Xerox Network Services (auto)
 - AF_HYLINK | PF_HYLINK (auto)
 - AF_IMPLINK | PF_IMPLINK (auto)
 - AF_LAT | PF_LAT | Local Area Transport (auto)
 - AF_DLI | PF_DLI (auto)
-- AF_ASH (auto)
+- AF_ASH | PF_ASH (auto)
 - AF_PACKET | packet family | PF_PACKET | Linux packet (auto)
 - AF_KEY | pfkeyv2 | PF_KEY (auto)
 - AF_ROUTE | PF_ROUTE | routing socket (auto)
@@ -57,9 +57,9 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_LINK | PF_LINK (auto)
 - AF_X25 | x25 | PF_X25 (auto)
 - AF_APPLETALK | atalk | PF_APPLETALK (auto)
-- AF_DECnet | PF_DECnet | DECnet (auto)
-- AF_ISDN | PF_ISDN | ISDN (auto)
-- AF_SNA | SNA | PF_SNA (auto)
+- AF_DECnet | PF_DECnet | DECnet | DIGITAL Network Architecture (auto)
+- AF_ISDN | PF_ISDN | ISDN | Integrated Services Digital Network | RDIS | RDSI (auto)
+- AF_SNA | SNA | PF_SNA | IBM SNA | IBM Systems Network Architecture (auto)
 - AF_AX25 | ax25 | PF_AX25 (auto)
 - AF_TIPC | tipc | PF_TIPC | Transparent Inter-Process Communication (auto)
 - AF_RDS | rds | Reliable Datagram Sockets | PF_RDS (auto)

@@ -1405,6 +1405,13 @@
    "redirect": true,
    "to": "CIELAB color space"
   },
+  "CIE 1976 uniform chromaticity scale": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CIE Color Appearance Model 2016": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1779,6 +1786,13 @@
    "rcats": [],
    "redirect": true,
    "to": "CIELUV"
+  },
+  "LAB color": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CIELAB color space"
   },
   "LCHuv": {
    "disambiguation": false,
@@ -2205,6 +2219,15 @@
    "redirect": true,
    "to": "NTSC"
   },
+  "RWG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Red. White. Green."
+  },
   "RYB color": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2263,6 +2286,13 @@
    "redirect": true,
    "to": "Rec. 2020"
   },
+  "Red green and blue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RGB color model"
+  },
   "Red, green, and blue": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2287,6 +2317,13 @@
   "S-Gamut3": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S-Gamut3.Cine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2382,6 +2419,13 @@
    "redirect": false,
    "to": "Whiteness"
   },
+  "X.v. Color": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XvYCC"
+  },
   "X.v.Color": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2402,6 +2446,13 @@
    "rcats": [],
    "redirect": true,
    "to": "LMS color space"
+  },
+  "Y/Cr/Cb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "YCbCr"
   },
   "YCbCr sampling": {
    "disambiguation": false,

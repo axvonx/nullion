@@ -1,0 +1,937 @@
+{
+ "articles": {
+  "GPS week number rollover": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>GPS week number rollover</b> is a phenomenon that happens every 1,024 weeks, or about 19.6 years. The Global Positioning System (GPS) message broadcasts a date which includes a week number counter stored in only ten binary digits, whose range is therefore 0–1,023, in the legacy NAV (L1) message format. After 1,023, an integer overflow causes the internal value to roll over, changing to zero again. Software that is not coded to anticipate the rollover to zero may stop working or could be moved back in time by a multiple of approximately 20 years. GPS is not only used for positioning, but also for accurate time. Time is used to accurately synchronize payment operations, broadcasters, and mobile operators.",
+   "missing": false,
+   "qid": "Q62060882",
+   "redirects": {
+    "GPS Week Number Rollover": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "GPS Week Number Rollover 2019": [
+     "Redirects from moves"
+    ],
+    "GPS week": [
+     "Redirects from moves"
+    ],
+    "GPS week number": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "WNRO": []
+   },
+   "title": "GPS week number rollover",
+   "wikidata": [
+    "GPS rollover 2019",
+    "GPS rollover",
+    "GPS rollover 1999",
+    "Global Positioning System week number rollover",
+    "GPS rollover 2038"
+   ]
+  },
+  "Japanese calendar era bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Japanese calendar era bug</b> is a possible computer bug related to the change of the Japanese era name.",
+   "missing": false,
+   "qid": "Q63286472",
+   "redirects": {},
+   "title": "Japanese calendar era bug",
+   "wikidata": []
+  },
+  "Leap second": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>leap second</b> or <b>intercalary second</b> is a one-second adjustment occasionally applied to Coordinated Universal Time (UTC) between 1972 and 2016, to accommodate the difference between International Atomic Time (TAI), as measured precisely by atomic clocks, and observed solar time (UT1), which varies due to irregularities and long-term slowdown in the Earth's rotation.",
+   "missing": false,
+   "qid": "Q194230",
+   "redirects": {
+    "1972-06-30": [],
+    "23:59:60": [],
+    "Intercalary second": [
+     "Redirects from alternative names"
+    ],
+    "Intercalary seconds": [
+     "Redirects from plurals"
+    ],
+    "Leap Second": [
+     "Redirects from other capitalisations"
+    ],
+    "Leap hour": [
+     "Redirects to sections"
+    ],
+    "Leap minute": [
+     "Redirects to sections"
+    ],
+    "Leap second smearing": [],
+    "Leap seconds": [
+     "Redirects from plurals"
+    ],
+    "Leap smear": [],
+    "Leap smeared": [],
+    "Leap smearing": [],
+    "Leap-second": [],
+    "Leap-smeared": [],
+    "Leap-smearing": [],
+    "Leapsecond": [],
+    "Negative leap second": [],
+    "Reverse leap second": [],
+    "UTC leap second": []
+   },
+   "title": "Leap second",
+   "wikidata": [
+    "23:59:60"
+   ]
+  },
+  "Time formatting and storage bugs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, data type limitations and software bugs can cause errors in time and date calculation or display. These are most commonly manifestations of arithmetic overflow, but can also be the result of other issues. The best-known consequence of this type is the Y2K problem, but many other milestone dates or times exist that have caused or will cause problems depending on various programming deficiencies.",
+   "missing": false,
+   "qid": "Q7805320",
+   "redirects": {
+    "2042 Problem": [],
+    "292,277,026,596": [
+     "Redirects to sections"
+    ],
+    "30,828": [
+     "Redirects to sections"
+    ],
+    "9999 bug": [],
+    "Gps rollover": [],
+    "The Year 10,000 problem": [],
+    "The year 292,277,026,596 problem": [],
+    "Time code ambiguity": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Time computing problems": [
+     "Redirects from moves"
+    ],
+    "Time formatting and storage bug": [
+     "Redirects to plurals"
+    ],
+    "Time overflow bugs": [
+     "Redirects from short names"
+    ],
+    "Y10K": [],
+    "Y10K bug": [],
+    "Y10K problem": [],
+    "Y2.042k": [],
+    "Y2.107k": [],
+    "Y2K+42": [],
+    "Y2k22": [
+     "Redirects to sections"
+    ],
+    "Year 10 000 problem": [
+     "Redirects from modifications"
+    ],
+    "Year 10'000 problem": [
+     "Redirects from modifications"
+    ],
+    "Year 10,000": [],
+    "Year 10,000 Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Year 10,000 problem": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Year 10.000 problem": [
+     "Redirects from modifications"
+    ],
+    "Year 10000 Problem": [],
+    "Year 10000 problem": [
+     "Redirects from modifications"
+    ],
+    "Year 2042 problem": [
+     "Redirects to sections"
+    ],
+    "Year 2099 problem": [],
+    "Year 2100 problem": [],
+    "Year 2107 problem": [],
+    "Year 2108 problem": [
+     "Redirects to sections"
+    ],
+    "Year 292,277,026,596 problem": [],
+    "Year 32,768 problem": [
+     "Redirects to sections"
+    ],
+    "Year 65,536 problem": [],
+    "Year bugs": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Time formatting and storage bugs",
+   "wikidata": []
+  },
+  "Year 1900 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>year 1900 problem</b> concerns the misinterpretation of years recorded by only their last two digits, and whether they occurred before or after the year 1900. Unlike the year 2000 problem, it is not tied to computer software alone, since the problem existed before electronic computers did and has also cropped up in manual systems.",
+   "missing": false,
+   "qid": "Q8050861",
+   "redirects": {
+    "Y1.9K": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Year 1900 problem",
+   "wikidata": []
+  },
+  "Year 2000 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Year 2000 problem</b> (<b>Y2K</b>) was the potential for computer errors on the Gregorian calendar related to the formatting and storage of calendar data for dates in and after the year 2000. Many programs represented four-digit years with only the final two digits, e.g. 1985 as 85, making the year 2000 indistinguishable from 1900. This was believed to have the potential to bring down worldwide infrastructures for computer-reliant industries.",
+   "missing": false,
+   "qid": "Q218941",
+   "redirects": {
+    "19100": [],
+    "19:0": [],
+    "2000 time problem": [],
+    "2000 virus": [],
+    "Century date change": [],
+    "Decennium bug": [],
+    "January 1, 2000": [
+     "Redirects from dates",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Millenium Bug": [],
+    "Millenium bug": [
+     "Redirects from misspellings"
+    ],
+    "Millennium Bug": [],
+    "Millennium bug": [],
+    "Millennium computer bug": [],
+    "Y2.01K": [],
+    "Y2.01k": [],
+    "Y2K Bug": [],
+    "Y2K Problem": [],
+    "Y2K bug": [],
+    "Y2K bugfix": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Y2K compliant": [],
+    "Y2K computer bug": [],
+    "Y2K error": [],
+    "Y2K glitch": [],
+    "Y2K paranoia": [],
+    "Y2K problem": [
+     "Redirects from short names"
+    ],
+    "Y2K scare": [],
+    "Y2K+10": [],
+    "Y2K+10 bug": [],
+    "Y2K-Bug": [],
+    "Y2k bug": [],
+    "Y2k problem": [
+     "Redirects from abbreviations"
+    ],
+    "Y2k scare": [],
+    "Year 2,000 problem": [],
+    "Year 2000 Information and Readiness Disclosure Act": [],
+    "Year 2000 Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Year 2000 bug": [],
+    "Year 2010 problem": [],
+    "Ytwok": []
+   },
+   "title": "Year 2000 problem",
+   "wikidata": [
+    "Millennium bug",
+    "Y2K bug",
+    "Y2K problem",
+    "Year 2000 bug",
+    "Y2K"
+   ]
+  },
+  "Year 2011 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>year 2011 problem</b> or the <b>Y1C problem</b> (simplified Chinese: <span lang=\"zh-Hans\">民国百年虫</span>; traditional Chinese: <span lang=\"zh-Hant\">民國百年蟲</span>; pinyin: <i><span lang=\"zh-Latn-pinyin\">Mínguó bǎinián chóng</span></i>; <abbr title=\"Literal translation\"><small>lit.</small></abbr> 'Minguo Year 100 bug') was a potential problem involving computers and computer systems in Taiwan in the night of 31 December 2010 and 1 January 2011.",
+   "missing": false,
+   "qid": "Q704181",
+   "redirects": {
+    "Y1C Problem": [
+     "Redirects from moves"
+    ],
+    "Y1C problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Year 100 Problem": [],
+    "Year 100 problem": []
+   },
+   "title": "Year 2011 problem",
+   "wikidata": [
+    "Year 100 problem"
+   ]
+  },
+  "Year 2038 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>year 2038 problem</b> (also known as <b>Y2038</b>, <b>Y2K38</b>, or the <b>Epochalypse</b>) is a time computing problem that leaves some computer systems unable to represent times after 03:14:07 UTC on 19 January 2038.",
+   "missing": false,
+   "qid": "Q459405",
+   "redirects": {
+    "2038 Problem": [],
+    "2038 bug": [],
+    "2038 catastrophe": [],
+    "2038 doomsday": [],
+    "2038 problem": [
+     "Redirects from short names"
+    ],
+    "2038-01-19": [
+     "Redirects from dates"
+    ],
+    "2038-01-19 03:14:07": [],
+    "2038-01-19 03:14:08": [],
+    "32 bit Apocalypse": [],
+    "32-bit Unix time overflow": [],
+    "Epochalypse": [
+     "Redirects from alternative names"
+    ],
+    "Friday 13 bug": [
+     "Redirects from alternative names"
+    ],
+    "Friday 13th bug": [
+     "Redirects from alternative names"
+    ],
+    "Friday the 13th bug": [
+     "Redirects from alternative names"
+    ],
+    "Friday the thirteenth bug": [
+     "Redirects from alternative names"
+    ],
+    "January 19, 2038": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from dates"
+    ],
+    "The 2038 problem": [],
+    "The year 2038 problem": [
+     "Redirects from modifications"
+    ],
+    "Unix 2038": [],
+    "Unix 2038 problem": [],
+    "Unix Millennium Bug": [
+     "Redirects from alternative names"
+    ],
+    "Unix Year 2038 problem": [],
+    "Unix date bug": [],
+    "Unix date overflow": [],
+    "Unix time overflow": [],
+    "Y 2038 bug": [],
+    "Y 2038 problem": [],
+    "Y2.038K": [],
+    "Y2.038K bug": [],
+    "Y2.038K problem": [],
+    "Y2.038k": [],
+    "Y2038": [
+     "Redirects from initialisms"
+    ],
+    "Y2038 bug": [],
+    "Y2038 problem": [],
+    "Y2K+38": [],
+    "Y2K038": [],
+    "Y2K38": [
+     "Redirects from initialisms"
+    ],
+    "Y2K38 bug": [],
+    "Y2K38 problem": [],
+    "Y2K38 superbug": [
+     "Redirects from alternative names"
+    ],
+    "Y2KXXXVIII": [],
+    "Y2k38": [],
+    "Year 2,038 Problem": [],
+    "Year 2038 Bug": [],
+    "Year 2038 Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Year 2038 bug": [],
+    "Year 2038 problem.": [],
+    "Year 2039 problem": [],
+    "Year 2048 problem": [],
+    "Year 2106 problem": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Year 2038 problem",
+   "wikidata": [
+    "Year 2038 Problem",
+    "Year 2038 Bug",
+    "2038 problem",
+    "Epochalypse",
+    "Y2038"
+   ]
+  }
+ },
+ "names": {
+  "19100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "1970 bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "1972-06-30": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "19:0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "2000 time problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "2000 virus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "2038 catastrophe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "2038 doomsday": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "2038-01-19": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from dates"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "2038-01-19 03:14:07": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "2038-01-19 03:14:08": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "23:59:60": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "248-day bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "32 bit Apocalypse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "32-bit Unix time overflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "49.7-day bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Century date change": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Cloudflare leap second bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Decennium bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Excel leap year bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Friday 13 bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Friday 13th bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Friday the 13th bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Friday the thirteenth bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "GPS WNRO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GPS week": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "GPS week number rollover"
+  },
+  "GPS week number": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "GPS week number rollover"
+  },
+  "Global Positioning System week number rollover": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "January 1, 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from dates",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "January 19, 2038": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from dates"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Leap second smearing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "Leap smear": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "Leap smeared": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "Leap smearing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "Millenium Bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Millennium computer bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Negative leap second": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "Reverse leap second": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "UTC leap second": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap second"
+  },
+  "Unix 2038": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Unix 2038 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Unix Millennium Bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Unix Year 2038 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Unix date bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Unix date overflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Unix time overflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "WNRO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GPS week number rollover"
+  },
+  "Y1.9K": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Year 1900 problem"
+  },
+  "Y1C problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Year 2011 problem"
+  },
+  "Y2.01k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2.038K bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Y2.038K problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Y2.038k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Y2.1K": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
+  },
+  "Y2036": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Y2106": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Y2106 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Y2K compliant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K computer bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K glitch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K paranoia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K+10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K+10 bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K+38": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Y2K038": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Y2K38 superbug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Y2KXXXVIII": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Y2k scare": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Year 100 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2011 problem"
+  },
+  "Year 2000 Information and Readiness Disclosure Act": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Year 2039 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Year 2048 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2038 problem"
+  },
+  "Ytwok": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "iPhone 1970 bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "intercalary second": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Leap second"
+  }
+ }
+}

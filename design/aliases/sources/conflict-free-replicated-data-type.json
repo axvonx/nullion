@@ -1,0 +1,160 @@
+{
+ "articles": {
+  "Conflict-free replicated data type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In distributed computing, a <b>conflict-free replicated data type</b> (<b>CRDT</b>) is a data structure that is replicated across multiple computers in a network, with the following features:",
+   "missing": false,
+   "qid": "Q20031945",
+   "redirects": {
+    "CRDT": [],
+    "CmRDT": [],
+    "Commutative replicated data type": [],
+    "Conflict-free replicated data types": [
+     "Redirects from moves"
+    ],
+    "Convergent replicated data type": [],
+    "CvRDT": [],
+    "Grow-only counter": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Sequence CRDT": []
+   },
+   "title": "Conflict-free replicated data type",
+   "wikidata": [
+    "CRDT",
+    "conflict-free replicated data structure",
+    "CRDS",
+    "CfRDT",
+    "CfRDS"
+   ]
+  },
+  "Set (abstract data type)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>set</b> is an abstract data type that can store distinct values, without any particular order. It is a computer implementation of the mathematical concept of a finite set. Unlike most other collection types, rather than retrieving a specific element from a set, one typically tests a value for membership in a set.",
+   "missing": false,
+   "qid": "Q1514741",
+   "redirects": {
+    "Bag (data structure)": [],
+    "Bag (datastructure)": [],
+    "Dynamic set": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Frozen set": [
+     "Redirects from subtopics"
+    ],
+    "Frozenset": [
+     "Redirects from subtopics"
+    ],
+    "HashSet": [],
+    "Language support for set data structures": [
+     "Redirects to sections"
+    ],
+    "Multiset (abstract data type)": [
+     "Redirects to sections"
+    ],
+    "Set (computer science)": [],
+    "Set (computing)": [],
+    "Set (data structure)": [],
+    "Set data structure": [],
+    "SortedSet": [],
+    "TreeSet": []
+   },
+   "title": "Set (abstract data type)",
+   "wikidata": [
+    "set ADT",
+    "set data type",
+    "redirected|format",
+    "as=",
+    "same as",
+    "&!",
+    "such a",
+    "alias",
+    "enter(tap)"
+   ]
+  }
+ },
+ "names": {
+  "Bag": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bag"
+  },
+  "HashSet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Set (abstract data type)"
+  },
+  "Observed-remove set without tombstones": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Remove-wins set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Set data structure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Set (abstract data type)"
+  },
+  "SortedSet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Set (abstract data type)"
+  },
+  "TreeSet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Set (abstract data type)"
+  },
+  "redirected|format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "invalid_title": true,
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "same as": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List of logic symbols"
+  },
+  "set ADT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "such a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

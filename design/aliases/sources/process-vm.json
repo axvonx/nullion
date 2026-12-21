@@ -1,0 +1,2109 @@
+{
+ "articles": {
+  "Android Runtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Android Runtime</b> (<b>ART</b>) is an application runtime environment used by the Android operating system.  Replacing Dalvik, the process virtual machine originally used by Android, ART performs the translation of some of the application's bytecode into native instructions that are later executed by the device's runtime environment.",
+   "missing": false,
+   "qid": "Q17512080",
+   "redirects": {
+    "ART (software)": [
+     "Redirects from abbreviations"
+    ],
+    "Android runtime": [
+     "Redirects from other capitalisations"
+    ],
+    "Android's ART": [],
+    "Dex2oat": []
+   },
+   "title": "Android Runtime",
+   "wikidata": [
+    "ART"
+   ]
+  },
+  "Apache Harmony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache Harmony</b> is a retired open source, free Java implementation, developed by the Apache Software Foundation. It was announced in early May 2005 and on October 25, 2006, the board of directors voted to make Apache Harmony a top-level project. The Harmony project achieved (as of February 2011) 99% completeness for J2SE 5.0, and 97% for Java SE 6. The Android operating system has historically been a major user of Harmony, although since Android Nougat it increasingly relies on OpenJDK libraries.",
+   "missing": false,
+   "qid": "Q599731",
+   "redirects": {},
+   "title": "Apache Harmony",
+   "wikidata": []
+  },
+  "BEAM (Erlang virtual machine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BEAM</b> is the virtual machine at the core of the Erlang Open Telecom Platform (OTP). BEAM is part of the Erlang Run-Time System (ERTS), which compiles Erlang source code into bytecode, which is then executed on the BEAM. BEAM bytecode files have the <code>.beam</code> file extension. BEAM is written in C.",
+   "missing": false,
+   "qid": "Q17382855",
+   "redirects": {
+    "BEAM VM": [],
+    "Björn's Erlang Abstract Machine": [],
+    "Bogdan's Erlang Abstract Machine": [],
+    "Erlang virtual machine": []
+   },
+   "title": "BEAM (Erlang virtual machine)",
+   "wikidata": [
+    "Bogdan's Erlang Abstract Machine",
+    "Bogdan/Björn's Erlang Abstract Machine",
+    "Björn's Erlang Abstract Machine"
+   ]
+  },
+  "Blackdown Java": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Blackdown Java</b> was a Linux port of Sun Microsystems's Java virtual machine, developed by a group of volunteers led by Juergen Kreileder, Steve Byrne, and Karl Asha, and included a team of volunteers from around the globe. The first version, 1.0.2, was released in October 1996, predating Sun's official Linux port.",
+   "missing": false,
+   "qid": "Q880780",
+   "redirects": {
+    "Blackdown JVM": []
+   },
+   "title": "Blackdown Java",
+   "wikidata": []
+  },
+  "CHIP-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CHIP-8</b> is an interpreted programming language, developed by Joseph Weisbecker on his 1802 microprocessor. It was initially used on the COSMAC VIP and Telmac 1800, which were 8-bit microcomputers made in the mid-1970s.",
+   "missing": false,
+   "qid": "Q1023623",
+   "redirects": {
+    "Chip-8": [
+     "Redirects from other capitalisations"
+    ],
+    "Chip8": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "CHIP-8",
+   "wikidata": []
+  },
+  "CLISP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CLISP</b> is an implementation of the programming language Common Lisp originally developed by Bruno Haible and Michael Stoll for the Atari ST. Today it supports the Unix and Microsoft Windows operating systems.",
+   "missing": false,
+   "qid": "Q581256",
+   "redirects": {
+    "CLisp": [
+     "Redirects from other capitalisations"
+    ],
+    "Clisp": [
+     "Redirects from other capitalisations"
+    ],
+    "GNU CLISP": []
+   },
+   "title": "CLISP",
+   "wikidata": [
+    "GNU CLISP",
+    "GNU clisp"
+   ]
+  },
+  "CPython": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CPython</b> is the reference implementation of the Python programming language. Written in C and Python, CPython is the default and most widely used implementation of the Python language.",
+   "missing": false,
+   "qid": "Q599384",
+   "redirects": {
+    "Cpython": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CPython",
+   "wikidata": [
+    "Python"
+   ]
+  },
+  "Chakra (JavaScript engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Chakra</b> is a discontinued free and open-source JavaScript engine developed by Microsoft for its Microsoft Edge Legacy web browser. It is a fork of the same-named JScript engine used in Internet Explorer. As with the EdgeHTML browser engine, the declared intention was that it would reflect the \"Living Web\". The core components of <i>Chakra</i> were open-sourced as <b>ChakraCore</b>. In 2021, Microsoft terminated support for the engine, citing its transition to a Chromium-based engine for Edge. Support has been transferred to the community, where it remains inactive.",
+   "missing": false,
+   "qid": "Q23771532",
+   "redirects": {
+    "Chakra Core": [],
+    "ChakraCore": []
+   },
+   "title": "Chakra (JavaScript engine)",
+   "wikidata": [
+    "new Chakra engine",
+    "chakra.dll",
+    "ChakraCore"
+   ]
+  },
+  "CircuitPython": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CircuitPython</b> is an open-source derivative of the MicroPython programming language targeted toward students and beginners. Development of CircuitPython is supported by Adafruit Industries. It is a software implementation of the <span>Python 3</span> programming language, written in C. It has been ported to run on several modern microcontrollers.",
+   "missing": false,
+   "qid": "Q55607667",
+   "redirects": {},
+   "title": "CircuitPython",
+   "wikidata": []
+  },
+  "Da Vinci Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Da Vinci Machine</b>, also called the <b>Multi Language Virtual Machine</b>, was a Sun Microsystems project aiming to prototype the extension of the Java Virtual Machine (JVM) to add support for dynamic languages.",
+   "missing": false,
+   "qid": "Q5207324",
+   "redirects": {
+    "JSR 292": [],
+    "Multi Language Virtual Machine": []
+   },
+   "title": "Da Vinci Machine",
+   "wikidata": []
+  },
+  "Dalvik (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dalvik</b> is a discontinued process virtual machine (VM) in the Android operating system that executes applications written for Android. Dalvik was an integral part of the Android software stack in the (now unsupported) Android versions 4.4 \"KitKat\" and earlier, which were commonly used on mobile devices such as mobile phones and tablet computers, and more in some devices such as smart TVs and wearables. Dalvik is open-source software, originally written by Dan Bornstein, who named it after the fishing village of Dalvík in Eyjafjörður, Iceland.",
+   "missing": false,
+   "qid": "Q754752",
+   "redirects": {
+    ".dex": [],
+    ".odex": [],
+    "DEX (file format)": [
+     "Redirects from file extensions",
+     "Redirects from predictable disambiguation"
+    ],
+    "Dalvik Debug Monitor Server": [],
+    "Dalvik VM": [],
+    "Dalvik Virtual Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Dalvik virtual machine": [],
+    "Dalvik vm": [],
+    "Dan Bornstein": [],
+    "Dex format": [],
+    "Odex (Android)": [],
+    "Odex (software)": []
+   },
+   "title": "Dalvik (software)",
+   "wikidata": []
+  },
+  "Dalvik Turbo virtual machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dalvik Turbo</b> was created as a proprietary compatibility layer alternative to Google's implementation of the Dalvik virtual machine that runs on the Android operating system and other platforms. It was originally developed by French/Swiss firm Myriad Group. Dalvik Turbo has an alternative version which runs on non-Android platforms, Sailfish OS, which is known as <b>Alien Dalvik</b>.",
+   "missing": false,
+   "qid": "Q16241347",
+   "redirects": {
+    "Alien Dalvik": [],
+    "Dalvik Turbo": []
+   },
+   "title": "Dalvik Turbo virtual machine",
+   "wikidata": []
+  },
+  "Espruino": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Espruino</b> is an open-source JavaScript interpreter for single-board microcontrollers. It is designed for devices with small amounts of RAM (as low as 8 kiB). Espruino implements a large amount of the ECMAScript ES5 spec with parts of the ES6 spec where it is useful in an embedded environment.",
+   "missing": false,
+   "qid": "Q55611041",
+   "redirects": {},
+   "title": "Espruino",
+   "wikidata": []
+  },
+  "GNU Guile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNU Ubiquitous Intelligent Language for Extensions</b> (<b>GNU Guile</b>) is the preferred extension language system for the GNU Project and features an implementation of the programming language Scheme. Its first version was released in 1993.  In addition to large parts of Scheme standards, Guile Scheme includes modularized extensions for many different programming tasks.",
+   "missing": false,
+   "qid": "Q1486208",
+   "redirects": {
+    "GNU guile": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnu guile": [
+     "Redirects from other capitalisations"
+    ],
+    "Guile (programming language)": [
+     "Redirects to sections"
+    ],
+    "Guile Scheme": [],
+    "Guile programming language": []
+   },
+   "title": "GNU Guile",
+   "wikidata": [
+    "Guile",
+    "GNU Ubiquitous Intelligent Language for Extensions",
+    "GNU Extension Language",
+    "GEL"
+   ]
+  },
+  "Glulx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Glulx</b> is a 32-bit portable virtual machine intended for writing and playing interactive fiction. It was designed by Andrew Plotkin to relieve some of the restrictions in the Z-machine format. For example, because the Z-machine uses 16-bit integers its RAM is limited to 64KB, while Glulx natively supports 32-bit integers and has a 32-bit address space, allowing gigabytes of memory. Glulx programs typically use the Glk API for input and output. In recent years Glulx has overtaken the Z-machine in terms of published works in each format.",
+   "missing": false,
+   "qid": "Q264627",
+   "redirects": {
+    "Gblorb": [],
+    "Glulxe": []
+   },
+   "title": "Glulx",
+   "wikidata": [
+    "Glulx Game"
+   ]
+  },
+  "GraalVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GraalVM</b> is a Java Development Kit (JDK) written in Java. The open-source distribution of GraalVM is based on OpenJDK, and the enterprise distribution is based on Oracle JDK. Along with just-in-time (JIT) compilation, GraalVM can also compile a Java application ahead-of-time (AOT). This allows for faster initialization and decreased resource consumption, but the resulting executable can only run on the platform it was compiled for.",
+   "missing": false,
+   "qid": "Q16928072",
+   "redirects": {
+    "FastR": [],
+    "Graal (compiler)": [
+     "Redirects from moves"
+    ],
+    "GraalJS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "GraalPy": [],
+    "GraalWasm": [],
+    "Substrate VM": [],
+    "SubstrateVM": [],
+    "Sulong": [],
+    "Truffle (software)": [],
+    "TruffleRuby": []
+   },
+   "title": "GraalVM",
+   "wikidata": [
+    "Oracle Enterprise Edition",
+    "Graal",
+    "GraalVM Community Edition",
+    "Oracle GraalVM"
+   ]
+  },
+  "HHVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HipHop Virtual Machine</b> (<b>HHVM</b>) is an open-source virtual machine based on just-in-time (JIT) compilation that serves as an execution engine for the Hack programming language. By using the principle of JIT compilation, Hack code is first transformed into intermediate <b>HipHop bytecode</b> (<b>HHBC</b>), which is then dynamically translated into x86-64 machine code, optimized, and natively executed.  This contrasts with PHP's usual interpreted execution, in which the Zend Engine transforms PHP source code into opcodes that serve as a form of bytecode, and executes the opcodes directly on the Zend Engine's virtual CPU.",
+   "missing": false,
+   "qid": "Q18150679",
+   "redirects": {
+    "HHBC (computer programming)": [],
+    "Hhvm.com": [
+     "Redirects from .com domain names"
+    ],
+    "Hip Hop Virtual Machine": [
+     "Redirects from misspellings"
+    ],
+    "HipHop VM": [
+     "Redirects from abbreviations"
+    ],
+    "HipHop Virtual Machine": [
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "HipHop bytecode": [],
+    "HipHop virtual machine": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "HHVM",
+   "wikidata": [
+    "HHVM"
+   ]
+  },
+  "HotSpot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HotSpot</b>, released as <b>Java HotSpot Performance Engine</b>, is a Java virtual machine for desktop and server computers, developed by Sun Microsystems which was purchased by and became a division of Oracle Corporation in 2010. Its features include improved performance via methods such as just-in-time compilation and adaptive optimization. It is the de facto reference Java Virtual Machine.",
+   "missing": false,
+   "qid": "Q633804",
+   "redirects": {
+    "HotSpot (Java)": [],
+    "HotSpot (virtual machine)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "HotSpot virtual machine": [],
+    "HotSpotlogin": [],
+    "Java HotSpot Virtual Machine": [],
+    "Java Hotspot compiler": [],
+    "Jucheck.exe": []
+   },
+   "title": "HotSpot",
+   "wikidata": []
+  },
+  "IKVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IKVM</b> (formerly <b>IKVM.NET</b>) is an implementation of Java for Common Language Infrastructure implementations such as Mono and the .NET framework. IKVM is free and open-source software, distributed under the zlib permissive software license.",
+   "missing": false,
+   "qid": "Q263390",
+   "redirects": {
+    "IKVM.NET": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "IKVM",
+   "wikidata": [
+    "IKVM.NET"
+   ]
+  },
+  "JRockit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JRockit</b> was a proprietary Java virtual machine (JVM) originally developed by Appeal Virtual Machines, acquired by BEA Systems in 2002, and became part of Oracle Fusion Middleware as part of acquisition of BEA Systems in 2008.",
+   "missing": false,
+   "qid": "Q822638",
+   "redirects": {
+    "JRocket": [],
+    "JRockit Mission Control": [
+     "Redirects to sections"
+    ],
+    "Jrockit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JRockit",
+   "wikidata": []
+  },
+  "JamVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JamVM</b> is an open-source Java Virtual Machine (JVM) developed to be extremely small compared with other virtual machines (VMs) while conforming to the Java virtual machine specification version 2 (blue book).",
+   "missing": false,
+   "qid": "Q4041776",
+   "redirects": {},
+   "title": "JamVM",
+   "wikidata": []
+  },
+  "JamaicaVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>JamaicaVM</b> is a virtual machine and build environment for developing and running realtime Java programs.  It includes a deterministic garbage collector and implements the RTSJ.  It is designed for use in both realtime and embedded systems.  It provides the base runtime environment for JamaicaCAR.",
+   "missing": false,
+   "qid": "Q4041778",
+   "redirects": {},
+   "title": "JamaicaVM",
+   "wikidata": []
+  },
+  "Java virtual machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Java virtual machine</b> (<b>JVM</b>) is a virtual machine that enables a computer to run Java programs as well as programs written in other languages, referred to as JVM languages, that are also compiled to Java bytecode. The JVM is detailed by a specification that formally describes what is required in a JVM implementation. Having a specification ensures interoperability of Java programs across different implementations so that program authors using the Java Development Kit (JDK) need not worry about idiosyncrasies of the underlying hardware platform.",
+   "missing": false,
+   "qid": "Q193321",
+   "redirects": {
+    "Bck2Brwsr": [],
+    "C to Java Virtual Machine compilers": [],
+    "C to Java byte-code compiler": [],
+    "JSR 924": [],
+    "JVM": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "JVM heap": [],
+    "Java VM": [],
+    "Java Virtual Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Java Virtual Machine Specification": [],
+    "Java Virtual Machine heap": [],
+    "Java runtime": [],
+    "Java runtime system": [],
+    "Java sandbox": [],
+    "Java vm": [],
+    "Java-to-JavaScript compilers": [
+     "Redirects to sections"
+    ],
+    "JavaVM": [],
+    "Jucheck.exe process": [],
+    "Jvm": [
+     "Redirects from initialisms",
+     "Redirects from miscapitalisations"
+    ],
+    "Jvm architecture": [],
+    "PermGen": [],
+    "Permanent Generation": [],
+    "Permanent generation": [],
+    "Permgen": [],
+    "TeaVM": []
+   },
+   "title": "Java virtual machine",
+   "wikidata": [
+    "JVM",
+    "Java VM",
+    "JavaVM"
+   ]
+  },
+  "JerryScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JerryScript</b> is an ultra-lightweight JavaScript engine for the Internet of things. It is capable of executing ECMAScript 5.1 source code on devices with less than 64 KB of memory.",
+   "missing": false,
+   "qid": "Q24264077",
+   "redirects": {
+    "Jerryscript": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "JerryScript",
+   "wikidata": []
+  },
+  "Jikes RVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jikes Research Virtual Machine</b> (<b>Jikes RVM</b>) is a mature virtual machine that runs programs written for the Java platform. Unlike most other Java virtual machines (JVMs), it is written in the programming language Java, in a style of implementation termed meta-circular. It is free and open source software released under an Eclipse Public License.",
+   "missing": false,
+   "qid": "Q6192594",
+   "redirects": {
+    "Jikes Research Virtual Machine": [],
+    "JikesRVM": [],
+    "Jikesrvm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Jikes RVM",
+   "wikidata": [
+    "JikesRVM"
+   ]
+  },
+  "Jinitiator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jinitiator</b> is a Java virtual machine (JVM) made and distributed by Oracle Corporation.  It allows a web enabled Oracle Forms client application to be run inside a web browser.  This JVM is called only when a web-based Oracle application is accessed. This behavior is implemented by a plugin or an activex control, depending on the browser.",
+   "missing": false,
+   "qid": "Q4041849",
+   "redirects": {
+    "Oracle Jinitiator": []
+   },
+   "title": "Jinitiator",
+   "wikidata": []
+  },
+  "Jupiter JVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jupiter JVM</b> is an open-source Java virtual machine, which was developed as a master thesis with modularity and extensibility in mind. It uses Boehm garbage collector and GNU Classpath. The main aspects of its design can be simplified as:",
+   "missing": false,
+   "qid": "Q6314622",
+   "redirects": {},
+   "title": "Jupiter JVM",
+   "wikidata": []
+  },
+  "Jython": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jython</b>, named <b>JPython</b> until 1999, is an implementation of the programming language Python designed to run on the Java virtual machine of the Java platform. It is free and open-source software released with a Python Software Foundation License.",
+   "missing": false,
+   "qid": "Q1053999",
+   "redirects": {
+    "JPython": [
+     "Redirects from former names"
+    ],
+    "Jython programming language": []
+   },
+   "title": "Jython",
+   "wikidata": [
+    "jython.org"
+   ]
+  },
+  "K virtual machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>K virtual machine</b> (<b>KVM</b>) is a virtual machine developed by Sun Microsystems (now owned by Oracle Corporation), derived from the Java virtual machine (JVM) specification. The KVM was written from scratch in the programming language C. It is designed for small devices with 128K to 256K of available computer memory, and minimizes memory use. It supports a subset of the features of the higher end JVM. For example, a KVM may not support floating-point arithmetic and object finalization. The Connected Limited Device Configuration (CLDC) specifies use of the KVM. The 'K' in KVM stands for kilobyte, signifying that the KVM runs in kilobytes of memory in contrast to megabytes.",
+   "missing": false,
+   "qid": "Q823827",
+   "redirects": {
+    "K Virtual Machine": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "K virtual machine",
+   "wikidata": [
+    "Kilo Virtual Machine",
+    "kilobyte Virtual Machine",
+    "KVM",
+    "KVM (Java)",
+    "K-Software",
+    "K-Program"
+   ]
+  },
+  "Kaffe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kaffe</b> is a discontinued \"clean room design\" (reverse engineering) version of a Java Virtual Machine. It comes with a subset of the Java Platform, Standard Edition (Java SE), Java API, and tools needed to provide a Java runtime environment. Like most other virtual machines implementing Free Java, Kaffe uses GNU Classpath as its class library.",
+   "missing": false,
+   "qid": "Q1721044",
+   "redirects": {},
+   "title": "Kaffe",
+   "wikidata": []
+  },
+  "LeJOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>leJOS</b> is a firmware replacement for Lego Mindstorms programmable bricks. Different variants of the software support the original Robotics Invention System, the NXT, and the EV3. It includes a Java virtual machine, which allows Lego Mindstorms robots to be programmed in the Java programming language. It also includes 'iCommand.jar' which allows you to communicate via bluetooth with the original firmware of the Mindstorm. It is often used for teaching Java to first-year computer science students. The leJOS-based robot <i>Jitter</i> flew around on the International Space Station in December 2001.",
+   "missing": false,
+   "qid": "Q287456",
+   "redirects": {
+    "LeJOS Development Toolkit": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "LeJOS operating system": []
+   },
+   "title": "LeJOS",
+   "wikidata": []
+  },
+  "Limbo (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Limbo</b> is a programming language for writing distributed systems and is the language used to write applications for the Inferno operating system. It was designed at Bell Labs by Sean Dorward, Phil Winterbottom, and Rob Pike.",
+   "missing": false,
+   "qid": "Q544927",
+   "redirects": {
+    "Dis (virtual machine)": [],
+    "Dis virtual machine": [
+     "Redirects from merges",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Limbo (programing language)": [
+     "Redirects from incorrect disambiguation",
+     "Redirects from misspellings",
+     "Redirects from moves"
+    ],
+    "Limbo programming language": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Limbo (programming language)",
+   "wikidata": []
+  },
+  "List of JavaScript engines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The first JavaScript engines were interpreters of the source code, but modern engines use just-in-time compilation to improve performance. JavaScript engines are typically developed by web browser vendors, and every major browser includes one. In a browser, the JavaScript engine runs in concert with the rendering engine via the Document Object Model and Web IDL bindings. However, the use of JavaScript engines is not limited to browsers; For example, the V8 engine is a core component of the Node.js runtime system. They are also called ECMAScript engines, after the official name of the specification. With the advent of WebAssembly, some engines can also execute this code in the same sandbox as regular JavaScript code.",
+   "missing": false,
+   "qid": "Q138809058",
+   "redirects": {
+    "ECMAScript engine": [],
+    "JS engine": [],
+    "JavaScript Engine": [
+     "Redirects from other capitalisations"
+    ],
+    "JavaScript engine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects with possibilities"
+    ],
+    "JavaScript engines": [],
+    "List of ECMAScript engines": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "List of Javascript engines": [],
+    "List of javascript engines": [],
+    "QuickJS": []
+   },
+   "title": "List of JavaScript engines",
+   "wikidata": [
+    "List of ECMAScript engines"
+   ]
+  },
+  "Lua": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lua</b>  is a lightweight, high-level, multi-paradigm programming language designed mainly for embedded use in applications. Lua is cross-platform software, since the interpreter of compiled bytecode is written in ANSI C, and Lua has a relatively simple C application programming interface (API) to embed it into applications.",
+   "missing": false,
+   "qid": "Q207316",
+   "redirects": {
+    ".lua": [],
+    "AArdio": [],
+    "AAuto": [],
+    "Aardio": [],
+    "Aauto": [],
+    "History of the Lua programming language": [
+     "Redirects to sections"
+    ],
+    "Inheritance in Lua": [
+     "Redirects to sections"
+    ],
+    "LUA Scripting": [],
+    "Lua (Programming Language)": [],
+    "Lua (computing)": [],
+    "Lua (programming language)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Lua (software)": [],
+    "Lua 5.1": [],
+    "Lua Programming Language": [],
+    "Lua programming language": [
+     "Redirects from modifications"
+    ],
+    "Lua script": [
+     "Redirects from related words"
+    ],
+    "Lua scripting language": [],
+    "Lua syntax": [],
+    "Lua syntax and semantics": [
+     "Redirects to sections"
+    ],
+    "Lua.org": [
+     "Redirects from .org domain names"
+    ],
+    "Luafication": [
+     "Redirects from colloquial names",
+     "Redirects from common nouns"
+    ],
+    "Luafied": [
+     "Redirects from adjectives",
+     "Redirects from colloquial names"
+    ],
+    "Luafy": [
+     "Redirects from colloquial names",
+     "Redirects from verbs"
+    ],
+    "MoonScript": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Object-oriented programming in Lua": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Lua",
+   "wikidata": [
+    "Lua language"
+   ]
+  },
+  "LuaJIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LuaJIT</b> is a tracing just-in-time compiler and interpreter for the Lua programming language.",
+   "missing": false,
+   "qid": "Q41584446",
+   "redirects": {},
+   "title": "LuaJIT",
+   "wikidata": []
+  },
+  "Mac OS Runtime for Java": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mac OS Runtime for Java</b> (<b>MRJ</b>, originally <b>Macintosh Runtime for Java</b>) was Apple's proprietary virtual machine for Java-based applications in the classic Mac OS (i.e. versions prior to Mac OS X). Both a runtime environment and a software development kit (SDK) are available.",
+   "missing": false,
+   "qid": "Q6722341",
+   "redirects": {
+    "MacOS Runtime for Java": [],
+    "Macintosh Runtime for Java": []
+   },
+   "title": "Mac OS Runtime for Java",
+   "wikidata": []
+  },
+  "Maxine Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Maxine</b> virtual machine is an open source virtual machine that is developed at the University of Manchester. It was formerly developed by Sun Microsystems Laboratories, since renamed Oracle Labs. The emphasis in Maxine's software architecture is on modular design and code reuse for flexibility, configurability, and productivity for industrial and academic virtual machine researchers. It is one of a growing number of Java virtual machines written entirely in Java in a meta-circular style. Examples include Squawk and Jikes RVM.",
+   "missing": false,
+   "qid": "Q6795998",
+   "redirects": {
+    "Maxine VM": []
+   },
+   "title": "Maxine Virtual Machine",
+   "wikidata": []
+  },
+  "MicroPython": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MicroPython</b> is a software implementation of a programming language largely compatible with Python 3, written in C, that is optimized to run on a microcontroller.",
+   "missing": false,
+   "qid": "Q25313489",
+   "redirects": {
+    "Micropython": [
+     "Redirects from other capitalisations"
+    ],
+    "Micropython.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "MicroPython",
+   "wikidata": []
+  },
+  "Microsoft Java Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Microsoft Java Virtual Machine</b> (<b>MSJVM</b>) is a discontinued proprietary Java virtual machine from Microsoft. It was first made available for Internet Explorer 3 so that users could run Java applets when browsing on the World Wide Web. It was the fastest Windows-based implementation of a Java virtual machine for the first two years after its release. Sun Microsystems, the creator of Java, sued Microsoft in October 1997 for incompletely implementing the Java 1.1 standard. It was also named in the <i>United States v. Microsoft Corp.</i> antitrust civil actions, as an implementation of Microsoft's \"Embrace, extend, and extinguish\" strategy. In 2001, Microsoft settled the lawsuit with Sun and discontinued its Java implementation.",
+   "missing": false,
+   "qid": "Q6840150",
+   "redirects": {
+    "MS Virtual Machine": [],
+    "MSJVM": [
+     "Redirects from initialisms"
+    ],
+    "Microsoft Java": [],
+    "Microsoft Java VM": [],
+    "Microsoft Virtual Machine": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "Microsoft virtual machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft vm": [],
+    "Ms virtual machine": [],
+    "Sun Microsystems v. Microsoft": [],
+    "Sun Microsystems vs. Microsoft": [],
+    "Sun v. Microsoft": []
+   },
+   "title": "Microsoft Java Virtual Machine",
+   "wikidata": [
+    "Microsoft Java VM",
+    "MSJVM"
+   ]
+  },
+  "Mika VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mika VM</b> is an open-source implementation of the Java virtual machine specification, together with class libraries which implement the Connected Device Configuration of Java ME. Mika VM is based on Wonka VM, which was developed independently of any other implementation, including Sun Microsystem's RI. The same is true of most of the class libraries, but in this case some code is drawn from the GNU Classpath and Apache Harmony projects. MikaVM support MIDP (Mobile Information Device Profile) 1.0 and 2.0, CDC (Connected Device Configuration) Personal Profile.",
+   "missing": false,
+   "qid": "Q17143372",
+   "redirects": {},
+   "title": "Mika VM",
+   "wikidata": []
+  },
+  "MoarVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MoarVM</b> (<i><b>M</b>etamodel <b>O</b>n <b>A</b> <b>R</b>untime <b>V</b>irtual <b>M</b>achine</i>) is a virtual machine built for the 6model object system. It is being built to serve as yet another VM backend for Raku. MoarVM was created to allow for greater efficiency than Parrot by having a closer internal representation to the model system used by Raku. Notably it was the virtual machine for the first stable version of  Rakudo released in December 2015.",
+   "missing": false,
+   "qid": "Q16948420",
+   "redirects": {},
+   "title": "MoarVM",
+   "wikidata": []
+  },
+  "NanoVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NanoVM</b> is an open-source implementation of the Java virtual machine. The NanoVM was initially developed to run on the Atmel AVR ATmega8 used in the Asuro Robot. It was ported to run on the C't-Bot and the Nibo-robot and can easily be ported to other AVR-based systems.",
+   "missing": false,
+   "qid": "Q1512175",
+   "redirects": {},
+   "title": "NanoVM",
+   "wikidata": []
+  },
+  "NekoVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NekoVM</b> is a virtual machine developed by Nicolas Cannasse as part of research and development (R&amp;D) efforts at two independent video game developers in Bordeaux, France: first at Motion Twin and then at Shiro Games. NekoVM's native language is the bytecode for a high-level dynamically typed programming language called Neko. This pairing allows Neko to be used directly as an embedded scripting language, or to target NekoVM by compiling another language (such as Haxe) to NekoVM bytecode.",
+   "missing": false,
+   "qid": "Q3337877",
+   "redirects": {
+    "Mod neko": [],
+    "Mod tora": [],
+    "NXML": [],
+    "Neko (programming language)": [
+     "Redirects from moves"
+    ],
+    "NekoML": []
+   },
+   "title": "NekoVM",
+   "wikidata": [
+    "NekoML",
+    "Neko",
+    "NXML"
+   ]
+  },
+  "OpenJ9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Eclipse OpenJ9</b> (originally published as <b>IBM J9</b>) is a high performance, scalable, Java virtual machine (JVM) implementation that is fully compliant with the Java Virtual Machine Specification.",
+   "missing": false,
+   "qid": "Q823837",
+   "redirects": {
+    "Eclipse OpenJ9": [],
+    "IBM J9": [
+     "Redirects from moves"
+    ],
+    "IBM J9 VM": []
+   },
+   "title": "OpenJ9",
+   "wikidata": [
+    "IBM J9",
+    "Eclipse OpenJ9"
+   ]
+  },
+  "P-code machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, a <b>P-code machine</b> (<b>portable code machine</b>) is a virtual machine designed to execute <i>P-code,</i> the assembly language or machine code of a hypothetical central processing unit (CPU). The term <i>P-code machine</i> is applied generically to all such machines (such as the Java virtual machine (JVM) and MATLAB pre-compiled code), as well as specific implementations using those machines. One of the most notable uses of P-Code machines is the P-Machine of the Pascal-P system.  The developers of the UCSD Pascal implementation within this system construed the <i>P</i> in <i>P-code</i> to mean <i>pseudo</i> more often than <i>portable;</i> they adopted a unique label for <i>pseudo-code</i> meaning instructions for a pseudo-machine.",
+   "missing": false,
+   "qid": "Q285614",
+   "redirects": {
+    "Microsoft P-Code": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "P-Code machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Packed code (Microsoft P-Code)": [
+     "Redirects to related topics"
+    ],
+    "Portable code machine": [
+     "Redirects to related topics"
+    ],
+    "Pseudo code (Microsoft P-Code)": [
+     "Redirects to related topics"
+    ],
+    "Pseudo-code machine": [],
+    "UCSD p-code": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "P-code machine",
+   "wikidata": []
+  },
+  "PyPy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PyPy</b> (<span></span>) is an implementation of the Python programming language. PyPy frequently runs much faster than the standard implementation CPython because PyPy uses a just-in-time compiler. Most Python code runs well on PyPy except for code that depends on CPython extensions, which either does not work or incurs some overhead when run in PyPy.",
+   "missing": false,
+   "qid": "Q1143023",
+   "redirects": {
+    "HippyVM": [
+     "Redirects to sections"
+    ],
+    "Py Py": [],
+    "Pypy": [
+     "Redirects from other capitalisations"
+    ],
+    "Pypy.org": [
+     "Redirects from .org domain names"
+    ],
+    "RPython": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Rpython": []
+   },
+   "title": "PyPy",
+   "wikidata": []
+  },
+  "Rhino (JavaScript engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rhino</b> is a JavaScript engine to run the JavaScript programming language, but hosted on a Java virtual machine (JVM). Rhino is written fully in Java language and managed by the Mozilla Foundation as free and open-source software. It is separate from the SpiderMonkey engine, which is also developed by Mozilla, but written in the C++ language and used in the Firefox web browser.",
+   "missing": false,
+   "qid": "Q585603",
+   "redirects": {
+    "Mozilla Rhino": [],
+    "Rhino project": []
+   },
+   "title": "Rhino (JavaScript engine)",
+   "wikidata": []
+  },
+  "Rubinius": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rubinius</b> is an alternative Ruby programing language created by Evan Phoenix. Based loosely on the Smalltalk-80 <i>Blue Book</i> design, Rubinius seeks to\n\"provide a rich, high-performance environment for running Ruby code.\"",
+   "missing": false,
+   "qid": "Q1816367",
+   "redirects": {},
+   "title": "Rubinius",
+   "wikidata": []
+  },
+  "Ruby MRI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Matz's Ruby Interpreter</b> or <b>Ruby MRI</b> (also called <b>CRuby</b>) is an implementation of the Ruby programming language named after Ruby creator Yukihiro Matsumoto (\"Matz\"). Until the specification of the Ruby language in 2012, the MRI implementation was considered the <i>de facto</i> reference. Starting with Ruby 1.9, and continuing with Ruby 2.x and above, the official Ruby interpreter has been YARV (\"Yet Another Ruby VM\").",
+   "missing": false,
+   "qid": "Q3446568",
+   "redirects": {
+    "CRuby": [],
+    "Matz's Ruby Interpreter": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Ruby MRI",
+   "wikidata": []
+  },
+  "SECD machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SECD machine</b> is an influential virtual machine and abstract machine intended as a target for compilers of functional programming languages. The letters stand for <code>stack</code>, <code>environment</code>, <code>control</code>, <code>dump</code>, respectively, which are the internal registers of the machine. The registers <code>stack</code>, <code>control</code>, and <code>dump</code> point to (some realizations of) stacks, and <code>environment</code> points to (some realization of) an associative array.",
+   "missing": false,
+   "qid": "Q954312",
+   "redirects": {
+    "SECD": [],
+    "SECD abstract machine": [],
+    "Stack Environment Control Dump machine": []
+   },
+   "title": "SECD machine",
+   "wikidata": []
+  },
+  "SableVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SableVM</b> was a clean room implementation of Java bytecode interpreter implementing the Java virtual machine (VM) specification, second edition. SableVM was designed with the goal of being a portable, efficient, and fully specifications-compliant (JVM spec, Java Native Interface, Invocation interface, Debug interface, etc.) Java Virtual Machine that would be easy to maintain and to extend. It is now no longer being maintained.",
+   "missing": false,
+   "qid": "Q2564839",
+   "redirects": {
+    "Java Intermediate Language": [],
+    "Sable VM": []
+   },
+   "title": "SableVM",
+   "wikidata": []
+  },
+  "SpiderMonkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SpiderMonkey</b> is an open-source JavaScript and WebAssembly engine by the Mozilla Foundation. The engine powers the Firefox web browser and has used multiple generations of JavaScript just-in-time (JIT) compilers, including TraceMonkey, JägerMonkey, IonMonkey, and the current WarpMonkey.",
+   "missing": false,
+   "qid": "Q1848400",
+   "redirects": {
+    "IonMonkey": [
+     "Redirects to sections"
+    ],
+    "JaegerMonkey": [
+     "Redirects to sections"
+    ],
+    "JagerMonkey": [
+     "Redirects to sections"
+    ],
+    "Jäger mode": [
+     "Redirects to sections"
+    ],
+    "JägerMonkey": [],
+    "OdinMonkey": [],
+    "SpiderMonkey (JavaScript Engine)": [
+     "Redirects from moves"
+    ],
+    "SpiderMonkey (JavaScript engine)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "SpiderMonkey (Javascript engine)": [
+     "Redirects from other capitalisations"
+    ],
+    "SpiderMonkey (software)": [
+     "Redirects from moves"
+    ],
+    "TraceMonkey": [
+     "Redirects to sections"
+    ],
+    "Tracemonkey": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "SpiderMonkey",
+   "wikidata": []
+  },
+  "Squawk virtual machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Squawk</b> is a Java micro edition virtual machine for embedded system and small devices. Most virtual machines for the Java platform are written in low level native languages such as C/C++ and assembler; what makes Squawk different is that Squawk's core is mostly written in Java (this is called a meta-circular interpreter). A Java implementation provides ease of portability, and integration of virtual machine and application resources such as objects, threads, and operating-system interfaces.",
+   "missing": false,
+   "qid": "Q4049998",
+   "redirects": {},
+   "title": "Squawk virtual machine",
+   "wikidata": []
+  },
+  "Stackless Python": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stackless Python</b>, or <b>Stackless</b>, is a discontinued Python programming language interpreter. Its GitHub repository has been archived since February 2025, and the project has been officially discontinued.",
+   "missing": false,
+   "qid": "Q1456066",
+   "redirects": {
+    "Stackless": []
+   },
+   "title": "Stackless Python",
+   "wikidata": []
+  },
+  "SuperWaba": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SuperWaba</b> is a discontinued Java-like virtual machine (VM) that targets portable devices. Software developers use application programming interfaces (APIs), accessed through associated libraries (packaged as Jars) and small tools (together composing a software development kit), to create applications that can run within the VM on supported platforms.",
+   "missing": false,
+   "qid": "Q2732004",
+   "redirects": {},
+   "title": "SuperWaba",
+   "wikidata": []
+  },
+  "TakaTuka": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TakaTuka</b> is  a Java virtual machine (JVM) mainly focused on wireless sensor network devices. The VM focussed on supporting small devices with at least 4 KiB of RAM and greater than 48 KiB of flash memory. TakaTuka currently offers CLDC compatible library support.",
+   "missing": false,
+   "qid": "Q7676962",
+   "redirects": {},
+   "title": "TakaTuka",
+   "wikidata": []
+  },
+  "Tamarin (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tamarin</b> is a discontinued free software virtual machine with just-in-time compilation (JIT) support intended to implement the 4th edition of the ECMAScript (ES4) language standard. Tamarin source code originates from ActionScript Virtual Machine 2 (AVM2) developed by Adobe Systems, as introduced within Adobe Flash Player 9, which implements ActionScript 3 scripting language. ActionScript Virtual Machine 2 was donated as open-source to Mozilla Foundation on November 7, 2006, to develop Tamarin as a high-performance virtual machine, with the support from broad Mozilla community, to be used by Mozilla and Adobe Systems in the next generation of their JavaScript and ActionScript engines with the ultimate aim to unify the scripting languages across web browsers and Adobe Flash platform and ease the development of better performing rich web applications.",
+   "missing": false,
+   "qid": "Q1502873",
+   "redirects": {
+    "AVM2": [],
+    "ActionScript Virtual Machine": [],
+    "ActionScript Virtual Machine 2": [],
+    "ScreamingMonkey": [],
+    "Tamarin (JIT)": [],
+    "Tamarin (JavaScript engine)": [],
+    "Tamarin JIT": [],
+    "Tamarin Project": []
+   },
+   "title": "Tamarin (software)",
+   "wikidata": [
+    "ActionScript Virtual Machine",
+    "AVM2"
+   ]
+  },
+  "TinyVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TinyVM</b> is a small Java Virtual Machine primarily designed for use embedded systems with low memory. In 2000, the project was forked into LeJOS.",
+   "missing": false,
+   "qid": "Q7808567",
+   "redirects": {},
+   "title": "TinyVM",
+   "wikidata": []
+  },
+  "Transterpreter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>transterpreter</b> (from the words interpreter and transputer) is a virtual machine for the programming language occam-π (occam-pi), and a portable runtime for the KRoC compiler. It is designed for education and research in concurrency and robotics. The transterpreter was developed at the University of Kent.",
+   "missing": false,
+   "qid": "Q7835377",
+   "redirects": {},
+   "title": "Transterpreter",
+   "wikidata": []
+  },
+  "Unladen Swallow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unladen Swallow</b> was an optimization branch of CPython, the reference implementation of the Python programming language, which incorporated a just-in-time compiler built using LLVM into CPython's virtual machine. Like many things regarding Python (and the name \"Python\" itself), \"Unladen Swallow\" is a Monty Python reference, specifically to the joke about the airspeed velocity of unladen swallows in <i>Monty Python and the Holy Grail</i>. The project's stated goals were to provide full compatibility with CPython specific code while quintupling its performance, and for the project to eventually be merged into CPython. Although it fell short of all its published goals, some Unladen Swallow code was added into the main Python implementation, such as improvements to the cPickle module.",
+   "missing": false,
+   "qid": "Q4052419",
+   "redirects": {
+    "Unladen swallow": []
+   },
+   "title": "Unladen Swallow",
+   "wikidata": []
+  },
+  "V8 (JavaScript engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>V8</b> is a JavaScript and WebAssembly engine developed by Google for its Chrome browser. V8 is free and open-source software (FOSS) and part of the Chromium project. It is also used in non-browser contexts, notably including the Node.js runtime system. Other server-side JavaScript runtimes use alternative engines, such as Bun (which uses JavaScriptCore) and Hermes (used by React Native).",
+   "missing": false,
+   "qid": "Q574992",
+   "redirects": {
+    "Chrome V8": [
+     "Redirects from moves"
+    ],
+    "Crankshaft (JavaScript)": [],
+    "Google V8": [],
+    "V8 (software)": [],
+    "V8 Assembler": [],
+    "V8 JIT": [],
+    "V8 JavaScript engine": [
+     "Redirects from modifications"
+    ],
+    "V8 Javascript engine": [],
+    "V8 js": [],
+    "V8.dev": [
+     "Redirects from .dev domain names"
+    ],
+    "V8.js": []
+   },
+   "title": "V8 (JavaScript engine)",
+   "wikidata": []
+  },
+  "Warren Abstract Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In 1983, David H. D. Warren designed an abstract machine for the execution of Prolog consisting of a memory architecture and an instruction set. This design became known as the <b>Warren Abstract Machine</b> (<b>WAM</b>) and has become the <i>de facto</i> standard target for Prolog compilers.",
+   "missing": false,
+   "qid": "Q1418635",
+   "redirects": {
+    "Warren abstract machine": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Warren Abstract Machine",
+   "wikidata": [
+    "Warren's abstract machine"
+   ]
+  },
+  "Wonka VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Wonka VM</b> is an open-source, portable, embedded implementation of the Java virtual machine specification, together with class libraries which implement most of the Connected Device Configuration of Java ME, version 1.0. The VM itself was developed independently of any other implementation, including Sun Microsystem's RI. The same is true of most of the class libraries, but in this case some code is drawn from the GNU Classpath project.",
+   "missing": false,
+   "qid": "Q8032081",
+   "redirects": {
+    "Wonka (software)": []
+   },
+   "title": "Wonka VM",
+   "wikidata": []
+  },
+  "Z-machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Z-machine</b> is a virtual machine that was developed by Joel Berez and Marc Blank in 1979 and used by Infocom for its text adventure games. Infocom compiled game code to files containing Z-machine instructions (called story files or Z-code files) and could therefore port its text adventures to a new platform simply by writing a Z-machine implementation for that platform. With the large number of incompatible home computer systems in use at the time, this was an important advantage over using native code or developing a compiler for each system.",
+   "missing": false,
+   "qid": "Q135811",
+   "redirects": {
+    ".z1": [
+     "Redirects from file extensions"
+    ],
+    ".z2": [
+     "Redirects from file extensions"
+    ],
+    ".z3": [
+     "Redirects from file extensions"
+    ],
+    ".z4": [
+     "Redirects from file extensions"
+    ],
+    ".z5": [
+     "Redirects from file extensions"
+    ],
+    ".z6": [
+     "Redirects from file extensions"
+    ],
+    ".z7": [
+     "Redirects from file extensions"
+    ],
+    ".z8": [
+     "Redirects from file extensions"
+    ],
+    "Frobnitz": [],
+    "Frotz": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "InfoTaskForce": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nitfol": [],
+    "Quetzal file format": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "WinFrotz": [],
+    "Z-Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Z-code interpreter": [],
+    "Z-machine (interpreter)": [],
+    "Z-machines": [
+     "Redirects from plurals"
+    ],
+    "Zilch (software)": [
+     "Redirects from subtopics"
+    ],
+    "Zmachine": [
+     "Redirects from modifications"
+    ],
+    "Zork Implementation Language": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Z-machine",
+   "wikidata": [
+    "Z-code"
+   ]
+  }
+ },
+ "names": {
+  ".dex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dalvik (software)"
+  },
+  ".odex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dalvik (software)"
+  },
+  "AAuto": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "AVM2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tamarin (software)"
+  },
+  "Aardio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "ActionScript Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tamarin (software)"
+  },
+  "ActionScript Virtual Machine 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tamarin (software)"
+  },
+  "Alien Dalvik": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dalvik Turbo virtual machine"
+  },
+  "Android's ART": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android Runtime"
+  },
+  "Azul Zing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bck2Brwsr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Björn's Erlang Abstract Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BEAM (Erlang virtual machine)"
+  },
+  "Blackdown JVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackdown Java"
+  },
+  "Bogdan/Björn's Erlang Abstract Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "C to Java Virtual Machine compilers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "C to Java byte-code compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "CRuby": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ruby MRI"
+  },
+  "CVM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CVM"
+  },
+  "Chrome V8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "V8 (JavaScript engine)"
+  },
+  "Compact Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Crankshaft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Crankshaft"
+  },
+  "Dalvik Debug Monitor Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dalvik (software)"
+  },
+  "Dan Bornstein": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dalvik (software)"
+  },
+  "Dex format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dalvik (software)"
+  },
+  "Dex2oat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android Runtime"
+  },
+  "FastR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Flash Player": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Adobe Flash Player"
+  },
+  "Frobnitz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z-machine"
+  },
+  "GEL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Gel (disambiguation)"
+  },
+  "GNU Extension Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU Ubiquitous Intelligent Language for Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gblorb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Glulx"
+  },
+  "Glulx Game": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Glulxe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Glulx"
+  },
+  "GraalPy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "GraalVM Community Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GraalWasm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Guile programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Guile"
+  },
+  "HHBC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Hughes Hall Boat Club"
+  },
+  "HipHop bytecode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HHVM"
+  },
+  "HotSpotlogin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HotSpot"
+  },
+  "InfoTaskForce": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Z-machine"
+  },
+  "JRocket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JRockit"
+  },
+  "JSR 292": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Da Vinci Machine"
+  },
+  "JSR 924": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "JVM heap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Java HotSpot Performance Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Java Hotspot compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HotSpot"
+  },
+  "Java Intermediate Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SableVM"
+  },
+  "Java Virtual Machine Specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Java Virtual Machine heap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Java runtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Java runtime system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Java sandbox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "JavaScriptCore LLInt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jucheck.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HotSpot"
+  },
+  "Jucheck.exe process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Jvm architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Jython programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jython"
+  },
+  "JägerMonkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SpiderMonkey"
+  },
+  "K-Program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "K-Software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "KVM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "KVM"
+  },
+  "Kilo Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LUA Scripting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "LeJOS Development Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "LeJOS"
+  },
+  "Lua Programming Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "Lua scripting language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "Lua syntax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "Luafication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from colloquial names",
+    "Redirects from common nouns"
+   ],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "Luafied": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from adjectives",
+    "Redirects from colloquial names"
+   ],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "Luafy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from colloquial names",
+    "Redirects from verbs"
+   ],
+   "redirect": true,
+   "to": "Lua"
+  },
+  "MLVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MLVM"
+  },
+  "Macintosh Runtime for Java": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mac OS Runtime for Java"
+  },
+  "Matz's Ruby Interpreter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Ruby MRI"
+  },
+  "Microsoft Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Microsoft Java Virtual Machine"
+  },
+  "Microsoft vm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Java Virtual Machine"
+  },
+  "Mod neko": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NekoVM"
+  },
+  "Mod tora": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NekoVM"
+  },
+  "NXML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NekoVM"
+  },
+  "NekoML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NekoVM"
+  },
+  "Nitfol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z-machine"
+  },
+  "OdinMonkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SpiderMonkey"
+  },
+  "Oracle Enterprise Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle GraalVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle Jinitiator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jinitiator"
+  },
+  "Permanent Generation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Permgen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Pseudo-code machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P-code machine"
+  },
+  "Rhino project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rhino (JavaScript engine)"
+  },
+  "Rpython": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PyPy"
+  },
+  "SECD abstract machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SECD machine"
+  },
+  "ScreamingMonkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tamarin (software)"
+  },
+  "Solana BPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Squeak Smalltalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Squeak (programming language)"
+  },
+  "Stack Environment Control Dump machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SECD machine"
+  },
+  "SubstrateVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Sulong": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Sun Compact Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sun Microsystems v. Microsoft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Java Virtual Machine"
+  },
+  "Sun Microsystems vs. Microsoft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Java Virtual Machine"
+  },
+  "Sun v. Microsoft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Java Virtual Machine"
+  },
+  "Tamarin JIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tamarin (software)"
+  },
+  "Tamarin Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tamarin (software)"
+  },
+  "TeaVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java virtual machine"
+  },
+  "Truffle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Truffle"
+  },
+  "TruffleRuby": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "V8 Assembler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "V8 (JavaScript engine)"
+  },
+  "V8 Ignition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "V8 JIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "V8 (JavaScript engine)"
+  },
+  "V8 js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "V8 (JavaScript engine)"
+  },
+  "Warren's abstract machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WebAssembly Micro Runtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WinFrotz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z-machine"
+  },
+  "Z-code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z code"
+  },
+  "Z-code interpreter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z-machine"
+  },
+  "ZINC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Zork Implementation Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Z-machine"
+  },
+  "chakra.dll": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "new Chakra engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "portable code machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "P-code machine"
+  },
+  "sBPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

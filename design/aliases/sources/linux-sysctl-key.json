@@ -1,0 +1,448 @@
+{
+ "articles": {
+  "Control-Alt-Delete": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Control-Alt-Delete</b> (often abbreviated to <b>Ctrl+Alt+Del</b> and sometimes called the \"three-finger salute\" or \"Security Keys\") is a computer keyboard command on IBM PC compatible computers, invoked by pressing the Delete key while holding the Control and Alt keys: <kbd class=\"keyboard-key nowrap\">Ctrl</kbd>+<kbd class=\"keyboard-key nowrap\">Alt</kbd>+<kbd class=\"keyboard-key nowrap\">Delete</kbd>. The function of the key combination differs depending on the context but it generally interrupts or facilitates interrupting a function. For instance, in pre-boot environment (before an operating system starts) or in MS-DOS, Windows 3.0 and earlier versions of Windows or OS/2, the key combination reboots the computer. Starting with Windows 95, the key combination invokes a task manager or security related component that facilitates ending a Windows session or killing a frozen application.",
+   "missing": false,
+   "qid": "Q1057220",
+   "redirects": {
+    "Affengriff (hotkey)": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Alt control delete": [],
+    "CRTL ALT DEL": [],
+    "CTRL+ALT+DEL": [
+     "Redirects from modifications"
+    ],
+    "CTRL-ALT-DEL": [
+     "Redirects from modifications"
+    ],
+    "Command-option-esc": [],
+    "Control Alt Delete": [],
+    "Control alt delete": [
+     "Redirects from moves"
+    ],
+    "Control+Alt+Delete": [
+     "Redirects from modifications"
+    ],
+    "Control-Alt-Del": [
+     "Redirects from modifications"
+    ],
+    "Control-Alternate-Delete": [
+     "Redirects from long names",
+     "Redirects from modifications"
+    ],
+    "Control-Shift-Esc": [],
+    "Control-alt-del": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations"
+    ],
+    "Control-alt-delete": [
+     "Redirects from other capitalisations"
+    ],
+    "Control-alternate-delete": [
+     "Redirects from long names",
+     "Redirects from modifications",
+     "Redirects from other capitalisations"
+    ],
+    "ControlAltDelete": [
+     "Redirects from modifications"
+    ],
+    "Ctl-Alt-Del": [],
+    "Ctrl Alt Del": [
+     "Redirects from modifications"
+    ],
+    "Ctrl Alt Delete": [],
+    "Ctrl alt del": [],
+    "Ctrl alt delete": [],
+    "Ctrl+Alt+Del": [
+     "Redirects from alternative spellings"
+    ],
+    "Ctrl+Alt+Delete": [
+     "Redirects from modifications"
+    ],
+    "Ctrl-Alt-Del": [],
+    "Ctrl-Alt-Delete": [],
+    "Ctrl-alt-del": [],
+    "Ctrl-alt-delete": [],
+    "CtrlAltDel": [],
+    "Local reboot": [
+     "Redirects to embedded anchors"
+    ],
+    "Openapple-Control-Reset": [
+     "Redirects with possibilities"
+    ],
+    "STRG+ALT+DEL": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "STRG+ALT+ENTF": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "STRG-ALT-DEL": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "STRG-ALT-ENTF": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Strg+Alt+Del": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Strg+Alt+Entf": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Strg-Alt-Del": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Strg-Alt-Entf": [
+     "Redirects from German-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Three-finger salute (computing)": []
+   },
+   "title": "Control-Alt-Delete",
+   "wikidata": [
+    "Ctrl-Alt-Delete",
+    "three-finger salute",
+    "Security Keys",
+    "Ctrl+Alt+Delete",
+    "Ctrl+Alt+Del"
+   ]
+  },
+  "Core dump": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>core dump</b>, <b>memory dump</b>, <b>crash dump</b>, <b>storage dump</b>, <b>system dump</b>, or <b>ABEND dump</b> consists of the recorded state of the working memory of a computer program at a specific time, generally when the program has crashed or otherwise terminated abnormally.  In practice, other key pieces of program state are usually dumped at the same time, including the processor registers, which may include the program counter and stack pointer, memory management information, and other processor and operating system flags and information. A <b>snapshot  dump</b> (or <b>snap dump</b>) is a memory dump requested by the computer operator or by the running program, after which the program is able to continue. Core dumps are often used to assist in diagnosing and debugging errors in computer programs.",
+   "missing": false,
+   "qid": "Q1265166",
+   "redirects": {
+    "Core Dump": [
+     "Redirects from other capitalisations"
+    ],
+    "Core dumped": [
+     "Redirects from related words"
+    ],
+    "Core file": [],
+    "Coredump": [],
+    "Crash dump": [],
+    "Crashdump": [],
+    "Dump core": [],
+    "Dump file": [],
+    "Dumpfile": [],
+    "Memory dump": [],
+    "Minidump": [
+     "Redirects to sections"
+    ],
+    "Storage dump": [],
+    "Vmcore": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Core dump",
+   "wikidata": [
+    "memory dump",
+    "system dump",
+    "process image",
+    "memory image",
+    "coredump"
+   ]
+  },
+  "Kernel panic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>kernel panic</b> (sometimes abbreviated as <b>KP</b>) is a safety measure taken by an operating system's kernel upon detecting an internal fatal error in which either it is unable to safely recover or continuing to run the system  would have a higher risk of major data loss. The term is largely specific to Unix and Unix-like systems. The equivalent on Microsoft Windows operating systems is a stop error, often called a \"blue screen of death (BSOD)\".",
+   "missing": false,
+   "qid": "Q937104",
+   "redirects": {
+    "Kernel Panic": [
+     "Redirects from other capitalisations"
+    ],
+    "Kernel crash": [
+     "Redirects from alternative names"
+    ],
+    "Kernel panic of death": [],
+    "Linux kernel panic": [],
+    "Panic (computing)": []
+   },
+   "title": "Kernel panic",
+   "wikidata": [
+    "kernel crash"
+   ]
+  },
+  "Linux namespaces": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Namespaces</b> are a feature of the Linux kernel that partition kernel resources such that one set of processes sees one set of resources, while another set of processes sees a different set of resources. The feature works by assigning the same namespace type to a set of resources and processes, but allowing those namespaces to refer to distinctly isolated environments. This provides the illusion that a process or a process group is the sole user of the system's hardware and software resources. Examples of such resources include process IDs, hostnames, user IDs, file names, network interfaces, and inter-process communication (IPC) mechanisms.",
+   "missing": false,
+   "qid": "Q25021307",
+   "redirects": {},
+   "title": "Linux namespaces",
+   "wikidata": []
+  },
+  "SYN cookies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SYN cookie</b> is a technique used to resist SYN flood attacks. The technique's primary inventor Daniel J. Bernstein defines SYN cookies as \"particular choices of initial TCP sequence numbers by TCP servers.\" In particular, the use of SYN cookies allows a server to avoid dropping connections when the SYN queue fills up. Instead of storing additional connections, a SYN queue entry is encoded into the sequence number sent in the SYN+ACK response. If the server then receives a subsequent ACK response from the client with the incremented sequence number, the server is able to reconstruct the SYN queue entry using information encoded in the TCP sequence number and proceed as usual with the connection.",
+   "missing": false,
+   "qid": "Q1892271",
+   "redirects": {
+    "SYN cookie": [],
+    "SYNcookie": [],
+    "Syn cookie": [],
+    "Syn cookies": [
+     "Redirects from other capitalisations"
+    ],
+    "Syncookie": [],
+    "Syncookies": [],
+    "Tcp syncookies": []
+   },
+   "title": "SYN cookies",
+   "wikidata": []
+  },
+  "TCP Fast Open": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>TCP Fast Open</b> (<b>TFO</b>) is an extension to speed up the opening of successive Transmission Control Protocol (TCP) connections between two endpoints.  It works by using a <i>TFO cookie</i> (a TCP option), which is a cryptographic cookie stored on the client and set upon the initial connection with the server. When the client later reconnects, it sends the initial SYN packet along with the TFO cookie data to authenticate itself. If successful, the server may start sending data to the client even before the reception of the final ACK packet of the three-way handshake, thus skipping a round-trip delay and lowering the latency in the start of data transmission.",
+   "missing": false,
+   "qid": "Q1726495",
+   "redirects": {
+    "TCP fast open": [
+     "Redirects from other capitalisations"
+    ],
+    "Tcp Fast Open": [
+     "Redirects from other capitalisations"
+    ],
+    "Tcp fast open": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TCP Fast Open",
+   "wikidata": [
+    "Transmission Control Protocol Fast Open",
+    "TFO"
+   ]
+  }
+ },
+ "names": {
+  "Kernel panic of death": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kernel panic"
+  },
+  "Linux kernel panic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kernel panic"
+  },
+  "aio-max-nr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "core_file_note_size_limit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "exception-trace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "icmp_echo_ignore_all": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "kernel crash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Kernel panic"
+  },
+  "ldisc_autoload": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "magic sysrq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Magic SysRq key"
+  },
+  "max_ipc_namespaces": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "max_user_namespaces": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nf_conntrack_expect_max": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nr_hugepages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nr_open": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "oops_limit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "optmem_max": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "overcommit_ratio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pipe-max-size": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "skb_defer_max": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sysrq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "System request"
+  },
+  "tcp_fastopen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcp_fin_timeout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcp_keepalive_time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcp_mtu_probing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcp_pacing_ca_ratio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcp_pacing_ss_ratio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcp_rfc1337": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcp_timestamps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "vm.mem_profiling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "vsyscall32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

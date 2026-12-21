@@ -1,0 +1,611 @@
+{
+ "articles": {
+  "Adler-32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adler-32</b> is a checksum algorithm written by Mark Adler in 1995, modifying Fletcher's checksum. Compared to a cyclic redundancy check of the same length, it trades reliability for speed. Adler-32 is more reliable than Fletcher-16, and slightly less reliable than Fletcher-32.",
+   "missing": false,
+   "qid": "Q358014",
+   "redirects": {
+    "ADLER32": [],
+    "Adler 32": [],
+    "Adler checksum": [],
+    "Adler32": [
+     "Redirects from modifications"
+    ],
+    "Adlers checksum": []
+   },
+   "title": "Adler-32",
+   "wikidata": []
+  },
+  "BSD checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>BSD checksum algorithm</b> was a commonly used, legacy checksum algorithm. It has been implemented in old BSD and is also available through the sum command line utility.",
+   "missing": false,
+   "qid": "Q4836585",
+   "redirects": {},
+   "title": "BSD checksum",
+   "wikidata": []
+  },
+  "Cksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>cksum</b></code> is a shell command for generating a checksum for a file or stream of data. The command reports the 32-bit cyclic redundancy check (CRC) checksum and byte count for each file specified in the command-line arguments or for standard input if no arguments provided. The CRC value is different from the CRC-32 used with a ZIP file, PNG or zlib.",
+   "missing": false,
+   "qid": "Q709283",
+   "redirects": {
+    "POSIX cksum": []
+   },
+   "title": "Cksum",
+   "wikidata": [
+    "Cksum (UNIX)"
+   ]
+  },
+  "Cyclic redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>cyclic redundancy check</b> (<b>CRC</b>) is an error-detecting code commonly used in digital networks and storage devices to detect accidental changes to digital data. Blocks of data entering these systems get a short <i>check value</i> attached, based on the remainder of a polynomial division of their contents. On retrieval, the calculation is repeated and, in the event the check values do not match, corrective action can be taken against data corruption. CRCs can be used for error correction (see bitfilters).",
+   "missing": false,
+   "qid": "Q245471",
+   "redirects": {
+    "CRC Values": [],
+    "CRC check": [],
+    "CRC-12": [],
+    "CRC-16": [],
+    "CRC-24": [],
+    "CRC-32C": [],
+    "CRC-32K": [],
+    "CRC-64": [],
+    "CRC-8": [],
+    "CRC-CCITT": [],
+    "CRC16": [],
+    "CRC32c": [],
+    "CRC8": [],
+    "Crc16": [],
+    "Crc32 mpeg2": [],
+    "Crc32c": [],
+    "Crc64": [],
+    "Cyclic Redundancy Check": [
+     "Redirects from other capitalisations"
+    ],
+    "Cyclic redundancy": [],
+    "Cyclic redundancy checks": [],
+    "Cyclic redundancy checksum": [
+     "Redirects from related words"
+    ],
+    "Cyclic redundancy code": [
+     "Redirects from alternative names"
+    ],
+    "Cyclical redundancy checking": [],
+    "FCS-32": [],
+    "List of CRC polynomials": [],
+    "Polynomial CRC representations": [],
+    "Polynomial representations of cyclic redundancy checks": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Cyclic redundancy check",
+   "wikidata": [
+    "CRC",
+    "CRC8",
+    "CRC32",
+    "cyclical redundancy check"
+   ]
+  },
+  "Fletcher's checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fletcher's checksum</b> (or the <b>Fletcher checksum</b>) is an algorithm for computing a position-dependent checksum devised by John G. Fletcher (1934–2012) at Lawrence Livermore Labs in the late 1970s.  The objective of the Fletcher checksum was to provide error-detection properties approaching those of a cyclic redundancy check but with the lower computational effort associated with summation techniques.",
+   "missing": false,
+   "qid": "Q5458747",
+   "redirects": {
+    "Fletcher checksum": [],
+    "Fletcher-16": [
+     "Redirects to sections"
+    ],
+    "Fletcher-32": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Fletcher's checksum",
+   "wikidata": [
+    "Fletcher-2"
+   ]
+  },
+  "Fowler–Noll–Vo hash function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fowler–Noll–Vo</b> (or <b>FNV</b>) is a non-cryptographic hash function created by Glenn Fowler, Landon Curt Noll, and Kiem-Phong Vo.",
+   "missing": false,
+   "qid": "Q1389328",
+   "redirects": {
+    "FNV hash": [
+     "Redirects from initialisms"
+    ],
+    "FNV hash function": [],
+    "FNV-0": [],
+    "FNV-1": [],
+    "FNV-1a": [],
+    "Fnv hash": [
+     "Redirects from initialisms"
+    ],
+    "Fowler Noll Vo hash": [],
+    "Fowler noll vo hash": [
+     "Redirects from other capitalisations"
+    ],
+    "Fowler-Noll-Vo hash": [],
+    "Fowler-Noll-Vo hash function": [
+     "Redirects from modifications"
+    ],
+    "Fowler-Noll-Vo hashing function": []
+   },
+   "title": "Fowler–Noll–Vo hash function",
+   "wikidata": [
+    "Fowler–Noll–Vo",
+    "FNV-1",
+    "FNV-1a"
+   ]
+  },
+  "Jenkins hash function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Jenkins hash functions</b> are a family of non-cryptographic hash functions for multi-byte keys designed by Bob Jenkins.  The first one was formally published in 1997.",
+   "missing": false,
+   "qid": "Q4497428",
+   "redirects": {
+    "Jenkins hash": [],
+    "Lookup3": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "SpookyHash": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Jenkins hash function",
+   "wikidata": []
+  },
+  "MurmurHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MurmurHash</b> is a non-cryptographic hash function suitable for general hash-based lookup. It was created by Austin Appleby in 2008 and, as of 8 January 2016, is hosted on GitHub along with its test suite named SMHasher. It also exists in a number of variants, all of which have been released into the public domain. The name comes from two basic operations, multiply (MU) and rotate (R), used in its inner loop.",
+   "missing": false,
+   "qid": "Q4044654",
+   "redirects": {
+    "Murmur3": [],
+    "Murmurhash": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MurmurHash",
+   "wikidata": []
+  },
+  "PJW hash function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PJW hash function</b> is a non-cryptographic hash function created by Peter J. Weinberger of AT&amp;T Bell Labs.",
+   "missing": false,
+   "qid": "Q22907782",
+   "redirects": {
+    "ElfHash": []
+   },
+   "title": "PJW hash function",
+   "wikidata": []
+  },
+  "Pearson hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pearson hashing</b> is a non-cryptographic hash function designed for fast execution on processors with 8-bit registers. Given an input consisting of any number of bytes, it produces as output a single byte that is strongly dependent on every byte of the input. Its implementation requires only a few instructions, plus a 256-byte lookup table containing a permutation of the values 0 through 255.",
+   "missing": false,
+   "qid": "Q7158377",
+   "redirects": {
+    "Pearson Hashing": [
+     "Redirects from other capitalisations"
+    ],
+    "Pearson's hash": []
+   },
+   "title": "Pearson hashing",
+   "wikidata": []
+  },
+  "Rolling hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>rolling hash</b> (also known as recursive hashing or rolling checksum) is a hash function where the input is hashed in a window that moves through the input.",
+   "missing": false,
+   "qid": "Q4228982",
+   "redirects": {
+    "Buzhash": [],
+    "Computational complexity of rolling hash functions": [
+     "Redirects to sections"
+    ],
+    "Content-Defined Chunking": [
+     "Redirects to sections"
+    ],
+    "FastCDC": [
+     "Redirects to sections"
+    ],
+    "Rolling checksum": [],
+    "Rolling hashing": []
+   },
+   "title": "Rolling hash",
+   "wikidata": [
+    "recursive hashing",
+    "rolling checksum"
+   ]
+  },
+  "SYSV checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SYSV checksum algorithm</b> was a commonly used, legacy checksum algorithm.\nIt has been implemented in UNIX System V and is also available through the sum command line utility.",
+   "missing": false,
+   "qid": "Q7395276",
+   "redirects": {
+    "SYSV sum": [],
+    "System V checksum": [],
+    "Unix System V checksum": []
+   },
+   "title": "SYSV checksum",
+   "wikidata": []
+  },
+  "SimHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>SimHash</b> is a technique for quickly estimating how similar two sets are. The algorithm is used by the Google Crawler to find near duplicate pages. It was created by Moses Charikar. In 2021 Google announced its intent to also use the algorithm in their newly created FLoC (Federated Learning of Cohorts) system.",
+   "missing": false,
+   "qid": "Q25537314",
+   "redirects": {
+    "Simhash": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SimHash",
+   "wikidata": []
+  },
+  "SipHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SipHash</b> is an add–rotate–xor (ARX) based family of pseudorandom functions created by Jean-Philippe Aumasson and Daniel J. Bernstein in 2012, in response to a spate of \"hash flooding\" denial-of-service attacks (HashDoS) in late 2011.",
+   "missing": false,
+   "qid": "Q7525546",
+   "redirects": {
+    "Sip Hash": [],
+    "Siphash": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "SipHash",
+   "wikidata": []
+  },
+  "Tabulation hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>tabulation hashing</b> is a method for constructing universal families of hash functions by combining table lookup with exclusive or operations. It was first studied in the form of Zobrist hashing for computer games; later work by Carter and Wegman extended this method to arbitrary fixed-length keys. Generalizations of tabulation hashing have also been developed that can handle variable-length keys such as text strings.",
+   "missing": false,
+   "qid": "Q7673640",
+   "redirects": {},
+   "title": "Tabulation hashing",
+   "wikidata": []
+  },
+  "Toeplitz Hash Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Toeplitz Hash Algorithm</b> describes hash functions that compute hash values through matrix multiplication of the key with a suitable Toeplitz matrix. The Toeplitz Hash Algorithm is used in many network interface controllers for receive side scaling.",
+   "missing": false,
+   "qid": "Q18394598",
+   "redirects": {
+    "Toeplitz Hash": []
+   },
+   "title": "Toeplitz Hash Algorithm",
+   "wikidata": []
+  },
+  "UUHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UUHash</b> is a hash algorithm employed by clients on the FastTrack network. It is employed for its ability to hash very large files in a very short period of time, even on older computers. However, this is achieved by only hashing a fraction of the file. This weakness makes it trivial to create a hash collision, allowing large sections to be completely altered without altering the checksum.",
+   "missing": false,
+   "qid": "Q2471913",
+   "redirects": {},
+   "title": "UUHash",
+   "wikidata": []
+  },
+  "XxHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "This is a list of hash functions, including cyclic redundancy checks, checksum functions, and cryptographic hash functions.",
+   "missing": false,
+   "qid": "Q6622021",
+   "redirects": {
+    "City Hash": [],
+    "City hash": [],
+    "City.cc": [],
+    "CityHash": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "CityHash128": [],
+    "CityHash64": [],
+    "Cityhash": [
+     "Redirects from other capitalisations"
+    ],
+    "List checksum": [],
+    "List hashes": [],
+    "List of checksum": [],
+    "List of checksum algorithms": [],
+    "List of checksums": [],
+    "List of hashes": [],
+    "List of keyed cryptographic hash functions": [
+     "Redirects to sections"
+    ],
+    "List of unkeyed cryptographic hash functions": [
+     "Redirects to sections"
+    ],
+    "XxHash": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to list entries"
+    ]
+   },
+   "title": "List of hash functions",
+   "wikidata": []
+  },
+  "Zobrist hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zobrist hashing</b> (also referred to as <b>Zobrist keys</b> or <b>Zobrist signatures</b> ) is a hash function construction used in computer programs that play abstract board games, such as chess and Go, to implement transposition tables, a special kind of hash table that is indexed by a board position and used to avoid analyzing the same position more than once. Zobrist hashing is named for its inventor, Albert Lindsey Zobrist.  It has also been applied as a method for recognizing substitutional alloy configurations in simulations of crystalline materials.  Zobrist hashing is the first known instance of the generally useful underlying technique called tabulation hashing.",
+   "missing": false,
+   "qid": "Q8073201",
+   "redirects": {
+    "Zobris hashing": []
+   },
+   "title": "Zobrist hashing",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Adler checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adler-32"
+  },
+  "Adlers checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adler-32"
+  },
+  "CRC Values": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "CRC check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "CRC-CCITT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Crc32 mpeg2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Cyclic redundancy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Cyclic redundancy code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Cyclical redundancy checking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "FCS-32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Firefox hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fletcher-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fnv hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Fowler–Noll–Vo hash function"
+  },
+  "Fowler-Noll-Vo hashing function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fowler–Noll–Vo hash function"
+  },
+  "IP checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LRC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LRC"
+  },
+  "List of CRC polynomials": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "OAT hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "One's complement checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "POSIX checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "POSIX cksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cksum"
+  },
+  "Pearson's hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pearson hashing"
+  },
+  "Polynomial CRC representations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "RSS hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rabin-Karp hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rolling hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rolling hash"
+  },
+  "System V checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SYSV checksum"
+  },
+  "Unix System V checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SYSV checksum"
+  },
+  "Zobris hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zobrist hashing"
+  },
+  "Zobrist keys": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Zobrist signatures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cyclical redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "recursive hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rolling checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rolling hash"
+  }
+ }
+}

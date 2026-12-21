@@ -1,5 +1,332 @@
 {
  "articles": {
+  "APT (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Advanced Package Tool</b> (<b>APT</b>) is a free-software user interface that works with core libraries to handle the installation and removal of software on Debian and Debian-based Linux distributions. APT simplifies the process of managing software on Unix-like computer systems by automating the retrieval, configuration and installation of software packages, either from precompiled files or by compiling source code.",
+   "missing": false,
+   "qid": "Q230724",
+   "redirects": {
+    "APT (Debian)": [
+     "Redirects from moves"
+    ],
+    "APT (Package Manager)": [
+     "Redirects from moves"
+    ],
+    "APT (package manager)": [
+     "Redirects from other disambiguation"
+    ],
+    "APT Daemon": [],
+    "APT Pinning": [],
+    "APT cache": [],
+    "APT package management tool": [],
+    "Advanced Package Tool": [],
+    "Advanced Packaging Tool": [
+     "Redirects from moves"
+    ],
+    "Apt (package manager)": [
+     "Redirects from other disambiguation"
+    ],
+    "Apt get": [],
+    "Apt-build": [],
+    "Apt-cache": [],
+    "Apt-cdrom": [],
+    "Apt-file": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Apt-get": [],
+    "Apt-listchanges": [],
+    "Apt-pinning": [],
+    "Apt-proxy": [],
+    "Apt-zip": [],
+    "Aptdaemon": [],
+    "Aptget": [],
+    "Apturl": [],
+    "Distupgrade": [],
+    "GDebi": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Gnome-apt": [],
+    "Pypt-offline": [],
+    "Sources.list": [],
+    "Sudo apt": [],
+    "Sudo apt-get": []
+   },
+   "title": "APT (software)",
+   "wikidata": [
+    "Advanced Package Tool"
+   ]
+  },
+  "Aptitude (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>aptitude</b> is a front end to APT, the Debian package manager. It displays a list of software packages and allows the user to interactively pick packages to install or remove. It has a search system utilizing flexible search patterns. It was initially created for Debian, but has appeared in RPM-based distributions as well.",
+   "missing": false,
+   "qid": "Q310923",
+   "redirects": {
+    "Aptitude (program)": [],
+    "Aptitude debian": []
+   },
+   "title": "Aptitude (software)",
+   "wikidata": []
+  },
+  "CPAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Comprehensive Perl Archive Network</b> (<b>CPAN</b>) is a software repository of over 220,000 software modules and accompanying documentation for 45,500 distributions, written in the Perl programming language by over 14,500 contributors. <i>CPAN</i> can denote either the archive network or the Perl program that acts as an interface to the network and as an automated software installer (somewhat like a package manager). Most software on CPAN is free and open source software.",
+   "missing": false,
+   "qid": "Q841507",
+   "redirects": {
+    "Adam Kennedy (Programmer)": [
+     "Redirects from other capitalisations"
+    ],
+    "Adam Kennedy (programmer)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "CPAN.pm": [],
+    "CPANPLUS": [],
+    "Comprehensive Perl Archive Network": [
+     "Redirects to initialisms"
+    ],
+    "Cpan": [
+     "Redirects from other capitalisations"
+    ],
+    "Cpan.org": [
+     "Redirects from .org domain names"
+    ],
+    "Cpanfile": [],
+    "MetaCPAN": []
+   },
+   "title": "CPAN",
+   "wikidata": [
+    "Comprehensive Perl Archive Network",
+    "MetaCPAN"
+   ]
+  },
+  "Chocolatey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Chocolatey</b> is a machine-level, command-line package manager and installer for software on Microsoft Windows. It uses the NuGet packaging infrastructure and Windows PowerShell to simplify the process of downloading and installing software.",
+   "missing": false,
+   "qid": "Q16988239",
+   "redirects": {
+    "Chocolatey (software package manager)": [
+     "Redirects from moves"
+    ],
+    "OneGet": [
+     "Redirects from former names"
+    ],
+    "PackageManagement": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Chocolatey",
+   "wikidata": [
+    "Chocolatey Software, Inc."
+   ]
+  },
+  "CocoaPods": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CocoaPods</b> is an application-level dependency manager for Objective-C, Swift and any other languages that run on the Objective-C runtime, such as RubyMotion, that provides a standard format for managing external libraries. It was developed by Eloy Durán and Fabio Pelosin, who continue to manage the project with the help and contributions of many others. They began development in August 2011 and made the first public release on September 1, 2011. CocoaPods is strongly inspired by a combination of the Ruby projects RubyGems and Bundler. It claims to have over 103 thousand libraries and to be used in over 3 million apps.",
+   "missing": false,
+   "qid": "Q16247893",
+   "redirects": {
+    "Podfile": [
+     "Redirects from file extensions",
+     "Redirects from filenames",
+     "Redirects from more specific names",
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "CocoaPods",
+   "wikidata": []
+  },
+  "Composer (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Composer</b> is an application-level dependency manager for the PHP programming language that provides a standard format for managing dependencies of PHP software and required libraries. It was developed by Nils Adermann and Jordi Boggiano, who continue to manage the project. They began development in April 2011 and first released it on March 1, 2012. Composer is strongly inspired by Node.js's \"npm\" and Ruby's \"bundler\". The project's dependency solving algorithm started out as a PHP-based port of openSUSE's libzypp SAT solver.",
+   "missing": false,
+   "qid": "Q15252222",
+   "redirects": {
+    "Composer (PHP)": [
+     "Redirects from moves"
+    ],
+    "PHP Composer": [
+     "Redirects from synonyms"
+    ],
+    "Packagist": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Composer (software)",
+   "wikidata": []
+  },
+  "Conda (package manager)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Conda</b> is an open-source, cross-platform, language-agnostic package manager and environment management system. It was originally developed to solve package management challenges faced by Python data scientists. It is a free use package manager for Python and R. Anaconda Python distribution was developed by Anaconda Inc.; then later spun out as a separate package, released under the BSD license. The Conda package and environment manager is included in all versions of Anaconda, Miniconda, Miniforge and Anaconda Repository. Conda is a NumFOCUS affiliated project.",
+   "missing": false,
+   "qid": "Q22907431",
+   "redirects": {
+    "Bioconda": [],
+    "Conda (Package Manager)": [
+     "Redirects from moves"
+    ],
+    "Conda-forge": [],
+    "Miniconda": []
+   },
+   "title": "Conda (package manager)",
+   "wikidata": [
+    "conda"
+   ]
+  },
+  "DNF (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DNF</b> (abbreviation for <b>Dandified YUM</b>) is a package manager for Red Hat-based Linux distributions and derivatives. DNF was introduced in Fedora 18 in 2013 as a replacement for yum; it has been the default package manager since Fedora 22 in 2015 and Red Hat Enterprise Linux 8 in 2019 and is also an alternative package manager for Mageia. DNF performs package management tasks on top of RPM, and supporting libraries.",
+   "missing": false,
+   "qid": "Q18851353",
+   "redirects": {
+    "DNF (Fedora)": [
+     "Redirects from moves"
+    ],
+    "DNF (Software)": [
+     "Redirects from moves"
+    ],
+    "Dandified YUM": [],
+    "Dandified yum": [],
+    "Dnf (Fedora)": [
+     "Redirects from moves"
+    ],
+    "Dnfdragora": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "DNF (software)",
+   "wikidata": [
+    "Dandified Yum"
+   ]
+  },
+  "Dpkg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>dpkg</b> is the software at the base of the package management system in the free operating system Debian and its many derivatives. <code>dpkg</code> is used to install, remove, and provide information about .deb packages.",
+   "missing": false,
+   "qid": "Q305892",
+   "redirects": {
+    "Debian Packager": [],
+    "Depackage": [],
+    "Dpkg trigger": [],
+    "Dpkg-deb": [],
+    "Dselect": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Install-info": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Wpkg (Windows Packager)": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Dpkg",
+   "wikidata": []
+  },
+  "Emdebian Grip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Emdebian Grip</b> is a discontinued small-footprint Linux distribution based on and compatible with Debian. Compared to Debian, it provides more fine-grained control over the package selection, size, dependencies and content, enabling that way the creation of small and efficient Debian packages for use on resource-limited embedded systems. As a result, reduced installation size is one of the main benefits coming from Emdebian Grip.",
+   "missing": false,
+   "qid": "Q16971958",
+   "redirects": {
+    "Emdebian": []
+   },
+   "title": "Emdebian Grip",
+   "wikidata": []
+  },
+  "Flatpak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flatpak</b> (formerly xdg-app) is a software packaging and deployment system made for Linux. It provides a sandbox environment in which users can run application software, or “apps”, in isolation from the rest of the system. Flatpak also enables developers to push updates directly to users, without having to package and test the application separately for each distribution.",
+   "missing": false,
+   "qid": "Q22661286",
+   "redirects": {
+    "Flathub": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Xdg-app": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Flatpak",
+   "wikidata": [
+    "xdg-app"
+   ]
+  },
+  "FreeBSD Ports": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>FreeBSD Ports collection</b> is a package management system for the FreeBSD operating system. Ports in the collection vary with contributed software. There were 38,487 ports available in February 2020  and 36,504 in September 2024. It has also been adopted by NetBSD as the basis of its pkgsrc system.",
+   "missing": false,
+   "qid": "Q2474726",
+   "redirects": {
+    "BSD Ports": [],
+    "DPorts": [],
+    "FreeBSD Ports Collection": [],
+    "FreeBSD ports": [
+     "Redirects from other capitalisations"
+    ],
+    "Freebsd ports": [
+     "Redirects from miscapitalisations"
+    ],
+    "FreshPorts": [],
+    "Freshports": [],
+    "Pkg (FreeBSD)": []
+   },
+   "title": "FreeBSD Ports",
+   "wikidata": []
+  },
+  "GNU Guix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNU Guix</b> (<span></span>; portmanteau of Guile and Nix) is a functional programming cross-platform package manager and a tool to instantiate and manage Unix-like operating systems, inspired by the Nix package manager. Configuration and package recipes are written in Guile Scheme. GNU Guix is the default package manager of the GNU Guix System distribution.",
+   "missing": false,
+   "qid": "Q18968627",
+   "redirects": {
+    "GNU Guix System": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "GNU Shepherd": [],
+    "GNU dmd": [],
+    "Gnu Guix": [],
+    "Guix": [
+     "Redirects from short names"
+    ],
+    "Guix System Distribution": [
+     "Redirects from merges"
+    ],
+    "Guix sd": [],
+    "GuixSD": []
+   },
+   "title": "GNU Guix",
+   "wikidata": [
+    "Guix"
+   ]
+  },
   "Helm (package manager)": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -16,15 +343,1263 @@
    },
    "title": "Helm (package manager)",
    "wikidata": []
+  },
+  "Homebrew (package manager)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Homebrew</b> is a free and open-source software package management system that simplifies the installation of software on Apple's operating system, macOS, as well as Linux. The name is intended to suggest the idea of building software on the Mac depending on the user's taste. Originally written by Max Howell, the package manager has gained popularity in the Ruby on Rails community and earned praise for its extensibility. Homebrew uses a beer-themed naming convention for its features; for example, third-party repositories are called \"taps\", and binary packages are called \"bottles\". It has been recommended for its ease of use as well as its integration into the command-line interface. Homebrew is a member of the Open Source Collective, and is run entirely by unpaid volunteers.",
+   "missing": false,
+   "qid": "Q11223506",
+   "redirects": {
+    "Brew.sh": [
+     "Redirects from .sh domain names"
+    ],
+    "Homebrew (package management software)": [
+     "Redirects from moves"
+    ],
+    "Homebrew package manager": [],
+    "Linuxbrew": [],
+    "Mac Homebrew": [],
+    "OS X Homebrew": []
+   },
+   "title": "Homebrew (package manager)",
+   "wikidata": []
+  },
+  "Image Packaging System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Image Packaging System</b>, also known as <b>IPS</b>, is a cross-platform package management system created by the OpenSolaris community in coordination with Sun Microsystems. It is used by Solaris 11 and several Illumos-based distributions: OpenIndiana, OmniOS, XStreamOS and a growing number of layered applications, including GlassFish, across a variety of operating system platforms. IPS is currently written in the Python programming language, but a rust implementation intended to succeed it is in progress.",
+   "missing": false,
+   "qid": "Q1631645",
+   "redirects": {},
+   "title": "Image Packaging System",
+   "wikidata": []
+  },
+  "MacPorts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MacPorts</b>, formerly <b>DarwinPorts</b>, is a package manager for macOS and Darwin. It is an open-source software project that aims to simplify the installation of other open source software. It is similar in function to Fink and the BSD ports collections.",
+   "missing": false,
+   "qid": "Q1475706",
+   "redirects": {
+    "DarwinPorts": [],
+    "Darwinports": [],
+    "Macports": [
+     "Redirects from other capitalisations"
+    ],
+    "Macports.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "MacPorts",
+   "wikidata": []
+  },
+  "Ninite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ninite</b> (<span></span>) is a package management system that lets users automatically install popular applications for their Windows operating system. It allows users to make a selection from a list of applications and bundles the selection into a single installer executable. It is free for personal use, while a paid version, Ninite Pro, is available for professional use. Ninite has been featured on <i>Der Standard</i> and <i>PC Magazine</i>.",
+   "missing": false,
+   "qid": "Q4045355",
+   "redirects": {},
+   "title": "Ninite",
+   "wikidata": []
+  },
+  "Nix package manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nix</b> is a cross-platform package manager for Unix and Unix-like systems, with its own functional programming language used to configure those systems. Nix was developed in 2003 by Eelco Dolstra.",
+   "missing": false,
+   "qid": "Q7041957",
+   "redirects": {
+    "Nix (programming language)": [
+     "Redirects to related topics"
+    ],
+    "Nix Package Manager": [
+     "Redirects from other capitalisations"
+    ],
+    "Nix language": [],
+    "Nix package manager": [
+     "Redirects from moves"
+    ],
+    "Nixpkgs": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Nix (package manager)",
+   "wikidata": []
+  },
+  "Npm (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>npm</b> is a package manager for the JavaScript programming language maintained by npm, Inc., a subsidiary of GitHub. npm is the default package manager for the JavaScript runtime environment Node.js and is included as a recommended feature in the Node.js installer.",
+   "missing": false,
+   "qid": "Q7067518",
+   "redirects": {
+    "Flatmap-stream": [],
+    "Is-promise": [],
+    "JavaScript Node": [],
+    "NPM (Software)": [],
+    "Node Package Manager": [],
+    "Npm (package manager)": [],
+    "Npm (software)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Npm, Inc": [],
+    "Npm, Inc.": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Npmjs.com": [
+     "Redirects from .com domain names"
+    ],
+    "Package-lock.json": []
+   },
+   "title": "Npm",
+   "wikidata": [
+    "Node Package Manager"
+   ]
+  },
+  "NuGet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NuGet</b> (pronounced \"New Get\") is a package manager, primarily used for packaging and distributing software written using .NET and the .NET Framework. The Outercurve Foundation initially created it under the name NuPack. Since its introduction in 2010, NuGet has evolved into a larger ecosystem of tools and services, including a free and open-source client application, hosted package servers, and software deployment tools.",
+   "missing": false,
+   "qid": "Q975870",
+   "redirects": {
+    "NUGET": [
+     "Redirects from other capitalisations"
+    ],
+    "Nuget": [
+     "Redirects from other capitalisations"
+    ],
+    "Nuget package manager": []
+   },
+   "title": "NuGet",
+   "wikidata": [
+    "NuPack"
+   ]
+  },
+  "PackageKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PackageKit</b> is a free and open-source suite of software applications designed to provide a consistent and high-level abstraction layer for a number of different package management systems. PackageKit was created by Richard Hughes in 2007, and first embedded in an operating system as a default application in May 2008, with the release of Fedora 9.",
+   "missing": false,
+   "qid": "Q1204382",
+   "redirects": {
+    "Apper": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Gnome-packagekit": [],
+    "KPackageKit": [],
+    "Packagekit": [
+     "Redirects from other capitalisations"
+    ],
+    "Packagekitd": []
+   },
+   "title": "PackageKit",
+   "wikidata": []
+  },
+  "Pip (package manager)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>pip</b> (also known by Python 3's alias <b>pip3</b>) is a package manager (package management system) written in Python and is used to install and manage software packages. The Python Software Foundation recommends using pip to install Python applications and its dependencies during deployment. Pip connects to an online software repository of public packages, named the Python Package Index (PyPI). Pip can be configured to connect to other package repositories (local or remote), provided that they comply to Python Enhancement Proposal 503.",
+   "missing": false,
+   "qid": "Q6541095",
+   "redirects": {
+    "Pip (Python)": [],
+    "Pip (software)": [],
+    "Pip3": [],
+    "Pyinstall": [
+     "Redirects from former names"
+    ],
+    "Python pip": [],
+    "Requirements.txt": []
+   },
+   "title": "Pip (package manager)",
+   "wikidata": []
+  },
+  "Pkgsrc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>pkgsrc</b> (<i>package source</i>) is a package management system for Unix-like operating systems. It was forked from the FreeBSD ports collection in 1997 as the primary package management system for NetBSD. Since then it has evolved independently; in 1999, support for Solaris was added, followed by support for other operating systems.",
+   "missing": false,
+   "qid": "Q310603",
+   "redirects": {},
+   "title": "Pkgsrc",
+   "wikidata": []
+  },
+  "Portage (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Portage</b> is a package management system originally created for and used by Gentoo Linux and also by ChromeOS and Calculate among others.  Portage is based on the concept of ports collections. Gentoo is sometimes referred to as a <i>meta-distribution</i> due to the extreme flexibility of Portage, which makes it operating-system-independent. The Gentoo/Alt project was concerned with using Portage to manage other operating systems, such as BSDs, macOS and Solaris. The most notable of these implementations is the Gentoo/FreeBSD project.",
+   "missing": false,
+   "qid": "Q908542",
+   "redirects": {
+    ".ebuild": [],
+    ".eclass": [],
+    "Ebuild": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Ebuilds": [],
+    "Emerge (Gentoo)": [],
+    "Gentoo FreeBSD": [],
+    "Gentoo/*BSD": [],
+    "Gentoo/ALT": [
+     "Redirects from other capitalisations"
+    ],
+    "Gentoo/Alt": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Gentoo/FreeBSD": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Gentoo/NetBSD": [],
+    "Gentoo/OpenBSD": [],
+    "Portage gentoo": []
+   },
+   "title": "Portage (software)",
+   "wikidata": [
+    "Gentoo Portage"
+   ]
+  },
+  "RPM Package Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RPM</b> (originally <b>Red Hat Package Manager</b>, now a recursive acronym for <b>RPM Package Manager</b>) is a free and open-source package management system.  The name RPM refers to the <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">.rpm</code> file format and the package manager program itself. RPM was intended primarily for Linux distributions; the file format was the baseline package format of the Linux Standard Base.",
+   "missing": false,
+   "qid": "Q492650",
+   "redirects": {
+    ".rpm": [
+     "Redirects from file extensions"
+    ],
+    "DeltaRPM": [],
+    "RPM (file format)": [],
+    "RPM (software)": [],
+    "RPM package": [],
+    "RPM package manager": [
+     "Redirects from other capitalisations"
+    ],
+    "RPM-based": [],
+    "RPM-based Linux distribution": [],
+    "Red Hat Package Manager": [],
+    "Redhat Packet Management": [],
+    "Redhat package manager": [],
+    "Rpm (file format)": [],
+    "Rpm (red hat)": [],
+    "Rpm (software)": [
+     "Redirects from moves"
+    ],
+    "Rpmbuild": [],
+    "SRPM": []
+   },
+   "title": "RPM Package Manager",
+   "wikidata": [
+    "Red Hat Package Manager",
+    "RPM"
+   ]
+  },
+  "RubyGems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RubyGems</b> is a package manager for the Ruby programming language that provides a standard format for distributing Ruby programs and libraries (in a self-contained format called a \"gem\"), a tool designed to easily manage the installation of gems, and a server for distributing them. It was created by Chad Fowler, Jim Weirich, David Alan Black, Paul Brannan and Richard Kilmer in 2004.",
+   "missing": false,
+   "qid": "Q1853420",
+   "redirects": {
+    ".gem": [],
+    "Gem (Ruby)": [],
+    "Gem (software)": [
+     "Redirects from related words"
+    ],
+    "Gemfile": [],
+    "Ruby gems": [],
+    "Rubygem": [],
+    "Rubygems": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "RubyGems",
+   "wikidata": []
+  },
+  "Snap (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Snap</b> is a software packaging and deployment system developed by Canonical for operating systems that use the Linux kernel and the systemd init system. The packages, called <i>snaps</i>, and the tool for using them, <i>snapd</i>, work across a range of Linux distributions and allow upstream software developers to distribute their applications directly to users. Snaps are self-contained applications running in a sandbox with mediated access to the host system.",
+   "missing": false,
+   "qid": "Q22908866",
+   "redirects": {
+    ".snap": [],
+    "Snap (package manager)": [
+     "Redirects from moves"
+    ],
+    "Snap Store": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Snap package": [],
+    "Snap store": [
+     "Redirects to related topics"
+    ],
+    "Snapcraft": [],
+    "Snapcraft.io": [],
+    "Snapd": [
+     "Redirects from subtopics"
+    ],
+    "Snappy (package manager)": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Snappy (software)": [],
+    "Ubuntu Snaps": []
+   },
+   "title": "Snap (software)",
+   "wikidata": []
+  },
+  "Source Mage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Source Mage</b> is a source-based Linux distribution descended from Sorcerer. Components of this operating system are downloaded as source code and compiled locally on the user's computer.",
+   "missing": false,
+   "qid": "Q1196930",
+   "redirects": {
+    "SMGL": [],
+    "Sorcery (package manager)": [],
+    "Source Mage GNU/Linux": [],
+    "Sourcemage": [],
+    "Sourcemage GNU/Linux": []
+   },
+   "title": "Source Mage",
+   "wikidata": []
+  },
+  "Synaptic (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Synaptic</b> is a GTK-based graphical user interface designed for the APT package manager used by the Debian Linux distribution and its derivatives. Synaptic is usually used on systems based on deb packages but can also be used on systems based on RPM packages. It can be used to install, remove and upgrade software packages and to add repositories.",
+   "missing": false,
+   "qid": "Q213057",
+   "redirects": {
+    "Kynaptic": [
+     "Redirects from merges"
+    ],
+    "Synapic Package Manager": [],
+    "Synaptic Package Manager": [],
+    "Synaptic package manager": []
+   },
+   "title": "Synaptic (software)",
+   "wikidata": [
+    "Synaptic"
+   ]
+  },
+  "Urpmi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>urpmi</b> is a package management tool for installing, removing, updating and querying software packages of local or remote (networked) media. It wraps around the RPM Package Manager in the role of a smart package manager. It uses repositories and will resolve dependencies so that the user will not suffer from dependency hell that can happen when using RPM directly. It works with official sources from Mandriva or unofficial sources such as those from the Penguin Liberation Front. It has a graphical front-end: Rpmdrake.",
+   "missing": false,
+   "qid": "Q285780",
+   "redirects": {},
+   "title": "Urpmi",
+   "wikidata": []
+  },
+  "Windows Installer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows Installer</b> (<code>msiexec.exe</code>, formerly named <b>Microsoft Installer</b>, codename <b>Darwin</b>) is a software component and application programming interface (API) of Microsoft Windows, used to install, maintain, and remove software. The installing information, and optionally the related files, are packaged in <i>installation packages</i>, loosely relational databases structured as COM Structured Storages and commonly known as \"MSI files\", from their default filename extensions. The packages with the file extensions <code>mst</code> contain Windows Installer \"Transformation Scripts\", those with the <code>msm</code> extensions contain \"Merge Modules\" and the file extension <code>pcp</code> is used for \"Patch Creation Properties\". Windows Installer contains significant changes from its predecessor, Setup API. New features include a graphical user interface (GUI) framework and automatic generation of the uninstallation sequence. Windows Installer is positioned as an alternative to stand-alone executable installer frameworks such as older versions of InstallShield and Nullsoft Scriptable Install System (NSIS).",
+   "missing": false,
+   "qid": "Q181233",
+   "redirects": {
+    ".msi": [
+     "Redirects connected to a Wikidata item"
+    ],
+    ".msp": [],
+    ".mst": [
+     "Redirects from related words"
+    ],
+    "MSI wrapper": [],
+    "Microsoft Installer": [
+     "Redirects from former names"
+    ],
+    "Microsoft Installer Patch Files": [],
+    "Microsoft Setup": [],
+    "Microsoft Windows Installer": [],
+    "Msiexec": [],
+    "Msiexec.exe": [],
+    "Setup API": [],
+    "Windows installer": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Windows Installer",
+   "wikidata": [
+    "Project Darwin",
+    "Darwin"
+   ]
+  },
+  "Windows Package Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Windows Package Manager</b> (also known as <b>winget</b>) is a free and open-source package manager designed by Microsoft for Windows 10, Windows 11, and Windows Server 2025 with Desktop Experience. It consists of a command-line utility and a set of services for installing applications. Independent software vendors can use it as a distribution channel for their software packages.",
+   "missing": false,
+   "qid": "Q95225611",
+   "redirects": {
+    "AppGet": [
+     "Redirects to sections"
+    ],
+    "WinGet": [],
+    "Winget (command)": []
+   },
+   "title": "Windows Package Manager",
+   "wikidata": [
+    "winget"
+   ]
+  },
+  "Yarn (package manager)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yarn</b> is one of the main JavaScript package managers, initially started in 2016 by Sebastian McKenzie of Facebook Inc. (current Meta Platforms) for the Node.js JavaScript runtime environment. An alternative to the npm package manager, Yarn was created as a collaboration of Facebook (currently Meta), Exponent (currently Expo.dev), Google, and Tilde Inc. to solve consistency, security, and performance problems with large codebases.",
+   "missing": false,
+   "qid": "Q28518314",
+   "redirects": {
+    "Facebook Yarn": [],
+    "Yarn (software)": [],
+    "Yarn package manager": [
+     "Redirects to sections"
+    ],
+    "Yarnpkg": []
+   },
+   "title": "Yarn (package manager)",
+   "wikidata": [
+    "yarn"
+   ]
+  },
+  "Yum (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Yellowdog Updater Modified</b> (<b>YUM</b>) is a free and open-source command-line package-management utility for computers running the Linux operating system using the RPM Package Manager. Though YUM has a command-line interface, several other tools provide graphical user interfaces to YUM functionality.",
+   "missing": false,
+   "qid": "Q625662",
+   "redirects": {
+    "Pirut": [],
+    "Seth Vidal": [],
+    "YUM (software)": [
+     "Redirects from acronyms"
+    ],
+    "Yellow Dog Updater Modified": [],
+    "Yellow Dog Updater, Modified": [
+     "Redirects from moves"
+    ],
+    "Yellow dog Updater": [],
+    "Yellow dog Updater Modified": [],
+    "Yellow dog Updater, Modified": [],
+    "Yellowdog Updater": [],
+    "Yellowdog Updater, Modified": [
+     "Redirects from moves"
+    ],
+    "Yum (.rpm)": [
+     "Redirects from moves"
+    ],
+    "Yum Extender": [],
+    "Yum extender": [],
+    "YumEx": [],
+    "Yumex": []
+   },
+   "title": "Yum (software)",
+   "wikidata": [
+    "Yellow dog Updater, Modified",
+    "Yum",
+    "Yellowdog Updater, Modified",
+    "YUM",
+    "yum (software)"
+   ]
+  },
+  "ZYpp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ZYpp</b> (or <b>libzypp</b>; <i>\"Zen / YaST Packages Patches Patterns Products\"</i>) is a package manager engine that powers Linux applications like Myrlyn, YaST, Zypper and the implementation of PackageKit for openSUSE and SUSE Linux Enterprise. Unlike some more basic package managers, it provides a satisfiability solver to compute package dependencies. It is a free and open-source software project sponsored by SUSE and licensed under the terms of the GNU General Public License v2 or later. ZYpp is implemented mostly in the programming language C++.",
+   "missing": false,
+   "qid": "Q1823191",
+   "redirects": {
+    "Libsolv": [],
+    "Zypp": [
+     "Redirects from other capitalisations"
+    ],
+    "Zypper": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "ZYpp",
+   "wikidata": [
+    "libzypp"
+   ]
   }
  },
  "names": {
+  ".eclass": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  ".msi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  ".msp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "APT package management tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Advanced Packaging Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Apper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "PackageKit"
+  },
+  "Apt-cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Apt-cdrom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Apt-listchanges": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Apt-pinning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Apt-proxy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Apt-zip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Aptdaemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Aptitude debian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aptitude (software)"
+  },
+  "Apturl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "BSD Ports": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FreeBSD Ports"
+  },
+  "Bioconda": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conda (package manager)"
+  },
+  "CPAN.pm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CPAN"
+  },
+  "CPM.cmake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Canopy": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Canopy"
+  },
+  "Common Architecture for Building Applications and Libraries": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Comprehensive Perl Archive Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "CPAN"
+  },
+  "Conda-forge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conda (package manager)"
+  },
+  "Cpanfile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CPAN"
+  },
+  "DPorts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FreeBSD Ports"
+  },
+  "Darwin": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Darwin"
+  },
+  "DarwinPorts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MacPorts"
+  },
+  "Debian Packager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dpkg"
+  },
+  "DeltaRPM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RPM Package Manager"
+  },
+  "Depackage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dpkg"
+  },
+  "Distupgrade": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Dpkg trigger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dpkg"
+  },
+  "Dpkg-deb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dpkg"
+  },
+  "Ebuild": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Ebuilds": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Emdebian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emdebian Grip"
+  },
+  "Facebook Yarn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yarn (package manager)"
+  },
+  "Flatmap-stream": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Npm"
+  },
+  "FreeBSD Ports collection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freshports": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FreeBSD Ports"
+  },
+  "GNU Shepherd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Guix"
+  },
+  "GNU dmd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Guix"
+  },
+  "Gemfile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RubyGems"
+  },
+  "Gentoo/*BSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Gentoo/Alt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Gentoo/FreeBSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Gentoo/NetBSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Gentoo/OpenBSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Gnome-apt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Gnome-packagekit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PackageKit"
+  },
+  "Grip": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Grip"
+  },
+  "Guix System Distribution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "GNU Guix"
+  },
+  "GuixSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Guix"
+  },
+  "Homebrew Cask": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Is-promise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Npm"
+  },
+  "JavaScript Node": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Npm"
+  },
+  "KPackageKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PackageKit"
+  },
   "Kubernetes Helm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Kynaptic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Synaptic (software)"
+  },
+  "MSI wrapper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "Mac Homebrew": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Homebrew (package manager)"
+  },
+  "MetaCPAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CPAN"
+  },
+  "Microsoft Installer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "Microsoft Installer Patch Files": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "Microsoft Setup": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "Microsoft Windows Installer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "Miniconda": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conda (package manager)"
+  },
+  "Msiexec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "Msiexec.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "NuPack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OS X Homebrew": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Homebrew (package manager)"
+  },
+  "Package-lock.json": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Npm"
+  },
+  "PackageManagement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Chocolatey"
+  },
+  "Packagekitd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PackageKit"
+  },
+  "Packagist": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Composer (software)"
+  },
+  "Pirut": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yum (software)"
+  },
+  "Portage gentoo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Portage (software)"
+  },
+  "Project Darwin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pyinstall": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Pip (package manager)"
+  },
+  "Pypt-offline": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Python pip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pip (package manager)"
+  },
+  "RPM-based": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RPM Package Manager"
+  },
+  "RPM-based Linux distribution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RPM Package Manager"
+  },
+  "Red Hat Update Agent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Redhat Packet Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RPM Package Manager"
+  },
+  "Requirements.txt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pip (package manager)"
+  },
+  "Rpmbuild": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RPM Package Manager"
+  },
+  "SRPM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RPM Package Manager"
+  },
+  "Seth Vidal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yum (software)"
+  },
+  "Setup API": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Installer"
+  },
+  "Snap package": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snap (software)"
+  },
+  "Snapcraft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snap (software)"
+  },
+  "Snappy": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Snappy"
+  },
+  "Sources.list": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Sudo apt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Sudo apt-get": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APT (software)"
+  },
+  "Synapic Package Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Synaptic (software)"
+  },
+  "Ubuntu Snaps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snap (software)"
+  },
+  "WebPI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Web Platform Installer"
+  },
+  "Yarnpkg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yarn (package manager)"
+  },
+  "Yellow dog Updater": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yum (software)"
+  },
+  "Yum extender": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yum (software)"
+  },
+  "Yumex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yum (software)"
+  },
+  "mpm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "xdg-app": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Flatpak"
   }
  }
 }

@@ -243,7 +243,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Stacy (auto)
 - Stagen (auto)
 - Stapy (auto)
-- stasis-generator (auto)
+- stasis-generator | Stasis (auto)
 - Stati (auto)
 - static-lite (auto)
 - static-markdown (auto)

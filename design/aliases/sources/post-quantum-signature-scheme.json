@@ -1,0 +1,263 @@
+{
+ "articles": {
+  "BLISS signature scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BLISS</b> (short for Bimodal Lattice Signature Scheme) is a digital signature scheme proposed by Léo Ducas, Alain Durmus, Tancrède Lepoint and Vadim Lyubashevsky in their 2013 paper \"Lattice Signature and Bimodal Gaussians\".",
+   "missing": false,
+   "qid": "Q25305483",
+   "redirects": {
+    "BLISS (cryptography)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "BLISS signature scheme",
+   "wikidata": [
+    "Bimodal Lattice Signature Scheme"
+   ]
+  },
+  "Falcon (signature scheme)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Falcon</b> is a post-quantum signature scheme. It was designed by Thomas Prest, Pierre-Alain Fouque, Jeffrey Hoffstein, Paul Kirchner, Vadim Lyubashevsky, Thomas Pornin, Thomas Ricosset, Gregor Seiler, William Whyte, and Zhenfei Zhang. The name <i>Falcon</i> is an acronym for <i><b>Fa</b>st Fourier <b>l</b>attice-based <b>co</b>mpact signatures over <b>N</b>TRU</i>. It was selected by the NIST at the fourth round of the post-quantum standardisation process and is planned to be standardized under the name <b>FN-DSA</b>, short for FFT (fast-Fourier transform) over NTRU-Lattice-Based Digital Signature Algorithm.",
+   "missing": false,
+   "qid": "Q113993374",
+   "redirects": {
+    "FN-DSA": [
+     "Redirects from short names"
+    ],
+    "Falcon (Signature)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Falcon (signature scheme)",
+   "wikidata": [
+    "Fast Fourier lattice-based compact signatures over NTRU"
+   ]
+  },
+  "GGH signature scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Goldreich-Goldwasser-Halevi (GGH) signature scheme</b> is a digital signature scheme proposed in 1995 and published in 1997, based on solving the closest vector problem (CVP) in a lattice. The signer demonstrates knowledge of a good basis for the lattice by using it to solve CVP on a point representing the message; the verifier uses a bad basis for the same lattice to verify that the signature under consideration is actually a lattice point and is sufficiently close to the message point.",
+   "missing": false,
+   "qid": "Q1515534",
+   "redirects": {},
+   "title": "GGH signature scheme",
+   "wikidata": [
+    "GGH signature scheme"
+   ]
+  },
+  "Lamport signature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>Lamport signature</b> or <b>Lamport one-time signature scheme</b> is a method for constructing a digital signature. Lamport signatures can be built from any cryptographically secure one-way function; usually, a cryptographic hash function is used.",
+   "missing": false,
+   "qid": "Q603296",
+   "redirects": {
+    "Lamport cryptosystem": [],
+    "Lamport scheme": [
+     "Redirects to related topics"
+    ],
+    "Lamport signature scheme": [],
+    "Lamport signatures": [],
+    "Lamport's scheme": [
+     "Redirects to related topics"
+    ],
+    "One-time signature": []
+   },
+   "title": "Lamport signature",
+   "wikidata": []
+  },
+  "Merkle signature scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In hash-based cryptography, the <b>Merkle signature scheme</b> is a digital signature scheme based on Merkle trees (also called hash trees) and one-time signatures such as the Lamport signature scheme. It was developed by Ralph Merkle in the late 1970s and is an alternative to traditional digital signatures such as the Digital Signature Algorithm or RSA. NIST has approved specific variants of the Merkle signature scheme in 2020.",
+   "missing": false,
+   "qid": "Q1921816",
+   "redirects": {
+    "Merkle scheme": [
+     "Redirects to related topics"
+    ],
+    "Merkle signature": [
+     "Redirects to related topics"
+    ],
+    "Merkle signatures": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Merkle signature scheme",
+   "wikidata": []
+  },
+  "NTRUSign": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NTRUSign</b>, also known as the <b>NTRU Signature Algorithm</b>, is an NTRU public-key cryptography digital signature algorithm based on the GGH signature scheme. The original version of NTRUSign was <b>Polynomial Authentication and Signature Scheme</b> (<b>PASS</b>), and was published at CrypTEC'99. The improved version of PASS was named as NTRUSign, and was presented at the rump session of Asiacrypt 2001 and published in peer-reviewed form at the RSA Conference 2003. The 2003 publication included parameter recommendations for 80-bit security. A subsequent 2005 publication revised the parameter recommendations for 80-bit security, presented parameters that gave claimed security levels of 112, 128, 160, 192 and 256 bits, and described an algorithm to derive parameter sets at any desired security level. NTRU Cryptosystems, Inc. patented the algorithm, but all those patents have since expired.",
+   "missing": false,
+   "qid": "Q1796708",
+   "redirects": {},
+   "title": "NTRUSign",
+   "wikidata": [
+    "PASS",
+    "Polynomial Authentication and Signature Scheme"
+   ]
+  },
+  "SPHINCS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SPHINCS<sup>+</sup></b> is a post quantum digital signature scheme that is based on cryptographic hash functions. As a part of the NIST Post-Quantum Cryptography Standardization process, a version of the scheme was elected by the NIST to be the basis of the Stateless Hash-based Digital Signature Algorithm (<b>SLH-DSA</b>) and was standardized as FIPS 205.",
+   "missing": false,
+   "qid": "Q135184606",
+   "redirects": {
+    "FIPS 205": [
+     "Redirects from synonyms"
+    ],
+    "SLH-DSA": [],
+    "SPHINCS": []
+   },
+   "title": "SPHINCS+",
+   "wikidata": []
+  },
+  "Unbalanced oil and vinegar scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>unbalanced oil and vinegar (UOV) scheme</b> is a modified version of the oil and vinegar scheme designed by Jacques Patarin. Both are digital signature protocols. They are forms of multivariate cryptography. The security of this signature scheme is based on an NP-hard mathematical problem. To create and validate signatures, a minimal quadratic equation system must be solved. Solving <span><i>m</i></span> equations with <span><i>n</i></span> variables is NP-hard. While the problem is easy if <span><i>m</i></span> is either much much larger or much much smaller than <span><i>n</i></span>, importantly for cryptographic purposes, the problem is thought to be difficult in the average case when <span><i>m</i></span> and <span><i>n</i></span> are nearly equal, even when using a quantum computer. Multiple signature schemes have been devised based on multivariate equations with the goal of achieving quantum resistance.",
+   "missing": false,
+   "qid": "Q7882354",
+   "redirects": {
+    "UOV": [],
+    "Unbalanced Oil and Vinegar": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Unbalanced oil and vinegar scheme",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Diagonal Reduction Signature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FIPS 205": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from synonyms"
+   ],
+   "redirect": true,
+   "to": "SPHINCS+"
+  },
+  "Fast-Fourier Lattice-based Compact Signatures over NTRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Goldreich-Goldwasser-Halevi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Goldreich-Goldwasser-Halevi (GGH) signature scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hidden Field Equations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hidden Field Equations"
+  },
+  "Lamport cryptosystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lamport signature"
+  },
+  "Lamport signature scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lamport signature"
+  },
+  "Lifted UOV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Module-Lattice-Based Digital Signature Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NTRU Signature Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "One-time signature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lamport signature"
+  },
+  "PASS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Pass"
+  },
+  "Polynomial Authentication and Signature Scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Stateless Hash-Based Digital Signature Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Syndrome Decoding in the Head": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "unbalanced oil and vinegar (UOV) scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

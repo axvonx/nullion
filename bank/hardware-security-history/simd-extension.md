@@ -3,37 +3,37 @@ id: simd-extension · domain: hardware-security-history · status: approved
 > a named SIMD instruction set extension for a processor architecture.
 
 ## Off-by-one
-- SSE | Streaming SIMD Extensions | SSE1 | Katmai New Instructions | KNI (auto)
-- AVX | Advanced Vector Extensions | AVX1 (auto)
+- SSE | Streaming SIMD Extensions | SSE1 | Katmai New Instructions | KNI | Internet Streaming SIMD Extensions (auto)
+- AVX | Advanced Vector Extensions | AVX1 | Gesher New Instructions | Sandy Bridge New Instructions (auto)
 
 ## Works on my machine
 - 3DNow! | 3DNow | 3DNow technology
   note: the exclamation mark is part of the name.
 
 ## Null pointer exception
-- SSE2 | Streaming SIMD Extensions 2 (auto)
+- SSE2 | Streaming SIMD Extensions 2 | Willamette New Instructions (auto)
 - AVX2 | Advanced Vector Extensions 2 | Haswell New Instructions (auto)
-- AVX-512 | Advanced Vector Extensions 512 (auto)
+- AVX-512 | Advanced Vector Extensions 512 | Intel AVX512 (auto)
 - MMX | Multimedia Acceleration eXtensions | multimedia extension | MMX instruction set | MMX technology | Intel MMX (auto)
 - NEON | Arm NEON | advanced simd extension | Advanced SIMD | AdvSIMD | ASIMD (auto)
 - SSE3 | Streaming SIMD Extensions 3 | Prescott New Instructions | PNI (auto)
-- SSE4.1 | Streaming SIMD Extensions 4.1 (auto)
+- SSE4.1 | Streaming SIMD Extensions 4.1 | Penryn New Instructions (auto)
 - SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)
 - SSE4.2 | Streaming SIMD Extensions 4.2 | SSE4 (auto)
 - AVX512F (auto)
 
 ## Memory leak
-- AltiVec | VMX | Velocity Engine (auto)
+- AltiVec | VMX | Velocity Engine | Vector Multimedia Extension (auto)
 
 ## Race condition
 - SVE | scalable vector extension | arm sve (auto)
 - AVX10 | AVX10.1 (auto)
-- SVE2 (auto)
+- SVE2 | Scalable Vector Extension 2 (auto)
 - MVI (auto)
 - Alpha MVI (auto)
 
 ## Heisenbug
-- SSE5 (auto)
+- SSE5 | Streaming SIMD Extensions version 5 (auto)
 - AVX-VNNI-INT8 (auto)
 - AVX-VNNI-INT16 (auto)
 - AVX-IFMA (auto)

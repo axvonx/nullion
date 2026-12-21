@@ -3,7 +3,7 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 > A real LGBTQ+ person notable in computing who has publicly identified as such (Alan Turing, Lynn Conway, Sophie Wilson), as Wikipedia classifies them.
 
 ## Off-by-one
-- Alan Turing | Alan Mathison Turing | Turing (auto)
+- Alan Turing | Alan Mathison Turing | Turing | Alan M. Turing | Turing, A.M. | A. M. Turing | A. Turing | Alan Mathison Turing, OBE, FRS (auto)
 
 ## Null pointer exception
 - Audrey Tang | Tang Feng (auto)
@@ -14,12 +14,12 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Peter Thiel | Thiel | Peter Andreas Thiel (auto)
 - Sam Altman (auto)
 - Emily Gorcenski | Gorcenski (auto)
-- Christopher Wylie (auto)
+- Christopher Wylie | Chris Wylie (auto)
 
 ## Race condition
 - Sophie Wilson | Roger Wilson | Wilson (auto)
 - Zoe Quinn (auto)
-- Kate Starbird (auto)
+- Kate Starbird | Catherine Evelyn Starbird (auto)
 - Pamela Zave | Zave (auto)
 - Sarah Jamie Lewis (auto)
 - Edith Windsor (auto)
@@ -37,7 +37,7 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Tim Gill (auto)
 - Emma Haruka Iwao (auto)
 - Maddy Thorson (auto)
-- Maia Arson Crimew | Crimew (auto)
+- Maia Arson Crimew | Crimew | Maia Crimew (auto)
 - Coraline Ada Ehmke | Coraline Ehmke | Ehmke (auto)
 - Ellen Ullman (auto)
 - Megan Smith (auto)

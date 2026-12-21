@@ -11,19 +11,19 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 ## Null pointer exception
 - BC3 (auto)
 - BC7 | BPTC (auto)
-- ETC1 | Ericsson Texture Compression | ETC (auto)
+- ETC1 | Ericsson Texture Compression | ETC | iPACKMAN (auto)
 - ASTC | Adaptive scalable texture compression | ASTC HDR | ASTC 5x5 SFLOAT | VK_FORMAT_ASTC_5x5_SFLOAT_BLOCK | ASTC 5x5 SRGB | VK_FORMAT_ASTC_5x5_SRGB_BLOCK | ASTC 5x5 UNORM | VK_FORMAT_ASTC_5x5_UNORM_BLOCK | ASTC 5x5x4 SFLOAT | VK_FORMAT_ASTC_5x5x4_SFLOAT_BLOCK_EXT | ASTC 5x5x4 SRGB | VK_FORMAT_ASTC_5x5x4_SRGB_BLOCK_EXT | ASTC 5x5x4 UNORM | VK_FORMAT_ASTC_5x5x4_UNORM_BLOCK_EXT | ASTC 5x5x5 SFLOAT | VK_FORMAT_ASTC_5x5x5_SFLOAT_BLOCK_EXT | ASTC 5x5x5 SRGB | VK_FORMAT_ASTC_5x5x5_SRGB_BLOCK_EXT | ASTC 5x5x5 UNORM | VK_FORMAT_ASTC_5x5x5_UNORM_BLOCK_EXT | ASTC 6x5 SFLOAT | VK_FORMAT_ASTC_6x5_SFLOAT_BLOCK | ASTC 6x5 SRGB | VK_FORMAT_ASTC_6x5_SRGB_BLOCK | ASTC 6x5 UNORM | VK_FORMAT_ASTC_6x5_UNORM_BLOCK | ASTC 6x5x5 SFLOAT | VK_FORMAT_ASTC_6x5x5_SFLOAT_BLOCK_EXT | ASTC 6x5x5 SRGB | VK_FORMAT_ASTC_6x5x5_SRGB_BLOCK_EXT | ASTC 6x5x5 UNORM | VK_FORMAT_ASTC_6x5x5_UNORM_BLOCK_EXT | ASTC 6x6 SFLOAT | VK_FORMAT_ASTC_6x6_SFLOAT_BLOCK | ASTC 6x6 SRGB | VK_FORMAT_ASTC_6x6_SRGB_BLOCK | ASTC 6x6 UNORM | VK_FORMAT_ASTC_6x6_UNORM_BLOCK | ASTC 6x6x5 SFLOAT | VK_FORMAT_ASTC_6x6x5_SFLOAT_BLOCK_EXT | ASTC 6x6x5 SRGB | VK_FORMAT_ASTC_6x6x5_SRGB_BLOCK_EXT | ASTC 6x6x5 UNORM | VK_FORMAT_ASTC_6x6x5_UNORM_BLOCK_EXT | ASTC 6x6x6 SFLOAT | VK_FORMAT_ASTC_6x6x6_SFLOAT_BLOCK_EXT | ASTC 6x6x6 SRGB | VK_FORMAT_ASTC_6x6x6_SRGB_BLOCK_EXT | ASTC 6x6x6 UNORM | VK_FORMAT_ASTC_6x6x6_UNORM_BLOCK_EXT | ASTC 8x5 SFLOAT | VK_FORMAT_ASTC_8x5_SFLOAT_BLOCK | ASTC 4x4 (auto)
-- S3TC | S3 Texture Compression (auto)
+- S3TC | S3 Texture Compression | DXTC | DXTn (auto)
 
 ## Memory leak
 - PVRTC | PowerVR Texture Compression | PVRTC2 (auto)
 
 ## Race condition
 - Basis Universal | BasisU (auto)
-- DXT5 YCoCg (auto)
+- DXT5 YCoCg | YCoCg DXT5 (auto)
 
 ## Heisenbug
-- S2TC (auto)
+- S2TC | Super Simple Texture Compression (auto)
 - BasisLZ (auto)
 - RGB9E5 | R9G9B9E5 (auto)
 - XMD (auto)
@@ -39,11 +39,11 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - BC6H | BPTC float (auto)
 - QTC (auto)
 - UASTC (auto)
-- 3Dc | ATI2 (auto)
+- 3Dc | ATI2 | Block Compression 5 (auto)
 - RGTC | Red Green Texture Compression (auto)
 - LATC | Luminance Alpha Texture Compression (auto)
 - Crunch | CRN | Crunch (DXT1) | RGB Crunched DXT1 | Crunch (ETC1) | RGB Crunched ETC | Crunch (DXT5) | RGBA Crunched DXT5 | Crunch (ETC2A) | RGBA Crunched ETC2 (auto)
-- RGBE (auto)
+- RGBE | Radiance HDR | Radiance RGBE | Radiance RGBE image format (auto)
 - GNF (auto)
 - DXT2 (auto)
 - DXT4 (auto)

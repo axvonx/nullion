@@ -1,0 +1,1108 @@
+{
+ "articles": {
+  "Arnoldi iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical linear algebra, the <b>Arnoldi iteration</b> is an eigenvalue algorithm and an important example of an iterative method.  Arnoldi finds an approximation to the eigenvalues and eigenvectors of general (possibly non-Hermitian) matrices by constructing an orthonormal basis of the Krylov subspace, which makes it particularly useful when dealing with large sparse matrices.",
+   "missing": false,
+   "qid": "Q696822",
+   "redirects": {
+    "Arnoldi decomposition": [],
+    "Arnoldi's algorithm": []
+   },
+   "title": "Arnoldi iteration",
+   "wikidata": []
+  },
+  "Bidiagonalization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bidiagonalization</b> is one of unitary (orthogonal) matrix decompositions such that <b>U</b>* <b>A</b> <b>V</b> = <b>B</b>, where <b>U</b> and <b>V</b> are unitary (orthogonal) matrices; * denotes Hermitian transpose; and <b>B</b> is upper bidiagonal. <b>A</b> is allowed to be rectangular.",
+   "missing": false,
+   "qid": "Q4904167",
+   "redirects": {
+    "Bi-diagonalization": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Bidiagonalization",
+   "wikidata": []
+  },
+  "CUR matrix approximation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b><i>CUR</i> matrix approximation</b> is a set of three matrices <i>C</i>, <i>U</i> and <i>R</i> that, when multiplied together, closely approximate a given matrix. A <i>CUR</i> approximation can be used in the same way as the low-rank approximation of the singular value decomposition (SVD).  <i>CUR</i> approximations are less accurate than the SVD, but they offer two key advantages, both stemming from the fact that the rows and columns come from the original matrix (rather than left and right singular vectors):",
+   "missing": false,
+   "qid": "Q5014719",
+   "redirects": {},
+   "title": "CUR matrix approximation",
+   "wikidata": []
+  },
+  "Cholesky decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, the <b>Cholesky decomposition</b> or <b>Cholesky factorization</b> (pronounced <span></span> <i title=\"English pronunciation respelling\">shə-<span>LES</span>-kee</i>) is a decomposition of a Hermitian, positive-definite matrix into the product of a lower triangular matrix and its conjugate transpose, which is useful for efficient numerical solutions, e.g., Monte Carlo simulations. It was discovered by André-Louis Cholesky for real matrices, and posthumously published in 1924.\nWhen it is applicable, the Cholesky decomposition is roughly twice as efficient as the LU decomposition for solving systems of linear equations.",
+   "missing": false,
+   "qid": "Q515375",
+   "redirects": {
+    "Choleskey decomposition": [],
+    "Choleski decomposition": [],
+    "Choleski factorization": [],
+    "Cholesky algorithm": [
+     "Redirects to sections"
+    ],
+    "Cholesky decomposition computation": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Cholesky decomposition method": [],
+    "Cholesky factorisation": [
+     "Redirects from alternative names"
+    ],
+    "Cholesky factorization": [
+     "Redirects from alternative names"
+    ],
+    "Cholesky method": [
+     "Redirects from alternative names"
+    ],
+    "Cholesky triangle": [],
+    "LDL decomposition": [],
+    "LDLT": [],
+    "LDLT decomposition": []
+   },
+   "title": "Cholesky decomposition",
+   "wikidata": [
+    "Cholesky factorization"
+   ]
+  },
+  "Complete orthogonal decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, the <b>complete orthogonal decomposition</b> is a matrix decomposition. It is similar to the singular value decomposition, but typically somewhat cheaper to compute and in particular much cheaper and easier to update when the original matrix is slightly altered.",
+   "missing": false,
+   "qid": "Q120556719",
+   "redirects": {},
+   "title": "Complete orthogonal decomposition",
+   "wikidata": []
+  },
+  "Crout matrix decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, the <b>Crout matrix decomposition</b> is an LU decomposition which decomposes a matrix into a lower triangular matrix (L), an upper triangular matrix (U) and, although not always needed, a permutation matrix (P). It was developed by Prescott Durand Crout.",
+   "missing": false,
+   "qid": "Q15924432",
+   "redirects": {
+    "Crout decomposition": [],
+    "Crout's Method": [],
+    "Crout's algorithm": [],
+    "Crout's method": []
+   },
+   "title": "Crout matrix decomposition",
+   "wikidata": []
+  },
+  "Dynamic mode decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In data science, <b>dynamic mode decomposition</b> (<b>DMD</b>) is a dimensionality reduction algorithm developed by Peter J. Schmid and Joern Sesterhenn in 2008.\nGiven a time series of data, DMD computes a set of modes, each of which is associated with a fixed oscillation frequency and decay/growth rate.  For linear systems in particular, these modes and frequencies are analogous to the normal modes of the system, but more generally, they are approximations of the modes and eigenvalues of the composition operator (also called the Koopman operator).  Due to the intrinsic temporal behaviors associated with each mode, DMD differs from dimensionality reduction methods such as principal component analysis (PCA), which computes orthogonal modes that lack predetermined temporal behaviors.  Because its modes are not orthogonal, DMD-based representations can be less parsimonious than those generated by PCA.  However, they can also be more physically meaningful because each mode is associated with a damped (or driven) sinusoidal behavior in time.",
+   "missing": false,
+   "qid": "Q5318993",
+   "redirects": {
+    "Dynamic Mode Decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "MpEDMD": [],
+    "MrDMD": []
+   },
+   "title": "Dynamic mode decomposition",
+   "wikidata": [
+    "DMD"
+   ]
+  },
+  "Eigendecomposition of a matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, <b>eigendecomposition</b> (also known as <b>eigenvalue decomposition</b> or <b>EVD</b>) is a factorization of a matrix <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> into a canonical form given by <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mo stretchy=\"false\">=</mo><mi>Q</mi><mi>D</mi><msup><mi>Q</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mo mathvariant=\"sans-serif\" stretchy=\"false\">−</mo><mn>𝟣</mn></mrow></mrow></mrow></msup></mstyle></mrow></math>⁠</span>, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>D</mi></mstyle></mrow></math> is a diagonal matrix containing the eigenvalues of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> on the diagonal, and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi></mstyle></mrow></math> is a matrix whose columns are the corresponding eigenvectors of <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math>⁠</span>. Only diagonalizable matrices can be factorized in this way. When the matrix being factorized is a normal or real symmetric matrix, the decomposition is called \"spectral decomposition\", derived from the spectral theorem.",
+   "missing": false,
+   "qid": "Q194919",
+   "redirects": {
+    "Eigen decomposition": [],
+    "Eigendcomposition": [],
+    "Eigendecomposition": [],
+    "Eigendecomposition (Matrix)": [],
+    "Eigendecomposition (matrix)": [],
+    "Eigenvalue decomposition": [],
+    "GEVP": [],
+    "Generalized eigenvalue problem": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Inverse eigenvalues theorem": [],
+    "Spectral decomposition (Matrix)": []
+   },
+   "title": "Eigendecomposition of a matrix",
+   "wikidata": [
+    "eigenvalue decomposition",
+    "eigen decomposition"
+   ]
+  },
+  "Generalized singular value decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, the <b>generalized singular value decomposition</b> (<b>GSVD</b>) is the name of two different techniques based on the singular value decomposition (SVD). The two versions differ because one version decomposes two matrices (somewhat like the higher-order or tensor SVD) and the other version uses a set of constraints imposed on the left and right singular vectors of a single-matrix SVD.",
+   "missing": false,
+   "qid": "Q5532513",
+   "redirects": {
+    "Generalized singular-value decomposition": [],
+    "Gsvd": []
+   },
+   "title": "Generalized singular value decomposition",
+   "wikidata": [
+    "GSVD"
+   ]
+  },
+  "Hessenberg matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, a <b>Hessenberg matrix</b> is a special kind of square matrix, one that is \"almost\" triangular. To be exact, an <b>upper Hessenberg matrix</b> has zero entries below the first subdiagonal, and a <b>lower Hessenberg matrix</b> has zero entries above the first superdiagonal. They are named after Karl Hessenberg.",
+   "missing": false,
+   "qid": "Q428813",
+   "redirects": {
+    "Hessenberg form": [],
+    "Upper Hessenberg matrix": []
+   },
+   "title": "Hessenberg matrix",
+   "wikidata": []
+  },
+  "Incomplete LU factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical linear algebra, an <b>incomplete LU factorization</b> (abbreviated as <b>ILU</b>) of a matrix is a sparse approximation of the LU factorization often used as a preconditioner.",
+   "missing": false,
+   "qid": "Q1654069",
+   "redirects": {
+    "ILU factorization": [],
+    "Incomplete lu factorization": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Incomplete LU factorization",
+   "wikidata": [
+    "ILU"
+   ]
+  },
+  "Interpolative decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>interpolative decomposition (ID)</b> factors a matrix as the product of two matrices, one of which contains selected columns from the original matrix, and the other of which has a subset of columns consisting of the identity matrix and all its values are no greater than 2 in absolute value.",
+   "missing": false,
+   "qid": "Q18744949",
+   "redirects": {},
+   "title": "Interpolative decomposition",
+   "wikidata": []
+  },
+  "Jordan normal form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, a <b>Jordan normal form</b>, also known as a <b>Jordan canonical form</b>,\nis an upper triangular matrix of a particular form called a Jordan matrix representing a linear operator on a finite-dimensional vector space with respect to some basis. Such a matrix has each non-zero off-diagonal entry equal to 1, immediately above the main diagonal (on the superdiagonal), and with identical diagonal entries to the left and below them.",
+   "missing": false,
+   "qid": "Q838495",
+   "redirects": {
+    "Classical canonical form": [],
+    "Index of an eigenvalue": [
+     "Redirects to sections"
+    ],
+    "Jordan Canonical Form": [],
+    "Jordan Normal": [],
+    "Jordan Normal Form": [
+     "Redirects from other capitalisations"
+    ],
+    "Jordan bases": [],
+    "Jordan basis": [],
+    "Jordan canonical form": [],
+    "Jordan canonical form theorem": [],
+    "Jordan form": []
+   },
+   "title": "Jordan normal form",
+   "wikidata": [
+    "Jordan Canonical Form",
+    "JCF"
+   ]
+  },
+  "Jordan–Chevalley decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, specifically linear algebra, the <b>Jordan–Chevalley decomposition</b>, named after Camille Jordan and Claude Chevalley, expresses a linear operator in a unique way as the sum of two other linear operators which are simpler to understand. Specifically, one part is potentially diagonalisable and the other is nilpotent. The two parts are polynomials in the operator, which makes them behave nicely in algebraic manipulations.",
+   "missing": false,
+   "qid": "Q1631086",
+   "redirects": {
+    "Dunford decomposition": [],
+    "Jordan decomposition in a Lie algebra": [],
+    "Jordan-Chevalley decomposition": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Jordan–Chevalley decomposition",
+   "wikidata": []
+  },
+  "LDL decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, the <b>Cholesky decomposition</b> or <b>Cholesky factorization</b> (pronounced <span></span> <i title=\"English pronunciation respelling\">shə-<span>LES</span>-kee</i>) is a decomposition of a Hermitian, positive-definite matrix into the product of a lower triangular matrix and its conjugate transpose, which is useful for efficient numerical solutions, e.g., Monte Carlo simulations. It was discovered by André-Louis Cholesky for real matrices, and posthumously published in 1924.\nWhen it is applicable, the Cholesky decomposition is roughly twice as efficient as the LU decomposition for solving systems of linear equations.",
+   "missing": false,
+   "qid": "Q515375",
+   "redirects": {
+    "Choleskey decomposition": [],
+    "Choleski decomposition": [],
+    "Choleski factorization": [],
+    "Cholesky algorithm": [
+     "Redirects to sections"
+    ],
+    "Cholesky decomposition computation": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Cholesky decomposition method": [],
+    "Cholesky factorisation": [
+     "Redirects from alternative names"
+    ],
+    "Cholesky factorization": [
+     "Redirects from alternative names"
+    ],
+    "Cholesky method": [
+     "Redirects from alternative names"
+    ],
+    "Cholesky triangle": [],
+    "LDL decomposition": [],
+    "LDLT": [],
+    "LDLT decomposition": []
+   },
+   "title": "Cholesky decomposition",
+   "wikidata": [
+    "Cholesky factorization"
+   ]
+  },
+  "LU decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis and linear algebra, <b>lower–upper</b> (<b>LU</b>) <b>decomposition</b> or <b>factorization</b> factors a matrix as the product of a lower triangular matrix and an upper triangular matrix (see matrix multiplication and matrix decomposition). The product sometimes includes a permutation matrix as well. LU decomposition can be viewed as the matrix form of Gaussian elimination. Computers usually solve square systems of linear equations using LU decomposition, and it is also a key step when inverting a matrix or computing the determinant of a matrix. It is also sometimes referred to as <b>LR</b> decomposition (factors into left and right triangular matrices). The LU decomposition algorithm for general matrices was introduced by the Polish astronomer Tadeusz Banachiewicz in 1938.",
+   "missing": false,
+   "qid": "Q833089",
+   "redirects": {
+    "Doolittle algorithm": [],
+    "Doolittle decomposition": [
+     "Redirects to sections"
+    ],
+    "Gauss decomposition": [],
+    "LDU decomposition": [],
+    "LU Decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "LU factorisation": [
+     "Redirects from synonyms"
+    ],
+    "LU factorization": [
+     "Redirects from duplicated articles",
+     "Redirects from synonyms"
+    ],
+    "LU form": [],
+    "LU-factorization": [],
+    "LUP decomposition": [],
+    "Ldu decomposition": [],
+    "Lu decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "Lu factorization": [],
+    "Lu-factorization": []
+   },
+   "title": "LU decomposition",
+   "wikidata": [
+    "lower–upper decomposition",
+    "LU factorization",
+    "lower–upper factorization"
+   ]
+  },
+  "Lanczos algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Lanczos algorithm</b> is an iterative method devised by Cornelius Lanczos that is an adaptation of power methods to find the <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> \"most useful\" (tending towards extreme highest/lowest) eigenvalues and eigenvectors of an <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math> Hermitian matrix, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> is often but not necessarily much smaller than <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>. Although computationally efficient in principle, the method as initially formulated was not useful, due to its numerical instability.",
+   "missing": false,
+   "qid": "Q366640",
+   "redirects": {
+    "Block Lanczos": [],
+    "Lanczos iteration": [],
+    "Lanczos method": []
+   },
+   "title": "Lanczos algorithm",
+   "wikidata": []
+  },
+  "Matrix factorization (recommender systems)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Matrix factorization</b> is a class of collaborative filtering algorithms used in recommender systems. Matrix factorization algorithms work by decomposing the user-item interaction matrix into the product of two lower dimensionality rectangular matrices. This family of methods became widely known during the Netflix prize challenge due to its effectiveness as reported by Simon Funk in his 2006 blog post, where he shared his findings with the research community. The prediction results can be improved by assigning different regularization weights to the latent factors based on items' popularity and users' activeness.",
+   "missing": false,
+   "qid": "Q55009312",
+   "redirects": {},
+   "title": "Matrix factorization (recommender systems)",
+   "wikidata": []
+  },
+  "Non-negative matrix factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-negative matrix factorization</b> (<b>NMF</b> or <b>NNMF</b>), also <b>non-negative matrix approximation</b> is a group of algorithms in multivariate analysis and linear algebra where a matrix <span><b>V</b></span> is factorized into (usually) two matrices <span><b>W</b></span> and <span><b>H</b></span>, with the property that all three matrices have no negative elements. This non-negativity makes the resulting matrices easier to inspect. Also, in applications such as processing of audio spectrograms or muscular activity, non-negativity is inherent to the data being considered. Since the problem is not exactly solvable in general, it is commonly approximated numerically.",
+   "missing": false,
+   "qid": "Q10843505",
+   "redirects": {
+    "Algorithms for non-negative matrix factorization": [
+     "Redirects to sections"
+    ],
+    "Approximate nonnegative matrix factorization": [],
+    "NNMF": [],
+    "Non-negative matrix decomposition": [],
+    "Nonnegative matrix decomposition": [],
+    "Nonnegative matrix factorization": [],
+    "Online NMF": [
+     "Redirects from merges"
+    ],
+    "Positive matrix factorization": [],
+    "Self modeling curve resolution": []
+   },
+   "title": "Non-negative matrix factorization",
+   "wikidata": [
+    "NMF",
+    "nonnegative matrix factorization",
+    "H"
+   ]
+  },
+  "Polar decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>polar decomposition</b> of a square real or complex matrix <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> is a factorization of the form <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mo stretchy=\"false\">=</mo><mi>U</mi><mi>P</mi></mstyle></mrow></math>, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi></mstyle></mrow></math> is a unitary matrix, and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math> is a positive semi-definite Hermitian matrix (<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi></mstyle></mrow></math> is an orthogonal matrix, and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math> is a positive semi-definite symmetric matrix in the real case), both square and of the same size. It was first introduced by French engineer Léon Autonne in 1902.",
+   "missing": false,
+   "qid": "Q2101158",
+   "redirects": {
+    "Matrix polar decomposition": [],
+    "Polar decomposition theorem": [],
+    "Polar factorization": []
+   },
+   "title": "Polar decomposition",
+   "wikidata": []
+  },
+  "Polynomial matrix spectral factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Polynomial matrix spectral factorization</b> or <b>matrix Fejér–Riesz theorem</b> is a tool used to study the matrix decomposition of polynomial matrices. Polynomial matrices are widely studied in the fields of systems theory and control theory and have seen other uses relating to stable polynomials. In stability theory, Spectral Factorization has been used to find determinantal matrix representations for bivariate stable polynomials and real zero polynomials.",
+   "missing": false,
+   "qid": "Q30688195",
+   "redirects": {
+    "Polynomial Matrix Spectral Factorization": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Polynomial matrix spectral factorization",
+   "wikidata": []
+  },
+  "QR decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, a <b>QR decomposition</b>, also known as a <b>QR factorization</b> or <b>QU factorization</b>, is a decomposition of a matrix <i>A</i> into a product <i>A</i> = <i>QR</i> of an orthonormal matrix <i>Q</i> and an upper triangular matrix <i>R</i>. QR decomposition is often used to solve the linear least squares (LLS) problem and is the basis for a particular eigenvalue algorithm, the QR algorithm.",
+   "missing": false,
+   "qid": "Q653242",
+   "redirects": {
+    "LQ decomposition": [],
+    "QL decomposition": [
+     "Redirects to related topics"
+    ],
+    "QR Decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "QR Factorization": [
+     "Redirects from alternative names"
+    ],
+    "QR factorisation": [],
+    "QR factorization": [
+     "Redirects from alternative names"
+    ],
+    "QRD": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Qr Decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "Qr decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "Qr factorization": [],
+    "RQ decomposition": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "QR decomposition",
+   "wikidata": [
+    "QR factorization"
+   ]
+  },
+  "RRQR factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>RRQR factorization</b> or <b>rank-revealing QR factorization</b> is a matrix decomposition algorithm based on the QR factorization which can be used to determine the rank of a matrix. The singular value decomposition can be used to generate an RRQR, but it is not an efficient method to do so. An RRQR implementation is available in MATLAB.",
+   "missing": false,
+   "qid": "Q7277657",
+   "redirects": {
+    "RRQR Factorization": [
+     "Redirects from other capitalisations"
+    ],
+    "Rank-revealing QR algorithm": [],
+    "Rank-revealing QR factorization": []
+   },
+   "title": "RRQR factorization",
+   "wikidata": [
+    "rank-revealing QR factorization"
+   ]
+  },
+  "Rank factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, given a field <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mi>𝔽</mi></mrow></mstyle></mrow></math>, non-negative integers <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo>,</mo><mi>n</mi></mstyle></mrow></math>, and a matrix <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mo stretchy=\"false\">∈</mo><msup><mrow data-mjx-texclass=\"ORD\"><mi>𝔽</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>m</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math>, a <b>rank decomposition</b> or <b>rank factorization</b> of <span>A</span> is a factorization of <span>A</span> of the form <span><i>A</i> = <i>CF</i></span>, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">∈</mo><msup><mrow data-mjx-texclass=\"ORD\"><mi>𝔽</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>m</mi><mo stretchy=\"false\">×</mo><mi>r</mi></mrow></mrow></msup></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">∈</mo><msup><mrow data-mjx-texclass=\"ORD\"><mi>𝔽</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>r</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math>, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">=</mo><mi data-mjx-texclass=\"OP\" mathvariant=\"normal\">rank</mi><mo>⁡</mo><mi>A</mi></mstyle></mrow></math> is the rank of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q7293212",
+   "redirects": {},
+   "title": "Rank factorization",
+   "wikidata": []
+  },
+  "Schur decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, the <b>Schur decomposition</b> or <b>Schur triangulation</b>, named after Issai Schur, is a matrix decomposition. It allows one to write an arbitrary complex square matrix as unitarily similar to an upper triangular matrix whose diagonal elements are the eigenvalues of the original matrix.",
+   "missing": false,
+   "qid": "Q1064218",
+   "redirects": {
+    "Generalized Schur decomposition": [],
+    "QZ algorithm": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "QZ decomposition": [],
+    "QZ method": [],
+    "Schur factorization": [],
+    "Schur form": [],
+    "Schur triangular form": [],
+    "Schur triangulation": []
+   },
+   "title": "Schur decomposition",
+   "wikidata": []
+  },
+  "Singular value decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, the <b>singular value decomposition</b> (<b>SVD</b>) is a factorization of a real or complex matrix into a rotation, followed by a scaling, followed by another rotation. It generalizes the eigendecomposition of a square normal matrix with an orthonormal eigenbasis to any <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math>⁠</span> matrix. It is related to the polar decomposition, and is a common means for implementing low-rank approximation for matrices.",
+   "missing": false,
+   "qid": "Q420904",
+   "redirects": {
+    "Eckard-Young theorem": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Eckard–Young theorem": [],
+    "Ky Fan norm": [],
+    "Matrix approximation": [],
+    "SV decomposition": [],
+    "SVD (mathematics)": [],
+    "Singular Value Decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "Singular-Value Decomposition": [],
+    "Singular-value decomposition": [
+     "Redirects from moves"
+    ],
+    "Tensor SVD": [],
+    "Truncated singular value decomposition": []
+   },
+   "title": "Singular value decomposition",
+   "wikidata": [
+    "SVD"
+   ]
+  },
+  "Smith normal form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>Smith normal form</b> (sometimes abbreviated <b>SNF</b>) is a normal form that can be defined for any matrix (not necessarily square) with entries in a principal ideal domain (PID).  The Smith normal form of a matrix is diagonal, and can be obtained from the original matrix by multiplying on the left and right by invertible square matrices.  In particular, the integers are a PID, so one can always calculate the Smith normal form of an integer matrix.  The Smith normal form is very useful for working with finitely generated modules over a PID, and in particular for deducing the structure of a quotient of a free module. It is named after the Irish mathematician Henry John Stephen Smith.",
+   "missing": false,
+   "qid": "Q7545384",
+   "redirects": {
+    "Schmidt Normal Form": [],
+    "Schmidt normal form": []
+   },
+   "title": "Smith normal form",
+   "wikidata": []
+  },
+  "Takagi factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In linear algebra, a <b>symmetric matrix</b> is a square matrix that is equal to its transpose. Formally,",
+   "missing": false,
+   "qid": "Q339011",
+   "redirects": {
+    "Autonne-Takagi factorization": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Autonne–Takagi factorization": [],
+    "Complex symmetric matrix": [],
+    "Real symmetric matrix": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Symmetric (matrix)": [],
+    "Symmetric array": [],
+    "Symmetric linear transformation": [],
+    "Symmetric matrices": [
+     "Redirects from plurals"
+    ],
+    "Symmetrizable matrix": [],
+    "Takagi factorization": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Symmetric matrix",
+   "wikidata": []
+  },
+  "Weyr canonical form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, in linear algebra, a <b>Weyr canonical form</b> (or, <b>Weyr form</b> or <b>Weyr matrix</b>) is a square matrix which (in some sense) induces \"nice\" properties with matrices it commutes with. It also has a particularly simple structure and the conditions for possessing a Weyr form are fairly weak, making it a suitable tool for studying classes of commuting matrices. A square matrix is said to be <i>in</i> the Weyr canonical form if the matrix has the structure defining the Weyr canonical form. The Weyr form was discovered by the Czech mathematician Eduard Weyr in 1885.  The Weyr form did not become popular among mathematicians and it was overshadowed by the closely related, but distinct, canonical form known by the name Jordan canonical form. The Weyr form has been rediscovered several times since Weyr’s original discovery in 1885.  This form has been variously called as <i>modified Jordan form,</i> <i>reordered Jordan form,</i> <i>second Jordan form,</i> and <i>H-form</i>. The current terminology is credited to Shapiro who introduced it in a paper published in the American Mathematical Monthly in 1999.",
+   "missing": false,
+   "qid": "Q15984843",
+   "redirects": {
+    "Basic Weyr matrix": [],
+    "Modified Jordan form": [],
+    "Second Jordan form": [],
+    "Weyr characteristic": [],
+    "Weyr form": [],
+    "Weyr matrix": [],
+    "Weyr normal form": []
+   },
+   "title": "Weyr canonical form",
+   "wikidata": [
+    "Weyr characteristic"
+   ]
+  }
+ },
+ "names": {
+  "Approximate nonnegative matrix factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-negative matrix factorization"
+  },
+  "Basic Weyr matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weyr canonical form"
+  },
+  "Bunch–Parlett decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CPQR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Choleskey decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cholesky decomposition"
+  },
+  "Choleski decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cholesky decomposition"
+  },
+  "Choleski factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cholesky decomposition"
+  },
+  "Cholesky triangle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cholesky decomposition"
+  },
+  "Classical canonical form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jordan normal form"
+  },
+  "Dunford decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jordan–Chevalley decomposition"
+  },
+  "EVD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EVD"
+  },
+  "Eckard–Young theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Singular value decomposition"
+  },
+  "Eigendcomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eigendecomposition of a matrix"
+  },
+  "GEVP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eigendecomposition of a matrix"
+  },
+  "GGSVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gauss decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LU decomposition"
+  },
+  "Golub–Kahan–Lanczos bidiagonalization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HALS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Hals"
+  },
+  "ICC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ICC"
+  },
+  "ILU": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ilu"
+  },
+  "ILU factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Incomplete LU factorization"
+  },
+  "Inverse eigenvalues theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eigendecomposition of a matrix"
+  },
+  "JCF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "JCF"
+  },
+  "JNF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Jewish National Fund"
+  },
+  "Jordan Normal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jordan normal form"
+  },
+  "Jordan bases": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jordan normal form"
+  },
+  "Jordan basis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jordan normal form"
+  },
+  "Jordan canonical form theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jordan normal form"
+  },
+  "Jordan decomposition in a Lie algebra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jordan–Chevalley decomposition"
+  },
+  "Ky Fan norm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Singular value decomposition"
+  },
+  "LTLT factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LU form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LU decomposition"
+  },
+  "Matrix approximation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Singular value decomposition"
+  },
+  "Matrix polar decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polar decomposition"
+  },
+  "Modified Jordan form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weyr canonical form"
+  },
+  "MpEDMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic mode decomposition"
+  },
+  "MrDMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic mode decomposition"
+  },
+  "NNMF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-negative matrix factorization"
+  },
+  "Non-negative matrix decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-negative matrix factorization"
+  },
+  "ONMF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Online NMF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Non-negative matrix factorization"
+  },
+  "Parlett–Reid decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Polar decomposition theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polar decomposition"
+  },
+  "Positive matrix factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-negative matrix factorization"
+  },
+  "QRD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "QR decomposition"
+  },
+  "QU factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RRLU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SNF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SNF"
+  },
+  "SV decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Singular value decomposition"
+  },
+  "Schmidt normal form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Smith normal form"
+  },
+  "Schur triangular form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Schur decomposition"
+  },
+  "Schur triangulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Schur decomposition"
+  },
+  "Second Jordan form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weyr canonical form"
+  },
+  "Self modeling curve resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-negative matrix factorization"
+  },
+  "TSVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tensor SVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Singular value decomposition"
+  },
+  "Tomasi–Kanade decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Weyr characteristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weyr canonical form"
+  },
+  "Weyr matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weyr canonical form"
+  },
+  "Weyr normal form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weyr canonical form"
+  },
+  "biased SVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "column-pivoted QR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "convex non-negative matrix factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lower–upper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lower–upper factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "matrix Fejér–Riesz theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "modified Cholesky factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "non-negative matrix approximation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "orthogonal non-negative matrix factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rank-revealing LU decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "semi-nonnegative matrix factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tridiagonal decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

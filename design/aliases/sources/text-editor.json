@@ -1,5 +1,809 @@
 {
  "articles": {
+  "Acme (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Acme</b> is a text editor and graphical shell from the Plan 9 from Bell Labs operating system, designed and implemented by Rob Pike. It can use the Sam command language. The design of the interface was influenced by Oberon. It is different from other editing environments in that it acts as a 9P server. A distinctive element of the user interface is mouse chording.",
+   "missing": false,
+   "qid": "Q341970",
+   "redirects": {
+    "Acme (Plan 9)": [],
+    "Acme (editor)": []
+   },
+   "title": "Acme (text editor)",
+   "wikidata": []
+  },
+  "Alphatk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Alphatk</b> was a text editor that was originally inspired by the Mac OS-only editor, \"Alpha\", which was written in C, but Alphatk was rewritten in Tcl to run on any platform that Tk runs on.",
+   "missing": false,
+   "qid": "Q4735278",
+   "redirects": {},
+   "title": "Alphatk",
+   "wikidata": []
+  },
+  "Apostrophe (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apostrophe</b> (formerly known as <b>UberWriter</b>) is an open-source, minimalist Markdown text editor, developed by Wolf Vollprecht. It was originally created for the Ubuntu App Showdown, and has since received recognition as one of the <i>Top 10 Ubuntu Apps of 2012</i>.",
+   "missing": false,
+   "qid": "Q17085299",
+   "redirects": {
+    "UberWriter": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Wolf Vollprecht": [
+     "Redirects from people"
+    ]
+   },
+   "title": "Apostrophe (text editor)",
+   "wikidata": [
+    "UberWriter"
+   ]
+  },
+  "Atom (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Atom</b> is a discontinued free and open-source text and source-code editor for macOS, Linux, and Windows with support for plug-ins written in JavaScript, and embedded Git control. Developed by GitHub, Atom was released on June 25, 2015.",
+   "missing": false,
+   "qid": "Q16766305",
+   "redirects": {
+    "Atom (IDE)": [
+     "Redirects from other disambiguation"
+    ],
+    "Atom (editor)": [],
+    "Atom (software)": [
+     "Redirects from other disambiguation"
+    ],
+    "Atom Editor": [],
+    "Atom editor": [],
+    "Atom text editor": [
+     "Redirects from long names"
+    ],
+    "Atom.io": [],
+    "GitHub Atom": []
+   },
+   "title": "Atom (text editor)",
+   "wikidata": [
+    "Editor"
+   ]
+  },
+  "BBEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BBEdit</b> is a proprietary text editor made by Bare Bones Software, originally developed for Macintosh System Software 6, and currently supporting macOS.",
+   "missing": false,
+   "qid": "Q795617",
+   "redirects": {
+    "BB Edit": [],
+    "BBEdit Light": [],
+    "BBEdit Lite": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from products",
+     "Redirects with history"
+    ],
+    "BBedit": [
+     "Redirects from other capitalisations"
+    ],
+    "Bbedit": [
+     "Redirects from other capitalisations"
+    ],
+    "Cocoa BBEdit": [],
+    "TextWrangler": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to related topics"
+    ],
+    "Textwrangler": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "BBEdit",
+   "wikidata": []
+  },
+  "Bluefish (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bluefish</b> is a free and open-source software and an advanced source code editor with a variety of tools for programming and website development. It supports editing source code such as C, JavaScript, Java, PHP, Python, and as well as markup languages such as HTML, YAML, and XML. It is available for many platforms, including Linux, macOS, and Windows, and can be used via integration with GNOME or run as a stand-alone application. Designed as a compromise between plain text editors and full programming IDEs, Bluefish is lightweight, fast and easy to learn, while providing many IDE features. Bluefish was one of the first source code editors on the Linux desktop. It has been translated into 17 languages. The source code is available under the GNU General Public License.",
+   "missing": false,
+   "qid": "Q651027",
+   "redirects": {},
+   "title": "Bluefish (software)",
+   "wikidata": []
+  },
+  "Brackets (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Brackets</b> is a discontinued free and open-source source code editor focused on web development. It was created by Adobe, is written in JavaScript, HTML and CSS, and is licensed under the MIT License. It runs on macOS, Windows and Linux. Its best-known features were Live Preview, which pushes edits to a browser as the user types, and Quick Edit, which opens related code inline.",
+   "missing": false,
+   "qid": "Q4683967",
+   "redirects": {
+    "Adobe Brackets": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Brackets.io": []
+   },
+   "title": "Brackets (text editor)",
+   "wikidata": [
+    "Adobe Brackets"
+   ]
+  },
+  "Brief (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Brief</b> (stylized <b>BRIEF</b> or <b>B.R.I.E.F.</b>, a backronym for Basic Reconfigurable Interactive Editing Facility), is a once-popular programmer's text editor in the 1980s and early 1990s. It was originally released for MS-DOS, then IBM OS/2 and Microsoft Windows. The <i>Brief</i> interface and functionality live on, including via the SourceForge GRIEF editor.",
+   "missing": false,
+   "qid": "Q4967008",
+   "redirects": {},
+   "title": "Brief (text editor)",
+   "wikidata": [
+    "Basic Re-configurable Interactive Editing Facility",
+    "B.R.I.E.F.",
+    "Brief"
+   ]
+  },
+  "CANDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CANDE</b> (Command AND Edit) is a command line shell and text editor on the MCP (Master Control Program) operating system which runs on the Unisys Clearpath series of mainframes.  Originally implemented on Burroughs large systems, it has a range of features for interacting with the operating system execution environment, focused on executing, editing and compiling programs, and creating, copying, moving, renaming, and deleting files in general.",
+   "missing": false,
+   "qid": "Q5008704",
+   "redirects": {
+    "Darrel F. High": []
+   },
+   "title": "CANDE",
+   "wikidata": []
+  },
+  "Cooledit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adobe Audition</b> is a digital audio workstation developed by Adobe Inc. featuring both a multitrack, non-destructive mix/edit environment and a destructive-approach waveform editing view.",
+   "missing": false,
+   "qid": "Q360044",
+   "redirects": {
+    "Adobe Au": [
+     "Redirects from abbreviations"
+    ],
+    "Adobe audition": [
+     "Redirects from other capitalisations"
+    ],
+    "Audition cc": [],
+    "Cool Edit": [
+     "Redirects to embedded anchors"
+    ],
+    "Cool Edit Pro": [
+     "Redirects to embedded anchors"
+    ],
+    "CoolEdit": [],
+    "Cooledit": []
+   },
+   "title": "Adobe Audition",
+   "wikidata": [
+    "Cool Edit Pro",
+    "Cool Edit",
+    "CoolEdit",
+    "Audition CC",
+    "Adobe Audition CC",
+    "Adobe Audio",
+    "Audition"
+   ]
+  },
+  "Crimson Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Crimson Editor</b> is a freeware text editor for Microsoft Windows. It is typically used as a source code editor and HTML editor. The author was Ingyu Kang.",
+   "missing": false,
+   "qid": "Q2591922",
+   "redirects": {
+    "Emerald Editor": []
+   },
+   "title": "Crimson Editor",
+   "wikidata": []
+  },
+  "CygnusEd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CygnusEd</b> is a text editor for the AmigaOS and MorphOS. It was first developed in 1986-1987 by Bruce Dawson, Colin Fox and Steve LaRocque who were working for CygnusSoft Software. It was the first Amiga text editor with an undo/redo feature and one of the first Amiga programs that had an AREXX scripting port by which it was possible to integrate the editor with AREXX enabled C compilers and build a semi-integrated development environment. Many Amiga programmers grew up with CygnusEd and a considerable part of the Amiga software library was created with CygnusEd.",
+   "missing": false,
+   "qid": "Q5199203",
+   "redirects": {},
+   "title": "CygnusEd",
+   "wikidata": []
+  },
+  "DEC SED": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DEC SED</b> was a multiplatform text editor for TOPS-10, TOPS-20 and VMS written in the early 1980s by A. Christopher Hall.",
+   "missing": false,
+   "qid": "Q5204789",
+   "redirects": {
+    "DEC SED (text editor)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "DEC SED",
+   "wikidata": []
+  },
+  "E (1970s text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>E</b> is a text editor originally developed at the Stanford AI Lab in the 1970s for the WAITS operating system.",
+   "missing": false,
+   "qid": "Q598156",
+   "redirects": {
+    "E (text editor)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "E (1970s text editor)",
+   "wikidata": [
+    "E editor"
+   ]
+  },
+  "EDT (Digital)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EDT</b> is a character-based text editor from Digital Equipment Corporation (DEC) running on PDP-11 (RSX-11, RSTS/E\nand RT-11), and later for its OpenVMS operating system. It can respond to single keystrokes, and uses function keys to implement commands to the editor. EDT was introduced originally as a line-mode editor.  The screen mode was developed first as the Keyboard Editor (KED) on RT-11 as part of the FMS-11 project by Darrell Duffy; EDT on the other operating systems was then enhanced to be compatible with KED.",
+   "missing": false,
+   "qid": "Q5322881",
+   "redirects": {},
+   "title": "EDT (Digital)",
+   "wikidata": []
+  },
+  "EVE (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EVE</b> (introduced as the <b>Extensible VAX Editor</b>, later as the <i>Extensible</i> Versatile <i>Editor</i>) is a flexible text editor that is part of the VMS operating system. EVE is implemented by using the Text Processing Utility (TPU).",
+   "missing": false,
+   "qid": "Q5324604",
+   "redirects": {
+    "EVE (VMS)": [],
+    "Extensible VAX Editor": [],
+    "Extensible Versatile Editor": []
+   },
+   "title": "EVE (text editor)",
+   "wikidata": []
+  },
+  "Edinburgh Compatible Context Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ECCE (the Edinburgh Compatible Context Editor)</b> is a text editor for computing systems and operating environments that support a command line interface. It is an original command set which is logical and regular. It was written in the 1960s by Hamish Dewar, an experienced compiler writer that used this skill to design a command-set which could be easily parsed and coded to allow complex commands to be built up - a technique similar to threaded code in the Forth environment. The current ECCE release is licensed under the BSD License, recoded into C and released by Graham Toal in 2007.",
+   "missing": false,
+   "qid": "Q65083008",
+   "redirects": {},
+   "title": "Edinburgh Compatible Context Editor",
+   "wikidata": []
+  },
+  "Editra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Editra</b> is a cross-platform, open-source text editor, released under a wxWindows license. It is written by Cody Precord in Python, and it was first publicly released in June 2007. As of November 2011 the project is in alpha development phase, but \"stable\" builds are available for download. Editra has gained notability for being a text editor incorporated in Ren'Py. No builds have been released since 2013, and the domain of the project site has lapsed as of at least May 2026.",
+   "missing": false,
+   "qid": "Q5338746",
+   "redirects": {},
+   "title": "Editra",
+   "wikidata": []
+  },
+  "Edlin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Edlin</b> is a line editor, and the only text editor provided with early versions of IBM PC DOS, MS DOS and OS/2. Although superseded in MS-DOS 5.0 and later by the full screen MS DOS Editor, and by Notepad in Microsoft Windows, it continued to be included in the 32 bit versions of Microsoft operating systems up to Windows Server 2008 and Windows 10. While Edlin itself was discontinued with the death of 32 bit Windows, Microsoft later revived the concept of a terminal focused editor in 2025 by releasing an open-source, modern command line editor called \"Edit\" for Windows 11.",
+   "missing": false,
+   "qid": "Q648402",
+   "redirects": {
+    "EDLIN": [
+     "Redirects from other capitalisations"
+    ],
+    "EDLIN.COM": [
+     "Redirects from filenames"
+    ]
+   },
+   "title": "Edlin",
+   "wikidata": []
+  },
+  "Elvis (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Elvis</b> is an enhanced clone of the vi text editor, first released in January 1990. It introduced several new features, including syntax highlighting and built-in support for viewing nroff and HTML documents. Elvis is written by Steve Kirkendall and is distributed under the Clarified Artistic License (ClArtistic) which is used by Perl and is a GPL-compatible free software license.",
+   "missing": false,
+   "qid": "Q2631227",
+   "redirects": {
+    "Elvis text editor": [
+     "Redirects from long names"
+    ],
+    "Jelvis": []
+   },
+   "title": "Elvis (text editor)",
+   "wikidata": []
+  },
+  "EmEditor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EmEditor</b> is a lightweight extensible commercial text editor for Microsoft Windows. It was developed by Emurasoft, Inc. It includes full Unicode support, 32-bit and 64-bit builds, syntax highlighting, find and replace with regular expressions, vertical selection editing, editing of large files (up to 248 GB or 2.1 billion lines), and is extensible via plugins and scripts. The software has free trial and after that it downgrades to free version, which still can handle huge files and regex.",
+   "missing": false,
+   "qid": "Q1050703",
+   "redirects": {
+    "Emeditor": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "EmEditor",
+   "wikidata": []
+  },
+  "Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Emacs</b> (<span> <span></span></span>), originally named <b>EMACS</b> (an acronym for \"Editor Macros\"), is a family of text editors that are characterized by their extensibility. The manual for the most widely used variant, GNU Emacs, describes it as \"the extensible, customizable, self-documenting, real-time display editor\". Development of the first Emacs began in the mid-1970s, and work on GNU Emacs, directly descended from the original, is ongoing; its latest version is 31.1 <span typeof=\"mw:File/Frameless\"></span>, released 24 August 2026.",
+   "missing": false,
+   "qid": "Q189722",
+   "redirects": {
+    "EMACS": [
+     "Redirects from other capitalisations"
+    ],
+    "EMacs": [
+     "Redirects from other capitalisations"
+    ],
+    "Editor MACroS": [],
+    "Editor Macros": [],
+    "Emacs Pinky": [
+     "Redirects to sections"
+    ],
+    "Emacs mode": [],
+    "EmacsWiki": [],
+    "Emacsen": [],
+    "Escape meta alt control shift": [],
+    "Hey Emacs": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Init.el": [],
+    "Meadow (programming)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Psychoanalyze-pinhead": []
+   },
+   "title": "Emacs",
+   "wikidata": [
+    "EMACS",
+    "Editor MACroS",
+    "MIT TECO EMACS",
+    "Emacs family editors",
+    "Emacs family of text editors"
+   ]
+  },
+  "Epsilon (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Epsilon</b> is a programmer's text editor modelled after Emacs. It resembles Emacs not only in its default keybindings and layout, but also in the fact that it has a Turing-complete extension language in which much of its functionality is implemented. EEL (Epsilon Extension Language) is a dialect of C rather than a dialect of Lisp. Epsilon runs on MS-DOS compatible operating systems, Microsoft Windows, Linux, FreeBSD, Mac OS X and OS/2.",
+   "missing": false,
+   "qid": "Q5383949",
+   "redirects": {
+    "Epsilon text editor": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Epsilon (text editor)",
+   "wikidata": []
+  },
+  "Ex (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ex</b> (short for <i>extended</i>) is a line editor based on and intended as an improvement to ed, the original Unix editor. Today, it is standardized by POSIX.",
+   "missing": false,
+   "qid": "Q284328",
+   "redirects": {
+    "Ex (Unix)": [],
+    "Ex (editor)": [],
+    "Ex mode": [],
+    "Ex text editor": []
+   },
+   "title": "Ex (text editor)",
+   "wikidata": []
+  },
+  "Freemacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Freemacs</b> is a small, programmable computer text editor for MS-DOS with some degree of compatibility with GNU Emacs. Written by Russ Nelson and later maintained by Jim Hall, Freemacs is currently distributed under the GPL-1.0-only license in the FreeDOS project.",
+   "missing": false,
+   "qid": "Q3087345",
+   "redirects": {
+    "FreeMACS": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Freemacs",
+   "wikidata": [
+    "Mint Is Not Trac",
+    "MINT"
+   ]
+  },
+  "GNOME Text Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNOME Text Editor</b> is the default text editor for the GNOME desktop environment. The program is a free and open-source graphical text editor included as part of the GNOME Core Applications. GNOME Text Editor has been the default text editor for GNOME since GNOME version 42, which was released in March 2022. GNOME Text Editor replaces gedit as GNOME's default text editor, and was created due to the GNOME developers' intention of having all of their programs comply with the GNOME Human interface guidelines (HIG). The adherence to their HIG is done by using the libadwaita library, and making gedit compliant with that would have required an extensive rewrite of gedit's code, so a new program was written from scratch instead.",
+   "missing": false,
+   "qid": "Q114258073",
+   "redirects": {},
+   "title": "GNOME Text Editor",
+   "wikidata": []
+  },
+  "GNU nano": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNU nano</b> is a text editor for Unix-like computing systems or operating environments using a command line interface. It emulates the Pico text editor, part of the Pine email client, and also provides additional functionality. Unlike Pico, nano is licensed under the GNU General Public License (GPL). Released as free software by Chris Allegretta in 1999, nano became part of the GNU Project in 2001. The logo resembles the lowercase form of the Greek letter Eta (η).",
+   "missing": false,
+   "qid": "Q306101",
+   "redirects": {
+    "GNU Nano": [],
+    "Gnu nano": [
+     "Redirects from other capitalisations"
+    ],
+    "Nano (editor)": [],
+    "Nano (software)": [],
+    "Nano (text editor)": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Nano text editor": [
+     "Redirects from alternative names",
+     "Redirects from long names"
+    ]
+   },
+   "title": "GNU nano",
+   "wikidata": [
+    "nano",
+    "Nano",
+    "TIP",
+    "TIP Isn't Pico"
+   ]
+  },
+  "GPHPedit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>gPHPedit</b> is a discontinued UTF-8-compatible IDE for web development in PHP using the GNOME desktop environment. gPHPedit is built using Scintilla. It was originally written by Andy Jeffries, and was maintained by Anoop John. It is similar to gedit with the difference that it is designed for PHP and HTML text editing. The last version is 0.9.91, released on July 5, 2006. It is free software licensed under the terms of the GNU General Public License (GPL).",
+   "missing": false,
+   "qid": "Q165579",
+   "redirects": {},
+   "title": "GPHPedit",
+   "wikidata": []
+  },
+  "Geany": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Geany</b> (<span></span>  <i title=\"English pronunciation respelling\"><span>JEE</span>-<span>NEE</span></i>) is a free and open-source lightweight GUI text editor using Scintilla and GTK, including basic IDE features. It is designed to have short load times, with limited dependency on separate packages or external libraries on Linux. It has been ported to a wide range of operating systems, such as BSD, Linux, macOS, Solaris and Windows. The Windows port lacks an embedded terminal window.",
+   "missing": false,
+   "qid": "Q1122464",
+   "redirects": {
+    "Geany (computer program)": [],
+    "Geany (computer software)": [],
+    "Geany (software)": [],
+    "Geany.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Geany",
+   "wikidata": []
+  },
+  "Gedit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>gedit</b> (<span></span> or <span></span>) is a text editor designed for the GNOME desktop environment. It was GNOME's default text editor and part of the GNOME Core Applications until GNOME version 42 in March 2022, which changed the default text editor to GNOME Text Editor. Designed as a general-purpose text editor, gedit emphasizes simplicity and ease of use, with a clean and simple GUI, according to the philosophy of the GNOME project. It includes tools for editing source code and structured text such as markup languages. It is free and open-source software under the GNU General Public License version 2 or later.",
+   "missing": false,
+   "qid": "Q194501",
+   "redirects": {
+    "GEdit": [],
+    "Gnome-text-editor": []
+   },
+   "title": "Gedit",
+   "wikidata": [
+    "Gedit",
+    "GEdit"
+   ]
+  },
+  "Gobby": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gobby</b> is a free software collaborative real-time editor available on Windows and Unix-like platforms. (It runs on Mac OS X using Apple's X11.app.)  It was initially released in June 2005 by the 0x539 dev group (the hexadecimal value 0x539 is equal to 1337 in decimal). Gobby uses GTK+ for its GUI widgets.",
+   "missing": false,
+   "qid": "Q1533493",
+   "redirects": {},
+   "title": "Gobby",
+   "wikidata": []
+  },
+  "Gosling Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gosling Emacs</b> (often shortened to \"Gosmacs\" or \"gmacs\") is a discontinued Emacs implementation written in 1981 by James Gosling in C.",
+   "missing": false,
+   "qid": "Q1099561",
+   "redirects": {
+    "Gmacs": [],
+    "Gosmacs": [],
+    "Mocklisp": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Unipress Emacs": []
+   },
+   "title": "Gosling Emacs",
+   "wikidata": []
+  },
+  "Hemlock (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hemlock</b> is a free Emacs text editor for most POSIX-compliant Unix systems. It follows the tradition of the Lisp Machine editor ZWEI and the ITS/TOPS-20 implementation of Emacs, but differs from XEmacs or GNU Emacs, the most popular Emacs variants, in that it is written in Common Lisp rather than Emacs Lisp and C—although it borrows features from the later editors. Hemlock was originally written by the CMU Spice project in Spice Lisp (later renamed to CMU Common Lisp) for the PERQ computer.",
+   "missing": false,
+   "qid": "Q3130207",
+   "redirects": {
+    "Hemlock (editor)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Hemlock (text editor)",
+   "wikidata": []
+  },
+  "IA Writer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>iA Writer</b> is a text editor developed by Information Architects (iA). It was first released on September 22, 2010, for iOS, followed by a macOS version on May 28, 2011, and a Microsoft Windows version in 2018, funded via a Kickstarter campaign. An Android version was launched on August 7, 2020, but was later discontinued due to changes in Google API policies.",
+   "missing": false,
+   "qid": "Q5968467",
+   "redirects": {},
+   "title": "IA Writer",
+   "wikidata": []
+  },
+  "JED (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JED</b> is a text editor that is heavily extensible by the S-Lang programming language and library. It is available for all major operating systems, among others. JED's extensible nature allows for many plug-ins or extensions, which are called 'modes' in JED and emacs, ranging from programming language-specific keybindings to primitive web browsers. JED's git repository receives irregular updates ranging from months to weeks in between.",
+   "missing": false,
+   "qid": "Q467413",
+   "redirects": {},
+   "title": "JED (text editor)",
+   "wikidata": []
+  },
+  "JEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>jEdit</b> is a free and open-source text editor available under GPL-2.0-or-later. It is written in Java and runs on any operating system with Java support, including BSD, Linux, macOS and Windows.",
+   "missing": false,
+   "qid": "Q292976",
+   "redirects": {
+    "Jedit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JEdit",
+   "wikidata": []
+  },
+  "JOVE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JOVE</b> (<i>Jonathan's Own Version of Emacs</i>) is an open-source, Emacs-like text editor, primarily intended for Unix-like operating systems. It also supports MS-DOS and Microsoft Windows. JOVE was inspired by Gosling Emacs but is much smaller and simpler, lacking Mocklisp. It was originally created in 1983 by Jonathan Payne while at Lincoln-Sudbury Regional High School in Massachusetts, United States,  on a PDP-11 minicomputer.\nJOVE was distributed with several releases of BSD Unix, including 2.9BSD, 4.3BSD-Reno and 4.4BSD-Lite2.",
+   "missing": false,
+   "qid": "Q3156938",
+   "redirects": {
+    "Jonathan Payne": [
+     "Redirects from people",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "JOVE",
+   "wikidata": [
+    "Jonathan's Own Version of Emacs"
+   ]
+  },
+  "Jedit X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jedit X</b> is a commercial text editor made in Japan by Artman21. It is a complete re-write of Jedit 4.0 in the Cocoa API. Jedit has been around since 1995 and is a general purpose text editor, with extra features related to supporting the Japanese language. It is available in both English and Japanese localizations.",
+   "missing": false,
+   "qid": "Q6172803",
+   "redirects": {},
+   "title": "Jedit X",
+   "wikidata": []
+  },
+  "Joe's Own Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JOE</b> or <b>Joe's Own Editor</b> is an ncurses-based text editor for Unix systems, available under the GPL.  It is designed to be easy to use.",
+   "missing": false,
+   "qid": "Q1691315",
+   "redirects": {
+    "DEADJOE": [],
+    "Jmacs": [],
+    "Joe (editor)": [],
+    "Joe (text editor)": [],
+    "Joe editor": [],
+    "Joe text editor": [],
+    "Jpico": [],
+    "Jstar": [],
+    "Rjoe": []
+   },
+   "title": "Joe's Own Editor",
+   "wikidata": [
+    "JOE"
+   ]
+  },
+  "KWrite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KWrite</b> is a lightweight text editor developed by the KDE free software community. Since K Desktop Environment 3, Kwrite has been based on the Kate text editor and the KParts framework, allowing it to use many of Kate's features.",
+   "missing": false,
+   "qid": "Q742712",
+   "redirects": {
+    "Kwrite": [
+     "Redirects from other capitalisations"
+    ],
+    "Kwrite (text editor)": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "KWrite",
+   "wikidata": []
+  },
+  "Kakoune": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kakoune</b> (<span>French:</span> <span lang=\"fr-Latn-NC-fonipa\">[kakun]</span>) is a modal screen-based text editor program created in 2011 by French programmer Maxime Coste. The editor is heavily inspired by the classic vi by Bill Joy, as well as its successor Vim by Bram Moolenaar.",
+   "missing": false,
+   "qid": "Q28974962",
+   "redirects": {},
+   "title": "Kakoune",
+   "wikidata": [
+    "kakoune",
+    "kak"
+   ]
+  },
+  "Kate (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>KDE Advanced Text Editor</b>, or <b>Kate</b>, is a free and open-source source code editor developed by the KDE free software community. It has been a part of KDE Software Compilation since version 2.2, which was first released in 2001. Intended for software developers, it features syntax highlighting, code folding, customizable layouts, multiple cursors and selections, regular expression support, and extensibility via plugins.",
+   "missing": false,
+   "qid": "Q261933",
+   "redirects": {
+    "Kate (computing)": [],
+    "Kate (editor)": [],
+    "Kate (software)": [],
+    "Kate editor": [],
+    "Kate text editor": [
+     "Redirects from modifications"
+    ],
+    "Kate the Cyber Woodpecker": [],
+    "Kate the woodpecker": []
+   },
+   "title": "Kate (text editor)",
+   "wikidata": [
+    "Kate (computing)",
+    "Kate text editor",
+    "Kate (editor)",
+    "Kate (software)",
+    "Kate editor",
+    "Kate the woodpecker",
+    "Kate the Cyber Woodpecker"
+   ]
+  },
+  "Kile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kile</b> is a TeX/LaTeX editor to edit TeX/LaTeX source code. It runs on Unix-like systems including Mac OS X and Linux, as well as Microsoft Windows via the KDE on Windows initiative, with the Qt and KDE libraries installed.",
+   "missing": false,
+   "qid": "Q1332666",
+   "redirects": {},
+   "title": "Kile",
+   "wikidata": []
+  },
+  "Komodo Edit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Komodo Edit</b> is a free and open source text editor for dynamic programming languages. It was introduced in January 2007 to complement ActiveState's commercial Komodo IDE. As of version 4.3, Komodo Edit is built atop the Open Komodo project. Komodo IDE is no longer supported and maintained by developers for Python.",
+   "missing": false,
+   "qid": "Q1265324",
+   "redirects": {
+    "Active Tcl": [],
+    "ActiveDVD": [],
+    "ActiveState Komodo": [
+     "Redirects from moves"
+    ],
+    "Activestate komodo": [
+     "Redirects from other capitalisations"
+    ],
+    "Komodo Edit (software)": [
+     "Redirects from unnecessary disambiguation",
+     "Redirects with history"
+    ],
+    "Open Komodo": [],
+    "Perl Dev Kit": [],
+    "Python Dev Kit": [],
+    "Tcl Dev Kit": [],
+    "Visual Perl": [],
+    "Visual Tcl": [],
+    "VisualPerl": [],
+    "VisualPython": [],
+    "VisualTcl": []
+   },
+   "title": "Komodo Edit",
+   "wikidata": [
+    "Komodo Edit"
+   ]
+  },
+  "LEXX (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LEXX</b> is a text editor which was probably the first to use <i>live parsing</i> and colour syntax highlighting for marked-up text and programs. It was written by Mike Cowlishaw of IBM in 1985. The name was chosen because he wrote it as a tool for lexicographers, during an assignment for Oxford University Press's 'New Oxford English Dictionary' (NOED; the second edition of the Oxford English Dictionary). The program ran (and still, in 2018, runs) on mainframes under VM/CMS. LEXX's design was based on several other editors written by the same author (such as STET) augmented by the ability to dynamically parse text and display colour on the new colour terminals that had recently become available (PC-based, and stand-alone such as the IBM 3279).  It is programmable using dynamically loaded compiled commands (usually written in PL/I) or using interpreted commands (usually written in REXX — hence the 'XX' in 'LEXX').",
+   "missing": false,
+   "qid": "Q6457702",
+   "redirects": {
+    "LPEX (text editor)": []
+   },
+   "title": "LEXX (text editor)",
+   "wikidata": []
+  },
+  "Language-Sensitive Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Language-Sensitive Editor</b> (<b>LSE</b>) is a full-screen visual editor for the VAX/VMS and OpenVMS Operating systems. LSE is implemented by using the Text Processing Utility (TPU) language. It is part of the DECset programming tool set, which also contains a test manager, the performance and coverage analyzer (PCA), a code management system (CMS), and a module management mystem (MMS).",
+   "missing": false,
+   "qid": "Q6486610",
+   "redirects": {},
+   "title": "Language-Sensitive Editor",
+   "wikidata": []
+  },
+  "Lapis (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lapis</b> is an experimental web browser and text editor allowing simultaneous editing of text in multiple selections. Lapis is able to infer the list of selected elements automatically from positive and negative examples given by the user, during a process known as <i>selection guessing</i>, based on concept learning.",
+   "missing": false,
+   "qid": "Q6488206",
+   "redirects": {
+    "Lightweight structure": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Lapis (text editor)",
+   "wikidata": []
+  },
+  "Leafpad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Leafpad</b> is a free and open-source graphical text editor for Linux, Berkeley Software Distribution (BSD), and Maemo that is similar to the Microsoft Windows program Notepad.  Created with the focus of being a lightweight text editor with minimal dependencies, it is designed to be simple-to-use and easy-to-compile.",
+   "missing": false,
+   "qid": "Q1194102",
+   "redirects": {
+    "L3afpad": []
+   },
+   "title": "Leafpad",
+   "wikidata": []
+  },
+  "Leo (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Leo</b> is an open-source  text editor/outliner that features  clones (virtual copies of outline nodes) as a central tool of organization, navigation, customization and scripting.",
+   "missing": false,
+   "qid": "Q6523506",
+   "redirects": {
+    "Leo (editor)": []
+   },
+   "title": "Leo (text editor)",
+   "wikidata": [
+    "Leonine Editor with Outlines",
+    "Literate Editor with Outlines"
+   ]
+  },
+  "MINCE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MINCE</b> is a text editor, originally created for 8080-based microcomputers running the CP/M operating system.  Later versions of MINCE were available for GEMDOS on the Atari ST, VAX/VMS, RSX-11, and various flavors of Unix.",
+   "missing": false,
+   "qid": "Q16974173",
+   "redirects": {},
+   "title": "MINCE",
+   "wikidata": []
+  },
   "MS-DOS Editor": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -33,6 +837,1058 @@
     "EDIT"
    ]
   },
+  "Macromedia HomeSite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HomeSite</b> was an HTML editor originally developed by Nick Bradbury. Unlike WYSIWYG HTML editors such as FrontPage and Dreamweaver, HomeSite was designed for direct editing, or \"hand coding\", of HTML and other website languages.",
+   "missing": false,
+   "qid": "Q1883043",
+   "redirects": {
+    "Adobe HomeSite": [],
+    "Allaire HomeSite": [],
+    "Allaire Homesite": [],
+    "HomeSite": [],
+    "Homesite": [],
+    "Homesite (software)": []
+   },
+   "title": "Macromedia HomeSite",
+   "wikidata": []
+  },
+  "MarkEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MarkEdit</b> is a free and open-source Markdown editor for macOS. It supports extensions, is built on CodeMirror, and is designed to balance size, speed, native integration, and correctness. The editor follows GitHub Flavored Markdown and does not add any proprietary syntax. Softpedia named MarkEdit an Editor's Pick.",
+   "missing": false,
+   "qid": "Q135840899",
+   "redirects": {},
+   "title": "MarkEdit",
+   "wikidata": []
+  },
+  "Metapad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Metapad</b> is an open-source text editor for Microsoft Windows, developed by Alexander Davidson since 1999. The aim of Metapad is to provide a near drop-in replacement of Notepad in Windows. Metapad was distributed as freeware for the first ten years of its existence.  On March 20, 2009, the 10th anniversary of its initial release, the Metapad source code was released under GPL-3.0-or-later.",
+   "missing": false,
+   "qid": "Q11777663",
+   "redirects": {},
+   "title": "Metapad",
+   "wikidata": []
+  },
+  "MicroEMACS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MicroEMACS</b> is a small, portable Emacs-like text editor originally written by Dave Conroy in 1985, and further developed by Daniel M. Lawrence (1958–2010) and was maintained by him. MicroEMACS has been ported to many operating systems, including CP/M, MS-DOS, Microsoft Windows, VMS, Atari ST, AmigaOS, OS-9, NeXTSTEP, and various Unix-like operating systems.",
+   "missing": false,
+   "qid": "Q3312002",
+   "redirects": {
+    "Micro emacs": [],
+    "Microemacs": [
+     "Redirects from other capitalisations"
+    ],
+    "NanoEmacs": [],
+    "UEmacs": []
+   },
+   "title": "MicroEMACS",
+   "wikidata": []
+  },
+  "Mined (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MinEd</b> (pronounced min-ed) is a terminal-based text editor providing Unicode and CJK support. It is available under the GPL for Unix and Linux, Windows, MS-DOS, and VMS.",
+   "missing": false,
+   "qid": "Q6864142",
+   "redirects": {},
+   "title": "Mined (text editor)",
+   "wikidata": []
+  },
+  "MoonEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MoonEdit</b> is a collaborative real-time text editor for Linux, Windows and FreeBSD.  Though now discontinued, at the time of its initial release, MoonEdit was one of the only software products to fully implement real-time collaborative editing for a mass market.",
+   "missing": false,
+   "qid": "Q1452806",
+   "redirects": {
+    "Moonedit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MoonEdit",
+   "wikidata": []
+  },
+  "Mousepad (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mousepad</b> is a graphical text editor written for Xfce, a Linux desktop environment. The program has a small footprint, similar to Leafpad, but has additional features such as plugins, search history and automatic reloading. The name Mousepad is derived from the mouse in Xfce's logo.",
+   "missing": false,
+   "qid": "Q10750580",
+   "redirects": {
+    "Mousepad (Xfce software)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Mousepad (software)",
+   "wikidata": []
+  },
+  "Multi-Edit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multi-Edit</b> was a commercial text editor for Microsoft Windows created in the 1980s by Todd Johnson. Multi Edit Software obtained ownership rights for the product in October 2002.  Multi-Edit contains tools for programmers, including macros, configurable syntax highlighting, code folding, file type conversions, project management, regular expressions, three block highlight modes including column, stream and line modes, remote editing of files via FTP and interfaces for APIs or command lines of choice. The editor uses a tabbed document interface and sessions can be saved.",
+   "missing": false,
+   "qid": "Q4044630",
+   "redirects": {},
+   "title": "Multi-Edit",
+   "wikidata": []
+  },
+  "Multics Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multics Emacs</b> is an early implementation of the Emacs text editor. It was written in Maclisp by Bernard Greenberg at Honeywell's Cambridge Information Systems Lab in 1978, as a successor to the original 1976 TECO implementation of Emacs and a precursor of later GNU Emacs.",
+   "missing": false,
+   "qid": "Q6934621",
+   "redirects": {
+    "Mutlics Emacs": []
+   },
+   "title": "Multics Emacs",
+   "wikidata": []
+  },
+  "NEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NEdit</b>, the Nirvana editor, is a text editor and source code editor for the X Window System. It has an interface similar to text editors on Microsoft Windows and Macintosh, rather than to older UNIX editors like Emacs. It was initially developed by Mark Edel for Fermilab and released under a restrictive licence, but later relicenced under the GPL-2.0-or-later (plus Motif clause) and became an independent open-source project maintained by a team of developers. Nedit was also distributed with the IRIX operating system.",
+   "missing": false,
+   "qid": "Q2719620",
+   "redirects": {
+    "Nedit": [
+     "Redirects from other capitalisations"
+    ],
+    "Nirvana editor": []
+   },
+   "title": "NEdit",
+   "wikidata": []
+  },
+  "Ne (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ne</b> (for \"nice editor\") is a console text editor for POSIX computer operating systems such as Linux or Mac OS X. It uses the terminfo library, but it can also be compiled using a bundled copy of the GNU termcap implementation.  There is also a Cygwin version. It was developed by Sebastiano Vigna of the University of Milan.",
+   "missing": false,
+   "qid": "Q6983892",
+   "redirects": {
+    "Nice editor": []
+   },
+   "title": "Ne (text editor)",
+   "wikidata": []
+  },
+  "Neovim": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Neovim</b> is a terminal text editor forked from Vim created to refactor and improve the maintainability of Vim's original code and improving the extensibility of Vim by adding support for Lua scripting. Some features of the fork include built-in Language Server Protocol (LSP) support, support for asynchronous I/O by using the C library libuv, a built in terminal emulator, multiple cursors and support for Lua scripting by using LuaJIT language interpreter, allowing both plugin scripting and running scripts in headless / batch mode. Neovim also cleans up the outdated Vim codebase, making startup faster and allowing for asynchronous code execution. The project is open source and is licensed under the Apache 2.0 license. Its source code is available on GitHub.",
+   "missing": false,
+   "qid": "Q28975246",
+   "redirects": {
+    "Nvim": [
+     "Redirects from short names",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Neovim",
+   "wikidata": [
+    "nvim"
+   ]
+  },
+  "Notepad++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Notepad++</b> (sometimes <b>npp</b> or <b>NPP</b>) is a text and source-code editor for use with Microsoft Windows. It supports tabbed editing, which allows working with multiple open files in one window. The program's name comes from the C postfix increment operator.",
+   "missing": false,
+   "qid": "Q2033",
+   "redirects": {
+    "Notepad + +": [],
+    "Notepad ++": [],
+    "Notepad Plus Plus": [],
+    "Notepad plus": [],
+    "Notepad plus plus": [],
+    "NotepadPlusPlus": [],
+    "Np++": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Notepad++",
+   "wikidata": []
+  },
+  "Nvi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>nvi</b> (<b>new vi</b>) is a re-implementation of the classic Berkeley text editor, ex/vi, traditionally distributed with BSD and, later, Unix systems. It was originally distributed as part of the Fourth Berkeley Software Distribution (4BSD).",
+   "missing": false,
+   "qid": "Q556171",
+   "redirects": {
+    "New vi": [],
+    "Nvi (text editor)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Nvi",
+   "wikidata": []
+  },
+  "O26 (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>O26</b> was a text editor named after the IBM model 026 keypunch (the first character being an alphabetic \"O\" rather than numeric \"0\" due to operating system restrictions). The editor could be run on the CDC 6000 series, and later Cyber-70 and -170 series operator consoles. According to source code listings of the SCOPE version of O26, it was written in 1967 by CDC programmers Greg Mansfield and David Cahlander.",
+   "missing": false,
+   "qid": "Q7072242",
+   "redirects": {},
+   "title": "O26 (text editor)",
+   "wikidata": []
+  },
+  "PSPad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PSPad editor</b> is a freeware text editor and source editor intended for use by programmers. First released in 2001, this software is produced by a single Czech developer, Jan Fiala, for the Windows platform.",
+   "missing": false,
+   "qid": "Q1342374",
+   "redirects": {
+    "PSpad": [
+     "Redirects from other capitalisations"
+    ],
+    "Ps pad": [],
+    "Pspad": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PSPad",
+   "wikidata": [
+    "PSPad editor"
+   ]
+  },
+  "Pe (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pe</b>, short for Programmer's Editor, is an open source text editor for the Be Operating System (BeOS), Haiku and other BeOS-like operating systems, targeted towards source-code editing. It is conceptually based on the Macintosh Programmer's Workshop and BBEdit, both of which are editing programs for the Mac OS.",
+   "missing": false,
+   "qid": "Q7157162",
+   "redirects": {},
+   "title": "Pe (text editor)",
+   "wikidata": [
+    "Programmer’s Editor"
+   ]
+  },
+  "Pico (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pico</b> (<b>Pine composer</b>) is a text editor for Unix and Unix-like computer systems. It is integrated with Pine and Alpine,  email clients initially designed by the Office of Computing and Communications at the University of Washington.",
+   "missing": false,
+   "qid": "Q2335664",
+   "redirects": {
+    "Pico (editor)": [],
+    "Pico text editor": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Pico (text editor)",
+   "wikidata": [
+    "Pine composer"
+   ]
+  },
+  "PolyEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PolyEdit</b> is a compact multipurpose word processor and text editor for Microsoft Windows. It has been developed by PolySoft Solutions since 1998.",
+   "missing": false,
+   "qid": "Q4047184",
+   "redirects": {},
+   "title": "PolyEdit",
+   "wikidata": []
+  },
+  "Programmer's File Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Programmer's File Editor</b> (<b>PFE</b>) is a freeware text editor targeted particularly to the needs of software programmers. It was written by Alan Phillips of Lancaster University in the north of England. Development of Programmer's File Editor ceased in 1999, but the program is still in use by some programmers. It was featured in a report about free software in an episode of the BBC series The Net.",
+   "missing": false,
+   "qid": "Q7248476",
+   "redirects": {},
+   "title": "Programmer's File Editor",
+   "wikidata": []
+  },
+  "QUED/M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QUED</b> and <b>QUED/M</b> are text editors for the classic Mac OS operating system, developed by Paragon Concepts, which later became Nisus Software, Inc. While it is still distributed and supported it has not been updated since 1997. The Initial incarnation, QUED (QUality EDitor, released 1985), gave programmers a versatile text editor superior to the bundled Edit application. QUED/M, released in 1987, added a macro system.",
+   "missing": false,
+   "qid": "Q7265598",
+   "redirects": {},
+   "title": "QUED/M",
+   "wikidata": [
+    "QUED"
+   ]
+  },
+  "RJ TextEd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RJ TextEd</b> is a freeware Unicode text and source code editor for Windows, that can also be used as a simple web development tool.",
+   "missing": false,
+   "qid": "Q4047864",
+   "redirects": {},
+   "title": "RJ TextEd",
+   "wikidata": []
+  },
+  "Red (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Red</b>, usually in all caps as <b>RED</b>, is a screen editor for the VAX/VMS operating system using VT100 terminals. It was designed to be efficient in an interactive  environment. RED's  syntax  is similar to  TECO's. It supports cut/paste and user-written macros.\nRED is written in the STOIC programming language.",
+   "missing": false,
+   "qid": "Q7303609",
+   "redirects": {},
+   "title": "Red (text editor)",
+   "wikidata": []
+  },
+  "SETEDIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SETEDIT</b> is a computer software text editor that is an open source, multi-platform clone of the editor of Borland's Turbo IDEs, with several improvements. According to the project page, it was started in 1996.\nIt is the editor used by RHIDE.",
+   "missing": false,
+   "qid": "Q7389885",
+   "redirects": {},
+   "title": "SETEDIT",
+   "wikidata": []
+  },
+  "SPF/PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SPF/PC</b> is an MS-DOS-based text editor and file manager designed to have an interface that was familiar to those using mainframe SPF and ISPF.",
+   "missing": false,
+   "qid": "Q7392541",
+   "redirects": {
+    "SPF/SE": [],
+    "SPFPC": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SPF/PC",
+   "wikidata": []
+  },
+  "STET (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>STET</b> text editor (short for \"structured editing tool\") may have been the first folding editor; its first version was written in 1977 by Mike Cowlishaw.  The editor runs on the IBM VM/CMS operating system.",
+   "missing": false,
+   "qid": "Q7394729",
+   "redirects": {},
+   "title": "STET (text editor)",
+   "wikidata": []
+  },
+  "Sakura (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sakura Editor</b> is a free and open-source Japanese text editor for Microsoft Windows.",
+   "missing": false,
+   "qid": "Q11304492",
+   "redirects": {},
+   "title": "Sakura (text editor)",
+   "wikidata": []
+  },
+  "Sam (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sam</b> is a multi-file text editor based on structural regular expressions. It was originally designed in the early 1980s at Bell Labs by Rob Pike with the help of Ken Thompson and other Unix developers for the Blit windowing terminal running on v9 Unix; it was later ported to other systems. Sam follows a classical modular Unix aesthetic. It is internally simple, its power leveraged by the composability of a small command language and extensibility through shell integration.",
+   "missing": false,
+   "qid": "Q522265",
+   "redirects": {
+    "Sam (program)": [],
+    "Samterm": []
+   },
+   "title": "Sam (text editor)",
+   "wikidata": []
+  },
+  "SciTE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SciTE</b> or <b>SCIntilla based Text Editor</b> is a cross-platform text editor written by Neil Hodgson using the Scintilla editing component. It is licensed under a minimal version of the Historical Permission Notice and Disclaimer.",
+   "missing": false,
+   "qid": "Q186301",
+   "redirects": {
+    "Scite": [
+     "Redirects from other capitalisations"
+    ],
+    "Skite": []
+   },
+   "title": "SciTE",
+   "wikidata": []
+  },
+  "Scribes (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scribes</b> is a minimalist lightweight free text editor Linux and BSD designed for the GNOME desktop licensed under the terms of the GPL-2.0-or-later license. It was created by Lateef Alabi-Oki and programmed in Python.",
+   "missing": false,
+   "qid": "Q941959",
+   "redirects": {},
+   "title": "Scribes (software)",
+   "wikidata": []
+  },
+  "Se (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>se</b> (screen-editor) is also known as the <i>Georgia Tech Screen Editor</i>.\nAccording to the README file in its sources, Se started out as the version of 'ed' that came with the book 'Software Tools', by Kernighan and Plauger, which was written in Ratfor.",
+   "missing": false,
+   "qid": "Q7439755",
+   "redirects": {},
+   "title": "Se (text editor)",
+   "wikidata": [
+    "Screen Editor"
+   ]
+  },
+  "SimpleText": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SimpleText</b> is the native text editor for the Apple classic Mac OS. SimpleText allows text editing and text formatting (underline, italic, bold, etc.), fonts, and sizes.  It was developed to integrate the features included in the different versions of TeachText that were created by various software development groups within Apple Computer.",
+   "missing": false,
+   "qid": "Q3484684",
+   "redirects": {
+    "Apple SimpleText": [],
+    "Simple Text": [],
+    "Simpletext": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SimpleText",
+   "wikidata": []
+  },
+  "SlickEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SlickEdit</b>, previously known as <b>Visual SlickEdit</b>, is a cross-platform commercial source code editor, text editor, and Integrated Development Environment developed by SlickEdit, Inc. SlickEdit has integrated debuggers for GNU C/C++, Java, WinDbg, Clang C/C++ LLDB, Groovy, Google Go, Python, Perl, Ruby, Scala, PHP, Xcode, and Android JVM/NDK. SlickEdit includes built-in \"beautifiers\" that can enhance code as it is typed, code navigation, context tagging (also known as Intelligent code completion), symbol references, third-party tool integration, DIFFZilla (a file comparison tool), syntax highlighting, and 15 emulations (that include keyboard and selection styles).",
+   "missing": false,
+   "qid": "Q10852588",
+   "redirects": {
+    "Visual SlickEdit": [
+     "Redirects from former names"
+    ]
+   },
+   "title": "SlickEdit",
+   "wikidata": [
+    "Visual SlickEdit"
+   ]
+  },
+  "Smultron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Smultron</b> is a text editor for macOS that is designed for both beginners and advanced users, named after the Swedish word for the woodland strawberry.",
+   "missing": false,
+   "qid": "Q167140",
+   "redirects": {},
+   "title": "Smultron",
+   "wikidata": []
+  },
+  "Source Program Maintenance Online II": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Source Program Maintenance Online II</b> (with abbreviations such as <b>SPM</b>, <b>SPM/OL</b>, or <b>SPMOL-II</b>, and pronounced \"S-P-M\" or, informally, \"Spimoli\"), is an IBM software product of the late 1970s and early 1980s that provided an online environment for computer programmers working on IBM mainframe systems.  It ran under the  CICS teleprocessing monitor and was used via an IBM 3270 video display terminal.",
+   "missing": false,
+   "qid": "Q132746085",
+   "redirects": {},
+   "title": "Source Program Maintenance Online II",
+   "wikidata": []
+  },
+  "Stevie (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stevie</b> (<b>ST</b> <b>e</b>ditor for <b>vi</b> <b>e</b>nthusiasts) is a discontinued clone of the vi text editor. Stevie was written by Tim Thompson for the Atari ST. Thompson posted his original C source code as free software to the comp.sys.atari.st Usenet newsgroup on 28 June 1987.",
+   "missing": false,
+   "qid": "Q19903677",
+   "redirects": {
+    "STEVIE (text editor)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Stevie (text editor)",
+   "wikidata": [
+    "ST Editor for VI Enthusiasts"
+   ]
+  },
+  "SubEthaEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SubEthaEdit</b> is a collaborative real-time editor designed for macOS. The name comes from the Sub-Etha communication network in <i>The Hitchhiker's Guide to the Galaxy</i> series.",
+   "missing": false,
+   "qid": "Q664378",
+   "redirects": {
+    "Subethaedit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SubEthaEdit",
+   "wikidata": []
+  },
+  "Sublime Text": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sublime Text</b> is a text and source code editor featuring a minimal interface, syntax highlighting and code folding with native support for numerous programming and markup languages, search and replace with support for regular expressions, an integrated terminal/console window, and customizable themes.  Available for Windows, macOS, and Linux, its functionality can be expanded with plugins written in Python.  Community-contributed plugins can be downloaded and installed via a built-in Package Control system, or written by the user via a Python API.  Sublime Text is proprietary software, but can be downloaded for free and used as an evaluation version with no time limit.",
+   "missing": false,
+   "qid": "Q267193",
+   "redirects": {
+    "Sublime Merge": [],
+    "Sublime text": [],
+    "SublimeText": []
+   },
+   "title": "Sublime Text",
+   "wikidata": [
+    "Sublime"
+   ]
+  },
+  "Sysedit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>System Configuration Editor</b>, commonly known by its filename <b>Sysedit</b>, is a specialized text/ASCII editor for core Microsoft Windows configuration files (such as <span>PROTOCOL.INI</span>, <span>WIN.INI</span>, <span>SYSTEM.INI</span>, <span>CONFIG.SYS</span>, and <span>AUTOEXEC.BAT</span>). This executable is installed in the Windows system directory: <span>%windir%\\SYSTEM</span> (Windows 3.x and 9x editions) or <span>%windir%\\SYSTEM32</span> (Windows NT editions). Sysedit was bundled with and automatically installed by every version of Windows from Windows 3.0 up to Windows 98 SE. Support was discontinued with Windows Me. Sysedit features a multiple-document interface, opening all of the aforementioned configuration files at once in separate daughter windows whenever launched.",
+   "missing": false,
+   "qid": "Q7663554",
+   "redirects": {
+    "SYSEDIT": [
+     "Redirects from other capitalisations"
+    ],
+    "SYSEDIT.EXE": [],
+    "SysEdit": [
+     "Redirects from other capitalisations"
+    ],
+    "Sysedit.exe": [],
+    "System Configuration Editor": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Sysedit",
+   "wikidata": []
+  },
+  "TEA (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TEA</b> is a graphical text editor for power users. It is designed for low resource consumption, a wide range of functions and adaptability, and is available for all desktop operating systems supported by Qt 6, 5 or 4.6+, thus also OS/2 and Haiku OS. Its user interface is localized in several languages.",
+   "missing": false,
+   "qid": "Q25344209",
+   "redirects": {},
+   "title": "TEA (text editor)",
+   "wikidata": []
+  },
+  "TECO (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TECO</b> (<span></span>), short for <i><b>Text Editor &amp; Corrector</b></i>,\n\n is both a character-oriented text editor and a programming language, that was developed in 1962 for use on Digital Equipment Corporation computers, and has since become available on PCs and Unix. Dan Murphy developed TECO while a student at the Massachusetts Institute of Technology (MIT).",
+   "missing": false,
+   "qid": "Q1547448",
+   "redirects": {
+    "TECO/Example": [
+     "Redirects to sections",
+     "Redirects with old history"
+    ],
+    "Tape Editor and Corrector": [],
+    "Teco (command)": [],
+    "Teco programming language": [],
+    "Text Editor & Corrector": [],
+    "Text Editor and Corrector": [],
+    "Text Editor and sCorrector": [
+     "Redirects from misspellings"
+    ],
+    "Text editor and corrector": [],
+    "Text editor character oriented": [
+     "Redirects to acronyms"
+    ]
+   },
+   "title": "TECO (text editor)",
+   "wikidata": [
+    "Text Editor and COrrector",
+    "Tape Editor and COrrector"
+   ]
+  },
+  "TeXstudio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TeXstudio</b> is a cross-platform open-source LaTeX editor. Its features include an interactive spelling checker, code folding, and syntax highlighting. It does not provide LaTeX itself—the user must choose a TeX distribution and install it first.",
+   "missing": false,
+   "qid": "Q2398140",
+   "redirects": {
+    "TeXmakerX": [],
+    "TexmakerX": [],
+    "Texstudio.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "TeXstudio",
+   "wikidata": []
+  },
+  "TeXworks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TeXworks</b> is free and open-source application software, available for Windows, Linux and macOS. It is a Qt-based graphical user interface to the TeX typesetting system and its LaTeX, ConTeXt, and XeTeX extensions. TeXworks is targeted at direct generation of PDF output. It has a built-in PDF viewer using the poppler library; the viewer has auto-refresh capability, and also features SyncTeX support (which allows the user to synchronize the PDF viewer position with the source, and <i>vice versa</i> with a single click).",
+   "missing": false,
+   "qid": "Q1808606",
+   "redirects": {
+    "Texworks": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TeXworks",
+   "wikidata": []
+  },
+  "TeachText": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>TeachText</b> application is a simple text editor made by Apple Computer and included with System 7.1 and earlier. It was created by Apple programmer Bryan Stearns with later versions created by Stearns and Francis Stanbach. TeachText was one of the only applications included with System 7, leading to its frequent role as the application to open \"ReadMe\" files. It was named \"TeachText\" as a nod to this role in tutorials and other introductory materials.",
+   "missing": false,
+   "qid": "Q7691157",
+   "redirects": {
+    "Edit (application)": [],
+    "Edit application": [
+     "Redirects from modifications"
+    ],
+    "Teachtext": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TeachText",
+   "wikidata": []
+  },
+  "Tex-Edit Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tex-Edit Plus</b> is a freeware text editor for the Mac OS written by Tom Bender. The program is named after Texas, the author's home state, and has nothing to do with TeX or LaTeX.",
+   "missing": false,
+   "qid": "Q7707222",
+   "redirects": {},
+   "title": "Tex-Edit Plus",
+   "wikidata": []
+  },
+  "Texmaker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Texmaker</b> is a free and open-source LaTeX editor with an integrated PDF viewer compatible with Linux, macOS, and Windows. Written entirely as a Qt app, it features many tools needed to develop documents with LaTeX.",
+   "missing": false,
+   "qid": "Q1616139",
+   "redirects": {},
+   "title": "Texmaker",
+   "wikidata": []
+  },
+  "TextEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TextEdit</b> is an open-source word processor and text editor, first featured in NeXT's NeXTSTEP and OPENSTEP. It is now distributed with macOS since Apple's acquisition of NeXT, and available as a GNUstep application for other Unix-like operating systems such as Linux. It is powered by Apple Advanced Typography.",
+   "missing": false,
+   "qid": "Q519774",
+   "redirects": {
+    "Apple TextEdit": [],
+    "Text edit": [],
+    "Textedit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TextEdit",
+   "wikidata": []
+  },
+  "TextMate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TextMate</b> is a free and open-source general-purpose GUI text editor for macOS created by Allan Odgaard. TextMate features declarative customizations, tabs for open documents, recordable macros, folding sections, snippets, shell integration, and an extensible bundle system.",
+   "missing": false,
+   "qid": "Q2297533",
+   "redirects": {
+    "Textmate": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TextMate",
+   "wikidata": []
+  },
+  "TextPad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TextPad</b> is a text editor for Microsoft Windows developed by Helios Software Solutions and in its ninth major version. TextPad was released in 1992 as shareware, with users requested to pay a registration fee to support future development. As of 1996 the company was an associate member of the Association of Shareware Professionals. By 1998 the company was pointing out that the editor was \"shareware (try before you buy)\" and payment was necessary to continue to use it.",
+   "missing": false,
+   "qid": "Q2295946",
+   "redirects": {
+    "Text Pad": [],
+    "Textpad": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TextPad",
+   "wikidata": []
+  },
+  "Textadept": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Textadept</b> is a free software minimalist text editor designed for computer programming. Distributed under the MIT license, it is written in C, C++ and Lua and is extensible using Lua. Textadept can use either a graphical user interface or a text-based user interface when running in a terminal window. Textadept uses the Scintilla editing component. Textadept's developer makes the curses wrapper library for Scintilla used by Textadept available separately.",
+   "missing": false,
+   "qid": "Q18388827",
+   "redirects": {
+    "TextAdept": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Textadept",
+   "wikidata": []
+  },
+  "The Hessling Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XEDIT</b> is a visual editor for VM/CMS, primarily using block mode IBM 3270 terminals. It also works on line-mode terminals.",
+   "missing": false,
+   "qid": "Q2597422",
+   "redirects": {
+    "KEDIT": [
+     "Redirects from alternative names"
+    ],
+    "Kedit": [],
+    "Mansfield Software Group": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "The Hessling Editor": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects with history",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "XEDIT",
+   "wikidata": []
+  },
+  "The SemWare Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>The SemWare Editor</b> (TSE) is a text editor product line. Initially named <b>QEdit</b> and released November 1985 as shareware, it was later modified to run as a terminate-and-stay-resident (TSR) program, and ported to OS/2 and eventually evolved (via rewrite) to TSEPro (professional edition).",
+   "missing": false,
+   "qid": "Q7763278",
+   "redirects": {
+    "QEdit": [],
+    "SemWare": [
+     "Redirects to related topics"
+    ],
+    "SemWare Corporation": [
+     "Redirects to related topics"
+    ],
+    "The SemWare Corporation": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "The SemWare Editor",
+   "wikidata": [
+    "TSE",
+    "Qedit"
+   ]
+  },
+  "UltraEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UltraEdit</b> is a commercial text editor, source-code editor, and hex editor for Windows, macOS, and Linux. It was first released in 1994 by Ian D. Mead, founder of IDM Computer Solutions, and was acquired by Idera, Inc. in August 2021.",
+   "missing": false,
+   "qid": "Q1305902",
+   "redirects": {
+    "IDM Computer Solutions": [],
+    "UEStudio": [],
+    "Uestudio": [],
+    "Ultra Edit": [],
+    "Ultraedit": [
+     "Redirects from other capitalisations"
+    ],
+    "Ultraedit-32": [],
+    "Ultraedit32": []
+   },
+   "title": "UltraEdit",
+   "wikidata": []
+  },
+  "Univac Text Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ED</b> or <b>ED-1100</b> is an interactive text editor implemented on the UNIVAC 1100/2200 series.",
+   "missing": false,
+   "qid": "Q7893847",
+   "redirects": {},
+   "title": "Univac Text Editor",
+   "wikidata": []
+  },
+  "VEDIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vedit</b> is a commercial text editor for 8080 and Z80-based systems, Windows and MS-DOS from Greenview Data.",
+   "missing": false,
+   "qid": "Q7906727",
+   "redirects": {
+    "Vedit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "VEDIT",
+   "wikidata": []
+  },
+  "VZ Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VZ Editor</b> (<b>VZ</b>, <span><span>English: </span></span> or <span></span>, <span><span>also US: </span></span>) is a proprietary text editor developed by a computer programmer Yoshihiko Hyodo<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">兵藤 嘉彦</span></span>, <span title=\"Hepburn transliteration\"><i lang=\"ja-Latn\">Hyōdō Yoshihiko</i></span>)</span> for DOS. It was initially developed for the Japanese PC-98 computer series, and published as <b>EZ Editor</b><span> (<span title=\"Japanese-language text\"><span lang=\"ja\"><ruby class=\"templateruby\">EZ<rp>(</rp><rt>イーズィ</rt><rp>)</rp></ruby>エディター</span></span>, <span title=\"Hepburn transliteration\"><i lang=\"ja-Latn\">Īzi Editā</i></span>; <span><span>English: </span></span>, <span><span>also US: </span></span>)</span> by PC World Japan in 1987. It was rebranded as VZ Editor by Village Center, Inc, in 1989, and added support for other Japanese computer platforms. Its features include small size, smooth scrolling, file manager, enhancements for a command-line, advanced customizing and automated macro operations.",
+   "missing": false,
+   "qid": "Q11252853",
+   "redirects": {},
+   "title": "VZ Editor",
+   "wikidata": []
+  },
+  "Vi (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>vi</b> (pronounced as two letters, <span> <span></span></span>) is a screen-oriented text editor originally created for the Unix operating system. The portable subset of the behavior of vi and programs based on it, and the ex editor language supported within these programs, is standardized by the Single Unix Specification and POSIX.",
+   "missing": false,
+   "qid": "Q214743",
+   "redirects": {
+    "Ex/vi": [],
+    "Traditional Vi": [
+     "Redirects to sections"
+    ],
+    "Traditional vi": [
+     "Redirects to sections"
+    ],
+    "Vi (Unix)": [
+     "Redirects from other disambiguation"
+    ],
+    "Vi (editor)": [
+     "Redirects from other disambiguation"
+    ],
+    "Vi editor": []
+   },
+   "title": "Vi (text editor)",
+   "wikidata": []
+  },
+  "Vile (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>vile</b> is a text editor that combines aspects of the Emacs and vi editors. These editors are traditionally located on opposing sides of the editor wars, as users of either tend to have strong sentiments against the editor they do not use. vile attempts to reconcile these positions.",
+   "missing": false,
+   "qid": "Q4119396",
+   "redirects": {
+    "Vile (editor)": [
+     "Redirects from moves"
+    ],
+    "Vile text editor": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Vile (text editor)",
+   "wikidata": [
+    "VILE",
+    "xvile",
+    "winvile"
+   ]
+  },
+  "Vim (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vim</b> (<span> <span></span></span>; short for <b>v</b>i <b>im</b>proved) is a free and open-source text editor. Vim provides both a terminal screen user interface as well as a graphical user interface (called gvim).",
+   "missing": false,
+   "qid": "Q131382",
+   "redirects": {
+    ".gvimrc": [
+     "Redirects to sections"
+    ],
+    ".vim": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".vimrc": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    "EVim": [],
+    "Evim": [],
+    "GVim": [
+     "Redirects from related words"
+    ],
+    "Gvim": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Gvimdiff": [],
+    "MacVim": [
+     "Redirects with possibilities"
+    ],
+    "VIM/Feature list": [
+     "Redirects with old history"
+    ],
+    "Vi IMproved": [],
+    "Vi improved": [],
+    "Vim (editor)": [],
+    "Vim (software)": [],
+    "Vim editor": [],
+    "Vim script": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Vim text editor": [
+     "Redirects from long names"
+    ],
+    "Vim9 script": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "VimL": [
+     "Redirects from alternative names",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Vimdiff": [],
+    "Vimrc": [],
+    "Vimscript": [
+     "Redirects from alternative names",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Vimtutor": [],
+    "Vundle": []
+   },
+   "title": "Vim (text editor)",
+   "wikidata": [
+    "GVim",
+    "VImproved",
+    "Vi improved",
+    "Vi Imitation"
+   ]
+  },
+  "Visual Studio Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Visual Studio Code</b> (commonly referred to as <b>VS Code</b>) is an integrated development environment developed by Microsoft for Windows, Linux, macOS and web browsers. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded version control with Git. Users can change the theme, keyboard shortcuts and preferences, as well as install extensions that add functionality, including to extend its capabilities to function as an IDE for other languages.",
+   "missing": false,
+   "qid": "Q19841877",
+   "redirects": {
+    "Microsoft Visual Studio Code": [],
+    "VS Code": [
+     "Redirects from initialisms"
+    ],
+    "VSCode": [],
+    "VSCodium": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "VScode": [],
+    "Visual Studio Code for the Web": [],
+    "Visual studio code": [],
+    "Vscode": [
+     "Redirects from other capitalisations",
+     "Redirects from short names"
+    ],
+    "Vscode.dev": [
+     "Redirects from .dev domain names"
+    ]
+   },
+   "title": "Visual Studio Code",
+   "wikidata": [
+    "VS Code",
+    "vscode",
+    "VSC",
+    "VSCode"
+   ]
+  },
+  "Wily (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wily</b> is a text editor created by Gary Capell for the X Window System. It is based on Acme, the mouse-centric editing environment for the Plan 9 operating system.",
+   "missing": false,
+   "qid": "Q8023467",
+   "redirects": {},
+   "title": "Wily (text editor)",
+   "wikidata": []
+  },
+  "WinEdt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WinEdt</b> is a shareware Unicode (UTF-8) editor and shell for Microsoft Windows. It is primarily used for the creation of TeX (or LaTeX) documents, but can also be used to edit HTML or any other type of text file. It can be configured to run as a front-end for a variety of TeX systems, including MiKTeX, fpTeX and TeX Live. WinEdt's highlighting schemes can be customized for different modes and its spell checking functionality supports multi-lingual setups, with dictionaries (word-lists) for many languages available for downloading from WinEdt's Community Site. It supports DVI and PDF workflow.",
+   "missing": false,
+   "qid": "Q1755575",
+   "redirects": {
+    "WinEdit": [],
+    "Winedit": [],
+    "Winedt": []
+   },
+   "title": "WinEdt",
+   "wikidata": []
+  },
+  "Windows Notepad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows Notepad</b> (commonly known simply as <b>Notepad</b>) is a simple text editor for Windows; it creates and edits plain text documents. It was first released in 1983 to commercialize the computer mouse in MS-DOS, replacing the legacy MS-DOS Editor.",
+   "missing": false,
+   "qid": "Q274098",
+   "redirects": {
+    "MS Notepad": [],
+    "Microsoft Notepad": [
+     "Redirects from moves"
+    ],
+    "Microsoft notepad": [
+     "Redirects from other capitalisations"
+    ],
+    "Multi-Tool Notepad": [
+     "Redirects from former names"
+    ],
+    "NOTEPAD.EXE": [
+     "Redirects from filenames"
+    ],
+    "Notepad (Microsoft)": [],
+    "Notepad (Windows)": [],
+    "Notepad (software)": [],
+    "Notepad.exe": [
+     "Redirects from filenames"
+    ]
+   },
+   "title": "Windows Notepad",
+   "wikidata": [
+    "NotePad",
+    "Notepad.exe",
+    "Microsoft Notepad",
+    "MS Notepad",
+    "Windows Notepad"
+   ]
+  },
+  "Write!": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Write!</b> is a text editor for Windows, macOS and Linux. It is targeted at people who write short form pieces and want focus on text, as opposed to toolbars and navigation. It also has rich-text functionality, productivity and collaboration tools, native Cloud and its own publishing platform.",
+   "missing": false,
+   "qid": "Q55263587",
+   "redirects": {
+    "Write! App": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Write!",
+   "wikidata": []
+  },
+  "XEmacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XEmacs</b> is a graphical- and console-based text editor which runs on almost any Unix-like operating system as well as Microsoft Windows. XEmacs is a fork, based on a version of GNU Emacs from the late 1980s. Any user can download, use, and modify XEmacs as free software available under the GNU General Public License version 2 or any later version.",
+   "missing": false,
+   "qid": "Q2164944",
+   "redirects": {
+    "Emacs schism": [],
+    "Lucid Emacs": [],
+    "Lucid emacs": [],
+    "SXEmacs": [],
+    "XEmacs schism": [],
+    "Xemacs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "XEmacs",
+   "wikidata": [
+    "Lucid Emacs"
+   ]
+  },
+  "Xeditor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xeditor</b> is a web-based XML editor with a WYSIWYG interface.\nIt hides the XML-code in the background and presents the content in a more user-friendly format. \nThe frontend is similar to Microsoft Word.",
+   "missing": false,
+   "qid": "Q22909839",
+   "redirects": {},
+   "title": "Xeditor",
+   "wikidata": []
+  },
   "Xerlin": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -42,9 +1898,165 @@
    "redirects": {},
    "title": "Xerlin",
    "wikidata": []
+  },
+  "Yudit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yudit</b> is a Unicode text editor for the X Window System. It also supports Linux and macOS. It supports TrueType font rendering, printing, transliterated keyboard input and handwriting recognition with no dependencies on external engines or user interface libraries like Qt or GTK+.",
+   "missing": false,
+   "qid": "Q1414741",
+   "redirects": {},
+   "title": "Yudit",
+   "wikidata": []
+  },
+  "Zed (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zed</b> is an open-source code editor developed by <b>Zed Industries, Inc.</b> for Linux, macOS, and Windows written using the Rust programming language. It was started by Nathan Sobo, one of the creators of Atom, and is developed by Zed Industries. The editor itself is free to use, but users must pay to use some of the AI features.",
+   "missing": false,
+   "qid": "Q112301707",
+   "redirects": {
+    "Gram (text editor)": [
+     "Redirects to sections"
+    ],
+    "Zed (software)": [
+     "Redirects from other disambiguation"
+    ],
+    "Zed text editor": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Zed (text editor)",
+   "wikidata": [
+    "Zed editor"
+   ]
+  },
+  "Zmacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zmacs</b> is one of the many variants of the Emacs text editor. Zmacs was written for the MIT Lisp machine and runs on its descendants (Symbolics Genera, LMI Lambda, TI Explorer). Zmacs is written in Lisp Machine Lisp (called ZetaLisp on Symbolics Lisp Machines). It is based on the ZWEI programming substrate, which stands for \"Zwei Was EINE Initially\"; Zwei was a collection of routines which could be used to easily implement other programs, like the Symbolics mail program, <i>Zmail</i>.",
+   "missing": false,
+   "qid": "Q3575656",
+   "redirects": {},
+   "title": "Zmacs",
+   "wikidata": []
   }
  },
  "names": {
+  "Active Tcl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "ActiveDVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "ActiveState Komodo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "Adobe HomeSite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macromedia HomeSite"
+  },
+  "Allaire HomeSite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macromedia HomeSite"
+  },
+  "Apple SimpleText": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SimpleText"
+  },
+  "Apple TextEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TextEdit"
+  },
+  "BBEdit Light": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BBEdit"
+  },
+  "Basic Re-configurable Interactive Editing Facility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Binary vi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cocoa BBEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BBEdit"
+  },
+  "Competitive Programming Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DEADJOE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Joe's Own Editor"
+  },
+  "Darrel F. High": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CANDE"
+  },
+  "E editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ED-1100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "EDIT": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -64,6 +2076,294 @@
    "redirect": true,
    "to": "MS-DOS Editor"
   },
+  "EZ Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Easy Folding Text Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from common nouns",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes",
+    "Redirects with short description"
+   ],
+   "redirect": true,
+   "to": "Editing"
+  },
+  "Editor MACroS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "Emacs family editors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Emacs family of text editors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Emacs mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "Emacs schism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XEmacs"
+  },
+  "EmacsWiki": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "Emacsen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "Emerald Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Crimson Editor"
+  },
+  "Escape meta alt control shift": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "Evim": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "Ex mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ex (text editor)"
+  },
+  "Ex/vi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vi (text editor)"
+  },
+  "Extensible VAX Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EVE (text editor)"
+  },
+  "Folding Text Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GVim": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "Gmacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gosling Emacs"
+  },
+  "Gosmacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gosling Emacs"
+  },
+  "Gvimdiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "Hey Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "HomeSite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macromedia HomeSite"
+  },
+  "IDM Computer Solutions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UltraEdit"
+  },
+  "IDM UltraEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Init.el": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "Jelvis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elvis (text editor)"
+  },
+  "Jmacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Joe's Own Editor"
+  },
+  "Jpico": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Joe's Own Editor"
+  },
+  "Jstar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Joe's Own Editor"
+  },
+  "Kate the Cyber Woodpecker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kate (text editor)"
+  },
+  "Kate the woodpecker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kate (text editor)"
+  },
+  "LPEX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Leonine Editor with Outlines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lightweight structure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Lapis (text editor)"
+  },
+  "Literate Editor with Outlines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MINCE Is Not Complete Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MINT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Mint"
+  },
+  "MIT TECO EMACS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MS Edit": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -71,12 +2371,445 @@
    "redirect": true,
    "to": "MS-DOS Editor"
   },
+  "MS Notepad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Notepad"
+  },
+  "Microsoft Visual Studio Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio Code"
+  },
+  "Midnight Commander editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mint Is Not Trac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multi-Tool Notepad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows Notepad"
+  },
+  "Mutlics Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multics Emacs"
+  },
+  "NanoEmacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MicroEMACS"
+  },
+  "Notepad.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from filenames"
+   ],
+   "redirect": true,
+   "to": "Windows Notepad"
+  },
+  "Np++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Notepad++"
+  },
+  "Open Komodo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "Perl Dev Kit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "Programmer’s Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Psychoanalyze-pinhead": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emacs"
+  },
+  "Python Dev Kit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "QEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "The SemWare Editor"
+  },
+  "QUED": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "QUED"
+  },
+  "Quick Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rjoe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Joe's Own Editor"
+  },
+  "SCIntilla based Text Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SPF/SE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPF/PC"
+  },
+  "SPM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SPM"
+  },
+  "SPM/OL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ST Editor for VI Enthusiasts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SXEmacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XEmacs"
+  },
+  "Samterm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sam (text editor)"
+  },
+  "Skite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SciTE"
+  },
+  "Sublime Merge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sublime Text"
+  },
+  "Sysedit.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sysedit"
+  },
+  "System Configuration Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Sysedit"
+  },
+  "TED": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TED"
+  },
+  "TIP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Tip"
+  },
+  "TIP Isn't Pico": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tape Editor and COrrector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tcl Dev Kit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "Teco programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TECO (text editor)"
+  },
+  "TexmakerX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TeXstudio"
+  },
+  "Text Editor & Corrector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TECO (text editor)"
+  },
+  "Text editor character oriented": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "TECO (text editor)"
+  },
+  "UEStudio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UltraEdit"
+  },
+  "UberWriter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Apostrophe (text editor)"
+  },
+  "Unipress Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gosling Emacs"
+  },
+  "VIM/Feature list": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "VImproved": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VSC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "VSC"
+  },
+  "Vi Imitation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vimdiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "Vimrc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "Vimtutor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "Visual Studio Code for the Web": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio Code"
+  },
+  "Visual Tcl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "VisualPerl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "VisualPython": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Komodo Edit"
+  },
+  "Vundle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vim (text editor)"
+  },
+  "WinEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WinEdt"
+  },
+  "Write! App": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Write!"
+  },
+  "XEmacs schism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XEmacs"
+  },
   "Xerlin": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Xerlin"
+  },
+  "Zile Is Lossy Emacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "new vi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nvi"
+  },
+  "winvile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

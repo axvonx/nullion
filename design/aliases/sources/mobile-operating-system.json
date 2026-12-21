@@ -1,5 +1,993 @@
 {
  "articles": {
+  "/e/ (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>/e/</b> (also known as <b>/e/ OS</b> and <b>/e/OS</b>, formerly <b>Eelo</b>) is a fork of LineageOS, an Android-based mobile operating system, and associated online services. /e/ is presented as privacy software that does not contain proprietary Google apps or services, and challenges the public to \"find any parts of the system or default applications that are still leaking data to Google\".",
+   "missing": false,
+   "qid": "Q57265164",
+   "redirects": {
+    "/e/ Foundation": [],
+    "/e/ mobile operating system": [
+     "Redirects from moves"
+    ],
+    "/e/OS": [],
+    "E (operating system)": [],
+    "E OS": [],
+    "Eelo": [
+     "Redirects from former names"
+    ],
+    "Murena (company)": [],
+    "Murena One": [],
+    "Murena Phone": []
+   },
+   "title": "/e/ (operating system)",
+   "wikidata": [
+    "/e/",
+    "/e/ OS",
+    "Eelo"
+   ]
+  },
+  "AOKP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AOKP</b>, short for <b>Android Open Kang Project</b>, is a discontinued open-source replacement distribution for smartphones and tablet computers based on the Android mobile operating system. The name is a play on the word <i>kang</i> (slang for stolen code) and AOSP (Android Open Source Project). The name was a joke, but it stuck. It was started as free and open-source software by Roman Birg based on the official releases of Android Open Source Project by Google, with added original and third-party code, features, and control.",
+   "missing": false,
+   "qid": "Q16268974",
+   "redirects": {
+    "Android Open Kang Project": [
+     "Redirects from long names"
+    ],
+    "Kang (Android)": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "AOKP",
+   "wikidata": [
+    "Android Open Kang Project"
+   ]
+  },
+  "Access Linux Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Access Linux Platform</b> (<b>ALP</b>) is a discontinued open-source software based operating system, once referred to as a \"next-generation version of the Palm OS\", for mobile devices developed and marketed by Access Co., of Tokyo, Japan. The platform included execution environments for Java, classic Palm OS, and GTK+-based native Linux applications. ALP was demonstrated in devices at a variety of conferences, including 3GSM, LinuxWorld, GUADEC, and Open Source in Mobile.",
+   "missing": false,
+   "qid": "Q338953",
+   "redirects": {
+    "ACCESS Linux Platform": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Access Linux Platform",
+   "wikidata": [
+    "ALP"
+   ]
+  },
+  "AliOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AliOS</b> (formerly <b>YunOS</b> and <b>Aliyun OS</b>) is a Linux distribution developed by Alibaba Cloud, a subsidiary of Mainland Chinese company Alibaba Group. It is designed for smart cars and Internet of Things (IoT) devices, and it had been used as a mobile operating system.",
+   "missing": false,
+   "qid": "Q2119623",
+   "redirects": {
+    "Aliyun OS": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Yun OS": [
+     "Redirects from moves"
+    ],
+    "YunOS": [
+     "Redirects from former names"
+    ]
+   },
+   "title": "AliOS",
+   "wikidata": [
+    "Aliyun OS",
+    "YunOS",
+    "AliOS Things",
+    "Yun OS"
+   ]
+  },
+  "Android (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Android</b> is an operating system developed by Google, designed primarily for smartphones and tablets (touchscreen-based mobile devices originally; later for other devices, such as TVs), based on a modified version of the Linux kernel and other open-source software. First released in 2008, Android is the most popular operating system in the world with 4 billion users, and the most used operating system for smartphones. The latest version, released on June 16, 2026, is Android 17.",
+   "missing": false,
+   "qid": "Q94",
+   "redirects": {
+    "@Android": [
+     "Redirects from X usernames"
+    ],
+    "ANDROID": [
+     "Redirects from other capitalisations"
+    ],
+    "ANDROID OS": [],
+    "ANR dialog": [],
+    "Android (Google)": [],
+    "Android (OS)": [],
+    "Android (Operating System)": [
+     "Redirects from miscapitalisations"
+    ],
+    "Android (Operating system)": [],
+    "Android (company)": [],
+    "Android (google)": [],
+    "Android (mobile device platform)": [],
+    "Android (mobile phone platform)": [],
+    "Android (os)": [],
+    "Android (platform)": [],
+    "Android (software stack)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Android (software)": [],
+    "Android (system)": [],
+    "Android AOSP": [],
+    "Android Apps": [],
+    "Android Desktop": [],
+    "Android Device Manager": [],
+    "Android Inc": [],
+    "Android Inc.": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from company names",
+     "Redirects to sections"
+    ],
+    "Android Linux": [],
+    "Android OS": [],
+    "Android Open Source Project": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Android Operating System": [
+     "Redirects from alternative names",
+     "Redirects from modifications"
+    ],
+    "Android app": [
+     "Redirects to sections"
+    ],
+    "Android application": [],
+    "Android client": [],
+    "Android device": [],
+    "Android devices": [],
+    "Android google": [],
+    "Android kernel": [
+     "Redirects to sections"
+    ],
+    "Android logo": [
+     "Redirects to sections"
+    ],
+    "Android malware": [
+     "Redirects to sections"
+    ],
+    "Android mascot": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Android mobile": [],
+    "Android mobile phone platform": [],
+    "Android on Desktop": [
+     "Redirects from moves",
+     "Redirects to sections"
+    ],
+    "Android operating system": [
+     "Redirects from alternative names",
+     "Redirects from modifications"
+    ],
+    "Android os": [],
+    "Android phone operating system": [],
+    "Android platform": [],
+    "Android security": [
+     "Redirects to sections"
+    ],
+    "Android software": [],
+    "Android system": [],
+    "Android, Inc.": [
+     "Redirects from company names",
+     "Redirects to sections"
+    ],
+    "Android-powered device": [],
+    "Android.com": [
+     "Redirects from .com domain names"
+    ],
+    "Android.os": [
+     "Redirects from Java package names"
+    ],
+    "Andromeda (operating system)": [],
+    "App Ops": [
+     "Redirects to sections"
+    ],
+    "Ashmem": [
+     "Redirects to sections"
+    ],
+    "Bugdroid": [
+     "Redirects to sections"
+    ],
+    "Clock (Google)": [
+     "Redirects from products",
+     "Redirects to related topics"
+    ],
+    "Criticism of Android": [
+     "Redirects from merges"
+    ],
+    "Droiddream": [],
+    "Google Android": [
+     "Redirects from long names",
+     "Redirects from other disambiguation"
+    ],
+    "Google Android Linux OS": [],
+    "Google android": [],
+    "Google's Android": [],
+    "Green robot": [],
+    "History of the Android operating system": [
+     "Redirects to sections"
+    ],
+    "IDroid": [
+     "Redirects to sections"
+    ],
+    "Logo Android": [
+     "Redirects to sections"
+    ],
+    "Mobile Android": [],
+    "Os android": [],
+    "Privacy features of Android": [
+     "Redirects to sections"
+    ],
+    "Project Sandcastle": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Pure Android": [],
+    "Pure Android experience": [],
+    "Quantum (design)": [],
+    "Quantum (user interface design)": [],
+    "Security vulnerabilities in Android": [
+     "Redirects to sections"
+    ],
+    "Settings (Android operating system)": [],
+    "Stock android": [],
+    "TaintDroid": [],
+    "Toxic hellstew": [],
+    "Wakelock": []
+   },
+   "title": "Android (operating system)",
+   "wikidata": []
+  },
+  "Aurora OS (Russian mobile platform)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Aurora OS</b> is a closed-source, proprietary Russian mobile operating system, developed on the basis of Sailfish OS. It is used primarily in corporate fleets of devices and government agencies, though it is also available for purchase by individual users. The system includes centralized device management, data encryption, and multi-factor authentication functions. Aurora is certified by the Federal Service for Technical and Export Control of Russia. As of 2025, the latest version of the system is Aurora 5.1.2, released in May 2024.",
+   "missing": false,
+   "qid": "Q111174217",
+   "redirects": {
+    "Aurora OS (Russian Open mobile platform)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ]
+   },
+   "title": "Aurora OS (Russian mobile platform)",
+   "wikidata": [
+    "auroraos",
+    "avrora os"
+   ]
+  },
+  "Bada (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bada</b> (stylized as <b>bada</b>; Korean: <span title=\"Korean-language text\"><span lang=\"ko\">바다</span></span>) is a discontinued mobile operating system developed by Samsung Electronics for devices such as mid- to high-end smartphones and tablet computers. The name is derived from \"<span title=\"Korean-language text\"><span lang=\"ko\">바다</span></span> (bada)\", meaning \"ocean\" or \"sea\" in Korean. All phones running Bada were branded with the name <i>Wave</i>, unlike Samsung's Android devices which are branded as <i>Galaxy</i>.",
+   "missing": false,
+   "qid": "Q242157",
+   "redirects": {
+    "BADA": [
+     "Redirects from other capitalisations"
+    ],
+    "Bada (Samsung)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Bada (smartphone platform)": [],
+    "Bada OS": [
+     "Redirects from alternative names"
+    ],
+    "Bada Samsung": [
+     "Redirects from alternative names"
+    ],
+    "Bada cellphone": [
+     "Redirects from alternative names"
+    ],
+    "Bada mobile phone": [
+     "Redirects from alternative names"
+    ],
+    "Bada operating system": [
+     "Redirects from alternative names"
+    ],
+    "Bada phone": [
+     "Redirects from alternative names"
+    ],
+    "Samsung bada": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Bada (operating system)",
+   "wikidata": [
+    "Bada",
+    "bada"
+   ]
+  },
+  "Baidu Yi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Baidu Cloud OS</b> (Chinese: <span lang=\"zh\">百度云OS</span>; pinyin: <i><span lang=\"zh-Latn-pinyin\">Bǎidù Yún OS</span></i>), also known as <b>Baidu Yi</b> (Chinese: <span lang=\"zh\">百度•易平台</span>; pinyin: <i><span lang=\"zh-Latn-pinyin\">Bǎidù-Yì píngtái</span></i>; <abbr title=\"Literal translation\"><small>lit.</small></abbr> 'Baidu Yi Platform', 易 <i>Yì</i> meaning \"exchange\" or \"easy\"), was a mobile operating system developed by Baidu for smartphones and other mobile devices. Based on the Android platform, it integrated Baidu's cloud services and applications. Baidu later suspended development of the operating system in 2015. It is based on Google's Android but is a fork by Baidu, the dominant search engine operator in China.  It was announced on 2 September 2011 at the 2011 Baidu Technology Innovation Conference in Beijing.",
+   "missing": false,
+   "qid": "Q2472432",
+   "redirects": {},
+   "title": "Baidu Yi",
+   "wikidata": []
+  },
+  "BharOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BharOS</b> (formerly <b>IndOS</b>) is a closed-source, Android-based operating system developed by IIT Madras. It is funded by the Indian government, which intends to use it on government and public systems.",
+   "missing": false,
+   "qid": "Q116444252",
+   "redirects": {
+    "IndOS": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "BharOS",
+   "wikidata": []
+  },
+  "BlackBerry 10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BlackBerry 10</b> (BB10) is a deprecated proprietary mobile operating system for the BlackBerry line of smartphones, developed by BlackBerry Limited (formerly known as Research In Motion). Released in January 2013, BlackBerry 10 is a complete rework from the company's previous BlackBerry OS software.",
+   "missing": false,
+   "qid": "Q879989",
+   "redirects": {
+    "BB OS 10": [
+     "Redirects from alternative names"
+    ],
+    "BBOS10": [
+     "Redirects from alternative names"
+    ],
+    "BBX (OS)": [
+     "Redirects from abbreviations"
+    ],
+    "BBX (Operating system)": [],
+    "BBX-OS": [
+     "Redirects from abbreviations"
+    ],
+    "BlackBerry 10 OS": [
+     "Redirects from alternative names"
+    ],
+    "BlackBerry 10 history": [],
+    "BlackBerry 10 operating system voice control": [],
+    "BlackBerry 10 version history": [],
+    "BlackBerry 10.3.2.2639": [],
+    "BlackBerry Assistant": [],
+    "BlackBerry OS 10": [
+     "Redirects from alternative names"
+    ],
+    "BlackBerry X": [
+     "Redirects from Roman numerals"
+    ],
+    "Blackberry 10": [
+     "Redirects from other capitalisations"
+    ],
+    "Blackberry 10 (Operating system)": [],
+    "Blackberry Balance": [
+     "Redirects from subtopics"
+    ],
+    "Blackberry OS 10": [
+     "Redirects from alternative names"
+    ],
+    "Blackberry X": [
+     "Redirects from Roman numerals",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "BlackBerry 10",
+   "wikidata": [
+    "BlackBerry BBX",
+    "BB10"
+   ]
+  },
+  "BlackBerry OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BlackBerry OS</b> is a discontinued proprietary mobile operating system developed by Canadian company Research In Motion (now BlackBerry Limited) for its BlackBerry line of smartphone handheld devices. The operating system provides multitasking and supports specialized input devices adopted by BlackBerry for use in its handhelds, particularly the QWERTY keyboard, trackwheel, trackball, and in later years, the trackpad and touchscreen.",
+   "missing": false,
+   "qid": "Q880016",
+   "redirects": {
+    "BBOS": [],
+    "BlackBerry OS 6": [],
+    "BlackBerry OS 7": [],
+    "BlackBerry OS version history": [],
+    "BlackBerryOS": [],
+    "Blackberry (operating system)": [],
+    "Blackberry 6": [],
+    "Blackberry OS": [
+     "Redirects from miscapitalisations"
+    ],
+    "Blackberry os": []
+   },
+   "title": "BlackBerry OS",
+   "wikidata": []
+  },
+  "BlackBerry Tablet OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BlackBerry Tablet OS</b> was an operating system from BlackBerry Ltd based on the QNX Neutrino real-time operating system designed to run Adobe AIR and BlackBerry WebWorks applications, currently available for the BlackBerry PlayBook tablet computer.\nThe BlackBerry Tablet OS was the first tablet running an operating system from QNX (now a subsidiary of RIM).",
+   "missing": false,
+   "qid": "Q2160367",
+   "redirects": {
+    "BlackBerry PlayBook OS": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "BlackBerry Tablet OS",
+   "wikidata": []
+  },
+  "CalyxOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CalyxOS</b> is an Android-based operating system for select smartphones, foldables and tablets with mostly free and open-source software. It is produced by the Calyx Institute as part of its mission to \"defend online privacy, security and accessibility.\"",
+   "missing": false,
+   "qid": "Q105543963",
+   "redirects": {},
+   "title": "CalyxOS",
+   "wikidata": []
+  },
+  "Cherry OS (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cherry OS</b> is a discontinued Android-based operating system developed by Cherry Mobile, a leading mobile phone manufacturer in the Philippines. It was introduced in October 2017.",
+   "missing": false,
+   "qid": "Q132175322",
+   "redirects": {
+    "Cherry OS": []
+   },
+   "title": "Cherry OS (operating system)",
+   "wikidata": []
+  },
+  "CopperheadOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CopperheadOS</b> is a mobile operating system for smartphones, based on the Android mobile platform. It adds privacy and security features to the official releases of the Android Open Source Project by Google. CopperheadOS is developed by Copperhead, a Canadian information security company. It is licensed under Creative Commons BY-NC-SA 4.0, although its source code is not available for public download.",
+   "missing": false,
+   "qid": "Q26299700",
+   "redirects": {},
+   "title": "CopperheadOS",
+   "wikidata": []
+  },
+  "DivestOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DivestOS</b> is a discontinued open source Android-based operating system. It was a soft fork of LineageOS that aimed to increase security and privacy with support for end-of-life devices. It removed many proprietary blobs and pre-installed open source apps.",
+   "missing": false,
+   "qid": "Q112623395",
+   "redirects": {},
+   "title": "DivestOS",
+   "wikidata": []
+  },
+  "EPOC (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EPOC</b> is a mobile operating system developed by Psion, a British company founded in 1980. It began as a 16-bit operating system (OS) for Psion's own x86-compatible devices, and was later replaced by a 32-bit system for x86 and ARM. Psion licensed the 32-bit system to other hardware makers, such as Ericsson.",
+   "missing": false,
+   "qid": "Q200647",
+   "redirects": {
+    "EPOC (computing)": [],
+    "EPOC16": [
+     "Redirects to sections"
+    ],
+    "EPOC32": [],
+    "Electronic Piece Of Cheese": [
+     "Redirects to initialisms"
+    ]
+   },
+   "title": "EPOC (operating system)",
+   "wikidata": []
+  },
+  "Familiar Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Familiar Linux</b> is a discontinued Linux distribution for iPAQ devices and other personal digital assistants (PDAs), intended as a free replacement for Windows CE. It can use OPIE or GPE Palmtop Environment as the graphical user interface.",
+   "missing": false,
+   "qid": "Q2992499",
+   "redirects": {},
+   "title": "Familiar Linux",
+   "wikidata": []
+  },
+  "Fira OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fira OS</b> is a Linux-based mobile operating system and software platform developed by Fira, a subsidiary of Indonesian electronic giant Polytron (member of Djarum Group). Introduced on January 28, 2016, it was forked from Android and installed on newer Polytron smartphones since 2016.",
+   "missing": false,
+   "qid": "Q22908412",
+   "redirects": {},
+   "title": "Fira OS",
+   "wikidata": []
+  },
+  "Fire OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fire OS</b> is an Android (AOSP)-based operating system developed by Amazon for their hardware devices. Fire OS includes a customized user interface primarily centered on content consumption, and heavy ties to content available from Amazon's storefronts including Appstore and services.",
+   "missing": false,
+   "qid": "Q15089879",
+   "redirects": {
+    "Amazon Fire OS": [
+     "Redirects from long names"
+    ],
+    "Amazon Game Circle": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Amazon OS": [],
+    "Fire (OS)": [
+     "Redirects from short names"
+    ],
+    "Fire (operating system)": [
+     "Redirects from alternative names"
+    ],
+    "FireOS": [],
+    "Game Circle": [],
+    "Kindle OS": [],
+    "Vega OS": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "VegaOS": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Fire OS",
+   "wikidata": []
+  },
+  "Firefox OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Firefox OS</b> (project name: <i>Boot to Gecko</i>, also known as <i>B2G</i>) is a discontinued open-source operating system made for smartphones, tablet computers, smart TVs, and dongles designed by Mozilla and external contributors. It is based on the rendering engine of the Firefox web browser, Gecko, and on the Linux kernel. It was first commercially released in 2014.",
+   "missing": false,
+   "qid": "Q550303",
+   "redirects": {
+    "B2G OS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Boot 2 Gecko": [],
+    "Boot to Gecko": [
+     "Redirects from former names"
+    ],
+    "Boot to gecko": [
+     "Redirects from other capitalisations"
+    ],
+    "Boot2Gecko": [],
+    "Capyloon": [
+     "Redirects to sections"
+    ],
+    "FF OS": [],
+    "FFOS": [],
+    "Firefox phone": [],
+    "FirefoxOS": [],
+    "Fx0": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "FxOS": [],
+    "Gonk Linux": [],
+    "Mozilla phone": [],
+    "Open Web Devices": []
+   },
+   "title": "Firefox OS",
+   "wikidata": [
+    "B2G",
+    "b2gos"
+   ]
+  },
+  "GEOS (16-bit operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GEOS</b> (later renamed <b>GeoWorks Ensemble</b>, <b>NewDeal Office</b>, and <b>Breadbox Ensemble</b>) is a computer operating environment, graphical user interface (GUI), and suite of application software. Originally released as <b>PC/GEOS</b>, it runs on MS-DOS-based, IBM PC compatible computers. Versions for some handheld platforms were also released and licensed to some companies.",
+   "missing": false,
+   "qid": "Q1210707",
+   "redirects": {
+    ".GEO": [
+     "Redirects to related topics"
+    ],
+    ".geo (file extension)": [
+     "Redirects from file extensions",
+     "Redirects to related topics"
+    ],
+    "Breadbox Corporation": [],
+    "Breadbox Ensemble": [],
+    "Eden OS": [
+     "Redirects to related topics"
+    ],
+    "EduQuest SchoolView": [
+     "Redirects with possibilities"
+    ],
+    "Espire (assembly language)": [
+     "Redirects to related topics"
+    ],
+    "FreeGEOS": [
+     "Redirects to related topics"
+    ],
+    "GEOS (32-bit operating system)": [
+     "Redirects with possibilities"
+    ],
+    "GEOS Object C": [
+     "Redirects to related topics"
+    ],
+    "GEOS V3.0": [],
+    "GEOS-SC": [
+     "Redirects to sections"
+    ],
+    "GEOS-SE": [
+     "Redirects to sections"
+    ],
+    "GOC (GEOS)": [
+     "Redirects to related topics"
+    ],
+    "GeoDOS": [
+     "Redirects from former names"
+    ],
+    "GeoManager": [
+     "Redirects to related topics"
+    ],
+    "GeoWorks Ensemble": [],
+    "Geoworks Ensemble": [],
+    "IBM EduQuest SchoolView": [
+     "Redirects with possibilities"
+    ],
+    "IBM SchoolView": [
+     "Redirects with possibilities"
+    ],
+    "New Deal Office": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "NewDeal": [
+     "Redirects mentioned in hatnotes",
+     "Redirects to embedded anchors"
+    ],
+    "NewDeal Inc.": [
+     "Redirects to embedded anchors"
+    ],
+    "NewDeal Office": [
+     "Redirects to embedded anchors"
+    ],
+    "OS/90": [
+     "Redirects to related topics"
+    ],
+    "PC/GEOS": [],
+    "PEN/GEOS": [
+     "Redirects to sections"
+    ],
+    "PEN/GEOS 1.0": [],
+    "PEN/GEOS 2.0": [],
+    "PEN/GEOS 3.0": [],
+    "SchoolView": [
+     "Redirects with possibilities"
+    ],
+    "Skipper (NewDeal Office)": [
+     "Redirects to related topics"
+    ],
+    "Skipper 2000": [
+     "Redirects to related topics"
+    ],
+    "WebMagick": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "GEOS (16-bit operating system)",
+   "wikidata": [
+    "PC/GEOS",
+    "GeoWorks Ensemble",
+    "New Deal Office",
+    "Breadbox Ensemble",
+    "PC/GEOS Ensemble",
+    "FreeGEOS"
+   ]
+  },
+  "GrapheneOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GrapheneOS</b> (<span></span>) is an open-source mobile operating system focused on security and privacy, available for Google Pixel and some Motorola devices, including smartphones, tablets, and foldables. It is built on the Android Open Source Project (AOSP) and was first released in 2016.",
+   "missing": false,
+   "qid": "Q85764357",
+   "redirects": {
+    "Android Hardening": [
+     "Redirects from former names"
+    ],
+    "Android Hardening project": [
+     "Redirects from former names"
+    ],
+    "AndroidHardening": [
+     "Redirects from former names"
+    ],
+    "Attestation.app": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Daniel Micay": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from people"
+    ],
+    "GmsCompat": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "Graphene OS": [
+     "Redirects from misspellings"
+    ],
+    "GrapheneOS Auditor": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "GrapheneOS Foundation": [],
+    "GrapheneOS GmsCompat": [],
+    "GrapheneOS Sandboxed Google Play": [],
+    "GrapheneOS Sandboxed Google Play services": [],
+    "GrapheneOS Vanadium": [
+     "Redirects to embedded anchors"
+    ],
+    "Hardened malloc": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Sandboxed Google Play": [
+     "Redirects to sections"
+    ],
+    "Sandboxed Google Play services": [
+     "Redirects to sections"
+    ],
+    "Vanadium (browser)": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium (software)": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium (web browser)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "Vanadium Browser": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium browser": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium.app": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "GrapheneOS",
+   "wikidata": [
+    "Android Hardening project",
+    "AndroidHardening project"
+   ]
+  },
+  "HarmonyOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HarmonyOS</b> (<b>HMOS</b>) (Chinese: <span lang=\"zh-Hans\">鸿蒙操作系统</span>; pinyin: <i><span lang=\"zh-Latn-pinyin\">Hóngméng Cāozuò Xìtǒng</span></i>; <abbr title=\"Translation\"><small>trans.</small></abbr> \"Vast Mist\") is a distributed operating system developed by Huawei for smartphones, tablets, smart TVs, smart watches, personal computers and other smart devices. It has a microkernel design with a single framework: the operating system selects suitable kernels from the abstraction layer in the case of devices that use diverse resources. The latest major stable version is HarmonyOS 7, released in September 2026.",
+   "missing": false,
+   "qid": "Q63986220",
+   "redirects": {
+    "Architecture of HarmonyOS": [
+     "Redirects from subtopics"
+    ],
+    "Ark Engine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "ArkGraphics 2D": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "ArkGraphics 3D": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "ArkUI": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "DevEco Studio": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Harmony OS": [
+     "Redirects from moves"
+    ],
+    "HarmonyOS Sans": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "HarmonyOS Sans (sans-serif typeface)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "HongMeng": [],
+    "HongMeng OS": [
+     "Redirects from moves"
+    ],
+    "Hongmeng (operating system)": [],
+    "Hongmeng OS": [
+     "Redirects from moves"
+    ],
+    "Huawei Ark": [
+     "Redirects from alternative names"
+    ],
+    "Huawei Ark OS": [
+     "Redirects from alternative names"
+    ],
+    "Huawei OS": [],
+    "Super Device": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "HarmonyOS",
+   "wikidata": [
+    "HongMeng OS",
+    "Ark OS"
+   ]
+  },
+  "HarmonyOS 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HarmonyOS 5</b> (also known as <b>HarmonyOS NEXT</b>) is a proprietary distributed operating system developed by Huawei that succeeded the similarly named HarmonyOS, with the main difference being that the \"NEXT\" operating system supports only HarmonyOS native apps. Unlike Android-based HarmonyOS versions 1 to 4 (2019–2024) and the global EMUI operating system, the Next version (first launched on the Pura X) does not include the Android AOSP core and is incompatible with Android applications.",
+   "missing": false,
+   "qid": "Q123469520",
+   "redirects": {
+    "DroiTong": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "HarmonyOS 6": [],
+    "HarmonyOS NEXT": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "HarmonyOS Next": [],
+    "HarmonyOS kernel": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "HarmonyOS 5",
+   "wikidata": [
+    "HarmonyOS"
+   ]
+  },
+  "IOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>iOS</b> (formerly <b>iPhone OS</b>) is a mobile operating system created and developed by Apple for its iPhone line of smartphones. It was originally unveiled in January 2007 alongside the first-generation iPhone and launched in June 2007. Major versions of iOS are released annually; the current stable version, iOS 27, was released to the public on September 14, 2026.",
+   "missing": false,
+   "qid": "Q48493",
+   "redirects": {
+    "Accessibility on Apple operating systems": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Apple IOS": [
+     "Redirects from more specific names"
+    ],
+    "Apple Internet Phone Operating System": [],
+    "Apple Universal Access": [],
+    "Apple iOS": [
+     "Redirects from long names",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Apple iPhone OS": [
+     "Redirects from former names"
+    ],
+    "Apple iPhone Operating System": [],
+    "Apple iPhoneOS": [],
+    "AppleiOS": [],
+    "Digital rights management in iOS": [
+     "Redirects to sections"
+    ],
+    "I-OS": [
+     "Redirects from misspellings"
+    ],
+    "IOS (Apple Inc.)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "IOS (Apple)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "IOS (operating system)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "IOS Apple": [],
+    "IOS operating system": [],
+    "IPhone OS": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "IPhone Operating System": [
+     "Redirects to initialisms"
+    ],
+    "IPhone operating system": [
+     "Redirects from alternative names"
+    ],
+    "IPhone os": [
+     "Redirects from other capitalisations"
+    ],
+    "IPhoneOS": [],
+    "IPod Touch OS": [],
+    "IPodOS": [],
+    "Ios (Apple)": [],
+    "Iphone os": [
+     "Redirects from other capitalisations"
+    ],
+    "Ipod touch os": [],
+    "Jiggle mode": [],
+    "Mac OS X (iPhone)": [
+     "Redirects from incorrect disambiguation"
+    ],
+    "Multitasking (iOS)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "OS X Mobile": [],
+    "OS X iPhone": [],
+    "Privacy concerns with iOS": [
+     "Redirects to sections"
+    ],
+    "Privacy features of iOS": [
+     "Redirects to sections"
+    ],
+    "Security features of iOS": [
+     "Redirects to sections"
+    ],
+    "Software of the iPhone": [],
+    "Universal Access": [
+     "Redirects from moves"
+    ],
+    "Universal Access (Mac OS X)": []
+   },
+   "title": "IOS",
+   "wikidata": []
+  },
+  "IPadOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>iPadOS</b> is a proprietary mobile operating system created and developed by Apple for its iPad line of tablet computers. A fork of iOS, the operating system used by Apple's iPhones, it was given a distinctive name to reflect the diverging features of the two product lines, such as multitasking. The operating system was introduced as iPadOS 13, reflecting its status as the successor to iOS 12 for the iPad, and first released to the public on September 24, 2019. Major versions of iPadOS are released annually; the current stable version, iPadOS 27.3, was released to the public on December 14, 2026<span> (<span>2026-12-14</span>)</span>.",
+   "missing": false,
+   "qid": "Q64350339",
+   "redirects": {
+    "Apple iPad OS": [
+     "Redirects from long names",
+     "Redirects from misspellings"
+    ],
+    "Apple iPadOS": [
+     "Redirects from long names"
+    ],
+    "IPad OS": [
+     "Redirects from misspellings"
+    ],
+    "Ipados": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "IPadOS",
+   "wikidata": []
+  },
   "IodéOS": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -14,6 +1002,383 @@
     "iodé"
    ]
   },
+  "KaiOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KaiOS</b> is a mobile Linux distribution for keypad-based mobile phones. It is designed and optimised for affordable and low-power feature phones, while having access to Internet services through web apps, based on the Gecko engine. KaiOS was originally forked from the former Firefox OS open-source project, and is developed by KaiOS Technologies (Hong Kong) Limited; a company based in Hong Kong, whose largest shareholder is Chinese electronics conglomerate TCL Corporation.<i></i>",
+   "missing": false,
+   "qid": "Q48774201",
+   "redirects": {
+    "GerdaOS": [
+     "Redirects to sections"
+    ],
+    "Kai OS": [],
+    "Kai Operating System": [],
+    "KaiOS Technologies": [
+     "Redirects from company names"
+    ],
+    "KaiOS Technologies Inc": [],
+    "KaiOS Technologies Inc.": [],
+    "KaiStore": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "KaiOS",
+   "wikidata": []
+  },
+  "LineageOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LineageOS</b> is an open source Android-based operating system for smartphones, tablets, and set-top boxes. It is community-developed and serves as the successor to CyanogenMod, from which it was forked in December 2016. As of 2025, there are about 4.5 million devices running LineageOS.",
+   "missing": false,
+   "qid": "Q28059734",
+   "redirects": {
+    "Lineage OS": [
+     "Redirects from modifications"
+    ],
+    "Lineage os": [],
+    "Lineageos": [
+     "Redirects from miscapitalisations"
+    ],
+    "Lineageos.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "LineageOS",
+   "wikidata": []
+  },
+  "LuneOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LuneOS</b> is a mobile operating system (OS) based on the Linux kernel and currently developed by the WebOS Ports community. LuneOS is designed primarily for touchscreen mobile devices such as smartphones and tablet computers.",
+   "missing": false,
+   "qid": "Q18350852",
+   "redirects": {},
+   "title": "LuneOS",
+   "wikidata": []
+  },
+  "Maemo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Maemo</b> is a Linux-based software platform originally developed by Nokia, now developed by the community, for smartphones and Internet tablets. The platform comprises both the Maemo operating system and SDK. Maemo played a key role in Nokia's failed strategy to compete with Apple and Android; the only retail devices that shipped with Maemo were the Nokia Internet tablet line released in 2005 and the Nokia N900 smartphone in 2009.",
+   "missing": false,
+   "qid": "Q239749",
+   "redirects": {
+    "ITOS": [],
+    "Internet Tablet OS": [],
+    "Maemo (operating system)": [],
+    "Maemo (software platform)": [],
+    "Maemo 5": [
+     "Redirects to sections"
+    ],
+    "Maemo 6": [
+     "Redirects to sections"
+    ],
+    "Maemo Harmattan": [
+     "Redirects to sections"
+    ],
+    "Maemo Leste": [
+     "Redirects to sections"
+    ],
+    "Maemo OS": [],
+    "Maemo Platform": [
+     "Redirects from merges"
+    ],
+    "Maemo Summit": [
+     "Redirects to sections"
+    ],
+    "Maemo-Leste": [
+     "Redirects to sections"
+    ],
+    "Meamo": [
+     "Redirects from misspellings"
+    ],
+    "Nokia Maemo": [],
+    "Os2005": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Maemo",
+   "wikidata": []
+  },
+  "MeeGo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MeeGo</b> is a discontinued Linux distribution hosted by the Linux Foundation, using source code from the operating systems Moblin (produced by Intel) and Maemo (produced by Nokia). MeeGo was primarily targeted at mobile devices and information appliances in the consumer electronics market. It was designed to act as an operating system for hardware platforms such as netbooks, entry-level desktops, nettops, tablet computers, mobile computing and communications devices, in-vehicle infotainment devices, SmartTV / ConnectedTV, IPTV-boxes, smart phones, and other embedded systems.",
+   "missing": false,
+   "qid": "Q241874",
+   "redirects": {
+    "MeeGo (operating system)": []
+   },
+   "title": "MeeGo",
+   "wikidata": []
+  },
+  "MotoMagx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MotoMagx</b> (stylized <i>MOTOMAGX</i>) is a former Linux kernel-based mobile operating system developed and launched in 2007 by Motorola to run on their mid-to-high-end mobile phones. The system was based on MontaVista's Mobilinux. Originally intended for 60% of their upcoming devices, it was soon dropped in favor of Android and Windows Mobile operating systems.",
+   "missing": false,
+   "qid": "Q1048784",
+   "redirects": {
+    "JUIX": [],
+    "MOTOMAGX": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MotoMagx",
+   "wikidata": []
+  },
+  "Nokia Asha platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Nokia Asha platform</b> is a discontinued mobile operating system (OS) and computing platform designed for low-end borderline smartphones, The Asha platform was active from 2013 and 2014 and replaced Series 40 on Nokia's low-end touchscreen devices in the Nokia Asha series. It inherits UI similarities mostly from MeeGo \"Harmattan\". The user interface design team was headed by Peter Skillman, who had worked previously on webOS and the design of MeeGo for the Nokia N9.",
+   "missing": false,
+   "qid": "Q14623435",
+   "redirects": {
+    "Asha OS": [],
+    "Asha Platform": [],
+    "Asha platform": [],
+    "Nokia Asha OS": [],
+    "Nokia Asha software platform": []
+   },
+   "title": "Nokia Asha platform",
+   "wikidata": [
+    "Asha Platform",
+    "Nokia Asha"
+   ]
+  },
+  "Nokia X platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Nokia X platform</b> was a Linux(kernel) -based mobile operating system and software platform originally developed by Nokia, and subsequently by Microsoft Mobile. Introduced on 24 February 2014, it was forked from Android and used on all the devices of the Nokia X family. It was also the next Nokia Linux project after the ill-fated MeeGo.",
+   "missing": false,
+   "qid": "Q15814161",
+   "redirects": {
+    "Nokia X Software Platform": [],
+    "Nokia X software platform": []
+   },
+   "title": "Nokia X platform",
+   "wikidata": []
+  },
+  "OPhone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OPhone</b> (also known as <b>OPhone OS</b>, and sometimes called <b>OMS</b>, short for <b>Open Mobile System</b>) was a mobile operating system running on the Linux kernel and based on early versions of Android. The operating system was developed for China Mobile by software firm Borqs.",
+   "missing": false,
+   "qid": "Q3124912",
+   "redirects": {
+    "OPhone OS": [],
+    "Open Mobile System": []
+   },
+   "title": "OPhone",
+   "wikidata": [
+    "Open Mobile System",
+    "OMS"
+   ]
+  },
+  "OpenHarmony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenHarmony</b> is a family of open-source, distributed operating system framework incubated and operated by the OpenAtom Foundation under the Apache license. Designed for smart devices, it uses a component-based architecture with kernel, system service, framework and application layers. It also provides distributed-device capabilities, including DSoftBus, along with subsystems for security, multimedia and drivers.",
+   "missing": false,
+   "qid": "Q102553047",
+   "redirects": {},
+   "title": "OpenHarmony",
+   "wikidata": []
+  },
+  "OpenZaurus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenZaurus</b> is a defunct embedded operating system for the Sharp Zaurus personal mobile tool PDA.",
+   "missing": false,
+   "qid": "Q1761492",
+   "redirects": {},
+   "title": "OpenZaurus",
+   "wikidata": []
+  },
+  "Openmoko Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Openmoko Linux</b> is an operating system for smartphones developed by the Openmoko project. It is based on the Ångström distribution, comprising various pieces of free software.",
+   "missing": false,
+   "qid": "Q2531940",
+   "redirects": {
+    "Openmoko platform": []
+   },
+   "title": "Openmoko Linux",
+   "wikidata": []
+  },
+  "Palm OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Palm OS</b> (later versions of which were also known as <b>Garnet OS</b>) is a discontinued mobile operating system initially developed by Palm, Inc., for personal digital assistants (PDAs) in 1996. Palm OS was designed for ease of use with a touchscreen-based graphical user interface. It was provided with a suite of basic applications for personal information management. Later versions of the OS were extended to support smartphones. The software appeared on the company's line of Palm devices while several other licensees have manufactured devices powered by Palm OS.",
+   "missing": false,
+   "qid": "Q274582",
+   "redirects": {
+    "Garnet OS": [
+     "Redirects from alternative names"
+    ],
+    "HackMaster (software)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "HotSync": [],
+    "Palm OS Cobalt": [],
+    "Palm OS Garnet": [],
+    "Palm OS handheld": [],
+    "Palm OS handhelds": [],
+    "Palm OS version history": [
+     "Redirects to sections"
+    ],
+    "Palm Operating System": [],
+    "Palm computer": [],
+    "Palm os": [
+     "Redirects from miscapitalisations"
+    ],
+    "PalmOS": [
+     "Redirects from misspellings"
+    ],
+    "Palmos": [
+     "Redirects from misspellings"
+    ],
+    "Unistroke": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Palm OS",
+   "wikidata": [
+    "PalmOS"
+   ]
+  },
+  "Paranoid Android (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Paranoid Android</b> is an open-source operating system for smartphones and tablet computers, based on the Android mobile platform. The project continues active development, with releases expanding to Android 15 under the Vauxite series.",
+   "missing": false,
+   "qid": "Q22907614",
+   "redirects": {
+    "AOSPA": [],
+    "Paranoid Android (software)": [
+     "Redirects from moves"
+    ],
+    "ParanoidAndroid": []
+   },
+   "title": "Paranoid Android (operating system)",
+   "wikidata": [
+    "AOSPA"
+   ]
+  },
+  "PenPoint OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PenPoint OS</b> was one of the earliest operating systems written specifically for graphical tablets and personal digital assistants. It was a product of GO Corporation ran on a number of Intel x86-powered tablet PCs including IBM's ThinkPad 700T series, NCR's 3125, 3130 and some of GRiD Systems' pen-based portables; it was later ported to the Hobbit chip in AT&amp;T Corporation's EO Personal Communicator. PenPoint was never widely adopted.",
+   "missing": false,
+   "qid": "Q7162080",
+   "redirects": {
+    "Go's Penpoint": [],
+    "Go's tablet computer": [],
+    "PenPoint": [],
+    "Penpoint OS": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PenPoint OS",
+   "wikidata": []
+  },
+  "PixelExperience": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PixelExperience</b> is a discontinued, open-source, Android-based operating system. The project was initiated by a community of developers in 2017. Pixel Experience was designed to be as close to \"stock Android\" as possible, with a focus on reliability, security, stability, performance, battery life, and useful customizations.",
+   "missing": false,
+   "qid": "Q89532510",
+   "redirects": {
+    "Pixel Experience": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "PixelExperience",
+   "wikidata": [
+    "Pixel Experience"
+   ]
+  },
+  "REX OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>REX Operating System</b> (<b>Real-time Executive Operating System</b>) is a real-time operating system (RTOS) developed by Qualcomm for the ARM processor based mobile phone Dual-Mode Subscriber Station (DMSS) or Advanced Mode Subscriber Software (AMSS) development. As of 2007, most Korean cell phones ran on REX.",
+   "missing": false,
+   "qid": "Q7276408",
+   "redirects": {
+    "REX Operating System": [],
+    "Real-time Executive Operating System": []
+   },
+   "title": "REX OS",
+   "wikidata": [
+    "Real-Time Executive Operating System"
+   ]
+  },
+  "Replicant (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Replicant</b> is a free and open-source Android-based operating system that intends to replace all proprietary Android components with free-software counterparts. It is available for several smartphones and tablets. Replicant's modifications are mostly in the C  programming language, and its changes are mostly to the lower-level parts of the OS, such as the Linux kernel and drivers that use it.",
+   "missing": false,
+   "qid": "Q7314062",
+   "redirects": {
+    "Replicant (OS)": [],
+    "Replicant OS": [],
+    "Replicant SDK": [
+     "Redirects to sections"
+    ],
+    "Replicant.us": [
+     "Redirects from .us domain names"
+    ],
+    "ReplicantOS": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Replicant (operating system)",
+   "wikidata": []
+  },
+  "SHR (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SHR</b> (formerly <b>Stable Hybrid Release</b>) was a community-driven Linux distribution for smartphones which was based on OpenEmbedded, Xorg, and the freesmartphone.org (FSO) framework. Several different graphical toolkits were made available, such as GTK+ and Qt.",
+   "missing": false,
+   "qid": "Q2781110",
+   "redirects": {},
+   "title": "SHR (operating system)",
+   "wikidata": []
+  },
+  "Sailfish OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sailfish OS</b> is an operating system for mobile phones developed by Jolla.  It is Linux-based with AppSupport, a proprietary compatibility layer for Android and custom user interface by Jolla.",
+   "missing": false,
+   "qid": "Q81229",
+   "redirects": {
+    "Jolla OS": [],
+    "Linux SFOS": [],
+    "Sailfish Alliance": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Sailfish Browser": [],
+    "Sailfish Community Device Program": [],
+    "Sailfish OS 2": [],
+    "Sailfish OS 2.0": [],
+    "Sailfish OS SDK": [],
+    "Sailfish SFOS": [],
+    "Sailfish Secure": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SailfishOS": []
+   },
+   "title": "Sailfish OS",
+   "wikidata": [
+    "SailfishOS",
+    "SFOS"
+   ]
+  },
   "SavaJe": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -23,9 +1388,2177 @@
    "redirects": {},
    "title": "SavaJe",
    "wikidata": []
+  },
+  "Series 30+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Series 30+</b> (abbreviated as <b>S30+</b>) is a software platform and application user interface used for some Nokia-branded and HMD-branded mobile phones. It is the main software used for Nokia feature phones succeeding Series 30 and Series 40. Earlier Series 30+ devices following its inception in 2013 use MediaTek chips and are based on MAUI software, while most devices since 2020 (including all 4G phones) are developed on Unisoc chips and run the Series 30+ interface on top of Mocor RTOS.",
+   "missing": false,
+   "qid": "Q19599580",
+   "redirects": {
+    "Microsoft Series 30+": [],
+    "Nokia 108": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 216": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 220": [
+     "Redirects from subtopics"
+    ],
+    "Nokia 222 Dual SIM": [],
+    "Nokia 225": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 225 Dual SIM": [],
+    "Nokia 230 Dual SIM": [],
+    "Nokia Series 30+": [],
+    "S30+": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Series 30+",
+   "wikidata": [
+    "S30+"
+   ]
+  },
+  "Series 40": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nokia Series 40 Platform</b>, often shortened as <b>S40</b>, is a software platform and application user interface (UI) software that was previously used on Nokia's broad range of mid-tier feature phones from 2002 to 2014, as well as on some of the Vertu line of luxury phones. It was at one point the world's most widely used mobile phone platform and found in hundreds of millions of mobile phones.",
+   "missing": false,
+   "qid": "Q1995656",
+   "redirects": {
+    "Microsoft Series 40": [],
+    "Nokia 109": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 111": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 112": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 113": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 114": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 207": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia 208": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nokia S40": [],
+    "Nokia Series 40": [],
+    "Series 40 (software platform)": []
+   },
+   "title": "Series 40",
+   "wikidata": [
+    "S40",
+    "S 40",
+    "Nokia Series 40",
+    "Nokia S40",
+    "Nokia S 40"
+   ]
+  },
+  "Series 80 (software platform)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Nokia's <b>Series 80</b> (formerly <i>Crystal</i>) is a discontinued, short-lived mobile software platform for their enterprise and professional level smartphones, introduced in 2000. It runs on the Symbian operating system (OS). Common physical properties of this Symbian OS user interface platform are a display resolution of 640×200 pixels and a full QWERTY keyboard. Series 80 used the large size of the <i>Communicator</i> screens to good effect, but software had to be developed for it uniquely, for a relatively small market.",
+   "missing": false,
+   "qid": "Q2471733",
+   "redirects": {
+    "Nokia Series 80": []
+   },
+   "title": "Series 80 (software platform)",
+   "wikidata": []
+  },
+  "SlimRoms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SlimRoms</b> (also <b>Slim7</b>, <b>Slim6</b>, <b>SlimLP</b>, <b>SlimKat</b> or <b>SlimBean</b>) is an Android custom ROM. Its main feature is the many setting options of the user interface. The last release was in 2018.",
+   "missing": false,
+   "qid": "Q97959631",
+   "redirects": {},
+   "title": "SlimRoms",
+   "wikidata": []
+  },
+  "Symbian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Symbian</b> is a discontinued mobile operating system (OS) and computing platform designed for smartphones. It was originally developed as a proprietary software OS for personal digital assistants on 5 June 1997 by the Symbian Ltd. consortium. Symbian OS is a descendant of Psion's EPOC, and was mostly used on ARM processors, although an x86 port existed. A modified version of Symbian for x86 was used on the Fujitsu LOOX F-07C where it was dual booted with Windows 7. Symbian was used primarily by Nokia, and in select models of Samsung, Motorola, and Sony Ericsson devices. It was also prevalent in Japan, used by brands including Fujitsu, Sharp and Mitsubishi. As a pioneer that established the smartphone industry, it was the most popular smartphone OS on a worldwide average until the end of 2010, at a time when smartphones were in limited use, when it was overtaken by iOS and Android. It was notably less popular in North America in comparison to Windows Mobile and Pocket PC platforms.",
+   "missing": false,
+   "qid": "Q483318",
+   "redirects": {
+    ".sis": [],
+    ".sisx": [],
+    "Accredited Symbian Developer": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Active object (Symbian OS)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Active objects": [],
+    "Cleanup stack": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "History of Symbian": [
+     "Redirects from merges"
+    ],
+    "Nokia 500s": [],
+    "Nokia belle": [],
+    "Nokia symbian": [],
+    "SIS (file format)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "SIS (filename)": [],
+    "SISX": [],
+    "Software Installation Script": [],
+    "Symbian OS": [
+     "Redirects from merges"
+    ],
+    "Symbian OS 9.4": [],
+    "Symbian OS threats": [],
+    "Symbian Operating System": [],
+    "Symbian belle": [],
+    "Symbian browser": [],
+    "Symbian installation": [],
+    "Symbian installation source": [],
+    "Symbian os": [
+     "Redirects from other capitalisations"
+    ],
+    "Symbian platform": [
+     "Redirects from long names"
+    ],
+    "Symbian version history": [],
+    "SymbianOS": [],
+    "Symbian^1": [],
+    "Symbian^2": [],
+    "Symbian^4": [],
+    "Web Runtime": [],
+    "Web Runtime (WRT)": []
+   },
+   "title": "Symbian",
+   "wikidata": [
+    "Symbian OS"
+   ]
+  },
+  "Tizen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tizen</b> (<span></span>) is a Linux-based operating system primarily developed by Samsung Electronics and Linux Foundation.",
+   "missing": false,
+   "qid": "Q609306",
+   "redirects": {
+    "Galaxy Upcycling": [],
+    "LiMo Developer Connection": [],
+    "LiMo Linux": [],
+    "LiMo OS": [],
+    "LiMo Platform": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Samsung Melius": [],
+    "Samsung Redwood": [],
+    "Samsung Tizen": [
+     "Redirects from more specific names"
+    ],
+    "Samsung Tizen Z9005": [],
+    "Samsung Z": [],
+    "Tizen OS": [],
+    "Tizen version history": [],
+    "TizenOS": [
+     "Redirects from alternative names"
+    ],
+    "TizenRT": [],
+    "Tizenos": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Tizen",
+   "wikidata": []
+  },
+  "Ubuntu Touch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ubuntu Touch</b> is a mobile version of the Ubuntu operating system, developed by the UBports community. Its user interface is written in Qt, and is designed primarily for touchscreen mobile devices such as smartphones and tablet computers. However, the original goal of convergence was intended to bring Ubuntu Touch to laptops, desktops, IoT devices and TVs for a complete unified user experience.",
+   "missing": false,
+   "qid": "Q2595413",
+   "redirects": {
+    "Click (package manager)": [],
+    "F(x)tec": [],
+    "F(x)tec Pro1": [],
+    "F(x)tec Pro1 X": [],
+    "Side Stage": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "UBports": [
+     "Redirects from creators"
+    ],
+    "Ubuntu MID": [],
+    "Ubuntu MID Edition": [],
+    "Ubuntu Mobile": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Ubuntu Mobile Internet Device": [],
+    "Ubuntu Mobile Internet Device (MID) Edition": [],
+    "Ubuntu Mobile Internet Device Edition": [],
+    "Ubuntu Mobile and Embedded Edition": [],
+    "Ubuntu Phone": [],
+    "Ubuntu Tablet": [],
+    "Ubuntu Touch Developer Preview": [],
+    "Ubuntu for Android": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Ubuntu for Android phones": [],
+    "Ubuntu for Android smartphones": [],
+    "Ubuntu for Mobile Devices": [],
+    "Ubuntu for Phones": [],
+    "Ubuntu for mobile devices": [],
+    "Ubuntu phone": [],
+    "Ubuntu phone OS": [],
+    "Ubuntu smartphone": []
+   },
+   "title": "Ubuntu Touch",
+   "wikidata": [
+    "UT",
+    "Ubuntu Phone"
+   ]
+  },
+  "Uhuru Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Uhuru Mobile</b> is a secure Android-based operating system.",
+   "missing": false,
+   "qid": "Q25345996",
+   "redirects": {},
+   "title": "Uhuru Mobile",
+   "wikidata": []
+  },
+  "Windows 10 Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows 10 Mobile</b> is a discontinued mobile operating system and is the fourth and final generation of Microsoft's Windows Phone, succeeding Windows Phone 8.1. First released in 2015, it was marketed by Microsoft as being an edition of its PC counterpart, Windows 10.",
+   "missing": false,
+   "qid": "Q18845397",
+   "redirects": {
+    "Microsoft Windows 10 Mobile": [
+     "Redirects from long names"
+    ],
+    "Project Astoria": [],
+    "Project Islandwood": [],
+    "W10M": [],
+    "WP10": [
+     "Redirects from acronyms"
+    ],
+    "Windows 10 (Mobile)": [
+     "Redirects from modifications"
+    ],
+    "Windows 10 (for phones and small tablets)": [
+     "Redirects from moves"
+    ],
+    "Windows 10 (for smartphones and small tablets)": [
+     "Redirects from moves"
+    ],
+    "Windows 10 (mobile)": [
+     "Redirects from moves"
+    ],
+    "Windows 10 Phone": [
+     "Redirects from alternative names"
+    ],
+    "Windows 10 Technical Preview for phones": [
+     "Redirects to sections"
+    ],
+    "Windows 10 for Phones": [
+     "Redirects from alternative names"
+    ],
+    "Windows 10 for phone": [
+     "Redirects from alternative names"
+    ],
+    "Windows 10 for phones and small devices": [
+     "Redirects from alternative names"
+    ],
+    "Windows 10 for phones and small tablets": [
+     "Redirects from moves"
+    ],
+    "Windows 10 for smartphones and small tablets": [
+     "Redirects from moves"
+    ],
+    "Windows 10 mobile": [
+     "Redirects from miscapitalisations"
+    ],
+    "Windows 10 on smartphones and small tablets": [
+     "Redirects from moves"
+    ],
+    "Windows Mobile 10": [
+     "Redirects from modifications"
+    ],
+    "Windows Phone 10": [
+     "Redirects from alternative names"
+    ],
+    "Windows Ten Mobile": [
+     "Redirects from modifications"
+    ],
+    "Windows mobile 10": [
+     "Redirects from incorrect names",
+     "Redirects from miscapitalisations"
+    ],
+    "Windows ten mobile": [
+     "Redirects from modifications"
+    ],
+    "Windows10 Mobile": [
+     "Redirects from modifications"
+    ],
+    "Windows10Mobile": [
+     "Redirects from modifications"
+    ],
+    "Windows10mobile": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Windows 10 Mobile",
+   "wikidata": [
+    "Windows Phone 10",
+    "Microsoft Windows 10 Mobile",
+    "Windows Phone 9",
+    "Windows Phone 8.2"
+   ]
+  },
+  "Windows CE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows CE</b>, later known as <b>Windows Embedded CE</b> and <b>Windows Embedded Compact</b>, is a discontinued operating system developed by Microsoft for mobile and embedded devices. Originally targeted solely at handheld computers, Windows CE evolved into a component-based, embedded, real-time operating system. It was part of the Windows Embedded family and served as the software foundation of several products including the Pocket PC, Auto PC, Windows Mobile, Windows Phone 7 and others.",
+   "missing": false,
+   "qid": "Q488244",
+   "redirects": {
+    "Microsoft Chelan": [],
+    "Microsoft Windows CE": [],
+    "Pegasus (Windows)": [],
+    "Platform Builder": [],
+    "Smartphone 2003": [
+     "Redirects from subtopics"
+    ],
+    "Win ce": [],
+    "WinCE": [],
+    "Windows CE .NET": [
+     "Redirects to sections"
+    ],
+    "Windows CE .NET 4.2": [
+     "Redirects to sections"
+    ],
+    "Windows CE 1": [
+     "Redirects from former names"
+    ],
+    "Windows CE 1.0": [
+     "Redirects to sections"
+    ],
+    "Windows CE 1.00": [
+     "Redirects to sections"
+    ],
+    "Windows CE 1.01": [
+     "Redirects to sections"
+    ],
+    "Windows CE 2": [
+     "Redirects from former names"
+    ],
+    "Windows CE 2.0": [
+     "Redirects to sections"
+    ],
+    "Windows CE 2.00": [
+     "Redirects to sections"
+    ],
+    "Windows CE 2.01": [
+     "Redirects to sections"
+    ],
+    "Windows CE 2.1": [],
+    "Windows CE 2.10": [
+     "Redirects to sections"
+    ],
+    "Windows CE 2.11": [
+     "Redirects to sections"
+    ],
+    "Windows CE 2.12": [
+     "Redirects to sections"
+    ],
+    "Windows CE 2013": [],
+    "Windows CE 3": [
+     "Redirects to sections"
+    ],
+    "Windows CE 3.0": [
+     "Redirects to sections"
+    ],
+    "Windows CE 3.00": [
+     "Redirects to sections"
+    ],
+    "Windows CE 4": [
+     "Redirects from former names"
+    ],
+    "Windows CE 4.0": [
+     "Redirects to sections"
+    ],
+    "Windows CE 4.1": [
+     "Redirects from former names"
+    ],
+    "Windows CE 4.2": [
+     "Redirects to sections"
+    ],
+    "Windows CE 8": [],
+    "Windows CE 8.0": [],
+    "Windows Chelan": [],
+    "Windows Compact Embedded": [],
+    "Windows EC": [],
+    "Windows Embedded CE": [],
+    "Windows Embedded CE 1": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 1.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 2": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 2.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 2.1": [],
+    "Windows Embedded CE 2013": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 3": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 3.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 4": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 4.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 4.1": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 4.2": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 8": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded CE 8.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact": [
+     "Redirects from moves"
+    ],
+    "Windows Embedded Compact 1": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 1.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 2": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 2.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 2.1": [],
+    "Windows Embedded Compact 2013": [
+     "Redirects to sections"
+    ],
+    "Windows Embedded Compact 3": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 3.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 4": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 4.0": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 4.1": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 4.2": [
+     "Redirects from former names"
+    ],
+    "Windows Embedded Compact 8": [],
+    "Windows Embedded Compact 8.0": [],
+    "Windows Embedded Edition": [],
+    "Windows ce": [
+     "Redirects from other capitalisations"
+    ],
+    "WindowsCE": [],
+    "Windowsce": []
+   },
+   "title": "Windows CE",
+   "wikidata": [
+    "Windows Embedded CE",
+    "Windows CE",
+    "Microsoft Windows CE",
+    "Windows Embedded Compact efficient",
+    "WinCE"
+   ]
+  },
+  "Windows Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows Mobile</b> is a discontinued mobile operating system developed by Microsoft for smartphones and personal digital assistants (PDA). Designed to be the portable equivalent of the Windows desktop OS in the emerging mobile/portable area, the operating system is built on top of Windows CE (later known as Windows Embedded Compact) and was originally released as Pocket PC 2000.",
+   "missing": false,
+   "qid": "Q21207",
+   "redirects": {
+    "MS Windows Mobile": [],
+    "Microsoft Smartphone": [],
+    "Microsoft Windows Mobile": [],
+    "Microsoft Windows Mobile 2003 Second Edition": [],
+    "Microsoft Windows Mobile 2005": [],
+    "Pocket Excel": [],
+    "Pocket PC 2003 Second Edition": [],
+    "SP2002": [],
+    "SP2003": [],
+    "SP2003SE": [],
+    "Smartphone 2002": [],
+    "StingerOS": [],
+    "WM5": [],
+    "Win Mobile": [],
+    "Win mo": [],
+    "WinPad": [],
+    "Windows Mobile 2002": [],
+    "Windows Mobile 2003 SE": [
+     "Redirects to sections"
+    ],
+    "Windows Mobile 2003 Second Edition": [],
+    "Windows Mobile 2005": [],
+    "Windows Mobile 5.0 Pocket PC Phone Edition": [
+     "Redirects to sections"
+    ],
+    "Windows Mobile 6.6": [],
+    "Windows Mobile Classic": [],
+    "Windows Mobile Professional": [],
+    "Windows Mobile Smartphone": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Windows Mobile Standard": [],
+    "Windows Mobile software": [],
+    "Windows Phone Classic": [],
+    "Windows mobile": [
+     "Redirects from other capitalisations"
+    ],
+    "Windows mobile 2002": [],
+    "Windows mobile software development": [
+     "Redirects to sections"
+    ],
+    "Winmo": [],
+    "Winmo 6": [],
+    "Winmo 6.1": [
+     "Redirects from alternative names"
+    ],
+    "Winmo 7": [],
+    "Wm2003": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Windows Mobile",
+   "wikidata": [
+    "Microsoft Windows Mobile"
+   ]
+  },
+  "Windows Phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows Phone</b> (<b>WP</b>) is a discontinued mobile operating system developed by Microsoft for smartphones as the replacement successor to Windows Mobile and Zune. Windows Phone featured a new user interface derived from the Metro design language. Unlike Windows Mobile, it was primarily aimed at the consumer market rather than the enterprise market.",
+   "missing": false,
+   "qid": "Q4885200",
+   "redirects": {
+    "Microsoft Windows Phone": [],
+    "Win phone": [],
+    "Windows Phone (operating system)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Windows Phone OS": [],
+    "Windows Phones": [
+     "Redirects from plurals"
+    ],
+    "Windows phone": [
+     "Redirects from other capitalisations"
+    ],
+    "Windows phones": [
+     "Redirects from alternative names"
+    ],
+    "WindowsPhone": [],
+    "Windowsphone.com": [],
+    "Winphone": [],
+    "Zune phone": []
+   },
+   "title": "Windows Phone",
+   "wikidata": [
+    "maribe",
+    "WP"
+   ]
+  },
+  "Windows RT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows RT</b> is a mobile operating system developed by Microsoft and released alongside Windows 8 on October 26, 2012. It is a version of Windows 8 or Windows 8.1 built for the 32-bit ARM architecture (ARMv7), designed to take advantage of the architecture's power efficiency to allow for longer battery life, to use system-on-chip (SoC) designs to allow for thinner devices and to provide a \"reliable\" experience over time. Unlike Windows 8, Windows RT was only available as preloaded software on devices specifically designed for the operating system by original equipment manufacturers (OEMs); Microsoft launched its own hardware running it, the Surface tablet, which was followed by Surface 2, although only five models running Windows RT were released by third-party OEMs throughout its lifetime.",
+   "missing": false,
+   "qid": "Q17424",
+   "redirects": {
+    "AOAC": [
+     "Redirects from initialisms",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Always Connected PC": [
+     "Redirects from initialisms",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Always On Always Connected": [
+     "Redirects to related topics"
+    ],
+    "Always On, Always Connected": [
+     "Redirects to related topics"
+    ],
+    "Always connected PC": [
+     "Redirects to related topics"
+    ],
+    "Always on, always connected": [
+     "Redirects to related topics"
+    ],
+    "Always-connected PC": [
+     "Redirects to related topics"
+    ],
+    "Microsoft ACPC": [
+     "Redirects to related topics"
+    ],
+    "Microsoft Always Connected PC": [
+     "Redirects to related topics"
+    ],
+    "Microsoft Windows RT": [],
+    "Win86Emu": [],
+    "Windows RT 8.1": [],
+    "Windows rt": [
+     "Redirects from miscapitalisations"
+    ],
+    "WindowsRT": []
+   },
+   "title": "Windows RT",
+   "wikidata": []
   }
  },
  "names": {
+  "/e/ Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "/e/ (operating system)"
+  },
+  "ANR dialog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "AOSPA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Paranoid Android (operating system)"
+  },
+  "Accessibility on Apple operating systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Accredited Symbian Developer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Active object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Active object"
+  },
+  "Active objects": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "AliOS Things": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Aliyun OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "AliOS"
+  },
+  "Amazon Game Circle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Fire OS"
+  },
+  "Amazon OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fire OS"
+  },
+  "Android AOSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android Apps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android Desktop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android Device Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android Hardening project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "GrapheneOS"
+  },
+  "Android Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android Open Kang Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "AOKP"
+  },
+  "Android application": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android client": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android devices": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android google": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android mobile phone platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android phone operating system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Android-powered device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "AndroidHardening": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "GrapheneOS"
+  },
+  "Andromeda": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Andromeda"
+  },
+  "Apple Internet Phone Operating System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Apple Universal Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Apple iPadOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "IPadOS"
+  },
+  "Apple iPhone OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Apple iPhone Operating System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Ark OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ArkOS"
+  },
+  "Asha Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Asha platform"
+  },
+  "BBOS10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "BBX": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BBX"
+  },
+  "BBX-OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "Bada Samsung": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bada (operating system)"
+  },
+  "Bada cellphone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bada (operating system)"
+  },
+  "Bada mobile phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bada (operating system)"
+  },
+  "Bada phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bada (operating system)"
+  },
+  "Baidu Cloud OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BlackBerry 10 history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "BlackBerry 10 operating system voice control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "BlackBerry 10 version history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "BlackBerry 10.3.2.2639": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "BlackBerry Assistant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "BlackBerry BBX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BlackBerry OS 10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "BlackBerry 10"
+  },
+  "BlackBerry OS version history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BlackBerry OS"
+  },
+  "BlackBerry PlayBook OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "BlackBerry Tablet OS"
+  },
+  "Blackberry 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BlackBerry OS"
+  },
+  "Boot2Gecko": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox OS"
+  },
+  "Breadbox Ensemble": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "Click": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Click"
+  },
+  "Criticism of Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "DevEco Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "HarmonyOS"
+  },
+  "Droiddream": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "EZX": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EZX"
+  },
+  "EduQuest SchoolView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "Electronic Piece Of Cheese": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "EPOC (operating system)"
+  },
+  "F(x)tec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "F(x)tec Pro1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "F(x)tec Pro1 X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "FFOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox OS"
+  },
+  "Firefox phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox OS"
+  },
+  "FreeGEOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "FxOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox OS"
+  },
+  "Galaxy Upcycling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "Game Circle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fire OS"
+  },
+  "GeoDOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "GeoWorks Ensemble": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "Go's Penpoint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PenPoint OS"
+  },
+  "Go's tablet computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PenPoint OS"
+  },
+  "Gonk Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox OS"
+  },
+  "Google Android Linux OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Google's Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "GrapheneOS Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GrapheneOS"
+  },
+  "GrapheneOS GmsCompat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GrapheneOS"
+  },
+  "GrapheneOS Sandboxed Google Play": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GrapheneOS"
+  },
+  "GrapheneOS Sandboxed Google Play services": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GrapheneOS"
+  },
+  "Green robot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "HMOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects mentioned in hatnotes",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Depletion-load NMOS logic"
+  },
+  "HackMaster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HackMaster"
+  },
+  "HarmonyOS 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HarmonyOS 5"
+  },
+  "HarmonyOS Sans": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "HarmonyOS"
+  },
+  "HarmonyOS kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "HarmonyOS 5"
+  },
+  "History of Symbian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "HongMeng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HarmonyOS"
+  },
+  "HongMeng OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "HarmonyOS"
+  },
+  "HotSync": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Palm OS"
+  },
+  "Huawei Ark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HarmonyOS"
+  },
+  "Huawei Ark OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HarmonyOS"
+  },
+  "Huawei OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HarmonyOS"
+  },
+  "IBM EduQuest SchoolView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "IBM SchoolView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "IOS Apple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "IPod Touch OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "IPodOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "ITOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maemo"
+  },
+  "IndOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "BharOS"
+  },
+  "Internet Tablet OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maemo"
+  },
+  "JUIX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MotoMagx"
+  },
+  "Jiggle mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Kai Operating System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "KaiOS"
+  },
+  "KaiOS Technologies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from company names"
+   ],
+   "redirect": true,
+   "to": "KaiOS"
+  },
+  "Kang": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Kang"
+  },
+  "Kindle OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fire OS"
+  },
+  "LiMo Developer Connection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "LiMo Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "LiMo Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "Linux Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Linux SFOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sailfish OS"
+  },
+  "MS Windows Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Maemo Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Maemo"
+  },
+  "Microsoft Chelan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Microsoft Series 30+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "Microsoft Series 40": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Microsoft Smartphone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Microsoft Windows 10 Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Microsoft Windows CE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Microsoft Windows Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Microsoft Windows Mobile 2003 Second Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Microsoft Windows Mobile 2005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Microsoft Windows Phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Phone"
+  },
+  "Microsoft Windows RT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows RT"
+  },
+  "Mobile Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Mozilla phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox OS"
+  },
+  "Murena": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Murena"
+  },
+  "Murena One": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "/e/ (operating system)"
+  },
+  "Murena Phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "/e/ (operating system)"
+  },
+  "NewDeal Office": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to embedded anchors"
+   ],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "Nokia 108": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "Nokia 109": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia 111": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia 112": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia 113": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia 114": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia 207": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia 208": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia 216": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "Nokia 222 Dual SIM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "Nokia 225": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "Nokia 225 Dual SIM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "Nokia 230 Dual SIM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "Nokia 500s": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Nokia Asha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Asha series"
+  },
+  "Nokia Asha OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Asha platform"
+  },
+  "Nokia Asha software platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Asha platform"
+  },
+  "Nokia Maemo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maemo"
+  },
+  "Nokia Series 40": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Series 40"
+  },
+  "Nokia Series 40 Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Nokia Series 80": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Series 80 (software platform)"
+  },
+  "Nokia belle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Nokia symbian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "OMS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "OMS"
+  },
+  "OS X Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "OS X iPhone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Open Mobile System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OPhone"
+  },
+  "Open Web Devices": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox OS"
+  },
+  "Openmoko platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Openmoko Linux"
+  },
+  "Os android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "PC/GEOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "PC/GEOS Ensemble": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Palm OS Garnet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Palm OS"
+  },
+  "Palm OS handheld": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Palm OS"
+  },
+  "Palm OS handhelds": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Palm OS"
+  },
+  "Palm computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Palm OS"
+  },
+  "Pegasus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pegasus"
+  },
+  "Platform Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Pocket Excel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Pocket PC 2003 Second Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Project Astoria": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Project Islandwood": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Pure Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Pure Android experience": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Quantum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Quantum"
+  },
+  "Real-time Executive Operating System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "REX OS"
+  },
+  "S30+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Series 30+"
+  },
+  "SFOS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SFOS"
+  },
+  "SIS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings",
+    "Redirects from ambiguous terms",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Sis"
+  },
+  "SISX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "SP2002": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "SP2003": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "SP2003SE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Sailfish Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sailfish OS"
+  },
+  "Sailfish Community Device Program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sailfish OS"
+  },
+  "Sailfish OS SDK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sailfish OS"
+  },
+  "Sailfish SFOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sailfish OS"
+  },
+  "Sailfish Secure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Sailfish OS"
+  },
+  "Samsung Melius": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "Samsung Redwood": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "Samsung Tizen Z9005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "Samsung Z": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "Samsung bada": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bada (operating system)"
+  },
   "SavaJe": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -40,9 +3573,717 @@
    "redirect": false,
    "to": null
   },
+  "SchoolView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "GEOS (16-bit operating system)"
+  },
+  "Settings": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Setting"
+  },
+  "Side Stage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Slim6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Slim7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SlimBean": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SlimKat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SlimLP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Smartphone 2002": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Software Installation Script": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Software of the iPhone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "Stable Hybrid Release": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "StingerOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Stock android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Symbian OS threats": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian belle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian installation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian installation source": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian version history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian^1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian^2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Symbian^4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "TaintDroid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Tizen version history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "TizenRT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tizen"
+  },
+  "Toxic hellstew": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "UBports": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from creators"
+   ],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu MID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu MID Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu Mobile Internet Device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu Mobile Internet Device (MID) Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu Mobile Internet Device Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu Mobile and Embedded Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu Tablet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu Touch Developer Preview": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu for Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu for Android phones": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu for Android smartphones": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu for Mobile Devices": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu for Phones": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Ubuntu smartphone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ubuntu Touch"
+  },
+  "Universal Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "IOS"
+  },
+  "WM5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "WP10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Wakelock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Android (operating system)"
+  },
+  "Web Runtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbian"
+  },
+  "Win Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Win86Emu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows RT"
+  },
+  "WinCE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "WinPad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "WinPhone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows 10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Windows 10"
+  },
+  "Windows 10 Phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows 10 for Phones": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows 10 for phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows 10 for phones and small devices": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows 10 for phones and small tablets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows 10 for smartphones and small tablets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows 10 on smartphones and small tablets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows Chelan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Compact Embedded": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows EC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 2.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 2.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 3.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 4.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 4.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 4.2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact 8.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Embedded Compact efficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Embedded Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows CE"
+  },
+  "Windows Mobile 2003 Second Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Windows Mobile Classic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Windows Mobile Professional": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Windows Mobile Smartphone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Windows Mobile Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Windows Mobile software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Windows Phone 10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Windows 10 Mobile"
+  },
+  "Windows Phone 8.2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Phone 9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Phone Classic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Mobile"
+  },
+  "Zune phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Phone"
+  },
+  "avrora os": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "iodé": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "maribe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

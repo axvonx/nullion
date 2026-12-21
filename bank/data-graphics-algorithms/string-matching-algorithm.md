@@ -3,15 +3,15 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 > Any named algorithm for finding occurrences of a pattern string in a text.
 
 ## Off-by-one
-- Boyer-Moore | Boyer–Moore string-search algorithm | Boyer-Moore search | Boyer-Moore string-search algorithm | Boyer-Moore algorithm (auto)
+- Boyer-Moore | Boyer–Moore string-search algorithm | Boyer-Moore search | Boyer-Moore string-search algorithm | Boyer-Moore algorithm | Boyer-Moore string searching algorithm (auto)
 - Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm | KMP | Knuth-Morris-Pratt algorithm | KMP algorithm | Morris–Pratt algorithm (auto)
 - Brute Force algorithm | Naive algorithm | brute force | naive search (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin (auto)
-- Boyer-Moore-Horspool | Boyer–Moore–Horspool algorithm | Horspool | Horspool algorithm | BMH (auto)
+- Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin | Rabin–Karp string matching | Karp-Rabin string matching | Rabin–Karp string-search algorithm (auto)
+- Boyer-Moore-Horspool | Boyer–Moore–Horspool algorithm | Horspool | Horspool algorithm | BMH | Horspool's algorithm for string matching (auto)
 
 ## Memory leak
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm | Corasick (auto)
@@ -42,7 +42,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Set Horspool (auto)
 - Set Backward Oracle Matching | SBOM (auto)
 - Forward DAWG Matching (auto)
-- SBNDM (auto)
+- SBNDM | Simplified Backward Nondeterministic DAWG Matching (auto)
 - BNDMq (auto)
 - Cole-Hariharan (auto)
 - Amir-Lewenstein-Porat (auto)
@@ -58,7 +58,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Wu-Manber (auto)
 - Commentz-Walter | Commentz-Walter algorithm (auto)
 - Raita | Raita algorithm (auto)
-- Levenshtein automaton (auto)
+- Levenshtein automaton | Levenshtein automata (auto)
 - Shift-Or | Shift-Or algorithm (auto)
 - Myers' bit-vector algorithm (auto)
 - Landau-Vishkin (auto)
@@ -70,9 +70,9 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - alpha-skip search (auto)
 - Hash-q (auto)
 - Reverse Factor (auto)
-- DC3 | skew algorithm (auto)
+- DC3 | skew algorithm | Kärkkäinen-Sanders (auto)
 - SA-IS | Nong-Zhang-Chan (auto)
-- two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin (auto)
+- two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin | Crochemore-Perrin string-matching algorithm (auto)
 - Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
 - Burrows-Wheeler search (auto)
 - Quick Search | Sunday algorithm | Quick Search algorithm (auto)
@@ -88,8 +88,8 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Reverse Colussi algorithm (auto)
 - Reverse Factor algorithm (auto)
 - Skip Search algorithm (auto)
-- String Matching on Ordered Alphabets | String Matching on Ordered Alphabets algorithm (auto)
-- Turbo Reverse Factor algorithm (auto)
+- String Matching on Ordered Alphabets | String Matching on Ordered Alphabets algorithm | SMOA (auto)
+- Turbo Reverse Factor algorithm | TRF (auto)
 - Zhu-Takaoka algorithm (auto)
 
 ## Bit Flip

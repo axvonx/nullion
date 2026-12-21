@@ -7,7 +7,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - tcpdump (auto)
 
 ## Null pointer exception
-- eBPF | BPF | extended Berkeley Packet Filter (auto)
+- eBPF | BPF | extended Berkeley Packet Filter | Extended BPF (auto)
 - ltrace (auto)
 - execsnoop (auto)
 - iolatency (auto)
@@ -16,7 +16,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - bpftrace (auto)
 - BCC | BPF Compiler Collection (auto)
 - trace-cmd (auto)
-- kprobes | kprobe | kprobetrace | Kprobe-based Event Tracing (auto)
+- kprobes | kprobe | kprobetrace | Kprobe-based Event Tracing | Kernel probes (auto)
 - sysdig (auto)
 - DTrace | DTrace for Linux | dtrace4linux (auto)
 - Perfetto (auto)
@@ -27,7 +27,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Valgrind | callgrind (auto)
 - auditd | Linux Audit (auto)
 - gprof (auto)
-- perf | perf_events | perf ftrace | Linux perf (auto)
+- perf | perf_events | perf ftrace | Linux perf | Performance Counters for Linux | PCL (auto)
 - SystemTap | stap (auto)
   note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
 - ptrace (auto)
@@ -47,7 +47,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - apitrace (auto)
 - blktrace (auto)
 - uftrace (auto)
-- LTTng-UST (auto)
+- LTTng-UST | LTTng userspace tracer (auto)
 - osnoise | osnoise-tracer | rtla osnoise-hist | rtla osnoise | rtla osnoise-top
 - timerlat | timerlat-tracer | rtla timerlat | rtla timerlat-top | rtla timerlat-hist
 - hwlat | hwlat_detector | Hardware Latency Detector
@@ -218,10 +218,10 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - deadlock (auto)
 - Intel Trace Hub | intel_th (auto)
 - blk (auto)
-- Trace Compass (auto)
-- Intel PT | IPT (auto)
+- Trace Compass | Eclipse Trace Compass (auto)
+- Intel PT | IPT | Intel Processor Trace (auto)
 - CoreSight | CoreSight perf | ARM CoreSight (auto)
-- rtla (auto)
+- rtla | Real-Time Linux Analysis (auto)
 - kretprobes (auto)
 - wakeup_dl
 - preemptirqsoff

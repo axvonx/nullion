@@ -1,5 +1,314 @@
 {
  "articles": {
+  "BLAKE (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BLAKE</b> is a cryptographic hash function based on Daniel J. Bernstein's ChaCha stream cipher, but a permuted copy of the input block, XORed with round constants, is added before each ChaCha round. Like SHA-2, there are two variants differing in the word size. ChaCha operates on a 4×4 array of words. BLAKE repeatedly combines an 8-word hash value with 16 message words, truncating the ChaCha result to obtain the next hash value. <b>BLAKE-256</b> and <b>BLAKE-224</b> use 32-bit words and produce digest sizes of 256 bits and 224 bits, respectively, while <b>BLAKE-512</b> and <b>BLAKE-384</b> use 64-bit words and produce digest sizes of 512 bits and 384 bits, respectively.",
+   "missing": false,
+   "qid": "Q15279482",
+   "redirects": {
+    "BLAKE": [],
+    "BLAKE-224": [],
+    "BLAKE-256": [],
+    "BLAKE-384": [],
+    "BLAKE-512": [],
+    "BLAKE2": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "BLAKE2b": [],
+    "BLAKE2bp": [
+     "Redirects to sections"
+    ],
+    "BLAKE2s": [],
+    "BLAKE2sp": [
+     "Redirects to sections"
+    ],
+    "BLAKE3": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Blake2": [
+     "Redirects to sections"
+    ],
+    "Blake2B": []
+   },
+   "title": "BLAKE (hash function)",
+   "wikidata": []
+  },
+  "CubeHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CubeHash</b> is a  cryptographic hash function submitted to the NIST hash function competition by Daniel J. Bernstein. CubeHash has a 128 byte state, uses wide pipe construction, and is ARX based. Message blocks are XORed into the initial bits of a 128-byte state, which then goes through an r-round bijective transformation between blocks. The initial NIST proposal (\"Cubehash8/1\") required about 200 cycles per byte. After clarifications from NIST, the author changed the proposal to Cubehash16/32, which \"is approximately 16 times faster than CubeHash8/1, easily catching up to both SHA-256 and SHA-512 on the reference platform\" while still maintaining a \"comfortable security margin\".",
+   "missing": false,
+   "qid": "Q4036754",
+   "redirects": {
+    "Cubehash": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CubeHash",
+   "wikidata": []
+  },
+  "Elliptic curve only hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>The elliptic curve only hash (ECOH)</b> algorithm was submitted as a candidate for SHA-3 in the NIST hash function competition. However, it was rejected in the beginning of the competition since a second pre-image attack was found.",
+   "missing": false,
+   "qid": "Q5365792",
+   "redirects": {
+    "ECOH": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Elliptic curve only hash",
+   "wikidata": [
+    "ECOH"
+   ]
+  },
+  "FORK-256": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FORK-256</b> is a hash algorithm designed in response to security issues discovered in the earlier  SHA-1 and MD5 algorithms.  After substantial cryptanalysis, the algorithm is considered broken.",
+   "missing": false,
+   "qid": "Q5426882",
+   "redirects": {},
+   "title": "FORK-256",
+   "wikidata": []
+  },
+  "Fast syndrome-based hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>fast syndrome-based hash functions (FSB)</b> are a family of cryptographic hash functions introduced in 2003 by Daniel Augot, Matthieu Finiasz, and Nicolas Sendrier.\nUnlike most other cryptographic hash functions in use today, FSB can to a certain extent be proven to be secure. More exactly, it can be proven that breaking FSB is at least as difficult as solving a certain NP-complete problem known as <b>regular syndrome decoding</b> so FSB is provably secure. Though it is not known whether NP-complete problems are solvable in polynomial time, it is often assumed that they are not.",
+   "missing": false,
+   "qid": "Q5436992",
+   "redirects": {
+    "Fast Syndrome Based Hash": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Fast syndrome-based hash",
+   "wikidata": [
+    "FSB",
+    "Fast syndrome-based hash",
+    "Fast Syndrome-based hash Functions"
+   ]
+  },
+  "Fugue (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fugue</b> is a cryptographic hash function submitted by IBM to the NIST hash function competition. It was designed by Shai Halevi, William E. Hall, and Charanjit S. Jutla. Fugue takes an arbitrary-length message and compresses it down to a fixed bit-length (either 224, 256, 384 or 512 bits). The hash functions for the different output lengths are called Fugue-224, Fugue-256, Fugue-384 and Fugue-512. The authors also describe a parametrized version of Fugue. A weak version of Fugue-256 is also described using this parameterized version.",
+   "missing": false,
+   "qid": "Q5507301",
+   "redirects": {},
+   "title": "Fugue (hash function)",
+   "wikidata": []
+  },
+  "GOST (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>GOST hash function</b>, defined in the standards <b>GOST R 34.11-94</b> and <b>GOST 34.311-95</b> is a 256-bit cryptographic hash function. It was initially defined in the Russian national standard GOST R 34.11-94 <i>Information Technology – Cryptographic Information Security – Hash Function</i>. The equivalent standard used by other member-states of the CIS is GOST 34.311-95.",
+   "missing": false,
+   "qid": "Q3756229",
+   "redirects": {
+    "GOST 34.311-95": [],
+    "GOST R 34.11-94": [],
+    "Gost-Hash": []
+   },
+   "title": "GOST (hash function)",
+   "wikidata": [
+    "GOST R 34.11-94",
+    "GOST 34.311-95",
+    "GOST hash function",
+    "GOST 28147-89 IMIT"
+   ]
+  },
+  "Grøstl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Grøstl</b> is a cryptographic hash function submitted to the NIST hash function competition by Praveen Gauravaram, Lars Knudsen, Krystian Matusiewicz, Florian Mendel, Christian Rechberger, Martin Schläffer, and Søren S. Thomsen. Grøstl was chosen as one of the five finalists of the competition. It uses the same S-box as AES in a custom construction.  The authors claim speeds of up to 21.4 cycles per byte on an Intel Core 2 Duo, and 9.6 cycles/byte on an Intel i7 with AES-NI.",
+   "missing": false,
+   "qid": "Q1551743",
+   "redirects": {
+    "Groestl": [
+     "Redirects from alternative names"
+    ],
+    "Grostl": [
+     "Redirects from titles without diacritics"
+    ],
+    "Gröstl": []
+   },
+   "title": "Grøstl",
+   "wikidata": []
+  },
+  "HAS-160": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HAS-160</b> is a cryptographic hash function designed for use with the Korean KCDSA digital signature algorithm.  It is derived from SHA-1, with assorted changes intended to increase its security. It produces a 160-bit output.",
+   "missing": false,
+   "qid": "Q1051625",
+   "redirects": {},
+   "title": "HAS-160",
+   "wikidata": []
+  },
+  "HAS-V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HAS-V</b> is a cryptographic hash function with a variable output length. HAS-V is a hash function based on a block cipher. The hash function can produce hash values with lengths from 16 to 40 bytes.",
+   "missing": false,
+   "qid": "Q5628959",
+   "redirects": {},
+   "title": "HAS-V",
+   "wikidata": []
+  },
+  "HAVAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HAVAL</b> is a cryptographic hash function. Unlike MD5, but like most modern cryptographic hash functions, HAVAL can produce hashes of different lengths – 128 bits, 160 bits, 192 bits, 224 bits, and 256 bits. HAVAL also allows users to specify the number of rounds (3, 4, or 5) to be used to generate the hash. HAVAL was broken in 2004.",
+   "missing": false,
+   "qid": "Q675690",
+   "redirects": {},
+   "title": "HAVAL",
+   "wikidata": []
+  },
+  "JH (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JH</b> is a  cryptographic hash function submitted to the NIST hash function competition by Hongjun Wu. Though chosen as one of the five finalists of the competition, in 2012 JH ultimately lost to NIST hash candidate Keccak. JH has a 1024-bit state, and works on 512-bit input blocks.  Processing an input block consists of three steps:",
+   "missing": false,
+   "qid": "Q4041729",
+   "redirects": {},
+   "title": "JH (hash function)",
+   "wikidata": []
+  },
+  "Kupyna": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kupyna</b> (Ukrainian: <span lang=\"uk\">Купина</span>) is a cryptographic hash function defined in the Ukrainian national standard DSTU 7564:2014. It was created to replace an obsolete GOST hash function defined in the old standard GOST 34.11-95, similar to Streebog hash function standardized in Russia.",
+   "missing": false,
+   "qid": "Q21157922",
+   "redirects": {
+    "DSTU 7564:2014": []
+   },
+   "title": "Kupyna",
+   "wikidata": [
+    "DSTU 7564:2014",
+    "Купина"
+   ]
+  },
+  "LSH (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LSH</b> is a cryptographic hash function designed in 2014 by South Korea to provide integrity in general-purpose software environments such as PCs and smart devices. LSH is one of the cryptographic algorithms approved by the Korean Cryptographic Module Validation Program (KCMVP).\nAnd it is the national standard of South Korea (KS X 3262).",
+   "missing": false,
+   "qid": "Q96416976",
+   "redirects": {},
+   "title": "LSH (hash function)",
+   "wikidata": []
+  },
+  "MASH-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "For a cryptographic hash function (a mathematical algorithm), a <b>MASH-1</b> (<b>Modular Arithmetic Secure Hash</b>) is a hash function based on modular arithmetic.",
+   "missing": false,
+   "qid": "Q6714507",
+   "redirects": {
+    "MASH (hash)": [
+     "Redirects from modifications",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "MASH-2": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "MASH-1",
+   "wikidata": []
+  },
+  "MD2 (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MD2 Message-Digest Algorithm</b> is an obsolete cryptographic hash function developed by Ronald Rivest in 1989. The algorithm is optimized for 8-bit computers. MD2 is specified in  IETF RFC 1319. The \"MD\" in MD2 stands for \"Message Digest\".",
+   "missing": false,
+   "qid": "Q741247",
+   "redirects": {
+    "MD2 (cryptography)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Message Digest Algorithm 2": []
+   },
+   "title": "MD2 (hash function)",
+   "wikidata": [
+    "Message-Digest Algorithm 2",
+    "MD2 Message-Digest Algorithm",
+    "Merkle–Damgård Message-Digest Algorithm",
+    "MD2_(cryptography)"
+   ]
+  },
+  "MD4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MD4 Message-Digest Algorithm</b> is a cryptographic hash function developed by Ronald Rivest in 1990. The digest length is 128 bits. The algorithm has influenced later designs, such as the MD5, SHA-1 and RIPEMD algorithms. The initialism \"MD\" stands for \"Message Digest\".",
+   "missing": false,
+   "qid": "Q1144542",
+   "redirects": {
+    "MD4 hash": [
+     "Redirects from alternative names"
+    ],
+    "Md4": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MD4",
+   "wikidata": []
+  },
+  "MD5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MD5 message-digest algorithm</b> is a widely used hash function producing a 128-bit hash value. MD5 was designed by Ronald Rivest in 1991 to replace an earlier hash function MD4, and was specified in 1992 as RFC 1321. Historically it was widely used as a cryptographic hash function. By the early 21st century, due to low security strength and vulnerabilities, it became unusable for cryptographic applications.",
+   "missing": false,
+   "qid": "Q185235",
+   "redirects": {
+    ".md5": [],
+    "MD5 - A Message Digest Algorithm": [],
+    "MD5 Hash": [],
+    "MD5 attack": [
+     "Redirects to sections"
+    ],
+    "MD5 encoder": [],
+    "MD5 hash": [],
+    "MD5s": [
+     "Redirects from plurals"
+    ],
+    "Md5": [
+     "Redirects from miscapitalisations"
+    ],
+    "Md5 Hash": [],
+    "Message Digest Algorithm 5": []
+   },
+   "title": "MD5",
+   "wikidata": [
+    "MD5 Message-Digest Algorithm",
+    "Message Digest Algorithm 5"
+   ]
+  },
+  "MD6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MD6 Message-Digest Algorithm</b> is a cryptographic hash function. It uses a Merkle tree-like structure to allow for immense parallel computation of hashes for very long inputs. Authors claim a performance of 28 cycles per byte for MD6-256 on an Intel Core 2 Duo and provable resistance against differential cryptanalysis. The source code of the reference implementation was released under MIT license.",
+   "missing": false,
+   "qid": "Q2031069",
+   "redirects": {
+    "Md6": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MD6",
+   "wikidata": [
+    "Message Digest 6"
+   ]
+  },
   "MDC-2": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -16,12 +325,706 @@
    "wikidata": [
     "MDC2"
    ]
+  },
+  "N-Hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>N-hash</b> is a cryptographic hash function based on the FEAL round function, and is now considered insecure. It was proposed in 1990 in an article by Miyaguchi, Ohta, and Iwata; weaknesses were published the following year.",
+   "missing": false,
+   "qid": "Q2354940",
+   "redirects": {
+    "N-Hash": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "N-hash",
+   "wikidata": []
+  },
+  "NaSHA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NaSHA</b> is a hash function accepted as a first round SHA-3 candidate for the NIST hash function competition.",
+   "missing": false,
+   "qid": "Q6956354",
+   "redirects": {
+    "NaSHA (hash function)": []
+   },
+   "title": "NaSHA",
+   "wikidata": []
+  },
+  "Panama (cryptography)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Panama</b> is a cryptographic primitive which can be used both as a hash function and a stream cipher, but its hash function mode of operation has been broken and is not suitable for cryptographic use.  Based on StepRightUp, it was designed by Joan Daemen and Craig Clapp and presented in the paper <i>Fast Hashing and Stream Encryption with PANAMA</i> on the Fast Software Encryption (FSE) conference 1998.  The cipher has influenced several other designs, for example MUGI and SHA-3.",
+   "missing": false,
+   "qid": "Q3359556",
+   "redirects": {
+    "PANAMA": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "Panama (cipher)": [],
+    "Panama (hash function)": []
+   },
+   "title": "Panama (cryptography)",
+   "wikidata": [
+    "PANAMA",
+    "Panama (cryptography)"
+   ]
+  },
+  "Quark (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quark</b> is a cryptographic hash function (family).\nIt was designed by Jean-Philippe Aumasson, Luca Henzen, Willi Meier and María Naya-Plasencia.",
+   "missing": false,
+   "qid": "Q30678451",
+   "redirects": {},
+   "title": "Quark (hash function)",
+   "wikidata": []
+  },
+  "RIPEMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RIPEMD</b> (<b>RIPE Message Digest</b>) is a family of cryptographic hash functions developed in 1992 (the original RIPEMD) and 1996 (other variants). There are five functions in the family: RIPEMD, RIPEMD-128, RIPEMD-160, RIPEMD-256, and RIPEMD-320, of which RIPEMD-160 is the most common.",
+   "missing": false,
+   "qid": "Q2124306",
+   "redirects": {
+    "RIPEMD Family": [],
+    "RIPEMD-128": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "RIPEMD-160": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "RIPEMD-256": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "RIPEMD-320": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "RIPEMD-360": [],
+    "RIPEMD160": [],
+    "RMD-160": [],
+    "Rmd160": []
+   },
+   "title": "RIPEMD",
+   "wikidata": []
+  },
+  "SANDstorm hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SANDstorm hash</b> is a cryptographic hash function designed in 2008 by Mark Torgerson, Richard Schroeppel, Tim Draelos, Nathan Dautenhahn, Sean Malone, Andrea Walker, Michael Collins, and Hilarie Orman for the NIST SHA-3 competition.",
+   "missing": false,
+   "qid": "Q7388655",
+   "redirects": {
+    "SANDstorm": [],
+    "SANDstorm (hash function)": [],
+    "SANDstorm Hash": [
+     "Redirects from other capitalisations"
+    ],
+    "Sandstorm (hash function)": []
+   },
+   "title": "SANDstorm hash",
+   "wikidata": []
+  },
+  "SHA-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>SHA-1</b> (<b>Secure Hash Algorithm 1</b>) is a hash function which takes an input and produces a 160-bit (20-byte) hash value known as a message digest – typically rendered as 40 hexadecimal digits. It was designed by the United States National Security Agency, and is a U.S. Federal Information Processing Standard. The algorithm has been cryptographically broken but is still widely used.",
+   "missing": false,
+   "qid": "Q13414952",
+   "redirects": {
+    ".SHA1": [
+     "Redirects from file extensions",
+     "Redirects to an article without mention"
+    ],
+    "SHA 0": [],
+    "SHA 1": [],
+    "SHA 160": [],
+    "SHA-0": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors",
+     "Redirects to subtopics"
+    ],
+    "SHA-1 hash": [],
+    "SHA-160": [],
+    "SHA0": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "SHA1": [
+     "Redirects from alternative hyphenations"
+    ],
+    "SHA1-160": [],
+    "SHA160": [],
+    "SHAttered": [],
+    "Sha-0": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Sha-1": [
+     "Redirects from other capitalisations"
+    ],
+    "Sha0": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "Sha1": [],
+    "The shappening": []
+   },
+   "title": "SHA-1",
+   "wikidata": [
+    "SHA 1",
+    "Secure Hash Algorithm 1",
+    "SHA-160",
+    "SHA1"
+   ]
+  },
+  "SHA-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SHA-2</b> (<b>Secure Hash Algorithm 2</b>) is a set of cryptographic hash functions designed by the United States National Security Agency (NSA) and first published in 2001. They are built using the Merkle–Damgård construction, from a one-way compression function itself built using the Davies–Meyer structure from a specialized block cipher.",
+   "missing": false,
+   "qid": "Q1968605",
+   "redirects": {
+    "SHA 2": [
+     "Redirects from alternative spacings"
+    ],
+    "SHA 224": [],
+    "SHA 256": [],
+    "SHA 384": [],
+    "SHA 512": [],
+    "SHA-224": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "SHA-256": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "SHA-384": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "SHA-512": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "SHA-512/224": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "SHA-512/256": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "SHA-512/t": [],
+    "SHA2": [
+     "Redirects from alternative hyphenations"
+    ],
+    "SHA224": [],
+    "SHA256": [
+     "Redirects from subtopics"
+    ],
+    "SHA384": [],
+    "SHA512": [],
+    "SHA512/t": [],
+    "Sha 256": [],
+    "Sha 512": [],
+    "Sha-2": [
+     "Redirects from other capitalisations"
+    ],
+    "Sha-256": [],
+    "Sha2": [
+     "Redirects from modifications"
+    ],
+    "Sha256": [
+     "Redirects from other capitalisations"
+    ],
+    "Sha512": []
+   },
+   "title": "SHA-2",
+   "wikidata": [
+    "SHA 2",
+    "Secure Hash Algorithm 2",
+    "SHA2"
+   ]
+  },
+  "SHA-3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SHA-3</b> (<b>Secure Hash Algorithm 3</b>) is the latest member of the Secure Hash Algorithm family of standards, released by NIST on August 5, 2015. Although part of the same series of standards, SHA-3 is internally different from the MD5-like structure of SHA-1 and SHA-2.",
+   "missing": false,
+   "qid": "Q1190947",
+   "redirects": {
+    "Advanced Hash Standard": [],
+    "FIPS 202": [],
+    "KECCAK Message Authentication Code": [],
+    "Kangaroo Twelve": [],
+    "Kangaroo12": [],
+    "KangarooTwelve": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Keccak": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Keccak-224": [],
+    "Keccak-256": [],
+    "Keccak-384": [],
+    "Keccak-512": [],
+    "Marsupilami Fourteen": [],
+    "Marsupilami14": [],
+    "MarsupilamiFourteen": [],
+    "SHA 3": [],
+    "SHA3": [
+     "Redirects from modifications"
+    ],
+    "SHA3-224": [
+     "Redirects from subtopics"
+    ],
+    "SHA3-256": [
+     "Redirects from subtopics"
+    ],
+    "SHA3-384": [
+     "Redirects from subtopics"
+    ],
+    "SHA3-512": [
+     "Redirects from subtopics"
+    ],
+    "SHAKE128": [],
+    "SHAKE256": [
+     "Redirects from related words"
+    ],
+    "Sha 3": [],
+    "Sha-3": [
+     "Redirects from other capitalisations"
+    ],
+    "Sha3": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "SHA-3",
+   "wikidata": [
+    "Keccak",
+    "SHA3",
+    "Secure Hash Algorithm 3",
+    "SHA 3"
+   ]
+  },
+  "SM3 (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ShangMi 3</b> (<b>SM3</b>) is a cryptographic hash function, standardised for use in commercial cryptography in China. It was published by the State Cryptography Administration (Chinese: <span lang=\"zh\">国家密码管理局</span>) on 2010-12-17 as \"<span>GM/T 0004-2012: SM3 cryptographic hash algorithm</span>\".",
+   "missing": false,
+   "qid": "Q28410000",
+   "redirects": {
+    "SM3 (cryptography)": [
+     "Redirects from moves"
+    ],
+    "SM3 algorithm": []
+   },
+   "title": "SM3 (hash function)",
+   "wikidata": [
+    "SM3"
+   ]
+  },
+  "SMASH (hash)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SMASH</b> is a cryptographic hash function which was created by Lars R. Knudsen.  SMASH comes in two versions: 256-bit and 512-bit. Each version was supposed to rival SHA-256 and SHA-512, respectively, however, shortly after the SMASH presentation at FSE 2005, an attack vector against SMASH was discovered which left the hash broken.",
+   "missing": false,
+   "qid": "Q7391081",
+   "redirects": {},
+   "title": "SMASH (hash)",
+   "wikidata": []
+  },
+  "SWIFFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>SWIFFT</b> is a collection of provably secure hash functions. It is based on the concept of the fast Fourier transform (FFT). SWIFFT is not the first hash function based on the FFT, but it sets itself apart by providing a mathematical proof of its security. It can be shown that finding collisions in SWIFFT is at least as difficult as finding short vectors in cyclic/ideal lattices in the <i>worst case</i>. By giving a security reduction to the worst case of a difficult mathematical problem, SWIFFT gives a much stronger security guarantee than most other cryptographic hash functions.",
+   "missing": false,
+   "qid": "Q7395188",
+   "redirects": {
+    "Swifft": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SWIFFT",
+   "wikidata": []
+  },
+  "Shabal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Shabal</b> is a cryptographic hash function submitted by the France-funded research project Saphir to NIST's international competition on hash functions.",
+   "missing": false,
+   "qid": "Q60791256",
+   "redirects": {},
+   "title": "Shabal",
+   "wikidata": []
+  },
+  "Skein (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Skein</b> is a cryptographic hash function and one of five finalists in the NIST hash function competition. Entered as a candidate to become the SHA-3 standard, the successor of SHA-1 and SHA-2, it ultimately lost to NIST hash candidate Keccak.",
+   "missing": false,
+   "qid": "Q1142190",
+   "redirects": {
+    "SKein (hash function)": [
+     "Redirects from other capitalisations"
+    ],
+    "Skein (hash)": [],
+    "Skein Hash Function": [],
+    "Skein hash": [],
+    "Skein hash function": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Skein (hash function)",
+   "wikidata": []
+  },
+  "Snefru": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Snefru</b> is a cryptographic hash function invented by Ralph Merkle\nin 1990 while working at Xerox PARC.\nThe function supports 128-bit and 256-bit output. It was named after the Egyptian Pharaoh Sneferu, continuing the tradition of the Khufu and Khafre block ciphers.",
+   "missing": false,
+   "qid": "Q1432392",
+   "redirects": {
+    "Snefru (cryptography)": []
+   },
+   "title": "Snefru",
+   "wikidata": []
+  },
+  "Spectral Hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spectral Hash</b> is a  cryptographic hash function submitted to the NIST hash function competition by Gokay Saldamlı, Cevahir Demirkıran, Megan Maguire, Carl Minden, Jacob Topper, Alex Troesch, Cody Walker, Çetin Kaya Koç. It uses a Merkle–Damgård construction and employs several mathematical structures including finite fields and discrete Fourier transforms. The authors claim 512-bit hashes at 51.2 gigabits per second on a 100-MHz Virtex-4 FPGA.",
+   "missing": false,
+   "qid": "Q7575172",
+   "redirects": {},
+   "title": "Spectral Hash",
+   "wikidata": []
+  },
+  "Streebog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Streebog</b> (Russian: <span lang=\"ru\">Стрибог</span>) is a cryptographic hash function defined in the Russian national standard GOST R 34.11-2012 <i>Information Technology – Cryptographic Information Security – Hash Function</i>. It was created to replace an obsolete GOST hash function defined in the old standard GOST R 34.11-94, and as an asymmetric reply to SHA-3 competition by the US National Institute of Standards and Technology. The function is also described in RFC 6986 and one out of hash functions in ISO/IEC 10118-3:2018.",
+   "missing": false,
+   "qid": "Q16635204",
+   "redirects": {
+    "GOST R 34.11-2012": []
+   },
+   "title": "Streebog",
+   "wikidata": [
+    "GOST R 34.11-2012"
+   ]
+  },
+  "Tiger (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Tiger</b> is a cryptographic hash function designed by Ross Anderson and Eli Biham in 1995 for efficiency on 64-bit platforms. The size of a Tiger hash value is 192 bits. Truncated versions (known as Tiger/128 and Tiger/160) can be used for compatibility with protocols assuming a particular hash size. Unlike the SHA-2 family, no distinguishing initialization values are defined; they are simply prefixes of the full Tiger/192 hash value.",
+   "missing": false,
+   "qid": "Q1935697",
+   "redirects": {
+    "Tiger (cryptography)": [
+     "Redirects from moves"
+    ],
+    "Tiger (hash)": [],
+    "Tiger hash": [],
+    "Tiger hash function": [],
+    "Tiger-192": []
+   },
+   "title": "Tiger (hash function)",
+   "wikidata": [
+    "Tiger (cryptography)",
+    "Tiger2"
+   ]
+  },
+  "UUHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UUHash</b> is a hash algorithm employed by clients on the FastTrack network. It is employed for its ability to hash very large files in a very short period of time, even on older computers. However, this is achieved by only hashing a fraction of the file. This weakness makes it trivial to create a hash collision, allowing large sections to be completely altered without altering the checksum.",
+   "missing": false,
+   "qid": "Q2471913",
+   "redirects": {},
+   "title": "UUHash",
+   "wikidata": []
+  },
+  "VEST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VEST (Very Efficient Substitution Transposition)</b> ciphers are a set of families of general-purpose hardware-dedicated ciphers that support single pass authenticated encryption and can operate as collision-resistant hash functions designed by Sean O'Neil, Benjamin Gittins and Howard Landman. VEST cannot be implemented efficiently in software.",
+   "missing": false,
+   "qid": "Q4052503",
+   "redirects": {
+    "NLPFSR": [],
+    "VEST (cipher)": []
+   },
+   "title": "VEST",
+   "wikidata": []
+  },
+  "Very smooth hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Very Smooth Hash</b> (<b>VSH</b>) is a provably secure cryptographic hash function invented in 2005 by Scott Contini, Arjen Lenstra, and Ron Steinfeld. <i>Provably secure</i> means that finding collisions is as difficult as some mathematical problem that is known to be hard. Unlike other provably secure collision-resistant hashes, VSH is efficient and usable in practice. Asymptotically, it only requires a single multiplication per <span>log(<i>n</i>)</span> message-bits and uses RSA-type arithmetic. Therefore, VSH can be useful in embedded environments where code space is limited.",
+   "missing": false,
+   "qid": "Q3553011",
+   "redirects": {
+    "Very smooth hash (VSH)": []
+   },
+   "title": "Very smooth hash",
+   "wikidata": [
+    "VSH"
+   ]
+  },
+  "Whirlpool (hash function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and cryptography, <b>Whirlpool</b> (sometimes styled <b>WHIRLPOOL</b>) is a cryptographic hash function. It was designed by Vincent Rijmen (co-creator of  the Advanced Encryption Standard) and Paulo S. L. M. Barreto, who first described it in 2000. It is named after the Whirlpool galaxy in Canes Venatici (M51, or NGC 5194), the first one recognized to have a spiral structure by William Parsons, third Earl of Rosse, in April 1845.",
+   "missing": false,
+   "qid": "Q1893324",
+   "redirects": {
+    "ISO/IEC 10118-3": [],
+    "WHIRLPOOL": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Whirlpool (algorithm)": [],
+    "Whirlpool (cryptography)": [
+     "Redirects from moves"
+    ],
+    "Whirlpool (hash)": [],
+    "Whirlpool hash": []
+   },
+   "title": "Whirlpool (hash function)",
+   "wikidata": [
+    "WHIRLPOOL"
+   ]
   }
  },
  "names": {
+  "Advanced Hash Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-3"
+  },
+  "Ascon-Hash256": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BLAKE2b-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BLAKE2s-256": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BMW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BMW"
+  },
+  "DSTU 7564": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DSTU 7564:2014": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kupyna"
+  },
+  "FIPS 202": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-3"
+  },
+  "GOST 28147-89 IMIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gost-Hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GOST (hash function)"
+  },
+  "Groestl-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gröstl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grøstl"
+  },
+  "ISO/IEC 10118-3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Whirlpool (hash function)"
+  },
+  "KECCAK Message Authentication Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-3"
+  },
+  "Kangaroo12": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-3"
+  },
+  "KangarooTwelve-256": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kupyna-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MD2 Message-Digest Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MD4 Message-Digest Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MD4 hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "MD4"
+  },
+  "MD5 - A Message Digest Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "MD5 Hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "MD5 encoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "MD5 message-digest algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MD6 Message-Digest Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Manipulation Detection Code 2": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Marsupilami14": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-3"
+  },
+  "MarsupilamiFourteen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-3"
+  },
+  "Merkle–Damgård Message-Digest Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Message Digest 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Message Digest Algorithm 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "Message-Digest Algorithm 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -36,6 +1039,153 @@
   "Modification Detection Code 2": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Modular Arithmetic Secure Hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NLPFSR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VEST"
+  },
+  "RIPE Message Digest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RIPEMD Family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RIPEMD"
+  },
+  "RIPEMD-160 hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SANDstorm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SANDstorm hash"
+  },
+  "SHA512/t": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-2"
+  },
+  "SHAttered": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-1"
+  },
+  "SM3 hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Secure Hash Algorithm 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Secure Hash Algorithm 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Secure Hash Algorithm 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ShangMi 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Skein hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skein (hash function)"
+  },
+  "Skein-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "The shappening": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-1"
+  },
+  "Tiger hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tiger (hash function)"
+  },
+  "Whirlpool hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Whirlpool (hash function)"
+  },
+  "Whirlpool-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "regular syndrome decoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Купина": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

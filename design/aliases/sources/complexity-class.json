@@ -1,0 +1,2034 @@
+{
+ "articles": {
+  "2-EXPTIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the complexity class <b>2-EXPTIME</b> (sometimes called <b>2-EXP</b>, sometimes also written <b>2EXPTIME</b>) is the set of all decision problems solvable by a deterministic Turing machine in O(2<sup>2<sup><i>p</i>(<i>n</i>)</sup></sup>) time, where <i>p</i>(<i>n</i>) is a polynomial function of <i>n</i>.",
+   "missing": false,
+   "qid": "Q10844267",
+   "redirects": {
+    "2-EXP": [],
+    "2EXPTIME": []
+   },
+   "title": "2-EXPTIME",
+   "wikidata": [
+    "double exponential time",
+    "2EXPTIME",
+    "2-EXP",
+    "EEXP"
+   ]
+  },
+  "AC0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AC<sup>0</sup></b> (alternating circuit) is a complexity class used in circuit complexity.  It is the smallest class in the AC hierarchy, and consists of all families of circuits of depth O(1) and polynomial size, with unlimited-fanin AND gates and OR gates (we allow NOT gates only at the inputs).  It thus contains <b>NC</b><sup>0</sup>, which has only bounded-fanin AND and OR gates. Such circuits are called \"alternating circuits\", since it is only necessary for the layers to alternate between all-AND and all-OR, since one AND after another AND is equivalent to a single AND, and the same for OR.",
+   "missing": false,
+   "qid": "Q287954",
+   "redirects": {
+    "AC0 (complexity)": []
+   },
+   "title": "AC0",
+   "wikidata": [
+    "AC⁰"
+   ]
+  },
+  "ACC0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ACC<sup>0</sup></b>, sometimes called <b>ACC</b>, is a class of computational models and problems defined in circuit complexity, a field of theoretical computer science. The class is defined by augmenting the class AC<sup>0</sup> of constant-depth \"alternating circuits\" with the ability to count; the acronym ACC stands for \"AC with counters\". Specifically, a problem belongs to ACC<sup>0</sup> if it can be solved by polynomial-size, constant-depth circuits of unbounded fan-in gates, including gates that count modulo a fixed integer. ACC<sup>0</sup> corresponds to computation in any solvable monoid. The class is very well studied in theoretical computer science because of the algebraic connections and because it is one of the largest concrete computational models for which computational impossibility results, so-called circuit lower bounds, can be proved.",
+   "missing": false,
+   "qid": "Q4650523",
+   "redirects": {
+    "ACC (complexity)": []
+   },
+   "title": "ACC0",
+   "wikidata": [
+    "ACC",
+    "ACC⁰"
+   ]
+  },
+  "ALL (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computability and complexity theory, <b>ALL</b> is the class of all decision problems.",
+   "missing": false,
+   "qid": "Q4652392",
+   "redirects": {
+    "ALL (class)": []
+   },
+   "title": "ALL (complexity)",
+   "wikidata": [
+    "ALL complexity class"
+   ]
+  },
+  "AP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>PSPACE</b> is the set of all decision problems that can be solved by a Turing machine using a polynomial amount of space.",
+   "missing": false,
+   "qid": "Q500716",
+   "redirects": {
+    "AP (complexity)": [],
+    "APTIME": [],
+    "NPSPACE": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "P = PSPACE problem": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "PSPACE (complexity)": [],
+    "PSPACE-Hard": [
+     "Redirects from other capitalisations"
+    ],
+    "PSPACE-hard": [],
+    "Polynomial space": []
+   },
+   "title": "PSPACE",
+   "wikidata": [
+    "polynomial space"
+   ]
+  },
+  "AWPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In theoretical computer science, <b>almost wide probabilistic polynomial-time</b> (<b>AWPP</b>) is a complexity class contained in PP defined via GapP functions. The class often arises in the context of quantum computing.",
+   "missing": false,
+   "qid": "Q4655144",
+   "redirects": {
+    "AWPP (complexity)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Almost Wide Probabilistic Polynomial-Time": []
+   },
+   "title": "AWPP",
+   "wikidata": [
+    "almost wide probabilistic polynomial-time"
+   ]
+  },
+  "Arithmetical hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, the <b>arithmetical hierarchy</b>, <b>arithmetic hierarchy</b> or <b>Kleene–Mostowski hierarchy</b> (after mathematicians Stephen Cole Kleene and Andrzej Mostowski) classifies certain sets based on the complexity of formulas that define them.  Any set that receives a classification is called <b>arithmetical</b>.  The arithmetical hierarchy was invented independently by Kleene (1943) and Mostowski (1946).",
+   "missing": false,
+   "qid": "Q669094",
+   "redirects": {
+    "AH (complexity)": [],
+    "Arithmetic hierarchy": [],
+    "Arithmetic reducibility": [],
+    "Arithmetical reducibility": [],
+    "Kleene hierarchy": [],
+    "Kleene-Mostowski hierarchy": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Kleene–Mostowski hierarchy": [],
+    "Pi-0-1 sentence": [],
+    "Pi-0-1 sentences": [],
+    "Pi-0-2 sentence": []
+   },
+   "title": "Arithmetical hierarchy",
+   "wikidata": [
+    "arithmetic hierarchy",
+    "Kleene–Mostowski hierarchy"
+   ]
+  },
+  "Arthur–Merlin protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, an <b>Arthur–Merlin protocol</b>, introduced by Babai (1985), is an interactive proof system in which the verifier's coin tosses are constrained to be public (i.e. known to the prover too). Goldwasser &amp; Sipser (1986) proved that all (formal) languages with interactive proofs of arbitrary length with private coins also have interactive proofs with public coins.",
+   "missing": false,
+   "qid": "Q4800823",
+   "redirects": {
+    "AM (complexity)": [
+     "Redirects to sections"
+    ],
+    "Arthur-Merlin": [],
+    "Arthur-Merlin protocol": [
+     "Redirects from misspellings"
+    ],
+    "CoAM": [],
+    "MA (complexity)": [
+     "Redirects to sections"
+    ],
+    "Merlin-Arthur protocol": [
+     "Redirects from misspellings"
+    ],
+    "Merlin–Arthur protocol": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Arthur–Merlin protocol",
+   "wikidata": []
+  },
+  "BPP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<span lang=\"es\" dir=\"ltr\">In</span> computational complexity theory, a branch of computer science, <b>bounded-error probabilistic polynomial time</b> (<b>BPP</b>) is the class of decision problems solvable by a probabilistic Turing machine in polynomial time with an error probability bounded by 1/3 for all instances.\n<b>BPP</b> is one of the largest <i>practical</i> classes of problems, meaning most problems of interest in <b>BPP</b> have efficient probabilistic algorithms that can be run quickly on real modern machines.  <b>BPP</b> also contains <b>P</b>, the class of problems solvable in polynomial time with a deterministic machine, since a deterministic algorithm is a special case of a probabilistic algorithm.",
+   "missing": false,
+   "qid": "Q796890",
+   "redirects": {
+    "BPP (complexity class)": [],
+    "Bounded error probability in polynomial time": [],
+    "Bounded-error probabilistic polynomial": [
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "P = BPP problem": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "BPP (complexity)",
+   "wikidata": [
+    "bounded-error probabilistic polynomial time",
+    "BPP complexity class"
+   ]
+  },
+  "BQP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>bounded-error quantum polynomial time</b> (<b>BQP</b>) is the class of decision problems solvable by a quantum computer in polynomial time, with an error probability of at most 1/3 for all instances. It is the quantum analogue to the complexity class <b>BPP</b>.",
+   "missing": false,
+   "qid": "Q601325",
+   "redirects": {
+    "BQP-Complete": [],
+    "Bounded quantum polynomial": [],
+    "Bounded-error quantum polynomial time": [],
+    "Bqp": [],
+    "Bqp complexity": []
+   },
+   "title": "BQP",
+   "wikidata": [
+    "bounded-error quantum polynomial time",
+    "BQP complexity class"
+   ]
+  },
+  "Boolean hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Boolean hierarchy</b> is the hierarchy of Boolean combinations (intersection, union and complementation) of NP sets. Equivalently, the Boolean hierarchy can be described as the class of Boolean circuits over NP predicates. A collapse of the Boolean hierarchy would imply a collapse of the polynomial hierarchy.",
+   "missing": false,
+   "qid": "Q4943357",
+   "redirects": {
+    "DP (class)": [],
+    "DP (complexity)": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Boolean hierarchy",
+   "wikidata": [
+    "BH"
+   ]
+  },
+  "Co-NP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>co-NP</b> is a complexity class. A decision problem X is a member of co-NP if and only if its complement <span>X</span> is in the complexity class NP. The class can be defined as follows: a decision problem is in co-NP if and only if for every <i>no</i>-instance we have a polynomial-length \"certificate\" and there is a polynomial-time algorithm that can be used to verify any purported certificate.",
+   "missing": false,
+   "qid": "Q955748",
+   "redirects": {
+    "Co NP": [],
+    "Co np": [],
+    "CoNP": [
+     "Redirects from modifications"
+    ],
+    "NP = co-NP problem": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Co-NP",
+   "wikidata": [
+    "coNP"
+   ]
+  },
+  "Co-RE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computability theory and computational complexity theory, <b>RE</b> (recursively enumerable) is the class of decision problems for which a 'yes' answer can be verified by a Turing machine in a finite amount of time. Informally, it means that if the answer to a problem instance is 'yes', then there is some procedure that takes finite time to determine this, and this procedure never falsely reports 'yes' when the true answer is 'no'. However, when the true answer is 'no', the procedure is not required to halt; it may go into an \"infinite loop\" for some 'no' cases. Such a procedure is sometimes called a <b>semi-algorithm</b>, to distinguish it from an algorithm, defined as a complete solution to a decision problem.",
+   "missing": false,
+   "qid": "Q905621",
+   "redirects": {
+    "Co-RE": [
+     "Redirects from merges"
+    ],
+    "Co-RE-complete": [
+     "Redirects from merges"
+    ],
+    "NRNC": [],
+    "RE-complete": [
+     "Redirects from merges"
+    ],
+    "Semi-algorithm": [],
+    "Semialgorithm": []
+   },
+   "title": "RE (complexity)",
+   "wikidata": [
+    "RE complexity class"
+   ]
+  },
+  "Counting hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In complexity theory, the <b>counting hierarchy</b> is a hierarchy of complexity classes. It is analogous to the polynomial hierarchy, but with NP replaced with PP. It was defined in 1986 by Klaus Wagner.",
+   "missing": false,
+   "qid": "Q127377638",
+   "redirects": {},
+   "title": "Counting hierarchy",
+   "wikidata": []
+  },
+  "DLIN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>DLIN</b> is the class of decision problems that can be solved by a multitape Turing machine in linear time, <i>O</i>(<i>n</i>). It is known that this class differs from its nondeterministic counterpart, NLIN.",
+   "missing": false,
+   "qid": "Q123366998",
+   "redirects": {},
+   "title": "DLIN",
+   "wikidata": []
+  },
+  "DLOGTIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>DLOGTIME</b> is the complexity class of all computational problems solvable in a logarithmic amount of computation time on a deterministic Turing machine. It must be defined on a random-access Turing machine, since otherwise the input tape is longer than the range of cells that can be accessed by the machine. It is a very weak model of time complexity: no random-access Turing machine with a smaller deterministic time bound can access the whole input.",
+   "missing": false,
+   "qid": "Q5205561",
+   "redirects": {},
+   "title": "DLOGTIME",
+   "wikidata": []
+  },
+  "DSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>DSPACE</b> or <b>SPACE</b> is the computational resource describing the resource of memory space for a deterministic Turing machine.  It represents the total amount of memory space that a \"normal\" physical computer would need to solve a given computational problem with a given algorithm.",
+   "missing": false,
+   "qid": "Q1155722",
+   "redirects": {
+    "DSPACE(f(n))": [],
+    "Deterministic space": [],
+    "Multi-string Turing machine with input and output": [
+     "Redirects with possibilities"
+    ],
+    "Multi-tape Turing machine with input and output": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "SPACE(f(n))": []
+   },
+   "title": "DSPACE",
+   "wikidata": []
+  },
+  "DTIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>DTIME</b> (or <b>TIME</b>) is the computational resource of computation time for a deterministic Turing machine.  It represents the amount of time (or number of computation steps) that a \"normal\" physical computer would take to solve a certain computational problem using a certain algorithm.  It is one of the most well-studied complexity resources, because it corresponds so closely to an important real-world resource (the amount of time it takes a computer to solve a problem).",
+   "missing": false,
+   "qid": "Q1155831",
+   "redirects": {
+    "DTIME(f(n))": [],
+    "Deterministic time": [],
+    "TIME(f(n))": []
+   },
+   "title": "DTIME",
+   "wikidata": []
+  },
+  "ELEMENTARY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the complexity class <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>𝖤</mi><mi>𝖫</mi><mi>𝖤</mi><mi>𝖬</mi><mi>𝖤</mi><mi>𝖭</mi><mi>𝖳</mi><mi>𝖠</mi><mi>𝖱</mi><mi>𝖸</mi></mrow></mrow></mstyle></mrow></math> consists of the decision problems that can be solved in time bounded by an elementary recursive function. Equivalently, these are the problems that can be solved in time bounded by an iterated exponential function with a bounded number of iterations.",
+   "missing": false,
+   "qid": "Q131314504",
+   "redirects": {
+    "Elementary Recursive": [],
+    "Elementary Recursive Function": [],
+    "Elementary Recursive Functions": [],
+    "Elementary recursive": [],
+    "Elementary recursive functions": []
+   },
+   "title": "ELEMENTARY",
+   "wikidata": []
+  },
+  "ESPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the complexity class <b>ESPACE</b> is the set of decision problems that can be solved by a deterministic Turing machine in space 2<sup>O(n)</sup>.",
+   "missing": false,
+   "qid": "Q3298658",
+   "redirects": {
+    "NESPACE": []
+   },
+   "title": "ESPACE",
+   "wikidata": []
+  },
+  "EXPSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b><span>EXPSPACE</span></b> is the set of all decision problems solvable by a deterministic Turing machine in exponential space, i.e., in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> space, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a polynomial function of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>. Some authors restrict <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> to be a linear function, but most authors instead call the resulting class <span>ESPACE</span>. If we use a nondeterministic machine instead, we get the class <span>NEXPSPACE</span>, which is equal to <span>EXPSPACE</span> by Savitch's theorem.",
+   "missing": false,
+   "qid": "Q1141985",
+   "redirects": {
+    "EXPSPACE-complete": [],
+    "NEXPSPACE": []
+   },
+   "title": "EXPSPACE",
+   "wikidata": [
+    "exponential space"
+   ]
+  },
+  "EXPTIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the complexity class <b>EXPTIME</b> (sometimes called <b>EXP</b> or <b>DEXPTIME</b>) is the set of all decision problems that are solvable by a deterministic Turing machine  in exponential time, i.e., in O(2<sup><i>p</i>(<i>n</i>)</sup>) time, where <i>p</i>(<i>n</i>) is a polynomial function of <i>n</i>.",
+   "missing": false,
+   "qid": "Q1276570",
+   "redirects": {
+    "APSPACE": [],
+    "DEXPTIME": [],
+    "EXP": [],
+    "EXP (complexity)": [],
+    "EXPTIME-complete": [
+     "Redirects from adjectives",
+     "Redirects to sections"
+    ],
+    "EXPTIME-completeness": [
+     "Redirects to sections"
+    ],
+    "Exponential running time": [],
+    "Exponential runtime": []
+   },
+   "title": "EXPTIME",
+   "wikidata": [
+    "exponential time"
+   ]
+  },
+  "Exponential hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the <b>exponential hierarchy</b> is a hierarchy of complexity classes that is an exponential time analogue of the polynomial hierarchy. As elsewhere in complexity theory, “exponential” is used with two different meanings (linear exponential bounds <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>c</mi><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math> for a constant <i>c</i>, and full exponential bounds <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mi>c</mi></mrow></msup></mrow></msup></mstyle></mrow></math>), leading to two versions of the exponential hierarchy. These hierarchies are sometimes also referred to as the <i>weak</i> exponential hierarchies, to differentiate them from the <i>strong</i> exponential hierarchy, which contains both of the weak hierarchies.",
+   "missing": false,
+   "qid": "Q3760905",
+   "redirects": {
+    "EXPH": [
+     "Redirects from abbreviations"
+    ]
+   },
+   "title": "Exponential hierarchy",
+   "wikidata": []
+  },
+  "IP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the class <b>IP</b> (which stands for <b>interactive proof</b>) is the class of problems solvable by an interactive proof system. It is equal to the class <b>PSPACE</b>. The result was established in a series of papers: the first by Lund, Karloff, Fortnow, and Nisan showed that co-NP had multiple-prover interactive proofs; and the second, by Shamir, employed their technique to establish that IP=PSPACE. The result is a famous example where the proof does not relativize.",
+   "missing": false,
+   "qid": "Q5973158",
+   "redirects": {},
+   "title": "IP (complexity)",
+   "wikidata": []
+  },
+  "L (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>L</b> (also known as <b>LSPACE</b>, <b>LOGSPACE</b> or <b>DLOGSPACE</b>) is the complexity class containing decision problems that can be solved by a deterministic Turing machine using a logarithmic amount of writable memory space. Formally, the Turing machine has two tapes, one of which encodes the input and can only be read, whereas the other tape has logarithmic size but can be written as well as read. Logarithmic space is sufficient to hold a constant number of pointers into the input and a logarithmic number of Boolean flags, and many basic logspace algorithms use the memory in this way.",
+   "missing": false,
+   "qid": "Q1192782",
+   "redirects": {
+    "DLOGSPACE": [
+     "Redirects from long names"
+    ],
+    "Deterministic logspace": [],
+    "L (class)": [],
+    "L (complexity class)": [],
+    "L (complexity theory)": [],
+    "LOGSPACE": [
+     "Redirects from long names"
+    ],
+    "LSPACE": [
+     "Redirects from long names"
+    ],
+    "Log space": [],
+    "Logarithmic space": [],
+    "Logspace": []
+   },
+   "title": "L (complexity)",
+   "wikidata": [
+    "LSPACE",
+    "LOGSPACE",
+    "DLOGSPACE"
+   ]
+  },
+  "LOGCFL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>LOGCFL</b> is the complexity class that contains all decision problems that can be reduced in logarithmic space to a context-free language. This class is closed under complementation. It is situated between NL and AC<sup>1</sup>, in the sense that it contains the former and is contained in the latter. Problems that are complete for LOGCFL include many problems that can be characterized by acyclic hypergraphs:",
+   "missing": false,
+   "qid": "Q448600",
+   "redirects": {},
+   "title": "LOGCFL",
+   "wikidata": []
+  },
+  "NC (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the class <b>NC</b> (for Nick's class) is the set of decision problems decidable in polylogarithmic time on a parallel computer with a polynomial number of processors.  In other words, a problem with input size <i>n</i> is <i>NC</i> if there exist constants <i>c</i> and <i>k</i> such that it can be solved in time <span><i>O</i>((log <i>n</i>)<sup><i>c</i></sup>)</span> using <span><i>O</i>(<i>n</i><sup><i>k</i></sup>)</span> parallel processors.",
+   "missing": false,
+   "qid": "Q1141840",
+   "redirects": {
+    "BWBP": [
+     "Redirects to sections"
+    ],
+    "Barrington's theorem": [
+     "Redirects to sections"
+    ],
+    "Class NC": [],
+    "NC (class)": [],
+    "NC = P problem": [
+     "Redirects with possibilities"
+    ],
+    "NC hierarchy": [],
+    "NC0": [],
+    "NC1 (complexity)": [
+     "Redirects with possibilities"
+    ],
+    "Nick's Class": [],
+    "Nick's class": []
+   },
+   "title": "NC (complexity)",
+   "wikidata": [
+    "Nick's Class"
+   ]
+  },
+  "NEXPTIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the complexity class <b>NEXPTIME</b> (sometimes called <b>NEXP</b>) is the set of decision problems that can be solved by a non-deterministic Turing machine using time <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>O</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mrow></msup></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q1575791",
+   "redirects": {
+    "NEXP": [],
+    "NEXPTIME-complete": [
+     "Redirects from adjectives",
+     "Redirects to sections"
+    ],
+    "NEXPTIME-completeness": [
+     "Redirects to sections"
+    ],
+    "NExpTime": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NEXPTIME",
+   "wikidata": []
+  },
+  "NL (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>NL</b> (<b>N</b>ondeterministic <b>L</b>ogarithmic-space) is the complexity class containing decision problems that can be solved by a nondeterministic Turing machine using a logarithmic amount of memory space.",
+   "missing": false,
+   "qid": "Q12857599",
+   "redirects": {
+    "Conl-complete": [],
+    "NL (complexity class)": [],
+    "NL (complexity theory)": [],
+    "NLOGSPACE": [
+     "Redirects from long names"
+    ],
+    "NLSPACE": [
+     "Redirects from long names"
+    ],
+    "Nlog": [],
+    "Nondeterministic logarithmic space": [],
+    "Nondeterministic logspace": [],
+    "ZPL (complexity)": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "NL (complexity)",
+   "wikidata": [
+    "NLOGSPACE",
+    "Nondeterministic Logarithmic-space"
+   ]
+  },
+  "NLIN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>NLIN</b> is the class of decision problems that can be solved by a nondeterministic multitape Turing machine in linear time. It is known that this class differs from its deterministic counterpart, DLIN.",
+   "missing": false,
+   "qid": "Q122941806",
+   "redirects": {},
+   "title": "NLIN",
+   "wikidata": []
+  },
+  "NP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>NP</b> (<b>nondeterministic polynomial time</b>) is a complexity class used to classify decision problems.  NP is the set of decision problems for which the problem instances, where the answer is \"yes\", have proofs verifiable in polynomial time by a deterministic Turing machine, or alternatively the set of problems that can be solved in polynomial time by a nondeterministic Turing machine.",
+   "missing": false,
+   "qid": "Q628036",
+   "redirects": {
+    "Class NP": [],
+    "Complexity class NP": [],
+    "NP (class)": [],
+    "NP (complexity class)": [],
+    "NP Class": [],
+    "NP class": [],
+    "NP-Class": [],
+    "NP-Problem": [],
+    "NP-class": [],
+    "NP-problem": [],
+    "Nondeterministic Polynomial": [],
+    "Nondeterministic polynomial": [],
+    "Nondeterministic polynomial time": [],
+    "Np (complexity)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NP (complexity)",
+   "wikidata": [
+    "NP class",
+    "nondeterministic polynomial",
+    "nondeterministic polynomial time",
+    "nondeterministic polynomial complexity class",
+    "non-deterministic polynomial"
+   ]
+  },
+  "NP-intermediate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity, problems that are in the complexity class NP but are neither in the class P nor NP-complete are called <b>NP-intermediate</b>, and the class of such problems is called <b>NPI</b>. <b>Ladner's theorem</b>, shown in 1975 by Richard E. Ladner, is a result asserting that, if P ≠ NP, then NPI is not empty; that is, NP contains problems that are neither in P nor NP-complete. Since it is also true that if NPI problems exist, then P ≠ NP, it follows that P = NP if and only if NPI is empty.",
+   "missing": false,
+   "qid": "Q1130846",
+   "redirects": {
+    "Ladner theorem": [],
+    "Ladner's theorem": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "NP-Intermediate": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NP-intermediate",
+   "wikidata": [
+    "NPI"
+   ]
+  },
+  "NP/poly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>NP/poly</b> is a complexity class, a non-uniform analogue of the class NP of problems solvable in polynomial time by a non-deterministic Turing machine. It is the non-deterministic complexity class corresponding to the deterministic class P/poly.",
+   "missing": false,
+   "qid": "Q60792186",
+   "redirects": {},
+   "title": "NP/poly",
+   "wikidata": []
+  },
+  "NPSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>PSPACE</b> is the set of all decision problems that can be solved by a Turing machine using a polynomial amount of space.",
+   "missing": false,
+   "qid": "Q500716",
+   "redirects": {
+    "AP (complexity)": [],
+    "APTIME": [],
+    "NPSPACE": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "P = PSPACE problem": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "PSPACE (complexity)": [],
+    "PSPACE-Hard": [
+     "Redirects from other capitalisations"
+    ],
+    "PSPACE-hard": [],
+    "Polynomial space": []
+   },
+   "title": "PSPACE",
+   "wikidata": [
+    "polynomial space"
+   ]
+  },
+  "NSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, non-deterministic space or <b>NSPACE</b> is the computational resource describing the memory space for a non-deterministic Turing machine.  It is the non-deterministic counterpart of DSPACE.",
+   "missing": false,
+   "qid": "Q1756295",
+   "redirects": {
+    "Nondeterministic space": []
+   },
+   "title": "NSPACE",
+   "wikidata": []
+  },
+  "NTIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the complexity class <b>NTIME(<i>f</i>(<i>n</i>))</b> is the set of decision problems that can be solved by a non-deterministic Turing machine that runs in time <i>O</i>(<i>f</i>(<i>n</i>)), where <i>O</i> is the big <i>O</i> notation, <i>f</i> is some function, and <i>n</i> is the size of the input (for which the problem is to be decided).",
+   "missing": false,
+   "qid": "Q1933581",
+   "redirects": {
+    "Non-deterministic time": [],
+    "Nondeterministic time": []
+   },
+   "title": "NTIME",
+   "wikidata": []
+  },
+  "P (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>P</b>, also known as <b>PTIME</b> or <b>DTIME</b>(<i>n</i><sup>O(1)</sup>), is a fundamental complexity class. It contains all decision problems that can be solved by a deterministic Turing machine using a polynomial amount of computation time, or polynomial time.",
+   "missing": false,
+   "qid": "Q846354",
+   "redirects": {
+    "AL (complexity)": [
+     "Redirects with possibilities"
+    ],
+    "Complexity class P": [],
+    "Nonuniform polynomial time": [],
+    "Nonuniform polynomial-time": [],
+    "P (Complexity)": [],
+    "P (class)": [],
+    "P (complexity class)": [],
+    "P-hard": [],
+    "PTIME": [],
+    "PTIME (complexity)": []
+   },
+   "title": "P (complexity)",
+   "wikidata": [
+    "P class",
+    "PTIME",
+    "polynomial time",
+    "polynomial time class",
+    "polynomial complexity class",
+    "polynomial complexity",
+    "P complexity class"
+   ]
+  },
+  "P/poly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>P/poly</b> is a complexity class that can be defined in both circuit complexity and non-uniform complexity. Since the two definitions are equivalent, this concept bridges the two areas.",
+   "missing": false,
+   "qid": "Q7117817",
+   "redirects": {
+    "Adleman Theorem": [],
+    "Adleman theorem": [],
+    "Adleman's theorem": [],
+    "PSIZE": [],
+    "P\\Poly": []
+   },
+   "title": "P/poly",
+   "wikidata": []
+  },
+  "PP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In complexity theory, <b>PP</b>, or <b>PPT</b> is the class of decision problems solvable by a probabilistic Turing machine in polynomial time with an error probability of less than 1/2 for all instances. The abbreviation <b>PP</b> refers to probabilistic polynomial time. The complexity class was defined by Gill in 1977.",
+   "missing": false,
+   "qid": "Q1563053",
+   "redirects": {
+    "PP (class)": [],
+    "PP (complexity class)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "PQP": [],
+    "Pqp": [
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Probabilistic Polynomial Time": [],
+    "Probabilistic Polynomial-Time": [],
+    "Probabilistic Polynomial-time": [],
+    "Probabilistic polynomial time": [],
+    "Probabilistic polynomial time (PPT)": [],
+    "Probabilistic polynomial-time": [],
+    "Probabilistic polynomial-time (PPT)": []
+   },
+   "title": "PP (complexity)",
+   "wikidata": [
+    "Majority-P"
+   ]
+  },
+  "PPAD (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>PPAD</b> (\"Polynomial Parity Arguments on Directed graphs\") is a complexity class introduced by Christos Papadimitriou in 1994. PPAD is a subclass of TFNP based on functions that can be shown to be total by a parity argument.  The class attracted significant attention in the field of algorithmic game theory because it contains the problem of computing a Nash equilibrium: this problem was shown to be complete for PPAD by Daskalakis, Goldberg and Papadimitriou with at least 3 players and later extended by Chen and Deng to 2 players.",
+   "missing": false,
+   "qid": "Q7120085",
+   "redirects": {
+    "PPAD": [],
+    "PPAD complete": [],
+    "PPAD-complete": [],
+    "PPAD-hard": []
+   },
+   "title": "PPAD (complexity)",
+   "wikidata": [
+    "polynomial parity arguments on directed graphs",
+    "PPAD complexity class"
+   ]
+  },
+  "PR (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PR</b> is the complexity class of all primitive recursive functions—or, equivalently, the set of all formal languages that can be decided in time bounded by such a function. This includes addition, multiplication, exponentiation, tetration, etc.",
+   "missing": false,
+   "qid": "Q841343",
+   "redirects": {},
+   "title": "PR (complexity)",
+   "wikidata": [
+    "PR complexity class"
+   ]
+  },
+  "PSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>PSPACE</b> is the set of all decision problems that can be solved by a Turing machine using a polynomial amount of space.",
+   "missing": false,
+   "qid": "Q500716",
+   "redirects": {
+    "AP (complexity)": [],
+    "APTIME": [],
+    "NPSPACE": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "P = PSPACE problem": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "PSPACE (complexity)": [],
+    "PSPACE-Hard": [
+     "Redirects from other capitalisations"
+    ],
+    "PSPACE-hard": [],
+    "Polynomial space": []
+   },
+   "title": "PSPACE",
+   "wikidata": [
+    "polynomial space"
+   ]
+  },
+  "PolyL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>polyL</b> is the complexity class of decision problems that can be solved on a deterministic Turing machine by an algorithm whose space complexity is bounded by a polylogarithmic function in the size of the input. In other words, <b>polyL</b> = <b>DSPACE</b>((log <i>n</i>)<sup>O(1)</sup>), where <i>n</i> denotes the input size, and O(1) denotes a constant.",
+   "missing": false,
+   "qid": "Q7226108",
+   "redirects": {
+    "Steve's Class": []
+   },
+   "title": "PolyL",
+   "wikidata": [
+    "polyL complexity class"
+   ]
+  },
+  "Polynomial hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the <b>polynomial hierarchy</b> (sometimes called the <b>polynomial-time hierarchy</b>) is a hierarchy of complexity classes that generalize the classes <b>NP</b> and <b>co-NP</b>. Each class in the hierarchy is contained within <b>PSPACE</b>. The hierarchy can be defined using oracle machines or alternating Turing machines. It is a resource-bounded counterpart to the arithmetical hierarchy and analytical hierarchy from mathematical logic. The union of the classes in the hierarchy is denoted <b>PH</b>.",
+   "missing": false,
+   "qid": "Q2103021",
+   "redirects": {
+    "NP^NP": [],
+    "PH (complexity)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects from symbols"
+    ],
+    "Polynomial time hierarchy": [],
+    "Polynomial-time hierarchy": [],
+    "Sigma2P": [],
+    "Sigma2p": []
+   },
+   "title": "Polynomial hierarchy",
+   "wikidata": [
+    "polynomial-time hierarchy"
+   ]
+  },
+  "PostBQP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>PostBQP</b> is a complexity class consisting of all of the computational problems solvable in polynomial time on a quantum Turing machine with postselection and bounded error (in the sense that the algorithm is correct at least 2/3 of the time on all inputs).",
+   "missing": false,
+   "qid": "Q7233606",
+   "redirects": {
+    "PostBQP = PP": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "PostBQP=PP": []
+   },
+   "title": "PostBQP",
+   "wikidata": []
+  },
+  "QIP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the class <b>QIP</b> (<b>Quantum Interactive Proof</b>) is the quantum computing analogue of the classical complexity class IP, which is the set of problems solvable by an interactive proof system with a polynomial-time verifier and one computationally unbounded prover.",
+   "missing": false,
+   "qid": "Q7265462",
+   "redirects": {
+    "Quantum Interactive Polynomial": [],
+    "Quantum Interactive Polynomial time": [],
+    "Quantum Interactive Protocol": []
+   },
+   "title": "QIP (complexity)",
+   "wikidata": [
+    "Quantum Interactive Polynomial time",
+    "QIP complexity class"
+   ]
+  },
+  "QMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QMA</b> (<b>Quantum Merlin Arthur</b>) is a complexity class in computational complexity theory. It is the set of all formal languages that satisfy the following properties:",
+   "missing": false,
+   "qid": "Q4047721",
+   "redirects": {
+    "QCMA": [],
+    "Quantum Merlin Arthur": []
+   },
+   "title": "QMA",
+   "wikidata": [
+    "Quantum Merlin Arthur"
+   ]
+  },
+  "Quasipolynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory and the analysis of algorithms, an algorithm is said to take <b>quasi-polynomial time</b> if its time complexity is quasi-polynomially bounded. That is, there should exist a constant <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi></mstyle></mrow></math> such that the worst-case running time of the algorithm, on inputs of <span>size <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>,</span> has an upper bound of the form\n<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>O</mi><mo maxsize=\"1.2em\" minsize=\"1.2em\" data-mjx-texclass=\"OPEN\">(</mo><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><msup><mo stretchy=\"false\">)</mo><mrow data-mjx-texclass=\"ORD\"><mi>c</mi></mrow></msup><mo maxsize=\"1.2em\" minsize=\"1.2em\" data-mjx-texclass=\"CLOSE\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>",
+   "missing": false,
+   "qid": "Q115425865",
+   "redirects": {
+    "Quasipolynomial time": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Quasi-polynomial time",
+   "wikidata": [
+    "Quasi-polynomial time",
+    "Quasipolynomial",
+    "Quasi-polynomial"
+   ]
+  },
+  "R (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>R</b> is the class of decision problems solvable by a Turing machine, which is the set of all recursive languages (also called decidable languages).",
+   "missing": false,
+   "qid": "Q1063293",
+   "redirects": {
+    "R (complexity class)": []
+   },
+   "title": "R (complexity)",
+   "wikidata": []
+  },
+  "RE (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computability theory and computational complexity theory, <b>RE</b> (recursively enumerable) is the class of decision problems for which a 'yes' answer can be verified by a Turing machine in a finite amount of time. Informally, it means that if the answer to a problem instance is 'yes', then there is some procedure that takes finite time to determine this, and this procedure never falsely reports 'yes' when the true answer is 'no'. However, when the true answer is 'no', the procedure is not required to halt; it may go into an \"infinite loop\" for some 'no' cases. Such a procedure is sometimes called a <b>semi-algorithm</b>, to distinguish it from an algorithm, defined as a complete solution to a decision problem.",
+   "missing": false,
+   "qid": "Q905621",
+   "redirects": {
+    "Co-RE": [
+     "Redirects from merges"
+    ],
+    "Co-RE-complete": [
+     "Redirects from merges"
+    ],
+    "NRNC": [],
+    "RE-complete": [
+     "Redirects from merges"
+    ],
+    "Semi-algorithm": [],
+    "Semialgorithm": []
+   },
+   "title": "RE (complexity)",
+   "wikidata": [
+    "RE complexity class"
+   ]
+  },
+  "RL (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Randomized Logarithmic-space</b> (<b>RL</b>), sometimes called <b>RLP</b> (Randomized Logarithmic-space Polynomial-time), is the complexity class of computational complexity theory problems solvable in logarithmic space and polynomial time with probabilistic Turing machines with one-sided error. It is named in analogy with RP, which is similar but has no logarithmic space restriction.",
+   "missing": false,
+   "qid": "Q579152",
+   "redirects": {
+    "Complexity class of problems solvable in logarithmic space and polynomial time with probabilistic Turing machines": [],
+    "RLP (complexity)": [
+     "Redirects with possibilities"
+    ],
+    "Randomized Logarithmic-space": [],
+    "Randomized Logarithmic-space Polynomial-time": []
+   },
+   "title": "RL (complexity)",
+   "wikidata": [
+    "RPL",
+    "randomized logarithmic-space"
+   ]
+  },
+  "RP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>randomized polynomial time</b> (<b>RP</b>) is the complexity class of decision problems for which a probabilistic Turing machine exists with these properties:",
+   "missing": false,
+   "qid": "Q1190846",
+   "redirects": {
+    "Co-RP": [],
+    "RP (class)": [],
+    "RP (complexity class)": [],
+    "Randomized polynomial time": [],
+    "Randomized polynomial-time": []
+   },
+   "title": "RP (complexity)",
+   "wikidata": [
+    "randomized polynomial time"
+   ]
+  },
+  "S2P (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, <b>S<span><span><sup style=\"font-size:inherit;line-height:inherit;vertical-align:baseline\"><i>P</i></sup><br/><sub style=\"font-size:inherit;line-height:inherit;vertical-align:baseline\">2</sub></span></span></b> is a complexity class, intermediate between the first and second levels of the polynomial hierarchy. A language <span>L</span> is in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mrow data-mjx-texclass=\"ORD\"><mi>𝖲</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow><mrow data-mjx-texclass=\"ORD\"><mi>P</mi></mrow></msubsup></mstyle></mrow></math> if there exists a polynomial-time predicate <i>P</i> such that",
+   "missing": false,
+   "qid": "Q7388242",
+   "redirects": {},
+   "title": "S2P (complexity)",
+   "wikidata": [
+    "S₂P",
+    "S2P complexity class"
+   ]
+  },
+  "SUBEXP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In theoretical computer science, the <b>time complexity</b> is the computational complexity that describes the amount of computer time it takes to run an algorithm. Time complexity is commonly estimated by counting the number of elementary operations performed by the algorithm, supposing that each elementary operation takes a fixed amount of time to perform. Thus, the amount of time taken and the number of elementary operations performed by the algorithm are taken to be related by a constant factor.",
+   "missing": false,
+   "qid": "Q2393193",
+   "redirects": {
+    "Algorithmic time complexity": [],
+    "Computation time": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Computational time": [],
+    "Constant time": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Cubic time": [],
+    "Double exponential time": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Exponential algorithm": [
+     "Redirects to sections"
+    ],
+    "Exponential time": [
+     "Redirects to sections"
+    ],
+    "Fast algorithm": [
+     "Redirects with history"
+    ],
+    "Fast algorithms": [
+     "Redirects with history"
+    ],
+    "Linear time": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Linear time agorithm": [
+     "Redirects to sections"
+    ],
+    "Linear-time": [
+     "Redirects to sections"
+    ],
+    "Linear-time algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Linearithm": [
+     "Redirects to sections"
+    ],
+    "Linearithmic": [
+     "Redirects from moves",
+     "Redirects to sections"
+    ],
+    "Linearithmic function": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Linearithmic time": [
+     "Redirects to sections"
+    ],
+    "Logarithmic time": [
+     "Redirects to sections"
+    ],
+    "N log n": [
+     "Redirects from mathematical expressions",
+     "Redirects to sections"
+    ],
+    "Nlogn": [
+     "Redirects to sections",
+     "Redirects to technical names"
+    ],
+    "Polylogarithmic time": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Polynomial complexity": [
+     "Redirects to sections"
+    ],
+    "Polynomial time": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Polynomial time algorithm": [],
+    "Polynomial-time": [
+     "Redirects to sections"
+    ],
+    "Polynomial-time algorithm": [
+     "Redirects to sections"
+    ],
+    "Polynomial-time problem": [],
+    "Polynomial-time solution": [
+     "Redirects to sections"
+    ],
+    "Polynomial-time solutions": [
+     "Redirects to sections"
+    ],
+    "Polytime": [
+     "Redirects to sections"
+    ],
+    "Quadratic time": [
+     "Redirects to sections"
+    ],
+    "Quasilinear time": [
+     "Redirects to sections"
+    ],
+    "Run-time complexity": [],
+    "Running time": [],
+    "SUBEXP": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Sub-exponential time": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Sub-linear time": [
+     "Redirects to sections"
+    ],
+    "Subexponential time": [
+     "Redirects to sections"
+    ],
+    "Sublinear algorithm": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Sublinear time": [
+     "Redirects to sections"
+    ],
+    "Sublinear time algorithm": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Sublinear-time": [
+     "Redirects to sections"
+    ],
+    "Subquadratic time": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Super-polynomial": [
+     "Redirects from adjectives",
+     "Redirects from alternative hyphenations",
+     "Redirects to sections"
+    ],
+    "Super-polynomial time": [
+     "Redirects from alternative hyphenations",
+     "Redirects to sections"
+    ],
+    "Superpolynomial": [
+     "Redirects from adjectives",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Superpolynomial time": [
+     "Redirects to sections"
+    ],
+    "Time complexities": [
+     "Redirects from plurals"
+    ],
+    "Weakly polynomial": [
+     "Redirects to sections"
+    ],
+    "Weakly polynomial time algorithm": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Time complexity",
+   "wikidata": []
+  },
+  "TC0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In theoretical computer science, and specifically computational complexity theory and circuit complexity, <b>TC<sup>0</sup></b> (Threshold Circuit) is the first class in the hierarchy of TC classes. TC<sup>0</sup> contains all languages which are decided by Boolean circuits with constant depth and polynomial size, containing only unbounded fan-in AND gates, OR gates, NOT gates, and MAJ gates (equivalently, threshold gates).",
+   "missing": false,
+   "qid": "Q7669602",
+   "redirects": {},
+   "title": "TC0",
+   "wikidata": [
+    "TC⁰",
+    "TC0 complexity class"
+   ]
+  },
+  "UP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In complexity theory, <b>UP</b> (<b>unambiguous non-deterministic polynomial-time</b>) is the complexity class of decision problems solvable in polynomial time on an unambiguous Turing machine (a nondeterministic Turing machine with at most one accepting path for each input). <b>UP</b> contains <b>P</b> and is contained in <b>NP</b>.",
+   "missing": false,
+   "qid": "Q906584",
+   "redirects": {},
+   "title": "UP (complexity)",
+   "wikidata": [
+    "unambiguous non-deterministic polynomial-time",
+    "UP complexity class"
+   ]
+  },
+  "ZPP (complexity)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In complexity theory, <b>ZPP</b> (zero-error probabilistic polynomial time) is the complexity class of problems for which a probabilistic Turing machine exists with these properties:",
+   "missing": false,
+   "qid": "Q136355",
+   "redirects": {
+    "Zero error probability in polynomial time": [],
+    "Zero-error Probabilistic Polynomial time": []
+   },
+   "title": "ZPP (complexity)",
+   "wikidata": [
+    "zero-error probabilistic polynomial time"
+   ]
+  },
+  "⊕P": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, the complexity class ⊕<b>P</b> (pronounced \"parity P\") is the class of decision problems solvable by a nondeterministic Turing machine in polynomial time, where the acceptance condition is that the number of accepting computation paths is odd. An example of a ⊕<b>P</b> problem is \"does a given graph have an odd number of perfect matchings?\" The class was defined by Papadimitriou and Zachos in 1983.",
+   "missing": false,
+   "qid": "Q7137529",
+   "redirects": {
+    "Parity-P": [],
+    "⊕P": []
+   },
+   "title": "Parity P",
+   "wikidata": [
+    "parity P"
+   ]
+  }
+ },
+ "names": {
+  "(NP ∩ coNP)/poly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ACC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ACC"
+  },
+  "APTIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PSPACE"
+  },
+  "Adleman Theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P/poly"
+  },
+  "Adleman's theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P/poly"
+  },
+  "Arithmetic reducibility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetical hierarchy"
+  },
+  "Arithmetical reducibility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetical hierarchy"
+  },
+  "AvgBPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BPP with logarithmic advice": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BQP with logarithmic advice": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BQP-Complete": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BQP"
+  },
+  "Bounded error probability in polynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BPP (complexity)"
+  },
+  "Bounded quantum polynomial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BQP"
+  },
+  "Bounded-error probabilistic polynomial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "BPP (complexity)"
+  },
+  "Bqp complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BQP"
+  },
+  "Class NC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NC (complexity)"
+  },
+  "Class NP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NP (complexity)"
+  },
+  "Complexity class NP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NP (complexity)"
+  },
+  "Complexity class P": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P (complexity)"
+  },
+  "Complexity class of problems solvable in logarithmic space and polynomial time with probabilistic Turing machines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RL (complexity)"
+  },
+  "DSPACE(f(n))": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DSPACE"
+  },
+  "DTIME(f(n))": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DTIME"
+  },
+  "Deterministic logspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "L (complexity)"
+  },
+  "Deterministic space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DSPACE"
+  },
+  "EXPSPACE-complete": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EXPSPACE"
+  },
+  "Elementary Recursive Function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ELEMENTARY"
+  },
+  "Elementary Recursive Functions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ELEMENTARY"
+  },
+  "Elementary recursive": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ELEMENTARY"
+  },
+  "Exponential running time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EXPTIME"
+  },
+  "Exponential runtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EXPTIME"
+  },
+  "Kleene hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetical hierarchy"
+  },
+  "Kleene–Mostowski hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetical hierarchy"
+  },
+  "LSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "L (complexity)"
+  },
+  "Ladner theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NP-intermediate"
+  },
+  "Ladner's theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "NP-intermediate"
+  },
+  "Majority-P": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multi-string Turing machine with input and output": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "DSPACE"
+  },
+  "NC = P problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "NC (complexity)"
+  },
+  "NC hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NC (complexity)"
+  },
+  "NESPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ESPACE"
+  },
+  "NLSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "NL (complexity)"
+  },
+  "NP-problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NP (complexity)"
+  },
+  "NP^NP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polynomial hierarchy"
+  },
+  "NRNC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RE (complexity)"
+  },
+  "NTIME(f(n))": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Nlog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NL (complexity)"
+  },
+  "Nondeterministic Logarithmic-space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "P-hard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P (complexity)"
+  },
+  "P-selective": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Semi-membership"
+  },
+  "PPAD complete": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PPAD (complexity)"
+  },
+  "PPAD-hard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PPAD (complexity)"
+  },
+  "PPT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PPT"
+  },
+  "PSIZE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P/poly"
+  },
+  "PSPACE-hard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PSPACE"
+  },
+  "Pi-0-1 sentence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetical hierarchy"
+  },
+  "Pi-0-1 sentences": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetical hierarchy"
+  },
+  "Pi-0-2 sentence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetical hierarchy"
+  },
+  "Probabilistic logspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "QMA with quantum advice": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quantum Interactive Polynomial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QIP (complexity)"
+  },
+  "Quantum Interactive Polynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QIP (complexity)"
+  },
+  "Quantum Interactive Proof": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quantum Interactive Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QIP (complexity)"
+  },
+  "Quantum PSPACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quasipolynomial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative hyphenations"
+   ],
+   "redirect": true,
+   "to": "Quasi-polynomial"
+  },
+  "RLP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RLP"
+  },
+  "RPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RPL"
+  },
+  "Randomized Logarithmic-space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RL (complexity)"
+  },
+  "Randomized Logarithmic-space Polynomial-time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RL (complexity)"
+  },
+  "SP2": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SP2"
+  },
+  "SPACE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Space (disambiguation)"
+  },
+  "SPACE(f(n))": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DSPACE"
+  },
+  "TIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from stylizations",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Time (magazine)"
+  },
+  "TIME(f(n))": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DTIME"
+  },
+  "ZPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ZPL"
+  },
+  "Zero error probability in polynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ZPP (complexity)"
+  },
+  "almost wide probabilistic polynomial-time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "alternating polynomial space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "average polynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bounded-error probabilistic exponential time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bounded-error probabilistic polynomial space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bounded-error probabilistic quasipolynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bounded-error quantum NC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bounded-error quantum logspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "distributional NP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "double exponential time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Time complexity"
+  },
+  "exact quantum polynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Exact quantum polynomial time"
+  },
+  "heuristic BPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "honest verifier statistical zero knowledge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "non-interactive quantum statistical zero knowledge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "non-interactive statistical zero knowledge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nondeterministic exponential space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nondeterministic polynomial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NP (complexity)"
+  },
+  "nondeterministic polynomial complexity class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nondeterministic polynomial space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nondeterministic quasipolynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "polylogarithmic space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "polynomial complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Time complexity"
+  },
+  "polynomial complexity class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "quantum AC0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "quantum NC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "randomized NC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "randomized NC^1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "semi-algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RE (complexity)"
+  },
+  "semi-unbounded fan-in AC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "stoquastic MA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "strict NP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SNP (complexity)"
+  },
+  "unambiguous logspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "unambiguous non-deterministic polynomial-time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "zero-error quantum polynomial time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

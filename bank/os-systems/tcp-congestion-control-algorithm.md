@@ -39,8 +39,8 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP BIC | BIC | BIC-TCP | Binary Increase Congestion control (auto)
 - HighSpeed TCP | tcp_highspeed | HSTCP | HighSpeed (auto)
 - H-TCP | tcp_htcp | cc_htcp | Hamilton TCP (auto)
-- Scalable TCP | tcp_scalable | STCP (auto)
-- TCP Westwood | Westwood (auto)
+- Scalable TCP | tcp_scalable | STCP | Scalable Transmission Control Protocol (auto)
+- TCP Westwood | Westwood | TCPW (auto)
 - Hybla | TCP Hybla (auto)
 - PCC | Performance-oriented Congestion Control | PCC Vivace (auto)
 - Swift | Swift congestion control (auto)
@@ -52,7 +52,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP Vegas | cc_vegas | Vegas | Vegas TCP (auto)
   note: The delay-based classic everyone names right after Reno, CUBIC, and BBR.
 - binomial congestion control | Binomial Mechanisms (auto)
-- GAIMD (auto)
+- GAIMD | Generalized Additive Increase Multiplicative Decrease (auto)
 - TCP Jersey (auto)
 - TCP Prague | Prague (auto)
 - Agile-SD (auto)
@@ -65,7 +65,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP-FIT | TCP-FIT [ 49 ] (auto)
 - D-TCP | D-TCP [ 52 ] (auto)
 - Proportional Rate Reduction (PRR) | RFC6937 (auto)
-- Congestion Window Validation (RFC 7661) | https:// www .rfc- editor .org /info /rfc7661 (auto)
+- Congestion Window Validation (RFC 7661) | https:// www .rfc- editor .org /info /rfc7661 | CWV (auto)
 - TCP Alternative Backoff (ABE) | https:// www .rfc- editor .org /info /rfc8511 (auto)
 
 ## Bit Flip

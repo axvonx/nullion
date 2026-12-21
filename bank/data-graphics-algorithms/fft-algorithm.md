@@ -3,8 +3,8 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants.
 
 ## Off-by-one
-- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm | Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm | Danielson-Lanczos | Danielson | Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm | Radix-2 DIT | radix-2 DIF (auto)
-- decimation-in-time FFT | DIT FFT | decimation in time (auto)
+- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm | Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm | Danielson-Lanczos | Danielson | Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm | Radix-2 DIT | radix-2 DIF | Danielson-Lanczos lemma (auto)
+- decimation-in-time FFT | DIT FFT | decimation in time | DIT (auto)
 
 ## Works on my machine
 
@@ -13,26 +13,26 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Memory leak
 - Radix-3 (auto)
-- Split-radix (auto)
+- Split-radix | SRFFT (auto)
 
 ## Race condition
-- Goertzel algorithm (auto)
+- Goertzel algorithm | Goertzel filter (auto)
 - Sparse FFT | SFFT (auto)
 - cache-oblivious FFT | cache-oblivious (auto)
 - Sparse Fourier transform (auto)
 
 ## Heisenbug
-- Bailey's FFT algorithm | four-step FFT | Bailey's FFT (auto)
-- sliding DFT | SDFT (auto)
-- decimation-in-frequency FFT | DIF FFT | decimation in frequency (auto)
-- radix-16 FFT (auto)
+- Bailey's FFT algorithm | four-step FFT | Bailey's FFT | 4-step FFT (auto)
+- sliding DFT | SDFT | sliding discrete Fourier transform (auto)
+- decimation-in-frequency FFT | DIF FFT | decimation in frequency | DIF (auto)
+- radix-16 FFT | radix-16 (auto)
 - Duhamel-Hollmann algorithm (auto)
-- Gentleman-Sande FFT (auto)
+- Gentleman-Sande FFT | Gentleman-Sande (auto)
 - Rader-Brenner algorithm (auto)
-- radix-5 FFT (auto)
-- radix-7 FFT (auto)
+- radix-5 FFT | radix-5 (auto)
+- radix-7 FFT | radix-7 (auto)
 - Good-Thomas index map (auto)
-- conjugate-pair split-radix FFT | CPSR FFT (auto)
+- conjugate-pair split-radix FFT | CPSR FFT | CPSR (auto)
 - modified split-radix FFT (auto)
 - Glassman FFT (auto)
 - Kolba-Parks FFT (auto)
@@ -49,11 +49,11 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Bruun's FFT algorithm | Bruun's FFT | Bruun (auto)
 - vector-radix FFT | Vector-radix FFT algorithm (auto)
 - number-theoretic transform | NTT (auto)
-- Nussbaumer's transform (auto)
+- Nussbaumer's transform | Nussbaumer polynomial transform (auto)
 - six-step FFT (auto)
 - Fermat number transform | FNT (auto)
 - Mersenne number transform | MNT (auto)
-- radix-8 FFT (auto)
+- radix-8 FFT | radix-8 (auto)
 - real FFT | RFFT (auto)
 - radix-3 FFT (auto)
 - Yavne's algorithm (auto)
@@ -68,14 +68,14 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - radix-4 Stockham FFT (auto)
 - Good-Thomas algorithm | Prime-factor FFT algorithm | prime-factor FFT | Good-Thomas | Good-Thomas FFT | prime-factor algorithm | PFA (auto)
 - Winograd FFT | Winograd | Winograd Fourier transform algorithm | WFTA (auto)
-- Schönhage-Strassen (auto)
+- Schönhage-Strassen | SSA | Schönhage-Strassen multiplication | Schoenhage Strassen | Schoenhage-Strassen algorithm (auto)
 - split-radix FFT | Split-radix FFT algorithm (auto)
 - Schönhage-Strassen transform (auto)
 - cyclotomic fast Fourier transform | cyclotomic FFT (auto)
 - irrational base discrete weighted transform | IBDWT (auto)
   note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.
 - Bruun's algorithm (auto)
-- Hexagonal fast Fourier transform (auto)
+- Hexagonal fast Fourier transform | Hexagonal FFT (auto)
 
 ## Bit Flip
 - Danielson-Lanczos algorithm | Danielson-Lanczos FFT

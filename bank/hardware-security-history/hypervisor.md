@@ -3,7 +3,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 > a named hypervisor or virtual machine monitor software.
 
 ## Off-by-one
-- VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox | Sun VirtualBox (auto)
+- VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox | Sun VirtualBox | Sun xVM VirtualBox | InnoTek VirtualBox | VM VirtualBox (auto)
 
 ## Works on my machine
 - bhyve | FreeBSD bhyve
@@ -17,8 +17,8 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Citrix XenServer | XenServer | Citrix Hypervisor (auto)
 - KVM | Kernel-based Virtual Machine | Kernel Virtual Machine | Linux KVM (auto)
 - Xen | Xen Project | Xen hypervisor (auto)
-- VMware ESXi | ESX | ESXi | VMware ESX | vSphere ESXi | VMware vSphere Hypervisor | VMware ESX Server 2.5.3 | VMware ESX Server 3.0 | VMware ESX Server 4.0 | VMware ESXi 5.5 | VMware ESXi Server 5.5 | VMware Infrastructure | VMware vSphere (auto)
-- Hyper-V | Microsoft Hyper-V | Hyper-V Server 2008 R2 | Microsoft Hyper-V Server 2008 R2 | Microsoft Hyper-V Server 2012 R2 | Microsoft Hyper-V Server 2012 | Microsoft Hyper-V Server 2012 [ 52 ] | Microsoft Hyper-V Server 2016 | Microsoft Hyper-V Server 2016 [ 54 ] (auto)
+- VMware ESXi | ESX | ESXi | VMware ESX | vSphere ESXi | VMware vSphere Hypervisor | VMware ESX Server 2.5.3 | VMware ESX Server 3.0 | VMware ESX Server 4.0 | VMware ESXi 5.5 | VMware ESXi Server 5.5 | VMware Infrastructure | VMware vSphere | ESX Server 3i (auto)
+- Hyper-V | Microsoft Hyper-V | Hyper-V Server 2008 R2 | Microsoft Hyper-V Server 2008 R2 | Microsoft Hyper-V Server 2012 R2 | Microsoft Hyper-V Server 2012 | Microsoft Hyper-V Server 2012 [ 52 ] | Microsoft Hyper-V Server 2016 | Microsoft Hyper-V Server 2016 [ 54 ] | Windows Server Virtualization (auto)
 - QEMU | Quick Emulator (auto)
 - VMware ESX Server (auto)
 - Parallels Workstation (auto)
@@ -53,7 +53,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Parallels Server for Mac (auto)
 - Virtual PC 7 for Mac (auto)
 - Virtual Server 2005 R2 (auto)
-- VirtualLogix VLX (auto)
+- VirtualLogix VLX | VLX (auto)
 - XenClient | Citrix XenClient (auto)
 - IBM CP-40 (auto)
 - SmartOS (auto)
@@ -67,7 +67,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - NOVA microhypervisor (auto)
 - Muen (auto)
 - NOVA | NOVA OS Virtualization Architecture (auto)
-- VMware GSX Server | GSX Server (auto)
+- VMware GSX Server | GSX Server | VMware GSX (auto)
 - IBM PowerKVM | PowerKVM (auto)
 - Sun xVM Server | xVM Server (auto)
 - Xen Cloud Platform | XCP (auto)
@@ -93,7 +93,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - VM/370 | VM/CMS (auto)
 - PikeOS | SYSGO PikeOS (auto)
 - crosvm | ChromeOS Virtual Machine Monitor (auto)
-- Virtual Iron (auto)
+- Virtual Iron | Virtual Iron Software (auto)
 - xhyve (auto)
 - VM/ESA | IBM VM/ESA (auto)
 - QNX Hypervisor (auto)

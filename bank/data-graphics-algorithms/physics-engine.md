@@ -4,13 +4,13 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - Box2D | Box2D physics (auto)
-- PhysX | NVIDIA PhysX | AGEIA PhysX | PhysX SDK (auto)
+- PhysX | NVIDIA PhysX | AGEIA PhysX | PhysX SDK | Novodex SDK | Physx nvidia | Nvidia physx sdk (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
 - Bullet | Bullet Physics | Bullet3 | Bullet Physics SDK | Bullet Physics Library (auto)
-- Havok | Havok Physics | Havok Engine (auto)
+- Havok | Havok Physics | Havok Engine | Havok Game Dynamics SDK (auto)
 - Matter.js (auto)
 - Obi (auto)
 - Godot Physics (auto)
@@ -40,10 +40,10 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - CryPhysics | CryPhysics by CryTek (auto)
 - SOFA (auto)
 - Cyclone Physics | https://github.com/idmillington/cyclone-physics (auto)
-- MSC Adams | Adams (auto)
+- MSC Adams | Adams | Automatic Dynamic Analysis of Mechanical Systems (auto)
 
 ## Heisenbug
-- Meqon (auto)
+- Meqon | Meqon Game Dynamics (auto)
 - Phyz (auto)
 - OE-Cake! (auto)
 - p2.js (auto)

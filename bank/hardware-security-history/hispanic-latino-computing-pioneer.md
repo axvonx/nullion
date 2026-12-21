@@ -57,7 +57,7 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Federico Mena Quintero (auto)
 - Juan Linietsky (auto)
 - Fernando Pérez (auto)
-- M. Angélica Salazar Aguilar (auto)
+- M. Angélica Salazar Aguilar | Angelica Salazar Aguilar (auto)
 - Alejandro López-Ortiz (auto)
 - Carlos Guestrin | Guestrin (auto)
 

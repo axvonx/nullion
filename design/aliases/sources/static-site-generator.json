@@ -1,5 +1,29 @@
 {
  "articles": {
+  "Eleventy (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Eleventy</b> (abbreviated <b>11ty</b>) is a static site generator, a software system for creating websites. It is open source software written in JavaScript. 11ty is noted for its simplicity, and for its support of a large number of template languages. Paired with other technologies, 11ty can be used as part of a Jamstack.",
+   "missing": false,
+   "qid": "Q100979615",
+   "redirects": {
+    "11ty": []
+   },
+   "title": "Eleventy (software)",
+   "wikidata": [
+    "Eleventy (software)"
+   ]
+  },
+  "MkDocs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MkDocs</b> is static site generator designed for building project documentation. It is written in Python, and also used in other environments.",
+   "missing": false,
+   "qid": "Q102565362",
+   "redirects": {},
+   "title": "MkDocs",
+   "wikidata": []
+  },
   "Nanoc": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,15 +33,205 @@
    "redirects": {},
    "title": "Nanoc",
    "wikidata": []
+  },
+  "Next.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Next.js</b> is an open-source full-stack web development framework created by the private company Vercel providing React-based web applications with server-side rendering and static rendering.",
+   "missing": false,
+   "qid": "Q56062435",
+   "redirects": {
+    "Next js": [],
+    "NextJS": [
+     "Redirects from alternative names"
+    ],
+    "Nextjs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Next.js",
+   "wikidata": [
+    "NextJS"
+   ]
+  },
+  "Nuxt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nuxt</b> is a free and open source full-stack web framework based on Vue.js, Nitro, and Vite. Nuxt is inspired by Next.js, which is a similar framework based on React rather than the Vue JavaScript library.",
+   "missing": false,
+   "qid": "Q55641291",
+   "redirects": {
+    "Nuxt.com": [
+     "Redirects from .com domain names"
+    ],
+    "Nuxt.js": [
+     "Redirects from moves"
+    ],
+    "Nuxtjs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Nuxt",
+   "wikidata": [
+    "Nuxt.js",
+    "NuxtJS"
+   ]
   }
  },
  "names": {
+  "11ty.dev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Nanoc": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Nanoc"
+  },
+  "Stasis": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Stasis"
+  },
+  "antora.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "docpad.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "docsify.js.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gatsbyjs.com": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "getlektor.com": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "getnikola.com": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "getpelican.com": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "getzola.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gohugo.io": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gridsome.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ikiwiki.info": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "jbake.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "jupyterbook.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nanoc.ws": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "octopress.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "scully.io": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sphinx-doc.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "vitepress.dev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "vuepress.vuejs.org": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

@@ -1,5 +1,319 @@
 {
  "articles": {
+  "Amplitude amplification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Amplitude amplification</b> is a technique in quantum computing that generalizes the idea behind Grover's search algorithm, and gives rise to a family of quantum algorithms.\nIt was discovered by Gilles Brassard and Peter Høyer in 1997, and independently rediscovered by Lov Grover in 1998.",
+   "missing": false,
+   "qid": "Q4748513",
+   "redirects": {
+    "Amplitude Amplification": []
+   },
+   "title": "Amplitude amplification",
+   "wikidata": []
+  },
+  "Bernstein–Vazirani algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bernstein–Vazirani algorithm</b>, which solves the <b>Bernstein–Vazirani problem</b>,  is a quantum algorithm invented by Ethan Bernstein and Umesh Vazirani in 1997. It is a restricted version of the Deutsch–Jozsa algorithm  where instead of distinguishing between two different classes of functions, it tries to learn a string encoded in a function.  The Bernstein–Vazirani algorithm was designed to prove an oracle separation between complexity classes BQP and BPP.",
+   "missing": false,
+   "qid": "Q65053013",
+   "redirects": {
+    "Bernstein-Vazirani algorithm": [
+     "Redirects from moves"
+    ],
+    "Bernstein-vazirani": []
+   },
+   "title": "Bernstein–Vazirani algorithm",
+   "wikidata": []
+  },
+  "Boson sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Boson sampling</b> is a computational task particularly friendly to quantum computers as opposed to classical computers. As explained by Philip Ball, it \"entails calculating the probability distribution of many bosons — a category of fundamental particle that includes photons — whose quantum waves interfere with one another in a way that essentially randomizes the position of the particles\", thus generating \"an equation in many unknowns.\"",
+   "missing": false,
+   "qid": "Q23020230",
+   "redirects": {
+    "Boson Sampling": [
+     "Redirects from moves"
+    ],
+    "Gaussian boson sampling": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Boson sampling",
+   "wikidata": []
+  },
+  "Deutsch–Jozsa algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Deutsch–Jozsa algorithm</b> is a deterministic quantum algorithm proposed by David Deutsch and Richard Jozsa in 1992 with improvements by Richard Cleve, Artur Ekert, Chiara Macchiavello, and Michele Mosca in 1998. Although of little practical use, it is one of the first examples of a quantum algorithm that is exponentially faster than any possible deterministic classical algorithm.",
+   "missing": false,
+   "qid": "Q1028209",
+   "redirects": {
+    "Deutsch algorithm": [],
+    "Deutsch's Algorithm": [],
+    "Deutsch's algorithm": [],
+    "Deutsch's problem": [],
+    "Deutsch-Josza algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Deutsch-Josze algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Deutsch-Jozsa algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Deutsch–Jozsa algorithm",
+   "wikidata": []
+  },
+  "Grover's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In quantum computing, <b>Grover's algorithm</b>, also known as the <b>quantum search algorithm</b>, is a quantum algorithm for unstructured search that finds with high probability the unique input to a black box function that produces a particular output value, using just <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mrow data-mjx-texclass=\"ORD\"><msqrt><mi>N</mi></msqrt></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> evaluations of the function, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> is the size of the function's domain. It was devised by Indian-American computer scientist Lov Grover in 1996.",
+   "missing": false,
+   "qid": "Q1028292",
+   "redirects": {
+    "Grover algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Grover operator": [
+     "Redirects to sections"
+    ],
+    "Grover search algorithm": [
+     "Redirects from more specific names"
+    ],
+    "Grovers algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Quadratic speedup theorem": [],
+    "Quantum oracle": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Quantum partial search": []
+   },
+   "title": "Grover's algorithm",
+   "wikidata": [
+    "Grover database search algorithm",
+    "Grover's search algorithm",
+    "quantum search algorithm"
+   ]
+  },
+  "Hadamard test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In quantum computation, the <b>Hadamard test</b> is a method used to create a random variable whose expected value is the expected real part <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi mathvariant=\"normal\">R</mi><mi mathvariant=\"normal\">e</mi></mrow></mrow><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>U</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> is a quantum state and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi></mstyle></mrow></math> is a unitary gate acting on the space of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. The Hadamard test produces a random variable whose image is in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">±</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math> and whose expected value is exactly <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi mathvariant=\"normal\">R</mi><mi mathvariant=\"normal\">e</mi></mrow></mrow><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>U</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. It is possible to modify the circuit to produce a random variable whose expected value is <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi mathvariant=\"normal\">I</mi><mi mathvariant=\"normal\">m</mi></mrow></mrow><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>U</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> by applying an <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>S</mi><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">†</mo></mrow></msup></mstyle></mrow></math> gate after the first Hadamard gate.",
+   "missing": false,
+   "qid": "Q30678452",
+   "redirects": {
+    "Hadamard test (quantum computation)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Hadamard test",
+   "wikidata": []
+  },
+  "Hamiltonian simulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hamiltonian simulation</b> (also referred to as <b>quantum simulation</b>) is a problem in quantum information science that attempts to find the computational complexity and quantum algorithms needed for simulating quantum systems. Hamiltonian simulation is a problem that demands algorithms which implement the evolution of a quantum state efficiently. The Hamiltonian simulation problem was proposed by Richard Feynman in 1982, where he proposed a quantum computer as a possible solution since the simulation of general Hamiltonians seem to grow exponentially with respect to the system size.",
+   "missing": false,
+   "qid": "Q65067297",
+   "redirects": {},
+   "title": "Hamiltonian simulation",
+   "wikidata": []
+  },
+  "Hidden linear function problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>hidden linear function problem</b>, is a search problem that generalizes the Bernstein–Vazirani problem. In the Bernstein–Vazirani problem, the hidden function is implicitly specified in an oracle; while in the <b>2D hidden linear function problem</b> (2D HLF), the hidden function is explicitly specified by a matrix and a binary vector. 2D HLF can be solved exactly by a constant-depth quantum circuit restricted to a 2-dimensional grid of qubits using bounded fan-in gates but can't be solved by any sub-exponential size, constant-depth classical circuit using unbounded fan-in biased threshold gates.\nWhile Bernstein–Vazirani's problem was designed to prove an oracle separation between complexity classes BQP and BPP, 2D HLF was designed to prove an explicit separation between the circuit classes <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mi>N</mi><msup><mi>C</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msup></mstyle></mrow></math> and  <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><msup><mi>C</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msup></mstyle></mrow></math> (<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mi>N</mi><msup><mi>C</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msup><mo stretchy=\"false\">⊈</mo><mi>N</mi><msup><mi>C</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msup></mstyle></mrow></math>).",
+   "missing": false,
+   "qid": "Q97358386",
+   "redirects": {
+    "Hidden Linear Function problem": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Hidden linear function problem",
+   "wikidata": []
+  },
+  "Hidden shift problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In quantum computing, the <b>hidden shift problem</b> is a type of oracle-based problem. Various versions of this problem have quantum algorithms which can run much more quickly than known non-quantum methods for the same problem. In its general form, it is equivalent to the hidden subgroup problem for the dihedral group. It is a major open problem to understand how well quantum algorithms can perform for this task, as it can be applied to break lattice-based cryptography.",
+   "missing": false,
+   "qid": "Q96381001",
+   "redirects": {},
+   "title": "Hidden shift problem",
+   "wikidata": []
+  },
+  "Hidden subgroup problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>hidden subgroup problem</b> (<b>HSP</b>) is a topic of research in mathematics and theoretical computer science. It is a generalization of  problems including factoring, discrete logarithm, graph isomorphism, and the shortest vector problem. This makes it especially important in the theory of quantum computing because Shor's algorithms for factoring and finding discrete logarithms in quantum computing are instances of the hidden subgroup problem for finite abelian groups, while the other problems correspond to finite groups that are not abelian.",
+   "missing": false,
+   "qid": "Q5752087",
+   "redirects": {
+    "Hidden subgroup": []
+   },
+   "title": "Hidden subgroup problem",
+   "wikidata": [
+    "HSP"
+   ]
+  },
+  "Quantum Fourier transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In quantum computing, the <b>quantum Fourier transform (QFT)</b> is a linear transformation on quantum bits, and is the quantum analogue of the discrete Fourier transform. The quantum Fourier transform is a part of many quantum algorithms, notably Shor's algorithm for factoring and computing the discrete logarithm, the quantum phase estimation algorithm for estimating the eigenvalues of a unitary operator, and algorithms for the hidden subgroup problem.  The quantum Fourier transform was discovered by Don Coppersmith. With small modifications to the QFT, it can also be used for performing fast integer arithmetic operations such as addition and multiplication.",
+   "missing": false,
+   "qid": "Q1464944",
+   "redirects": {
+    "QFT algorithm": [],
+    "Quantum Fourier Transform": [
+     "Redirects from other capitalisations"
+    ],
+    "Quantum fourier transform": [
+     "Redirects from other capitalisations"
+    ],
+    "Quantum fourier transforms": []
+   },
+   "title": "Quantum Fourier transform",
+   "wikidata": [
+    "QFT"
+   ]
+  },
+  "Quantum algorithm for linear systems of equations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Harrow–Hassidim–Lloyd</b> (<b>HHL</b>) <b>algorithm</b> is a quantum algorithm for obtaining certain limited information about the solution to a system of linear equations, introduced by Aram Harrow, Avinatan Hassidim, and Seth Lloyd. Specifically, the algorithm estimates quadratic functions of the solution vector to a given system.",
+   "missing": false,
+   "qid": "Q17083575",
+   "redirects": {
+    "HHL Algorithm": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Quantum algorithm for linear systems of equations": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "HHL algorithm",
+   "wikidata": []
+  },
+  "Quantum annealing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quantum annealing</b> (<b>QA</b>) is an optimization process for finding the global minimum of a given objective function over a given set of candidate solutions (candidate states), by a process using quantum fluctuations. Quantum annealing is used mainly for problems where the search space is discrete (combinatorial optimization problems) with many local minima, such as finding the ground state of a spin glass or solving QUBO problems, which can encode a wide range of problems like Max-Cut, graph coloring, SAT or the traveling salesman problem. The term \"quantum annealing\" was first proposed in 1988 by B. Apolloni, N. Cesa Bianchi and D. De Falco as a quantum-inspired classical algorithm. It was formulated in its present form by T. Kadowaki and H. Nishimori (ja) in 1998, though an imaginary-time variant without quantum coherence had been discussed by A. B. Finnila, M. A. Gomez, C. Sebenik and J. D. Doll in 1994.",
+   "missing": false,
+   "qid": "Q938141",
+   "redirects": {
+    "Quantum annealer": []
+   },
+   "title": "Quantum annealing",
+   "wikidata": []
+  },
+  "Quantum approximate optimization algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quantum optimization algorithms</b> are quantum algorithms that are used to solve optimization problems. Mathematical optimization deals with finding the best solution to a problem (according to some criteria) from a set of possible solutions. Mostly, the optimization problem is formulated as a minimization of a target functional. For combinatorial optimization problems no proven exponential speed up has ever been found. Most provable results are similar to Grover's algorithm and have the potential for a modest polynomial speed up.",
+   "missing": false,
+   "qid": "Q30589286",
+   "redirects": {
+    "Combinatorial optimization using quantum algorithms": [
+     "Redirects to sections"
+    ],
+    "QAOA": [
+     "Redirects from initialisms",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Quantum Optimization": [
+     "Redirects from moves"
+    ],
+    "Quantum approximate optimization algorithm": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Quantum combinatorial optimization": [
+     "Redirects to sections"
+    ],
+    "Quantum data fitting": [
+     "Redirects to sections"
+    ],
+    "Quantum least squares fitting": [
+     "Redirects to sections"
+    ],
+    "Quantum semidefinite programming": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Quantum optimization algorithms",
+   "wikidata": []
+  },
+  "Quantum counting algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Quantum counting algorithm</b> is a quantum algorithm for efficiently counting the number of solutions for a given search problem.\nThe algorithm is based on the quantum phase estimation algorithm and on Grover's search algorithm.",
+   "missing": false,
+   "qid": "Q28454793",
+   "redirects": {
+    "Quantum counting": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Quantum counting algorithm",
+   "wikidata": []
+  },
+  "Quantum phase estimation algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In quantum computing, the <b>quantum phase estimation algorithm</b> is a quantum algorithm to estimate the phase corresponding to an eigenvalue of a given unitary operator. Because the eigenvalues of a unitary operator always have unit modulus, they are characterized by their phase, and therefore the algorithm can be equivalently described as retrieving either the phase or the eigenvalue itself. The algorithm was initially introduced by Alexei Kitaev in 1995.",
+   "missing": false,
+   "qid": "Q2835770",
+   "redirects": {
+    "Phase estimation": [
+     "Redirects from alternative names"
+    ],
+    "Quantum phase estimation": []
+   },
+   "title": "Quantum phase estimation algorithm",
+   "wikidata": [
+    "quantum eigenvalue estimation algorithm"
+   ]
+  },
+  "Quantum sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>quantum sort</b> is any sorting algorithm that runs on a quantum computer. Any comparison-based quantum sorting algorithm would take at least <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> steps, which is already achievable by classical algorithms. Thus, for this task, quantum computers are no better than classical ones, and should be disregarded when it comes to time complexity. However, in space-bounded sorts, quantum algorithms outperform their classical counterparts.",
+   "missing": false,
+   "qid": "Q7269097",
+   "redirects": {},
+   "title": "Quantum sort",
+   "wikidata": []
+  },
+  "Quantum walk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quantum walks</b> are quantum analogs of classical random walks. In contrast to the classical random walk, where the walker occupies definite states and the randomness arises due to stochastic transitions between states, in quantum walks randomness arises through:",
+   "missing": false,
+   "qid": "Q7269113",
+   "redirects": {
+    "Quantum Random Walk": [
+     "Redirects from other capitalisations"
+    ],
+    "Quantum Random Walks": [],
+    "Quantum random walk": []
+   },
+   "title": "Quantum walk",
+   "wikidata": [
+    "quantum random walk"
+   ]
+  },
   "Shor's algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -23,15 +337,202 @@
    "wikidata": [
     "Shor"
    ]
+  },
+  "Simon's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory and quantum computing, <b>Simon's problem</b> is a computational problem that is proven to be solved exponentially faster on a quantum computer than on a classical (that is, traditional) computer. The quantum algorithm solving Simon's problem, usually called <b>Simon's algorithm</b>, served as the inspiration for Shor's algorithm. Both problems are special cases of the abelian hidden subgroup problem, which is now known to have efficient quantum algorithms.",
+   "missing": false,
+   "qid": "Q5763587",
+   "redirects": {
+    "Simon algorithm": [],
+    "Simon's Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Simon's algorithm": [],
+    "Simons algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Simon's problem",
+   "wikidata": [
+    "Simon’s algorithm"
+   ]
+  },
+  "Swap test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>swap test</b> is a procedure in quantum computation that is used to check how much two quantum states differ, appearing first in the work of Barenco et al.\nand later rediscovered by Harry Buhrman, Richard Cleve, John Watrous, and Ronald de Wolf. It appears commonly in quantum machine learning, and is a circuit used for proofs-of-concept in implementations of quantum computers.",
+   "missing": false,
+   "qid": "Q85804432",
+   "redirects": {},
+   "title": "Swap test",
+   "wikidata": []
+  },
+  "Variational quantum eigensolver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In quantum computing, the <b>variational quantum eigensolver</b> (<b>VQE</b>) is a quantum algorithm for quantum chemistry, quantum simulations and optimization problems. It is a hybrid algorithm that uses both classical computers and quantum computers to find the ground state of a given physical system. Given a guess or ansatz, the quantum processor calculates the expectation value of the system with respect to an observable, often the Hamiltonian, and a classical optimizer is used to improve the guess. The algorithm is based on the variational method of quantum mechanics.",
+   "missing": false,
+   "qid": "Q113512153",
+   "redirects": {
+    "VQE": []
+   },
+   "title": "Variational quantum eigensolver",
+   "wikidata": [
+    "VQE"
+   ]
   }
  },
  "names": {
+  "2D hidden linear function problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AQO": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "AQO"
+  },
+  "Abelian HSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Gas (disambiguation)"
+  },
+  "Grover database search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grover search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from more specific names"
+   ],
+   "redirect": true,
+   "to": "Grover's algorithm"
+  },
+  "HLF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HLF"
+  },
+  "HSP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HSP"
+  },
+  "MSS algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quadratic speedup theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grover's algorithm"
+  },
+  "Quantum algorithm for linear systems of equations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "HHL algorithm"
+  },
+  "Quantum annealer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quantum annealing"
+  },
+  "Quantum factoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shor's algorithm"
+  },
+  "Quantum partial search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grover's algorithm"
+  },
+  "SK algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Shor factorization algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shor's algorithm"
+  },
   "Shor's discrete log algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Shor's factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shor's algorithm"
+  },
+  "quantum eigenvalue estimation algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "quantum search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Search algorithm"
   }
  }
 }

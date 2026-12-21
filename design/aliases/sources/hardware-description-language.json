@@ -1,0 +1,579 @@
+{
+ "articles": {
+  "AHPL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>A Hardware Programming Language (AHPL)</b> is software developed at University of Arizona that has been used as a tool for teaching computer organization.",
+   "missing": false,
+   "qid": "Q18205168",
+   "redirects": {},
+   "title": "AHPL",
+   "wikidata": []
+  },
+  "Advanced Boolean Expression Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Advanced Boolean Expression Language</b> (<b>ABEL</b>) is an obsolete hardware description language (HDL) and an associated set of design tools for programming programmable logic devices (PLDs). It was created in 1983 by Data I/O Corporation, in Redmond, Washington.",
+   "missing": false,
+   "qid": "Q379390",
+   "redirects": {
+    "ABEL (hardware description language)": [],
+    "ABEL (programming language)": [],
+    "ABEL programming language": []
+   },
+   "title": "Advanced Boolean Expression Language",
+   "wikidata": [
+    "ABEL"
+   ]
+  },
+  "Altera Hardware Description Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Altera Hardware Description Language</b> (<b>AHDL</b>) is a proprietary hardware description language (HDL) developed by Altera Corporation. AHDL is used for digital logic design entry for Altera's complex programmable logic devices (CPLDs) and field-programmable gate arrays (FPGAs). It is supported by Altera's MAX-PLUS and Quartus series of design software. AHDL has an Ada-like syntax, while its feature set is comparable to the synthesizable portions of the Verilog and VHDL hardware description languages. In contrast to HDLs such as Verilog and VHDL, AHDL is a design-entry language only; all of its language constructs are synthesizable. By default, Altera software expects AHDL source files to have a .tdf extension (Text Design Files).",
+   "missing": false,
+   "qid": "Q292803",
+   "redirects": {
+    "Altera hardware description language": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Altera Hardware Description Language",
+   "wikidata": [
+    "Altera hardware description language"
+   ]
+  },
+  "Bluespec SystemVerilog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bluespec, Inc.</b> is an American semiconductor device electronic design automation company based in Framingham, Massachusetts, and co-founded in June 2003 by computer scientists Arvind Mithal, professor of the Massachusetts Institute of Technology (MIT), and Joe Stoy of Oxford University. Arvind had formerly founded Sandburst in 2000, which specialized in producing chips for 10 Gigabit Ethernet (10GE) routers, for this task.",
+   "missing": false,
+   "qid": "Q4930559",
+   "redirects": {
+    "Bluespec SystemVerilog": [],
+    "Bluespec, Inc.": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Bluespec",
+   "wikidata": []
+  },
+  "Chisel (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Chisel</b> (an acronym for <b>Constructing Hardware in a Scala Embedded Language</b>) is an open-source hardware description language (HDL) used to describe digital electronics and circuits at the register-transfer level.",
+   "missing": false,
+   "qid": "Q97357731",
+   "redirects": {},
+   "title": "Chisel (programming language)",
+   "wikidata": []
+  },
+  "Confluence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In geography, a <b>confluence</b> (also <i>conflux</i>) occurs where two or more watercourses join to form a single channel. A confluence can occur in several configurations: at the point where a tributary joins a larger river (main stem); or where two streams meet to become the source of a river of a new name (such as the confluence of the Monongahela and Allegheny rivers, forming the Ohio River); or where two separated channels of a river (forming a river island) rejoin downstream from their point of separation.",
+   "missing": false,
+   "qid": "Q723748",
+   "redirects": {
+    "Confluence (geography)": [],
+    "Confluence (hydrology)": [],
+    "Confluences": [
+     "Redirects from plurals"
+    ],
+    "Confuence": [
+     "Redirects from misspellings"
+    ],
+    "Confulence": [],
+    "River Confluence": [],
+    "River confluence": []
+   },
+   "title": "Confluence",
+   "wikidata": [
+    "conflux",
+    "fork"
+   ]
+  },
+  "Esterel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Esterel</b> is a synchronous programming language for the development of complex reactive systems. The imperative programming style of <b>Esterel</b> allows the simple expression of parallelism and preemption. As a consequence, it is well suited for control-dominated model designs.",
+   "missing": false,
+   "qid": "Q486926",
+   "redirects": {
+    "ESTEREL": [
+     "Redirects from other capitalisations"
+    ],
+    "Esterel language": [],
+    "Esterel programming language": []
+   },
+   "title": "Esterel",
+   "wikidata": []
+  },
+  "HILO HDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HILO HDL</b> (or \"HILO\") was an early hardware description language (HDL) and logic simulation framework developed in the late 1970s and early 1980s. HILO influenced subsequent simulation tools and the evolution of standardized HDLs like VHDL and Verilog.",
+   "missing": false,
+   "qid": "Q134889670",
+   "redirects": {},
+   "title": "HILO HDL",
+   "wikidata": []
+  },
+  "Handel-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Handel-C</b> is a high-level hardware description language aimed at low-level hardware and is most commonly used in programming FPGAs. Handel-C is to hardware design what the first high-level programming languages were to programming CPUs. It is a turing-complete rich subset of the C programming language, with an emphasis on parallel computing.",
+   "missing": false,
+   "qid": "Q3782995",
+   "redirects": {
+    "Handel C": []
+   },
+   "title": "Handel-C",
+   "wikidata": []
+  },
+  "Hardware description language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer engineering, a <b>hardware description language</b> (<b>HDL</b>) is a specialized computer language used to describe the structure and behavior of electronic circuits, usually to design application-specific integrated circuits (ASICs) and to program field-programmable gate arrays (FPGAs).",
+   "missing": false,
+   "qid": "Q173341",
+   "redirects": {
+    "A Block diagram Language": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Analog Hardware Descriptive Language": [],
+    "Block diagram Language": [
+     "Redirects from moves"
+    ],
+    "Block diagram language": [],
+    "EDAsolver": [],
+    "Hardware Description Language": [
+     "Redirects from other capitalisations"
+    ],
+    "Hardware description languages": [],
+    "History of hardware description languages": [
+     "Redirects to sections"
+    ],
+    "List of hardware description languages": [],
+    "SpectreHDL": []
+   },
+   "title": "Hardware description language",
+   "wikidata": [
+    "HDL"
+   ]
+  },
+  "Impulse C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Impulse C</b> is a high-level programming language used in software/hardware codesign. It is a subset of the C programming language combined with a C-compatible function library supporting parallel programming, in particular for programming of applications targeting FPGA devices. It is developed by Impulse Accelerated Technologies of Kirkland, Washington.",
+   "missing": false,
+   "qid": "Q6007984",
+   "redirects": {},
+   "title": "Impulse C",
+   "wikidata": []
+  },
+  "MyHDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MyHDL</b> is a Python-based hardware description language (HDL).",
+   "missing": false,
+   "qid": "Q6944826",
+   "redirects": {
+    "Jan Decaluwe": []
+   },
+   "title": "MyHDL",
+   "wikidata": []
+  },
+  "Network Definition Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NDL</b> (<b>Network Definition Language</b>) was a compiler on Burroughs Large and Medium Systems computers used to create a network definition file for a data communications controller (DCC) and object code for a data communications processor (DCP) that interfaced between a message control program (written in DCALGOL) such as (RJE), (MCSII) or (CANDE) and the computer's line adaptors and terminal network.",
+   "missing": false,
+   "qid": "Q17062753",
+   "redirects": {},
+   "title": "Network Definition Language",
+   "wikidata": [
+    "NDL"
+   ]
+  },
+  "PALASM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PALASM</b> is an early hardware description language, used to translate Boolean functions and state transition tables into a fuse map for use with Programmable Array Logic (PAL) devices introduced by Monolithic Memories, Inc. (MMI). The language was developed by John Birkner in the early 1980s. It is not case-sensitive.",
+   "missing": false,
+   "qid": "Q3740564",
+   "redirects": {
+    "Programmable Array Logic Assembler": [
+     "Redirects to acronyms"
+    ]
+   },
+   "title": "PALASM",
+   "wikidata": []
+  },
+  "Quokka": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>quokka</b> (<span></span>; <i><b>Setonix brachyurus</b></i>) is a macropod native to Australia. It is about the size of a domestic cat. It is the only member of the genus <i><b>Setonix</b></i>. Like other marsupials in the macropod family (such as kangaroos and wallabies), the quokka is herbivorous and mainly nocturnal.",
+   "missing": false,
+   "qid": "Q726151",
+   "redirects": {
+    "Quokkas": [
+     "Redirects from plurals"
+    ],
+    "Setonichini": [],
+    "Setonix": [
+     "Redirects from scientific names of mammals"
+    ],
+    "Setonix brachyurus": [
+     "Redirects from scientific names of mammals"
+    ],
+    "The quokka": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Quokka",
+   "wikidata": [
+    "Setonix brachyurus"
+   ]
+  },
+  "Ruby (hardware description language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ruby</b> is a hardware description language designed by Mary Sheeran in 1986 intended to facilitate the notation and development of integrated circuits via relational algebra and functional programming.",
+   "missing": false,
+   "qid": "Q7376262",
+   "redirects": {},
+   "title": "Ruby (hardware description language)",
+   "wikidata": []
+  },
+  "SpecC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SpecC</b> is a System Description Language (SDL), or System-level Design Language (SLDL), and is an extension of the ANSI C programming language. It is used to aid the design and specification of digital embedded systems, providing improved productivity whilst retaining the ability to change a design at functional and specification level, unlike HDLs like Verilog and VHDL. An architectural model can be created which allows other tools to directly map the design onto silicon or FPGA. The main aim is for the reuse, exchange and integration of IP at various levels of abstraction.",
+   "missing": false,
+   "qid": "Q7574418",
+   "redirects": {
+    "Spec-C": []
+   },
+   "title": "SpecC",
+   "wikidata": []
+  },
+  "Superlog HDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Superlog HDL</b> is a hardware description language (HDL) developed by Co-Design Automation, Inc. in the late 1990s. It was designed as an extension to Verilog with additional features for modeling complex hardware systems and supporting advanced formal verification functionality. Superlog played a significant role in the eventual development of SystemVerilog, which was standardized by Accellera and later adopted by the IEEE.",
+   "missing": false,
+   "qid": "Q133576448",
+   "redirects": {},
+   "title": "Superlog HDL",
+   "wikidata": []
+  },
+  "SystemC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SystemC</b> is a set of C++ classes and macros which provide an event-driven simulation interface (see also discrete event simulation).  These facilities enable a designer to <i>simulate</i> concurrent processes, each described using plain C++ syntax. SystemC processes can communicate in a <i>simulated</i> real-time environment, using signals of all the datatypes offered by C++, some additional ones offered by the SystemC library, as well as user defined. In certain respects, SystemC deliberately mimics the hardware description languages VHDL and Verilog, but is more aptly described as a <i>system-level modeling language</i>.",
+   "missing": false,
+   "qid": "Q1753563",
+   "redirects": {
+    "Systemc": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SystemC",
+   "wikidata": []
+  },
+  "SystemRDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SystemRDL</b> language, supported by the SPIRIT Consortium, was specifically designed to describe and implement a wide variety of control status registers. Using SystemRDL, developers can automatically generate and synchronize register views for specification, hardware design, software development, verification, and documentation.",
+   "missing": false,
+   "qid": "Q16911566",
+   "redirects": {},
+   "title": "SystemRDL",
+   "wikidata": []
+  },
+  "SystemVerilog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SystemVerilog</b>, standardized as <b>IEEE 1800</b> by the Institute of Electrical and Electronics Engineers (IEEE), is a hardware description and hardware verification language commonly used to model, design, simulate, test and implement electronic systems in the semiconductor and electronic design industry. SystemVerilog is an extension of Verilog.",
+   "missing": false,
+   "qid": "Q1387402",
+   "redirects": {
+    "IEEE 1800": [],
+    "System Verilog": [],
+    "System verilog": [],
+    "Systemverilog": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SystemVerilog",
+   "wikidata": []
+  },
+  "VHDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VHDL</b> (VHSIC hardware description language) is a hardware description language that can model the behavior and structure of digital systems at multiple levels of abstraction, ranging from the system level down to that of logic gates. It can be used for design entry, documentation, and verification. The language was developed for the US military VHSIC program in the 1980s, and has been standardized by the Institute of Electrical and Electronics Engineers (IEEE) as <b>IEEE Std 1076</b>; the latest version of which is <b>IEEE Std 1076-2019</b>. To model analog and mixed-signal systems, an IEEE-standardized HDL based on VHDL called VHDL-AMS (officially IEEE 1076.1) has been developed.",
+   "missing": false,
+   "qid": "Q209455",
+   "redirects": {
+    "IEC 61691-1-1": [],
+    "IEEE 1076": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "VHDL 87": [],
+    "VHDL 93": [],
+    "VHDL-200X": [],
+    "VHDL-93": [],
+    "VHDL-VITAL": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "VHSIC Hardware Description Language": [],
+    "VHSIC hardware description language": [],
+    "Very High Speed Integrated Circuit Hardware Description Language": [],
+    "Vhdl": [
+     "Redirects from other capitalisations"
+    ],
+    "Vhdl 87": [],
+    "Vhdl 93": []
+   },
+   "title": "VHDL",
+   "wikidata": [
+    "Very High Speed Integrated Circuit Hardware Description Language",
+    "VHSIC Hardware Description Language"
+   ]
+  },
+  "VHDL-AMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VHDL-AMS</b> is a derivative of the hardware description language VHDL (IEEE 1076-2002). It includes analog and mixed-signal extensions (AMS) in order to define the behavior of analog and mixed-signal systems (IEEE 1076.1-2017).",
+   "missing": false,
+   "qid": "Q2744740",
+   "redirects": {},
+   "title": "VHDL-AMS",
+   "wikidata": []
+  },
+  "Verilog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Verilog</b>, standardized as <b>IEEE 1364</b>, is a hardware description language (HDL) used to model electronic systems. It is most commonly used in the design and verification of digital circuits, with the highest level of abstraction being at the register-transfer level. It is also used in the verification of analog circuits and mixed-signal circuits, as well as in the design of genetic circuits.",
+   "missing": false,
+   "qid": "Q827773",
+   "redirects": {
+    ".v": [],
+    "IEEE 1364": [
+     "Redirects with possibilities"
+    ],
+    "Program Language Interface": [
+     "Redirects to sections"
+    ],
+    "Verilog 2001": [],
+    "Verilog 95": [],
+    "Verilog HDL": [],
+    "Verilog-HDL": []
+   },
+   "title": "Verilog",
+   "wikidata": [
+    "Verilog HDL",
+    "IEEE 1364"
+   ]
+  },
+  "Verilog-AMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Verilog-AMS</b> is a derivative of the Verilog hardware description language that includes Analog and Mixed-Signal extensions (AMS) in order to define the behavior of analog and mixed-signal systems. It extends the event-based simulator loops of Verilog/SystemVerilog/VHDL, by a continuous-time simulator, which can be used to solve differential equations in the analog-domain, as well as other problems. Both domains are coupled: analog events can trigger digital actions and vice versa.",
+   "missing": false,
+   "qid": "Q1971841",
+   "redirects": {},
+   "title": "Verilog-AMS",
+   "wikidata": []
+  },
+  "VerilogCSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In integrated circuit design, <b>VerilogCSP</b>  is a set of macros added to Verilog HDL to support Communicating Sequential Processes (CSP) channel communications. These macros are intended to be used in designing digital asynchronous circuits. \nVerilogCSP also describes nonlinear pipelines and high-level channel timing properties, such as forward and backward latencies, minimum cycle time, and slack.",
+   "missing": false,
+   "qid": "Q7921340",
+   "redirects": {
+    "Verilogcsp": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "VerilogCSP",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "ABEL programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Boolean Expression Language"
+  },
+  "Bluespec Haskell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Confulence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Confluence"
+  },
+  "Constructing Hardware in a Scala Embedded Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Esterel programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Esterel"
+  },
+  "Formal System Design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEC 61691-1-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VHDL"
+  },
+  "IEEE 1076": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "VHDL"
+  },
+  "IEEE 1364": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Verilog"
+  },
+  "IEEE 1800": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SystemVerilog"
+  },
+  "IEEE Std 1076": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE Std 1076-2019": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jan Decaluwe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MyHDL"
+  },
+  "KARL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "KARL"
+  },
+  "LUX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LUX"
+  },
+  "NDL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NDL"
+  },
+  "PAL assembler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Programmable Array Logic Assembler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "PALASM"
+  },
+  "River confluence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Confluence"
+  },
+  "Setonichini": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quokka"
+  },
+  "Setonix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from scientific names of mammals"
+   ],
+   "redirect": true,
+   "to": "Quokka"
+  },
+  "Setonix brachyurus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from scientific names of mammals"
+   ],
+   "redirect": true,
+   "to": "Quokka"
+  },
+  "Very High Speed Integrated Circuit Hardware Description Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VHDL"
+  }
+ }
+}

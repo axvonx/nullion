@@ -1,0 +1,337 @@
+{
+ "articles": {
+  "Bionic (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bionic</b> is an implementation of the C standard library, developed by Google for its Android operating system. It differs from the GNU C Library (glibc) in being designed for devices with less memory and processor power than a typical Linux system. It is a combination of new code and code from FreeBSD, NetBSD, and OpenBSD released under a BSD license, rather than glibc, which uses the GNU Lesser General Public License. This difference was important in the early days of Android, when static linking was common, and since Bionic has its own application binary interface, it cannot be replaced by a different libc without breaking all existing apps.",
+   "missing": false,
+   "qid": "Q4035125",
+   "redirects": {
+    "Bionic libc": [
+     "Redirects from alternative names"
+    ],
+    "Libbionic": [],
+    "Scudo (memory allocator)": [
+     "Redirects to embedded anchors"
+    ],
+    "Scudo (software)": [
+     "Redirects to embedded anchors"
+    ],
+    "Scudo memory allocator": [
+     "Redirects to embedded anchors"
+    ],
+    "Zygote (software)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Bionic (software)",
+   "wikidata": [
+    "Bionic libc"
+   ]
+  },
+  "Buddy memory allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>buddy memory allocation</b> technique is a memory allocation algorithm that divides memory into partitions to try to satisfy a memory request as suitably as possible. This system makes use of splitting memory into halves to try to give a best fit.  According to Donald Knuth, the buddy system was invented in 1963 by Harry Markowitz, and was first described by Kenneth C. Knowlton (published 1965). The Buddy memory allocation is relatively easy to implement. It supports limited but efficient splitting and coalescing of memory blocks.",
+   "missing": false,
+   "qid": "Q1001112",
+   "redirects": {
+    "Buddy algorithm": [],
+    "Buddy algorithms": [],
+    "Buddy allocation": [],
+    "Buddy allocations": [],
+    "Buddy allocator": [],
+    "Buddy allocators": [],
+    "Buddy memory algorithm": [],
+    "Buddy memory algorithms": [],
+    "Buddy memory allocation algorithm": [],
+    "Buddy memory allocation algorithms": [],
+    "Buddy memory allocation technique": [],
+    "Buddy memory allocation techniques": [],
+    "Buddy memory allocations": [],
+    "Buddy memory allocator": [],
+    "Buddy memory allocators": [],
+    "Buddy memory system": [],
+    "Buddy memory systems": [],
+    "Buddy memory technique": [],
+    "Buddy memory techniques": []
+   },
+   "title": "Buddy memory allocation",
+   "wikidata": []
+  },
+  "Electric Fence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Electric Fence</b> (or <b>eFence</b>) is a memory debugger written by Bruce Perens.  It consists of a library which programmers can link into their code to override the C standard library memory management functions.  eFence triggers a program crash when the memory error occurs, so a debugger can be used to inspect the code that caused the error.",
+   "missing": false,
+   "qid": "Q2372398",
+   "redirects": {
+    "Efence": []
+   },
+   "title": "Electric Fence",
+   "wikidata": []
+  },
+  "Free list": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>free list</b> (or <b>freelist</b>) is a data structure used in a scheme for dynamic memory allocation. It operates by connecting unallocated regions of memory together in a linked list, using the first word of each unallocated region as a pointer to the next. It is most suitable for allocating from a memory pool, where all objects have the same size.",
+   "missing": false,
+   "qid": "Q5500256",
+   "redirects": {
+    "Freelist": []
+   },
+   "title": "Free list",
+   "wikidata": []
+  },
+  "Hoard memory allocator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hoard memory allocator</b>, or <b>Hoard</b>, is a memory allocator for Linux, OS X, and Microsoft Windows. Hoard is designed to be efficient when used by multithreaded applications on multiprocessor computers. Hoard is distributed under the Apache License, version 2.0.",
+   "missing": false,
+   "qid": "Q5874542",
+   "redirects": {
+    "Hoard allocator": []
+   },
+   "title": "Hoard memory allocator",
+   "wikidata": []
+  },
+  "Libumem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>libumem</b> is a memory allocator userspace library used to manage memory allocation, and may be used to detect memory management bugs in applications.  It is based on the Slab allocator concept. Libumem is available as a standard part of Solaris from Solaris 9 Update 3 onwards.",
+   "missing": false,
+   "qid": "Q6542786",
+   "redirects": {},
+   "title": "Libumem",
+   "wikidata": []
+  },
+  "Memory pool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Memory pools</b>, also called fixed-size blocks allocation, is the use of pools for memory management that allows dynamic memory allocation. Dynamic memory allocation can, and has been achieved through the use of techniques such as malloc and C++'s operator new; although established and reliable implementations, these  suffer from fragmentation because of variable block sizes, it is not recommendable to use them in a real time system due to performance. A more efficient solution is preallocating a number of memory blocks with the same size called the <b>memory pool</b>. The application can allocate, access, and free blocks represented by handles at run time.",
+   "missing": false,
+   "qid": "Q868024",
+   "redirects": {
+    "Memory heap": [
+     "Redirects to sections"
+    ],
+    "Memory pools": [],
+    "Pool allocator": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Memory pool",
+   "wikidata": []
+  },
+  "Region-based memory management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>region-based memory management</b> is a type of memory management in which each allocated object is assigned to a <b>region</b>. A region, also called a <b>partition</b>, <b>subpool</b>, <b>zone</b>, <b>arena</b>, <b>area</b>, or <b>memory context</b>, is a collection of allocated objects that can be efficiently reallocated or deallocated all at once. Memory allocators using region-based managements are often called <b>area allocators</b>, and when they work by only \"bumping\" a single pointer, as <b>bump allocators</b>.",
+   "missing": false,
+   "qid": "Q3104532",
+   "redirects": {
+    "Arena (computer science)": [],
+    "Arena allocation": [],
+    "Arena allocator": [],
+    "Arena based memory allocation": [],
+    "Arena based memory management": [],
+    "Arena-based memory allocation": [],
+    "Arena-based memory management": [],
+    "Bump allocator": [],
+    "Memory arena": [],
+    "Memory context": [],
+    "Memory zone": [],
+    "Region (computer science)": [],
+    "Region (computing)": [],
+    "Region allocation": [],
+    "Region based memory allocation": [],
+    "Region inference": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Region memory management": [],
+    "Region-based memory allocation": [],
+    "Zone based memory allocation": [],
+    "Zone based memory management": [],
+    "Zone-based memory allocation": [],
+    "Zone-based memory management": []
+   },
+   "title": "Region-based memory management",
+   "wikidata": [
+    "arena-based memory management",
+    "zone-based memory management",
+    "linear allocator",
+    "bump allocator"
+   ]
+  },
+  "SLOB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SLOB</b> (<i>simple list of blocks</i>) allocator was one of three available memory allocators in the Linux kernel up to version 6.3. The other two are SLAB (slab allocator) and SLUB. The SLOB allocator is designed to require little memory for the implementation and housekeeping, for use in small systems such as embedded systems. Unfortunately, a major limitation of the SLOB allocator is that it suffers greatly from external fragmentation.",
+   "missing": false,
+   "qid": "Q3943710",
+   "redirects": {
+    "SLOB (Linux)": [
+     "Redirects to related topics"
+    ],
+    "SLOB (memory allocation)": [
+     "Redirects to related topics"
+    ],
+    "SLOB memory allocator": []
+   },
+   "title": "SLOB",
+   "wikidata": []
+  },
+  "SLUB (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SLUB</b> (<i>the unqueued slab allocator</i>) is a memory management mechanism intended for the efficient memory allocation of kernel objects which displays the desirable property of eliminating fragmentation caused by allocations and deallocations. The technique is used to retain allocated memory that contains a data object of a certain type for reuse upon subsequent allocations of objects of the same type. It is used in Linux and became the default allocator since 2.6.23.",
+   "missing": false,
+   "qid": "Q16947261",
+   "redirects": {},
+   "title": "SLUB (software)",
+   "wikidata": []
+  },
+  "Slab allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Slab allocation</b> is a memory management mechanism intended for the efficient memory allocation of objects. In comparison with earlier mechanisms, it reduces fragmentation caused by allocations and deallocations. \nThis technique is used for retaining allocated memory containing a data object of a certain type for reuse upon subsequent allocations of objects of the same type.  It is analogous to an object pool, but only applies to memory, not other resources.",
+   "missing": false,
+   "qid": "Q438458",
+   "redirects": {
+    "Kernel slab": [],
+    "Slab (Oracle)": [
+     "Redirects from short names"
+    ],
+    "Slab (Solaris)": [
+     "Redirects from short names"
+    ],
+    "Slab (Sun)": [
+     "Redirects from short names"
+    ],
+    "Slab (Unix)": [
+     "Redirects from short names"
+    ],
+    "Slab allocator": []
+   },
+   "title": "Slab allocation",
+   "wikidata": [
+    "slab allocator"
+   ]
+  },
+  "Stack-based memory allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Stacks in computing architectures are regions of memory where data is added or removed in a last-in-first-out (LIFO) manner.",
+   "missing": false,
+   "qid": "Q7595944",
+   "redirects": {
+    "Alloca": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "Memory stack": [],
+    "Stack allocation": [],
+    "Stack memory": [],
+    "Stack-Based Memory Allocation": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Stack-based memory allocation",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Buddy allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "Buddy allocations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "Buddy memory algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "Buddy memory algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "Buddy memory system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "Buddy memory systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "Buddy memory technique": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "Buddy memory techniques": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Buddy memory allocation"
+  },
+  "GrapheneOS malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kernel slab": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Slab allocation"
+  },
+  "Python small object allocator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Low Fragmentation Heap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lock-free malloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

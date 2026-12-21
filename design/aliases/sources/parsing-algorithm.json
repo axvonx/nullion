@@ -1,5 +1,215 @@
 {
  "articles": {
+  "Augmented transition network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>augmented transition network</b> (<b>ATN</b>) is a type of graph theoretic structure used in the operational definition of formal languages, used especially in parsing relatively complex natural languages, and having wide application in artificial intelligence. An ATN can, theoretically, analyze the structure of any sentence, however complicated. ATN are modified transition networks and an extension of RTNs.",
+   "missing": false,
+   "qid": "Q3629536",
+   "redirects": {
+    "Atns": [],
+    "Augmented transition network grammar": []
+   },
+   "title": "Augmented transition network",
+   "wikidata": [
+    "ATN"
+   ]
+  },
+  "Bottom-up parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, parsing reveals the grammatical structure of linear input text, as a first step in working out its meaning.  <b>Bottom-up parsing</b> recognizes the text's lowest-level small details first, before its mid-level structures, and leaves the highest-level overall structure to last.",
+   "missing": false,
+   "qid": "Q894902",
+   "redirects": {
+    "Bottom-up parser": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Bounded-context parser": []
+   },
+   "title": "Bottom-up parsing",
+   "wikidata": [
+    "shift-reduce parsing"
+   ]
+  },
+  "CYK algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Cocke–Younger–Kasami algorithm</b> (alternatively called <b>CYK</b>, or <b>CKY</b>) is a parsing algorithm for context-free grammars published by Itiroo Sakai in 1961. The algorithm is named after some of its rediscoverers: John Cocke, Daniel Younger, Tadao Kasami, and Jacob T. Schwartz. It employs  bottom-up parsing and dynamic programming.",
+   "missing": false,
+   "qid": "Q954821",
+   "redirects": {
+    "CKY algorithm": [],
+    "CYK": [],
+    "CYK (algorithm)": [],
+    "CYK parser": [],
+    "CYK-algorithm": [],
+    "Cocke-Kasami-Younger algorithm": [],
+    "Cocke-Younger-Kasami": [],
+    "Cocke-Younger-Kasami algorithm": [],
+    "Cocke–Younger–Kasami algorithm": [],
+    "Cyk algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Cyk parser": [],
+    "Valiant's algorithm": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "CYK algorithm",
+   "wikidata": [
+    "Cocke–Younger–Kasami algorithm",
+    "CKY algorithm",
+    "CYK parsing",
+    "CKY parsing"
+   ]
+  },
+  "Chart parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>chart parser</b> is a type of parser suitable for ambiguous grammars (including grammars of natural languages). It uses the dynamic programming approach—partial hypothesized results are stored in a structure called a chart and can be re-used. This eliminates backtracking and prevents a combinatorial explosion.",
+   "missing": false,
+   "qid": "Q476145",
+   "redirects": {
+    "Chart parsing": []
+   },
+   "title": "Chart parser",
+   "wikidata": []
+  },
+  "Earley parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Earley parser</b> is an algorithm for parsing strings that belong to a given context-free language. Named after its inventor Jay Earley, it was first introduced in his dissertation in 1968 (and later appeared in abbreviated, more legible form in a journal). It is a chart parser that uses dynamic programming.",
+   "missing": false,
+   "qid": "Q1277497",
+   "redirects": {
+    "Earley Algorithm": [],
+    "Earley Parser": [
+     "Redirects from other capitalisations"
+    ],
+    "Earley algorithm": [],
+    "Earley parsing": [],
+    "Earley's algorithm": [],
+    "Early Algorithm": [],
+    "Early Parser": [],
+    "Early algorithm": [],
+    "Early parser": [],
+    "Parse forest": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Earley parser",
+   "wikidata": []
+  },
+  "GLL parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>GLL parser</b> (Generalized Left to right, Leftmost derivation) is a parser based on a modification of LL parsers to recognize languages described by any context-free grammar. While the theory behind \"generalising\" deterministic parsers had already been developed by Bernard Lang in 1974, it wasn't until 1999 that a GLL parser was implemented, although no proof of correctness was given at the time. The algorithm was later rediscovered by Scott et al. who developed a GLL parser starting from a recursive descent parser.",
+   "missing": false,
+   "qid": "Q140882333",
+   "redirects": {},
+   "title": "GLL parser",
+   "wikidata": []
+  },
+  "GLR parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>GLR parser</b> (<b>generalized left-to-right rightmost derivation parser</b>) is an extension of an LR parser algorithm to handle non-deterministic and ambiguous grammars. The theoretical foundation was provided in a 1974 paper by Bernard Lang (along with other general context-free parsers such as GLL). It describes a systematic way to produce such algorithms, and provides uniform results regarding correctness proofs, complexity with respect to grammar classes, and optimization techniques. The first actual implementation of GLR was described in a 1984 paper by Masaru Tomita, it has also been referred to as a \"parallel parser\". Tomita presented five stages in his original work, though in practice it is the second stage that is recognized as the GLR parser.",
+   "missing": false,
+   "qid": "Q1760114",
+   "redirects": {
+    "Generalized LR parser": [],
+    "Glr parser": [
+     "Redirects from other capitalisations"
+    ],
+    "Parallel parser": [],
+    "Parallel parsing": [],
+    "Tomita's Algorithm": []
+   },
+   "title": "GLR parser",
+   "wikidata": [
+    "generalized left-to-right rightmost derivation parser"
+   ]
+  },
+  "LALR parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>LALR parser</b> (<b>look-ahead, left-to-right, rightmost derivation parser</b>) is a type of parser for computer languages. It is a simplified version of a canonical LR parser.",
+   "missing": false,
+   "qid": "Q1204392",
+   "redirects": {
+    "LALR": [],
+    "LALR parsers": [
+     "Redirects from plurals"
+    ],
+    "LALR parsing": [],
+    "LALR(1)": [],
+    "LALR(2)": [],
+    "LR(*) parser": [],
+    "Look-Ahead left-to-right": [
+     "Redirects to initialisms"
+    ],
+    "Look-ahead LR parser": [],
+    "Lookahead LR parser": []
+   },
+   "title": "LALR parser",
+   "wikidata": [
+    "look-ahead, left-to-right, rightmost derivation parser"
+   ]
+  },
+  "LL parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, an <b>LL parser</b> is a top-down parser for a restricted context-free language. It parses the input from <b>L</b>eft to right, performing <b>L</b>eftmost derivation of the sentence.",
+   "missing": false,
+   "qid": "Q932615",
+   "redirects": {
+    "LL Parsing table": [],
+    "LL parsing": [],
+    "LL(1)": [],
+    "LL(1) language": [],
+    "LL(k)": [],
+    "LL(k) parser": [],
+    "LL1": [],
+    "Left factoring": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "LL parser",
+   "wikidata": []
+  },
+  "LR parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>LR parsers</b> are a type of bottom-up parser that analyse deterministic context-free languages in linear time. There are several variants of LR parsers: SLR parsers, LALR parsers, canonical LR(1) parsers, minimal LR(1) parsers, and generalized LR parsers (GLR parsers). LR parsers can be generated by a parser generator from a formal grammar defining the syntax of the language to be parsed. They are widely used for the processing of computer languages.",
+   "missing": false,
+   "qid": "Q1756442",
+   "redirects": {
+    "LR Parser": [
+     "Redirects from other capitalisations"
+    ],
+    "LR grammar": [],
+    "LR parsers": [
+     "Redirects from plurals"
+    ],
+    "LR parsing": [],
+    "LR(0)": [],
+    "LR(0) parser": [],
+    "LR(1) grammar": [],
+    "LR(k)": [],
+    "LR(k) grammar": [],
+    "Lr parser": [
+     "Redirects from other capitalisations"
+    ],
+    "Shift-reduce conflict": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "LR parser",
+   "wikidata": [
+    "GLR"
+   ]
+  },
   "Left corner parser": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,15 +219,422 @@
    "redirects": {},
    "title": "Left corner parser",
    "wikidata": []
+  },
+  "Operator-precedence parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, an <b>operator-precedence parser</b> is a bottom-up parser that interprets an operator-precedence grammar. For example, most calculators use operator-precedence parsers to convert from the human-readable infix notation relying on order of operations to a format that is optimized for evaluation such as Reverse Polish notation (RPN).",
+   "missing": false,
+   "qid": "Q7097829",
+   "redirects": {
+    "Operator precedence parser": [],
+    "Pratt parser": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Pratt parsing": [
+     "Redirects to sections"
+    ],
+    "Precedence climbing": []
+   },
+   "title": "Operator-precedence parser",
+   "wikidata": []
+  },
+  "Packrat parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Packrat parser</b> is a type of parser that shares similarities with the recursive descent parser in its construction. However, it differs because it takes parsing expression grammars (PEGs) as input rather than LL grammars.",
+   "missing": false,
+   "qid": "Q11329019",
+   "redirects": {},
+   "title": "Packrat parser",
+   "wikidata": []
+  },
+  "Parsing expression grammar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>parsing expression grammar</b> (<b>PEG</b>) is a type of analytic formal grammar, i.e. it describes a formal language in terms of a set of rules for recognizing strings in the language. The formalism was introduced by Bryan Ford in 2004 and is closely related to the family of top-down parsing languages introduced in the early 1970s.\nSyntactically, PEGs also look similar to context-free grammars (CFGs), but they have a different interpretation: the choice operator selects the first match in PEG, while it is ambiguous in CFG. This is closer to how string recognition tends to be done in practice, e.g. by a recursive descent parser.",
+   "missing": false,
+   "qid": "Q32271",
+   "redirects": {
+    "PEG parser": [
+     "Redirects from alternative names"
+    ],
+    "Packrat parsing": [],
+    "Parsing Expression Grammar": [
+     "Redirects from other capitalisations"
+    ],
+    "Parsing expression": [],
+    "PyPEG": [
+     "Redirects to sections"
+    ],
+    "Text parsing": []
+   },
+   "title": "Parsing expression grammar",
+   "wikidata": [
+    "PEG"
+   ]
+  },
+  "Recursive ascent parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>recursive ascent parsing</b> is a technique for implementing an LR parser which uses mutually-recursive functions rather than tables.  Thus, the parser is <i>directly encoded</i> in the host language similar to recursive descent.  Direct encoding usually yields a parser which is faster than its table-driven equivalent for the same reason that compilation is faster than interpretation.  It is also (nominally) possible to hand edit a recursive ascent parser, whereas a tabular implementation is nigh unreadable to the average human.",
+   "missing": false,
+   "qid": "Q7303337",
+   "redirects": {
+    "Recursive ascent": []
+   },
+   "title": "Recursive ascent parser",
+   "wikidata": []
+  },
+  "Recursive descent parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>recursive descent parser</b> is a kind of top-down parser built from a set of mutually recursive procedures (or a non-recursive equivalent) where each such procedure implements one of the nonterminals of the grammar. Thus the structure of the resulting program closely mirrors that of the grammar it recognizes.",
+   "missing": false,
+   "qid": "Q1323264",
+   "redirects": {
+    "Predictive parser": [],
+    "Predictive parsing": [],
+    "Recursive descent": [],
+    "Recursive descent parsers": [],
+    "Recursive descent parsing": [],
+    "Recursive parser": [],
+    "Recursive-descent parser": [],
+    "Recursive-descent parsers": []
+   },
+   "title": "Recursive descent parser",
+   "wikidata": [
+    "recursive descent parser",
+    "recursive descent"
+   ]
+  },
+  "Scannerless parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>scannerless parsing</b> (also called <b>lexerless parsing</b>) performs tokenization (breaking a stream of characters into words) and parsing (arranging the words into phrases) in a single step, rather than breaking it up into a pipeline of a lexer followed by a parser, executing concurrently. A language grammar is scannerless if it uses a single formalism to express both the lexical (word level) and phrase level structure of the language.",
+   "missing": false,
+   "qid": "Q7430055",
+   "redirects": {
+    "Lexerless parsing": [],
+    "Pyparsing": [
+     "Redirects to sections"
+    ],
+    "Scannerless parser": []
+   },
+   "title": "Scannerless parsing",
+   "wikidata": []
+  },
+  "Shunting yard algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>shunting yard algorithm</b> is a method for parsing arithmetical or logical expressions, or a combination of both, specified in infix notation. It can produce either a postfix notation string, also known as reverse Polish notation (RPN), or an abstract syntax tree (AST). The algorithm was invented by Edsger Dijkstra, first published in November 1961, and named because its operation resembles that of a railroad shunting yard.",
+   "missing": false,
+   "qid": "Q1199602",
+   "redirects": {
+    "Shunting-yard algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Shunting yard algorithm",
+   "wikidata": [
+    "Shunting-yard"
+   ]
+  },
+  "Tail recursive parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>tail recursive parsers</b> are a derivation from the more common recursive descent parsers. Tail recursive parsers are commonly used to parse left recursive grammars. They use a smaller amount of stack space than regular recursive descent parsers, given that the runtime or compilation tool has a way to optimize tail calls into jumps. They are also easy to write. Typical recursive descent parsers make parsing left recursive grammars impossible (because of an infinite loop problem). Tail recursive parsers use a node reparenting technique that makes this allowable.",
+   "missing": false,
+   "qid": "Q17131040",
+   "redirects": {
+    "Tail Recursive Parser": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Tail recursive parser",
+   "wikidata": [
+    "tail recursive parser"
+   ]
   }
  },
  "names": {
+  "Adaptive LL(*)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adaptive LL(*) parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Augmented transition network grammar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Augmented transition network"
+  },
+  "CKY parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CLR parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CLR parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CYK parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cocke-Kasami-Younger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cocke-Kasami-Younger algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CYK algorithm"
+  },
+  "Early Parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Earley parser"
+  },
+  "Early algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Earley parser"
+  },
+  "GLR parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generalized LL parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generalized LR parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GLR parser"
+  },
+  "LALR(1) parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LL Parsing table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LL parser"
+  },
+  "LR grammar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LR parser"
+  },
+  "LR(*) parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LALR parser"
+  },
+  "LR(1) grammar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LR parser"
+  },
+  "LR(k) grammar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LR parser"
+  },
+  "Left factoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "LL parser"
+  },
+  "Look-Ahead left-to-right": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "LALR parser"
+  },
+  "Lookahead LR parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LALR parser"
+  },
+  "Parallel parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GLR parser"
+  },
+  "Parallel parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GLR parser"
+  },
+  "Parsing expression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parsing expression grammar"
+  },
+  "Recursive parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Recursive descent parser"
+  },
+  "SLR(1) parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scannerless parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scannerless parsing"
+  },
+  "Text parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parsing expression grammar"
+  },
+  "Tomita": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tomita"
+  },
+  "Tomita's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Unger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Unger"
+  },
+  "Valiant parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Wirth-Weber precedence parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "generalized left-to-right rightmost derivation parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "left corner parser": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Left corner parser"
+  },
+  "lexerless parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scannerless parsing"
+  },
+  "look-ahead, left-to-right, rightmost derivation parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

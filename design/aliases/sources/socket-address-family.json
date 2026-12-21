@@ -1,5 +1,277 @@
 {
  "articles": {
+  "AX.25": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AX.25</b> (Amateur X.25) is a data link layer protocol originally derived from layer 2 of the X.25 protocol suite and designed for use by amateur radio operators. It is used extensively on amateur packet radio networks.",
+   "missing": false,
+   "qid": "Q300250",
+   "redirects": {
+    "AX25": [
+     "Redirects from modifications"
+    ],
+    "Ax.25": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "AX.25",
+   "wikidata": [
+    "AX25",
+    "Ax.25",
+    "AX.25",
+    "AX.25 Frames"
+   ]
+  },
+  "AppleTalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AppleTalk</b> is a discontinued proprietary suite of networking protocols developed by Apple Computer for their Macintosh computers. AppleTalk includes a number of features that allow local area networks to be connected with no prior setup or the need for a centralized router or server of any sort. Connected AppleTalk-equipped systems automatically assign addresses, update the distributed namespace, and configure any required inter-networking routing.",
+   "missing": false,
+   "qid": "Q200606",
+   "redirects": {
+    "AARP probe packet": [],
+    "AARP probe packets": [],
+    "Apple Address Resolution Protocol": [],
+    "Apple Address Resolution Protocol probe packet": [],
+    "Apple Address Resolution Protocol probe packets": [],
+    "Apple talk": [],
+    "AppleBus": [],
+    "AppleNet": [],
+    "AppleTalk Address Resolution Protocol": [
+     "Redirects to sections"
+    ],
+    "AppleTalk Address Resolution Protocol probe packet": [],
+    "AppleTalk Address Resolution Protocol probe packets": [],
+    "AppleTalk Echo Protocol": [
+     "Redirects to sections"
+    ],
+    "AppleTalk Session Protocol": [],
+    "AppleTalk Transport Protocol": [],
+    "AppleTalk address resolution protocol": [],
+    "Appletalk": [
+     "Redirects from miscapitalisations"
+    ],
+    "EtherTalk": [
+     "Redirects to sections"
+    ],
+    "Name Binding Protocol": [],
+    "Routing Table Maintenance Protocol": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "TokenTalk": [],
+    "Zone Information Protocol": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "AppleTalk",
+   "wikidata": []
+  },
+  "DECnet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DECnet</b> is a suite of network protocols created by Digital Equipment Corporation. Originally released in 1975 in order to connect two PDP-11 minicomputers, it evolved into one of the first peer-to-peer network architectures, thus transforming DEC into a networking powerhouse in the 1980s. Initially built with three layers, it later (1982) evolved into a seven-layer OSI-compliant networking protocol.",
+   "missing": false,
+   "qid": "Q1152931",
+   "redirects": {
+    "DECNET": [
+     "Redirects from other capitalisations"
+    ],
+    "DECNet": [
+     "Redirects from other capitalisations"
+    ],
+    "DIGITAL Network Architecture": [],
+    "Decnet": [
+     "Redirects from other capitalisations"
+    ],
+    "Digital Ethernet Local Network Interconnect": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "File Access Listener": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Replacement DELNI": []
+   },
+   "title": "DECnet",
+   "wikidata": []
+  },
+  "Econet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Econet</b> was Acorn Computers's low-cost local area network system, based on a CSMA-CD serial protocol carried over a five-wire data bus, intended for use by schools and small businesses. It was widely used in those areas, and was supported by a large number of different computer and server systems produced both by Acorn and by other companies.",
+   "missing": false,
+   "qid": "Q5333324",
+   "redirects": {
+    "Acorn NFS": [
+     "Redirects to related topics"
+    ],
+    "Acorn NetFS": [
+     "Redirects to related topics"
+    ],
+    "Econet LAN": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "Econet",
+   "wikidata": []
+  },
+  "IBM Systems Network Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Systems Network Architecture</b> (<b>SNA</b>) is IBM's proprietary networking architecture, created in 1974. It is a complete protocol stack for interconnecting computers and their resources. SNA describes formats and protocols but, in itself, is not a piece of software. The implementation of SNA takes the form of various communications packages, most notably Virtual Telecommunications Access Method (VTAM), the mainframe software package for SNA communications.",
+   "missing": false,
+   "qid": "Q1503167",
+   "redirects": {
+    "IBM SNA": [],
+    "IBM Systems Network Architecture": [
+     "Redirects from moves"
+    ],
+    "System Network Architecture": [],
+    "System network architecture": [],
+    "Systems Network Architecture (SNA)": []
+   },
+   "title": "Systems Network Architecture",
+   "wikidata": [
+    "SNA",
+    "Systems Network Architecture"
+   ]
+  },
+  "IPv4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internet Protocol version 4</b> (<b>IPv4</b>) is the first version of the Internet Protocol (IP) as a standalone specification. It is one of the core protocols of standards-based internetworking methods in the Internet and other packet-switched networks. IPv4 was the first version deployed for production on SATNET in 1982 and on the ARPANET in January 1983. It is still used to carry much of the Internet traffic today, even with the ongoing deployment of Internet Protocol version 6 (IPv6), its successor.",
+   "missing": false,
+   "qid": "Q11103",
+   "redirects": {
+    "IP 4": [],
+    "IP Version 4": [],
+    "IP version 4": [],
+    "IPV4": [
+     "Redirects from other capitalisations"
+    ],
+    "IPv4 Header": [],
+    "IPv4 Internet": [
+     "Redirects from other capitalisations"
+    ],
+    "IPv4 address": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "IPv4 addresses": [],
+    "IPv4 header": [
+     "Redirects to sections"
+    ],
+    "IPv4 internet": [],
+    "IPv4 network": [],
+    "IPv4 network address": [],
+    "IPv4 options": [],
+    "IPv4 packet": [],
+    "Internet Protocol Version 4": [],
+    "Internet Protocol version 4": [
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "Internet protocol version four": [],
+    "Ipv4": [
+     "Redirects from other capitalisations"
+    ],
+    "Ipv4 packet": []
+   },
+   "title": "IPv4",
+   "wikidata": [
+    "Internet Protocol version 4"
+   ]
+  },
+  "IPv6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internet Protocol version 6</b> (<b>IPv6</b>) is the most recent version of the Internet Protocol (IP), the communications protocol that provides an identification and location system for computers on networks and routes traffic across the Internet. IPv6 was developed by the Internet Engineering Task Force (IETF) to deal with the long-anticipated problem of IPv4 address exhaustion, and was intended to replace IPv4. In December 1998, IPv6 became a Draft Standard for the IETF, which subsequently ratified it as an Internet Standard on 14 July 2017.",
+   "missing": false,
+   "qid": "Q2551624",
+   "redirects": {
+    "A6 record": [],
+    "Dual Stack": [],
+    "Dual stack": [],
+    "Dual stacked": [],
+    "Dual-stack": [],
+    "Dual-stacked": [],
+    "IP Next Generation": [],
+    "IP Version Six": [],
+    "IP v6": [],
+    "IP version 6": [],
+    "IPV6": [
+     "Redirects from other capitalisations"
+    ],
+    "IPng": [],
+    "IPv4 mapped address": [],
+    "IPv4-compatible address": [],
+    "IPv4-mapped address": [],
+    "IPv6 Internet": [],
+    "IPv6 Security": [],
+    "IPv6 internet": [],
+    "Internet Protocol Next Generation": [
+     "Redirects from former names"
+    ],
+    "Internet Protocol Version 6": [],
+    "Internet Protocol version 6": [
+     "Redirects to initialisms"
+    ],
+    "Internet Protocol, Version 6": [],
+    "Internet protocol version 6": [],
+    "Internet protocol version six": [],
+    "Ip6-localhost": [],
+    "Ip6-loopback": [],
+    "Ipng": [],
+    "Ipv6": [
+     "Redirects from miscapitalisations"
+    ],
+    "Shadow network": [
+     "Redirects to sections"
+    ],
+    "Simple Internet Protocol Plus": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "IPv6",
+   "wikidata": [
+    "Internet Protocol version 6"
+   ]
+  },
+  "Integrated Services Digital Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Integrated Services Digital Network</b> (<b>ISDN</b>) is a set of communication standards for simultaneous digital transmission of voice, video, data, and other network services over the digitalised circuits of the public switched telephone network. Work on the standard began in 1980 at Bell Labs and was formally standardized in 1988 in the CCITT \"Red Book\". By the time the standard was released, newer networking systems with much greater speeds were available, and ISDN saw relatively little uptake in the wider market. One estimate suggests ISDN use peaked at a worldwide total of 25 million subscribers at a time when 1.3 billion analog lines were in use. ISDN has largely been replaced with digital subscriber line (DSL) systems of much higher performance.",
+   "missing": false,
+   "qid": "Q170397",
+   "redirects": {
+    "Ancient DSL": [],
+    "Double ISDN": [],
+    "ISDN Line": [],
+    "ISDN card": [],
+    "ISDN line": [],
+    "Integrated Services Digital Network": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ],
+    "Integrated Services Digital Networking": [],
+    "Integrated services digital network": [
+     "Redirects from other capitalisations"
+    ],
+    "Isdn": [],
+    "Mobile ISDN": [],
+    "N-isdn": [],
+    "Ntba": [],
+    "RDIS": [],
+    "RDSI": [],
+    "Rdis": []
+   },
+   "title": "ISDN",
+   "wikidata": [
+    "ISDN"
+   ]
+  },
   "Internetwork Packet Exchange": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -17,9 +289,661 @@
    "wikidata": [
     "Internetwork Packet Exchange"
    ]
+  },
+  "Logical link control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the IEEE 802 reference model of computer networking, the <b>logical link control</b> (<b>LLC</b>) data communication protocol layer is the upper sublayer of the data link layer (layer 2) of the seven-layer OSI model. The LLC sublayer acts as an interface between the medium access control (MAC) sublayer and the network layer.",
+   "missing": false,
+   "qid": "Q126998",
+   "redirects": {
+    "802 LLC": [],
+    "IEEE 802 LLC": [],
+    "Logical Link Control": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Logical link control",
+   "wikidata": [
+    "LLC"
+   ]
+  },
+  "NetBEUI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetBIOS</b> (<span></span>), or <b>Network Basic Input/Output System</b>, is an API that provides services related to the session layer of the OSI model, allowing applications on separate computers to communicate over a local area network. NetBIOS is not a networking protocol; NetBIOS API requests and responses can be transported over several protocols.",
+   "missing": false,
+   "qid": "Q742650",
+   "redirects": {
+    "Frame Protocol": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from less specific names"
+    ],
+    "NBFP": [],
+    "NETBEUI": [],
+    "NETBIOS": [
+     "Redirects from other capitalisations"
+    ],
+    "Net BEUI": [],
+    "Net Booey": [],
+    "Net bios": [],
+    "NetBEUI": [
+     "Redirects connected to a Wikidata item",
+     "Redirects mentioned in hatnotes",
+     "Redirects to embedded anchors"
+    ],
+    "NetBEUI (Microsoft)": [],
+    "NetBEUI Frame": [],
+    "NetBEUI Frame Protocol": [],
+    "NetBEUI Frame protocol": [],
+    "NetBEUI Frames": [],
+    "NetBEUI Frames Protocol": [],
+    "NetBEUI Frames protocol": [],
+    "NetBEUI network": [],
+    "NetBIOS Enhanced User Interface": [
+     "Redirects from long names",
+     "Redirects to embedded anchors"
+    ],
+    "NetBIOS Extended User Interface": [],
+    "NetBIOS Frame": [],
+    "NetBIOS Frame protocol": [],
+    "NetBIOS Frames": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "NetBIOS Frames protocol": [
+     "Redirects from moves"
+    ],
+    "NetBIOS Name Service": [],
+    "NetBIOS name": [
+     "Redirects to sections"
+    ],
+    "NetBUEI": [
+     "Redirects from misspellings"
+    ],
+    "Netbeui": [],
+    "Netbios": [
+     "Redirects from other capitalisations"
+    ],
+    "Netbios frames protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Netbooey": [],
+    "Netbui": [],
+    "Network Basic Input/Output System": [],
+    "Node type (NetBIOS)": [
+     "Redirects from merges",
+     "Redirects to plurals",
+     "Redirects to sections"
+    ],
+    "Port 139": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "NetBIOS",
+   "wikidata": [
+    "Network Basic Input/Output System",
+    "NetBIOS Extended User Interface",
+    "NetBEUI"
+   ]
+  },
+  "NetBIOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetBIOS</b> (<span></span>), or <b>Network Basic Input/Output System</b>, is an API that provides services related to the session layer of the OSI model, allowing applications on separate computers to communicate over a local area network. NetBIOS is not a networking protocol; NetBIOS API requests and responses can be transported over several protocols.",
+   "missing": false,
+   "qid": "Q742650",
+   "redirects": {
+    "Frame Protocol": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from less specific names"
+    ],
+    "NBFP": [],
+    "NETBEUI": [],
+    "NETBIOS": [
+     "Redirects from other capitalisations"
+    ],
+    "Net BEUI": [],
+    "Net Booey": [],
+    "Net bios": [],
+    "NetBEUI": [
+     "Redirects connected to a Wikidata item",
+     "Redirects mentioned in hatnotes",
+     "Redirects to embedded anchors"
+    ],
+    "NetBEUI (Microsoft)": [],
+    "NetBEUI Frame": [],
+    "NetBEUI Frame Protocol": [],
+    "NetBEUI Frame protocol": [],
+    "NetBEUI Frames": [],
+    "NetBEUI Frames Protocol": [],
+    "NetBEUI Frames protocol": [],
+    "NetBEUI network": [],
+    "NetBIOS Enhanced User Interface": [
+     "Redirects from long names",
+     "Redirects to embedded anchors"
+    ],
+    "NetBIOS Extended User Interface": [],
+    "NetBIOS Frame": [],
+    "NetBIOS Frame protocol": [],
+    "NetBIOS Frames": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "NetBIOS Frames protocol": [
+     "Redirects from moves"
+    ],
+    "NetBIOS Name Service": [],
+    "NetBIOS name": [
+     "Redirects to sections"
+    ],
+    "NetBUEI": [
+     "Redirects from misspellings"
+    ],
+    "Netbeui": [],
+    "Netbios": [
+     "Redirects from other capitalisations"
+    ],
+    "Netbios frames protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Netbooey": [],
+    "Netbui": [],
+    "Network Basic Input/Output System": [],
+    "Node type (NetBIOS)": [
+     "Redirects from merges",
+     "Redirects to plurals",
+     "Redirects to sections"
+    ],
+    "Port 139": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "NetBIOS",
+   "wikidata": [
+    "Network Basic Input/Output System",
+    "NetBIOS Extended User Interface",
+    "NetBEUI"
+   ]
+  },
+  "Netlink": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Netlink</b> is a socket family used for inter-process communication (IPC) between both the kernel and userspace processes, and between different userspace processes, in a way similar to the Unix domain sockets available on certain Unix-like operating systems, including its original incarnation as a Linux kernel interface, as well as in the form of a later implementation on FreeBSD. Similarly to the Unix domain sockets, and unlike INET sockets, Netlink communication cannot traverse host boundaries. However, while the Unix domain sockets use the file system namespace, Netlink sockets are usually addressed by process identifiers (PIDs).",
+   "missing": false,
+   "qid": "Q17071241",
+   "redirects": {
+    "AF NETLINK": [],
+    "XFRM": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Netlink",
+   "wikidata": [
+    "Netlink socket family"
+   ]
+  },
+  "PARC Universal Packet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PARC Universal Packet</b> (<b>PUP</b> or <b>PuP</b>, although the original documents usually use <b>Pup</b>) was one of the two earliest internetworking protocol suites; it was created by researchers at Xerox PARC in the mid-1970s. (Technically, the name <i>PUP</i> only refers to the internetwork-level protocol, but it is also applied to the whole protocol suite.) The entire suite provided routing and packet delivery, as well as higher-level functions such as a reliable byte stream, along with numerous applications.",
+   "missing": false,
+   "qid": "Q7118200",
+   "redirects": {
+    "Byte Stream Protocol": [],
+    "PARC Universal Packet protocol suite": [],
+    "PARC Universal Protocol": [],
+    "Rendezvous & Termination Protocol": [],
+    "Rendezvous and Termination Protocol": [],
+    "Rendezvous/Termination Protocol": []
+   },
+   "title": "PARC Universal Packet",
+   "wikidata": [
+    "PUP",
+    "PuP"
+   ]
+  },
+  "Transparent Inter-process Communication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Transparent Inter Process Communication</b> (<b>TIPC</b>) is an inter-process communication (IPC) service in Linux designed for cluster-wide operation. It is also known as <i>Cluster Domain Sockets</i>, in contrast to the well-known <i>Unix Domain Socket</i> service; the latter working only on a single kernel.",
+   "missing": false,
+   "qid": "Q2384370",
+   "redirects": {},
+   "title": "Transparent Inter-process Communication",
+   "wikidata": []
+  },
+  "Unix domain socket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Unix domain socket</b> (<b>UDS</b>), also called a <b>local socket</b> or <b>inter-process communication</b> (<b>IPC</b>) <b>socket</b>, is a communication endpoint used for data exchange between processes running on the same Unix or Unix-like operating system.",
+   "missing": false,
+   "qid": "Q2044498",
+   "redirects": {
+    ".sock": [],
+    "AF LOCAL": [],
+    "AF UNIX": [],
+    "Domain socket": [
+     "Redirects from incomplete names"
+    ],
+    "Domain sockets": [
+     "Redirects from incomplete names",
+     "Redirects from plurals"
+    ],
+    "IPC socket": [],
+    "Internet domain socket": [],
+    "Linux socket": [],
+    "PF UNIX": [],
+    "POSIX Local IPC Socket": [],
+    "POSIX Local IPC Sockets": [],
+    "POSIX local IPC socket": [],
+    "Socket file": [],
+    "UNIX domain sockets": [],
+    "UNIX socket": [],
+    "Unix domain sockets": [
+     "Redirects from plurals"
+    ],
+    "Unix socket": []
+   },
+   "title": "Unix domain socket",
+   "wikidata": [
+    "AF_UNIX address family",
+    "unix socket"
+   ]
+  },
+  "X.25": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>X.25</b> is an ITU-T standard protocol suite for packet-switched data communication in wide area networks (WAN). It was originally defined by the International Telegraph and Telephone Consultative Committee (CCITT, now ITU-T) in a series of drafts and finalized in a publication known as <i>The Orange Book</i> in 1976.",
+   "missing": false,
+   "qid": "Q622993",
+   "redirects": {
+    "X.25 protocol suite": []
+   },
+   "title": "X.25",
+   "wikidata": []
+  },
+  "Xerox Network Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xerox Network Systems</b> (<b>XNS</b>) is a computer networking protocol suite developed by Xerox within the <b>Xerox Network Systems Architecture</b>. It provided general purpose network communications, internetwork routing and packet delivery, and higher level functions such as a reliable stream, and remote procedure calls. XNS predated and influenced the development of the Open Systems Interconnection (OSI) networking model, and was very influential in local area networking designs during the 1980s.",
+   "missing": false,
+   "qid": "Q966967",
+   "redirects": {
+    "Internet Datagram Protocol": [],
+    "Internetwork Datagram Protocol": [],
+    "Packet Exchange Protocol": [],
+    "Sequenced Packet Protocol": [],
+    "XEROX Network Services": [
+     "Redirects from other capitalisations"
+    ],
+    "Xerox Network Services": [],
+    "Xerox Network Systems Architecture": [],
+    "Xerox XNS": [],
+    "Xerox network services": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Xerox Network Systems",
+   "wikidata": [
+    "XNS"
+   ]
   }
  },
  "names": {
+  ".sock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix domain socket"
+  },
+  "A6 record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "ATM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ATM"
+  },
+  "AX.25 Frames": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ancient DSL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "DIGITAL Network Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DECnet"
+  },
+  "Digital Ethernet Local Network Interconnect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "DECnet"
+  },
+  "Domain socket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from incomplete names"
+   ],
+   "redirect": true,
+   "to": "Unix domain socket"
+  },
+  "Double ISDN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "Dual-stack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Dual-stacked": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Econet LAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Econet"
+  },
+  "File Access Listener": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "DECnet"
+  },
+  "Frame Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "IBM SNA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systems Network Architecture"
+  },
+  "IBM Systems Network Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Systems Network Architecture"
+  },
+  "IP 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IP Next Generation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "IP Version 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IP Version Six": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "IP version 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "IPC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "IPC"
+  },
+  "IPC socket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix domain socket"
+  },
+  "IPng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "IPv4 Header": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IPv4 addresses": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IPv4 internet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IPv4 mapped address": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "IPv4 network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IPv4 network address": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IPv4 options": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "IPv4-compatible address": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "IPv6 Security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "IPv6 internet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "ISDN Line": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "ISDN card": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "InfiniBand": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "InfiniBand"
+  },
+  "Integrated Services Digital Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "Integrated Services Digital Networking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "Internet Datagram Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xerox Network Systems"
+  },
+  "Internet Protocol Next Generation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Internet Protocol version 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "Internet Protocol version 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Internet domain socket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix domain socket"
+  },
+  "Internet protocol version four": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "Internet protocol version six": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Internetwork Datagram Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xerox Network Systems"
+  },
   "Internetwork Packet Exchange": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -27,9 +951,305 @@
    "redirect": false,
    "to": "Internetwork Packet Exchange"
   },
+  "Ip6-localhost": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Ip6-loopback": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Ipv4 packet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IPv4"
+  },
+  "Mobile ISDN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "N-isdn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "NBFP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBEUI Frame": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBEUI Frame Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBEUI Frames": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBEUI Frames protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBEUI network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBIOS Extended User Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBIOS Frame": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBIOS Frame protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBIOS Frames": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBIOS Frames protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "NetBIOS Name Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "Netbooey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "Netlink socket family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Network Basic Input/Output System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "Ntba": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "PF_ASH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PF_BRIDGE": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "POSIX Local IPC Socket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix domain socket"
+  },
+  "POSIX Local IPC Sockets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix domain socket"
+  },
+  "Packet Exchange Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xerox Network Systems"
+  },
+  "Port 139": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NetBIOS"
+  },
+  "RDIS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "RDSI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISDN"
+  },
+  "Replacement DELNI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DECnet"
+  },
+  "Sequenced Packet Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xerox Network Systems"
+  },
+  "Simple Internet Protocol Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "IPv6"
+  },
+  "Socket file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix domain socket"
+  },
+  "System network architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systems Network Architecture"
+  },
+  "UDS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "UDS"
+  },
+  "Windows Bluetooth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "X.25 protocol suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X.25"
+  },
+  "Xerox Network Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xerox Network Systems"
+  },
+  "Xerox Network Systems Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xerox Network Systems"
+  },
+  "Xerox XNS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xerox Network Systems"
+  },
+  "inter-process communication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Inter-process communication"
+  },
+  "local socket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

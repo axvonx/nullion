@@ -1,0 +1,466 @@
+{
+ "articles": {
+  "ABAP Unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "ABAP Unit is the xUnit adoption for the ABAP language. ABAP Unit is directly embedded into the ABAP development environment and into the ABAP runtime environment.",
+   "missing": false,
+   "qid": "Q286530",
+   "redirects": {},
+   "title": "ABAP Unit",
+   "wikidata": []
+  },
+  "Cantata++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cantata++</b>, commonly referred to as <i>Cantata</i> in newer versions, is a commercial computer program designed for dynamic testing, with a focus on unit testing and integration testing, as well as run time code coverage analysis for C and C++ programs. It is developed and marketed by QA Systems, a multinational company with headquarters in Waiblingen, Germany.",
+   "missing": false,
+   "qid": "Q5033556",
+   "redirects": {},
+   "title": "Cantata++",
+   "wikidata": []
+  },
+  "CppUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CppUnit</b> is a unit testing framework module for the C++ programming language. It allows unit-testing of C sources as well as C++ with minimal source modification. It was started around 2000 by Michael Feathers as a C++ port of JUnit for Windows and ported to Unix by Jerome Lacoste. The library is released under the GNU Lesser General Public License. However, unlike JUnit, CppUnit does not rely on annotations (as annotations were not added to C++ until C++26), and rather creates tests with preprocessor macros.",
+   "missing": false,
+   "qid": "Q143035",
+   "redirects": {
+    "CPPUnit": [
+     "Redirects from other capitalisations"
+    ],
+    "CppUnit (unit testing tool)": [
+     "Redirects from unnecessary disambiguation",
+     "Redirects with history"
+    ],
+    "Cppunit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CppUnit",
+   "wikidata": []
+  },
+  "Cucumber (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cucumber</b> is a software tool that supports behavior-driven development (BDD). Central to the Cucumber BDD approach is its ordinary language parser called Gherkin. It allows expected software behaviors to be specified in a logical language that customers can understand. As such, Cucumber allows the execution of feature documentation written in business-facing text. It is often used for testing other software. It runs automated acceptance tests written in a behavior-driven development (BDD) style.",
+   "missing": false,
+   "qid": "Q5192416",
+   "redirects": {
+    "Cucumber (framework)": [],
+    "Cucumber framework": [],
+    "Cucumber test framework": [],
+    "Cucumber testing framework": [],
+    "Cucumber.io": [
+     "Redirects from .io domain names"
+    ],
+    "Gherkin (language)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Gherkin (software)": [],
+    "Gherkin language": [],
+    "Reqnroll": [],
+    "SpecFlow": []
+   },
+   "title": "Cucumber (software)",
+   "wikidata": []
+  },
+  "FUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FUnit</b> is an open-source unit testing framework developed at NASA’s Langley Research Center, specifically designed for the Fortran programming language versions 90, 95, and 2003. It is modeled after other testing frameworks within the xUnit family. The software aims to facilitate reliable, automated unit-testing, thereby improving robustness and quality in Fortran software development projects.",
+   "missing": false,
+   "qid": "Q5427309",
+   "redirects": {},
+   "title": "FUnit",
+   "wikidata": []
+  },
+  "HttpUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HttpUnit</b> is an open-source software testing framework used to perform testing of web sites without the need for a web browser. HttpUnit supports HTML form submission, JavaScript, HTTP basic access authentication, automatic page redirection, and cookies. Written in Java, HttpUnit allows Java test code to process returned pages as text, XML DOM, or containers of forms, tables and links. HttpUnit is well suited to be used in combination with JUnit, in order to easily write tests that verify the proper behaviour of a web site.",
+   "missing": false,
+   "qid": "Q5924576",
+   "redirects": {
+    "Httpunit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "HttpUnit",
+   "wikidata": [
+    "Httpunit"
+   ]
+  },
+  "JUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JUnit</b> is a test automation framework for the Java programming language. JUnit is often used for unit testing, and is one of the xUnit frameworks.",
+   "missing": false,
+   "qid": "Q847675",
+   "redirects": {
+    "J-unit": [],
+    "Java Unit": [],
+    "Junit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JUnit",
+   "wikidata": []
+  },
+  "Jasmine (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jasmine</b> is an open-source testing framework for JavaScript. It aims to run on any JavaScript-enabled platform, to not intrude on the application nor the IDE, and to have easy-to-read syntax. It is heavily influenced by other unit testing frameworks, such as ScrewUnit, JSSpec, JSpec, and RSpec.",
+   "missing": false,
+   "qid": "Q6161738",
+   "redirects": {
+    "JSUnit": [],
+    "Jasmine (JavaScript framework)": [
+     "Redirects from moves"
+    ],
+    "Jasmine (JavaScript testing framework)": [
+     "Redirects from moves"
+    ],
+    "JsUnit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Jasmine (software)",
+   "wikidata": [
+    "JSUnit"
+   ]
+  },
+  "Jtest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jtest</b> is an automated Java software testing and static analysis product developed by Parasoft. The product includes technology for data-flow analysis, unit test-case generation and execution, static analysis, and more. Jtest is used by companies such as Cisco Systems and TransCore. It is also used by Lockheed Martin for the F-35 Joint Strike Fighter program (JSF).",
+   "missing": false,
+   "qid": "Q6298668",
+   "redirects": {
+    "JTest": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Jtest",
+   "wikidata": []
+  },
+  "Lime (test framework)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>lime</b> is a unit testing and functional testing framework built specifically for the Symfony web application framework based on the Test::More Perl library. The framework is designed to have readable output from tests, including color formatting, by following the Test Anything Protocol which also allows for easy integration with other tools. lime tests are run in a sandbox environment to minimize test executions from influencing each other. Though the lime testing framework is built for testing within Symfony, lime is contained within a single PHP file and has no dependency on Symfony or any other library.",
+   "missing": false,
+   "qid": "Q6549102",
+   "redirects": {
+    "Lime (software)": [
+     "Redirects from moves"
+    ],
+    "Lime (unit tester)": [],
+    "Lime unit testing framework": []
+   },
+   "title": "Lime (test framework)",
+   "wikidata": []
+  },
+  "NUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NUnit</b> is an open-source unit testing framework for .NET, .NET Framework, and Mono. It serves the same purpose as JUnit does in the Java world, and is one of many in the xUnit family.",
+   "missing": false,
+   "qid": "Q1747342",
+   "redirects": {
+    "NUnit.Forms": [],
+    "Nunit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NUnit",
+   "wikidata": []
+  },
+  "NUnitAsp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NUnitAsp</b> is a tool for automatically testing ASP.NET web pages. It's an extension to NUnit, a tool for test-driven development in .NET.",
+   "missing": false,
+   "qid": "Q6955678",
+   "redirects": {},
+   "title": "NUnitAsp",
+   "wikidata": []
+  },
+  "PFUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>pFUnit</b> is a Fortran programming language framework for unit testing following the xUnit model. Capabilities include parallel execution using MPI and OpenMP. Development began at NASA Goddard Space Flight Center in 2005. The framework makes extensive use of modern standard features of Fortran (2003, 2008), like support for object-oriented programming.  A python-based preprocessor provides directives reminiscent of other xUnit testing frameworks (e.g. @assert), as well as support for parameterized test cases.  pFUnit can be built using either a GNU make or CMake process.",
+   "missing": false,
+   "qid": "Q7119113",
+   "redirects": {},
+   "title": "PFUnit",
+   "wikidata": []
+  },
+  "PHPUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PHPUnit</b> is a unit testing framework for the PHP programming language. It is an instance of the xUnit architecture for unit testing frameworks that originated with SUnit and became popular with JUnit. PHPUnit was created by Sebastian Bergmann and its development is hosted on GitHub.",
+   "missing": false,
+   "qid": "Q1663673",
+   "redirects": {
+    "Phpunit.de": [
+     "Redirects from .de domain names"
+    ]
+   },
+   "title": "PHPUnit",
+   "wikidata": []
+  },
+  "Parasoft C/C++test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parasoft C/C++test</b> is an integrated set of tools for testing C and C++ source code that software developers use to analyze, test, find defects, and measure the quality and security of their applications. It supports software development practices that are part of development testing, including static code analysis, dynamic code analysis,  unit test case generation and execution, code coverage analysis, regression testing, runtime error detection, requirements traceability, and code review. It's a commercial tool that supports operation on Linux, Windows, and Solaris platforms as well as support for on-target embedded testing and cross compilers.",
+   "missing": false,
+   "qid": "Q7135974",
+   "redirects": {},
+   "title": "Parasoft C/C++test",
+   "wikidata": []
+  },
+  "Pytest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pytest</b> is a Python testing framework that originated from the PyPy project. It can be used to write various types of software tests, including unit tests, integration tests, end-to-end tests, and functional tests. Its features include parametrized testing, fixtures, and assert re-writing.",
+   "missing": false,
+   "qid": "Q28975377",
+   "redirects": {},
+   "title": "Pytest",
+   "wikidata": [
+    "Pytest"
+   ]
+  },
+  "QUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QUnit</b> is a JavaScript framework for unit testing. Originally developed for testing jQuery, jQuery UI and jQuery Mobile, it is a generic framework for testing any JavaScript code. It supports client-side environments in web browsers, and server-side (e.g. Node.js).",
+   "missing": false,
+   "qid": "Q7265613",
+   "redirects": {},
+   "title": "QUnit",
+   "wikidata": []
+  },
+  "RSpec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RSpec</b> is a computer domain-specific language (DSL) (particular application domain) testing tool written in the programming language Ruby to test Ruby code. It is a behavior-driven development (BDD) framework which is extensively used in production applications. The basic idea behind this concept is that of test-driven development (TDD) where the tests are written first and the development is based on writing just enough code that will fulfill those tests followed by refactoring. It contains its own mocking framework that is fully integrated into the framework based upon JMock. The simplicity in the RSpec syntax makes it one of the popular testing tools for Ruby applications. The RSpec tool can be used by installing the <code>rspec</code> gem which consists of three other gems, namely <code>rspec-core</code>, <code>rspec-expectation</code> and <code>rspec-mock.</code>",
+   "missing": false,
+   "qid": "Q3463141",
+   "redirects": {
+    "RSpec (Ruby framework)": []
+   },
+   "title": "RSpec",
+   "wikidata": []
+  },
+  "SOAtest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Parasoft <b>SOAtest</b> is a testing and analysis tool suite for testing and validating APIs and API-driven applications (e.g., cloud, mobile apps, SOA). Basic testing functionality include functional unit testing, integration testing, regression testing, system testing, security testing, simulation and mocking, runtime error detection,  web UI testing,  interoperability testing,  WS-* compliance testing, and  load testing.",
+   "missing": false,
+   "qid": "Q7549869",
+   "redirects": {
+    "Soatest": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SOAtest",
+   "wikidata": [
+    "Soatest"
+   ]
+  },
+  "SUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SUnit</b> is an automated testing framework written by Kent Beck in 1989. It was originally intended for unit testing, and often used for this purpose. It supports testing Smalltalk code via test code also written in Smalltalk.",
+   "missing": false,
+   "qid": "Q7395059",
+   "redirects": {},
+   "title": "SUnit",
+   "wikidata": []
+  },
+  "Test::More": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Test::More</b> is a unit testing module for Perl. Created and maintained by Michael G Schwern with help from Barrie Slaymaker, Tony Bowden, chromatic, Fergal Daly and perl-qa.",
+   "missing": false,
+   "qid": "Q7705690",
+   "redirects": {},
+   "title": "Test::More",
+   "wikidata": []
+  },
+  "TestNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TestNG</b> is a testing framework for the Java programming language created by Cédric Beust and inspired by JUnit and NUnit. The design goal of TestNG is to cover a wider range of test categories: unit, functional, end-to-end, integration, etc., with more powerful and easy-to-use functionalities.",
+   "missing": false,
+   "qid": "Q4385601",
+   "redirects": {
+    "Testng": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TestNG",
+   "wikidata": []
+  },
+  "XUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>xUnit</b> is a label used for an automated testing software framework that shares significant structure and functionality that is traceable to a common progenitor SUnit.",
+   "missing": false,
+   "qid": "Q285539",
+   "redirects": {
+    "COBOLUnit": []
+   },
+   "title": "XUnit",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Boost Unit Test Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cantata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Cantata"
+  },
+  "Cucumber testing framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cucumber (software)"
+  },
+  "Eggplant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Eggplant"
+  },
+  "Erlang EUnit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gherkin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from colloquial names",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Pickled cucumber"
+  },
+  "Gherkin language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cucumber (software)"
+  },
+  "Google C++ Testing Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Java Unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JUnit"
+  },
+  "JavaTest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Katalon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lime unit testing framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lime (test framework)"
+  },
+  "Microsoft C++ unit testing framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NUnit.Forms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NUnit"
+  },
+  "OATS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "OATS"
+  },
+  "Parasoft SOAtest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ranorex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ranorex"
+  },
+  "Reqnroll": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cucumber (software)"
+  },
+  "SenTestingKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Telerik Test Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

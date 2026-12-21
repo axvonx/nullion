@@ -3,7 +3,7 @@ id: linux-device-node · domain: os-systems · status: approved
 > Any path under /dev that the Linux kernel or a driver creates as a character or block device node, such as the names documented in the kernel or devices.txt.
 
 ## Off-by-one
-- /dev/null | null (auto)
+- /dev/null | null | The null device | Unix null device (auto)
 
 ## Works on my machine
 - /dev/full
@@ -56,7 +56,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/dasda | /dev/dasdb (auto)
 - /dev/cciss/c0d0 | /dev/cciss/c0d1 (auto)
 - /dev/dvb/adapter0/frontend0 (auto)
-- /dev/apm_bios | advanced power management (auto)
+- /dev/apm_bios | advanced power management | APM (auto)
 - /dev/vmmon (auto)
 - /dev/systrace (auto)
 - /dev/sexec (auto)
@@ -71,17 +71,17 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/bus/vme/ctl (auto)
 - /dev/ussp_ctl (auto)
 - /dev/userfaultfd (auto)
-- /dev/fb0 | /dev/fb1 | fb0 | framebuffer (auto)
+- /dev/fb0 | /dev/fb1 | fb0 | framebuffer | fbdev (auto)
 - /dev/fd0 | /dev/fd1 | fd0 (auto)
 - /dev/ttyACM0 | /dev/ttyACM1 | ttyACM0 (auto)
-- /dev/rtc0 | rtc0 | /dev/rtc | Real Time Clock (auto)
+- /dev/rtc0 | rtc0 | /dev/rtc | Real Time Clock | RTC (auto)
 - /dev/lp0 | /dev/lp1 (auto)
 - /dev/net/tun | net/tun (auto)
 - /dev/mapper/control (auto)
 - /dev/i2c-0 | /dev/i2c-1 (auto)
-- /dev/watchdog | watchdog timer (auto)
+- /dev/watchdog | watchdog timer | WDT (auto)
 - /dev/nvidiactl (auto)
-- /dev/hwrng | hardware RNG (auto)
+- /dev/hwrng | hardware RNG | hardware random number generator (auto)
 - /dev/rfkill (auto)
 - /dev/parport0 | /dev/parport1 (auto)
 - /dev/input/js0 | /dev/input/js1 (auto)
@@ -92,8 +92,8 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/vhost-vsock (auto)
 - /dev/vfio/vfio (auto)
 - /dev/loop-control (auto)
-- /dev/cuse (auto)
-- /dev/hpet | High Precision Event Timer (auto)
+- /dev/cuse | Character device in Userspace (auto)
+- /dev/hpet | High Precision Event Timer | HPET | Multimedia Timer | Multimedia Timers (auto)
 - /dev/mcelog (auto)
 - /dev/snapshot (auto)
 - /dev/drbd0 | /dev/drbd1 (auto)

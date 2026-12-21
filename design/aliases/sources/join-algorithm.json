@@ -1,0 +1,115 @@
+{
+ "articles": {
+  "Block nested loop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>block-nested loop</b> (<b>BNL</b>) is an algorithm used to join two relations in a relational database.",
+   "missing": false,
+   "qid": "Q4927199",
+   "redirects": {
+    "Block Nested-Loop": [],
+    "Block nested-loop": [],
+    "Block-Nested Loop": [],
+    "Block-Nested-Loop": [],
+    "Block-nested loop": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Block-nested-loop": []
+   },
+   "title": "Block nested loop",
+   "wikidata": []
+  },
+  "Join (SQL)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>join</b> clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table. The operation corresponds to a join operation in relational algebra. Informally, a join stitches two tables and puts on the same row records with matching fields. There are several variants of <code>JOIN</code>: <code>INNER</code>, <code>LEFT OUTER</code>, <code>RIGHT OUTER</code>, <code>FULL OUTER</code>, <code>CROSS</code>, and others.",
+   "missing": false,
+   "qid": "Q2003535",
+   "redirects": {
+    "Cartesian join": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Cross join": [],
+    "Database join": [],
+    "Equi-join": [],
+    "Equijoin": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Equivalence join": [],
+    "Full outer join": [],
+    "Group join": [],
+    "Inner join": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Inner join sql": [],
+    "JOIN (SQL)": [
+     "Redirects from other capitalisations"
+    ],
+    "Join (database)": [],
+    "Join (sql)": [
+     "Redirects from other capitalisations"
+    ],
+    "Join algorithm": [],
+    "Join sql": [],
+    "Join statement": [],
+    "Left join": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Left outer join": [],
+    "Natural join (SQL)": [],
+    "Outer join": [],
+    "Query (database)": [],
+    "Right join": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Right outer join": [],
+    "SQL join": [],
+    "Self-join": [],
+    "Semi join": [],
+    "Sql inner join": [],
+    "Sql join": [],
+    "Straight join": [],
+    "Table join": []
+   },
+   "title": "Join (SQL)",
+   "wikidata": []
+  },
+  "Symmetric hash join": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>symmetric hash join</b> is a special type of hash join designed for data streams.",
+   "missing": false,
+   "qid": "Q7661300",
+   "redirects": {
+    "Symmetric Hash Join": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Symmetric hash join",
+   "wikidata": []
+  },
+  "Yannakakis algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Yannakakis algorithm</b> is an algorithm in database theory for evaluating acyclic join queries (more generally, (alpha-)acyclic conjunctive queries, see GYO algorithm). It first uses semijoins to prune tuples that cannot participate in any answer and then joins the reduced relations to produce the result. The algorithm is named after Mihalis Yannakakis.",
+   "missing": false,
+   "qid": "Q124408706",
+   "redirects": {},
+   "title": "Yannakakis algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "shuffle hash join": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

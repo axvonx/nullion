@@ -1,0 +1,1069 @@
+{
+ "articles": {
+  "Amazon CloudWatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Amazon Elastic Compute Cloud</b> (<b>EC2</b>) is a part of Amazon's cloud-computing platform, Amazon Web Services (AWS), that allows users to rent virtual computers on which to run their own computer applications. EC2 encourages scalable deployment of applications by providing a web service through which a user can boot an Amazon Machine Image (AMI) to configure a virtual machine, which Amazon calls an \"instance\", containing any software desired. A user can create, launch, and terminate server-instances as needed, paying by the second for active servers – hence the term \"elastic\". EC2 provides users with control over the geographical location of instances that allows for latency optimization and high levels of redundancy. In November 2010, Amazon switched its own retail website platform to EC2 and AWS.",
+   "missing": false,
+   "qid": "Q2072356",
+   "redirects": {
+    "AWS CloudWatch": [],
+    "AWS EC2": [],
+    "Amazon CloudWatch": [
+     "Redirects to sections"
+    ],
+    "Amazon Compute Cloud": [],
+    "Amazon EC2": [
+     "Redirects from short names"
+    ],
+    "Amazon ECR": [
+     "Redirects to sections"
+    ],
+    "Amazon EKS": [
+     "Redirects to sections"
+    ],
+    "Amazon Ec2": [],
+    "Amazon Elastic Container Registry": [
+     "Redirects to sections"
+    ],
+    "Amazon Elastic Kubernetes Service": [
+     "Redirects to sections"
+    ],
+    "Amazon ec2": [],
+    "CloudWatch": [],
+    "Elastic Compute Cloud": [],
+    "Elastic IP address": [],
+    "Elastic Load Balancing": [],
+    "Elastic compute unit": [],
+    "Ephemeral Storage": []
+   },
+   "title": "Amazon Elastic Compute Cloud",
+   "wikidata": [
+    "Amazon EC2",
+    "EC2"
+   ]
+  },
+  "AppDynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AppDynamics</b> was an American observability, full-stack application performance management (APM) and IT operations analytics (ITOA) company based in San Francisco. In 2017, it was acquired for $3.7 billion by Cisco, and later (2025) merged into Splunk, which Cisco had acquired in 2024.",
+   "missing": false,
+   "qid": "Q4780783",
+   "redirects": {},
+   "title": "AppDynamics",
+   "wikidata": [
+    "AppDynamics, Inc."
+   ]
+  },
+  "Cacti (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cacti</b> is an open-source, web-based network monitoring, performance, fault and configuration management framework designed as a front-end application for the open-source, industry-standard data logging tool RRDtool. Cacti allows a user to poll services at predetermined intervals and graph the resulting data.  Through the use of Cacti plugins, it has been extended to encompass all of the FCAPS operational management categories.  It is generally used to graph time-series data of metrics such as CPU load and network bandwidth utilization. A common usage is to monitor network traffic by polling a network switch or router interface via Simple Network Management Protocol (SNMP).",
+   "missing": false,
+   "qid": "Q1025056",
+   "redirects": {},
+   "title": "Cacti (software)",
+   "wikidata": []
+  },
+  "Checkmk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Checkmk</b> is an open source IT infrastructure monitoring software system developed in Python and C++. It originated as an extension to Nagios and has since evolved into a self-contained monitoring platform.",
+   "missing": false,
+   "qid": "Q5089075",
+   "redirects": {
+    "Check MK": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Checkmk",
+   "wikidata": []
+  },
+  "Collectd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>collectd</b> is a Unix daemon that collects, transfers and stores performance data of computers and network equipment. The acquired data is meant to help system administrators maintain an overview over available resources to detect existing or looming bottlenecks.",
+   "missing": false,
+   "qid": "Q5146029",
+   "redirects": {},
+   "title": "Collectd",
+   "wikidata": []
+  },
+  "Datadog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Datadog, Inc.</b> is an American company that provides an observability service for cloud-scale applications, providing monitoring of servers, databases, tools, and services, through a SaaS-based data analytics platform. Founded and headquartered in New York City, the company is a publicly traded entity on the Nasdaq stock exchange.",
+   "missing": false,
+   "qid": "Q16248637",
+   "redirects": {
+    "DataDog": [],
+    "HDIV": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with history"
+    ]
+   },
+   "title": "Datadog",
+   "wikidata": []
+  },
+  "Dynatrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dynatrace, Inc.</b> is an American multinational technology company that provides an AI-powered observability platform. Their software is used to monitor, analyze, and optimize application performance, software development, cyber security practices, IT infrastructure, and user experience.",
+   "missing": false,
+   "qid": "Q25048844",
+   "redirects": {
+    "Dynatrace Inc": [],
+    "Dynatrace, Inc.": []
+   },
+   "title": "Dynatrace",
+   "wikidata": []
+  },
+  "GKrellM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNU Krell Monitors</b> (<b>GKrellM</b>) is a computer system monitor package based on the GTK+ toolkit that creates a single process stack of system monitors. It can be used to monitor the status of CPUs, main memory, hard disks, network interfaces, local and remote mailboxes, and many other things. Plugins are available for a multitude of tasks, e.g., controlling the XMMS media player or a SETI@home client from within the stacked monitor.",
+   "missing": false,
+   "qid": "Q251331",
+   "redirects": {
+    "GkrellM": [
+     "Redirects from other capitalisations"
+    ],
+    "Gkrellm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "GKrellM",
+   "wikidata": []
+  },
+  "Ganglia (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ganglia</b> is a scalable, distributed system monitoring tool for high-performance computing systems, clusters and networks. The software is used to view either live or recorded statistics covering metrics such as central processing unit (CPU) load averages or network utilization for many nodes.",
+   "missing": false,
+   "qid": "Q1193169",
+   "redirects": {
+    "Ganglia software": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Ganglia (software)",
+   "wikidata": []
+  },
+  "Grafana": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Grafana</b> is an open-source analytics and visualization web application. It connects to time series databases and other data sources, allowing users to build dashboards that display metrics, logs, and traces. Grafana supports data sources including Prometheus, AWS CloudWatch, Graphite, InfluxDB, Elasticsearch, PostgreSQL, and MySQL.",
+   "missing": false,
+   "qid": "Q43399271",
+   "redirects": {},
+   "title": "Grafana",
+   "wikidata": []
+  },
+  "Graphite (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Graphite</b> is an open-source monitoring tool that stores numeric time series data and renders graphs on demand. It was developed at Orbitz Worldwide by Chris Davis and released as open-source software in 2008. Graphite does not collect metrics itself; it receives data pushed from collection agents such as collectd, StatsD, or Telegraf, stores it in its Whisper database, and provides a web-based API for querying and rendering graphs.",
+   "missing": false,
+   "qid": "Q42309810",
+   "redirects": {
+    "Graphite Monitoring tool": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Graphite (software)",
+   "wikidata": []
+  },
+  "HP OpenView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HP OpenView</b> is the former name for a Hewlett-Packard product family that consisted of network and systems management products. In 2007, HP OpenView was rebranded as <b>HP BTO</b> (<i>Business Technology Optimization</i>) Software when it became part of the HP Software Division. The products were available as various HP products, marketed through the HP Software Division. HP Software became part of HPE after the HP/HPE split and HPE Software was eventually sold to Micro Focus.",
+   "missing": false,
+   "qid": "Q515316",
+   "redirects": {
+    "HP Management Software / Mercury SOA Manager": [],
+    "HP Network Node Manager": [],
+    "HP Openview": [
+     "Redirects from other capitalisations"
+    ],
+    "Hp Openview": [
+     "Redirects from other capitalisations"
+    ],
+    "Network Node Manager": [],
+    "Open view": [],
+    "OpenView": [],
+    "Openview": [],
+    "PerfView": []
+   },
+   "title": "HP OpenView",
+   "wikidata": []
+  },
+  "HPE Systems Insight Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HPE Systems Insight Manager</b> (<b>HPE SIM</b>, formerly <b>HP Systems Insight Manager</b> or <b>HP SIM</b>) is a proprietary systems management tool designed to help manage HPE servers.",
+   "missing": false,
+   "qid": "Q5635735",
+   "redirects": {
+    "HP Insight Manager": [],
+    "HP SIM": [],
+    "HP Systems Insight Manager": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "HPE Systems Insight Manager",
+   "wikidata": []
+  },
+  "IBM OMEGAMON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OMEGAMON</b>, later <b>IBM Tivoli OMEGAMON XE</b>, is a software family of performance monitors for IBM  zEnterprise computer environments.  These products were originally written, marketed, sold and maintained by Candle Corporation, which was acquired by IBM in 2004. The OMEGAMON product family provides analysis of IBM mainframe operating systems such as z/OS and z/VM and various sub-systems such as CICS, DB2 and IMS.",
+   "missing": false,
+   "qid": "Q5968908",
+   "redirects": {
+    "OMEGAMON": []
+   },
+   "title": "IBM OMEGAMON",
+   "wikidata": [
+    "OMEGAMON"
+   ]
+  },
+  "Icinga": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Icinga</b> is an open-source computer system and network monitoring application. It was created as a fork of the Nagios system monitoring application in 2009 in an attempt to improve on Nagios' development process.\nThe first stable version, 1.0, was released in December 2009.  In 2010 it was described as offering better database connectors, web interface, and API than Nagios.",
+   "missing": false,
+   "qid": "Q3499542",
+   "redirects": {
+    "Icinga2": []
+   },
+   "title": "Icinga",
+   "wikidata": [
+    "Icinga2",
+    "icinga2"
+   ]
+  },
+  "InspectIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>inspectIT</b> is an open-source application performance management (APM) tool, which enables the diagnosis, analysis and monitoring of Java applications. inspectIT is developed by NovaTec Consulting GmbH, an IT consulting company from Stuttgart (Germany), but it has been made open-source in August 2015.",
+   "missing": false,
+   "qid": "Q1664609",
+   "redirects": {},
+   "title": "InspectIT",
+   "wikidata": [
+    "NovaSpy"
+   ]
+  },
+  "Kibana": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kibana</b> is a free and open-source data visualization dashboard software for Elasticsearch, an enterprise search engine.",
+   "missing": false,
+   "qid": "Q21156460",
+   "redirects": {},
+   "title": "Kibana",
+   "wikidata": []
+  },
+  "Loggly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SolarWinds Loggly</b> is a cloud-based log management and analytics service provider based in San Francisco, California. Jon Gifford, Raffael Marty, and Kord Campbell founded the company in 2009, and Charlie Oppenheimer was the CEO of Loggly until its announced acquisition by SolarWinds (as part of the SolarWinds Cloud division of brands) on January 8, 2018.",
+   "missing": false,
+   "qid": "Q18636383",
+   "redirects": {},
+   "title": "Loggly",
+   "wikidata": [
+    "Loggly, Inc."
+   ]
+  },
+  "Multi Router Traffic Grapher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Multi Router Traffic Grapher</b> (<b>MRTG</b>) is free software for monitoring and measuring the traffic load on network links. It allows the user to see traffic load on a network over time in graphical form.",
+   "missing": false,
+   "qid": "Q1503522",
+   "redirects": {
+    "MRTG": [
+     "Redirects from initialisms",
+     "Redirects from moves",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Mrtg": []
+   },
+   "title": "Multi Router Traffic Grapher",
+   "wikidata": []
+  },
+  "Naemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Naemon</b> is an open-source network monitoring and infrastructure monitoring application. It monitors hosts, network services, and system resources, and sends notifications when problems are detected or resolved. Naemon was created in 2014 as a fork of Nagios 4, after several Nagios contributors decided to continue development outside the Nagios project. It is one of several monitoring tools in the Nagios ecosystem, alongside Icinga and Checkmk. The open-source monitoring framework openITCOCKPIT uses Naemon as its monitoring core.",
+   "missing": false,
+   "qid": "Q20707799",
+   "redirects": {},
+   "title": "Naemon",
+   "wikidata": []
+  },
+  "Nagios": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nagios</b> (<span></span>) is an open-source network and infrastructure monitoring system. It monitors hosts, services, and network devices, sending alerts when components fail and again when they recover. Originally written by Ethan Galstad in 1999 as <b>NetSaint</b>, it was renamed Nagios in 2002 after a trademark dispute. The name is a recursive acronym: \"Nagios Ain't Gonna Insist On Sainthood.\"",
+   "missing": false,
+   "qid": "Q1134360",
+   "redirects": {
+    "NRPE": [
+     "Redirects to sections"
+    ],
+    "NSClient++": [
+     "Redirects to sections"
+    ],
+    "Nagios Core": [],
+    "Nagios XI": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Netsaint": []
+   },
+   "title": "Nagios",
+   "wikidata": [
+    "NetSaint"
+   ]
+  },
+  "NetExpert": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetExpert</b> monitors and controls networks and service impacting resources using object-oriented and expert systems technologies. It was originally developed by Objective Systems Integrators, later known as MYCOM OSI.",
+   "missing": false,
+   "qid": "Q6998230",
+   "redirects": {
+    "NETeXPERT": [
+     "Redirects from other capitalisations"
+    ],
+    "NetExpert Neon": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NetExpert",
+   "wikidata": []
+  },
+  "Netdata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Netdata</b> is a real-time observability platform for monitoring infrastructure and applications. The project started in 2016 as an open-source system monitoring tool that collected and visualized metrics such as CPU, memory, disk, and network usage through an automatic web-based dashboard. Today, Netdata provides over 800 integrations for metrics collection, log management, machine learning-based anomaly detection, and AI-assisted troubleshooting. The company behind Netdata also offers Netdata Cloud, a commercial hosted service for centralized monitoring across multiple nodes.",
+   "missing": false,
+   "qid": "Q24961917",
+   "redirects": {},
+   "title": "Netdata",
+   "wikidata": []
+  },
+  "New Relic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>New Relic, Inc.</b> is an American web tracking and analytics company based in San Francisco. The company's cloud-based software allows websites and mobile apps to track user interactions and service operators' software and hardware performance.",
+   "missing": false,
+   "qid": "Q7011152",
+   "redirects": {
+    "New Relic, Inc.": [],
+    "Newrelic": []
+   },
+   "title": "New Relic",
+   "wikidata": []
+  },
+  "Nimsoft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nimsoft</b> was an independent company software vendor that offered information technology (IT) monitoring, service desk products, and services. It was acquired by CA Inc. in 2010, and since October 2012 its products were integrated into that business. The Nimsoft brand is still used by CA.",
+   "missing": false,
+   "qid": "Q1800202",
+   "redirects": {
+    "Nimbus software": []
+   },
+   "title": "Nimsoft",
+   "wikidata": []
+  },
+  "OpenNMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenNMS</b> is a free and open-source network monitoring and network management platform written in Java. It provides fault management, performance data collection, service monitoring, event processing, and topology mapping. The project was started in July 1999 and registered on SourceForge as project 4141 in March 2000, making it one of the oldest open-source network management platforms.",
+   "missing": false,
+   "qid": "Q1427813",
+   "redirects": {
+    "Opennms": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenNMS",
+   "wikidata": []
+  },
+  "Oracle Enterprise Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oracle Enterprise Manager</b> (<b>OEM</b>) is a set of web-based tools aimed at managing software and hardware produced by Oracle Corporation as well as by some non-Oracle entities.",
+   "missing": false,
+   "qid": "Q7099266",
+   "redirects": {
+    "Oracle Management Server": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Oracle Enterprise Manager",
+   "wikidata": [
+    "OEM"
+   ]
+  },
+  "Oracle Enterprise Manager Ops Center": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oracle Enterprise Manager Ops Center</b> (formerly <b>Sun Ops Center</b>) is a data center automation tool that simplifies the discovery and management of physical and virtualized assets. Among its features it can:",
+   "missing": false,
+   "qid": "Q7099267",
+   "redirects": {
+    "Sun Ops Center": []
+   },
+   "title": "Oracle Enterprise Manager Ops Center",
+   "wikidata": []
+  },
+  "PA Server Monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PA Server Monitor</b> is a server and network monitoring software from Power Admin LLC. PA Server Monitor focuses primarily on server and network health through numerous resource checks, reports, and alerting options. The agentless, on-premises software can monitor thousands of devices from a single installation. The monitored devices can be desktop computers, servers, routers and other devices.",
+   "missing": false,
+   "qid": "Q112051584",
+   "redirects": {
+    "Power Admin": [
+     "Redirects with possibilities"
+    ],
+    "Power Admin LLC": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "PA Server Monitor",
+   "wikidata": []
+  },
+  "Paessler PRTG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PRTG</b> (<i>Paessler Router Traffic Grapher</i> ) is a network monitoring software developed by Paessler GmbH. It monitors system conditions like bandwidth usage or uptime and collects statistics from miscellaneous hosts such as switches, routers, servers, and other devices and applications.",
+   "missing": false,
+   "qid": "Q545856",
+   "redirects": {
+    "PRTG": [
+     "Redirects from moves"
+    ],
+    "PRTG Network Monitor": [
+     "Redirects from moves"
+    ],
+    "Paessler Router Traffic Grapher": []
+   },
+   "title": "Paessler PRTG",
+   "wikidata": []
+  },
+  "Pandora FMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pandora FMS</b> (for <i>Pandora Flexible Monitoring System</i>) is software for monitoring computer networks. Pandora FMS allows monitoring in a visual way the status and performance of several parameters from different operating systems, servers, applications and hardware systems such as firewalls, proxies, databases, web servers or routers.",
+   "missing": false,
+   "qid": "Q847799",
+   "redirects": {
+    "Pandora (Free Monitoring System)": [],
+    "Pandora Free Monitoring System": []
+   },
+   "title": "Pandora FMS",
+   "wikidata": [
+    "Pandora Flexible Monitoring System"
+   ]
+  },
+  "Panorama9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Panorama9</b> is a cloud-based service within network management.",
+   "missing": false,
+   "qid": "Q7131487",
+   "redirects": {},
+   "title": "Panorama9",
+   "wikidata": []
+  },
+  "Pingdom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pingdom AB</b> is a Swedish website monitoring software as a service company launched in Stockholm and later acquired by the Austin, Texas–based SolarWinds. The company releases annual reports on global internet use, which are frequently cited in academic publications and by media organizations as a source of Internet-related statistics.",
+   "missing": false,
+   "qid": "Q65043860",
+   "redirects": {},
+   "title": "Pingdom",
+   "wikidata": []
+  },
+  "Prometheus (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Prometheus</b> is a free software application for event monitoring and alerting. It records metrics in a time series database built using an HTTP pull model, supporting high dimensionality through key-value label pairs, flexible queries, and real-time alerting. The project is written in Go and licensed under the Apache 2.0 License, with source code available on GitHub.",
+   "missing": false,
+   "qid": "Q52534999",
+   "redirects": {},
+   "title": "Prometheus (software)",
+   "wikidata": [
+    "Prometheus Time Series Collection and Processing Server"
+   ]
+  },
+  "Scalyr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dataset Inc.</b>, formerly known as <b>Scalyr, Inc.</b>, is a server log monitoring tool provider based in San Mateo, California. It was incorporated in 2011 and was founded by Steve Newman, the former chief engineer and founder of Writely, whose technology was acquired and became Google Docs. Led by CEO Christine Heckart, the company offers an integrated suite of server monitoring, log management, visualization and analysis tools that aggregates all the metrics into a centralized system in real time, which can be integrated with cloud services.",
+   "missing": false,
+   "qid": "Q30594076",
+   "redirects": {},
+   "title": "Scalyr",
+   "wikidata": []
+  },
+  "ScienceLogic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ScienceLogic</b> is a software and service vendor. It produces information technology (IT) management and monitoring software for IT Operations and cloud computing.",
+   "missing": false,
+   "qid": "Q7433464",
+   "redirects": {},
+   "title": "ScienceLogic",
+   "wikidata": []
+  },
+  "SolarWinds": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SolarWinds Corporation</b> is an American company that develops software for businesses to help monitor and manage their networks, systems, and information technology infrastructure. It is headquartered in Austin, Texas, with sales and product development offices in a number of locations in the United States and several other countries.",
+   "missing": false,
+   "qid": "Q7555837",
+   "redirects": {
+    "Confio Software Inc.": [
+     "Redirects to sections"
+    ],
+    "Dave Yonce": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "SolarWinds, Inc.": [],
+    "Solarwinds": [
+     "Redirects from miscapitalisations"
+    ],
+    "Thwack.com": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "SolarWinds",
+   "wikidata": [
+    "Confio Software Inc.",
+    "SolarWinds Inc."
+   ]
+  },
+  "Spiceworks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spiceworks</b> is a professional network for the information technology (IT) industry that is headquartered in Austin, Texas. The company was founded in January 2006 by Scott Abel, Jay Hallberg, Greg Kattawar, and Francis Sullivan to build IT management software. Since 2019 it has been owned by Ziff Davis.",
+   "missing": false,
+   "qid": "Q7576947",
+   "redirects": {},
+   "title": "Spiceworks",
+   "wikidata": []
+  },
+  "Splunk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Splunk Inc.</b> is a subsidiary of Cisco Systems that produces software for indexing, searching, and analyzing machine-generated data, allowing for the creation of dashboards, alerts, graphs, and reports to monitor system health and to detect and respond to issues in real time.  With a focus on cyber security and observability, Splunk describes its on-premises software and SaaS products as SIEM, SOAR (Security Orchestration, Automation, and Response), and observability solutions.",
+   "missing": false,
+   "qid": "Q1835753",
+   "redirects": {
+    "Splunk SOAR": []
+   },
+   "title": "Splunk",
+   "wikidata": []
+  },
+  "Stackdriver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Google Stackdriver</b> was a cloud computing systems management service offered by Google. It provided performance and diagnostics data, including monitoring, logging, tracing, error reporting, and alerting, to public cloud users. Stackdriver supported both Google Cloud and AWS environments.",
+   "missing": false,
+   "qid": "Q17088889",
+   "redirects": {},
+   "title": "Stackdriver",
+   "wikidata": [
+    "Google Stackdriver",
+    "Stackdriver"
+   ]
+  },
+  "Sumo Logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sumo Logic, Inc.</b> is a cloud-based data analytics company, focusing on cybersecurity, security analytics and observability. It provides log management and analytics services based on artificial intelligence.",
+   "missing": false,
+   "qid": "Q7638010",
+   "redirects": {
+    "Sumo logic": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Sumo Logic",
+   "wikidata": []
+  },
+  "Sun Management Center": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sun Management Center</b> (<b>Sun MC</b>) is a systems management and monitoring tool developed by Sun Microsystems for enterprise-wide management of Sun servers, desktops and storage devices.",
+   "missing": false,
+   "qid": "Q16928067",
+   "redirects": {
+    "Halcyon Monitoring Solutions": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Halcyon Monitoring Solutions, Inc.": []
+   },
+   "title": "Sun Management Center",
+   "wikidata": [
+    "Sun MC",
+    "Sun Enterprise SyMON"
+   ]
+  },
+  "Sysload Software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sysload Software</b>, was a computer software company specializing in systems measurement, performance and capacity management solutions for servers and data centers, based in Créteil, France. It has been acquired in September 2009 by ORSYP, a computer software company specialist in workload scheduling and IT Operations Management, based in La Défense, France.",
+   "missing": false,
+   "qid": "Q17143396",
+   "redirects": {},
+   "title": "Sysload Software",
+   "wikidata": []
+  },
+  "System Center Advisor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft System Center Advisor</b> (<b>SCA</b>; formerly <b>Codename Atlanta</b>), is a commercial software as a service offering from Microsoft Corporation that helps change or assess the configuration of Microsoft Servers software over the Internet. It is part of Microsoft System Center brand.",
+   "missing": false,
+   "qid": "Q7663628",
+   "redirects": {
+    "Microsoft System Center Advisor": []
+   },
+   "title": "System Center Advisor",
+   "wikidata": [
+    "Microsoft System Center Advisor",
+    "systemcenteradvisor.com"
+   ]
+  },
+  "System Center Operations Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>System Center Operations Manager</b> (<b>SCOM</b>) is an infrastructure-monitoring product in the Microsoft System Center family. It collects availability, performance, configuration and event data from Windows, Linux and Unix computers and presents health states and alerts through centralized consoles. Monitoring logic is packaged in reusable <i>management packs</i> for particular operating systems, applications and devices. The current release is System Center Operations Manager 2025 UR1.",
+   "missing": false,
+   "qid": "Q202861",
+   "redirects": {
+    "Engyro": [],
+    "Microsoft Operations Manager": [],
+    "Mom 2005": [],
+    "SCOM": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "System Center Operations Manager",
+   "wikidata": [
+    "MOM",
+    "Microsoft Operations Manager"
+   ]
+  },
+  "TIBCO Hawk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TIBCO Hawk</b> is a software product that allows monitoring and management of distributed computing applications. A scalable product, it is notable for the number of these rule-based software agents deployed (organisations and in total) claimed by the vendor:",
+   "missing": false,
+   "qid": "Q7670352",
+   "redirects": {},
+   "title": "TIBCO Hawk",
+   "wikidata": []
+  },
+  "VnStat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>vnStat</b> is an open source network utility for Linux and BSD. It uses a command line interface. vnStat command is a console-based network traffic monitor. It keeps a log of hourly, daily and monthly network traffic for the selected interface(s) but is not a packet sniffer. The traffic information is analyzed from interfaces statistics provided by the kernel. That way vnStat can be used even without root permissions.",
+   "missing": false,
+   "qid": "Q40028415",
+   "redirects": {
+    "Vnstat": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "VnStat",
+   "wikidata": []
+  },
+  "Zabbix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zabbix</b> is an open-source monitoring platform for networks, servers, virtual machines, and cloud services. It collects metrics via SNMP, IPMI, JMX, and custom agents, then stores the data in a relational database and provides alerting, visualization, and reporting through a web-based frontend.",
+   "missing": false,
+   "qid": "Q136722",
+   "redirects": {},
+   "title": "Zabbix",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Apache HertzBeat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Codename Atlanta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CommandCenter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ELMAH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "EMC Smarts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Engyro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "System Center Operations Manager"
+  },
+  "GNU Krell Monitors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Google Stackdriver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Graphite Monitoring tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Graphite (software)"
+  },
+  "HDSentinel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HP BTO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HP Insight Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HPE Systems Insight Manager"
+  },
+  "HP Management Software / Mercury SOA Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HP OpenView"
+  },
+  "HP Network Node Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HP OpenView"
+  },
+  "Halcyon Monitoring Solutions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Sun Management Center"
+  },
+  "IBM Systems Director": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IBM Tivoli NetView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IBM Tivoli OMEGAMON XE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IPCheck": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IPHost": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "InCharge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JON": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from moves",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Jon (disambiguation)"
+  },
+  "MOM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mom (disambiguation)"
+  },
+  "Mom 2005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "System Center Operations Manager"
+  },
+  "Naver Pinpoint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Network Node Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HP OpenView"
+  },
+  "Nimbus software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nimsoft"
+  },
+  "NovaSpy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Observer Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Paessler Router Traffic Grapher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Paessler PRTG"
+  },
+  "Pandora": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pandora"
+  },
+  "Pandora Free Monitoring System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pandora FMS"
+  },
+  "PerfView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HP OpenView"
+  },
+  "Power Admin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "PA Server Monitor"
+  },
+  "Prometheus Time Series Collection and Processing Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SCA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SCA"
+  },
+  "SMARTS InFocus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scout": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Scout"
+  },
+  "SolarWinds Loggly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SolarWinds NPM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SolarWinds Pingdom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SolarWinds SAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Splunk MINT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Splunk Observability Cloud": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Splunk SOAR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Splunk"
+  },
+  "Sun Enterprise SyMON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sun Ops Center": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle Enterprise Manager Ops Center"
+  },
+  "Trisul": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Trisul"
+  },
+  "Windows Performance Monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "op5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

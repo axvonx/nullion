@@ -1,0 +1,418 @@
+{
+ "articles": {
+  "Apache Apex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache Apex</b> is a YARN-native platform that unifies stream and batch processing. It processes big data-in-motion in a way that is scalable, performant, fault-tolerant, stateful, secure, distributed, and easily operable.",
+   "missing": false,
+   "qid": "Q25006181",
+   "redirects": {},
+   "title": "Apache Apex",
+   "wikidata": []
+  },
+  "Apache Beam": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache Beam</b> is an open source unified programming model to define and execute data processing pipelines, including ETL, batch and stream (continuous) processing. Beam Pipelines are defined using one of the provided SDKs and executed in one of the Beam's supported <i>runners</i> (distributed processing back-ends) including Apache Flink, Apache Samza, Apache Spark, and Google Cloud Dataflow.",
+   "missing": false,
+   "qid": "Q27926168",
+   "redirects": {},
+   "title": "Apache Beam",
+   "wikidata": []
+  },
+  "Apache Flink": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache Flink</b> is an open-source, unified stream-processing and batch-processing framework developed by the Apache Software Foundation. The core of Apache Flink is a distributed streaming data-flow engine written in Java and Scala. Flink executes arbitrary dataflow programs in a data-parallel and pipelined (hence task parallel) manner. Flink's pipelined runtime system enables the execution of bulk/batch and stream processing programs. Furthermore, Flink's runtime supports the execution of iterative algorithms natively.",
+   "missing": false,
+   "qid": "Q20714460",
+   "redirects": {},
+   "title": "Apache Flink",
+   "wikidata": []
+  },
+  "Apache Storm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache Storm</b> is a distributed stream processing computation framework written predominantly in the Clojure programming language. Originally created by Nathan Marz and team at BackType, the project was open sourced after being acquired by Twitter. It uses custom created \"spouts\" and \"bolts\" to define information sources and manipulations to allow batch, distributed processing of streaming data. The initial release was on 17 September 2011.",
+   "missing": false,
+   "qid": "Q7620099",
+   "redirects": {
+    "Storm (event processor)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Apache Storm",
+   "wikidata": []
+  },
+  "Boyer–Moore majority vote algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Boyer–Moore majority vote algorithm</b> is an algorithm for finding the majority of a sequence of elements using linear time and a constant number of words of memory. It is named after Robert S. Boyer and J Strother Moore, who published it in 1981, and is a prototypical example of a streaming algorithm.",
+   "missing": false,
+   "qid": "Q18814414",
+   "redirects": {
+    "Boyer-Moore Majority Vote Algorithm": [
+     "Redirects from moves"
+    ],
+    "Boyer-Moore majority vote algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "MJRTY": [],
+    "Majority vote algorithm": [],
+    "Moore's voting algorithm": []
+   },
+   "title": "Boyer–Moore majority vote algorithm",
+   "wikidata": []
+  },
+  "Lambda architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lambda architecture</b> is a data-processing architecture designed to handle massive quantities of data by taking advantage of both batch and stream-processing methods. This approach to architecture attempts to balance latency, throughput, and fault-tolerance by using batch processing to provide comprehensive and accurate views of batch data, while simultaneously using real-time stream processing to provide views of online data. The two view outputs may be joined before presentation. The rise of lambda architecture is correlated with the growth of big data, real-time analytics, and the drive to mitigate the latencies of map-reduce.",
+   "missing": false,
+   "qid": "Q18215922",
+   "redirects": {
+    "Kappa architecture": []
+   },
+   "title": "Lambda architecture",
+   "wikidata": []
+  },
+  "Misra–Gries heavy hitters algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Misra and Gries defined the <i>heavy-hitters problem</i>\n(though they did not introduce the term <i>heavy-hitters</i>) and described the first algorithm\nfor it in the paper <i>Finding repeated elements</i>.  Their algorithm\nThe algorithm extends the Boyer-Moore majority finding algorithm\nin a significant way.",
+   "missing": false,
+   "qid": "Q114494862",
+   "redirects": {
+    "Jayadev Misra-David Gries heavy hitters algorithm": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Jayadev Misra–David Gries heavy hitters algorithm": [],
+    "Misra-Gries heavy hitters algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Misra–Gries heavy hitters algorithm",
+   "wikidata": []
+  },
+  "Tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>tremor</b> is an involuntary, somewhat rhythmic muscle contraction and relaxation involving oscillations or twitching movements of one or more body parts. It is the most common of all involuntary movements and can affect the hands, arms, eyes, face, head, vocal folds, trunk, and legs. Most tremors occur in the hands. In some people, a tremor is a symptom of another neurological disorder.",
+   "missing": false,
+   "qid": "Q223907",
+   "redirects": {
+    "Body tremor": [],
+    "Body tremors": [],
+    "Coarse tremor": [
+     "Redirects to sections"
+    ],
+    "Dystonic tremor": [],
+    "Fine tremor": [
+     "Redirects to sections"
+    ],
+    "Functional tremor": [],
+    "Hysterical tremor": [],
+    "Involuntary motion": [],
+    "Muscle quivering": [],
+    "Muscle temor": [],
+    "Muscle tremor": [],
+    "Muscle tremors": [],
+    "Orthostatic tremor": [],
+    "Pill-rolling": [],
+    "Pill-rolling tremor": [],
+    "Primary orthostatic tremor": [],
+    "Psychogenic tremor": [],
+    "Resting tremor": [],
+    "Shakiness": [],
+    "Titubation": [],
+    "Trembling": [],
+    "Tremour": [],
+    "Tremulousness": []
+   },
+   "title": "Tremor",
+   "wikidata": [
+    "tremors",
+    "tremble"
+   ]
+  }
+ },
+ "names": {
+  "ASA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ASA"
+  },
+  "Apache Flink CEP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Apex": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Apex"
+  },
+  "Body tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Body tremors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Dataflow model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dystonic tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Flink Complex Event Processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Functional tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "HStream": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hysterical tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Involuntary motion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Jayadev Misra–David Gries heavy hitters algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Misra–Gries heavy hitters algorithm"
+  },
+  "Jet": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Jet"
+  },
+  "MJRTY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore majority vote algorithm"
+  },
+  "Majority vote algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore majority vote algorithm"
+  },
+  "Managed Service for Apache Flink": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Naiad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Moore's voting algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore majority vote algorithm"
+  },
+  "Muscle quivering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Muscle temor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Muscle tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Muscle tremors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Orthostatic tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Pill-rolling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Pill-rolling tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Primary orthostatic tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Psychogenic tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Reactor": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Reactor"
+  },
+  "Resting tremor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "SDC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SDC"
+  },
+  "Shakiness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Siddhi CEP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Timely": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Punctuality"
+  },
+  "Titubation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Trembling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Tremour": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Tremulousness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremor"
+  },
+  "Twitter Storm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

@@ -1,5 +1,295 @@
 {
  "articles": {
+  "Badouel intersection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Badouel ray-triangle intersection algorithm</b>, named after its inventor Didier Badouel, is a fast method for calculating the intersection of a ray and a triangle in three dimensions without needing precomputation of the plane equation of the plane containing the triangle.",
+   "missing": false,
+   "qid": "Q30674982",
+   "redirects": {},
+   "title": "Badouel intersection algorithm",
+   "wikidata": []
+  },
+  "Beam tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Beam tracing</b> is an algorithm to simulate wave propagation.\nIt was developed in the context of computer graphics to render 3D scenes, but it has also been used in other similar areas such as acoustics and electromagnetism simulations.",
+   "missing": false,
+   "qid": "Q4876194",
+   "redirects": {},
+   "title": "Beam tracing",
+   "wikidata": []
+  },
+  "Bentley–Ottmann algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, the <b>Bentley–Ottmann algorithm</b> is a sweep line algorithm for listing all <i>crossings</i> in a set of line segments, i.e. it finds the <i>intersection points</i> (or, simply, <i>intersections</i>) of line segments. It extends the Shamos–Hoey algorithm, a similar previous algorithm for testing whether or not a set of line segments has any crossings. For an input consisting of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> line segments with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> crossings (or intersections), the Bentley–Ottmann algorithm takes time <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mi data-mjx-variant=\"-tex-calligraphic\">𝒪</mi></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">+</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. In cases where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">=</mo><mrow data-mjx-texclass=\"ORD\"><mi data-mjx-variant=\"-tex-calligraphic\">ℴ</mi></mrow><mrow data-mjx-texclass=\"INNER\"><mo data-mjx-texclass=\"OPEN\">(</mo><mrow data-mjx-texclass=\"ORD\"><mfrac><mrow data-mjx-texclass=\"ORD\"><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow></mrow></mfrac></mrow><mo data-mjx-texclass=\"CLOSE\">)</mo></mrow></mstyle></mrow></math>, this is an improvement on a naïve algorithm that tests every pair of segments, which takes <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Θ</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q4060664",
+   "redirects": {
+    "Bentley-Ottmann algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Bentley–Ottmann algorithm",
+   "wikidata": []
+  },
+  "Best bin first": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Best bin first</b> is a search algorithm that is designed to efficiently find an approximate solution to the nearest neighbor search problem in very-high-dimensional spaces. The algorithm is based on a variant of the <i>k</i>-d tree search algorithm which makes indexing higher-dimensional spaces possible. Best bin first is an approximate algorithm which returns the nearest neighbor for a large fraction of queries and a very close neighbor otherwise.",
+   "missing": false,
+   "qid": "Q4896845",
+   "redirects": {
+    "Best Bin First": [
+     "Redirects from other capitalisations"
+    ],
+    "Best-bin-first search": []
+   },
+   "title": "Best bin first",
+   "wikidata": []
+  },
+  "Bitonic tour": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, a <b>bitonic tour</b> of a set of point sites in the Euclidean plane is a closed polygonal chain that has each site as one of its vertices, such that any vertical line crosses the chain at most twice.",
+   "missing": false,
+   "qid": "Q4918916",
+   "redirects": {
+    "Optimal bitonic tour": []
+   },
+   "title": "Bitonic tour",
+   "wikidata": []
+  },
+  "Bowyer–Watson algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, the <b>Bowyer–Watson algorithm</b> is a method for computing the Delaunay triangulation of a finite set of points in any number of dimensions. The algorithm can be also used to obtain a Voronoi diagram of the points, which is the dual graph of the Delaunay triangulation.",
+   "missing": false,
+   "qid": "Q4951461",
+   "redirects": {
+    "Bowyer-Watson algorithm": [
+     "Redirects from modifications"
+    ],
+    "The Bowyer-Watson Algorithm": []
+   },
+   "title": "Bowyer–Watson algorithm",
+   "wikidata": []
+  },
+  "Chan's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, <b>Chan's algorithm</b>, named after Timothy M. Chan, is an optimal output-sensitive algorithm to compute the convex hull of a set <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math> of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> points, in 2- or 3-dimensional space. \nThe algorithm takes <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>h</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math> is the number of vertices of the output (the convex hull). In the planar case, the algorithm combines an <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> algorithm (Graham scan, for example) with Jarvis march (<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>h</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>), in order to obtain an optimal <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>h</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time. Chan's algorithm is notable because it is much simpler than the Kirkpatrick–Seidel algorithm, and it naturally extends to 3-dimensional space. This paradigm has been independently developed by Frank Nielsen in his Ph.D. thesis.",
+   "missing": false,
+   "qid": "Q2025538",
+   "redirects": {
+    "Chan algorithm": [],
+    "Chan's Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Timothy Chan's algorithm": []
+   },
+   "title": "Chan's algorithm",
+   "wikidata": []
+  },
+  "Cohen–Sutherland algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, the <b>Cohen–Sutherland algorithm</b> is an algorithm used for line clipping. The algorithm divides a two-dimensional space into 9 regions and then efficiently determines the lines and portions of lines that are visible in the central region of interest (the viewport).",
+   "missing": false,
+   "qid": "Q1934994",
+   "redirects": {
+    "Cohen-Sutherland": [
+     "Redirects from modifications"
+    ],
+    "Cohen-Sutherland algorithm": [
+     "Redirects from modifications"
+    ],
+    "Cohen-Sutherland clipping algorithm": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Cohen-Sutherland line clipping algorithm": [],
+    "Cohen–Sutherland": [],
+    "Cohen–Sutherland clipping algorithm": [],
+    "Sutherland-Cohen algorithm": [],
+    "Sutherland–Cohen algorithm": []
+   },
+   "title": "Cohen–Sutherland algorithm",
+   "wikidata": []
+  },
+  "Cone algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, the <b>cone algorithm</b> is an algorithm for identifying the particles that are near the surface of an object composed of discrete particles.  Its applications include computational surface science and computational nanoscience. The cone algorithm was first described in a publication about nanogold in 2005.",
+   "missing": false,
+   "qid": "Q5159461",
+   "redirects": {},
+   "title": "Cone algorithm",
+   "wikidata": []
+  },
+  "Convex hull algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Algorithms that construct convex hulls of various objects have a broad range of applications in mathematics and computer science.",
+   "missing": false,
+   "qid": "Q5166520",
+   "redirects": {
+    "Convex hull algorithm": [
+     "Redirects to plurals"
+    ]
+   },
+   "title": "Convex hull algorithms",
+   "wikidata": []
+  },
+  "Cyrus–Beck algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, the <b>Cyrus–Beck algorithm</b> is a generalized algorithm for line clipping. It was designed to be more efficient than the Cohen–Sutherland algorithm, which uses repetitive clipping.  Cyrus–Beck is a general algorithm and can be used with a convex polygon clipping window, unlike Cohen-Sutherland, which can be used only on a rectangular clipping area.",
+   "missing": false,
+   "qid": "Q5201169",
+   "redirects": {
+    "Cyrus beck algorithm": [],
+    "Cyrus-Beck": [],
+    "Cyrus-Beck algorithm": [
+     "Redirects from modifications"
+    ],
+    "Cyrus-Beck line clipping algorithm": [],
+    "Cyrus–Beck": []
+   },
+   "title": "Cyrus–Beck algorithm",
+   "wikidata": []
+  },
+  "De Boor's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the mathematical subfield of numerical analysis, <b>de Boor's algorithm</b> is a polynomial-time and numerically stable algorithm for evaluating spline curves in B-spline form. It is a generalization of de Casteljau's algorithm for Bézier curves. The algorithm was devised by German-American mathematician Carl R. de Boor.  Simplified, potentially faster variants of the de Boor algorithm have been created but they suffer from comparatively lower stability.",
+   "missing": false,
+   "qid": "Q5244271",
+   "redirects": {
+    "De Boor algorithm": []
+   },
+   "title": "De Boor's algorithm",
+   "wikidata": []
+  },
+  "De Casteljau's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the mathematical field of numerical analysis, <b>De Casteljau's algorithm</b> is a recursive method to evaluate polynomials in Bernstein form or Bézier curves, named after its inventor Paul de Casteljau. De Casteljau's algorithm can also be used to split a single Bézier curve into two Bézier curves at an arbitrary parameter value.",
+   "missing": false,
+   "qid": "Q1179419",
+   "redirects": {
+    "De Casteljau algorithm": []
+   },
+   "title": "De Casteljau's algorithm",
+   "wikidata": []
+  },
+  "Delaunay tessellation field estimator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Delaunay tessellation field estimator (DTFE)</b>, (or <b>Delone tessellation field estimator (DTFE)</b>) is a mathematical tool for reconstructing a volume-covering and continuous density or intensity field from a discrete point set. The DTFE has various astrophysical applications, such as the analysis of  numerical simulations of cosmic structure formation, the mapping of the large-scale structure of the universe and improving computer simulation programs of cosmic structure formation. It has been developed by Willem Schaap and Rien van de Weijgaert. The main advantage of the DTFE is that it automatically adapts to (strong) variations in density and geometry. It is therefore very well suited for studies of the large scale galaxy distribution.",
+   "missing": false,
+   "qid": "Q5253187",
+   "redirects": {
+    "DFTE": [],
+    "DTFE": [
+     "Redirects from initialisms"
+    ],
+    "Dtfe": []
+   },
+   "title": "Delaunay tessellation field estimator",
+   "wikidata": [
+    "DTFE"
+   ]
+  },
+  "Delaunay triangulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, a <b>Delaunay triangulation</b> or <b>Delone triangulation</b> of a set of points in the plane subdivides their convex hull into triangles whose circumcircles do not contain any of the points; that is, each circumcircle has its generating points on its circumference, but all other points in the set are outside of it. This maximizes the size of the smallest angle in any of the triangles, and tends to avoid sliver triangles.",
+   "missing": false,
+   "qid": "Q192445",
+   "redirects": {
+    "Applications of Delaunay triangulation": [
+     "Redirects to sections"
+    ],
+    "Delaunay Triangulation": [
+     "Redirects from other capitalisations"
+    ],
+    "Delaunay algorithm": [],
+    "Delaunay cell": [],
+    "Delaunay tessellation": [],
+    "Delone triangulation": [],
+    "Thiessen triangulation": []
+   },
+   "title": "Delaunay triangulation",
+   "wikidata": [
+    "Delone triangulation"
+   ]
+  },
+  "Even–odd rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>even–odd rule</b> is an algorithm implemented in vector-based graphic software, like the PostScript language and Scalable Vector Graphics (SVG), which determines how a graphical shape with more than one closed outline will be filled. Unlike the nonzero-rule algorithm, this algorithm will alternatively color and leave uncolored shapes defined by nested closed paths irrespective of their winding.",
+   "missing": false,
+   "qid": "Q5416794",
+   "redirects": {
+    "Even-odd rule": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Even–odd rule",
+   "wikidata": []
+  },
+  "Farthest-first traversal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, the <b>farthest-first traversal</b> of a compact metric space is a sequence of points in the space, where the first point is selected arbitrarily and each successive point is as far as possible from the set of previously-selected points. The same concept can also be applied to a finite set of geometric points, by restricting the selected points to belong to the set or equivalently by considering the finite metric space generated by these points. For a finite metric space or finite set of geometric points, the resulting sequence forms a permutation of the points, also known as the <b>greedy permutation</b>.",
+   "missing": false,
+   "qid": "Q25052826",
+   "redirects": {},
+   "title": "Farthest-first traversal",
+   "wikidata": []
+  },
+  "Fortune's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fortune's algorithm</b> is a sweep line algorithm for generating a Voronoi diagram from a set of points in a plane using O(<i>n</i> log <i>n</i>) time and O(<i>n</i>) space. It was originally published by Steven Fortune in 1986 in his paper \"A sweepline algorithm for Voronoi diagrams.\"",
+   "missing": false,
+   "qid": "Q5472844",
+   "redirects": {
+    "Fortune's Algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Fortune's algorithm",
+   "wikidata": []
+  },
+  "Geometric hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>geometric hashing</b> is a method for efficiently finding two-dimensional objects represented by discrete points that have undergone an affine transformation, though extensions exist to other object representations and transformations. In an off-line step, the objects are encoded by treating each pair of points as a geometric basis. The remaining points can be represented in an invariant fashion with respect to this basis using two parameters. For each point, its quantized transformed coordinates are stored in the hash table as a key, and indices of the basis points as a value. Then a new pair of basis points is selected, and the process is repeated. In the on-line (recognition) step, randomly selected pairs of data points are considered as candidate bases. For each candidate basis, the remaining data points are encoded according to the basis and possible correspondences from the object are found in the previously constructed table. The candidate basis is accepted if a sufficiently large number of the data points index a consistent object basis.",
+   "missing": false,
+   "qid": "Q5535489",
+   "redirects": {},
+   "title": "Geometric hashing",
+   "wikidata": []
+  },
+  "Gift wrapping algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, the <b>gift wrapping algorithm</b> is an algorithm for computing the convex hull of a given set of points.",
+   "missing": false,
+   "qid": "Q2990379",
+   "redirects": {
+    "Gift-wrapping algorithm": [],
+    "Jarvis Algorithm": [],
+    "Jarvis march": [],
+    "Jarvis's march": []
+   },
+   "title": "Gift wrapping algorithm",
+   "wikidata": [
+    "Jarvis march"
+   ]
+  },
   "Gilbert–Johnson–Keerthi distance algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -18,6 +308,477 @@
    "title": "Gilbert–Johnson–Keerthi distance algorithm",
    "wikidata": []
   },
+  "Graham scan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Graham's scan</b> is a method of finding the convex hull of a finite set of points in the plane with time complexity O(<i>n</i> log <i>n</i>). It is named after Ronald Graham, who published the original algorithm in 1972. The algorithm finds all vertices of the convex hull ordered along its boundary. It uses a stack to detect and remove concavities in the boundary efficiently.",
+   "missing": false,
+   "qid": "Q914780",
+   "redirects": {
+    "Graham Scan": [
+     "Redirects from other capitalisations"
+    ],
+    "Graham's algorithm": [],
+    "Graham's scan": []
+   },
+   "title": "Graham scan",
+   "wikidata": [
+    "Graham's scan"
+   ]
+  },
+  "Grassfire transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In image processing, the <b>grassfire transform</b> is the computation of the distance from a pixel to the border of a region. It can be described as \"setting fire\" to the borders of an image region to yield descriptors such as the region's skeleton or medial axis. Harry Blum introduced the concept in 1967.",
+   "missing": false,
+   "qid": "Q5597519",
+   "redirects": {
+    "Grassfire Transform": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Grassfire transform",
+   "wikidata": []
+  },
+  "Greedy geometric spanner": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, a <b>greedy geometric spanner</b> is an undirected graph whose distances approximate the Euclidean distances among a finite set of points in a Euclidean space. The vertices of the graph represent these points. The edges of the spanner are selected by a greedy algorithm that includes an edge whenever its two endpoints are not connected by a short path of shorter edges. The greedy spanner was first described in the PhD thesis of Gautam Das and conference paper and subsequent journal paper by Ingo Althöfer et al. These sources also credited Marshall Bern (unpublished) with the independent discovery of the same construction.",
+   "missing": false,
+   "qid": "Q60792215",
+   "redirects": {},
+   "title": "Greedy geometric spanner",
+   "wikidata": []
+  },
+  "Greedy triangulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>greedy triangulation</b> is a method to compute a polygon triangulation or a point set triangulation using a greedy algorithm, which adds edges one by one to the solution in strict increasing order by length, with the condition that an edge cannot cut a previously inserted edge.",
+   "missing": false,
+   "qid": "Q28811699",
+   "redirects": {},
+   "title": "Greedy triangulation",
+   "wikidata": []
+  },
+  "Greiner–Hormann clipping algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Greiner-Hormann algorithm</b> is used in computer graphics for polygon clipping. It performs better than the Vatti clipping algorithm, but cannot handle degeneracies. It can process both self-intersecting and non-convex polygons. It can be trivially generalized to compute other Boolean operations on polygons, such as union and difference.",
+   "missing": false,
+   "qid": "Q17083989",
+   "redirects": {
+    "Greiner-Hormann clipping algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Greiner–Hormann clipping algorithm",
+   "wikidata": []
+  },
+  "Jump flooding algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>jump flooding algorithm</b> (<b>JFA</b>) is a flooding algorithm used in the construction of Voronoi diagrams and distance transforms. The JFA was introduced by Rong Guodong at an ACM symposium in 2006.",
+   "missing": false,
+   "qid": "Q108489084",
+   "redirects": {
+    "Jump Flooding Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Jump-flood algorithm": []
+   },
+   "title": "Jump flooding algorithm",
+   "wikidata": []
+  },
+  "Jump-and-Walk algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jump-and-Walk</b> is an algorithm for point location in triangulations (though most of the theoretical analysis were performed in 2D and 3D random Delaunay triangulations). Surprisingly, the algorithm does not need any preprocessing or complex data structures except some simple representation of the triangulation itself. The predecessor of Jump-and-Walk was due to Lawson (1977) and Green and Sibson (1978), which picks a random starting point S and then walks from S toward the query point Q one triangle at a time. But no theoretical analysis was known for these predecessors until after mid-1990s.",
+   "missing": false,
+   "qid": "Q6311028",
+   "redirects": {},
+   "title": "Jump-and-Walk algorithm",
+   "wikidata": []
+  },
+  "Kabsch algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Kabsch algorithm</b>, also known as the <b>Kabsch-Umeyama algorithm</b>, named after Wolfgang Kabsch and Shinji Umeyama, is a method for calculating the optimal rotation matrix that minimizes the RMSD (root mean squared deviation) between two paired sets of points. It is useful for point-set registration in computer graphics, and in cheminformatics and bioinformatics to compare molecular and protein structures (in particular, see root-mean-square deviation (bioinformatics)).",
+   "missing": false,
+   "qid": "Q6344361",
+   "redirects": {
+    "Kabsch-Umeyama algorithm": []
+   },
+   "title": "Kabsch algorithm",
+   "wikidata": []
+  },
+  "Kinetic convex hull": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>kinetic convex hull</b> data structure is a kinetic data structure that maintains the convex hull of a set of continuously moving points. It should be distinguished from dynamic convex hull data structures, which handle points undergoing discrete changes such as insertions or deletions of points rather than continuous motion.",
+   "missing": false,
+   "qid": "Q6410774",
+   "redirects": {
+    "Kinetic Convex Hull": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Kinetic convex hull",
+   "wikidata": []
+  },
+  "Kinetic smallest enclosing disk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>kinetic smallest enclosing disk</b> data structure is a kinetic data structure that maintains the smallest enclosing disk of a set of moving points.",
+   "missing": false,
+   "qid": "Q6410799",
+   "redirects": {},
+   "title": "Kinetic smallest enclosing disk",
+   "wikidata": []
+  },
+  "Laplacian smoothing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Laplacian smoothing</b> is an algorithm to smooth a polygonal mesh. For each vertex in a mesh, a new position is chosen based on local information (such as the position of neighbours) and the vertex is moved there. In the case that a mesh is topologically a rectangular grid (that is, each internal vertex is connected to four neighbours) then this operation produces the Laplacian of the mesh.",
+   "missing": false,
+   "qid": "Q6488267",
+   "redirects": {},
+   "title": "Laplacian smoothing",
+   "wikidata": []
+  },
+  "Liang–Barsky algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, the <b>Liang–Barsky algorithm</b> (named after You-Dong Liang and Brian A. Barsky) is a line clipping algorithm first published in early 1984. The Liang–Barsky algorithm uses the parametric equation of a line and inequalities describing the range of the clipping window to determine the intersections between the line and the clip window. With these intersections, it knows which portion of the line should be drawn. So this algorithm is significantly more efficient than Cohen–Sutherland. The idea of the Liang–Barsky clipping algorithm is to do as much testing as possible before computing line intersections.",
+   "missing": false,
+   "qid": "Q606795",
+   "redirects": {
+    "Liang-Barsky": [
+     "Redirects from modifications"
+    ],
+    "Liang-Barsky algorithm": [
+     "Redirects from modifications"
+    ],
+    "Liang–Barsky": []
+   },
+   "title": "Liang–Barsky algorithm",
+   "wikidata": []
+  },
+  "Lloyd's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In electrical engineering and computer science, <b>Lloyd's algorithm</b>, also known as <b>Voronoi iteration</b> or relaxation, is an algorithm named after Stuart P. Lloyd for finding evenly spaced sets of points in subsets of Euclidean spaces and partitions of these subsets into well-shaped and uniformly sized convex cells.  Like the closely related <i>k</i>-means clustering algorithm, it repeatedly finds the centroid of each set in the partition and then re-partitions the input according to which of these centroids is closest. In this setting, the mean operation is an integral over a region of space, and the nearest centroid operation results in Voronoi diagrams.",
+   "missing": false,
+   "qid": "Q2835805",
+   "redirects": {
+    "Lloyd's Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Lloyds algorithm": [
+     "Redirects from modifications"
+    ],
+    "Voronoi iteration": []
+   },
+   "title": "Lloyd's algorithm",
+   "wikidata": [
+    "Voronoi iteration"
+   ]
+  },
+  "Marching cubes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Marching cubes</b> is a computer graphics algorithm, published in the 1987 SIGGRAPH proceedings by Lorensen and Cline, for extracting a polygonal mesh of an isosurface from a three-dimensional discrete scalar field (the elements of which are sometimes called voxels). The applications of this algorithm are mainly concerned with medical visualizations such as CT and MRI scan data images, and special effects or 3-D modelling with what is usually called metaballs or other metasurfaces. The marching cubes algorithm is meant to be used for 3-D; the 2-D version of this algorithm is called the marching squares algorithm.",
+   "missing": false,
+   "qid": "Q1886184",
+   "redirects": {
+    "Marching cubes algorithm": []
+   },
+   "title": "Marching cubes",
+   "wikidata": []
+  },
+  "Marching squares": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>marching squares</b> is an algorithm that generates contours for a two-dimensional scalar field (rectangular array of individual numerical values). A similar method can be used to contour 2D triangle meshes.",
+   "missing": false,
+   "qid": "Q1408282",
+   "redirects": {
+    "Marching squares algorithm": [],
+    "Meandering triangles": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Marching squares",
+   "wikidata": []
+  },
+  "Marching tetrahedra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Marching tetrahedra</b> is an algorithm in the field of computer graphics to render implicit surfaces. It clarifies a minor ambiguity problem of the marching cubes algorithm with some cube configurations. It was originally introduced in 1991.",
+   "missing": false,
+   "qid": "Q3289761",
+   "redirects": {
+    "Marching Tetrahedrons": [
+     "Redirects from other capitalisations"
+    ],
+    "Marching tetrahedron": [],
+    "Marching tetrahedrons": []
+   },
+   "title": "Marching tetrahedra",
+   "wikidata": []
+  },
+  "Marching triangles": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, the problem of transforming a cloud of points on the surface of a three-dimensional object into a polygon mesh for the object can be solved by a technique called <b>marching triangles</b>. This provides a faster alternative to other methods for the same problem of surface reconstruction, based on Delaunay triangulation.",
+   "missing": false,
+   "qid": "Q6757018",
+   "redirects": {},
+   "title": "Marching triangles",
+   "wikidata": []
+  },
+  "Minkowski Portal Refinement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Minkowski Portal Refinement</b> collision detection algorithm is a technique for determining whether two convex shapes overlap.",
+   "missing": false,
+   "qid": "Q6867860",
+   "redirects": {
+    "XenoCollide": []
+   },
+   "title": "Minkowski Portal Refinement",
+   "wikidata": []
+  },
+  "Monotone polygon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In geometry, a polygon <span>P</span> in the plane is called <b>monotone</b> with respect to a straight line <span>L</span>, if every line orthogonal to <span>L</span> intersects the boundary of <span>P</span> at most twice.",
+   "missing": false,
+   "qid": "Q4925424",
+   "redirects": {},
+   "title": "Monotone polygon",
+   "wikidata": []
+  },
+  "Möller–Trumbore intersection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Möller–Trumbore ray-triangle intersection algorithm</b>, named after its inventors Tomas Möller and Ben Trumbore, is a fast method for calculating the intersection of a ray and a triangle in three dimensions without needing precomputation of the plane equation of the plane containing the triangle. Among other uses, it can be used in computer graphics to implement ray tracing computations involving triangle meshes.",
+   "missing": false,
+   "qid": "Q17133310",
+   "redirects": {
+    "Moller-Trumbore intersection algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Moller–Trumbore intersection algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Möller-Trumbore algorithm": [],
+    "Möller-Trumbore intersection": [],
+    "Möller-Trumbore intersection algorithm": [
+     "Redirects from modifications"
+    ],
+    "Möller-Trumbore ray-triangle intersection algorithm": []
+   },
+   "title": "Möller–Trumbore intersection algorithm",
+   "wikidata": []
+  },
+  "Newell's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Newell's Algorithm</b> is a 3D computer graphics procedure for elimination of polygon cycles in the depth sorting required in hidden-surface removal. It was proposed in 1972 by brothers Martin Newell and Dick Newell, and Tom Sancha, while all three were working at CADCentre.",
+   "missing": false,
+   "qid": "Q1191935",
+   "redirects": {
+    "Newell algorithm": []
+   },
+   "title": "Newell's algorithm",
+   "wikidata": []
+  },
+  "Newest vertex bisection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Newest Vertex Bisection</b> is an algorithmic method to locally refine triangulations. It is widely used in computational science, numerical simulation, and computer graphics. The advantage of newest vertex bisection is that it allows local refinement of triangulations without degenerating the shape of the triangles after repeated usage.",
+   "missing": false,
+   "qid": "Q60792638",
+   "redirects": {},
+   "title": "Newest vertex bisection",
+   "wikidata": []
+  },
+  "Nicholl–Lee–Nicholl algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, the <b>Nicholl–Lee–Nicholl</b> algorithm is a fast algorithm for line clipping that reduces the chances of clipping a single line segment multiple times, as may happen in the Cohen–Sutherland algorithm.",
+   "missing": false,
+   "qid": "Q17117009",
+   "redirects": {
+    "Nicholl-Lee-Nicholl": [
+     "Redirects from modifications"
+    ],
+    "Nicholl-Lee-Nicholl algorithm": [
+     "Redirects from modifications"
+    ],
+    "Nicholl–Lee–Nicholl": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Nicholl–Lee–Nicholl algorithm",
+   "wikidata": []
+  },
+  "Nonzero-rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In two-dimensional computer graphics, the <b>non-zero winding rule</b> is a means of determining whether a given point falls within an enclosed curve. Unlike the similar even-odd rule, it relies on knowing the direction of stroke for each part of the curve.",
+   "missing": false,
+   "qid": "Q7049658",
+   "redirects": {},
+   "title": "Nonzero-rule",
+   "wikidata": []
+  },
+  "Paden–Kahan subproblems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Paden–Kahan subproblems</b> are a set of solved geometric problems which occur frequently in inverse kinematics of common robotic manipulators. Although the set of problems is not exhaustive, it may be used to simplify inverse kinematic analysis for many industrial robots. Beyond the three classical subproblems several others have been proposed.",
+   "missing": false,
+   "qid": "Q55080140",
+   "redirects": {
+    "Paden-Kahan subproblems": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Paden–Kahan subproblems",
+   "wikidata": []
+  },
+  "Polygon triangulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, <b>polygon triangulation</b> is the partition of a polygonal area (simple polygon) <span>P</span> into a set of triangles, i.e., finding a set of triangles with pairwise non-intersecting interiors whose union is <span>P</span>.",
+   "missing": false,
+   "qid": "Q3045660",
+   "redirects": {
+    "Computational complexity of polygon triangulation": [
+     "Redirects to sections"
+    ],
+    "Ear clipping": [],
+    "Polygon division": []
+   },
+   "title": "Polygon triangulation",
+   "wikidata": []
+  },
+  "Progressive-iterative approximation method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>progressive-iterative approximation method</b> is an iterative method of data fitting with geometric meanings. Given a set of data points to be fitted, the method obtains a series of fitting curves (or surfaces) by iteratively updating the control points, and the limit curve (surface) can interpolate or approximate the given data points. It avoids solving a linear system of equations directly and allows flexibility in adding constraints during the iterative process. Therefore, it has been widely used in geometric design and related fields.",
+   "missing": false,
+   "qid": "Q129251832",
+   "redirects": {},
+   "title": "Progressive-iterative approximation method",
+   "wikidata": []
+  },
+  "Prune and search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Prune and search</b> is a method of solving optimization problems suggested by Nimrod Megiddo in 1983.",
+   "missing": false,
+   "qid": "Q7253034",
+   "redirects": {},
+   "title": "Prune and search",
+   "wikidata": [
+    "decimation"
+   ]
+  },
+  "Quickhull": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quickhull</b> is a method of computing the convex hull of a finite set of points in <i>n</i>-dimensional space. It uses a divide and conquer approach similar to that of quicksort, from which its name derives. Its worst case time complexity for 2-dimensional and 3-dimensional space is <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, but when the input precision is restricted to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> bits, its worst case time complexity is conjectured to be <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>r</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> is the number of input points and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi></mstyle></mrow></math> is the number of processed points (up to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>).",
+   "missing": false,
+   "qid": "Q2123073",
+   "redirects": {
+    "Quick hull": [
+     "Redirects from modifications"
+    ],
+    "QuickHull": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Quickhull",
+   "wikidata": []
+  },
+  "Ramer–Douglas–Peucker algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Ramer–Douglas–Peucker algorithm</b>, also known as the <b>Douglas–Peucker algorithm</b> and <b>iterative end-point fit algorithm</b>, is an algorithm that decimates a curve composed of line segments to a similar curve with fewer points. It was one of the earliest successful algorithms developed for cartographic generalization. It produces the most accurate generalization, but it is also more time-consuming.",
+   "missing": false,
+   "qid": "Q1251950",
+   "redirects": {
+    "Douglas-Peucker algorithm": [
+     "Redirects from alternative names"
+    ],
+    "Douglas–Peucker algorithm": [],
+    "RDP Algorithm": [],
+    "Ramer-Douglas-Peucker": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Ramer-Douglas-Peucker algorithm": [
+     "Redirects from modifications"
+    ],
+    "Ramer–Douglas–Peucker": [],
+    "Split-and-merge algorithm": []
+   },
+   "title": "Ramer–Douglas–Peucker algorithm",
+   "wikidata": [
+    "Douglas–Peucker algorithm",
+    "iterative end-point fit algorithm"
+   ]
+  },
+  "Ray casting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ray casting</b> is the methodological basis for 3D CAD/CAM solid modeling and image rendering. It is essentially the same as ray tracing for computer graphics where virtual light rays are \"cast\" or \"traced\" on their path from the focal point of a camera through each pixel in the camera sensor to determine what is visible along the ray in the 3D scene.",
+   "missing": false,
+   "qid": "Q1940131",
+   "redirects": {
+    "Ray cast": [],
+    "Ray shooting": [],
+    "Ray-casting": [],
+    "Ray-intersection test": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Raycasting": []
+   },
+   "title": "Ray casting",
+   "wikidata": []
+  },
+  "Rotating calipers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, the method of <b>rotating calipers</b> is an algorithm design technique that can be used to solve optimization problems including finding the width or diameter of a set of points.",
+   "missing": false,
+   "qid": "Q6112703",
+   "redirects": {},
+   "title": "Rotating calipers",
+   "wikidata": []
+  },
+  "Ruppert's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mesh generation, <b>Delaunay refinements</b> are algorithms for mesh generation based on the principle of adding Steiner points to the geometry of an input to be meshed, in a way that causes the Delaunay triangulation or constrained Delaunay triangulation of the augmented input to meet the quality requirements of the meshing application.",
+   "missing": false,
+   "qid": "Q105742691",
+   "redirects": {
+    "Chew's second algorithm": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Delaunay Refinement": [
+     "Redirects from moves"
+    ],
+    "Ruppert's algorithm": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Delaunay refinement",
+   "wikidata": []
+  },
   "Seidel's algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -27,15 +788,355 @@
    "redirects": {},
    "title": "Seidel's algorithm",
    "wikidata": []
+  },
+  "Slab method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, the <b>slab method</b> is an algorithm used to solve the ray-box intersection problem in case of an axis-aligned bounding box (AABB), i.e. to determine the intersection points between a ray and the box. Due to its efficient nature, that can allow for a branch-free implementation, it is widely used in computer graphics applications.",
+   "missing": false,
+   "qid": "Q121223724",
+   "redirects": {},
+   "title": "Slab method",
+   "wikidata": []
+  },
+  "Smallest-circle problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>smallest-circle problem</b> (also known as <b>minimum covering circle problem</b>, <b>bounding circle problem</b>, <b>least bounding circle problem</b>, <b>smallest enclosing circle problem</b>) is a computational geometry problem of computing the smallest circle that contains all of a given set of points in the Euclidean plane. The corresponding problem in <i>n</i>-dimensional space, the smallest bounding sphere problem, is to compute the smallest <i>n</i>-sphere that contains all of a given set of points. The smallest-circle problem was initially proposed by the English mathematician James Joseph Sylvester in 1857.",
+   "missing": false,
+   "qid": "Q2591189",
+   "redirects": {
+    "Bounding circle": [],
+    "Minimal bounding circle": [],
+    "Minimal enclosing circle": [],
+    "Smallest circle problem": [],
+    "Smallest enclosing circle": [],
+    "Welzl's algorithm": []
+   },
+   "title": "Smallest-circle problem",
+   "wikidata": [
+    "minimum covering circle problem"
+   ]
+  },
+  "Sutherland–Hodgman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Sutherland–Hodgman algorithm</b> is an algorithm used for clipping polygons. It works by extending each line of the convex <i>clip polygon</i> in turn and selecting only vertices from the <i>subject polygon</i> that are on the visible side.",
+   "missing": false,
+   "qid": "Q1808181",
+   "redirects": {
+    "Sutherland hodgman": [],
+    "Sutherland-Hodgeman": [],
+    "Sutherland-Hodgman": [],
+    "Sutherland-Hodgman algorithm": [
+     "Redirects from modifications"
+    ],
+    "Sutherland-Hodgman clipping algorithm": [],
+    "Sutherland–Hodgman": [],
+    "Sutherland–Hodgman clipping algorithm": []
+   },
+   "title": "Sutherland–Hodgman algorithm",
+   "wikidata": []
+  },
+  "Sweep line algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational geometry, a <b>sweep line algorithm</b> or <b>plane sweep algorithm</b> is an algorithmic paradigm that uses a conceptual <i>sweep line</i> or <i>sweep surface</i> to solve various problems in Euclidean space. It is one of the critical techniques in computational geometry.",
+   "missing": false,
+   "qid": "Q2372426",
+   "redirects": {
+    "Generalizations of the sweep line algorithm": [
+     "Redirects to sections"
+    ],
+    "Line sweep algorithm": [],
+    "Plane sweep": [],
+    "Sweep line": [],
+    "Sweepline": [],
+    "Sweepline algorithm": []
+   },
+   "title": "Sweep line algorithm",
+   "wikidata": [
+    "plane sweep algorithm"
+   ]
+  },
+  "Vatti clipping algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Vatti clipping algorithm</b> is used in computer graphics. It was proposed by Bala R Vatti, who worked at Calcomp and Hewlett-Packard in the 1990s and proposed the algorithm in the Communications of the ACM Journal in 1992.",
+   "missing": false,
+   "qid": "Q7917212",
+   "redirects": {},
+   "title": "Vatti clipping algorithm",
+   "wikidata": []
+  },
+  "Visvalingam–Whyatt algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Visvalingam–Whyatt algorithm</b>, or simply the <b>Visvalingam algorithm</b>, is an algorithm that decimates a curve composed of line segments to a similar curve with fewer points, primarily for usage in cartographic generalisation.",
+   "missing": false,
+   "qid": "Q104845351",
+   "redirects": {
+    "Visvalingam-Whyatt algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Visvalingam–Whyatt algorithm",
+   "wikidata": []
+  },
+  "Weiler–Atherton clipping algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Weiler–Atherton</b> is a polygon-clipping algorithm. It is used in areas like computer graphics and games development where clipping of polygons is needed. It allows clipping of a <i>subject or candidate polygon</i> by an arbitrarily shaped <i>clipping polygon/area/region</i>.",
+   "missing": false,
+   "qid": "Q2555624",
+   "redirects": {
+    "Weiler atherton": [],
+    "Weiler-Atherton": [],
+    "Weiler-Atherton clipping algorithm": [
+     "Redirects from modifications"
+    ],
+    "Weiler–Atherton": []
+   },
+   "title": "Weiler–Atherton clipping algorithm",
+   "wikidata": []
   }
  },
  "names": {
+  "Badouel ray-triangle intersection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Best-bin-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Best bin first"
+  },
+  "Bitonic TSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Catmull–Clark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Catmull–Clark subdivision surface"
+  },
+  "Cohen–Sutherland clipping algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cohen–Sutherland algorithm"
+  },
+  "Cyrus-Beck line clipping algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyrus–Beck algorithm"
+  },
+  "DFTE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delaunay tessellation field estimator"
+  },
+  "Delone tessellation field estimator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GJPT triangulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Graham's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graham scan"
+  },
+  "Jarvis Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gift wrapping algorithm"
+  },
+  "Jump-flood algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jump flooding algorithm"
+  },
+  "Kabsch-Umeyama algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kabsch algorithm"
+  },
+  "Line sweep algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sweep line algorithm"
+  },
+  "Martínez–Rueda–Feito": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Möller–Trumbore ray-triangle intersection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Optimal bitonic tour": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bitonic tour"
+  },
+  "PIA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Pia"
+  },
+  "Ray cast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray casting"
+  },
+  "Ray shooting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray casting"
+  },
+  "Ray-intersection test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Ray casting"
+  },
+  "SAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SAP"
+  },
+  "SAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SAT"
+  },
   "Seidel's algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Seidel's algorithm"
+  },
+  "Split-and-merge algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ramer–Douglas–Peucker algorithm"
+  },
+  "Sutherland-Cohen algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cohen–Sutherland algorithm"
+  },
+  "Sutherland-Hodgeman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sutherland–Hodgman algorithm"
+  },
+  "Sutherland-Hodgman clipping algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sutherland–Hodgman algorithm"
+  },
+  "Timothy Chan's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chan's algorithm"
+  },
+  "Voronoi iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lloyd's algorithm"
+  },
+  "XenoCollide": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minkowski Portal Refinement"
+  },
+  "greedy permutation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "iterative end-point fit algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

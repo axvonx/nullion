@@ -52,7 +52,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - WeTTY (auto)
 - wsltty (auto)
 - Kermit (auto)
-- IBM Personal Communications (auto)
+- IBM Personal Communications | IBM PCOMM (auto)
 - Termius | https://termius.com (auto)
 - Minicom (auto)
 
@@ -107,7 +107,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - RUMBA (auto)
 - yeahconsole (auto)
 - GTKTerm (auto)
-- HyperACCESS (auto)
+- HyperACCESS | HyperTerm (auto)
 - ZTerm (auto)
 - hterm | Chrome OS terminal (auto)
 - xvt (auto)

@@ -1,12 +1,1188 @@
 {
- "articles": {},
+ "articles": {
+  "Apache HTTP Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Apache HTTP Server</b> is a free and open-source cross-platform web server, released under the Apache License 2.0. It is developed and maintained by a community of developers, sponsored by the Apache Software Foundation.",
+   "missing": false,
+   "qid": "Q11354",
+   "redirects": {
+    "A patchy server": [],
+    "Apache (HTTP server)": [],
+    "Apache (computing)": [],
+    "Apache (server)": [],
+    "Apache (web server)": [
+     "Redirects from colloquial names"
+    ],
+    "Apache (webserver)": [],
+    "Apache 1.3": [],
+    "Apache 2.2": [
+     "Redirects from incomplete names"
+    ],
+    "Apache 2.4": [],
+    "Apache HTTP": [],
+    "Apache HTTP server": [
+     "Redirects from other capitalisations"
+    ],
+    "Apache HTTPD": [],
+    "Apache HTTPd": [
+     "Redirects from short names"
+    ],
+    "Apache Server": [],
+    "Apache WWW Server": [],
+    "Apache Web Server": [
+     "Redirects from moves"
+    ],
+    "Apache Web server": [],
+    "Apache Webserver": [],
+    "Apache http": [],
+    "Apache http server": [
+     "Redirects from other capitalisations"
+    ],
+    "Apache httpd": [
+     "Redirects from short names"
+    ],
+    "Apache server": [],
+    "Apache web server": [],
+    "Apache webserver": [
+     "Redirects with old history"
+    ],
+    "Apache2": [],
+    "Apache2ctl": [],
+    "Apachectl": [],
+    "Httpd.conf": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Stronghold (software)": [
+     "Redirects from merges"
+    ],
+    "Www-data": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Apache HTTP Server",
+   "wikidata": [
+    "Apache webserver",
+    "Apache web server",
+    "Apache",
+    "httpd"
+   ]
+  },
+  "Avahi (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Avahi</b> is a free zero-configuration networking (zeroconf) implementation, including a system for multicast DNS and DNS Service Discovery. It is licensed under the GNU Lesser General Public License (LGPL).",
+   "missing": false,
+   "qid": "Q609064",
+   "redirects": {
+    "Avahi (network framework)": []
+   },
+   "title": "Avahi (software)",
+   "wikidata": []
+  },
+  "BIND": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BIND</b> (<span></span>) is a suite of software for interacting with the Domain Name System (DNS). Its most prominent component, <b>named</b> (pronounced <i>name-dee</i>: <span></span>, short for <i>name daemon</i>), performs both of the main DNS server roles, acting as an authoritative name server for DNS zones and as a recursive resolver in the network. As of 2015, it is the most widely used domain name server software, and is the <i>de facto</i> standard on Unix-like operating systems. Also contained in the suite are various administration tools such as nsupdate and dig, and a DNS resolver interface library.",
+   "missing": false,
+   "qid": "Q41540",
+   "redirects": {
+    "BIND 9": [
+     "Redirects from long names"
+    ],
+    "BIND9": [
+     "Redirects from long names"
+    ],
+    "Berkeley Internet Name Domain": [
+     "Redirects to acronyms"
+    ],
+    "Bind9": [],
+    "Bundy (DNS server)": [],
+    "Bundy (software)": [],
+    "DNS/BIND": [
+     "Redirects with old history"
+    ],
+    "ISC BIND": [],
+    "Named (computing)": [],
+    "Rndc": []
+   },
+   "title": "BIND",
+   "wikidata": [
+    "named",
+    "Berkeley Internet Name Domain",
+    "BIND9"
+   ]
+  },
+  "CUPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CUPS</b> (formerly an acronym for <b>Common UNIX Printing System</b>) is a modular printing system for Unix-like computer operating systems which enables a computer to act as a print server. A computer running CUPS is a host that can accept print jobs from client computers, process them, and send them to the appropriate printer.",
+   "missing": false,
+   "qid": "Q868171",
+   "redirects": {
+    "C Unix Printing System": [],
+    "CUPS (software)": [],
+    "CUPS.org": [],
+    "CUPS/Proposed baseline": [],
+    "Common UNIX Printing System": [
+     "Redirects to acronyms"
+    ],
+    "Common Unix Printing System": [
+     "Redirects from former names",
+     "Redirects from long names",
+     "Redirects from moves"
+    ],
+    "Common Unix Printing System/Proposed baseline": [],
+    "Common Unix Printing System/Stable2": [],
+    "CommonUnixPrintingSystem": [],
+    "Cups-pdf": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Cups.org": [],
+    "Cupsd": []
+   },
+   "title": "CUPS",
+   "wikidata": [
+    "CUPS"
+   ]
+  },
+  "Chrony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>chrony</b> is an implementation of the Network Time Protocol (NTP). It is an alternative to ntpd, a reference implementation of NTP. It runs on Unix-like operating systems (including Linux and macOS) and is released under the GNU GPL v2. It is the default NTP client and server in Red Hat Enterprise Linux 8 and SUSE Linux Enterprise Server 15, and available in many Linux distributions.",
+   "missing": false,
+   "qid": "Q28974767",
+   "redirects": {
+    "Chronyc": [],
+    "Chronyd": []
+   },
+   "title": "Chrony",
+   "wikidata": []
+  },
+  "Cron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>cron</code></b> is a time-based job scheduler. A scheduled job is known as a <i>cron job</i>. Although typically used to automate system maintenance and administration it can be used to automate any task. <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">cron</code> is most suitable for scheduling repetitive tasks, as scheduling a one-time task can be accomplished via <code>at</code>.",
+   "missing": false,
+   "qid": "Q300864",
+   "redirects": {
+    "CRON expression": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Chron job": [
+     "Redirects from misspellings"
+    ],
+    "Cron (Unix)": [],
+    "Cron job": [],
+    "Cron jobs": [
+     "Redirects from plurals"
+    ],
+    "Cron tab": [
+     "Redirects from misspellings"
+    ],
+    "CronTab": [],
+    "Crond": [],
+    "Cronie": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Cronjob": [],
+    "Cronjobs": [],
+    "Crontab": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Crontab (Unix command)": [],
+    "Crontab Format": [],
+    "Crontab file": [],
+    "Crontab format": [],
+    "Crotnab": [
+     "Redirects from misspellings"
+    ],
+    "Vixie cron": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Vixiecron": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "Cron",
+   "wikidata": [
+    "UNIX cron"
+   ]
+  },
+  "D-Bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>D-Bus</b> (short for \"<b>Desktop Bus</b>\")\nis a message-oriented middleware mechanism that allows communication between multiple processes running concurrently on the same machine. D-Bus was developed as part of the freedesktop.org project, initiated by GNOME developer Havoc Pennington to standardize services provided by Linux desktop environments such as GNOME and KDE Plasma.",
+   "missing": false,
+   "qid": "Q768923",
+   "redirects": {
+    "D-BUS": [
+     "Redirects from other capitalisations"
+    ],
+    "D-bus": [
+     "Redirects from other capitalisations"
+    ],
+    "DBUS": [],
+    "DBus": [
+     "Redirects from modifications"
+    ],
+    "GDBus": [
+     "Redirects to embedded anchors"
+    ],
+    "Kdbus": [
+     "Redirects to embedded anchors"
+    ],
+    "Libdbus": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "D-Bus",
+   "wikidata": [
+    "dbus",
+    "DBus",
+    "Desktop Bus"
+   ]
+  },
+  "DHCPD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>dhcpd</b> (an abbreviation for \"DHCP daemon\") was a DHCP server program that operates as a daemon on a server to provide Dynamic Host Configuration Protocol (DHCP) service to a network.\nThis implementation, also known as ISC DHCP, is one of the first and best known, but there are now a number of other DHCP server software implementations available.",
+   "missing": false,
+   "qid": "Q5205009",
+   "redirects": {
+    "Dhcpd": [
+     "Redirects from other capitalisations"
+    ],
+    "ISC DHCP": [],
+    "OMAPI": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "DHCPD",
+   "wikidata": [
+    "OMAPI",
+    "dhcpd"
+   ]
+  },
+  "Docker (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Docker</b> is a set of products that uses operating system-level virtualization to deliver software in packages called <i>containers</i>. Docker automates the deployment of applications within lightweight containers, enabling them to run consistently across different computing environments.",
+   "missing": false,
+   "qid": "Q15206305",
+   "redirects": {
+    "Docker (Linux container engine)": [
+     "Redirects from moves"
+    ],
+    "Docker Compose": [
+     "Redirects to list entries",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Docker Desktop": [
+     "Redirects from subtopics"
+    ],
+    "Docker Engine": [],
+    "Docker Swarm": [
+     "Redirects to sections"
+    ],
+    "Docker Toolbox": [
+     "Redirects from subtopics"
+    ],
+    "Docker container": [
+     "Redirects to related topics"
+    ],
+    "Docker image": [],
+    "Docker software": [],
+    "Docker-compose": [],
+    "Dockerfile": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Dockerize": [
+     "Redirects from verbs"
+    ],
+    "Dockerized": [
+     "Redirects from related words"
+    ],
+    "Libcontainer": [
+     "Redirects from related words"
+    ],
+    "Moby (software)": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Docker (software)",
+   "wikidata": [
+    "Docker software"
+   ]
+  },
+  "Dovecot (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dovecot</b> is an open-source IMAP and POP3 server for Unix-like operating systems, written primarily with security in mind. Timo Sirainen originated Dovecot and first released it in July 2002. Dovecot developers primarily aim to produce a lightweight, fast and easy-to-set-up open-source email server.",
+   "missing": false,
+   "qid": "Q742820",
+   "redirects": {},
+   "title": "Dovecot (software)",
+   "wikidata": []
+  },
+  "Exim": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Exim</b> is a mail transfer agent (MTA) used on Unix-like operating systems. Exim is free software distributed under the terms of the GNU General Public License, and it aims to be a general and flexible mailer with extensive facilities for checking incoming e-mail.",
+   "missing": false,
+   "qid": "Q994121",
+   "redirects": {
+    "EXIM": [
+     "Redirects from other capitalisations"
+    ],
+    "Exim3": [],
+    "Exim4": []
+   },
+   "title": "Exim",
+   "wikidata": []
+  },
+  "Inetd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>inetd</b> (<b>i</b>nter<b>net</b> service <b>d</b>aemon) is a super-server daemon on many Unix systems that provides Internet services. For each configured service, it listens for requests from connecting clients.  Requests are served by spawning a process which runs the appropriate executable, but simple services such as <i>echo</i> are served by inetd itself.  First appearing in 4.3BSD, it is generally located at <code>/usr/sbin/inetd</code>. inetd is based on the (service) activator pattern",
+   "missing": false,
+   "qid": "Q976171",
+   "redirects": {
+    "Inetd.conf": []
+   },
+   "title": "Inetd",
+   "wikidata": []
+  },
+  "Line Printer Daemon protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Line Printer Daemon protocol/Line Printer Remote protocol</b> (or <b>LPD</b>, <b>LPR</b>) is a network printing protocol for submitting print jobs to a remote printer. The original implementation of LPD was in the Berkeley printing system in the BSD UNIX operating system; the LPRng project also supports that protocol. CUPS, which is more common on modern Linux distributions and also found on macOS, supports LPD as well as the Internet Printing Protocol (IPP). Commercial solutions are available that also use Berkeley printing protocol components, where more robust functionality and performance is necessary than is available from LPR/LPD (or CUPS) alone (such as might be required in large corporate environments). The LPD Protocol Specification is documented in RFC 1179.",
+   "missing": false,
+   "qid": "Q1412392",
+   "redirects": {
+    "LPD/LPR": [],
+    "LPR/LPD": [],
+    "Line Printer Daemon": [],
+    "Line Printer Daemon Protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Line Printer Demon Protocol": [],
+    "Line Printer Demon protocol": [],
+    "Line Printer Remote": [],
+    "Line Printer daemon Protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Line Printer daemon protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Line Printer demon Protocol": [],
+    "Line Printing Daemon": [],
+    "Line Printing Daemon Protocol": [],
+    "Line Printing Demon": [],
+    "Line Printing Demon Protocol": [],
+    "Line Printing daemon": [],
+    "Line Printing daemon Protocol": [],
+    "Line Printing demon": [],
+    "Line Printing demon Protocol": [],
+    "Line printer Daemon Protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Line printer Demon Protocol": [],
+    "Line printer Demon protocol": [],
+    "Line printer daemon Protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Line printer daemon protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Line printer demon Protocol": [],
+    "Line printer demon protocol": [],
+    "Line printing Daemon": [],
+    "Line printing Demon": [],
+    "Line printing Demon Protocol": [],
+    "Line printing daemon": [],
+    "Line printing demon Protocol": [],
+    "Line printing demon protocol": [],
+    "TCP/IP printer": []
+   },
+   "title": "Line Printer Daemon protocol",
+   "wikidata": [
+    "LPD",
+    "Line Printer Remote protocol",
+    "LPR"
+   ]
+  },
+  "Memcached": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Memcached</b> (pronounced either <span lang=\"en-Latn-fonipa\">/mɛmkæʃˈdiː/</span> <i title=\"English pronunciation respelling\">mem-cash-DEE</i> [\"dee/d\" being for daemon], or <span lang=\"en-Latn-fonipa\">/ˈmɛmkæʃt/</span> <i title=\"English pronunciation respelling\">MEM-cashed</i>) is a general-purpose distributed memory-caching system. It is often used to speed up dynamic database-driven websites by caching data and objects in RAM to reduce the number of times an external data source (such as a database or API) must be read. Memcached is free and open-source software, licensed under the Revised BSD license. Memcached runs on Unix-like operating systems (Linux and macOS) and on Microsoft Windows. It depends on the libevent library.",
+   "missing": false,
+   "qid": "Q306661",
+   "redirects": {
+    "Memcache": [],
+    "Memory Cache Daemon": []
+   },
+   "title": "Memcached",
+   "wikidata": []
+  },
+  "MySQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MySQL</b> (<span></span>) is a free and open-source relational database management system (RDBMS). Its name is a combination of \"My\", the name of co-founder Michael Widenius' daughter My, and \"SQL\", the acronym for Structured Query Language. A relational database organizes data into one or more data tables in which data may be related to each other; these relations help structure the data. SQL is a language that programmers use to create, modify and extract data from the relational database, as well as control user access to the database. In addition to relational databases and SQL, an RDBMS like MySQL works with an operating system to implement a relational database in a computer's storage system, manages users, allows for network access and facilitates testing database integrity and creation of backups.",
+   "missing": false,
+   "qid": "Q850",
+   "redirects": {
+    "History of MySQL": [
+     "Redirects to sections"
+    ],
+    "Libmysqld": [],
+    "MYSQL": [
+     "Redirects from other capitalisations"
+    ],
+    "Mqsql": [],
+    "My SQL": [],
+    "My Structured Query Language": [],
+    "My sql": [
+     "Redirects from misspellings"
+    ],
+    "My.ini": [],
+    "MySQL Enterprise Backup": [
+     "Redirects to sections"
+    ],
+    "MySQL Fabric": [
+     "Redirects to sections"
+    ],
+    "MySQL HA": [
+     "Redirects to sections"
+    ],
+    "MySQL high availability": [
+     "Redirects to sections"
+    ],
+    "MySQL server": [
+     "Redirects from long names"
+    ],
+    "MySql": [
+     "Redirects from other capitalisations"
+    ],
+    "MySql 5": [],
+    "Mysql": [
+     "Redirects from other capitalisations"
+    ],
+    "Mysql 5.0": [],
+    "Mysql 5.1": [],
+    "Mysql-server": [],
+    "Mysql.com": [
+     "Redirects from .com domain names"
+    ],
+    "Mysqldump": [
+     "Redirects to sections"
+    ],
+    "Oracle My Structured Query Language": [],
+    "Port 3306": [],
+    "SunSQL": [],
+    "XtraBackup": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "MySQL",
+   "wikidata": [
+    "mysql"
+   ]
+  },
+  "Nginx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span lang=\"English\" dir=\"ltr\">nginx</span></b> (pronounced \"engine x\" <span><span> </span></span> <i title=\"English pronunciation respelling\"><span>EN</span>-jin-<span>EKS</span></i>, stylized as <b>NGINX</b>) is a web server that can also be used as a reverse proxy, load balancer, mail proxy and HTTP cache.  The software was created by Russian developer Igor Sysoev and publicly released in 2004. nginx is free and open-source software, released under the terms of the 2-clause BSD license. A large fraction of web servers use nginx, often as a load balancer.",
+   "missing": false,
+   "qid": "Q306144",
+   "redirects": {
+    "CVE-2026-113425": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-121810": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-123007": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-123633": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-123634": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "Engine X": [],
+    "NGINX": [
+     "Redirects from other capitalisations"
+    ],
+    "NGINX Unit": [],
+    "NGINX, Inc.": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "NGINX2Root": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "NginX": [
+     "Redirects from other capitalisations"
+    ],
+    "Nginx plus": [],
+    "Nginx2root": [
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Nginx",
+   "wikidata": []
+  },
+  "Ntpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Network Time Protocol daemon</b> (<b>ntpd</b>) is an operating system program that maintains the system time in synchronization with time servers using the Network Time Protocol (NTP).",
+   "missing": false,
+   "qid": "Q2073556",
+   "redirects": {
+    "Ntpq": []
+   },
+   "title": "Ntpd",
+   "wikidata": [
+    "ntpd.8",
+    "ntpd(8)"
+   ]
+  },
+  "OpenSSH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenSSH</b> (also known as <b>OpenBSD Secure Shell</b>) is a suite of secure networking utilities based on the Secure Shell (SSH) protocol, which provides a secure channel over an unsecured network in a client–server architecture.",
+   "missing": false,
+   "qid": "Q847062",
+   "redirects": {
+    "CVE-2026-123158": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors"
+    ],
+    "Open SSH": [],
+    "Open ssh": [],
+    "OpenBSD Secure Shell": [
+     "Redirects from long names"
+    ],
+    "Openssh": [
+     "Redirects from other capitalisations"
+    ],
+    "SSHhole": [
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "OpenSSH",
+   "wikidata": [
+    "ssh",
+    "OpenBSD Secure Shell"
+   ]
+  },
+  "Portmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>port mapper</b> (<i>rpc.portmap</i> or just <i>portmap</i>, or <i>rpcbind</i>) is an Open Network Computing Remote Procedure Call (ONC RPC) service that runs on network nodes that provide other ONC RPC services.",
+   "missing": false,
+   "qid": "Q1412477",
+   "redirects": {
+    "Port mapper": [],
+    "Rpcbind": [],
+    "Rpcinfo": []
+   },
+   "title": "Portmap",
+   "wikidata": []
+  },
+  "PostgreSQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PostgreSQL</b> (<span> <span></span></span> <i title=\"English pronunciation respelling\"><span>POHST</span>-gres-kew-<span>EL</span></i>), also known as <b>Postgres</b>, is a free and open-source relational database management system (RDBMS) emphasizing extensibility and SQL compliance. PostgreSQL features transactions with atomicity, consistency, isolation, durability (ACID) properties, automatically updatable views, materialized views, triggers, foreign keys, and stored procedures.\nIt is supported on all major operating systems, including Windows, Linux, macOS,  FreeBSD,  OpenBSD and NetBSD, and handles a range of workloads from single machines to data warehouses, data lakes, or web services with many concurrent users.",
+   "missing": false,
+   "qid": "Q192490",
+   "redirects": {
+    "Autovacuum": [],
+    "Benchmarks for PostgreSQL": [
+     "Redirects to sections"
+    ],
+    "Bruce Momjian": [],
+    "Inheritance in PostgreSQL": [
+     "Redirects to sections"
+    ],
+    "Libpq": [],
+    "PGSQL": [],
+    "POSTGRES": [],
+    "POSTGRES95": [],
+    "PgAdmin": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "PgAdmin III": [],
+    "PgManager": [],
+    "PgSQL": [],
+    "Pgadmin": [],
+    "Pgsql": [],
+    "PhpPgAdmin": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "PortugueseSQL": [],
+    "PostGRE": [],
+    "PostGRES": [],
+    "PostGres": [],
+    "PostSQL": [],
+    "PostegreSQL": [],
+    "Postgre": [],
+    "Postgre sql": [],
+    "PostgreSQL Data Base Management System": [],
+    "PostgreSql": [
+     "Redirects from other capitalisations"
+    ],
+    "Postgres": [
+     "Redirects from alternative names"
+    ],
+    "Postgres License": [
+     "Redirects from related words"
+    ],
+    "Postgres95": [],
+    "PostgresSQL": [],
+    "Postgresql": [
+     "Redirects from other capitalisations"
+    ],
+    "Postgress": [
+     "Redirects from misspellings"
+    ],
+    "Postrgres": [],
+    "Postsql": [],
+    "Psql (PostgreSQL)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Table inheritance in PostgreSQL": [
+     "Redirects to sections"
+    ],
+    "University POSTGRES": [],
+    "University Postgres": []
+   },
+   "title": "PostgreSQL",
+   "wikidata": []
+  },
+  "Redis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Redis</b> (<span></span>; <b>Remote Dictionary Server</b>) is an in-memory key–value database, used as a distributed cache and message broker, with optional durability. Because it holds all data in memory and because of its design, Redis offers low-latency reads and writes, making it particularly suitable for use cases that require a cache.",
+   "missing": false,
+   "qid": "Q2136322",
+   "redirects": {
+    "Redis (data store)": [],
+    "Redis (dbms)": [],
+    "Redis database format": []
+   },
+   "title": "Redis",
+   "wikidata": []
+  },
+  "Rsyslog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rsyslog</b> is an open-source software utility used on UNIX and Unix-like computer systems for forwarding log messages in an IP network. It implements the basic syslog protocol, extends it with content-based filtering, rich filtering capabilities, queued operations to handle offline outputs, \nsupport for different module outputs, flexible configuration options and adds features such as using TCP for transport.",
+   "missing": false,
+   "qid": "Q995115",
+   "redirects": {
+    "Rainer Gerhards": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Rsyslogd": []
+   },
+   "title": "Rsyslog",
+   "wikidata": [
+    "rsyslog"
+   ]
+  },
+  "Samba (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Samba</b> is a free software implementation of the SMB networking protocol and was originally developed by Andrew Tridgell. Samba provides file and print services for various Microsoft Windows clients and can integrate with a Microsoft Windows Server domain, either as a Domain Controller (DC) or as a domain member. As of version 4, it also supports Active Directory domains, in addition to its traditional support for Microsoft Windows NT domains.",
+   "missing": false,
+   "qid": "Q1830735",
+   "redirects": {
+    "EternalRed": [
+     "Redirects to sections"
+    ],
+    "Libsmb": [],
+    "NMBD": [],
+    "Nmbd": [],
+    "SAMBA": [],
+    "SMBD": [],
+    "Samba 4": [],
+    "Samba Configuration": [],
+    "Samba TNG": [],
+    "Samba TNG software": [],
+    "Samba Web Administration Tool": [],
+    "Samba configuration": [],
+    "Samba software": [
+     "Redirects from modifications"
+    ],
+    "Samba4": [],
+    "SambaCry": [
+     "Redirects to sections"
+    ],
+    "Smb.conf": [],
+    "Smbclient": [],
+    "Smbd": [],
+    "Smbmount": []
+   },
+   "title": "Samba (software)",
+   "wikidata": []
+  },
+  "Sendmail": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sendmail</b> is a general purpose internetwork email routing facility that supports many kinds of mail-transfer and delivery methods, including the Simple Mail Transfer Protocol (SMTP) used for email transport over the Internet.",
+   "missing": false,
+   "qid": "Q1342790",
+   "redirects": {
+    "SendMail": [
+     "Redirects from other capitalisations"
+    ],
+    "Sendmail (Unix)": [],
+    "Sendmail.cf": []
+   },
+   "title": "Sendmail",
+   "wikidata": []
+  },
+  "Syslog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>syslog</b> (<span></span>) is a standard for message logging. It allows separation of the software that generates messages, the system that stores them, and the software that reports and analyzes them. Each message is labeled with a facility code, indicating the type of system generating the message, and is assigned a severity level.",
+   "missing": false,
+   "qid": "Q1425501",
+   "redirects": {
+    "Log level": [],
+    "Logger (command)": [],
+    "RFC 5424": [
+     "Redirects from RFCs"
+    ],
+    "Syslog (protocol)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Syslog server": [],
+    "Syslogd": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Syslog",
+   "wikidata": []
+  },
+  "TCP Wrapper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TCP Wrappers</b> (also known as <b>tcp_wrappers</b>) is a host-based networking ACL system, used to filter network access to Internet Protocol servers on (Unix-like) operating systems such as Linux or BSD. It allows host or subnetwork IP addresses, names and/or ident query replies, to be used as tokens on which to filter for access control purposes.",
+   "missing": false,
+   "qid": "Q3049304",
+   "redirects": {
+    "Libwrap": [],
+    "TCP Wrapper": [],
+    "TCP wrapper": [
+     "Redirects from other capitalisations"
+    ],
+    "TCP wrappers": [],
+    "TCP-Wrapper": [],
+    "TCP-Wrappers": [],
+    "TCP-wrapper": [],
+    "TCP-wrappers": [],
+    "Tcp wrapper": [
+     "Redirects from other capitalisations"
+    ],
+    "Tcp wrappers": [],
+    "Tcp-wrapper": [],
+    "Tcp-wrappers": [],
+    "Tcpd": [],
+    "Tcpwrapper": [],
+    "Tcpwrappers": []
+   },
+   "title": "TCP Wrappers",
+   "wikidata": []
+  },
+  "Unbound (DNS server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unbound</b> is a validating, recursive, and caching DNS resolver software product from NLnet Labs. It is distributed free of charge in open-source form under the Modified BSD License.",
+   "missing": false,
+   "qid": "Q4004510",
+   "redirects": {
+    "Unbound (DNS Server)": [
+     "Redirects from moves",
+     "Redirects from other capitalisations",
+     "Redirects from other disambiguation"
+    ],
+    "Unbound (software)": [
+     "Redirects from other disambiguation"
+    ]
+   },
+   "title": "Unbound (DNS server)",
+   "wikidata": [
+    "libunbound"
+   ]
+  },
+  "Vsftpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>vsftpd</b> (or <b>very secure FTP daemon</b>) is an FTP server for Unix-like systems, including Linux. It is the default FTP server in the Ubuntu, CentOS, Fedora, NimbleX, Slackware and RHEL Linux distributions. It is licensed under the GNU General Public License. It supports IPv6, TLS and FTPS (explicit since 2.0.0 and implicit since 2.1.0).",
+   "missing": false,
+   "qid": "Q288762",
+   "redirects": {
+    "Vsftp": []
+   },
+   "title": "Vsftpd",
+   "wikidata": [
+    "Very Secure FTP Daemon"
+   ]
+  },
+  "Xinetd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>xinetd</b> (<i>Extended Internet Service Daemon</i>) is an open-source super-server daemon which runs on many Unix-like systems, and manages Internet-based connectivity.",
+   "missing": false,
+   "qid": "Q287743",
+   "redirects": {},
+   "title": "Xinetd",
+   "wikidata": []
+  }
+ },
  "names": {
+  "A patchy server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "AMFI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adastra Minerals"
+  },
+  "Apache WWW Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apache http": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apache server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apache webserver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apache2ctl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apachectl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Autovacuum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Bacula file daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bacula storage daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Berkeley Internet Name Domain": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "BIND"
+  },
+  "Bonjour": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bonjour"
+  },
   "Box Backup": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": "Box Backup"
+  },
+  "Bruce Momjian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Bundy": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bundy"
+  },
+  "C Unix Printing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUPS"
+  },
+  "CUPS/Proposed baseline": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUPS"
+  },
+  "Ceph monitor daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Chronyc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chrony"
+  },
+  "ColorSync": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ColorSync"
+  },
+  "Common Unix Printing System/Proposed baseline": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUPS"
+  },
+  "Common Unix Printing System/Stable2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUPS"
+  },
+  "Content Caching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cron job": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cron"
+  },
+  "Cronjobs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cron"
+  },
+  "Crontab": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Cron"
+  },
+  "Crontab file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cron"
+  },
+  "Crontab format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cron"
+  },
+  "Cups-pdf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "CUPS"
+  },
+  "DNS/BIND": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "BIND"
+  },
+  "Desktop Bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Docker image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Docker (software)"
+  },
+  "Docker-compose": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Docker (software)"
+  },
+  "Dockerize": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from verbs"
+   ],
+   "redirect": true,
+   "to": "Docker (software)"
+  },
+  "DragonFly Mail Agent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FileVault": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "FileVault"
+  },
+  "GNU Dico": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GnuPG dirmngr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Httpd.conf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "HylaFAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HylaFAX"
+  },
+  "IIO daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Industrial I/O daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Inetd.conf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inetd"
   },
   "JACK": {
    "disambiguation": true,
@@ -25,6 +1201,497 @@
    "redirect": false,
    "to": "JACK Audio Connection Kit"
   },
+  "LPD/LPR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "LPR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LPR"
+  },
+  "LPR/LPD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "LXDE Display Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Libmysqld": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MySQL"
+  },
+  "Libpq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Libsmb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Libwrap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TCP Wrappers"
+  },
+  "Line Printer Daemon protocol/Line Printer Remote protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Line Printer Remote": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "Line Printer Remote protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Line Printing Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "Line Printing daemon Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "Line Printing demon Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "Line printer demon protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "Line printing Demon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "Memory Cache Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Memcached"
+  },
+  "Moby": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Moby"
+  },
+  "Mqsql": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MySQL"
+  },
+  "My Structured Query Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MySQL"
+  },
+  "My.ini": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MySQL"
+  },
+  "NATS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NATS"
+  },
+  "NDP proxy daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NGINX Unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nginx"
+  },
+  "Nagios Service Check Acceptor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ntpq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ntpd"
+  },
+  "OMAPI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "DHCPD"
+  },
+  "OpenBSD Secure Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "OpenSSH"
+  },
+  "OpenConnect VPN server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle My Structured Query Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MySQL"
+  },
+  "Performance Co-Pilot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Performance Co-Pilot"
+  },
+  "Performance Metrics Collector Daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PgAdmin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "PgAdmin III": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "PgManager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Pgsql": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Port 3306": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MySQL"
+  },
+  "Port Scan Attack Detector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PortugueseSQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "PostSQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "PostegreSQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "PostgreSQL Data Base Management System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "PostgresSQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Postrgres": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Psql": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "PSQL"
+  },
+  "Rainer Gerhards": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Rsyslog"
+  },
+  "Redis database format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Redis"
+  },
+  "Remote Dictionary Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rndc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BIND"
+  },
+  "Rpcinfo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Portmap"
+  },
+  "Samba TNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Samba TNG software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Samba Web Administration Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Samba configuration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Sendmail.cf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sendmail"
+  },
+  "Smb.conf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Smbclient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Smbmount": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samba (software)"
+  },
+  "Stronghold": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Fortification"
+  },
+  "SunSQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MySQL"
+  },
+  "TCP/IP printer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Printer Daemon protocol"
+  },
+  "TPM2 access broker and resource manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Time Machine": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Time Machine"
+  },
+  "UNIX cron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "University Postgres": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PostgreSQL"
+  },
+  "Vsftp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vsftpd"
+  },
+  "Www-data": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "bind_exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "bird_exporter": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -35,6 +1702,346 @@
   "block I/O daemon": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cdemu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "djbdns": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Djbdns"
+  },
+  "docker distribution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "eclipse mosquitto": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "elasticsearch_exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "file access policy daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gdm": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "GDM"
+  },
+  "gobgp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "icecream": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spacings"
+   ],
+   "redirect": true,
+   "to": "Ice cream"
+  },
+  "ipmi_exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "key distribution center": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Key distribution center"
+  },
+  "ksoftirqd/0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "kthread": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "launch daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "libunbound": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "light display manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lighty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lighttpd"
+  },
+  "lockd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "metadata server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mongodb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "MongoDB"
+  },
+  "multipath TCP daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mysqld_exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "name server daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "net-snmp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nextcloud-exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nginx-prometheus-exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ntpd.8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "obgpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "openldap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "OpenLDAP"
+  },
+  "partimage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Partimage"
+  },
+  "pdns": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pdns"
+  },
+  "pmacct": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "postfix master": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "powerdns": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "PowerDNS"
+  },
+  "precision time protocol daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "prometheus server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "radiusd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "redis_exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "router advertisement daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "shibboleth-sp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "smartmontools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Smartmontools"
+  },
+  "smokeping_prober": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "squid-exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "svscan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Daemontools"
+  },
+  "udisks2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "very secure FTP daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "xntpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

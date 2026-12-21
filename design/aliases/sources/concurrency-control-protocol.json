@@ -1,5 +1,214 @@
 {
  "articles": {
+  "Algorithms for Recovery and Isolation Exploiting Semantics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Algorithms for Recovery and Isolation Exploiting Semantics</b>, or <b>ARIES</b>, is a recovery algorithm designed to work with a no-force, steal database approach; it is used by IBM Db2, Microsoft SQL Server and many other database systems. IBM Fellow Chandrasekaran Mohan is the primary inventor of the ARIES family of algorithms.",
+   "missing": false,
+   "qid": "Q296649",
+   "redirects": {
+    "ARIES (database theory)": [],
+    "Algorithms for Recovery & Isolation Exploiting Semantics": [
+     "Redirects from alternative spellings"
+    ],
+    "Algorithms for recovery and isolation exploiting semantics": [
+     "Redirects from other capitalisations"
+    ],
+    "Aries (database theory)": []
+   },
+   "title": "Algorithms for Recovery and Isolation Exploiting Semantics",
+   "wikidata": [
+    "Aries (database theory)",
+    "ARIES (database theory)",
+    "Algorithms for recovery and isolation exploiting semantics",
+    "Algorithms for Recovery & Isolation Exploiting Semantics"
+   ]
+  },
+  "Commitment ordering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Commitment ordering</b> (<b>CO</b>) is a class of interoperable <i>serializability</i> techniques in concurrency control of databases, transaction processing, and related applications. It allows optimistic (non-blocking) implementations. With the proliferation of multi-core processors, CO has also been increasingly utilized in concurrent programming, transactional memory, and software transactional memory (STM) to achieve serializability optimistically. CO is also the name of the resulting transaction schedule (history) property, defined in 1988 with the name <i>dynamic atomicity</i>. In a CO compliant schedule, the chronological order of commitment events of transactions is compatible with the precedence order of the respective transactions. CO is a broad special case of <i>conflict serializability</i> and effective means (reliable, high-performance, distributed, and scalable) to achieve global serializability (modular serializability) across any collection of database systems that possibly use different concurrency control mechanisms (CO also makes each system serializability compliant, if not already).",
+   "missing": false,
+   "qid": "Q5152903",
+   "redirects": {
+    "Commit order": [],
+    "Commit order serializability": [],
+    "Commit ordering": [],
+    "Strong recoverability": [],
+    "Vote ordering": [],
+    "Voting ordering": []
+   },
+   "title": "Commitment ordering",
+   "wikidata": []
+  },
+  "Deadlock prevention algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>deadlock prevention algorithms</b> are used in concurrent programming when multiple processes must acquire more than one shared resource.  If two or more concurrent processes obtain multiple resources indiscriminately, a situation can occur where each process has a resource needed by another process.  As a result, none of the processes can obtain all the resources it needs, so all processes are blocked from further execution.  This situation is called a deadlock.  A deadlock prevention algorithm organizes resource usage by each process to ensure that at least one process is always able to get all the resources it needs. One such example of deadlock algorithm is Banker's algorithm.",
+   "missing": false,
+   "qid": "Q4060699",
+   "redirects": {
+    "Deadlock Prevention Algorithms": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Deadlock prevention algorithms",
+   "wikidata": []
+  },
+  "Index locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In databases an <i>index</i> is a data structure, part of the database, used by a database system to efficiently navigate access to <i>user data</i>. Index data are system data distinct from  user data, and consist primarily of pointers. Changes in a database (by insert, delete, or modify operations), may require indexes to be updated  to maintain accurate user data accesses. <b>Index locking</b> is a technique used to maintain index integrity. A portion of an index is locked during a database transaction when this portion is being accessed by the transaction as a result of attempt to access related user data. Additionally, special database system transactions (not user-invoked transactions) may be invoked to maintain and modify an index, as part of a system's self-maintenance activities. When a portion of an index is locked by a transaction, other transactions may be blocked from accessing this index portion (blocked from modifying, and even from reading it, depending on lock type and needed operation). Index Locking Protocol guarantees that phantom read phenomenon won't occur. \nIndex locking protocol states:",
+   "missing": false,
+   "qid": "Q6017846",
+   "redirects": {
+    "Index lock": []
+   },
+   "title": "Index locking",
+   "wikidata": []
+  },
+  "Locks with ordered sharing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In databases and transaction processing the term <b>Locks with ordered sharing</b> comprises several variants of the <i>two-phase locking</i> (2PL) concurrency control protocol generated by changing the blocking semantics of locks upon conflicts. Further <i>softening</i> of locks eliminates thrashing.",
+   "missing": false,
+   "qid": "Q6665807",
+   "redirects": {},
+   "title": "Locks with ordered sharing",
+   "wikidata": []
+  },
+  "Multiple granularity locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>multiple granularity locking</b> (<b>MGL</b>) is a locking method used in database management systems (DBMS) and relational databases.",
+   "missing": false,
+   "qid": "Q6934941",
+   "redirects": {},
+   "title": "Multiple granularity locking",
+   "wikidata": []
+  },
+  "Multiversion concurrency control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multiversion concurrency control</b> (<b>MCC</b> or <b>MVCC</b>) is a non-locking concurrency control method commonly used by database management systems to provide concurrent access to the database and in programming languages to implement transactional memory.",
+   "missing": false,
+   "qid": "Q93695",
+   "redirects": {
+    "Multi-Version Concurrency Control": []
+   },
+   "title": "Multiversion concurrency control",
+   "wikidata": [
+    "MVCC",
+    "MCC"
+   ]
+  },
+  "Optimistic concurrency control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Optimistic concurrency control</b> (<b>OCC</b>), also known as <b>optimistic locking</b>, is a non-locking concurrency control method applied to transactional systems such as relational database management systems and software transactional memory. OCC assumes that multiple transactions can frequently complete without interfering with each other. While running, transactions use data resources without acquiring locks on those resources. Before committing, each transaction verifies that no other transaction has modified the data it has read. If the check reveals conflicting modifications, the committing transaction rolls back and can be restarted. Optimistic concurrency control was first proposed in 1979 by H. T. Kung and John T. Robinson.",
+   "missing": false,
+   "qid": "Q1779327",
+   "redirects": {
+    "Optimistic concurrency": [],
+    "Optimistic locking": []
+   },
+   "title": "Optimistic concurrency control",
+   "wikidata": []
+  },
+  "Snapshot isolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In databases, and transaction processing (transaction management), <b>snapshot isolation</b> is a guarantee that all reads made in a transaction will see a consistent snapshot of the database (in practice it reads the last committed values that existed at the time it started), and the transaction itself will successfully commit only if no updates it has made conflict with any concurrent updates made since that snapshot.",
+   "missing": false,
+   "qid": "Q7547371",
+   "redirects": {
+    "Serialisable Snapshot Isolation": [],
+    "Serialisable snapshot isolation": [],
+    "Serializable Snapshot Isolation": [],
+    "Serializable snapshot isolation": [],
+    "Write skew": []
+   },
+   "title": "Snapshot isolation",
+   "wikidata": []
+  },
+  "Software transactional memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and engineering, <b>transactional memory</b> attempts to simplify concurrent programming by allowing a group of load and store instructions to execute in an atomic way. It is a concurrency control mechanism analogous to database transactions for controlling access to shared memory in concurrent computing.\nTransactional memory systems provide high-level abstraction as an alternative to low-level thread synchronization. This abstraction allows for coordination between concurrent reads and writes of shared data in parallel systems.",
+   "missing": false,
+   "qid": "Q878206",
+   "redirects": {
+    "Composable Memory Transactions": [],
+    "Composable memory transactions": [],
+    "Hardware transactional memory": [
+     "Redirects with possibilities"
+    ],
+    "Memory transaction": [],
+    "Memory transactions": [],
+    "Software Transaction Memory": [],
+    "Software Transactional Memory": [
+     "Redirects from other capitalisations"
+    ],
+    "Software memory transaction": [],
+    "Software memory transactions": [],
+    "Software transactional Memory": [
+     "Redirects from other capitalisations"
+    ],
+    "Software transactional memory": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Transactional programming": []
+   },
+   "title": "Transactional memory",
+   "wikidata": []
+  },
+  "Timestamp-based concurrency control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>timestamp-based concurrency control</b> algorithm is a optimistic concurrency control method. It is used in some databases to safely handle transactions using timestamps for synchronization instead of locks.",
+   "missing": false,
+   "qid": "Q186868",
+   "redirects": {
+    "Timestamp ordering": []
+   },
+   "title": "Timestamp-based concurrency control",
+   "wikidata": []
+  },
+  "Transactional memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and engineering, <b>transactional memory</b> attempts to simplify concurrent programming by allowing a group of load and store instructions to execute in an atomic way. It is a concurrency control mechanism analogous to database transactions for controlling access to shared memory in concurrent computing.\nTransactional memory systems provide high-level abstraction as an alternative to low-level thread synchronization. This abstraction allows for coordination between concurrent reads and writes of shared data in parallel systems.",
+   "missing": false,
+   "qid": "Q878206",
+   "redirects": {
+    "Composable Memory Transactions": [],
+    "Composable memory transactions": [],
+    "Hardware transactional memory": [
+     "Redirects with possibilities"
+    ],
+    "Memory transaction": [],
+    "Memory transactions": [],
+    "Software Transaction Memory": [],
+    "Software Transactional Memory": [
+     "Redirects from other capitalisations"
+    ],
+    "Software memory transaction": [],
+    "Software memory transactions": [],
+    "Software transactional Memory": [
+     "Redirects from other capitalisations"
+    ],
+    "Software transactional memory": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Transactional programming": []
+   },
+   "title": "Transactional memory",
+   "wikidata": []
+  },
   "Two-phase locking": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -32,6 +241,55 @@
   }
  },
  "names": {
+  "B-link protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Commit order": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Commitment ordering"
+  },
+  "Commit order serializability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Commitment ordering"
+  },
+  "Commit ordering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Commitment ordering"
+  },
+  "Index lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Index locking"
+  },
+  "Kung-Robinson OCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MCC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MCC"
+  },
   "Non-strict two-phase locking": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -39,9 +297,124 @@
    "redirect": true,
    "to": "Two-phase locking"
   },
+  "PSI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Psi"
+  },
   "Rigorousness": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SQL Server In-Memory OLTP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hekaton (database)"
+  },
+  "Strong recoverability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Commitment ordering"
+  },
+  "TWR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TWR"
+  },
+  "Vote ordering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Commitment ordering"
+  },
+  "Voting ordering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Commitment ordering"
+  },
+  "Write skew": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snapshot isolation"
+  },
+  "conservative 2PL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "latch crabbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lock crabbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "multiversion 2PL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "optimistic locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optimistic concurrency control"
+  },
+  "rigorous 2PL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "static 2PL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "strict T/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "strong strict 2PL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -52,6 +425,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Two-phase locking"
+  },
+  "two-version 2PL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

@@ -1,5 +1,354 @@
 {
  "articles": {
+  "6LoWPAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>6LoWPAN</b> (<b>IPv6 over Low-Power Wireless Personal Area Networks</b>) was a working group of the Internet Engineering Task Force (IETF). \nIt was created with the intention of applying Internet Protocol Version 6 (IPv6) even to the smallest devices, enabling low-power devices with limited processing capabilities to participate in the Internet of Things.",
+   "missing": false,
+   "qid": "Q109775",
+   "redirects": {
+    "6Lo": [
+     "Redirects to related topics"
+    ],
+    "6LowPAN": [
+     "Redirects from miscapitalisations"
+    ],
+    "6loWPAN": [
+     "Redirects from other capitalisations"
+    ],
+    "6lowPAN": [
+     "Redirects from other capitalisations"
+    ],
+    "6lowpan": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "6LoWPAN",
+   "wikidata": []
+  },
+  "AX.25": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AX.25</b> (Amateur X.25) is a data link layer protocol originally derived from layer 2 of the X.25 protocol suite and designed for use by amateur radio operators. It is used extensively on amateur packet radio networks.",
+   "missing": false,
+   "qid": "Q300250",
+   "redirects": {
+    "AX25": [
+     "Redirects from modifications"
+    ],
+    "Ax.25": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "AX.25",
+   "wikidata": [
+    "AX25",
+    "Ax.25",
+    "AX.25",
+    "AX.25 Frames"
+   ]
+  },
+  "Asynchronous Transfer Mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Asynchronous Transfer Mode</b> (<b>ATM</b>) is a telecommunications standard defined by the American National Standards Institute and International Telecommunication Union Telecommunication Standardization Sector (ITU-T, formerly CCITT) for digital transmission of multiple types of traffic. ATM was developed to meet the needs of the Broadband Integrated Services Digital Network as defined in the late 1980s, and designed to integrate telecommunication networks. It can handle both traditional high-throughput data traffic and real-time, low-latency content such as telephony (voice) and video. ATM is a cell switching technology, providing functionality that combines features of circuit switching and packet switching networks by using asynchronous time-division multiplexing. ATM was seen in the 1990s as a competitor to Ethernet and networks carrying IP traffic, as it was faster and, unlike Ethernet, designed with quality-of-service in mind, but it fell out of favor once Ethernet reached speeds of 1 gigabit per second.",
+   "missing": false,
+   "qid": "Q206047",
+   "redirects": {
+    "ATM (Asynchronous Transfer Mode)": [
+     "Redirects from alternative names"
+    ],
+    "ATM NIC": [],
+    "ATM switch": [],
+    "Asynchronous transfer mode": [
+     "Redirects from moves"
+    ],
+    "Asynchronous transfer mode (ATM)": [
+     "Redirects from moves"
+    ],
+    "Asynchronus Transfer Mode": [],
+    "Asyncronous Transfer Mode": [
+     "Redirects from misspellings"
+    ],
+    "Atm nic": [],
+    "Cell Loss Priority": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "RMOA": [],
+    "Real-time multimedia over ATM": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Real-time multimedia over ATM (RMOA)": [],
+    "Virtual Channel Identifier": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual Channel identifier": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual Circuit Identifier": [
+     "Redirects from incorrect names",
+     "Redirects from miscapitalisations",
+     "Redirects to sections"
+    ],
+    "Virtual Path Identifier": [],
+    "Virtual channel identifier": [],
+    "Virtual circuit identifier": [],
+    "Virtual path identifier": []
+   },
+   "title": "Asynchronous Transfer Mode",
+   "wikidata": [
+    "ATM"
+   ]
+  },
+  "Attached Resource Computer Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Attached Resource Computer NETwork</b> (<b>ARCNET</b> or <b>ARCnet</b>) is a communications protocol for local area networks. ARCNET was the first widely available networking system for microcomputers and it became popular in the 1980s for office automation tasks. It was later applied to embedded systems where certain features of the protocol are especially useful.",
+   "missing": false,
+   "qid": "Q296493",
+   "redirects": {
+    "ARCnet": [
+     "Redirects from other capitalisations"
+    ],
+    "Arcnet": [
+     "Redirects from other capitalisations"
+    ],
+    "Attached Resource Computer Network": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "ARCNET",
+   "wikidata": [
+    "ARCnet",
+    "Arcnet",
+    "Attached Resource Computer Network"
+   ]
+  },
+  "B.A.T.M.A.N.": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Better Approach to Mobile Ad-hoc Networking</b> (<b>B.A.T.M.A.N.</b>) is a routing protocol for multi-hop mobile ad hoc networks which is under development by the German \"Freifunk\" community and intended to replace the Optimized Link State Routing Protocol (OLSR) as OLSR did not meet the performance requirements of large-scale mesh deployments.",
+   "missing": false,
+   "qid": "Q430601",
+   "redirects": {
+    "B A T M A N": [
+     "Redirects from alternative punctuations"
+    ],
+    "B. A. T. M. A. N.": [
+     "Redirects from alternative punctuations"
+    ],
+    "B.A.T.M.A.N": [
+     "Redirects from misspellings",
+     "Redirects from modifications"
+    ],
+    "BMX6": [],
+    "BMX7": [],
+    "Batman (protocol)": []
+   },
+   "title": "B.A.T.M.A.N.",
+   "wikidata": [
+    "Better Approach To Mobile Adhoc Networking"
+   ]
+  },
+  "CAN bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>controller area network</b> (<b>CAN bus</b>) is a vehicle bus standard designed to allow microcontrollers and devices to communicate with each other. It is a message-based protocol, designed originally for multiplex electrical wiring within automobiles to save on copper, but it can also be used in many other contexts. For each device, the data in a frame is transmitted serially but in such a way that if more than one device transmits at the same time, the highest priority device can continue while the others back off. Frames are received by all devices, including by the transmitting device.",
+   "missing": false,
+   "qid": "Q728183",
+   "redirects": {
+    "CAN (bus)": [],
+    "CAN BUS Monitor": [
+     "Redirects from other capitalisations"
+    ],
+    "CAN Bus": [],
+    "CAN DBC": [
+     "Redirects to sections"
+    ],
+    "CAN bus monitor": [],
+    "CAN controller": [
+     "Redirects to related topics"
+    ],
+    "CAN transceiver": [
+     "Redirects to related topics"
+    ],
+    "CAN-Bus": [],
+    "CAN-bus": [],
+    "CANbus": [],
+    "CANopen Lift": [],
+    "CCD Bus": [],
+    "Canbus": [],
+    "Car Area Network": [],
+    "Controller Area Network": [
+     "Redirects to acronyms"
+    ],
+    "Controller area network": [],
+    "Controller area network bus": [
+     "Redirects to acronyms"
+    ],
+    "Controller-area network": [],
+    "Controller-area network bus": [],
+    "Controller–area network": [],
+    "Data Length Code": [],
+    "Data length code": [],
+    "ISO 11898": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "ISO 11898-2": [
+     "Redirects to sections"
+    ],
+    "TTCAN": [
+     "Redirects from initialisms"
+    ],
+    "Terminating bias circuit": []
+   },
+   "title": "CAN bus",
+   "wikidata": [
+    "controller area network",
+    "CANbus"
+   ]
+  },
+  "Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ethernet</b> (<span></span> <i title=\"English pronunciation respelling\"><span>EE</span>-thər-net</i>) is a family of wired computer networking standards designed for (but not limited to) local area networks (LAN), access networks, and metropolitan area networks (MAN). It was commercially introduced in 1980 and first standardized in 1983 as ECMA-82 and shortly after as IEEE 802.3. It is an example of an open standard.",
+   "missing": false,
+   "qid": "Q79984",
+   "redirects": {
+    "ENET": [],
+    "Embedded Ethernet": [],
+    "Ether net": [],
+    "Etherand": [],
+    "Ethernet cable": [
+     "Redirects from subtopics"
+    ],
+    "Ethernet cables": [
+     "Redirects from subtopics"
+    ],
+    "Ethernet network": [],
+    "Ethernet network cabling": [
+     "Redirects from subtopics"
+    ],
+    "Ethernet port": [],
+    "Ethernets": [],
+    "Full-duplex Ethernet": [
+     "Redirects from merges"
+    ],
+    "Full-duplex ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Jabber (Networking)": [],
+    "Jabber (networking)": [],
+    "Original Ethernet": [],
+    "Xerox Ethernet": []
+   },
+   "title": "Ethernet",
+   "wikidata": [
+    "Ethernets",
+    "Ethernet protocol"
+   ]
+  },
+  "Fiber Distributed Data Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fiber Distributed Data Interface</b> (<b>FDDI</b>) is a standard for data transmission in a local area network.\nIt uses optical fiber as its standard underlying physical medium.",
+   "missing": false,
+   "qid": "Q181382",
+   "redirects": {
+    "CDDI": [],
+    "Copper Distributed Data Interface": [],
+    "FDDI": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Fddi": [
+     "Redirects from initialisms"
+    ],
+    "Fddi ring": [],
+    "Fiber distributed data interface": [
+     "Redirects from other capitalisations"
+    ],
+    "Fibre Distributed Data Interface": [],
+    "Fibre-Distributed-Data-Interface": [],
+    "ISO 9314": [],
+    "ISO 9314-2": []
+   },
+   "title": "Fiber Distributed Data Interface",
+   "wikidata": [
+    "FDDI"
+   ]
+  },
+  "Frame Relay": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Frame Relay</b> (<b>FR</b>) is a standardized wide area network (WAN) technology that specifies the physical and data link layers of digital telecommunications channels using a packet switching methodology.",
+   "missing": false,
+   "qid": "Q242506",
+   "redirects": {
+    "FECN": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "FRF.12": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Forward explicit congestion notification": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "Frame Relay Service": [],
+    "Frame Relay network": [],
+    "Frame relay": [
+     "Redirects from miscapitalisations"
+    ],
+    "Frame-Relay": [],
+    "Frame-relay": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Frame Relay",
+   "wikidata": []
+  },
+  "GPRS Tunnelling Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GPRS Tunnelling Protocol</b> (<b>GTP</b>) is a group of IP-based communications protocols used to carry general packet radio service (GPRS) within GSM, UMTS, LTE and 5G NR radio networks. In 3GPP architectures, GTP and Proxy Mobile IPv6 based interfaces are specified on various interface points.",
+   "missing": false,
+   "qid": "Q1486488",
+   "redirects": {
+    "GPRS Tunneling Protocol": [],
+    "GPRS tunnelling protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "GTPv1": []
+   },
+   "title": "GPRS Tunnelling Protocol",
+   "wikidata": [
+    "GTP"
+   ]
+  },
+  "Generic Network Virtualization Encapsulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Generic Network Virtualization Encapsulation</b> (<b>Geneve</b>) is a network encapsulation protocol created by the IETF in order to unify the efforts made by other initiatives like VXLAN and NVGRE, with the intent to eliminate the wild growth of encapsulation protocols.",
+   "missing": false,
+   "qid": "Q96379162",
+   "redirects": {
+    "GENEVE": [
+     "Redirects from acronyms"
+    ],
+    "Generic Networking Virtualization Encapsulation": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Generic Network Virtualization Encapsulation",
+   "wikidata": [
+    "Geneve"
+   ]
+  },
   "Generic Routing Encapsulation": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -19,15 +368,1542 @@
    "wikidata": [
     "GRE"
    ]
+  },
+  "High-availability Seamless Redundancy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>High-availability Seamless Redundancy</b> (<b>HSR</b>) is a network protocol for Ethernet that provides seamless failover against failure of any single network component. PRP and HSR are independent of the application-protocol and can be used by most Industrial Ethernet protocols in the IEC 61784 suite. HSR does not cover the failure of end nodes, but redundant nodes can be connected via HSR.",
+   "missing": false,
+   "qid": "Q4040656",
+   "redirects": {},
+   "title": "High-availability Seamless Redundancy",
+   "wikidata": [
+    "HSR"
+   ]
+  },
+  "IEEE 802.15.4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.15.4</b> is a technical standard that defines the operation of a <b>low-rate wireless personal area network</b> (<b>LR-WPAN</b>).  It specifies the physical layer and media access control for LR-WPANs, and is maintained by the IEEE 802.15 working group, which defined the standard in 2003.  It is the basis for the Zigbee, ISA100.11a, WirelessHART, MiWi, 6LoWPAN, Thread, SNAP, and Clear Connect Type X specifications, each of which further extends the standard by developing the upper layers, which are not defined in IEEE 802.15.4.  In particular, 6LoWPAN defines a binding for the IPv6 version of the Internet Protocol (IP) over WPANs, and is itself used by upper layers such as Thread.",
+   "missing": false,
+   "qid": "Q242039",
+   "redirects": {
+    "802.15.4": [],
+    "IEEE 802.15.4-2003": [],
+    "IEEE 802.15.4-2006": [],
+    "Ieee802.15.4": [],
+    "LR-WPAN": [
+     "Redirects from initialisms"
+    ],
+    "Low-rate wireless personal area network": []
+   },
+   "title": "IEEE 802.15.4",
+   "wikidata": [
+    "802.15.4"
+   ]
+  },
+  "Link aggregation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking,  <b>link aggregation</b> is the combining (aggregating) of multiple network connections in parallel by any of several methods. Link aggregation increases total bandwidth beyond what a single connection could sustain, and provides redundancy where all but one of the physical links may fail without losing connectivity. A <b>link aggregation group</b> (<b>LAG</b>) is the combined collection of physical ports.",
+   "missing": false,
+   "qid": "Q352072",
+   "redirects": {
+    "802.1AX": [
+     "Redirects to sections"
+    ],
+    "802.1AX-2008": [
+     "Redirects to sections"
+    ],
+    "802.1ax": [
+     "Redirects to sections"
+    ],
+    "802.3ad": [
+     "Redirects to sections"
+    ],
+    "Adaptive Transmit Load Balancing": [
+     "Redirects from miscapitalisations",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Adaptive transmit load balancing": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Bonding (networking)": [],
+    "Broadband bonding": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Channel bonding": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Ethernet bonding": [],
+    "IEEE 802.1AX": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.1AX-2008": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.1AX-2014": [],
+    "IEEE 802.1ax": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.3ad": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.3ad-2000": [],
+    "ISDN bonding": [
+     "Redirects from alternative names"
+    ],
+    "Interface bonding": [],
+    "Link Aggregation": [
+     "Redirects from other capitalisations"
+    ],
+    "Link Aggregation Control Protocol": [
+     "Redirects to sections"
+    ],
+    "Link aggregate": [],
+    "Link aggregate group": [],
+    "Link aggregation group": [],
+    "Link bonding": [],
+    "Modem bonding": [],
+    "NIC bonding": [],
+    "NIC teaming": [],
+    "Network Fault Tolerance": [],
+    "Network bonding": [],
+    "Network teaming": [],
+    "Port channel": [],
+    "Port teaming": [],
+    "Port trunk": [],
+    "Port trunking": [],
+    "Teamd daemon": []
+   },
+   "title": "Link aggregation",
+   "wikidata": [
+    "port trunking",
+    "link bundling",
+    "port aggregation",
+    "NIC bonding",
+    "bonding",
+    "network bonding",
+    "channel bonding",
+    "NIC teaming",
+    "teaming"
+   ]
+  },
+  "Loopback": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Loopback</b> (also written <b>loop-back</b>) is the routing of electronic signals or digital data streams back to their source without intentional processing or modification. It is primarily a means of testing the communications infrastructure.",
+   "missing": false,
+   "qid": "Q1758736",
+   "redirects": {
+    "127.0.0.7": [],
+    "127.0.0.8": [],
+    "Analog loopback": [],
+    "Digital loopback": [],
+    "Lo0": [],
+    "Loop (telecommunication)": [
+     "Redirects to sections"
+    ],
+    "Loop (telecommunications)": [
+     "Redirects to sections"
+    ],
+    "Loop back": [],
+    "Loop-back": [],
+    "Loopback Latimer": [],
+    "Loopback address": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Loopback interface": [
+     "Redirects to embedded anchors"
+    ],
+    "Loopback network": []
+   },
+   "title": "Loopback",
+   "wikidata": [
+    "loop-back"
+   ]
+  },
+  "MACsec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.1AE</b> (also known as <b>MACsec</b>) is a network security standard that operates at the medium access control layer and defines connectionless data confidentiality and integrity for media access independent protocols. It is standardized by the IEEE 802.1 working group.",
+   "missing": false,
+   "qid": "Q5970272",
+   "redirects": {
+    "802.1ae": [],
+    "IEEE 802.1AE-2006": [],
+    "IEEE 802.1ae": [],
+    "MACsec": []
+   },
+   "title": "IEEE 802.1AE",
+   "wikidata": [
+    "802.1AE",
+    "MACsec",
+    "IEEE Standard for Local and metropolitan area networks—Media Access Control (MAC) Security"
+   ]
+  },
+  "Network bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>network bridge</b> is a computer networking device that creates a single, aggregate network from multiple communication networks or network segments. This function is called <b>network bridging</b>. Bridging is distinct from routing. Routing allows multiple networks to communicate independently and yet remain separate, whereas bridging connects two separate networks as if they were a single network. In the OSI model, bridging is performed in the data link layer (layer 2). If one or more segments of the bridged network are wireless, the device is known as a <b>wireless bridge</b>.",
+   "missing": false,
+   "qid": "Q188635",
+   "redirects": {
+    "Adaptive bridge": [],
+    "Bridge (computer)": [],
+    "Bridge (computers)": [],
+    "Bridge (networking)": [],
+    "Bridge mode": [],
+    "Bridged network": [],
+    "Bridging (networking)": [
+     "Redirects from merges"
+    ],
+    "Destination Lookup Failure": [],
+    "Ethernet Bridge": [],
+    "Ethernet Bridges": [],
+    "Ethernet bridge": [],
+    "Ethernet bridges": [],
+    "MAC bridge": [],
+    "Multiport bridging": [
+     "Redirects to sections"
+    ],
+    "Network bridges": [],
+    "Network bridging": [],
+    "PC based bridge": [],
+    "Simple bridging": [
+     "Redirects to sections"
+    ],
+    "Transparent bridge": [],
+    "Transparent bridging": [
+     "Redirects to sections"
+    ],
+    "Wireless Bridge": [
+     "Redirects from other capitalisations"
+    ],
+    "Wireless Ethernet Bridge": [],
+    "Wireless bridge": [
+     "Redirects from related words"
+    ],
+    "Wireless bridges": [],
+    "Wireless bridging": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Network bridge",
+   "wikidata": [
+    "bridging"
+   ]
+  },
+  "Parallel Line Internet Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Parallel Line Internet Protocol</b> (<b>PLIP</b>) is a computer networking protocol for direct computer-to-computer communications using the parallel port, normally used for connections to a printer.",
+   "missing": false,
+   "qid": "Q7134959",
+   "redirects": {
+    "PLIP": [
+     "Redirects from initialisms"
+    ],
+    "Parallel line internet protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Plip": []
+   },
+   "title": "Parallel Line Internet Protocol",
+   "wikidata": [
+    "PLIP"
+   ]
+  },
+  "Point-to-Point Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>Point-to-Point Protocol</b> (<b>PPP</b>) is a data link layer (layer 2) communication protocol between two routers directly without any host or any other networking in between. It can provide loop detection, authentication, transmission encryption, and data compression.",
+   "missing": false,
+   "qid": "Q215179",
+   "redirects": {
+    "Compression Control Protocol": [],
+    "MLPPP": [],
+    "Multilink PPP": [],
+    "Multilink Protocol": [],
+    "Network Control Protocol (PPP)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "P2PP": [],
+    "PPP connection": [],
+    "PPP protocol": [],
+    "PPPOI": [],
+    "PPPoS": [],
+    "Point To Point Protocol": [],
+    "Point to Point Protocol": [],
+    "Point to point protocol": [],
+    "Point-to-point protocol": [
+     "Redirects from moves"
+    ],
+    "Pppoi": []
+   },
+   "title": "Point-to-Point Protocol",
+   "wikidata": [
+    "Point to Point Protocol",
+    "PPP"
+   ]
+  },
+  "Port mirroring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Port mirroring </b> is used on a network switch to send a copy of network packets seen on one switch port (or an entire VLAN) to a network monitoring connection on another switch port. This is commonly used for network appliances that require monitoring of network traffic such as an intrusion detection system, passive probe or real user monitoring (RUM) technology that is used to support application performance management (APM). Port mirroring on a Cisco Systems switch is generally referred to as <i>Switched Port Analyzer</i> (SPAN) or <i>Remote Switched Port Analyzer</i> (RSPAN). Other vendors have different names for it, such as <i>Roving Analysis Port</i> (RAP) on 3Com switches.",
+   "missing": false,
+   "qid": "Q2919197",
+   "redirects": {
+    "Mirror port": [],
+    "Port spanning": [],
+    "RSPAN": [],
+    "Remote Switched Port Analyzer": [
+     "Redirects from related words"
+    ],
+    "SPAN port": [],
+    "Span Port": [],
+    "Switched Port Analyzer": [
+     "Redirects from related words"
+    ],
+    "Switched port analyzer": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Port mirroring",
+   "wikidata": []
+  },
+  "Serial Line Internet Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Serial Line Internet Protocol</b> (<b>SLIP</b>) is an encapsulation of the Internet Protocol designed to work over serial ports and router connections. It is documented in RFC 1055. On personal computers, SLIP has largely been replaced by the Point-to-Point Protocol (PPP), which is better engineered, has more features, and does not require its IP address configuration to be set before it is established. On microcontrollers, however, SLIP is still the preferred way of encapsulating IP packets, due to its very small overhead.",
+   "missing": false,
+   "qid": "Q1342337",
+   "redirects": {
+    "C-SLIP": [],
+    "CSLIP": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Compressed SLIP": [],
+    "Compressed Serial Line Internet Protocol": [],
+    "SL/IP": [
+     "Redirects from acronyms"
+    ],
+    "Serial Line IP": [],
+    "Serial line IP": [
+     "Redirects from initialisms",
+     "Redirects from moves"
+    ],
+    "Serial line internet protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Slattach": []
+   },
+   "title": "Serial Line Internet Protocol",
+   "wikidata": [
+    "SLIP"
+   ]
+  },
+  "TUN/TAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>TUN</b> and <b>TAP</b> are kernel virtual network devices. Being network devices supported entirely in software, they differ from ordinary network devices which are backed by physical network adapters.",
+   "missing": false,
+   "qid": "Q572351",
+   "redirects": {
+    "Macvlan": [
+     "Redirects to sections"
+    ],
+    "TAP (network driver)": [],
+    "Tuntap": []
+   },
+   "title": "TUN/TAP",
+   "wikidata": []
+  },
+  "Token ring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Token Ring</b> is a physical and data link layer computer networking technology used to build local area networks. It was introduced by IBM in 1984 and standardized in 1989 as <b>IEEE 802.5</b>. It uses a special three-byte frame called a <i>token</i> that is passed around a logical <i>ring</i> of workstations or servers. This token passing is a channel access method providing fair access for all stations and eliminating the collisions of contention-based access methods.",
+   "missing": false,
+   "qid": "Q207971",
+   "redirects": {
+    "802.5": [],
+    "802.5 network": [],
+    "Active monitor": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "IBM Token Ring": [],
+    "IBM Token ring": [
+     "Redirects from merges",
+     "Redirects from other capitalisations",
+     "Redirects with old history"
+    ],
+    "IBM data connector": [],
+    "IBM token ring": [],
+    "IEEE 802.5": [],
+    "NAUN": [],
+    "Nearest Active Upstream Neighbour": [],
+    "Token ring": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Token ring adapter": [],
+    "Token ring connector": [],
+    "Token ring network": [],
+    "Token rings": [],
+    "Token-Ring": [],
+    "Token-ring": [],
+    "Token-ring network": [],
+    "TokenRing": [],
+    "Tokenring": []
+   },
+   "title": "Token Ring",
+   "wikidata": [
+    "IEEE 802.5"
+   ]
+  },
+  "VLAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>virtual local area network</b> (<b>VLAN</b>) is a local area network broadcast domain that is partitioned and isolated in a virtual network at the data link layer (OSI layer 2). A VLAN behaves like a virtual network switch or network link that can share the same physical structure with other VLANs while staying logically separate from them.",
+   "missing": false,
+   "qid": "Q16452",
+   "redirects": {
+    "VLANs": [],
+    "Virtual LAN": [
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "Virtual Local Area Network": [
+     "Redirects from long names"
+    ],
+    "Virtual local area network": [
+     "Redirects from long names"
+    ],
+    "Vlan": [],
+    "Vlan Basics": [],
+    "Vlan routing": []
+   },
+   "title": "VLAN",
+   "wikidata": [
+    "virtual local area network"
+   ]
+  },
+  "Virtual Extensible LAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Virtual Extensible Local Area Network</b> (<b>VXLAN</b>) is a network virtualization technology that uses a VLAN-like encapsulation technique to encapsulate OSI layer 2 Ethernet frames within layer 4 UDP datagrams, using 4789 as the default IANA-assigned destination UDP port number, although many implementations that predate the IANA assignment use port 8472. VXLAN attempts to address the scalability problems associated with large cloud computing deployments. VXLAN endpoints, which terminate VXLAN tunnels and may be either virtual or physical switch ports, are known as <b>VXLAN tunnel endpoints</b> (<b>VTEPs</b>).",
+   "missing": false,
+   "qid": "Q7934957",
+   "redirects": {
+    "VTEP": [
+     "Redirects from related words"
+    ],
+    "VXLAN tunnel endpoint": [
+     "Redirects from related words"
+    ],
+    "VXVLAN": [],
+    "Virtual Extensible LAN": [
+     "Redirects to initialisms"
+    ],
+    "Virtual Extensible Local Area Network": [
+     "Redirects from long names",
+     "Redirects to initialisms"
+    ]
+   },
+   "title": "VXLAN",
+   "wikidata": []
+  },
+  "WireGuard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WireGuard</b> is a communication protocol and free and open-source software that implements encrypted virtual private networks (VPNs). It aims to be lighter and better performing than IPsec and OpenVPN, two common tunneling protocols. The WireGuard protocol passes traffic over UDP.",
+   "missing": false,
+   "qid": "Q28975568",
+   "redirects": {
+    "Wireguard": []
+   },
+   "title": "WireGuard",
+   "wikidata": [
+    "Wire Guard"
+   ]
+  },
+  "Wireless LAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>wireless LAN</b> (<b>WLAN</b>) is a wireless computer network that links two or more devices using wireless communication to form a local area network (LAN) within a limited area such as a home, school, computer laboratory, campus, or office building. This gives users the ability to move around within the area and remain connected to the network. Through a gateway, a WLAN can also provide a connection to the wider Internet.",
+   "missing": false,
+   "qid": "Q212607",
+   "redirects": {
+    "A wireless local area network (WLAN)": [],
+    "Building area network": [],
+    "History of wireless LAN": [
+     "Redirects to sections"
+    ],
+    "Home wireless": [],
+    "MDU Wi-Fi": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Mdu wifi": [],
+    "Narrow band wireless lan": [],
+    "RLAN": [],
+    "Radio LAN": [],
+    "W-LAN": [
+     "Redirects from abbreviations"
+    ],
+    "W-Lan": [
+     "Redirects from abbreviations"
+    ],
+    "WLAN": [
+     "Redirects from abbreviations"
+    ],
+    "WLan": [
+     "Redirects from other capitalisations"
+    ],
+    "Wireless LAN Network": [],
+    "Wireless Local Area Network": [],
+    "Wireless Local Area Networks": [],
+    "Wireless area network": [],
+    "Wireless lan": [
+     "Redirects from other capitalisations"
+    ],
+    "Wireless local area network": [
+     "Redirects from long names"
+    ],
+    "Wlan": []
+   },
+   "title": "Wireless LAN",
+   "wikidata": [
+    "WLAN",
+    "wireless local area network"
+   ]
+  },
+  "X.25": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>X.25</b> is an ITU-T standard protocol suite for packet-switched data communication in wide area networks (WAN). It was originally defined by the International Telegraph and Telephone Consultative Committee (CCITT, now ITU-T) in a series of drafts and finalized in a publication known as <i>The Orange Book</i> in 1976.",
+   "missing": false,
+   "qid": "Q622993",
+   "redirects": {
+    "X.25 protocol suite": []
+   },
+   "title": "X.25",
+   "wikidata": []
   }
  },
  "names": {
+  "127.0.0.7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loopback"
+  },
+  "127.0.0.8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loopback"
+  },
+  "802.15.4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.15.4"
+  },
+  "802.3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.3"
+  },
+  "802.5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "802.5 network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "A wireless local area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ATM NIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "ATM switch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "AX.25 Frames": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Active monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Adaptive bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "Analog loopback": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loopback"
+  },
+  "Asynchronus Transfer Mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "Attached Resource Computer NETwork": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bridge mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "Bridged network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "Building area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "C-SLIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Serial Line Internet Protocol"
+  },
+  "CAN bus monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "CANopen Lift": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "CCD Bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "CDDI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fiber Distributed Data Interface"
+  },
+  "Car Area Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "Cell Loss Priority": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "Compressed SLIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Serial Line Internet Protocol"
+  },
+  "Compressed Serial Line Internet Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Serial Line Internet Protocol"
+  },
+  "Compression Control Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "Controller area network bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "Copper Distributed Data Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fiber Distributed Data Interface"
+  },
+  "Data Length Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "Destination Lookup Failure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "Digital loopback": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loopback"
+  },
+  "ENET": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "Embedded Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "Equalizer": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Equalizer"
+  },
+  "Etherand": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "Ethernet bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Ethernet network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "Ethernet port": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "Fddi ring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fiber Distributed Data Interface"
+  },
+  "Fibre Distributed Data Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fiber Distributed Data Interface"
+  },
+  "Frame Relay Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame Relay"
+  },
+  "Frame Relay network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame Relay"
+  },
+  "Full-duplex Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "GPRS Tunneling Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GPRS Tunnelling Protocol"
+  },
+  "GRE tunneling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic routing encapsulation"
+  },
+  "Generic Networking Virtualization Encapsulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Generic Network Virtualization Encapsulation"
+  },
+  "Home wireless": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "IBM data connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "IBM token ring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "IEEE 802.1AX-2014": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "IEEE 802.3ad-2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "IEEE 802.5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "IEEE Standard for Local and metropolitan area networks—Media Access Control (MAC) Security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IPGRE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic routing encapsulation"
+  },
   "IPv6 GRE": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "IPv6 over Low-Power Wireless Personal Area Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISDN bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "ISO 11898": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "ISO 9314": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fiber Distributed Data Interface"
+  },
+  "ISO 9314-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fiber Distributed Data Interface"
+  },
+  "Interface bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Jabber": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Jabber"
+  },
+  "LAG": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Lag"
+  },
+  "Link aggregate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Link aggregate group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Link bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Lo0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loopback"
+  },
+  "Loopback Latimer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loopback"
+  },
+  "Loopback network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loopback"
+  },
+  "MAC bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "MLPPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "Mdu wifi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "Modem bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Multilink PPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "Multilink Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "NAUN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "NIC bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "NIC teaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Narrow band wireless lan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "Nearest Active Upstream Neighbour": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Network Fault Tolerance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Network teaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Original Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "P2PP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "PC based bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "PPP connection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "PPPOI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "PPPoS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Point-to-Point Protocol"
+  },
+  "Parallel Line Internet Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Parallel Line Internet Protocol"
+  },
+  "Port channel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Port teaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Port trunk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "RLAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "RMOA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "Radio LAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "Real-time multimedia over ATM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "Slattach": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Serial Line Internet Protocol"
+  },
+  "TTCAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "Teamd daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Terminating bias circuit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAN bus"
+  },
+  "Token ring adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Token ring connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Token ring network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Transparent bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "VTEPs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VXLAN tunnel endpoints": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VXVLAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VXLAN"
+  },
+  "Virtual Extensible Local Area Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "VXLAN"
+  },
+  "Virtual Path Identifier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "Virtual channel identifier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "Virtual circuit identifier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Asynchronous Transfer Mode"
+  },
+  "Vlan Basics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VLAN"
+  },
+  "Vlan routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VLAN"
+  },
+  "Wireless Ethernet Bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "Wireless LAN Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "Wireless Local Area Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "Wireless area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless LAN"
+  },
+  "Wireless bridges": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "X.25 protocol suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X.25"
+  },
+  "Xerox Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet"
+  },
+  "channel bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "link aggregation group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "link bundling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "low-rate wireless personal area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.15.4"
+  },
+  "network bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "network bridging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "ovpn-dco": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "parallel line IP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "port aggregation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "port trunking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "virtual CAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "virtual LAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "VLAN"
+  },
+  "virtual local area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "VLAN"
+  },
+  "wireless LAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Wireless LAN"
+  },
+  "wireless bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Network bridge"
+  },
+  "wireless local area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Wireless LAN"
   }
  }
 }

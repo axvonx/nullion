@@ -1,5 +1,682 @@
 {
  "articles": {
+  "A64 (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>A64</b> is a Commodore 64 emulator for the Amiga. It was developed and published by QuesTronix and distributed as shareware. The non-registered is limited to ten minutes of use at a time. The registered version removes the time limit and comes with a hardware adapter to connect a Commodore 1541 disk drive to the Amiga's parallel port.",
+   "missing": false,
+   "qid": "Q4649558",
+   "redirects": {},
+   "title": "A64 (emulator)",
+   "wikidata": []
+  },
+  "Aemulor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Aemulor</b> is an emulator of the earlier <span>26-bit</span> addressing-mode ARM microprocessors. It runs on ARM processors under <span>32-bit</span> addressing-mode versions of <span>RISC OS</span>. It was written by Adrian Lees and released in 2003. An enhanced version is available under the name <b>Aemulor Pro</b>.",
+   "missing": false,
+   "qid": "Q4687756",
+   "redirects": {
+    "Aemulor Pro": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Aemulor",
+   "wikidata": []
+  },
+  "Basilisk II": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Basilisk II</b> is an emulator that emulates Apple Macintosh computers based on the Motorola 68000 series.  The software is cross-platform and can be used on a variety of operating systems.",
+   "missing": false,
+   "qid": "Q810153",
+   "redirects": {
+    "Basilisk ii": [
+     "Redirects from other capitalisations"
+    ],
+    "BasiliskII": []
+   },
+   "title": "Basilisk II",
+   "wikidata": []
+  },
+  "Bleem!": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bleem!</b> (styled as <b>bleem!</b>) is a commercial PlayStation emulator released by the <b>Bleem! Company</b> in 1999 for Windows and Dreamcast. It is one of the few commercial software emulators to be aggressively marketed during the emulated console's lifetime, and was the center of multiple lawsuits.",
+   "missing": false,
+   "qid": "Q2906381",
+   "redirects": {
+    "Bleem": [
+     "Redirects from modifications"
+    ],
+    "Bleem!cast": [
+     "Redirects from modifications"
+    ],
+    "Bleemcast": [
+     "Redirects from modifications"
+    ],
+    "Bleemcast!": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Bleem!",
+   "wikidata": []
+  },
+  "Bochs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bochs</b> (pronounced \"box\") is a portable IA-32 and x86-64 IBM PC compatible emulator and debugger mostly written in C++ and distributed as free software under the GNU Lesser General Public License. It supports emulation of the processor(s) (including protected mode), memory, disks, display, Ethernet, BIOS and common hardware peripherals of PCs.",
+   "missing": false,
+   "qid": "Q778082",
+   "redirects": {},
+   "title": "Bochs",
+   "wikidata": []
+  },
+  "CCS64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CCS64</b> is a shareware Commodore 64 emulator developed by Per Håkan Sundell of Sweden.  It can play Commodore 64 formatted cartridges, demos, games, and music in Windows, and it has many modern software features. The emulator has had continuous enhancement and bug-fixing since its original development back in 1995.  Later versions of the emulator are fully functional, even when it is not registered.",
+   "missing": false,
+   "qid": "Q5009711",
+   "redirects": {
+    "Ccs64": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CCS64",
+   "wikidata": []
+  },
+  "Cemu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cemu</b> is a free and open-source Wii U emulator, first released on October 13, 2015 for Microsoft Windows as a closed-source emulator developed by Exzap and Petergov. With the release of Cemu 2.1 on August 27, 2024 it gained stable support for Linux and macOS. Though still under development, it is able to run the majority of games smoothly, assuming compatible hardware. The popularity of the emulator spiked with the release of <i>The Legend of Zelda: Breath of the Wild</i> in 2017 as Cemu successfully booted and ran the title within hours of its release.",
+   "missing": false,
+   "qid": "Q24565490",
+   "redirects": {
+    "Cemu Emulator": [],
+    "Cemu.info": [
+     "Redirects from .info domain names"
+    ],
+    "Wii U Emulator": []
+   },
+   "title": "Cemu",
+   "wikidata": []
+  },
+  "CherryOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CherryOS</b> was a PowerPC G4 processor emulator for x86 Microsoft Windows platforms, which allowed various Apple Inc. programs to be operated on Windows XP. Announced and made available for pre-orders on October 12, 2004, it was developed by Maui X-Stream (MXS),  a startup company based in Lahaina, Hawaii and a subsidiary of Paradise Television. The program encountered a number of launch difficulties its first year, including a poorly-reviewed soft launch in October 2004, wherein <i>Wired Magazine</i> argued that CherryOS used code grafted directly from PearPC, an older open-source emulator. Lead developer Arben Kryeziu subsequently stated that PearPC had provided the inspiration for CherryOS, but \"not the work, not the architecture. With their architecture I'd never get the speed.\"",
+   "missing": false,
+   "qid": "Q3306008",
+   "redirects": {
+    "Cherryos": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CherryOS",
+   "wikidata": []
+  },
+  "Citra (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Citra</b> is a discontinued free and open-source game console emulator of the Nintendo 3DS, a handheld system, for Windows, macOS, Linux, and Android. Citra's name is derived from <i>CTR</i>, which is the model name of the original 3DS. Citra can run many homebrew games and commercial games.",
+   "missing": false,
+   "qid": "Q19360233",
+   "redirects": {
+    "Azahar (emulator)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Citra emulator": [],
+    "Citra-emu.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Citra (emulator)",
+   "wikidata": []
+  },
+  "Connectix Virtual Game Station": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Virtual Game Station</b> (VGS, code named Bonestorm) is a discontinued emulator by Connectix that allows PlayStation games to be played on a desktop computer. It was first released for the Macintosh, in 1999, after being previewed at Macworld/iWorld the same year by Steve Jobs and Phil Schiller. VGS was created by Aaron Giles. The recompiling CPU emulator was written by Eric Traut.",
+   "missing": false,
+   "qid": "Q3028289",
+   "redirects": {
+    "CVGS": [],
+    "Virtual Game Station": []
+   },
+   "title": "Connectix Virtual Game Station",
+   "wikidata": []
+  },
+  "DOSBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DOSBox</b> is a free and open-source MS-DOS emulator. It supports running programs – primarily video games – that are otherwise inaccessible because hardware for running a compatible disk operating system (DOS) is obsolete and generally unavailable. It was first released in 2002, when DOS was becoming obsolete. Its adoption for running DOS games is widespread, partly because of its use in commercial re-releases of games. It has not been developed since 2019, but various code forks have been made that are actively developed as of 2026.",
+   "missing": false,
+   "qid": "Q479783",
+   "redirects": {
+    "DOS Box": [],
+    "DOS box": [],
+    "DOSBOX": [
+     "Redirects from other capitalisations"
+    ],
+    "DOSBox builtin DOS": [],
+    "DOSBox-X": [
+     "Redirects from subtopics"
+    ],
+    "DOSbox": [
+     "Redirects from other capitalisations"
+    ],
+    "DiskOperatingSystemBox": [],
+    "Dos Box": [],
+    "DosBox": [
+     "Redirects from other capitalisations"
+    ],
+    "Dosbox": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DOSBox",
+   "wikidata": []
+  },
+  "DOSEMU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DOSEMU</b>, stylized as <b>dosemu</b>, is a compatibility layer software package that enables DOS operating systems (e.g., MS-DOS, DR-DOS, FreeDOS) and application software to run atop Linux on x86-based PCs (IBM PC compatible computers).",
+   "missing": false,
+   "qid": "Q1154788",
+   "redirects": {
+    "DOSemu": [
+     "Redirects from other capitalisations"
+    ],
+    "Dos-emu": [],
+    "Dosemu": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DOSEMU",
+   "wikidata": []
+  },
+  "Delta (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Delta</b> is a video game console emulator created by Riley Testut for iOS and iPadOS. It supports games for the Super Nintendo Entertainment System, Nintendo Entertainment System, Nintendo 64, Nintendo DS, Game Boy, Game Boy Color, Game Boy Advance, Sega Genesis and GameCube games. Development of Delta started prior to Testut entering university, with it being a successor to the earlier GBA4iOS application. Prior to the application's release on the App Store, iOS users had to download Delta via AltStore, Testut's app store for the iOS and iPadOS operating systems. Upon release onto the App Store in April 2024, the app reached the top of the App Store rankings for about two weeks.",
+   "missing": false,
+   "qid": "Q125804131",
+   "redirects": {
+    "Delta emulator": [],
+    "Riley Testut": []
+   },
+   "title": "Delta (emulator)",
+   "wikidata": [
+    "Delta Emulator"
+   ]
+  },
+  "Dolphin (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dolphin</b> is a free and open-source video game console emulator of the GameCube, Wii,, and Triforce arcade system that runs on Windows, Linux, macOS, and Android. It had its inaugural release in 2003 as freeware for Windows. Dolphin was the first GameCube emulator that could successfully run commercial games. After troubled development in the first years, Dolphin became free and open-source software and subsequently gained support for Wii emulation. Soon after, the emulator was ported to Linux and macOS. As mobile hardware became more powerful over the years, running Dolphin on Android became a viable option. Dolphin has been well received in the IT and video gaming media for its high compatibility, steady development progress, the number of available features, and the ability to play games with graphical improvements over the original platforms.",
+   "missing": false,
+   "qid": "Q1236429",
+   "redirects": {
+    "Dolphin (Emulator)": [
+     "Redirects from other capitalisations"
+    ],
+    "Dolphin Emu": [],
+    "Dolphin Emulator": [
+     "Redirects from alternative names"
+    ],
+    "Dolphin emulator": [
+     "Redirects from modifications"
+    ],
+    "Dolphin-Emu": [],
+    "Dolphin-Emu.com": [],
+    "Dolphin-emu.org": [
+     "Redirects from .org domain names"
+    ],
+    "Dolphin-emulator.com": [
+     "Redirects from .com domain names",
+     "Redirects from former names"
+    ],
+    "Game Boy Dolphin": [],
+    "GameCube Linux": [],
+    "Gamecube Linux": [],
+    "Nintendo GameCube Linux": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to an article without mention",
+     "Redirects to related topics",
+     "Redirects with history"
+    ]
+   },
+   "title": "Dolphin (emulator)",
+   "wikidata": [
+    "Dolphin-emu",
+    "Dolphin Emulator"
+   ]
+  },
+  "EPSXe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ePSXe</b> (<i>enhanced PSX emulator</i>) is a PlayStation video game console emulator for x86-based PC hardware with Microsoft Windows and Linux, as well as devices running Android. It was written by three authors, using the aliases <i>calb</i>, <i>_Demo_</i> and <i>Galtor</i>. ePSXe is closed source with the exception of the application programming interface (API) for its plug-ins.",
+   "missing": false,
+   "qid": "Q709272",
+   "redirects": {
+    "EPSX": [],
+    "Enhanced PSX emulator": [
+     "Redirects from long names"
+    ],
+    "Epsxe": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "EPSXe",
+   "wikidata": []
+  },
+  "Executor (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Executor</b> is a software application that allows Motorola 68000-based classic Mac OS programs to be run on various x86-based operating systems. Executor was created by ARDI (Abacus Research and Development, Inc.). Executor development was indefinitely postponed in 2005, and it was published as open source software in 2008.",
+   "missing": false,
+   "qid": "Q18910397",
+   "redirects": {
+    "Executor (emulator)": []
+   },
+   "title": "Executor (software)",
+   "wikidata": []
+  },
+  "FCEUX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FCEUX</b> is an  open-source Nintendo Entertainment System and Family Computer Disk System emulator. It is a merger of various forks of FCE Ultra.",
+   "missing": false,
+   "qid": "Q3063052",
+   "redirects": {
+    "FCE Ultra": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Family Computer Emulator": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Fce ultra": [],
+    "Fceu": []
+   },
+   "title": "FCEUX",
+   "wikidata": []
+  },
+  "FMSX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>fMSX</b> is a portable MSX emulator written by Marat Fayzullin. It is one of the earliest MSX emulators, and is also the most ported. fMSX is written in C with emphasis on portability. fMSX was a very influential and a number of emulators started as forks of fMSX, including blueMSX and paraMSX. The Z80 emulation code by Marat Fayzullin has been used on many other emulators.",
+   "missing": false,
+   "qid": "Q1954414",
+   "redirects": {},
+   "title": "FMSX",
+   "wikidata": []
+  },
+  "Fellow (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fellow</b> is an emulator designed to run software written for the Amiga computer platform. Released under the GNU General Public License, Fellow is free software.",
+   "missing": false,
+   "qid": "Q4038692",
+   "redirects": {
+    "Fellow (computing)": [
+     "Redirects from moves"
+    ],
+    "WinFellow": []
+   },
+   "title": "Fellow (emulator)",
+   "wikidata": []
+  },
+  "Fuse (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Free Unix Spectrum Emulator</b> (<b>Fuse</b>) is an emulator of the 1980s ZX Spectrum home computer and its various clones for Unix, Windows and macOS. Fuse is free software, released under the GNU General Public License. There are ports of Fuse to several platforms including GP2X, PlayStation 3, PlayStation Portable, Wii, the Nokia N810, and Android (as the Spectacol project).",
+   "missing": false,
+   "qid": "Q5509973",
+   "redirects": {},
+   "title": "Fuse (emulator)",
+   "wikidata": [
+    "Free Unix Spectrum Emulator"
+   ]
+  },
+  "Hatari (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hatari</b> is an open-source emulator of the Atari ST 16/32-bit computer system family. It emulates the Atari ST, Atari STe, Atari TT, and Atari Falcon computer series and some corresponding peripheral hardware like joysticks, mouse, midi, printer, serial and floppy and hard disks. It supports more graphics modes than the ST and does not require an original TOS image as it supports EmuTOS.  The latest version has no reported issues with the ST/STe/TT applications emulation compatibility and also most of the ST/STe games and demos work without issues.",
+   "missing": false,
+   "qid": "Q1588824",
+   "redirects": {},
+   "title": "Hatari (emulator)",
+   "wikidata": []
+  },
+  "Hercules (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hercules</b> is a computer emulator allowing software written for IBM mainframe computers (System/370, System/390, and zSeries/System z) and for plug compatible mainframes (such as Amdahl machines) to run on other types of computer hardware, notably on low-cost personal computers. Development started in 1999 by Roger Bowler, a mainframe systems programmer.",
+   "missing": false,
+   "qid": "Q1609610",
+   "redirects": {
+    "Hercules (emulation)": [],
+    "Hercules emulator": [
+     "Redirects from modifications"
+    ],
+    "TurboHercules": []
+   },
+   "title": "Hercules (emulator)",
+   "wikidata": []
+  },
+  "Higan (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Higan</b> is a free and open source emulator for multiple video game consoles, including the Super Nintendo Entertainment System. It was developed by Near. Originally called <b>bsnes</b> (which was later reused for a new emulator by the same developer), the emulator is notable for attempting to emulate the original hardware as accurately as possible through low-level, cycle-accurate emulation and for the associated historical preservation efforts of the Super NES platform.",
+   "missing": false,
+   "qid": "Q2927356",
+   "redirects": {
+    "BSNES": [
+     "Redirects from other capitalisations"
+    ],
+    "BSnes": [
+     "Redirects from former names",
+     "Redirects from other capitalisations"
+    ],
+    "Bsnes": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Higan (emulator)",
+   "wikidata": [
+    "bsnes"
+   ]
+  },
+  "JPC (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JPC</b> is an x86 emulator written in pure Java. It can run on any platform that supports the Java virtual machine. It creates a virtual PC compatible machine that can run MS-DOS and other x86 operating systems. Programs inside JPC can run up to 20% of the native processor speed. JPC was written by the Oxford University Subdepartment of Particle Physics.",
+   "missing": false,
+   "qid": "Q6108672",
+   "redirects": {
+    "Java PC": []
+   },
+   "title": "JPC (emulator)",
+   "wikidata": []
+  },
+  "MAME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MAME</b> (formerly an acronym of <b>Multiple Arcade Machine Emulator</b>) is a free and open-source emulator designed to emulate the hardware of arcade games, later expanded to include video game consoles, old computers and other systems in software on modern personal computers and other platforms. Its intention is to preserve gaming history by preventing vintage video games from being lost or forgotten. It does this by emulating the inner workings of the emulated machines; the ability to actually play the video games is considered \"a nice side effect\". <i>Joystiq</i> has listed MAME as an application that every Windows and Mac gamer should have.",
+   "missing": false,
+   "qid": "Q1054055",
+   "redirects": {
+    "Aaron Giles": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "AdvanceMAME": [],
+    "AdvanceMame": [],
+    "Arcade PC": [],
+    "GXMame": [],
+    "M.A.M.E.": [],
+    "M.a.m.e.": [],
+    "MAME arcade cabinet": [],
+    "MAME arcade cabinets": [],
+    "MAME cabinet": [],
+    "MAME/MAME arcade": [],
+    "MAME/arcade": [],
+    "MAME32": [],
+    "MAMEUI": [],
+    "MAMEUI32": [],
+    "MAMEUI64": [],
+    "MacMAME": [],
+    "Maim32": [],
+    "Mameui": [],
+    "Mameui32": [],
+    "Mameui64": [],
+    "Multiple Arcade Machine Emulator": [
+     "Redirects from former names",
+     "Redirects to acronyms"
+    ],
+    "Nicola Salmoria": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "XMAME": []
+   },
+   "title": "MAME",
+   "wikidata": [
+    "Multiple Arcade Machine Emulator",
+    "M.A.M.E.kkfb"
+   ]
+  },
+  "Mac286": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Mac286</b> was an Intel 80286-based MS-DOS coprocessor expansion card for one of Apple Computer's first expandable Macintosh computers, the 1987 Macintosh II. It was developed by Phoenix Technologies under contract to Apple Computer and sold by AST Research in an effort to close the gap between the Macintosh and IBM PC computing worlds. AST also introduced the related Mac86 card for the Macintosh SE.",
+   "missing": false,
+   "qid": "Q6721696",
+   "redirects": {
+    "Mac86": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Mac286",
+   "wikidata": []
+  },
+  "Mednafen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mednafen</b> (<b>M</b>y <b>E</b>mulator <b>D</b>oesn't <b>N</b>eed <b>A</b> <b>F</b>rickin' <b>E</b>xcellent <b>N</b>ame), formerly known as <b>Nintencer</b>, is an OpenGL and SDL multi-system free software wrapper that bundles various original and third-party emulation cores into a single package, and is driven by command-line input. It is distributed under the terms of the GPL-2.0-or-later license. Certain emulation cores of Mednafen have been ported to RetroArch/Libretro.",
+   "missing": false,
+   "qid": "Q596918",
+   "redirects": {
+    "My Emulator Doesn't Need A Frickin' Excellent Name": []
+   },
+   "title": "Mednafen",
+   "wikidata": [
+    "My Emulator Doesn't Need A Frickin' Excellent Name",
+    "Nintencer"
+   ]
+  },
+  "Multi Emulator Super System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multi Emulator Super System</b> (<b>MESS</b>) was an emulator for various video game consoles and computer systems, based on the MAME core. It used to be a standalone program (which has since been discontinued), but is now integrated into MAME (which is actively developed).",
+   "missing": false,
+   "qid": "Q778644",
+   "redirects": {
+    "M.E.S.S.": [],
+    "MESS": [
+     "Redirects from acronyms"
+    ],
+    "MESS (emulator)": [],
+    "Multiple Emulator Super System": [],
+    "UME (Universal Machine Emulator)": [],
+    "XMESS": []
+   },
+   "title": "Multi Emulator Super System",
+   "wikidata": [
+    "Multi Emulator Super System"
+   ]
+  },
+  "NESticle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NESticle</b> is a Nintendo Entertainment System emulator, which was written by Icer Addis of Bloodlust Software. Released on April 3, 1997, the widely popular program originally ran under MS-DOS and Windows 95. It was the first freeware NES emulator, and became commonly considered the NES emulator of choice for the 1990s. Initially offering few features and only supporting a handful of games, development proceeded rapidly and to expand usability such that NESticle is today credited with introducing the concept of recordable playthrough for emulation, as well as providing the capacity for users to create their own graphical hacks via an integrated graphics editor. In pioneering this heightened level of access for users, and providing the tools for fans to hack and remix familiar classics, NESticle has been credited by <i>Spin</i> as representing a milestone toward the development of video game music as a genre.",
+   "missing": false,
+   "qid": "Q6953594",
+   "redirects": {
+    "Bloodlust Software": [
+     "Redirects from alternative names"
+    ],
+    "Bloodlust.zophar.net/NESticle/nes.html": [
+     "Redirects from .net domain names"
+    ],
+    "Icer Addis": [
+     "Redirects from people"
+    ],
+    "Nesticle": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NESticle",
+   "wikidata": []
+  },
+  "Nestopia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nestopia UE</b> - and its predecessor <b>Nestopia</b> - are  open-source emulators designed to emulate the NES/Famicom hardware as accurately as possible.",
+   "missing": false,
+   "qid": "Q2377539",
+   "redirects": {
+    "NEStopia": [
+     "Redirects from other capitalisations"
+    ],
+    "Nestopia UE": []
+   },
+   "title": "Nestopia",
+   "wikidata": []
+  },
+  "OpenMSX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>openMSX</b> is a free software emulator for the MSX architecture. It is available for multiple platforms, including Microsoft Windows and POSIX systems such as Linux.",
+   "missing": false,
+   "qid": "Q7095828",
+   "redirects": {
+    "Openmsx": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenMSX",
+   "wikidata": []
+  },
+  "PCSX2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PCSX2</b> is a free and open-source emulator of the PlayStation 2 for x86 computers. It supports most PlayStation 2 video games with a high level of compatibility and functionality, and also supports a number of improvements over gameplay on a traditional PlayStation 2, such as the ability to use higher resolutions than native, anti-aliasing and texture filtering. It has been released for Windows, Linux, and macOS.",
+   "missing": false,
+   "qid": "Q1140432",
+   "redirects": {
+    "PS2 Emu": [],
+    "PS2 emulator": [],
+    "Pcsx2": [
+     "Redirects from other capitalisations"
+    ],
+    "Ps2 emu": [],
+    "XBSX2": []
+   },
+   "title": "PCSX2",
+   "wikidata": []
+  },
+  "PPSSPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PPSSPP</b> (an Backronym for \"<b>PlayStation Portable Simulator Suitable for Playing Portably</b>\") is a free and open-source PSP emulator currently being developed for Windows, macOS, Linux, iOS, Android, Nintendo Switch, Xbox Series X/S and formerly for Wii U, BlackBerry 10, MeeGo, Pandora, DragonBox Pyra, Symbian, Maemo, Windows 10 Mobile and Xbox 360 with a focus on speed and portability. It was released to the public on November 1, 2012, licensed under the GNU GPLv2 or later. The PPSSPP project was created by Henrik Rydgård, one of the co-founders of the Dolphin emulator.",
+   "missing": false,
+   "qid": "Q7120201",
+   "redirects": {
+    "PlayStation Portable Simulator Suitable for Playing Portably": [
+     "Redirects to initialisms"
+    ],
+    "Ppsspp": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "PPSSPP",
+   "wikidata": []
+  },
+  "Palm OS Emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Palm OS Emulator</b> is an emulator developed by Palm, Inc., used for writing, testing, and debugging Palm OS applications. Palm OS Emulator emulates Motorola 68000-class devices and has intimate knowledge of Palm OS's inner working, allowing for the close monitoring of correct application operation. It was a descendant of Copilot, an earlier utility developed by Palm. Unlike Copilot and Xcopilot (another descendant), Palm OS Emulator will not boot uClinux. By using  \"skin\" files, Palm OS Emulator could very closely mimic the appearance of many models of Palm handheld.",
+   "missing": false,
+   "qid": "Q7128055",
+   "redirects": {
+    "POSE": [
+     "Redirects from abbreviations",
+     "Redirects mentioned in hatnotes"
+    ],
+    "POSE (Palm OS Emulator)": [],
+    "POSE (Palm OS emulator)": [
+     "Redirects from other capitalisations"
+    ],
+    "POSE (PalmOS emulator)": [],
+    "POSE (emulator)": []
+   },
+   "title": "Palm OS Emulator",
+   "wikidata": []
+  },
+  "Project Unreality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Project Unreality</b> was a video game console emulator for the Nintendo 64. It was notable for being one of the earliest attempts at Nintendo 64 emulation (predating UltraHLE by nearly a year), and the first Nintendo 64 emulator to successfully boot a commercial game.",
+   "missing": false,
+   "qid": "Q30642665",
+   "redirects": {},
+   "title": "Project Unreality",
+   "wikidata": []
+  },
+  "Project64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Project64</b> is a  free and open-source Nintendo 64 emulator written in the programming languages C and C++ for Microsoft Windows. This software uses a plug-in system allowing third-party groups to use their own plug-ins to implement specific components. Project64 can play Nintendo 64 games on a computer reading ROM images, either dumped from the read-only memory of a Nintendo 64 ROM cartridge or created directly on the computer as homebrew.",
+   "missing": false,
+   "qid": "Q2318870",
+   "redirects": {
+    "PJ64": [],
+    "Pj64k": [],
+    "Project 64 k": [],
+    "Project 64k": [],
+    "Project64 k": [],
+    "Project64k": []
+   },
+   "title": "Project64",
+   "wikidata": []
+  },
+  "QEMU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Quick Emulator</b> (<b>QEMU</b>) is a free and open-source machine emulator and virtualizer. As a Virtual Machine Monitor (VMM) it supports a number of hypervisors, including the Linux-based Kernel-based Virtual Machine (KVM), Xen, MacOS's HVF, Windows' Hyper-V and a number of others. It is also capable of emulating a number of instruction set architectures on any supported host through its JIT binary translator known as the Tiny Code Generator (TCG). This allows it to emulate full systems or run individual programs compiled for one processor architecture on any other. QEMU supports the emulation of x86, ARM, PowerPC, RISC-V, and many others.",
+   "missing": false,
+   "qid": "Q624699",
+   "redirects": {
+    "KQEMU": [],
+    "Kqemu": [],
+    "QVM86": [],
+    "Qemu": [
+     "Redirects from other capitalisations"
+    ],
+    "Qemu-Launcher": [],
+    "Quemu": [],
+    "Qvm86": [],
+    "Tiny Code Generator": [
+     "Redirects to sections"
+    ],
+    "VirtIO": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "QEMU",
+   "wikidata": [
+    "Quick Emulator"
+   ]
+  },
+  "RPCS3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RPCS3 (Russian Personal Computer Station 3)</b> is a free and open-source emulator and debugger for the Sony PlayStation 3 that runs on Windows, Linux, FreeBSD and macOS operating systems, allowing PlayStation 3 games and software to be played and debugged on a personal computer. It is in active development, targeting x86-64 and ARM64 CPUs featuring OpenGL and Vulkan as backend renderers.",
+   "missing": false,
+   "qid": "Q15964592",
+   "redirects": {},
+   "title": "RPCS3",
+   "wikidata": []
+  },
   "RealPC": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -10,6 +687,274 @@
    "title": "RealPC",
    "wikidata": []
   },
+  "Ryujinx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ryujinx</b> is a discontinued free and open-source emulator of the Nintendo Switch. It was first released on February 5, 2018 and supported more than 3,000 games by 2024.",
+   "missing": false,
+   "qid": "Q99865414",
+   "redirects": {},
+   "title": "Ryujinx",
+   "wikidata": []
+  },
+  "SIMH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SIMH</b> is a free and open source, multi-platform multi-system emulator. It was developed by Bob Supnik, a former DEC engineer and DEC vice president.",
+   "missing": false,
+   "qid": "Q2004809",
+   "redirects": {
+    "Bob Supnik": [
+     "Redirects from people",
+     "Redirects to related topics"
+    ],
+    "Robert M. Supnik": [
+     "Redirects from people",
+     "Redirects to related topics"
+    ],
+    "Robert Supnik": [
+     "Redirects to related topics"
+    ],
+    "SimH": []
+   },
+   "title": "SIMH",
+   "wikidata": []
+  },
+  "ShadPS4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>shadPS4</b> is a free and open-source emulator for the PlayStation 4. It supports Windows, Linux and MacOS. As of November 2025, shadPS4 can emulate only certain games to varying degrees of support.",
+   "missing": false,
+   "qid": "Q129672631",
+   "redirects": {},
+   "title": "ShadPS4",
+   "wikidata": []
+  },
+  "SheepShaver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SheepShaver</b> is an open-source PowerPC Apple Macintosh emulator originally designed for BeOS and Linux. The name is a play on ShapeShifter, a Macintosh II emulator for AmigaOS (made obsolete by Basilisk II). The ShapeShifter and SheepShaver projects were originally conceived and programmed by Christian Bauer and are now developed by Gwenolé Beauchesne.",
+   "missing": false,
+   "qid": "Q1746001",
+   "redirects": {},
+   "title": "SheepShaver",
+   "wikidata": []
+  },
+  "Snes9x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Snes9x</b> is a Super Nintendo Entertainment System emulator software with official ports for MS-DOS, Linux, Microsoft Windows, AmigaOS 4, macOS, MorphOS, Xbox, PSP, PS3, GameCube, Wii, iOS, and Android. Windows RT and Windows Phone 8 have an unofficial port named Snes8x.",
+   "missing": false,
+   "qid": "Q3309521",
+   "redirects": {
+    "SNES9X": [
+     "Redirects from other capitalisations"
+    ],
+    "SNES9x": [
+     "Redirects from other capitalisations"
+    ],
+    "Snes96": [],
+    "Snes97": [],
+    "Snes9X": [
+     "Redirects from other capitalisations"
+    ],
+    "Snes9XW": [],
+    "Snes9k": []
+   },
+   "title": "Snes9x",
+   "wikidata": []
+  },
+  "SoftPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SoftPC</b> is a software emulator of x86 hardware. It was developed by Rod MacGregor, Henry Nash &amp; Phil Bousfield, following the founding of Insignia Solutions in 1986 by MacGregor, with \"about a dozen people who had left the CAD/CAM workstation specialist Computervision\", believing in a market opportunity for an independent CAD/CAM consultancy. Originally a side project, SoftPC quickly became the main focus for the company, running PC software on workstations. Originally developed on SPARCstations, the first customer to license the software was Intergraph whose workstation had a proprietary processor architecture. Available originally on UNIX workstations to run MS-DOS, the software was ported to the Macintosh in 1987, and later gained the ability to run Microsoft Windows software. Besides Mac OS, supported platforms included SGI IRIX, Sun Solaris, HP-UX, IBM AIX, NeXTSTEP, Motorola 88000, OpenVMS on VAX and DEC Alpha systems, DEC ULTRIX, and others.",
+   "missing": false,
+   "qid": "Q1708515",
+   "redirects": {
+    "SoftWindows": [],
+    "Softwindows": []
+   },
+   "title": "SoftPC",
+   "wikidata": []
+  },
+  "Spectre GCR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Spectre GCR</b> is a hardware and software package for the Atari ST computers. The hardware consists of a cartridge plugging into the Atari ST's cartridge port and a cable connecting the cartridge and one of the floppy ports on the ST.  Designed by David Small and sold through his company Gadgets by Small, it allows the Atari ST to run most Macintosh software. It is Small's third Macintosh emulator for the ST, replacing his previous <b>Magic Sac</b> and <b>Spectre 128</b>.",
+   "missing": false,
+   "qid": "Q7575230",
+   "redirects": {
+    "Magic Sac": []
+   },
+   "title": "Spectre GCR",
+   "wikidata": []
+  },
+  "Stella (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stella</b> is an emulator of the Atari 2600 game console, and takes its name from the console's codename. It is open-source, and runs on most major modern platforms including Windows, Mac OS X, and Linux. Stella started development in late 1995 and was first released in May 1996 (originally under the name Stella 96) by Bradford W. Mott; it is now maintained by Stephen Anthony.",
+   "missing": false,
+   "qid": "Q7607033",
+   "redirects": {
+    "Stella-emu.github.io": [
+     "Redirects from .io domain names"
+    ]
+   },
+   "title": "Stella (emulator)",
+   "wikidata": []
+  },
+  "UltraHLE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UltraHLE</b> is a discontinued emulator for the Nintendo 64. Emulating the Nintendo 64 (which was only three years old at the time) made it the first of the N64 emulators to run commercial titles at a playable frame rate on the hardware of the time, which drew Nintendo to seek legal action against the developers.",
+   "missing": false,
+   "qid": "Q3548052",
+   "redirects": {
+    "Functional simulator": [],
+    "High level emulation": [],
+    "High-level emulation": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects with possibilities"
+    ],
+    "High-level emulator": [],
+    "Ultrahle": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "UltraHLE",
+   "wikidata": []
+  },
+  "VICE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The software program <b>VICE</b>, standing for <i><b>V</b>ersat<b>I</b>le <b>C</b>ommodore <b>E</b>mulator</i>, is a free and cross platform emulator for Commodore's 8-bit computers. It runs on Linux, Amiga, Unix, MS-DOS, Win32, macOS, OS/2, RISC OS, QNX, GP2X, Pandora, Dingoo A320, Syllable, and BeOS host machines. VICE is free software, released under the GNU General Public License since 2004.",
+   "missing": false,
+   "qid": "Q647098",
+   "redirects": {
+    "VICE (software)": [],
+    "Versatile Commodore Emulator": [
+     "Redirects from long names"
+    ],
+    "Vice (software)": [],
+    "WinVICE": []
+   },
+   "title": "VICE",
+   "wikidata": [
+    "Versatile Commodore Emulator"
+   ]
+  },
+  "VMac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>vMac</b> is a free and open-source Macintosh Plus emulator which is able to run versions of System 1.1 to 7.5.5. It is available for Windows, MS-DOS, OS/2, Mac OS, NeXTSTEP, Linux, Unix, and other platforms. Although vMac has been abandoned, <i>Mini vMac</i>, an improved spinoff of vMac, is still actively developed , although it also has not been updated since 2020.",
+   "missing": false,
+   "qid": "Q654655",
+   "redirects": {
+    "Mini vMac": [],
+    "VMac (emulator)": []
+   },
+   "title": "VMac",
+   "wikidata": []
+  },
+  "Virtual PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Virtual PC</b> is a discontinued x86 emulator software for Microsoft Windows hosts and PowerPC-based Mac hosts. It was created by Connectix in 1997 and acquired by Microsoft in 2003, after which the program was renamed <b>Microsoft Virtual PC</b>. In July 2006, Microsoft released the Windows version free of charge. The Mac version was discontinued when Macs switched from PowerPC to Intel processors.",
+   "missing": false,
+   "qid": "Q748417",
+   "redirects": {
+    "Connectix Virtual PC": [],
+    "Kidaro": [],
+    "Microsoft Virtual PC": [
+     "Redirects to sections"
+    ],
+    "Microsoft Virtual PC 2007": [
+     "Redirects to sections"
+    ],
+    "Microsoft virtual PC": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual Pc": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual pC": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual pc": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual PC 2004": [],
+    "Virtual PC 2007": [],
+    "Virtual PC by Connectix": [
+     "Redirects to sections"
+    ],
+    "Virtual PC for Mac": [],
+    "Virtual Pc": [],
+    "Virtual XP": [],
+    "Virtual pC": [],
+    "Virtual pc": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual pc for mac": [],
+    "VirtualPC": [],
+    "Virtualpc": [],
+    "WVPC": [],
+    "Windows Virtual PC": [
+     "Redirects from moves"
+    ],
+    "Windows XP Mode": [
+     "Redirects to sections"
+    ],
+    "Windows xp mode": [],
+    "XP Mode": [],
+    "XP mode": []
+   },
+   "title": "Virtual PC",
+   "wikidata": []
+  },
+  "VirtualAcorn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VirtualAcorn</b> is the brand name of several commercial emulators of Acorn Computers computer hardware platforms.",
+   "missing": false,
+   "qid": "Q7934917",
+   "redirects": {
+    "Virtual Acorn": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "VirtualAcorn",
+   "wikidata": []
+  },
+  "VisualBoyAdvance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VisualBoyAdvance</b> (commonly abbreviated as <b>VBA</b>) is a free emulator of the Game Boy, Game Boy Color, and Game Boy Advance handheld game consoles as well as of Super Game Boy and Super Game Boy 2.",
+   "missing": false,
+   "qid": "Q119043476",
+   "redirects": {
+    "VBA (emulator)": [
+     "Redirects from initialisms"
+    ],
+    "VBA-M": [],
+    "Visual Boy Advance": [],
+    "VisualBoy": [],
+    "VisualBoy Advance": [],
+    "VisualBoyAdvance-M": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Visualboy Advance": [],
+    "Visualboyadvance": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "VisualBoyAdvance",
+   "wikidata": [
+    "Visual Boy Advance"
+   ]
+  },
   "Wzonka-Lad": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -19,15 +964,644 @@
    "redirects": {},
    "title": "Wzonka-Lad",
    "wikidata": []
+  },
+  "Xemu (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xemu</b> is a free and open-source software emulator designed to emulate the hardware of the original Microsoft Xbox, which was launched in 2001, allowing games and homebrew applications to run on modern Windows, macOS, and Linux computers. An Android release has been announced.",
+   "missing": false,
+   "qid": "Q114773623",
+   "redirects": {},
+   "title": "Xemu (emulator)",
+   "wikidata": []
+  },
+  "Yuzu (emulator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yuzu</b> (sometimes stylized in lowercase) is a discontinued free and open-source emulator of the Nintendo Switch, developed in C++. Yuzu was announced to be in development on January 14, 2018, 10 months after the release of the Nintendo Switch.",
+   "missing": false,
+   "qid": "Q65054325",
+   "redirects": {
+    "Citron (emulator)": [],
+    "Eden (emulator)": [],
+    "Nintendo of America Inc. v. Tropic Haze LLC": [],
+    "Yuzu-emu.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Yuzu (emulator)",
+   "wikidata": []
+  },
+  "ZSNES": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ZSNES</b> is an emulator for the  Super Nintendo Entertainment System released as free software. There are official ports for Linux, MS-DOS, Windows, and unofficial ports for Xbox, and macOS.",
+   "missing": false,
+   "qid": "Q428764",
+   "redirects": {
+    "Demo (zsnes)": [
+     "Redirects with possibilities"
+    ],
+    "Super ZSNES": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "ZNES": [],
+    "ZsKnight": [],
+    "Zsnes": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ZSNES",
+   "wikidata": []
   }
  },
  "names": {
+  "ARDI Executor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Aaron Giles": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "AdvanceMame": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "Arcade PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "Atari Running on Any Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bleem! Company": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bloodlust Software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NESticle"
+  },
+  "CVGS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Connectix Virtual Game Station"
+  },
+  "Citron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Citron"
+  },
+  "DOSBox builtin DOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DOSBox"
+  },
+  "Demo": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Demo"
+  },
+  "DiskOperatingSystemBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DOSBox"
+  },
+  "EPSX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EPSXe"
+  },
+  "Eden": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Eden"
+  },
+  "Enhanced PSX emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "EPSXe"
+  },
+  "Fceu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FCEUX"
+  },
+  "Free Unix Spectrum Emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Functional simulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UltraHLE"
+  },
+  "GXMame": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "Game Boy Dolphin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dolphin (emulator)"
+  },
+  "Gamecube Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dolphin (emulator)"
+  },
+  "High level emulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UltraHLE"
+  },
+  "High-level emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UltraHLE"
+  },
+  "Java PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPC (emulator)"
+  },
+  "KQEMU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QEMU"
+  },
+  "Kidaro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "M.A.M.E.kkfb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MAME arcade cabinet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MAME arcade cabinets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MAME cabinet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MAME/MAME arcade": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MAME/arcade": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MAMEUI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MAMEUI32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MAMEUI64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "MacMAME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "Magic Sac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre GCR"
+  },
+  "Maim32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "Microsoft Virtual PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "Multiple Emulator Super System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multi Emulator Super System"
+  },
+  "My Emulator Doesn't Need A Frickin' Excellent Name": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mednafen"
+  },
+  "Nestopia UE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nestopia"
+  },
+  "Nintencer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PJ64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Project64"
+  },
+  "POSE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Palm OS Emulator"
+  },
+  "PS2 Emu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PCSX2"
+  },
+  "PS3 emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pj64k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Project64"
+  },
+  "PlayStation Portable Simulator Suitable for Playing Portably": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "PPSSPP"
+  },
+  "Project64k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Project64"
+  },
+  "Qemu-Launcher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QEMU"
+  },
+  "Quemu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QEMU"
+  },
+  "Qvm86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QEMU"
+  },
   "RealPC": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "RealPC"
+  },
+  "Reicast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Riley Testut": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta (emulator)"
+  },
+  "Snes96": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snes9x"
+  },
+  "Snes97": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snes9x"
+  },
+  "Snes9XW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snes9x"
+  },
+  "Snes9k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Snes9x"
+  },
+  "Softwindows": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SoftPC"
+  },
+  "Spectre": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Spectre"
+  },
+  "Spectre 128": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TurboHercules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hercules (emulator)"
+  },
+  "UME": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ume (disambiguation)"
+  },
+  "Ultra High Level Emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Virtual PC for Mac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "Virtual XP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "VisualBoy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VisualBoyAdvance"
+  },
+  "WVPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "Wii U Emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cemu"
+  },
+  "WinFellow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fellow (emulator)"
+  },
+  "Windows Unix Amiga Emulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Virtual PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "Windows xp mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "XBSX2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PCSX2"
+  },
+  "XMAME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAME"
+  },
+  "XMESS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multi Emulator Super System"
+  },
+  "XP Mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "ZNES": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ZSNES"
+  },
+  "ZsKnight": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ZSNES"
   }
  }
 }

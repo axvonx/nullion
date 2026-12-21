@@ -9,9 +9,142 @@
    "redirects": {},
    "title": "Google Guice",
    "wikidata": []
+  },
+  "JBoss Seam": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Seam</b> was a web application framework developed by JBoss, a division of Red Hat.",
+   "missing": false,
+   "qid": "Q923560",
+   "redirects": {
+    "JBoss SEAM": [
+     "Redirects from other capitalisations"
+    ],
+    "Jboss seam": [
+     "Redirects from other capitalisations"
+    ],
+    "Seam framework": []
+   },
+   "title": "JBoss Seam",
+   "wikidata": []
+  },
+  "Micronaut (framework)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Micronaut</b> is an open source JVM-based framework for building lightweight microservices.",
+   "missing": false,
+   "qid": "Q110912899",
+   "redirects": {},
+   "title": "Micronaut (framework)",
+   "wikidata": [
+    "micronaut.io"
+   ]
+  },
+  "NestJS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NestJS</b>, or simply <b>Nest</b>, is a server-side Node.js-based web framework, released as free and open-source software under an MIT License.",
+   "missing": false,
+   "qid": "Q107015664",
+   "redirects": {
+    "Nest (web framework)": [],
+    "Nest.js": []
+   },
+   "title": "NestJS",
+   "wikidata": [
+    "Nest",
+    "Nest.js"
+   ]
+  },
+  "Spring Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Spring Framework</b> is an application framework and inversion of control container for the Java platform. The framework's core features can be used by any Java application, but there are extensions for building web applications on top of the Jakarta EE platform. The framework does not impose any specific programming model. The framework has become popular in the Java community as an addition to the Enterprise JavaBeans (EJB) model. The Spring Framework is free and open source software.",
+   "missing": false,
+   "qid": "Q720314",
+   "redirects": {
+    "@Autowire": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "CVE-2022-22965": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "Java Spring": [],
+    "Spring (Java framework)": [],
+    "Spring (Java)": [],
+    "Spring (framework)": [],
+    "Spring (software)": [],
+    "Spring AOP": [],
+    "Spring AOP framework": [],
+    "Spring Data": [],
+    "Spring Framework (Java)": [],
+    "Spring IOC Framework": [],
+    "Spring IoC Container": [],
+    "Spring MVC": [],
+    "Spring Transaction Management": [
+     "Redirects to sections"
+    ],
+    "Spring WebSocket": [],
+    "Spring beans": [],
+    "Spring framework": [
+     "Redirects from other capitalisations"
+    ],
+    "Spring4Shell": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Springframework": [],
+    "The Spring Framework": []
+   },
+   "title": "Spring Framework",
+   "wikidata": [
+    "Spring",
+    "springframework",
+    "ac",
+    "ApplicationContext"
+   ]
+  },
+  "Symfony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Symfony</b> is a free and open-source PHP web application framework and a set of reusable PHP component libraries. It was published as free software on October 18, 2005, and released under the MIT License.",
+   "missing": false,
+   "qid": "Q1322933",
+   "redirects": {
+    "Symfony framework": [],
+    "Symfony.com": [
+     "Redirects from .com domain names"
+    ],
+    "Symfony2": []
+   },
+   "title": "Symfony",
+   "wikidata": []
   }
  },
  "names": {
+  "ApplicationContext": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Extenject": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fruit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Fruit"
+  },
   "Guice": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -19,9 +152,151 @@
    "redirect": false,
    "to": "Guice"
   },
+  "Hundred Kilobyte Kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Java Spring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Microsoft Unity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NFactory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Needle": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Needle"
+  },
+  "Nest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Nest"
+  },
+  "Petite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Petite (comedian)"
+  },
+  "Point-Free Dependencies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "S2Container": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Seam": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Seam"
+  },
+  "Seam framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JBoss Seam"
+  },
+  "Spring AOP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Spring AOP framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Spring Data": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Spring IOC Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Spring IoC Container": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Spring MVC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Spring WebSocket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Spring beans": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spring Framework"
+  },
+  "Visual Studio MEF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "thephpleague/container": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

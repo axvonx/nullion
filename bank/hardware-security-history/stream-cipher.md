@@ -11,10 +11,10 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Null pointer exception
 - ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)
-- one-time pad | OTP | Vernam cipher (auto)
+- one-time pad | OTP | Vernam cipher | Vernam cypher | One-time tape | One-time system | One time padding (auto)
 
 ## Memory leak
-- Lorenz cipher | SZ40 | SZ42 (auto)
+- Lorenz cipher | SZ40 | SZ42 | Tunny | Lorenz SZ40 | Lorentz Cipher | Lorentz Cypher | Lorenz Machine | Lorentz Machine | Lorenz cypher | Lorenz SZ42 | Lorenz SZ40/42 | Schlusselzusatz 40 | Tunny cipher (auto)
   note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
 
 ## Race condition
@@ -43,14 +43,14 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Hitag2 (auto)
 - SNOW-V (auto)
 - Panama | Panama (cipher) | Panama (cryptography) (auto)
-- A5/1 (auto)
+- A5/1 | A5/1 encryption algorithm (auto)
 - RC4A (auto)
 - SOBER-128 | SOBER (auto)
 - shrinking generator (auto)
 - alternating step generator | ASG (auto)
-- MICKEY | MICKEY 2.0 | MICKEY v1 | MICKEY-128 v1 | MICKEY v2 | MICKEY-128 v2 (auto)
+- MICKEY | MICKEY 2.0 | MICKEY v1 | MICKEY-128 v1 | MICKEY v2 | MICKEY-128 v2 | Mutual Irregular Clocking KEYstream generator (auto)
 - Rabbit | Rabbit (cipher) (auto)
-- E0 | E0 (cipher) (auto)
+- E0 | E0 (cipher) | Bluetooth E0 (auto)
 - ZUC | ZUC-128 | ZUC-256 | ZUC stream cipher (auto)
 - Grain | Grain v1 | Grain (cipher) | Grain v0 (auto)
 - Grain-128 (auto)
@@ -58,7 +58,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - HC-128 (auto)
 - HC-256 (auto)
 - SOSEMANUK (auto)
-- ISAAC (auto)
+- ISAAC | indirection, shift, accumulate, add, and count (auto)
 - A5/2 (auto)
 - Crypto1 (auto)
 - Spritz | Spritz (cipher) (auto)
@@ -84,7 +84,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Polar Bear | Polar Bear (cipher) (auto)
 - SSS | SSS (cipher) (auto)
 - TSC-3 (auto)
-- Schlüsselgerät 41 | SG-41 | Schluesselgeraet 41 (auto)
+- Schlüsselgerät 41 | SG-41 | Schluesselgeraet 41 | Hitler mill (auto)
 - TRBDK3 YAEA (auto)
 - Grain 128a (auto)
 - ABC | ABC v1 | ABC v2 | ABC v3 (auto)
@@ -94,7 +94,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Fubuki (auto)
 - Py6 (auto)
 - MOSQUITO (auto)
-- Salsa20 | Salsa | Salsa20/5 | Salsa20/6 | Salsa20/7 | Salsa20/8 | Salsa20/12 | Salsa20/20 (auto)
+- Salsa20 | Salsa | Salsa20/5 | Salsa20/6 | Salsa20/7 | Salsa20/8 | Salsa20/12 | Salsa20/20 | Snuffle 2005 (auto)
   note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
 - GEA-1 (auto)
 - GEA-2 (auto)

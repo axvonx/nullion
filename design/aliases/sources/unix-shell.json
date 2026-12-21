@@ -1,0 +1,758 @@
+{
+ "articles": {
+  "Almquist shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Almquist shell</b> (also known as <b>A Shell</b>, <b>ash</b> and <b>sh</b>) is a lightweight Unix shell originally written by Kenneth Almquist in the late 1980s. Initially a clone of the System V.4 variant of the Bourne shell, it replaced the original Bourne shell in the BSD versions of Unix released in the early 1990s.",
+   "missing": false,
+   "qid": "Q2641209",
+   "redirects": {
+    "/bin/dash": [],
+    "Almquist Shell": [
+     "Redirects from other capitalisations"
+    ],
+    "Ash (shell)": [
+     "Redirects from short names"
+    ],
+    "Ash shell": [],
+    "Dash (shell)": [
+     "Redirects from short names"
+    ],
+    "Dash shell": [
+     "Redirects from less specific names",
+     "Redirects from long names",
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "Debian Almquist shell": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "Debian almquist shell": [
+     "Redirects from other capitalisations"
+    ],
+    "Debian shell": [],
+    "Herbert Xu": [
+     "Redirects from people",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Almquist shell",
+   "wikidata": [
+    "ash",
+    "A Shell",
+    "sh",
+    "ash shell"
+   ]
+  },
+  "Bash (Unix shell)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bash</b> (short for \"<i>Bourne Again SHell</i>\") is an interactive command interpreter and command language developed for Unix-like operating systems. Supported by the Free Software Foundation and created in 1989 by Brian Fox for the GNU Project, it is designed as a completely free software alternative for the Bourne shell, <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">sh</code>, and other proprietary Unix shells.\nHaving gained widespread adoption, Bash is commonly used as the default login shell for numerous Linux distributions.\nIt also supports the execution of commands from files known as shell scripts, facilitating automation.",
+   "missing": false,
+   "qid": "Q189248",
+   "redirects": {
+    ".bash login": [],
+    ".bash logout": [],
+    ".bash profile": [],
+    ".bashrc": [],
+    "/bin/bash": [],
+    "Alternation (string expansion)": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Bash (Unix)": [],
+    "Bash (program)": [],
+    "Bash (programming language)": [],
+    "Bash (shell)": [
+     "Redirects from short names"
+    ],
+    "Bash (software)": [],
+    "Bash (unix)": [],
+    "Bash script": [],
+    "Bash scripting language": [],
+    "Bash shell": [],
+    "Bash unix": [],
+    "Bashbug": [
+     "Redirects to embedded anchors"
+    ],
+    "Bashism": [],
+    "Bashrc": [],
+    "Born Again SHell": [
+     "Redirects from misspellings"
+    ],
+    "Born Again Shell": [],
+    "Born again shell": [
+     "Redirects from incorrect names"
+    ],
+    "Born-Again SHell": [],
+    "Bourne Again SHell": [
+     "Redirects to acronyms"
+    ],
+    "Bourne Again Shell": [],
+    "Bourne again shell": [],
+    "Bourne-Again": [
+     "Redirects from alternative names"
+    ],
+    "Bourne-Again SHell": [
+     "Redirects from alternative names"
+    ],
+    "Bourne-Again Shell": [],
+    "Bourne-Again shell": [
+     "Redirects from miscapitalisations"
+    ],
+    "Bourne-Again shell (programming language)": [],
+    "Bourne-again shell": [],
+    "Brace expansion": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "GNU Bash": [],
+    "GNU Born Again SHell": [],
+    "GNU Born Again Shell": [],
+    "GNU Born-Again SHell": [],
+    "GNU Born-Again Shell": [],
+    "GNU Bourne Again SHell": [
+     "Redirects from alternative names"
+    ],
+    "GNU Bourne Again Shell": [],
+    "GNU Bourne-Again SHell": [],
+    "GNU Bourne-Again Shell": [],
+    "GNU bash": []
+   },
+   "title": "Bash (Unix shell)",
+   "wikidata": [
+    "Bourne Again shell",
+    "BASH",
+    "Bash shell",
+    "Bash (programming language)",
+    "Bash (Unix shell)",
+    "shell"
+   ]
+  },
+  "Bourne shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bourne shell</b> (<b><code>sh</code></b>) is a shell command-line interpreter for computer operating systems. It first appeared on Version 7 Unix, as its default shell. Unix-like systems continue to have <code>/bin/sh</code>—which will be the Bourne shell, or a symbolic link or hard link to a compatible shell—even when other shells are used by most users.",
+   "missing": false,
+   "qid": "Q844595",
+   "redirects": {
+    "/bin/sh": [],
+    "BSD Bourne Shell": [],
+    "Born shell": [
+     "Redirects from misspellings"
+    ],
+    "Bourn shell": [
+     "Redirects from misspellings"
+    ],
+    "Bourne Shell": [
+     "Redirects from other capitalisations"
+    ],
+    "Bourne shell (programming language)": [],
+    "Bournegol": [
+     "Redirects to embedded anchors"
+    ],
+    "System V Bourne Shell": [],
+    "The Bourne shell": [],
+    "The bourne shell": []
+   },
+   "title": "Bourne shell",
+   "wikidata": [
+    "sh",
+    "/bin/sh"
+   ]
+  },
+  "C shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>C shell</b> (<b>csh</b> or the improved version, tcsh) is a Unix shell created by Bill Joy while he was a graduate student at University of California, Berkeley in the late 1970s. It has been widely distributed, beginning with the 2BSD release of the Berkeley Software Distribution (BSD) which Joy first distributed in 1978. Other early contributors to the ideas or the code were Michael Ubell, Eric Allman, Mike O'Brien and Jim Kulp.",
+   "missing": false,
+   "qid": "Q1064516",
+   "redirects": {
+    "Berkeley shell": [],
+    "C Shell": [
+     "Redirects from other capitalisations"
+    ],
+    "C shell (programming language)": []
+   },
+   "title": "C shell",
+   "wikidata": [
+    "csh",
+    "tcsh",
+    "csh.1",
+    "csh(1)",
+    "Csh"
+   ]
+  },
+  "Fish (Unix shell)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>fish</b> (<b>friendly interactive shell</b>; stylized in lowercase) is a Unix-like shell with a focus on interactivity and usability. fish is designed to be feature-rich by default, rather than highly configurable, and does not adhere to POSIX shell standards by design.",
+   "missing": false,
+   "qid": "Q307263",
+   "redirects": {
+    "Axel Liljencrantz": [
+     "Redirects from people",
+     "Redirects to related topics"
+    ],
+    "Fish (shell)": [],
+    "Fish shell": [],
+    "Friendly interactive shell": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Fish (Unix shell)",
+   "wikidata": [
+    "fish shell",
+    "friendly interactive shell"
+   ]
+  },
+  "KornShell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KornShell</b> (<code><b>ksh</b></code>) is a Unix shell which was developed by David Korn at Bell Labs in the early 1980s and announced at USENIX on July 14, 1983.  The initial development was based on Bourne shell source code.  Other early contributors were Bell Labs developers Mike Veach and Pat Sullivan, who wrote the Emacs and vi-style line editing modes' code, respectively. KornShell is backward-compatible with the Bourne shell and includes many features of the C shell, inspired by the requests of Bell Labs users.",
+   "missing": false,
+   "qid": "Q204222",
+   "redirects": {
+    "Korn Shell": [
+     "Redirects from other capitalisations"
+    ],
+    "Korn shell": [
+     "Redirects from moves"
+    ],
+    "Kornshell": [],
+    "Ksh88": [],
+    "Ksh93": [],
+    "Mksh": [],
+    "Pdksh": []
+   },
+   "title": "KornShell",
+   "wikidata": [
+    "ksh",
+    "ksh93",
+    "ast-ksh"
+   ]
+  },
+  "PWB shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PWB shell</b> (also known as the <b>Mashey shell</b>) was a Unix shell.",
+   "missing": false,
+   "qid": "Q7121160",
+   "redirects": {
+    "Mashey shell": []
+   },
+   "title": "PWB shell",
+   "wikidata": []
+  },
+  "PowerShell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PowerShell</b> is a shell program developed by Microsoft for task automation and configuration management. As is typical for a shell, it provides a command-line interpreter for interactive use and a script interpreter for automation via a language defined for it. Originally only for Windows, known as <b>Windows PowerShell</b>, it was made open-source and cross-platform on August 18, 2016, with the introduction of <b>PowerShell Core</b>. The former is built on the .NET Framework and the latter on .NET (previously .NET Core).",
+   "missing": false,
+   "qid": "Q840410",
+   "redirects": {
+    ".ps1": [
+     "Redirects from file extensions"
+    ],
+    ".ps1xml": [
+     "Redirects from file extensions"
+    ],
+    ".psc1": [
+     "Redirects from file extensions"
+    ],
+    ".psd1": [
+     "Redirects from file extensions"
+    ],
+    ".psm1": [
+     "Redirects from file extensions"
+    ],
+    ".psrc": [
+     "Redirects from file extensions"
+    ],
+    ".pssc": [
+     "Redirects from file extensions"
+    ],
+    "Cmdlet": [],
+    "Cmdlets": [],
+    "MSH (Shell)": [
+     "Redirects from abbreviations"
+    ],
+    "MSH (shell)": [
+     "Redirects from alternative names"
+    ],
+    "Microsoft PowerShell": [],
+    "Microsoft Shell": [],
+    "Monad shell": [
+     "Redirects from alternative names"
+    ],
+    "Pash (software)": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "PoSH": [],
+    "Power Shell": [
+     "Redirects from alternative spacings"
+    ],
+    "PowerShell Core": [
+     "Redirects from former names"
+    ],
+    "PowerShell ISE": [],
+    "PowerShell Tools": [],
+    "Powershell": [
+     "Redirects from other capitalisations"
+    ],
+    "Powershell Core": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "Powershell Tools": [],
+    "Powershell.exe": [
+     "Redirects from filenames"
+    ],
+    "Pwsh": [
+     "Redirects from initialisms"
+    ],
+    "Reverse Desired State Configuration": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Windows Power Shell": [],
+    "Windows PowerShell": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Windows PowerShell 5.0": [],
+    "Windows Powershell": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PowerShell",
+   "wikidata": []
+  },
+  "Rc (Unix shell)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>rc</b> (for \"run commands\") is the command-line interpreter for Version 10 Unix and Plan 9 from Bell Labs operating systems. It resembles the Bourne shell, but its syntax is somewhat simpler. It was created by Tom Duff, who is better known for an unusual C programming language construct (\"Duff's device\").",
+   "missing": false,
+   "qid": "Q1050629",
+   "redirects": {
+    "Es (Shell)": [],
+    "Es (Unix shell)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Es shell": [],
+    "Rc (program)": [],
+    "Rc shell": [],
+    "Rcsh": []
+   },
+   "title": "Rc (Unix shell)",
+   "wikidata": [
+    "rc shell",
+    "run commands"
+   ]
+  },
+  "Scsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scsh</b> (a <i>Scheme shell</i>) is command-line shell derived from Scheme 48, an implementation of the Scheme programming language. It turns common POSIX shell features (string processing, file-name matching, input/output redirection, etc.) into a Scheme application programming interface in a manner to make the most of Scheme's ability for scripting.  It is free and open-source software released under the BSD-3-Clause license.",
+   "missing": false,
+   "qid": "Q7439368",
+   "redirects": {
+    "Scheme shell": []
+   },
+   "title": "Scsh",
+   "wikidata": []
+  },
+  "Stand-alone shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stand-alone shell</b> (<code><b>sash</b></code>) is a Unix shell designed for use in recovering from certain types of system failures and errors.",
+   "missing": false,
+   "qid": "Q2869650",
+   "redirects": {
+    "Sash shell": [],
+    "Stand-alone Shell": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Stand-alone shell",
+   "wikidata": [
+    "sash"
+   ]
+  },
+  "Tcsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>tcsh</b> (<span></span> “tee-see-shell”, <span></span> “tee-shell”, or as “tee see ess aitch”, <code>tcsh</code>) is a Unix shell based on and backward compatible with the C shell (<code>csh</code>).",
+   "missing": false,
+   "qid": "Q306031",
+   "redirects": {
+    "TC shell": [],
+    "TCSH": [
+     "Redirects from other capitalisations"
+    ],
+    "TENEX C Shell": [],
+    "TENEX C shell": [
+     "Redirects from long names"
+    ],
+    "Tenex C Shell": [],
+    "Tenex C shell": []
+   },
+   "title": "Tcsh",
+   "wikidata": [
+    "tcsh.1",
+    "tcsh(1)"
+   ]
+  },
+  "Z shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Z shell</b> (<b>Zsh</b>) is a shell and a command-line interpreter for shell scripts. Zsh mostly maintains the Bourne shell's syntax and behavior, but in its default configuration deviates in some significant ways from the POSIX standard specification of the <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">sh</code> language (such as eliminating implicit IFS-splitting and globbing upon unquoted parameter expansions) and adds substantially more features.",
+   "missing": false,
+   "qid": "Q227308",
+   "redirects": {
+    "/bin/zsh": [],
+    "Oh My Zsh": [
+     "Redirects to sections"
+    ],
+    "Recursive globbing": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Z Shell": [
+     "Redirects from other capitalisations"
+    ],
+    "ZSH": [
+     "Redirects from abbreviations"
+    ],
+    "Zsh": [
+     "Redirects from abbreviations"
+    ],
+    "Zshell": []
+   },
+   "title": "Z shell",
+   "wikidata": [
+    "zsh"
+   ]
+  }
+ },
+ "names": {
+  ".bash login": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  ".bash logout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  ".bash profile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  ".bashrc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "/bin/bash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "/bin/dash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Almquist shell"
+  },
+  "/bin/sh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bourne shell"
+  },
+  "/bin/zsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z shell"
+  },
+  "A Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AT&T Korn shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AT&T ksh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BSD Bourne Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bourne shell"
+  },
+  "Bash script": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "Bash scripting language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "Bash unix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "Bashism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "Berkeley shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "C shell"
+  },
+  "Born Again Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "Cmdlet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "Cmdlets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "Directed graph shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Enhanced tcsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU Born-Again Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "GNU Bourne-Again SHell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bash (Unix shell)"
+  },
+  "Heirloom Bourne shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MSH": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MSH"
+  },
+  "Microsoft PowerShell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "Microsoft Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "MirBSD ksh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MirOS ksh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Monad shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "PowerShell ISE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "Rcsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rc (Unix shell)"
+  },
+  "Restricted Unix shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "System V Bourne Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bourne shell"
+  },
+  "TC shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tcsh"
+  },
+  "V7 Bourne shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows PowerShell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from unnecessary disambiguation"
+   ],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "Windows PowerShell 5.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerShell"
+  },
+  "csh.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "run commands": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects to related topics",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "RUNCOM"
+  },
+  "sh v1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tcsh.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

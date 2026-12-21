@@ -1,5 +1,292 @@
 {
  "articles": {
+  "ACL2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ACL2</b> (<b>A Computational Logic for Applicative Common Lisp</b>) is a software system consisting of a programming language, an extensible theory in a first-order logic, and an automated theorem prover. ACL2 is designed to support automated reasoning in inductive logical theories, mostly for software and hardware verification. The input language and implementation of ACL2 are written in Common Lisp. ACL2 is free and open-source software.",
+   "missing": false,
+   "qid": "Q4650692",
+   "redirects": {
+    "ACL2 theorem prover": []
+   },
+   "title": "ACL2",
+   "wikidata": []
+  },
+  "Agda (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Agda</b> is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis. The original Agda system was developed at Chalmers by Catarina Coquand in 1999. The current version, originally named Agda 2, is a full rewrite, which should be considered a new language that shares a name and tradition.",
+   "missing": false,
+   "qid": "Q20479",
+   "redirects": {
+    "Agda (proof assistant)": [],
+    "Agda (theorem prover)": [],
+    "Agda theorem prover": [
+     "Redirects from modifications"
+    ],
+    "Agda2": []
+   },
+   "title": "Agda (programming language)",
+   "wikidata": []
+  },
+  "Automath": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Automath</b> (\"automating mathematics\") is a formal language, devised by Nicolaas Govert de Bruijn starting in 1967, for expressing complete mathematical theories in such a way that an included automated proof checker can verify their correctness.",
+   "missing": false,
+   "qid": "Q2872609",
+   "redirects": {
+    "AUTOMATH": [
+     "Redirects from other capitalisations"
+    ],
+    "Automath theorem prover": []
+   },
+   "title": "Automath",
+   "wikidata": []
+  },
+  "Begriffsschrift": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<i><b>Begriffsschrift</b></i> (German for, roughly, <span>'</span><span>concept-writing</span><span>'</span>) is a book on logic by Gottlob Frege, published in 1879, and the formal system set out in that book.",
+   "missing": false,
+   "qid": "Q814390",
+   "redirects": {
+    "Begriffschrift": []
+   },
+   "title": "Begriffsschrift",
+   "wikidata": [
+    "Concept-Script: A Formal Language for Pure Thought Modeled on that of Arithmetic"
+   ]
+  },
+  "Calculus of constructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic and computer science, the <b>calculus of constructions</b> (<b>CoC</b>) is a type theory created by Thierry Coquand. It can serve as both a typed programming language and as constructive foundation for mathematics. For this second reason, the CoC and its variants have been the basis for Rocq and other proof assistants.",
+   "missing": false,
+   "qid": "Q858320",
+   "redirects": {
+    "Calculus of Constructions": [
+     "Redirects from other capitalisations"
+    ],
+    "Calculus of Inductive Constructions": [
+     "Redirects from other capitalisations"
+    ],
+    "Calculus of inductive constructions": []
+   },
+   "title": "Calculus of constructions",
+   "wikidata": [
+    "CoC"
+   ]
+  },
+  "Calculus of inductive constructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic and computer science, the <b>calculus of constructions</b> (<b>CoC</b>) is a type theory created by Thierry Coquand. It can serve as both a typed programming language and as constructive foundation for mathematics. For this second reason, the CoC and its variants have been the basis for Rocq and other proof assistants.",
+   "missing": false,
+   "qid": "Q858320",
+   "redirects": {
+    "Calculus of Constructions": [
+     "Redirects from other capitalisations"
+    ],
+    "Calculus of Inductive Constructions": [
+     "Redirects from other capitalisations"
+    ],
+    "Calculus of inductive constructions": []
+   },
+   "title": "Calculus of constructions",
+   "wikidata": [
+    "CoC"
+   ]
+  },
+  "Cirquent calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cirquent calculus</b> (<i>cir</i>cuit se<i>quent calculus</i>) is a proof calculus that combines aspects of sequent calculus and boolean circuits. Its proof-objects are graph-style objects, termed <i>cirquents</i>, as opposed to the traditional tree-style objects such as formulas or sequents. Cirquents come in a variety of forms, but they all share one main characteristic feature, making them different from the more traditional objects of syntactic manipulation. This feature is the ability to explicitly account for possible sharing of subcomponents between different components. The idea is that, just as in a Boolean circuit, the output of a gate can be reused arbitrarily often by subsequent gates, so in a cirquent proof, proven subformulas can be reused.",
+   "missing": false,
+   "qid": "Q22907269",
+   "redirects": {
+    "Cirquents": []
+   },
+   "title": "Cirquent calculus",
+   "wikidata": []
+  },
+  "Cubical type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic and theoretical computer science, <b>cubical type theory</b> is a flavor of type theory which gives a computational interpretation to univalent foundations (also known as homotopy type theory).",
+   "missing": false,
+   "qid": "Q139761564",
+   "redirects": {},
+   "title": "Cubical type theory",
+   "wikidata": []
+  },
+  "Deep inference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, <b>deep inference</b> names a general idea in structural proof theory that breaks with the classical sequent calculus by generalising the notion of structure to permit inference to occur in contexts of high structural complexity.  The term <i>deep inference</i> is generally reserved for proof calculi where the structural complexity is unbounded; in this article we will use <b>non-shallow inference</b> to refer to calculi that have structural complexity greater than the sequent calculus, but not unboundedly so, although this is not at present established terminology.",
+   "missing": false,
+   "qid": "Q5250402",
+   "redirects": {},
+   "title": "Deep inference",
+   "wikidata": []
+  },
+  "Dynamic logic (modal logic)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In logic, philosophy, and theoretical computer science, <b>dynamic logic</b> is an extension of modal logic capable of encoding properties of computer programs.",
+   "missing": false,
+   "qid": "Q3836453",
+   "redirects": {
+    "Propositional dynamic logic": []
+   },
+   "title": "Dynamic logic (modal logic)",
+   "wikidata": []
+  },
+  "Epsilon calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In logic, Hilbert's <b>epsilon calculus</b> is an extension of a formal language by the epsilon operator, where the epsilon operator substitutes for quantifiers in that language as a method leading to a proof of consistency for the extended formal language.  The <i>epsilon operator</i> and <i>epsilon substitution method</i> are typically applied to a first-order predicate calculus, followed by a demonstration of consistency. The epsilon-extended calculus is further extended and generalized to cover those mathematical objects, classes, and categories for which there is a desire to show consistency, building on previously-shown consistency at earlier levels.",
+   "missing": false,
+   "qid": "Q5383976",
+   "redirects": {
+    "Epsilon operator": [],
+    "Epsilon substitution method": [],
+    "Epsilon terms": []
+   },
+   "title": "Epsilon calculus",
+   "wikidata": [
+    "Hilbert operator",
+    "epsilon operator",
+    "Hilbert epsilon",
+    "Hilbert epsilon calculus"
+   ]
+  },
+  "HOL (proof assistant)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HOL</b> (<b>Higher Order Logic</b>) denotes a family of interactive theorem proving systems using similar (higher-order) logics and implementation strategies. Systems in this family follow the LCF (Logic for Computable Functions) approach as they are implemented as a library which defines an abstract data type of proven theorems such that new objects of this type can only be created using the functions in the library which correspond to inference rules in higher-order logic. As long as these functions are correctly implemented, all theorems proven in the system must be valid. As such, a large system can be built on top of a small trusted kernel.",
+   "missing": false,
+   "qid": "Q17030435",
+   "redirects": {
+    "HOL theorem prover": [],
+    "HOL theorem prover family": [],
+    "HOL4": []
+   },
+   "title": "HOL (proof assistant)",
+   "wikidata": []
+  },
+  "Hilbert-style deduction system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In logic, more specifically proof theory, a <b>Hilbert system</b>, sometimes called <b>Hilbert calculus</b>, <b>Hilbert-style system</b>, <b>Hilbert-style proof system</b>, <b>Hilbert-style deductive system</b> or <b>Hilbert–Ackermann system</b>, is a type of formal proof system attributed to Gottlob Frege and David Hilbert. These deductive systems are most often studied for first-order logic, but are of interest for other logics as well.",
+   "missing": false,
+   "qid": "Q910361",
+   "redirects": {
+    "Hilbert calculus": [],
+    "Hilbert proof system": [
+     "Redirects from alternative names"
+    ],
+    "Hilbert systems": [],
+    "Hilbert type axiomatic system": [],
+    "Hilbert-Ackermann system": [],
+    "Hilbert-Kalkül": [
+     "Redirects to related topics"
+    ],
+    "Hilbert-style deduction system": [],
+    "Hilbert-style deductive system": [],
+    "Hilbert-style deductive systems": [],
+    "Hilbert-style system": []
+   },
+   "title": "Hilbert system",
+   "wikidata": [
+    "Hilbert calculus",
+    "Hilbert-style deductive system",
+    "Hilbert–Ackermann system"
+   ]
+  },
+  "Hoare logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hoare logic</b> (also known as <b>Floyd–Hoare logic</b> or <b>Hoare rules</b>) is a formal system with a set of logical rules for reasoning rigorously about the correctness of computer programs. It was proposed in 1969 by the British computer scientist and logician Tony Hoare, and subsequently refined by Hoare and other researchers. The original ideas were seeded by the work of Robert W. Floyd, who had published a similar system for flowcharts.",
+   "missing": false,
+   "qid": "Q1375924",
+   "redirects": {
+    "An Axiomatic Basis for Computer Programming": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "An axiomatic basis for computer programming": [
+     "Redirects to sections"
+    ],
+    "Floyd-Hoare logic": [],
+    "Floyd–Hoare logic": [],
+    "Hoare calculus": [],
+    "Hoare rules": [],
+    "Hoare triple": [],
+    "Midcondition": []
+   },
+   "title": "Hoare logic",
+   "wikidata": [
+    "Floyd–Hoare logic",
+    "Hoare rules"
+   ]
+  },
+  "Hypersequent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, the <b>hypersequent</b> framework is an extension of the proof-theoretical framework of sequent calculi used in structural proof theory to provide analytic calculi for logics that are not captured in the sequent framework. A hypersequent is usually taken to be a finite multiset of ordinary sequents, written",
+   "missing": false,
+   "qid": "Q30702215",
+   "redirects": {
+    "Hypersequents": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Hypersequent",
+   "wikidata": []
+  },
+  "Implicational propositional calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, the <b>implicational propositional calculus</b> is a version of classical propositional calculus that uses only one connective, called implication or conditional. In formulas, this binary operation is indicated by \"implies\", \"if ..., then ...\", \"→\", \"<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">→</mo></mstyle></mrow></math>\", etc..",
+   "missing": false,
+   "qid": "Q6007243",
+   "redirects": {},
+   "title": "Implicational propositional calculus",
+   "wikidata": []
+  },
+  "Isabelle (proof assistant)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Isabelle</b> automated theorem prover is a higher-order logic (HOL) theorem prover, written in Standard ML and Scala. As a Logic for Computable Functions (LCF) style theorem prover, it is based on a small logical core (kernel) to increase the trustworthiness of proofs without requiring, yet supporting, explicit proof objects.",
+   "missing": false,
+   "qid": "Q460340",
+   "redirects": {
+    "Archive of Formal Proofs": [],
+    "Intelligible semi-automated reasoning": [],
+    "Isabelle (theorem prover)": [
+     "Redirects from other disambiguation"
+    ],
+    "Isabelle AFP": [],
+    "Isabelle proof assistant": [
+     "Redirects from modifications"
+    ],
+    "Isabelle software": [],
+    "Isabelle theorem prover": [
+     "Redirects from modifications"
+    ],
+    "Isabelle/HOL": [],
+    "Isar (Isabelle)": [],
+    "Locale (Isabelle)": [],
+    "Metis (theorem prover)": [],
+    "Nitpick (Isabelle)": [],
+    "Nunchaku (Isabelle)": [],
+    "Sledgehammer (Isabelle)": [],
+    "The Archive of Formal Proofs": []
+   },
+   "title": "Isabelle (proof assistant)",
+   "wikidata": []
+  },
   "KeY": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -11,9 +298,740 @@
    },
    "title": "KeY",
    "wikidata": []
+  },
+  "Lambda-mu calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic and computer science, the <b>lambda-mu calculus</b> is an extension of the lambda calculus introduced by Michel Parigot. It introduces two new operators: the μ operator (which is completely different both from the μ operator found in computability theory and from the μ operator of modal μ-calculus) and the bracket operator. Proof-theoretically, it provides a well-behaved formulation of classical natural deduction.",
+   "missing": false,
+   "qid": "Q6481090",
+   "redirects": {
+    "Λμ calculus": []
+   },
+   "title": "Lambda-mu calculus",
+   "wikidata": []
+  },
+  "Lambek calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Categorial grammar</b> is a family of formalisms in natural language syntax that share the central assumption that syntactic constituents combine as functions and arguments. Categorial grammar posits a close relationship between the syntax and semantic composition, since it typically treats syntactic categories as corresponding to semantic types. Categorial grammars were developed in the 1930s by Kazimierz Ajdukiewicz and in the 1950s by Yehoshua Bar-Hillel and Joachim Lambek. It saw a surge of interest in the 1970s following the work of Richard Montague, whose Montague grammar assumed a similar view of syntax. It continues to be a major paradigm, particularly within formal semantics.",
+   "missing": false,
+   "qid": "Q1841499",
+   "redirects": {
+    "Lambek Calculus": [],
+    "Lambek calculus": []
+   },
+   "title": "Categorial grammar",
+   "wikidata": []
+  },
+  "Linear logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Linear logic</b> is a substructural logic proposed by French logician Jean-Yves Girard as a refinement of classical and intuitionistic logic, joining the dualities of the former with many of the constructive properties of the latter. Although the logic has also been studied for its own sake, more broadly, ideas from linear logic have been influential in fields such as programming languages, game semantics, and quantum physics (because linear logic can be seen as the logic of quantum information theory), as well as linguistics, particularly because of its emphasis on resource-boundedness, duality, and interaction.",
+   "missing": false,
+   "qid": "Q841728",
+   "redirects": {
+    "Intuitionistic linear logic": [],
+    "Linear L": [],
+    "Linear Logic": [
+     "Redirects from other capitalisations"
+    ],
+    "Linear implication": [],
+    "⅋": [
+     "Redirects from Unicode characters"
+    ],
+    "⊸": [
+     "Redirects from Unicode characters",
+     "Redirects from symbols"
+    ]
+   },
+   "title": "Linear logic",
+   "wikidata": []
+  },
+  "Logical framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In logic, a <b>logical framework</b> provides a means to define (or present) a logic as a signature in a higher-order type theory in such a way that provability of a formula in the original logic reduces to a type inhabitation problem in the framework type theory. This approach has been used successfully for (interactive) automated theorem proving. The first logical framework was Automath; however, the name of the idea comes from the more widely known Edinburgh Logical Framework, <b>LF</b>. Several more recent proof tools like Isabelle are based on this idea. Unlike a direct embedding, the logical framework approach allows many logics to be embedded in the same type system.",
+   "missing": false,
+   "qid": "Q6667502",
+   "redirects": {
+    "Edinburgh Logical Framework": [
+     "Redirects to sections"
+    ],
+    "LF (logical framework)": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Logical framework",
+   "wikidata": []
+  },
+  "Martin-Löf type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intuitionistic type theory</b> (also known as <b>constructive type theory</b>, or <b>Martin-Löf type theory</b> (<b>MLTT</b>)) is a type theory and an alternative foundation of mathematics.\nIntuitionistic type theory was created by Per Martin-Löf, a Swedish mathematician and philosopher, who first published it in 1972. There are multiple versions of the type theory: Martin-Löf proposed both intensional and extensional variants of the theory and early impredicative versions, shown to be inconsistent by Girard's paradox, gave way to predicative versions. However, all versions keep the core design of constructive logic using dependent types.",
+   "missing": false,
+   "qid": "Q6059147",
+   "redirects": {
+    "Constructive Type Theory": [],
+    "Constructive type theory": [],
+    "Constructivist type theory": [],
+    "Extensional type theory": [
+     "Redirects with possibilities"
+    ],
+    "Inductive family": [],
+    "Intensional type theory": [
+     "Redirects with possibilities"
+    ],
+    "Intuitionistic Theory of Types": [],
+    "Intuitionistic Type Theory": [
+     "Redirects from other capitalisations"
+    ],
+    "Intuitionistic theory of types": [],
+    "MLTT": [],
+    "Martin-Loef Type Theory": [
+     "Redirects from titles without diacritics"
+    ],
+    "Martin-Loef type theory": [
+     "Redirects from titles without diacritics"
+    ],
+    "Martin-Loef's type theory": [],
+    "Martin-Lof Type Theory": [
+     "Redirects from titles without diacritics"
+    ],
+    "Martin-Lof type theory": [],
+    "Martin-Lof's type theory": [],
+    "Martin-Löf Type Theory": [],
+    "Martin-Löf type theory": [
+     "Redirects from alternative names"
+    ],
+    "Martin-Löf's type theory": [],
+    "Martin–Löf type theory": []
+   },
+   "title": "Intuitionistic type theory",
+   "wikidata": [
+    "Martin-Löf type theory"
+   ]
+  },
+  "Method of analytic tableaux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In proof theory, the <b>semantic tableau</b> (<span></span>; plural: <b>tableaux</b>), also called an <b>analytic tableau</b>, <b>truth tree</b>, or simply <b>tree</b>, is a decision procedure for sentential and related logics, and a proof procedure for formulae of first-order logic. An analytic tableau is a tree structure computed for a logical formula, having at each node a subformula of the original formula to be proved or refuted. Computation constructs this tree and uses it to prove or refute the whole formula. The tableau method can also determine the satisfiability of finite sets of formulas of various logics. It is the most popular proof procedure for modal logics.",
+   "missing": false,
+   "qid": "Q811591",
+   "redirects": {
+    "Analytic tableau": [
+     "Redirects from short names",
+     "Redirects to plurals"
+    ],
+    "Analytic tableau method": [],
+    "Analytic tableaux": [
+     "Redirects from short names"
+    ],
+    "Method of analytic tableau": [],
+    "Proof tableau": [],
+    "Proof tableaux": [],
+    "Proof tree": [],
+    "Semantic tableau": [
+     "Redirects from short names",
+     "Redirects to plurals"
+    ],
+    "Semantic tableaus": [],
+    "Semantic tableaux": [
+     "Redirects from alternative names",
+     "Redirects from short names"
+    ],
+    "Tableau calculi": [],
+    "Tableau calculus": [],
+    "Tableau method": [],
+    "Tableau proof": [
+     "Redirects from alternative names"
+    ],
+    "Truth tree": [
+     "Redirects from related words"
+    ],
+    "Truth-tree": []
+   },
+   "title": "Method of analytic tableaux",
+   "wikidata": []
+  },
+  "Natural deduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In logic and proof theory, <b>natural deduction</b> is a kind of proof calculus in which logical reasoning is expressed by inference rules closely related to the \"natural\" way of reasoning, such as introducing temporary assumptions (to introduce an \"if\") or reasoning by cases (to eliminate an \"or\"). This contrasts with Hilbert-style systems, which instead use axioms as much as possible to express the logical laws of deductive reasoning.",
+   "missing": false,
+   "qid": "Q1572108",
+   "redirects": {
+    "Elimination rule": [
+     "Redirects to sections"
+    ],
+    "Introduction rule": [
+     "Redirects to sections"
+    ],
+    "Natural deduction calculus": [],
+    "Natural deduction logic": [],
+    "Natural deduction system": [],
+    "Natural deductive logic": []
+   },
+   "title": "Natural deduction",
+   "wikidata": [
+    "Natural deduction"
+   ]
+  },
+  "Nested sequent calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In structural proof theory, the <b>nested sequent calculus</b> is a reformulation of the sequent calculus to allow deep inference.",
+   "missing": false,
+   "qid": "Q30716296",
+   "redirects": {},
+   "title": "Nested sequent calculus",
+   "wikidata": []
+  },
+  "Positivstellensatz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, a <b>positive polynomial</b> (respectively <b>non-negative polynomial</b>) on a particular set is a polynomial whose values are positive (respectively non-negative) on that set. Precisely, let <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> be a polynomial in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> variables with real coefficients and let <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> be a subset of the <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-dimensional Euclidean space <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow data-mjx-texclass=\"ORD\"><mi>ℝ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup></mstyle></mrow></math>. We say that:",
+   "missing": false,
+   "qid": "Q7233283",
+   "redirects": {
+    "Nichtnegativstellensatz": [
+     "Redirects to related topics"
+    ],
+    "Nonnegative polynomial": [],
+    "Positive polynomials": [
+     "Redirects from moves",
+     "Redirects from plurals"
+    ],
+    "Positivstellensatz": [
+     "Redirects from moves",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Positive polynomial",
+   "wikidata": []
+  },
+  "Primitive recursive functional": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, the <b>primitive recursive functionals</b> are a generalization of primitive recursive functions into higher type theory. They consist of a collection of functions in all pure finite types.",
+   "missing": false,
+   "qid": "Q7243582",
+   "redirects": {},
+   "title": "Primitive recursive functional",
+   "wikidata": []
+  },
+  "Principia Mathematica": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <i><b>Principia Mathematica</b></i> (often abbreviated <i><b>PM</b></i>) is a three-volume work on the foundations of mathematics written by the mathematician–philosophers Alfred North Whitehead and Bertrand Russell and published in 1910, 1912, and 1913. In 1925–1927, it appeared in a second edition with an important <i>Introduction to the Second Edition</i>, an <i>Appendix A</i> (that replaced <b>✱9</b>), and with an additional new <i>Appendix B</i> and <i>Appendix C</i>. <i>PM</i> was conceived as a sequel to Russell's 1903 <i>The Principles of Mathematics</i>, but as <i>PM</i> states, this became an unworkable suggestion for practical and philosophical reasons:",
+   "missing": false,
+   "qid": "Q163335",
+   "redirects": {
+    "Mathematica Principia": [],
+    "Principia Mathematica (Russell)": [
+     "Redirects from moves"
+    ],
+    "Principia Mathematica (Whitehead)": [],
+    "Principia mathematica": [
+     "Redirects from other capitalisations"
+    ],
+    "Ramified Theory of Types": [],
+    "Ramified Type Theory": [],
+    "Ramified theory of types": [
+     "Redirects with possibilities"
+    ],
+    "Ramified type theory": [],
+    "Russell and Whitehead's Principia": [],
+    "Russell's Principia": [],
+    "Russell-Whitehead": [],
+    "Whitehead's Principia": [],
+    "Whitehead-Russell axioms": []
+   },
+   "title": "Principia Mathematica",
+   "wikidata": [
+    "PM"
+   ]
+  },
+  "Proof net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In proof theory, <b>proof nets</b> are a geometrical method of representing proofs that\neliminates two forms of <i>bureaucracy</i> that differentiate proofs: (A) irrelevant syntactical features of regular proof calculi, and (B) the order of rules applied in a derivation.  In this way, the formal properties of proof identity correspond more closely to the intuitively desirable properties.  This distinguishes proof nets from regular proof calculi such as the natural deduction calculus and the sequent calculus, where these phenomena are present. Proof nets were introduced by Jean-Yves Girard.",
+   "missing": false,
+   "qid": "Q3457091",
+   "redirects": {
+    "Proof nets": [],
+    "Proof-Net": []
+   },
+   "title": "Proof net",
+   "wikidata": []
+  },
+  "Prototype Verification System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Prototype Verification System</b> (<b>PVS</b>) is a specification language integrated with support tools and an automated theorem prover, developed at the Computer Science Laboratory of SRI International in Menlo Park, California.",
+   "missing": false,
+   "qid": "Q3408184",
+   "redirects": {
+    "PVS Specification and Verification System": []
+   },
+   "title": "Prototype Verification System",
+   "wikidata": [
+    "PVS"
+   ]
+  },
+  "Pure type system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the branches of mathematical logic known as proof theory and type theory, a <b>pure type system</b> (<b>PTS</b>), previously known as a <b>generalized type system</b> (<b>GTS</b>), is a form of typed lambda calculus that allows an arbitrary number of sorts and dependencies between any of these. The framework can be seen as a generalisation of Barendregt's lambda cube, in the sense that all corners of the cube can be represented as instances of a PTS with just two sorts. In fact, Barendregt (1991) framed his cube in this setting. Pure type systems may obscure the distinction between <i>types</i> and <i>terms</i> and collapse the type hierarchy, as is the case with the calculus of constructions, but this is not generally the case, e.g. the simply typed lambda calculus allows only terms to depend on terms.",
+   "missing": false,
+   "qid": "Q7261163",
+   "redirects": {
+    "Barendregt-Geuvers-Klop conjecture": [],
+    "Barendregt–Geuvers–Klop conjecture": [
+     "Redirects with possibilities"
+    ],
+    "Generalized type system": [],
+    "L-cube": [
+     "Redirects with possibilities"
+    ],
+    "Pure Type System": [],
+    "Pure type systems": []
+   },
+   "title": "Pure type system",
+   "wikidata": [
+    "generalized type system",
+    "PTS",
+    "GTS"
+   ]
+  },
+  "Resolution (logic)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic and automated theorem proving, <b>resolution</b> is a rule of inference leading to a sound and refutation-complete theorem-proving technique for sentences in propositional logic and first-order logic. For propositional logic, systematically applying the resolution rule acts as a decision procedure for formula unsatisfiability, solving the (complement of the) Boolean satisfiability problem. For first-order logic, resolution can be used as the basis for a semi-algorithm for the unsatisfiability problem of first-order logic, providing a more practical method than one following from Gödel's completeness theorem.",
+   "missing": false,
+   "qid": "Q1051925",
+   "redirects": {
+    "Binary resolution": [],
+    "First order resolution": [],
+    "First-order resolution": [],
+    "Logical resolution": [],
+    "Method of resolution": [],
+    "Non-clausal resolution": [
+     "Redirects to sections"
+    ],
+    "Paramodulation": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Resolution calculi": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Resolution calculus": [
+     "Redirects from alternative names"
+    ],
+    "Resolution inference": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Resolution principle": [],
+    "Resolution prover": [
+     "Redirects from short names"
+    ],
+    "Resolvent (logic)": [],
+    "Robinson's Resolution Algorithm": [],
+    "Robinson`s resolution principle": []
+   },
+   "title": "Resolution (logic)",
+   "wikidata": [
+    "resolution principle"
+   ]
+  },
+  "SLD resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SLD resolution</b> (<i>Selective Linear Definite</i> clause resolution) is the basic inference rule used in logic programming. It is a refinement of resolution that is both sound and refutation complete for Horn clauses.",
+   "missing": false,
+   "qid": "Q3459697",
+   "redirects": {
+    "Standard Linear Derivation": []
+   },
+   "title": "SLD resolution",
+   "wikidata": []
+  },
+  "Separation logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>separation logic</b> is an extension of Hoare logic, a way of reasoning about programs.\nIt was developed by John C. Reynolds, Peter O'Hearn, Samin Ishtiaq and Hongseok Yang, drawing upon early work by Rod Burstall. The assertion language of separation logic is a special case of the logic of bunched implications (BI). A CACM review article by O'Hearn charts developments in the subject to early 2019.",
+   "missing": false,
+   "qid": "Q3257964",
+   "redirects": {
+    "Concurrent separation logic": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Separation logic",
+   "wikidata": []
+  },
+  "Sequent calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, <b>sequent calculus</b> is a style of formal logical argumentation in which every line of a proof is a conditional tautology (called a sequent by Gerhard Gentzen) instead of an unconditional tautology. Each conditional tautology is inferred from other conditional tautologies on earlier lines in a formal argument according to rules and procedures of inference, giving a better approximation to the natural style of deduction used by mathematicians than David Hilbert's earlier style of formal logic, in which every line was an unconditional tautology. More subtle distinctions may exist; for example, propositions may implicitly depend upon non-logical axioms. In that case, sequents signify conditional theorems of a first-order theory rather than conditional tautologies.",
+   "missing": false,
+   "qid": "Q1771121",
+   "redirects": {
+    "Gentzen calculus": [],
+    "Gentzen system": [],
+    "Gentzen systems": [],
+    "Gentzen-style system": [],
+    "Inference line": [],
+    "Inference lines": [],
+    "Reduction tree": [],
+    "Reduction trees": [],
+    "Sequent calculi": [],
+    "System LJ": [
+     "Redirects to sections"
+    ],
+    "System LK": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Sequent calculus",
+   "wikidata": []
+  },
+  "System U": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, <b>System U</b> and <b>System U<sup>−</sup></b> are pure type systems, i.e. special forms of a typed lambda calculus with an arbitrary number of sorts, axioms and rules (or dependencies between the sorts).",
+   "missing": false,
+   "qid": "Q22909237",
+   "redirects": {
+    "Girard's paradox": [
+     "Redirects with possibilities"
+    ],
+    "System U−": [],
+    "Type in type": [
+     "Redirects from related words"
+    ],
+    "Type-in-type": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "System U",
+   "wikidata": []
+  },
+  "Twelf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Twelf</b> is an implementation of the logical framework LF developed by Frank Pfenning and Carsten Schürmann at Carnegie Mellon University. It is used for logic programming and for the formalization of programming language theory.",
+   "missing": false,
+   "qid": "Q7666857",
+   "redirects": {},
+   "title": "Twelf",
+   "wikidata": []
   }
  },
  "names": {
+  "A Computational Logic for Applicative Common Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ACL2 theorem prover": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACL2"
+  },
+  "Archive of Formal Proofs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Isabelle (proof assistant)"
+  },
+  "Automath theorem prover": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automath"
+  },
+  "Barendregt-Geuvers-Klop conjecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pure type system"
+  },
+  "Begriffschrift": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Begriffsschrift"
+  },
+  "Binary resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Cirquents": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cirquent calculus"
+  },
+  "CoS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Cos"
+  },
+  "Concept-Script: A Formal Language for Pure Thought Modeled on that of Arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Constructivist type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intuitionistic type theory"
+  },
+  "Edinburgh LCF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Epsilon substitution method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Epsilon calculus"
+  },
+  "Epsilon terms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Epsilon calculus"
+  },
+  "First-order resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Fitch-style deduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GTS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "GTS"
+  },
+  "Gentzen calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Gentzen system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Gentzen systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Gentzen-style system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Girard's paradox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "System U"
+  },
+  "Hilbert epsilon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hilbert epsilon calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hilbert operator": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hilbert operator"
+  },
+  "Hilbert type axiomatic system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hilbert system"
+  },
+  "Hilbert-style deduction system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hilbert system"
+  },
+  "Hilbert-style deductive system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hilbert system"
+  },
+  "Hilbert-style deductive systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hilbert system"
+  },
+  "Hilbert-style proof system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hilbert-style system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hilbert system"
+  },
+  "Hilbert–Ackermann system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hoare rules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hoare logic"
+  },
+  "Inductive family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intuitionistic type theory"
+  },
+  "Inference line": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Inference lines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Intelligible semi-automated reasoning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Isabelle (proof assistant)"
+  },
+  "Intuitionistic Theory of Types": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intuitionistic type theory"
+  },
+  "Intuitionistic linear logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear logic"
+  },
+  "Isabelle AFP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Isabelle (proof assistant)"
+  },
+  "Isabelle software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Isabelle (proof assistant)"
+  },
+  "Isar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Isar"
+  },
   "KeY": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -24,6 +1042,384 @@
   "KeY prover": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "L-cube": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Pure type system"
+  },
+  "Linear L": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear logic"
+  },
+  "Linear implication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear logic"
+  },
+  "Locale": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Locale"
+  },
+  "Logical resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Lukasiewicz's three-axiom calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Martin-Loef type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Intuitionistic type theory"
+  },
+  "Martin-Loef's type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intuitionistic type theory"
+  },
+  "Martin-Löf's type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intuitionistic type theory"
+  },
+  "Mathematica Principia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "Method of resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Metis": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Metis"
+  },
+  "Midcondition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hoare logic"
+  },
+  "Natural deduction calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural deduction"
+  },
+  "Natural deduction logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural deduction"
+  },
+  "Natural deductive logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural deduction"
+  },
+  "Nitpick": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nitpicking"
+  },
+  "Nunchaku": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Nunchaku"
+  },
+  "PVS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PVS"
+  },
+  "PVS Specification and Verification System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype Verification System"
+  },
+  "Positivstellensatz calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Principia": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Principia"
+  },
+  "Propositional dynamic logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic logic (modal logic)"
+  },
+  "Ramified Theory of Types": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "Ramified type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "Reduction tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Reduction trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Resolution calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Resolution inference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Resolution prover": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Resolvent": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Resolvent"
+  },
+  "Robinson's Resolution Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Robinson's resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Robinson`s resolution principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "Russell and Whitehead's Principia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "Russell's Principia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "Russell-Whitehead": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "Sequent calculi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequent calculus"
+  },
+  "Sledgehammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Sledgehammer"
+  },
+  "Standard Linear Derivation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SLD resolution"
+  },
+  "Superposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Linear combination"
+  },
+  "The Archive of Formal Proofs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Isabelle (proof assistant)"
+  },
+  "Whitehead's Principia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "Whitehead-Russell axioms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principia Mathematica"
+  },
+  "constructive type theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intuitionistic type theory"
+  },
+  "display logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Structural proof theory"
+  },
+  "epsilon operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Epsilon calculus"
+  },
+  "generalized type system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pure type system"
+  },
+  "non-shallow inference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "resolution principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resolution (logic)"
+  },
+  "zero-knowledge succinct non-interactive argument of knowledge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Łukasiewicz's axiom calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

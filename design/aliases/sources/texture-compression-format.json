@@ -1,0 +1,313 @@
+{
+ "articles": {
+  "3Dc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>3Dc</b> (FourCC : ATI2), also known as <b>DXN</b>, <b>BC5</b>, or <b>Block Compression 5</b> is a lossy data compression algorithm for normal maps invented and first implemented by ATI. It builds upon the earlier DXT5 algorithm and is an open standard. 3Dc is now implemented by both ATI and Nvidia.",
+   "missing": false,
+   "qid": "Q229451",
+   "redirects": {
+    "ATI1": []
+   },
+   "title": "3Dc",
+   "wikidata": [
+    "DXN"
+   ]
+  },
+  "Adaptive Scalable Texture Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adaptive scalable texture compression</b> (<b>ASTC</b>) is a lossy block-based texture compression algorithm developed by Jørn Nystad et al. of ARM Ltd. and AMD.",
+   "missing": false,
+   "qid": "Q4680713",
+   "redirects": {
+    "Adaptive Scalable Texture Compression": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Adaptive scalable texture compression",
+   "wikidata": [
+    "ASTC"
+   ]
+  },
+  "Ericsson Texture Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ericsson Texture Compression</b> (<b>ETC</b>) is a lossy texture compression technique developed in collaboration with Ericsson Research in early 2005. It was originally developed under the name <b>iPACKMAN</b> and based on an earlier compression scheme called <b>PACKMAN</b>.",
+   "missing": false,
+   "qid": "Q5388237",
+   "redirects": {
+    "ETC1": [],
+    "ETC2": [],
+    "IPACKMAN": []
+   },
+   "title": "Ericsson Texture Compression",
+   "wikidata": []
+  },
+  "PVRTC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PVRTC</b> (PowerVR Texture Compression) and PVRTC2 are a family of lossy, fixed-rate texture compression formats used in PowerVR's MBX (PVRTC only), SGX and Rogue technologies. The PVRTC algorithm is documented in Simon Fenney's paper \"Texture Compression using Low-Frequency Signal Modulation\"  that was presented (slides) at Graphics Hardware 2003.",
+   "missing": false,
+   "qid": "Q7121138",
+   "redirects": {
+    "PVR-TC": []
+   },
+   "title": "PVRTC",
+   "wikidata": []
+  },
+  "RGBE image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RGBE</b> or <b>Radiance HDR</b> is an image format invented by Gregory Ward Larson for the Radiance rendering system. It stores pixels as one byte each for RGB (red, green, and blue) values with a one byte shared exponent. Thus it stores four bytes per pixel.",
+   "missing": false,
+   "qid": "Q3928271",
+   "redirects": {
+    "Radiance HDR": [],
+    "Rgb exponent": []
+   },
+   "title": "RGBE image format",
+   "wikidata": [
+    "Radiance RGBE",
+    ".hdr",
+    "Radiance HDR",
+    "RGBE",
+    "Radiance Picture",
+    ".rgbe",
+    ".xyze",
+    ".pic",
+    ".rad",
+    "Radiance RGBE image format"
+   ]
+  },
+  "S2TC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>S2TC</b> (short for <b>Super Simple Texture Compression</b>) is a texture compression algorithm based on Color Cell Compression. It is designed to be compatible with existing patented S3TC decompressors while avoiding any need for patent licensing fees.",
+   "missing": false,
+   "qid": "Q7388244",
+   "redirects": {},
+   "title": "S2TC",
+   "wikidata": []
+  },
+  "S3 Texture Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>S3 Texture Compression</b> (<b>S3TC</b>) (sometimes also called <b>DXTn</b>, <b>DXTC</b>, or <b>BCn</b>) is a group of related lossy texture compression algorithms originally developed by Iourcha et al. of S3 Graphics, Ltd. for use in their Savage 3D computer graphics accelerator.",
+   "missing": false,
+   "qid": "Q820933",
+   "redirects": {
+    "DXT (file format)": [
+     "Redirects from file extensions",
+     "Redirects from predictable disambiguation"
+    ],
+    "DXT1": [],
+    "DXT2": [],
+    "DXT3": [],
+    "DXT4": [],
+    "DXT5": [],
+    "DXTc": [],
+    "DXTn": [],
+    "S3TC": []
+   },
+   "title": "S3 Texture Compression",
+   "wikidata": []
+  },
+  "Texture compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Texture compression</b> is a specialized form of image compression designed for storing texture maps in 3D computer graphics rendering systems. Unlike conventional image compression algorithms, texture compression algorithms are optimized for random access.",
+   "missing": false,
+   "qid": "Q39333",
+   "redirects": {
+    "Compressed textures": [],
+    "Neural Texture Compression": [],
+    "Texture supercompression": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Texture compression",
+   "wikidata": []
+  }
+ },
+ "names": {
+  ".hdr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".pic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "Autodesk Softimage"
+  },
+  ".rad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".xyze": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "3dfx Texture Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ATI1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "3Dc"
+  },
+  "BCn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Basis": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Basis"
+  },
+  "Block Compression 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DXTC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radyo Natin"
+  },
+  "DXTn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "S3 Texture Compression"
+  },
+  "Ericsson Texture Compression 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LATC2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PACKMAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RGBE9995": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance HDR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RGBE image format"
+  },
+  "Radiance Picture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance RGBE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance RGBE image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rgb exponent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RGBE image format"
+  },
+  "S3TC DXT3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Super Simple Texture Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Universal ASTC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "YCoCg DXT5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "iPACKMAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ericsson Texture Compression"
+  }
+ }
+}

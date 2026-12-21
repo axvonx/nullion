@@ -16,9 +16,9 @@ id: orm · domain: languages-tools · status: approved
 - GORM (auto)
 - NHibernate (auto)
 - Diesel (auto)
-- Hibernate | hibernate orm | hibernate jpa (auto)
+- Hibernate | hibernate orm | hibernate jpa | Hibernate Core (auto)
 - SQLAlchemy | sqlalchemy orm (auto)
-- Entity Framework | entity framework core | ef core (auto)
+- Entity Framework | entity framework core | ef core | ADO.NET Entity Framework (auto)
 - Sequelize | sequelize orm (auto)
 - Dapper | Dapper.NET (auto)
 - MongoEngine (auto)
@@ -32,7 +32,7 @@ id: orm · domain: languages-tools · status: approved
 
 ## Memory leak
 - OpenJPA | Apache OpenJPA (auto)
-- DataNucleus | datanucleus-core (auto)
+- DataNucleus | datanucleus-core | JPOX (auto)
 - TopLink | Oracle TopLink (auto)
 - Realm | Realm Database (auto)
 - Objection.js (auto)
@@ -42,7 +42,7 @@ id: orm · domain: languages-tools · status: approved
 - Room | Room Persistence Library | Android Room (auto)
 - MikroORM (auto)
 - Ebean | Ebean ORM (auto)
-- EclipseLink (auto)
+- EclipseLink | EclipseLink Project (auto)
 - PynamoDB (auto)
 - Mongoid | Mongoid ODM (auto)
 - Tortoise ORM (auto)
@@ -60,7 +60,7 @@ id: orm · domain: languages-tools · status: approved
 - Enterprise Objects Framework | Enterprise Objects (auto)
 - RedBeanPHP (auto)
 - Beanie | Beanie ODM (auto)
-- Apache OJB | OJB (auto)
+- Apache OJB | OJB | Apache ObJectRelationalBridge | Object Relational Bridge (auto)
 
 ## Race condition
 - Ormar (auto)
@@ -104,7 +104,7 @@ id: orm · domain: languages-tools · status: approved
 - BeeORM (auto)
 - Bob (auto)
 - qbs (auto)
-- reform (auto)
+- reform | Political reform (auto)
 - rel (auto)
 - xUtils3 (auto)
 - OpenRecord (auto)
@@ -113,10 +113,10 @@ id: orm · domain: languages-tools · status: approved
 - go-firestorm (auto)
 - go-queryset (auto)
 - SQLBoiler (auto)
-- .NET Persistence API (auto)
+- .NET Persistence API | NPA | NPersistence (auto)
 - Batoo JPA (auto)
 - relate (auto)
-- CLSQL (auto)
+- CLSQL | Common Lisp SQL (auto)
 
 ## Bit Flip
 - Java Data Objects | JDO

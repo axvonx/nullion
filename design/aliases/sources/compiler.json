@@ -3265,6 +3265,13 @@
    "redirect": true,
    "to": "C++Builder"
   },
+  "CUDA compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Calypso": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -3508,6 +3515,20 @@
    "redirect": true,
    "to": "Dart (programming language)"
   },
+  "ECoLisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "EDG": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EDG"
+  },
   "Edison Design Group": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -3558,6 +3579,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "FPK Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Free Pascal"
   },
   "FPK-Pascal": {
    "disambiguation": false,
@@ -3664,6 +3692,13 @@
    "redirect": true,
    "to": "Glasgow Haskell Compiler"
   },
+  "GHS Ada": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GIJ": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -3699,12 +3734,26 @@
    "redirect": true,
    "to": "GNU Compiler Collection"
   },
+  "GNU C++ Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GNU Forth": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "GNU GCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
   },
   "GNU Interpreter for Java": {
    "disambiguation": false,
@@ -3826,6 +3875,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Glasgow Haskell Compiler"
+  },
+  "Gnu ADA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
   },
   "Gnu ada": {
    "disambiguation": false,
@@ -3985,6 +4041,13 @@
    "redirect": false,
    "to": "IAR"
   },
+  "IFORT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Icarus": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4098,9 +4161,23 @@
    "redirect": false,
    "to": "KCC"
   },
+  "LCC-Win32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LCC (compiler)"
+  },
   "LLVM D Compiler": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LLVM D compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -4180,6 +4257,13 @@
    ],
    "redirect": true,
    "to": "LLVM"
+  },
+  "MILEPOST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "MIPSpro": {
    "disambiguation": false,
@@ -4325,6 +4409,13 @@
    "redirect": true,
    "to": "MinGW"
   },
+  "Nim-Lang": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nim (programming language)"
+  },
   "Nim-lang": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4347,6 +4438,13 @@
    ],
    "redirect": true,
    "to": "Norcroft C compiler"
+  },
+  "O'Caml programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OCaml"
   },
   "ORCA/M": {
    "disambiguation": false,
@@ -4494,6 +4592,13 @@
    "redirect": true,
    "to": "PowerBASIC"
   },
+  "PowerBASIC programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerBASIC"
+  },
   "PowerBasic programming language": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4577,6 +4682,13 @@
    "redirect": true,
    "to": "Rust (programming language)"
   },
+  "S48": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "S48"
+  },
   "SGI MIPSpro": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4601,6 +4713,13 @@
   "Scala Native": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scala (programming language)"
+  },
+  "Scala-JS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Scala (programming language)"
@@ -4660,6 +4779,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Substrate VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
   },
   "SubstrateVM": {
    "disambiguation": false,
@@ -4800,6 +4926,13 @@
    "redirect": false,
    "to": null
   },
+  "VAX LISP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "VJ++": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -4869,6 +5002,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "XLF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "XLF"
   },
   "Xamarin.Android": {
    "disambiguation": false,

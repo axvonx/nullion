@@ -3,12 +3,12 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 > a named digital signature scheme designed to resist quantum attacks.
 
 ## Off-by-one
-- ML-DSA | Dilithium | CRYSTALS-Dilithium | Dilithium3 | ML-DSA-65 (auto)
+- ML-DSA | Dilithium | CRYSTALS-Dilithium | Dilithium3 | ML-DSA-65 | Module-Lattice-Based Digital Signature Algorithm (auto)
 - SPHINCS (auto)
 
 ## Null pointer exception
-- Lamport signature | Lamport OTS | Lamport one-time signature (auto)
-- Falcon | FN-DSA | Falcon (signature scheme) | FALCON-512 (auto)
+- Lamport signature | Lamport OTS | Lamport one-time signature | Lamport signature scheme (auto)
+- Falcon | FN-DSA | Falcon (signature scheme) | FALCON-512 | Fast-Fourier Lattice-based Compact Signatures over NTRU (auto)
   note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
 - Lamport (auto)
 
@@ -18,7 +18,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - AIMer | AIMer [ 101 ] (auto)
 - Enhanced pqsigRM (auto)
 - MIRITH | MiRitH [ 85 ] (auto)
-- DRS (auto)
+- DRS | Diagonal Reduction Signature (auto)
 - 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (auto)
 - HuFu [ 75 ] (auto)
 
@@ -27,7 +27,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - FAEST (auto)
 - MQOM | MQ on my mind (auto)
 - QR-UOV (auto)
-- SDitH | SD-in-the-Head (auto)
+- SDitH | SD-in-the-Head | Syndrome Decoding in the Head (auto)
 - SNOVA (auto)
 - GLP (auto)
 - PERK (auto)
@@ -44,15 +44,15 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - pqsigRM (auto)
 - EagleSign (auto)
 - SOFIA (auto)
-- SLH-DSA | SPHINCS+ | SPHINCS-α | SPHINCS-alpha | SPHINCS+-SHA2 (auto)
-- UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme | TUOV | PQOV | pqov/pqov@fac2ec1 (auto)
+- SLH-DSA | SPHINCS+ | SPHINCS-α | SPHINCS-alpha | SPHINCS+-SHA2 | Stateless Hash-Based Digital Signature Algorithm | FIPS 205 (auto)
+- UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme | TUOV | PQOV | pqov/pqov@fac2ec1 | unbalanced oil and vinegar (UOV) scheme (auto)
 - MAYO (auto)
 - Rainbow (auto)
 - Picnic (auto)
 - XMSS | eXtended Merkle Signature Scheme (auto)
 - Winternitz one-time signature | W-OTS | W-OTS+ | Winternitz OTS (auto)
 - GeMSS | Great Multivariate Short Signature (auto)
-- LUOV (auto)
+- LUOV | Lifted UOV (auto)
 - qTESLA (auto)
 - XMSS-MT (auto)
 - HSS | Hierarchical Signature System (auto)
@@ -63,8 +63,8 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - Wave (auto)
 - LMS | Leighton-Micali Signature (auto)
 - Merkle signature scheme | MSS (auto)
-- GGH | GGH signature scheme (auto)
-- NTRUSign (auto)
+- GGH | GGH signature scheme | Goldreich-Goldwasser-Halevi | Goldreich-Goldwasser-Halevi (GGH) signature scheme (auto)
+- NTRUSign | NTRU Signature Algorithm (auto)
 - RaCoSS (auto)
 - Giophantus (auto)
 - DualModeMS (auto)
@@ -79,7 +79,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - PROV | PROV [ 94 ] (auto)
 - VOX | VOX [ 99 ] (auto)
 - eMLE-Sig 2.0 (auto)
-- HFE (auto)
+- HFE | Hidden Field Equations (auto)
 - PORS (auto)
 
 ## Bit Flip

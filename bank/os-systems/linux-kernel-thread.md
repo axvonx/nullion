@@ -37,7 +37,7 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - xfsconvertd (auto)
 - kmirrord (auto)
 - kmpathd (auto)
-- aio | asynchronous io (auto)
+- aio | asynchronous io | Asynchronous Input/Output | Async I/O | Async input/output (auto)
 - kacpid | acpi daemon (auto)
 - khelper | kernel helper (auto)
 - dlm_scand (auto)
@@ -70,7 +70,7 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - kpsmoused (auto)
 - kdmflush (auto)
 - irq thread | irq/9-acpi (auto)
-- swapper (auto)
+- swapper | idle task (auto)
 
 ## Bit Flip
 - idle_inject | idle injection thread

@@ -1,0 +1,227 @@
+{
+ "articles": {
+  "Algorand": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Algorand</b> is a public blockchain platform that uses a proof-of-stake consensus mechanism and provides smart contract functionality. Its native cryptocurrency, ALGO, has a fixed supply of 10 billion tokens. It was founded in 2017 by the MIT computer scientist Silvio Micali, and its main network launched in June 2019.",
+   "missing": false,
+   "qid": "Q30938181",
+   "redirects": {
+    "Algorand (cryptocurrency platform)": [
+     "Redirects from moves"
+    ],
+    "Algorand Foundation": []
+   },
+   "title": "Algorand",
+   "wikidata": []
+  },
+  "Apache ZooKeeper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache ZooKeeper</b> is an open-source server for highly reliable distributed coordination of cloud applications. It is a project of the Apache Software Foundation.",
+   "missing": false,
+   "qid": "Q4778968",
+   "redirects": {
+    "ZooKeeper": []
+   },
+   "title": "Apache ZooKeeper",
+   "wikidata": [
+    "zookeeper"
+   ]
+  },
+  "Avalanche (blockchain platform)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Avalanche</b> is a public proof-of-stake blockchain platform for smart contracts and custom blockchains. It was launched in September 2020 by Ava Labs, an American company co-founded by the computer scientist Emin Gün Sirer. Its native cryptocurrency is AVAX.",
+   "missing": false,
+   "qid": "Q110233099",
+   "redirects": {
+    "Ava Labs": [
+     "Redirects from company names"
+    ],
+    "Avalanche (Consensus Protocol)": [
+     "Redirects from moves"
+    ],
+    "Avalanche (blockchain)": [
+     "Redirects from other disambiguation"
+    ],
+    "Avalanche (cryptocurrency)": [
+     "Redirects from other disambiguation"
+    ],
+    "Avalanche (protocol)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves"
+    ]
+   },
+   "title": "Avalanche (blockchain platform)",
+   "wikidata": [
+    "AVAX",
+    "Avalanche network",
+    "Avalanche blockchain"
+   ]
+  },
+  "Hashgraph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hedera Hashgraph</b>, commonly known as <b>Hedera</b>, is a distributed ledger which uses a variant of proof of stake to reach consensus. The native cryptocurrency of the Hedera Hashgraph system is <b>HBAR</b>.",
+   "missing": false,
+   "qid": "Q52055692",
+   "redirects": {
+    "HBAR": [],
+    "Hashgraph": [
+     "Redirects from moves"
+    ],
+    "Hedera Hashgraph": []
+   },
+   "title": "Hedera (distributed ledger)",
+   "wikidata": [
+    "Hedera Hashgraph"
+   ]
+  },
+  "Ouroboros (protocol)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ouroboros</b> is a family of proof-of-stake consensus protocols used in the Cardano and Polkadot blockchains. It can run both permissionless and permissioned blockchains.",
+   "missing": false,
+   "qid": "Q104848356",
+   "redirects": {},
+   "title": "Ouroboros (protocol)",
+   "wikidata": []
+  },
+  "Paxos (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Paxos</b> is a family of protocols for solving consensus in a network of unreliable or fallible processors. Consensus is the process of agreeing on one result among a group of participants. This problem becomes difficult when the participants or their communications may experience failures.",
+   "missing": false,
+   "qid": "Q987969",
+   "redirects": {
+    "Paxos algorithm": [],
+    "Paxos distributed consensus algorithm": [],
+    "Paxos protocol": []
+   },
+   "title": "Paxos (computer science)",
+   "wikidata": []
+  },
+  "Practical Byzantine fault tolerance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Byzantine fault</b> is a condition of a system, particularly a distributed computing system, where a fault occurs such that different symptoms are presented to different observers, including imperfect information on whether a system component has failed. The term takes its name from an allegory, the \"Byzantine generals problem\", developed to describe a situation in which, to avoid catastrophic failure of a system, the system's actors must agree on a strategy, but some of these actors are unreliable in  a way which causes other (good) actors to disagree on the strategy and they may be unaware of the disagreement.",
+   "missing": false,
+   "qid": "Q1353446",
+   "redirects": {
+    "Byzantine Agreement Problem": [],
+    "Byzantine Failure": [],
+    "Byzantine Fault Tolerance": [
+     "Redirects from other capitalisations"
+    ],
+    "Byzantine Generals": [],
+    "Byzantine Generals Problem": [],
+    "Byzantine Generals problem": [],
+    "Byzantine Generals' Problem": [],
+    "Byzantine Node": [],
+    "Byzantine agreement": [],
+    "Byzantine agreement problem": [],
+    "Byzantine attack": [],
+    "Byzantine coordination": [],
+    "Byzantine failure": [
+     "Redirects from merges"
+    ],
+    "Byzantine failures": [],
+    "Byzantine fault tolerance": [
+     "Redirects from moves",
+     "Redirects with short description"
+    ],
+    "Byzantine faults": [],
+    "Byzantine generals": [],
+    "Byzantine generals problem": [],
+    "Byzantine generals' problem": [],
+    "Byzantine process": [],
+    "Error avalanche": [],
+    "PBFT": [],
+    "Practical Byzantine Fault Tolerance": [],
+    "Practical Byzantine fault tolerance": []
+   },
+   "title": "Byzantine fault",
+   "wikidata": [
+    "Byzantine generals problem",
+    "interactive consistency",
+    "source congruency",
+    "error avalanche",
+    "Byzantine agreement problem",
+    "Byzantine failure"
+   ]
+  },
+  "Raft (algorithm)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Raft</b> is a consensus algorithm designed as an alternative to the Paxos family of algorithms. It was meant to be more understandable than Paxos by means of separation of logic, but it is also formally proven safe and offers some additional features. Raft offers a generic way to distribute a state machine across a cluster of computing systems, ensuring that each node in the cluster agrees upon the same series of state transitions. It has a number of open-source reference implementations, with full-specification implementations in Go, C++, Java, JavaScript, and Scala. It is named after Reliable, Replicated, Redundant, And Fault-Tolerant.",
+   "missing": false,
+   "qid": "Q17100313",
+   "redirects": {
+    "Raft (computer science)": [
+     "Redirects from moves"
+    ],
+    "Raft consensus algorithm": [],
+    "Raft protocol": []
+   },
+   "title": "Raft (algorithm)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "AVAX": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Avax"
+  },
+  "Algorand Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Algorand"
+  },
+  "Ava Labs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from company names"
+   ],
+   "redirect": true,
+   "to": "Avalanche (blockchain platform)"
+  },
+  "Avalanche blockchain": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Avalanche network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Paxos distributed consensus algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Paxos (computer science)"
+  },
+  "QBA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "German wine classification"
+  }
+ }
+}

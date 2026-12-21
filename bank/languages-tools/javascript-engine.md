@@ -3,7 +3,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 > Any named implementation of ECMAScript or JavaScript, current or historical, that executes JavaScript code.
 
 ## Off-by-one
-- V8 | V8 JavaScript engine | Google V8 | v8 engine | Chrome V8 (auto)
+- V8 | V8 JavaScript engine | Google V8 | v8 engine | Chrome V8 | V8 js (auto)
 
 ## Null pointer exception
 - SpiderMonkey | Mozilla SpiderMonkey | Firefox SpiderMonkey (auto)
@@ -29,7 +29,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Jurassic (auto)
 - Rhino | Rhino JavaScript engine | Mozilla Rhino (auto)
 - LibJS (auto)
-- Escargot (auto)
+- Escargot | Samsung Escargot (auto)
 - Porffor (auto)
 - Js2Py | http://piter.io/projects/js2py (auto)
 
@@ -56,7 +56,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Otto (auto)
 - JScript9 (auto)
 - Narcissus (auto)
-- Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) (auto)
+- Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) | jscript9.dll (auto)
 - Jsish (auto)
 - MicroQuickJS (auto)
 - Besen (auto)

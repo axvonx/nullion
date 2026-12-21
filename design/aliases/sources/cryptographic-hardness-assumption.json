@@ -1,0 +1,776 @@
+{
+ "articles": {
+  "Closest vector problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>lattice problems</b> are a class of optimization problems related to mathematical objects called <i>lattices</i>.  The conjectured intractability of such problems is central to the construction of secure lattice-based cryptosystems: lattice problems are an example of NP-hard problems which have been shown to be average-case hard, providing a test case for the security of cryptographic algorithms.  In addition, some lattice problems which are worst-case hard can be used as a basis for extremely secure cryptographic schemes. The use of worst-case hardness in such schemes makes them among the very few schemes that are very likely secure even against quantum computers. For applications in such cryptosystems, lattices over vector spaces (often <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow data-mjx-texclass=\"ORD\"><mi>ℚ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup></mstyle></mrow></math>) or free modules (often <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow data-mjx-texclass=\"ORD\"><mi>ℤ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup></mstyle></mrow></math>) are generally considered.",
+   "missing": false,
+   "qid": "Q6497128",
+   "redirects": {
+    "Closest vector problem": [
+     "Redirects to sections"
+    ],
+    "Gapsvp": [
+     "Redirects to sections"
+    ],
+    "LAMBDA method": [],
+    "Lattice problems": [
+     "Redirects from moves",
+     "Redirects from plurals"
+    ],
+    "Shortest vector problem": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Lattice problem",
+   "wikidata": []
+  },
+  "Decision Linear assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Decision Linear assumption</b> (<b>DLIN assumption</b>) is a computational hardness assumption used in elliptic curve cryptography. In particular, the DLIN assumption is useful in settings where the decisional Diffie–Hellman assumption does not hold (as is often the case in pairing-based cryptography). The Decision Linear assumption was introduced by Boneh, Boyen, and Shacham.",
+   "missing": false,
+   "qid": "Q5249217",
+   "redirects": {
+    "Decision linear assumption": [
+     "Redirects from other capitalisations"
+    ],
+    "Decisional Linear assumption": [],
+    "Decisional linear assumption": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Decision Linear assumption",
+   "wikidata": []
+  },
+  "Decisional Diffie–Hellman assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>decisional Diffie–Hellman</b> (<b>DDH</b>) <b>assumption</b> is a computational hardness assumption about a certain problem involving discrete logarithms in cyclic groups. It is used as the basis to prove the security of many cryptographic protocols, most notably the ElGamal and Cramer–Shoup cryptosystems.",
+   "missing": false,
+   "qid": "Q516994",
+   "redirects": {
+    "DDH assumption": [],
+    "Decision Diffie-Hellman problem": [],
+    "Decision Diffie–Hellman problem": [],
+    "Decisional Diffie-Hellman assumption": [
+     "Redirects from modifications"
+    ],
+    "Decisional Diffle-Hellman assumption": []
+   },
+   "title": "Decisional Diffie–Hellman assumption",
+   "wikidata": [
+    "DDH assumption"
+   ]
+  },
+  "Diffie–Hellman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Diffie–Hellman problem</b> (<b>DHP</b>) is a mathematical problem first proposed by Whitfield Diffie and Martin Hellman in the context of cryptography and serves as the theoretical basis of the Diffie–Hellman key exchange and its derivatives. The motivation for this problem is that many security systems use one-way functions: mathematical operations that are fast to compute, but hard to reverse. For example, they enable encrypting a message, but reversing the encryption is difficult. If solving the DHP were easy, these systems would be easily broken.",
+   "missing": false,
+   "qid": "Q5275394",
+   "redirects": {
+    "Computational Diffie-Hellman problem": [],
+    "Computational Diffie–Hellman problem": [],
+    "DH problem": [
+     "Redirects from abbreviations"
+    ],
+    "Diffie Hellman problem": [],
+    "Diffie-Hellman assumption": [],
+    "Diffie-Hellman problem": [
+     "Redirects from modifications"
+    ],
+    "Diffie-Hellman protocol": [],
+    "Diffie-hellman protocol": []
+   },
+   "title": "Diffie–Hellman problem",
+   "wikidata": [
+    "Diffie–Hellman problem (DHP)",
+    "DHP",
+    "DH Problem"
+   ]
+  },
+  "Discrete logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, for given real numbers <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>b</mi></mstyle></mrow></math>, the logarithm <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>log</mi><mrow data-mjx-texclass=\"ORD\"><mi>b</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a number <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> such that <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>b</mi><mrow data-mjx-texclass=\"ORD\"><mi>x</mi></mrow></msup><mo stretchy=\"false\">=</mo><mi>a</mi></mstyle></mrow></math>. The discrete logarithm is an analogous concept in group theory. In any group <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>, powers <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>b</mi><mrow data-mjx-texclass=\"ORD\"><mi>k</mi></mrow></msup></mstyle></mrow></math> can be defined for all integers <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math>, and the <b>discrete logarithm</b> <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>log</mi><mrow data-mjx-texclass=\"ORD\"><mi>b</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is an integer <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> such that <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>b</mi><mrow data-mjx-texclass=\"ORD\"><mi>k</mi></mrow></msup><mo stretchy=\"false\">=</mo><mi>a</mi></mstyle></mrow></math>. In the special case of arithmetic modulo an integer <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math>, the more commonly used term is <b>index</b>: One can write <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">=</mo><msub><mi mathvariant=\"normal\" data-mjx-texclass=\"OP\">ind</mi><mrow data-mjx-texclass=\"ORD\"><mi>b</mi></mrow></msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mspace width=\"1em\"></mspace><mo stretchy=\"false\">(</mo><mi>mod</mi><mspace width=\"0.333em\"></mspace><mi>m</mi><mo stretchy=\"false\">)</mo></mrow></mstyle></mrow></math> when <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>b</mi><mrow data-mjx-texclass=\"ORD\"><mi>k</mi></mrow></msup><mo stretchy=\"false\">≡</mo><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mspace width=\"1em\"></mspace><mo stretchy=\"false\">(</mo><mi>mod</mi><mspace width=\"0.333em\"></mspace><mi>m</mi><mo stretchy=\"false\">)</mo></mrow></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q864003",
+   "redirects": {
+    "DLOG": [],
+    "Discrete Log": [],
+    "Discrete Log Problem": [
+     "Redirects to related topics"
+    ],
+    "Discrete Logarithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Discrete Logarithm Problem": [],
+    "Discrete Logarithm Problem (DLP)": [],
+    "Discrete log": [
+     "Redirects from short names"
+    ],
+    "Discrete log problem": [],
+    "Discrete logarithm assumption": [],
+    "Discrete logarithm cryptography": [],
+    "Discrete logarithm problem": [],
+    "Discrete logarithms": [],
+    "Discrete logorithm": [],
+    "GDLP": [],
+    "Generalized discrete logarithm problem": [],
+    "Index (number theory)": []
+   },
+   "title": "Discrete logarithm",
+   "wikidata": [
+    "DLOG",
+    "Discrete Logarithm Problem (DLP)",
+    "Index (number theory)",
+    "discrete log problem",
+    "discrete logarithm problem",
+    "discrete logarithms",
+    "discrete log",
+    "discrete Logarithm",
+    "discrete logarithm assumption"
+   ]
+  },
+  "Higher residuosity problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, most public key cryptosystems are founded on problems that are believed to be intractable.  The <b>higher residuosity problem</b> (also called the <b><i>n</i>th-residuosity problem</b>) is one such problem.  This problem is <i>easier</i> to solve than integer factorization, so the assumption that this problem is hard to solve is <i>stronger</i> than the assumption that integer factorization is hard.",
+   "missing": false,
+   "qid": "Q5758408",
+   "redirects": {},
+   "title": "Higher residuosity problem",
+   "wikidata": []
+  },
+  "Integer factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, <b>integer factorization</b> is the decomposition of a positive integer into a product of integers. Every positive integer greater than 1 is either the product of two or more integer factors greater than 1, in which case it is a composite number, or it is not, in which case it is a prime number. For example, <span>15</span> is a composite number because <span>15 = 3 · 5</span>, but <span>7</span> is a prime number because it cannot be decomposed in this way. If one of the factors is composite, it can in turn be written as a product of smaller factors, for example <span>60 = 3 · 20 = 3 · (5 · 4)</span>. Continuing this process until every factor is prime is called <b>prime factorization</b>; the result is always unique up to the order of the factors by the prime factorization theorem.",
+   "missing": false,
+   "qid": "Q4846249",
+   "redirects": {
+    "Algorithms for factoring integers": [
+     "Redirects to sections"
+    ],
+    "Factor table": [],
+    "Factor tree": [],
+    "Factoring integers": [
+     "Redirects from related words"
+    ],
+    "Factoring problem": [],
+    "Factoring tree": [],
+    "Factors of an integer": [],
+    "Integer Factorization": [
+     "Redirects from other capitalisations"
+    ],
+    "Integer factoring": [],
+    "Integer factorisation": [
+     "Redirects from British spelling"
+    ],
+    "Integer factorization algorithms": [],
+    "Integer factorization problem": [],
+    "Integer factors": [],
+    "Prime Factorization": [],
+    "Prime decomposition": [],
+    "Prime factorisation": [],
+    "Prime factorization": [
+     "Redirects from alternative names"
+    ],
+    "Prime factorization algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Prime factorization algorithms": [],
+    "Prime number factoring": []
+   },
+   "title": "Integer factorization",
+   "wikidata": [
+    "prime factorization"
+   ]
+  },
+  "Learning with errors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>learning with errors</b> (<b>LWE</b>) is a mathematical problem that is widely used to create secure encryption algorithms. It is based on the idea of representing secret information as a set of equations with errors. In other words, LWE is a way to hide the value of a secret by introducing noise to it. In more technical terms, it refers to the computational problem of inferring a linear <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-ary function <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> over a finite ring from given samples <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow data-mjx-texclass=\"ORD\"><mi>𝐱</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> some of which may be erroneous. The LWE problem is conjectured to be hard to solve, and thus to be useful in cryptography. Informally, it can be described as the difficulty of solving a system of linear equations, with each equation containing a small error value.",
+   "missing": false,
+   "qid": "Q6510239",
+   "redirects": {
+    "Learning with error": [],
+    "Learning with errors problem": [],
+    "R-LWE": []
+   },
+   "title": "Learning with errors",
+   "wikidata": [
+    "LWE"
+   ]
+  },
+  "McEliece cryptosystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>McEliece cryptosystem</b> is an asymmetric encryption algorithm developed in 1978 by Robert McEliece. It was the first such scheme to use randomization in the encryption process. The algorithm has never gained much acceptance in the cryptographic community, but is a candidate for \"post-quantum cryptography\", as it is immune to attacks using Shor's algorithm and – more generally – measuring coset states using Fourier sampling.",
+   "missing": false,
+   "qid": "Q1042583",
+   "redirects": {
+    "Attacking McEliece by finding low-weight codewords": [
+     "Redirects to sections"
+    ],
+    "Classic McEliece": [],
+    "McEliece Cryptosystem": [
+     "Redirects from other capitalisations"
+    ],
+    "McEliece public key cryptosystem": [],
+    "McEliece system": [],
+    "McEliese public key cryptosystem": []
+   },
+   "title": "McEliece cryptosystem",
+   "wikidata": []
+  },
+  "Merkle–Hellman knapsack cryptosystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Merkle–Hellman knapsack cryptosystem</b> was one of the earliest public key cryptosystems. It was published by Ralph Merkle and Martin Hellman in 1978. A polynomial time attack was published by Adi Shamir in 1984. As a result, the cryptosystem is now considered insecure.",
+   "missing": false,
+   "qid": "Q1760368",
+   "redirects": {
+    "Knapsack cipher": [],
+    "Merkle-Hellman": [],
+    "Merkle-Hellman knapsack cryptosystem": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Merkle–Hellman knapsack cryptosystem",
+   "wikidata": []
+  },
+  "Multivariate cryptography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multivariate cryptography</b> is the generic term for asymmetric cryptographic primitives based on multivariate polynomials over a finite field <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math>. In certain cases, those polynomials could be defined over both a ground and an extension field. If the polynomials have  degree two, we talk about multivariate quadratics. Solving systems of multivariate polynomial equations is proven to be NP-complete. Those schemes are often considered to be good candidates for post-quantum cryptography. Multivariate cryptography has been very productive in terms of design and cryptanalysis. Overall, the situation is now more stable and the strongest schemes have withstood the test of time. It is commonly admitted that Multivariate cryptography turned out to be more successful as an approach to build signature schemes  primarily because multivariate schemes provide the shortest signature among post-quantum algorithms.",
+   "missing": false,
+   "qid": "Q6935132",
+   "redirects": {
+    "Multivariate Cryptography": [
+     "Redirects from other capitalisations"
+    ],
+    "Multivariate-quadratic-equations cryptography": []
+   },
+   "title": "Multivariate cryptography",
+   "wikidata": []
+  },
+  "NTRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NTRU</b> is an open-source public-key cryptosystem that uses lattice-based cryptography to encrypt and decrypt data. It consists of two algorithms: NTRUEncrypt, which is used for encryption, and NTRUSign, which is used for digital signatures. Unlike other popular public-key cryptosystems, it is resistant to attacks using Shor's algorithm. NTRUEncrypt was patented, but it was placed in the public domain in 2017. NTRUSign is patented, but it can be used by software under the GPL.",
+   "missing": false,
+   "qid": "Q6955493",
+   "redirects": {
+    "HRSS (cryptography)": [
+     "Redirects from subtopics"
+    ],
+    "NTRU Prime": [],
+    "Sntrup761": []
+   },
+   "title": "NTRU",
+   "wikidata": [
+    "N-th degree Truncated polynomial Ring Units"
+   ]
+  },
+  "Paillier cryptosystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Paillier cryptosystem</b>, invented by and named after Pascal Paillier in 1999, is a probabilistic asymmetric algorithm for public key cryptography. The problem of computing <i>n</i>-th residue classes is believed to be computationally difficult. The decisional composite residuosity assumption is the intractability hypothesis upon which this cryptosystem is based.",
+   "missing": false,
+   "qid": "Q594646",
+   "redirects": {
+    "Paillier": [],
+    "Paillier cryptoscheme": [],
+    "Paillier encryption": [],
+    "Paillier encryption scheme": [],
+    "Pallier cryptosystem": [],
+    "Pallier encryption": [],
+    "Pascal Paillier": []
+   },
+   "title": "Paillier cryptosystem",
+   "wikidata": []
+  },
+  "Phi-hiding assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>phi-hiding assumption</b> or <b>Φ-hiding assumption</b> is an assumption about the difficulty of finding small factors of φ(<i>m</i>) where <i>m</i> is a number whose factorization is unknown, and φ is Euler's totient function. The security of many modern cryptosystems comes from the perceived difficulty of certain problems. Since P vs. NP problem is still unresolved, cryptographers cannot be sure computationally intractable problems exist. Cryptographers thus make assumptions as to which problems are <i>hard</i>. It is commonly believed that if <i>m</i> is the product of two large primes, then calculating φ(<i>m</i>) is currently computationally infeasible; this assumption is required for the security of the RSA cryptosystem. The Φ-hiding assumption is a stronger assumption, namely that if <i>p</i><sub>1</sub> and <i>p</i><sub>2</sub> are small primes exactly one of which divides φ(<i>m</i>), there is no polynomial-time algorithm which can distinguish which of the primes <i>p</i><sub>1</sub> and <i>p</i><sub>2</sub> divides φ(<i>m</i>) with probability significantly greater than one-half.",
+   "missing": false,
+   "qid": "Q7181494",
+   "redirects": {
+    "Φ-hiding assumption": []
+   },
+   "title": "Phi-hiding assumption",
+   "wikidata": []
+  },
+  "Planted clique": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational complexity theory, a <b>planted clique</b> or <b>hidden clique</b> in an undirected graph is a clique formed from another graph by selecting a subset of vertices and adding edges between each pair of vertices in the subset. The <b>planted clique problem</b> is the algorithmic problem of distinguishing random graphs from graphs that have a planted clique. This is a variation of the clique problem; it may be solved in quasi-polynomial time but is conjectured not to be solvable in polynomial time for intermediate values of the clique size. The conjecture that no polynomial time solution exists is called the <b>planted clique conjecture</b>; it has been used as a computational hardness assumption.",
+   "missing": false,
+   "qid": "Q25304372",
+   "redirects": {},
+   "title": "Planted clique",
+   "wikidata": []
+  },
+  "Quadratic residuosity problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>quadratic residuosity problem</b> (<b>QRP</b>) in computational number theory is to decide, given integers <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math>, whether <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> is a quadratic residue modulo <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> or not.\nHere <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">=</mo><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub></mstyle></mrow></math> for two unknown primes <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub></mstyle></mrow></math>, and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> is among the numbers which are not obviously quadratic non-residues (see below).",
+   "missing": false,
+   "qid": "Q3406257",
+   "redirects": {
+    "Quadratic Residuosity Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Quadratic residuacity problem": [],
+    "Quadratic residuocity problem": []
+   },
+   "title": "Quadratic residuosity problem",
+   "wikidata": []
+  },
+  "RSA problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>RSA problem</b> summarizes the task of performing an RSA private-key operation given only the public key. The RSA algorithm raises a <i>message</i> to an <i>exponent</i>, modulo a composite number <i>N</i> whose factors are not known.  Thus, the task can be neatly described as finding the <i>e</i><sup>th</sup> roots of an arbitrary number, modulo N. For large RSA key sizes (in excess of 1024 bits), no efficient method for solving this problem is known; if an efficient method is ever developed, it would threaten the current or eventual security of RSA-based cryptosystems—both for public-key encryption and digital signatures.",
+   "missing": false,
+   "qid": "Q3297596",
+   "redirects": {
+    "RSA Problem": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "RSA problem",
+   "wikidata": []
+  },
+  "Short integer solution problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Short integer solution (SIS)</b> and <b>ring-SIS</b> problems are two <i>average</i>-case problems that are used in lattice-based cryptography constructions. Lattice-based cryptography began in 1996 from a seminal work by Miklós Ajtai who presented a family of one-way functions based on SIS problem. He showed that it is secure in an average case if the shortest vector problem <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">V</mi><mi mathvariant=\"normal\">P</mi></mrow></mrow><mrow data-mjx-texclass=\"ORD\"><mi>γ</mi></mrow></msub></mstyle></mrow></math> (where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi><mo stretchy=\"false\">=</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mi>c</mi></mrow></msup></mstyle></mrow></math> for some constant <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi><mo>></mo><mn>0</mn></mstyle></mrow></math>) is hard in the worst case.",
+   "missing": false,
+   "qid": "Q25305341",
+   "redirects": {
+    "Short Integer Solution (SIS) Problem": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Short integer solution problem",
+   "wikidata": []
+  },
+  "Shortest vector problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>lattice problems</b> are a class of optimization problems related to mathematical objects called <i>lattices</i>.  The conjectured intractability of such problems is central to the construction of secure lattice-based cryptosystems: lattice problems are an example of NP-hard problems which have been shown to be average-case hard, providing a test case for the security of cryptographic algorithms.  In addition, some lattice problems which are worst-case hard can be used as a basis for extremely secure cryptographic schemes. The use of worst-case hardness in such schemes makes them among the very few schemes that are very likely secure even against quantum computers. For applications in such cryptosystems, lattices over vector spaces (often <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow data-mjx-texclass=\"ORD\"><mi>ℚ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup></mstyle></mrow></math>) or free modules (often <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow data-mjx-texclass=\"ORD\"><mi>ℤ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup></mstyle></mrow></math>) are generally considered.",
+   "missing": false,
+   "qid": "Q6497128",
+   "redirects": {
+    "Closest vector problem": [
+     "Redirects to sections"
+    ],
+    "Gapsvp": [
+     "Redirects to sections"
+    ],
+    "LAMBDA method": [],
+    "Lattice problems": [
+     "Redirects from moves",
+     "Redirects from plurals"
+    ],
+    "Shortest vector problem": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Lattice problem",
+   "wikidata": []
+  },
+  "Strong RSA assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography,  the <b>strong RSA assumption</b> states that the RSA problem is intractable even when the solver is allowed to choose the public exponent <i>e</i> (for <i>e</i> ≥ 3).  More specifically, given a modulus <i>N</i> of unknown factorization, and a ciphertext <i>C</i>, it is infeasible to find any pair (<i>M</i>, <i>e</i>) such that <i>C</i> ≡ <i>M</i><sup> <i>e</i></sup> mod <i>N</i>.",
+   "missing": false,
+   "qid": "Q7624514",
+   "redirects": {},
+   "title": "Strong RSA assumption",
+   "wikidata": []
+  },
+  "Sub-group hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>sub-group hiding</b> assumption is a computational hardness assumption used in elliptic curve cryptography and pairing-based cryptography.",
+   "missing": false,
+   "qid": "Q7630617",
+   "redirects": {},
+   "title": "Sub-group hiding",
+   "wikidata": []
+  },
+  "Subset sum problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>subset sum problem</b> (<b>SSP</b>) is a decision problem in computer science. In its most general formulation, there is a multiset <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> of integers and a target-sum <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math>, and the question is to decide whether any subset of the integers sum to precisely <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math><i>.</i> The problem is known to be NP-complete. Moreover, some restricted variants of it are NP-complete too, for example:",
+   "missing": false,
+   "qid": "Q1154420",
+   "redirects": {
+    "Schroeppel and Shamir's algorithm": [],
+    "Subset Sum": [],
+    "Subset sum": [],
+    "Subset sums": [],
+    "Subset-sum": [],
+    "Subset-sum problem": [],
+    "Sum of subsets": []
+   },
+   "title": "Subset sum problem",
+   "wikidata": []
+  },
+  "Supersingular isogeny key exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Supersingular isogeny Diffie–Hellman key exchange</b> (<b>SIDH</b> or <b>SIKE</b>) was an insecure proposal for a post-quantum cryptographic algorithm to establish a secret key between two parties over an untrusted communications channel. It is analogous to the Diffie–Hellman key exchange, but is based on walks in a supersingular isogeny graph and was designed to resist cryptanalytic attack by an adversary in possession of a quantum computer. Before it was broken, SIDH boasted one of the smallest key sizes of all post-quantum key exchanges; with compression, SIDH used 2688-bit public keys at a 128-bit quantum security level. SIDH also distinguishes itself from similar systems such as NTRU and Ring-LWE  by supporting perfect forward secrecy, a property that prevents compromised long-term keys from compromising the confidentiality of old communication sessions. These properties seemed to make SIDH a natural candidate to replace Diffie–Hellman (DHE) and elliptic curve Diffie–Hellman (ECDHE), which are widely used in Internet communication. However, SIDH is vulnerable to a devastating key-recovery attack published in July 2022 and is therefore insecure. The attack does not require a quantum computer.",
+   "missing": false,
+   "qid": "Q17085253",
+   "redirects": {
+    "SIDH": [
+     "Redirects from initialisms"
+    ],
+    "SIKE": [
+     "Redirects from initialisms"
+    ],
+    "Supersingular Isogeny Key Exchange": [
+     "Redirects from moves"
+    ],
+    "Supersingular isogeny Diffie-Hellman key exchange": [
+     "Redirects from modifications"
+    ],
+    "Supersingular isogeny Diffie–Hellman key exchange": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Supersingular isogeny key exchange",
+   "wikidata": [
+    "SIDH",
+    "Supersingular isogeny Diffie–Hellman",
+    "Supersingular isogeny Diffie–Hellman key exchange",
+    "SIKE",
+    "supersingular isogeny key exchange"
+   ]
+  },
+  "XDH assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>external Diffie–Hellman (XDH) assumption</b> is a computational hardness assumption used in elliptic curve cryptography.  The XDH assumption holds if there exist certain subgroups of elliptic curves which have useful properties for cryptography.  Specifically, XDH implies the existence of two distinct groups <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><msub><mrow data-mjx-texclass=\"ORD\"><mi>𝔾</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><msub><mrow data-mjx-texclass=\"ORD\"><mi>𝔾</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> with the following properties:",
+   "missing": false,
+   "qid": "Q8041743",
+   "redirects": {
+    "External Diffie-Hellman assumption": [],
+    "XDH Assumption": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "XDH assumption",
+   "wikidata": [
+    "external Diffie–Hellman (XDH) assumption"
+   ]
+  }
+ },
+ "names": {
+  "CSIDH problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DLOG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Discrete logarithm"
+  },
+  "Decisional Diffle-Hellman assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decisional Diffie–Hellman assumption"
+  },
+  "Discrete logarithm cryptography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Discrete logarithm"
+  },
+  "Discrete logorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Discrete logarithm"
+  },
+  "Factor table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Factor tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Factoring tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Factors of an integer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "GDLP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Discrete logarithm"
+  },
+  "Generalized discrete logarithm problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Discrete logarithm"
+  },
+  "Integer factoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Integer factorisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Integer factors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "KEA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Kea (disambiguation)"
+  },
+  "Prime decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Prime factorisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Prime factorization algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Prime factorization algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "Prime number factoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "QRP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "QRP"
+  },
+  "Quadratic residuacity problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadratic residuosity problem"
+  },
+  "Quadratic residuocity problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadratic residuosity problem"
+  },
+  "SSP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSP"
+  },
+  "Schroeppel and Shamir's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Subset sum problem"
+  },
+  "Short Integer Solution (SIS) Problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Short integer solution problem"
+  },
+  "Sum of subsets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Subset sum problem"
+  },
+  "bilinear DH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "co-computational Diffie-Hellman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "co-decisional Diffie-Hellman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "external Diffie–Hellman (XDH) assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "hidden clique": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "hyperelliptic curve discrete log": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nth-residuosity problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "one-more RSA assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "planted clique conjecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "prime factorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Integer factorization"
+  },
+  "square root modulo n": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadratic residue"
+  },
+  "unique SVP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Φ-hiding assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phi-hiding assumption"
+  },
+  "φ-hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

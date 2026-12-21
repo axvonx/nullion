@@ -3,13 +3,13 @@ id: hardware-description-language · domain: hardware-security-history · status
 > a named language for describing digital hardware, including HDLs embedded in other languages.
 
 ## Off-by-one
-- Verilog | Verilog HDL | Verilog-2001 | Verilog-1995 | Verilog-2005 (auto)
-- VHDL | VHDL-2008 | VHDL-93 | VHSIC Hardware Description Language | VHDL-87 | VHDL-2002 | VHDL-2019 | VHSIC HDL (auto)
+- Verilog | Verilog HDL | Verilog-2001 | Verilog-1995 | Verilog-2005 | IEEE 1364 (auto)
+- VHDL | VHDL-2008 | VHDL-93 | VHSIC Hardware Description Language | VHDL-87 | VHDL-2002 | VHDL-2019 | VHSIC HDL | IEEE Std 1076 | Very High Speed Integrated Circuit Hardware Description Language | IEEE 1076 | IEC 61691-1-1 (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- SystemVerilog | SystemVerilog-2017 | SystemVerilog-2005 | SystemVerilog-2009 | SystemVerilog-2012 (auto)
+- SystemVerilog | SystemVerilog-2017 | SystemVerilog-2005 | SystemVerilog-2009 | SystemVerilog-2012 | IEEE 1800 (auto)
 
 ## Memory leak
 - SystemC (auto)
@@ -17,7 +17,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - PyMTL3 (auto)
 
 ## Race condition
-- Bluespec | Bluespec BH | BSV | Bluespec SV | Bluespec SystemVerilog (auto)
+- Bluespec | Bluespec BH | BSV | Bluespec SV | Bluespec SystemVerilog | Bluespec Haskell (auto)
 - SpinalHDL (auto)
 - Migen (auto)
 - Silice (auto)
@@ -28,7 +28,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Kaze (auto)
 - DFHDL (auto)
 - HWT (auto)
-- Esterel (auto)
+- Esterel | Esterel programming language (auto)
 - XLS (auto)
 - Spatial | https://github.com/stanford-ppl/spatial (auto)
 
@@ -36,7 +36,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - AHPL | A Hardware Programming Language (auto)
 - VerilogCSP (auto)
 - Ruby HDL | Ruby (hardware description language) (auto)
-- Network Definition Language (auto)
+- Network Definition Language | NDL (auto)
 - Lava (auto)
 - Clash | CλaSH (auto)
 - SystemRDL (auto)
@@ -49,23 +49,23 @@ id: hardware-description-language · domain: hardware-security-history · status
 - HDL-A (auto)
 - RustHDL (auto)
 - Kami (auto)
-- ForSyDe (auto)
+- ForSyDe | Formal System Design (auto)
 - Tangram (auto)
 - CHP | Communicating Hardware Processes (auto)
 - SpecCharts (auto)
 - Dahlia (auto)
-- Chisel | Chisel (programming language) | Chisel HDL | Chisel3 (auto)
+- Chisel | Chisel (programming language) | Chisel HDL | Chisel3 | Constructing Hardware in a Scala Embedded Language (auto)
 - Amaranth | nMigen | Amaranth HDL (auto)
 - Verilog-A (auto)
 - Verilog-AMS | VAMS (auto)
 - VHDL-AMS (auto)
 - AHDL | Altera Hardware Description Language | Altera HDL (auto)
-- ABEL | Advanced Boolean Expression Language | ABEL HDL (auto)
+- ABEL | Advanced Boolean Expression Language | ABEL HDL | ABEL programming language (auto)
 - SystemC AMS (auto)
 - CUPL | Common Universal Programming Language (auto)
 - Hardcaml (auto)
 - PyRTL (auto)
-- PALASM (auto)
+- PALASM | Programmable Array Logic Assembler | PAL assembler (auto)
 - SpecC (auto)
 - Superlog | Superlog HDL (auto)
 - TL-Verilog | TLV (auto)
@@ -92,7 +92,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - RHDL (auto)
 - ROHD | Rapid Open Hardware Development (auto)
 - Veryl (auto)
-- KAiserslautern Register Language (auto)
+- KAiserslautern Register Language | KARL (auto)
 - PyXHDL (auto)
 - SpectreHDL (auto)
 - Yale LUX (auto)

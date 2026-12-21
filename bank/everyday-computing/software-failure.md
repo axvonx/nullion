@@ -6,9 +6,9 @@ id: software-failure · domain: everyday-computing · status: approved
 - Y2K bug | Y2K | Millennium bug | Year 2000 problem (auto)
 - Heartbleed | CVE-2014-0160 | Heartbleed bug | OpenSSL Heartbleed (auto)
 - Log4Shell | CVE-2021-44228 | Log4j (auto)
-- Ariane 5 Flight 501 | Ariane 5 | Ariane 501 | Flight 501 | Ariane V | Ariane 5 explosion (auto)
+- Ariane 5 Flight 501 | Ariane 5 | Ariane 501 | Flight 501 | Ariane V | Ariane 5 explosion | V88 | Ariane 5 launch failure (auto)
 - Mars Climate Orbiter | MCO | Mars Climate Orbiter loss | Climate Orbiter (auto)
-- 2024 CrowdStrike incident | CrowdStrike (auto)
+- 2024 CrowdStrike incident | CrowdStrike | CrowdStrike outage (auto)
 - A2LL (auto)
 
 ## Works on my machine
@@ -16,15 +16,15 @@ id: software-failure · domain: everyday-computing · status: approved
   note: every RTOS lecture's favourite slide. fixed from Earth by switching on priority inheritance in VxWorks.
 
 ## Null pointer exception
-- Shellshock | Shellshock (software bug) | CVE-2014-6271 (auto)
+- Shellshock | Shellshock (software bug) | CVE-2014-6271 | Bashdoor (auto)
 - Pentium FDIV bug | FDIV bug | Pentium bug | FDIV | Intel FDIV | Pentium FDIV (auto)
 - Cloudbleed (auto)
 - Stagefright | Stagefright (bug) (auto)
 - BlueKeep | CVE-2019-0708 (auto)
 - Zerologon | CVE-2020-1472 (auto)
 - Boeing 737 MAX MCAS | MCAS | Maneuvering Characteristics Augmentation System (auto)
-- Spectre | Spectre bug (auto)
-- Meltdown (auto)
+- Spectre | Spectre bug | CVE-2017-5753 (auto)
+- Meltdown | CVE-2017-5754 (auto)
 - goto fail bug | Apple goto fail (auto)
 - ping of death (auto)
 - Dirty Pipe | CVE-2022-0847 (auto)
@@ -58,7 +58,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - 2012 leap second bug | Leap second outage 2012 (auto)
 
 ## Memory leak
-- Qantas Flight 72 | QF72 (auto)
+- Qantas Flight 72 | QF72 | Qantas 72 | Qantas Airlines Flight 72 | Qantas Airways Flight 72 | QFA72 (auto)
 - Rowhammer (auto)
 - Year 2038 problem | the 2038 problem | Y2038 | Y2K38 (auto)
 - 2018 Hawaii false missile alert | Hawaii false missile alert (auto)
@@ -81,7 +81,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Schiaparelli Mars lander | Schiaparelli EDM (auto)
 - Vancouver Stock Exchange index rounding error | Vancouver Stock Exchange (auto)
 - Robodebt | Robodebt scandal (auto)
-- CryoSat-1 (auto)
+- CryoSat-1 | CryoSat (auto)
 - Cover Oregon | Cover Oregon website (auto)
 - Digital Media Initiative (auto)
 - Expeditionary Combat Support System | ECSS (auto)
@@ -109,12 +109,12 @@ id: software-failure · domain: everyday-computing · status: approved
 - Zombieload (auto)
 - Cyrix coma bug (auto)
 - Intel 386 multiply bug | 386 multiply bug (auto)
-- LazyFP (auto)
+- LazyFP | CVE-2018-3665 (auto)
 - Foreshadow | L1TF | L1 Terminal Fault (auto)
 - Retbleed (auto)
 - Downfall | GDS | Gather Data Sampling | CVE-2022-40982 (auto)
 - Bitcoin value overflow incident | Bitcoin value overflow bug (auto)
-- Mariner 1 (auto)
+- Mariner 1 | Mariner I (auto)
 - Ghost glibc vulnerability | CVE-2015-0235 (auto)
 - Ripple20 (auto)
 - Customer Account Data Engine (auto)

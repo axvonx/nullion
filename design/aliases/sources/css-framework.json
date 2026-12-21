@@ -1,0 +1,204 @@
+{
+ "articles": {
+  "Bootstrap (front-end framework)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bootstrap</b> (formerly <b>Twitter Bootstrap</b>) is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains HTML, CSS and (optionally) JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.",
+   "missing": false,
+   "qid": "Q893195",
+   "redirects": {
+    "Bootstrap (framework)": [],
+    "Bootstrap (frontend framework)": [
+     "Redirects from alternative spellings"
+    ],
+    "Bootstrap UI": [],
+    "Bootstrap.js": [],
+    "Getbootstrap.com": [
+     "Redirects from .com domain names"
+    ],
+    "Jacob Thornton": [],
+    "Mark Otto": [],
+    "Twitter Bootstrap": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Twitter UI": []
+   },
+   "title": "Bootstrap (front-end framework)",
+   "wikidata": []
+  },
+  "Foundation (framework)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Foundation</b> is a free responsive front-end framework, providing a responsive grid and HTML and CSS UI components, templates, and code snippets, including typography, forms, buttons, navigation and other interface elements, as well as optional functionality provided by JavaScript extensions. Foundation is an open source project, and was formerly maintained by ZURB. Since 2019, Foundation has been maintained by volunteers.",
+   "missing": false,
+   "qid": "Q5474308",
+   "redirects": {
+    "Zurb Foundation": []
+   },
+   "title": "Foundation (framework)",
+   "wikidata": []
+  },
+  "Tailwind CSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tailwind CSS</b> is an open-source CSS framework. Unlike other frameworks, like Bootstrap, it does not provide a series of predefined classes for elements such as buttons or tables. Instead, it creates a list of \"utility\" CSS classes that can be used to style each element by mixing and matching.",
+   "missing": false,
+   "qid": "Q102173844",
+   "redirects": {},
+   "title": "Tailwind CSS",
+   "wikidata": [
+    "Tailwind",
+    "TailwindCSS"
+   ]
+  },
+  "YUI Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>The Yahoo! User Interface Library</b> (<b>YUI</b>) is a discontinued open-source JavaScript library for building richly interactive web applications using techniques such as Ajax, DHTML, and DOM scripting. YUI includes several cores CSS resources. It is available under a BSD License. Development on YUI began in 2005 and Yahoo! properties such as My Yahoo! and the Yahoo! front page began using YUI in the summer of that year. YUI was released for public use in February 2006. It was actively developed by a core team of Yahoo! engineers.",
+   "missing": false,
+   "qid": "Q2300096",
+   "redirects": {
+    "The Yahoo! User Interface Library": [],
+    "YUI 2": [],
+    "YUI 3": [],
+    "YUI2": [],
+    "YUI3": [],
+    "Yahoo! UI Library": [],
+    "Yahoo! User Interface Library": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "YUI Library",
+   "wikidata": [
+    "Yahoo! UI Library"
+   ]
+  }
+ },
+ "names": {
+  "Bootstrap UI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "Bootstrap.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "Jacob Thornton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "MDB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MDB"
+  },
+  "MDC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MDC"
+  },
+  "MDC Web": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mark Otto": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "Picnic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Picnic"
+  },
+  "Pico": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pico"
+  },
+  "The Yahoo! User Interface Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "YUI Library"
+  },
+  "Tufte": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tufte"
+  },
+  "Twitter UI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "YUI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Yui"
+  },
+  "YUI2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "YUI Library"
+  },
+  "YUI3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "YUI Library"
+  },
+  "Yahoo! UI Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "YUI Library"
+  },
+  "Yahoo! User Interface Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "YUI Library"
+  }
+ }
+}

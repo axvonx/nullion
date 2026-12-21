@@ -1,6 +1,1058 @@
 {
- "articles": {},
+ "articles": {
+  "AMD Élan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AMD Élan</b> is a family of 32-bit systems on a chip (SoCs) marketed by AMD based on x86 microprocessors.",
+   "missing": false,
+   "qid": "Q119438248",
+   "redirects": {},
+   "title": "AMD Élan",
+   "wikidata": []
+  },
+  "AWS Graviton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AWS Graviton</b> is a family of 64-bit Arm-based central processing units designed by Amazon Web Services (AWS) for use in its cloud computing infrastructure. The processors are part of AWS's custom silicon program and are used in Amazon Elastic Compute Cloud (EC2) instance families and other AWS services.",
+   "missing": false,
+   "qid": "Q114635544",
+   "redirects": {
+    "AWS Graviton2": [],
+    "AWS Graviton3": [],
+    "Graviton2": [
+     "Redirects to sections"
+    ],
+    "Graviton3": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "AWS Graviton",
+   "wikidata": []
+  },
+  "Allwinner A1X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Allwinner A1X</b> is a family of single-core SoC devices designed by Allwinner Technology from Zhuhai, China. Currently the family consists of the A10, A13, A10s and A12. The SoCs   incorporate the ARM Cortex-A8 as their main processor and the Mali 400 as the GPU.",
+   "missing": false,
+   "qid": "Q2260528",
+   "redirects": {
+    "A10 chipset": [],
+    "ALLWINNER A1X": [
+     "Redirects from other capitalisations"
+    ],
+    "All Winner": [],
+    "AllWinner A10": [],
+    "AllWinner A1X": [
+     "Redirects from other capitalisations"
+    ],
+    "Allwinner A10": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Allwinner a10": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Allwinner A1X",
+   "wikidata": []
+  },
+  "Atom (system on a chip)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Atom</b> is a system on a chip (SoC) platform designed for smartphones and tablet computers, launched by Intel in 2012. It is a continuation of the partnership announced by Intel and Google on September 13, 2011 to provide support for the Android operating system on Intel x86 processors. This range competes with existing SoCs developed for the smartphone and tablet market from companies such as Texas Instruments, Nvidia, Qualcomm and Samsung. Unlike these companies, which use ARM-based CPUs designed from the beginning to consume very low power, Intel has adapted the x86-based Intel Atom line of CPU developed for low power usage in netbooks, to even lower power usage.",
+   "missing": false,
+   "qid": "Q4817200",
+   "redirects": {
+    "Atom (system on chip)": [
+     "Redirects from moves"
+    ],
+    "Atom SoC": [],
+    "Bay Trail (system on chip)": [
+     "Redirects to sections"
+    ],
+    "Broxton (system on chip)": [
+     "Redirects to sections"
+    ],
+    "Clover Trail": [],
+    "Intel Atom SoC": [],
+    "Intel Clover Trail": [
+     "Redirects from alternative names"
+    ],
+    "Medfield (system on chip)": [
+     "Redirects to sections"
+    ],
+    "Merrifield (system on chip)": [
+     "Redirects to sections"
+    ],
+    "Moorefield (system on chip)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Atom (system on a chip)",
+   "wikidata": [
+    "Clover Trail",
+    "Medfield"
+   ]
+  },
+  "Cypress PSoC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PSoC</b> (programmable system on a chip) is a family of microcontroller integrated circuits originally developed by Cypress Semiconductor. Following Infineon Technologies' acquisition of Cypress in 2020, the product line has been manufactured and marketed by Infineon.",
+   "missing": false,
+   "qid": "Q1640617",
+   "redirects": {
+    "PSoC": [
+     "Redirects from moves"
+    ],
+    "Programmable SoC": [],
+    "Programmable system on a chip": [
+     "Redirects from moves"
+    ],
+    "Programmable system-on-chip": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Cypress PSoC",
+   "wikidata": []
+  },
+  "EFM32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EFM32</b> Gecko MCUs are a family of mixed-signal 32-bit microcontroller integrated circuits from Energy Micro (now Silicon Labs) based on ARM Cortex-M CPUs, including the Cortex-M0+, Cortex-M3, and Cortex-M4.",
+   "missing": false,
+   "qid": "Q5322986",
+   "redirects": {
+    "EFM32 LESENSE": [
+     "Redirects to related topics"
+    ],
+    "EFM32 Low Energy Sensor Interface": [
+     "Redirects to related topics"
+    ],
+    "EFM32 low energy sensor interface": [
+     "Redirects to related topics"
+    ],
+    "EFM32 microcontroller": [
+     "Redirects to related topics"
+    ],
+    "Energy Friendly Microcontrollers": [],
+    "Energy Micro EFM32": [
+     "Redirects to related topics"
+    ],
+    "Energy Micro LESENSE": [
+     "Redirects to related topics"
+    ],
+    "Energy Micro Low Energy Sensor Interface": [
+     "Redirects to related topics"
+    ],
+    "Energy friendly": [],
+    "LESENSE": [
+     "Redirects to related topics"
+    ],
+    "Low Energy Sensor Interface": [
+     "Redirects to related topics"
+    ],
+    "Low energy sensor interface": [
+     "Redirects to related topics"
+    ],
+    "Silicon Labs EFM32": [
+     "Redirects to related topics"
+    ],
+    "Silicon Labs LESENSE": [
+     "Redirects to related topics"
+    ],
+    "Silicon Labs Low Energy Sensor Interface": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "EFM32",
+   "wikidata": []
+  },
+  "Freedom U540": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Freedom U540</b> is a microprocessor using the RISC-V open architecture by fabless semiconductor company SiFive that is used to power the HiFive Unleashed computer. The U540 is one of the first commercially available microprocessors to use the RISC-V architecture, which is in contrast to the majority of the market, which uses mostly proprietary x86 and ARM microarchitectures. As the U540 was designed specifically for the HFU, it is not available on other devices or as a standalone component.",
+   "missing": false,
+   "qid": "Q60749202",
+   "redirects": {},
+   "title": "Freedom U540",
+   "wikidata": []
+  },
+  "Geode (processor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Geode</b> is a series of x86-compatible system-on-a-chip (SoC) microprocessors and I/O companions produced by AMD that was targeted at the embedded computing market.",
+   "missing": false,
+   "qid": "Q294967",
+   "redirects": {
+    "AMD Geode": [],
+    "Amd geode": [
+     "Redirects with possibilities"
+    ],
+    "Geode (CPU)": [],
+    "Geode GX": [],
+    "Geode LX": [],
+    "Geode NX": [],
+    "LX800": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Geode (processor)",
+   "wikidata": [
+    "Geode GX",
+    "Geode NX",
+    "Geode LX",
+    "AMD Geode",
+    "LX800"
+   ]
+  },
+  "Google Tensor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Google Tensor</b> is a series of ARM64-based system-on-chip (SoC) processors designed by Google for its Pixel devices. It was originally conceptualized in 2016, following the introduction of the first Pixel smartphone, though actual developmental work did not enter full swing until 2020. The first-generation Tensor chip debuted on the Pixel 6 smartphone series in 2021, and was succeeded by the Tensor G2 chip in 2022, G3 in 2023, G4 in 2024, G5 in 2025 and G6 in 2026.",
+   "missing": false,
+   "qid": "Q114446754",
+   "redirects": {
+    "Google Silicon": [
+     "Redirects from subtopics"
+    ],
+    "Google Tensor G2": [
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Google Tensor G3": [
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Google Tensor G4": [
+     "Redirects from products"
+    ],
+    "Google Tensor G5": [
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Google Tensor G6": [
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Tensor (SoC)": [
+     "Redirects from alternative names",
+     "Redirects from short names"
+    ],
+    "Tensor G2": [
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Tensor G3": [
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Tensor chip": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Google Tensor",
+   "wikidata": []
+  },
+  "I.MX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>i.MX</b> series is a family of ARM architecture-based system-on-chip (SoC) processors designed by NXP Semiconductors for multimedia and embedded applications focused on low-power consumption. Originally developed by Freescale Semiconductor (acquired by NXP in 2015), the i.MX application processors integrate multiple processing units including CPU cores, graphics processing units (GPUs), and video processing units (VPUs) onto a single die. The i.MX family is qualified for automotive, industrial, and consumer markets with most products guaranteed for a production lifetime of 10 to 15 years.",
+   "missing": false,
+   "qid": "Q82516",
+   "redirects": {
+    "DragonBall MX": [],
+    "DragonBall MX-1": [
+     "Redirects from alternative names",
+     "Redirects to embedded anchors"
+    ],
+    "Freescale STMP3780": [
+     "Redirects from former names",
+     "Redirects to related topics"
+    ],
+    "Freescale i.MX": [],
+    "Freescale i.MX 6ULL": [
+     "Redirects to related topics"
+    ],
+    "Freescale i.MX21": [],
+    "Freescale i.MX6": [],
+    "Freescale i.MX6ULL": [
+     "Redirects to related topics"
+    ],
+    "Freescale iMX233": [
+     "Redirects to related topics"
+    ],
+    "I.MX 6ULL": [
+     "Redirects to related topics"
+    ],
+    "I.MX 8": [
+     "Redirects to sections"
+    ],
+    "I.MX1": [
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "I.MX21": [],
+    "I.MX21S": [],
+    "I.MX233": [
+     "Redirects to related topics"
+    ],
+    "I.MX31": [],
+    "I.MX31L": [],
+    "I.MX6": [],
+    "I.MX6ULL": [
+     "Redirects to related topics"
+    ],
+    "IMX6": [],
+    "NXP i.MX": [
+     "Redirects to related topics"
+    ],
+    "NXP i.MX 6ULL": [
+     "Redirects to related topics"
+    ],
+    "NXP i.MX6ULL": [
+     "Redirects to related topics"
+    ],
+    "STMP3780": [
+     "Redirects from former names",
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP3780": [
+     "Redirects from former names",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "I.MX",
+   "wikidata": [
+    "innovative Multimedia eXtension"
+   ]
+  },
+  "List of Samsung systems on a chip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Samsung has a long history of designing and producing system-on-chips (SoCs) and has been manufacturing SoCs for its own devices as well as for sale to other manufacturers. The first Samsung SoC, the <i>S3C44B0</i>, was built around an ARM7 CPU which operated at 66 MHz clock frequency. Later, several SoCs (S3C2xxx) containing an ARM9 CPU were produced. For more information on Samsung's current SoCs, see Exynos.",
+   "missing": false,
+   "qid": "Q3734400",
+   "redirects": {
+    "List of Samsung System on Chips": [
+     "Redirects from moves"
+    ],
+    "List of Samsung System on a Chip": [
+     "Redirects from moves"
+    ],
+    "List of Samsung system on a chips": [],
+    "List of Samsung system on chips": [],
+    "List of Samsung system-on-a-chips": [
+     "Redirects from moves"
+    ],
+    "List of historical Samsung system on a chips": [],
+    "S3C2410": [
+     "Redirects to related topics"
+    ],
+    "S3C2410A": [
+     "Redirects to related topics"
+    ],
+    "S3C2410X": [
+     "Redirects to related topics"
+    ],
+    "S3C2416": [
+     "Redirects to related topics"
+    ],
+    "S3C2416X": [
+     "Redirects to related topics"
+    ],
+    "S3C2416XH": [
+     "Redirects to related topics"
+    ],
+    "S3C2416XH-40": [
+     "Redirects to related topics"
+    ],
+    "S3C2419X01": [
+     "Redirects to related topics"
+    ],
+    "S3C2440": [
+     "Redirects to related topics"
+    ],
+    "S5PC100": [],
+    "SEC S3C2410": [
+     "Redirects to related topics"
+    ],
+    "SEC S3C2410A": [
+     "Redirects to related topics"
+    ],
+    "SEC S3C2410X": [
+     "Redirects to related topics"
+    ],
+    "SEC S3C2410X01": [
+     "Redirects to related topics"
+    ],
+    "SEC S3C2416": [
+     "Redirects to related topics"
+    ],
+    "SEC S3C2416X": [
+     "Redirects to related topics"
+    ],
+    "SEC S3C2416XH": [
+     "Redirects to related topics"
+    ],
+    "SEC S3C2416XH-40": [
+     "Redirects to related topics"
+    ],
+    "Samsung (System on Chip)": [],
+    "Samsung S3C2410": [
+     "Redirects to related topics"
+    ],
+    "Samsung S3C2410A": [
+     "Redirects to related topics"
+    ],
+    "Samsung S3C2410X": [
+     "Redirects to related topics"
+    ],
+    "Samsung S3C2410X01": [
+     "Redirects to related topics"
+    ],
+    "Samsung S3C2416": [
+     "Redirects to related topics"
+    ],
+    "Samsung S3C2416X": [
+     "Redirects to related topics"
+    ],
+    "Samsung S3C2416XH": [
+     "Redirects to related topics"
+    ],
+    "Samsung S3C2416XH-40": [
+     "Redirects to related topics"
+    ],
+    "Samsung systems on a chip": []
+   },
+   "title": "List of Samsung systems on a chip",
+   "wikidata": [
+    "S3C2416XH-40",
+    "S3C2410X01",
+    "S3C2410X",
+    "S3C6410"
+   ]
+  },
+  "MSM7000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MSM7000</b> is a series of system-on-a-chip processors manufactured by Qualcomm for handheld devices, especially smartphones.",
+   "missing": false,
+   "qid": "Q6717810",
+   "redirects": {
+    "MSM7200A": [],
+    "MSM7201A": [],
+    "MSM7225": [],
+    "MSM7227": [],
+    "MSM7501A": [],
+    "MSM7600A": []
+   },
+   "title": "MSM7000",
+   "wikidata": [
+    "MSM7000"
+   ]
+  },
+  "Microchip SmartFusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SmartFusion</b> is a family of microcontroller-class SoC FPGAs from Microchip Technology. The devices includes an ARM Cortex-M3 hard processor core in addition to their flash-based FPGA fabric.",
+   "missing": false,
+   "qid": "Q4676760",
+   "redirects": {
+    "Actel SmartFusion": [
+     "Redirects from moves"
+    ],
+    "SmartFusion": []
+   },
+   "title": "Microchip SmartFusion",
+   "wikidata": []
+  },
+  "Motorola X8 Mobile Computing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Motorola X8 Mobile Computing System</b> is a chipset from Motorola for Android-based smartphones, based on Qualcomm Snapdragon System on a chip S4 Pro. CPU of S4 Pro is ARM-compatible dual-core Krait, and GPU of this chip is 4-core Adreno 320. Several low-power DSP chips were added by Motorola to S4 Pro in the chipset to process audio and inputs from other sensors.",
+   "missing": false,
+   "qid": "Q14420420",
+   "redirects": {
+    "Motorola X8": []
+   },
+   "title": "Motorola X8 Mobile Computing System",
+   "wikidata": []
+  },
+  "NXP LPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LPC</b> (Low Pin Count) is a family of 32-bit microcontroller integrated circuits by NXP Semiconductors (formerly Philips Semiconductors).  The LPC chips are grouped into related series that are based around the same 32-bit ARM processor core, such as the Cortex-M4F, Cortex-M3, Cortex-M0+, or Cortex-M0.  Internally, each microcontroller consists of the processor core, static RAM memory, flash memory, debugging interface, and various peripherals.  The earliest LPC series were based on the Intel 8-bit 80C51 core. As of February 2011, NXP had shipped over one billion ARM processor-based chips.",
+   "missing": false,
+   "qid": "Q6956007",
+   "redirects": {
+    "LPC-LINK": [
+     "Redirects to sections"
+    ],
+    "LPC1000": [
+     "Redirects to sections"
+    ],
+    "LPC1100": [
+     "Redirects to sections"
+    ],
+    "LPC1100L": [
+     "Redirects to sections"
+    ],
+    "LPC1100LV": [
+     "Redirects to sections"
+    ],
+    "LPC1100XL": [
+     "Redirects to sections"
+    ],
+    "LPC1114": [
+     "Redirects to related topics"
+    ],
+    "LPC1115": [
+     "Redirects to related topics"
+    ],
+    "LPC11A00": [
+     "Redirects to sections"
+    ],
+    "LPC11C00": [
+     "Redirects to sections"
+    ],
+    "LPC11D00": [
+     "Redirects to sections"
+    ],
+    "LPC11E00": [
+     "Redirects to sections"
+    ],
+    "LPC11U00": [
+     "Redirects to sections"
+    ],
+    "LPC1200": [
+     "Redirects to sections"
+    ],
+    "LPC1300": [
+     "Redirects to sections"
+    ],
+    "LPC1700": [
+     "Redirects to sections"
+    ],
+    "LPC1800": [
+     "Redirects to sections"
+    ],
+    "LPC2000": [
+     "Redirects to sections"
+    ],
+    "LPC2100": [
+     "Redirects to sections"
+    ],
+    "LPC2104": [
+     "Redirects to sections"
+    ],
+    "LPC2105": [
+     "Redirects to sections"
+    ],
+    "LPC2136": [],
+    "LPC2138": [
+     "Redirects to sections"
+    ],
+    "LPC2146": [],
+    "LPC2148": [
+     "Redirects to sections"
+    ],
+    "LPC2200": [
+     "Redirects to sections"
+    ],
+    "LPC2300": [
+     "Redirects to sections"
+    ],
+    "LPC2400": [
+     "Redirects to sections"
+    ],
+    "LPC2900": [
+     "Redirects to sections"
+    ],
+    "LPC3000": [
+     "Redirects to sections"
+    ],
+    "LPC3100": [
+     "Redirects to sections"
+    ],
+    "LPC3180": [],
+    "LPC3200": [
+     "Redirects to sections"
+    ],
+    "LPC4000": [
+     "Redirects to sections"
+    ],
+    "LPC4300": [
+     "Redirects to sections"
+    ],
+    "LPC700": [
+     "Redirects to sections"
+    ],
+    "LPC800": [
+     "Redirects to sections"
+    ],
+    "LPC900": [
+     "Redirects to sections"
+    ],
+    "LPCXpresso": [
+     "Redirects to sections"
+    ],
+    "NXP LPC1114": [
+     "Redirects to related topics"
+    ],
+    "NXP LPC1115": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "NXP LPC",
+   "wikidata": []
+  },
+  "Nomadik": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nomadik</b> is a family of microprocessors for multimedia applications from STMicroelectronics, and later ST-NXP Wireless. It was originally based on the ARM9 (and later ARM11) ARM architecture(s), and was designed specifically for use in mobile devices.",
+   "missing": false,
+   "qid": "Q7048425",
+   "redirects": {},
+   "title": "Nomadik",
+   "wikidata": []
+  },
+  "NovaThor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NovaThor</b> was a platform consisting of integrated System on Chips (SoC) and modems for smartphones and tablets developed by ST-Ericsson, a 50/50 joint venture of Ericsson and STMicroelectronics established on February 3, 2009. ST-Ericsson also sold the SoCs (Nova) and the modems (Thor) separately. The application processor portion of the system was the successor of the previous Nomadik line from STMicroelectronics.",
+   "missing": false,
+   "qid": "Q2620192",
+   "redirects": {},
+   "title": "NovaThor",
+   "wikidata": []
+  },
+  "OMAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OMAP</b> (<b>Open Multimedia Applications Platform</b>) is a family of image/video processors that was developed by Texas Instruments. They are proprietary system on chips (SoCs) for portable and mobile multimedia applications. OMAP devices generally include a general-purpose ARM architecture processor core plus one or more specialized co-processors. Earlier OMAP variants commonly featured a variant of the Texas Instruments TMS320 series digital signal processor.",
+   "missing": false,
+   "qid": "Q1151413",
+   "redirects": {
+    "OMAP 3": [
+     "Redirects to sections"
+    ],
+    "OMAP 3430": [],
+    "OMAP 4": [],
+    "OMAP 5": [],
+    "OMAP Zoom": [
+     "Redirects with history"
+    ],
+    "OMAP3": [
+     "Redirects to sections"
+    ],
+    "OMAP3530": [
+     "Redirects to sections"
+    ],
+    "OMAP4": [],
+    "OMAP5": [],
+    "Omap": [
+     "Redirects from other capitalisations"
+    ],
+    "OmapZoom": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves"
+    ],
+    "TI OMAP": [],
+    "TI-OMAP": [],
+    "Texas Instruments OMAP": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ]
+   },
+   "title": "OMAP",
+   "wikidata": [
+    "Open Multimedia Application Platform"
+   ]
+  },
+  "PIC microcontrollers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PIC</b> (usually pronounced <span></span>) is a family of microcontrollers made by Microchip Technology, derived from the PIC1640 originally developed by General Instrument's Microelectronics Division. The name PIC initially referred to <i>Peripheral Interface Controller</i>, and was subsequently expanded for a short time to include <i>Programmable Intelligent Computer</i>, though the name PIC is no longer used as an acronym for any term.\nThe first parts of the family were available in 1976; by 2013 the company had shipped more than twelve billion individual parts, used in a wide variety of embedded systems.",
+   "missing": false,
+   "qid": "Q650553",
+   "redirects": {
+    "12C508": [
+     "Redirects to related topics"
+    ],
+    "16f628": [],
+    "DSPIC30": [],
+    "DsPIC": [
+     "Redirects to sections"
+    ],
+    "DsPIC30": [],
+    "DsPIC33F": [],
+    "DsPIC33f": [],
+    "In-circuit debugging": [],
+    "Microchip PIC": [],
+    "PIC 12C508": [
+     "Redirects to related topics"
+    ],
+    "PIC 16C54": [
+     "Redirects to related topics"
+    ],
+    "PIC Microcontroller": [
+     "Redirects from other capitalisations"
+    ],
+    "PIC micro": [],
+    "PIC microcontroller": [
+     "Redirects from moves",
+     "Redirects to plurals"
+    ],
+    "PIC microprocessor": [],
+    "PIC10": [],
+    "PIC12": [],
+    "PIC12C508": [
+     "Redirects to related topics"
+    ],
+    "PIC14": [],
+    "PIC16": [],
+    "PIC16C54": [
+     "Redirects to related topics"
+    ],
+    "PIC16F": [
+     "Redirects to related topics"
+    ],
+    "PIC17": [],
+    "PIC18": [],
+    "PIC18F": [
+     "Redirects to related topics"
+    ],
+    "PIC20": [],
+    "PIC24": [],
+    "PIC30": [],
+    "PIC32": [],
+    "PIC33": [],
+    "PIC33F": [],
+    "PIC33f": [],
+    "PICmicro": [],
+    "Peripheral Interface Controller": [],
+    "Peripheral interface controller": [],
+    "Pic microcontroller": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PIC microcontrollers",
+   "wikidata": []
+  },
+  "Qualcomm Centriq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Centriq</b> (<span></span> <i title=\"English pronunciation respelling\">sen-<span>TREEK</span></i>) is a brand of system on a chip (SoC) semiconductor products designed and marketed by Qualcomm for data centers. The Centriq central processing unit (CPU) uses the ARM RISC instruction set, with multiple CPU cores in a single chip.",
+   "missing": false,
+   "qid": "Q43401213",
+   "redirects": {
+    "Centriq": [],
+    "Qualcomm Falkor": []
+   },
+   "title": "Qualcomm Centriq",
+   "wikidata": []
+  },
+  "Qualcomm Snapdragon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Snapdragon</b> is the brand name for Qualcomm's integrated circuit (IC) products. These include systems on chip (SoCs), standalone cellular modems, and wireless network interface controllers (NICs).",
+   "missing": false,
+   "qid": "Q1193262",
+   "redirects": {
+    "MSM7X30": [],
+    "Mobile Station Modem": [],
+    "Quadroid": [
+     "Redirects from alternative names"
+    ],
+    "Qualcomm Snapdragon 8 Elite Gen 5": [],
+    "Snapdragon (SoC)": [],
+    "Snapdragon (System on Chip)": [
+     "Redirects from other capitalisations"
+    ],
+    "Snapdragon (processor)": [],
+    "Snapdragon (system on a chip)": [
+     "Redirects to natural disambiguation",
+     "Redirects to related topics"
+    ],
+    "Snapdragon (system on chip)": [
+     "Redirects from moves"
+    ],
+    "Snapdragon SoC": [],
+    "Snapdragon chipset": [],
+    "Snapdragon chipset 821": [
+     "Redirects to related topics"
+    ],
+    "Snapdragon cpu": [],
+    "Snapdragon soc": []
+   },
+   "title": "Qualcomm Snapdragon",
+   "wikidata": []
+  },
+  "RP2040": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RP2040</b> is a 32-bit dual-core ARM Cortex-M0+ microcontroller designed by Raspberry Pi Ltd. In January 2021, it was released as part of the Raspberry Pi Pico board. Its successor is the RP2350 series.",
+   "missing": false,
+   "qid": "Q105626374",
+   "redirects": {},
+   "title": "RP2040",
+   "wikidata": [
+    "Raspberry Pi Foundation RP2040",
+    "Raspberry Pi RP2040"
+   ]
+  },
+  "RP2350": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RP2350</b> is a 32-bit dual-core microcontroller (containing selectable ARM Cortex-M33 and/or Hazard3 RISC-V cores) by Raspberry Pi Ltd. In August 2024, it was released as part of the Raspberry Pi Pico 2 board.",
+   "missing": false,
+   "qid": "Q128790150",
+   "redirects": {},
+   "title": "RP2350",
+   "wikidata": []
+  },
+  "Ricoh 2A03": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Ricoh 2A03</b> or <b>RP2A03</b> (NTSC version) / <b>Ricoh 2A07</b> or <b>RP2A07</b> (PAL version) is an 8-bit microprocessor manufactured by Ricoh for the Nintendo Entertainment System video game console. It was also used as a sound chip and secondary CPU by Nintendo's arcade games <i>Punch-Out!!</i> and <i>Donkey Kong 3</i>.",
+   "missing": false,
+   "qid": "Q1125051",
+   "redirects": {
+    "2A03": [
+     "Redirects from short names"
+    ],
+    "2A07": [
+     "Redirects from short names"
+    ],
+    "RP2A03": [
+     "Redirects from short names"
+    ],
+    "RP2A07": [
+     "Redirects from short names"
+    ],
+    "Ricoh 2A07": [
+     "Redirects to related topics"
+    ],
+    "Ricoh RP2A03": [
+     "Redirects from alternative names"
+    ],
+    "Ricoh RP2A07": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Ricoh 2A03",
+   "wikidata": []
+  },
+  "Ricoh 5A22": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Ricoh 5A22</b> is an 8/16-bit microprocessor produced by Ricoh for the Super Nintendo Entertainment System (SNES) video game console. It is based on the 8/16-bit WDC 65C816, which was developed between 1982 and 1984 for the Apple IIGS personal computer. It has 92 instructions, an 8-bit data bus, a 16-bit accumulator, and a 24-bit address bus. The CPU runs between 1.79 MHz and 3.58 MHz, and uses an extended MOS Technology 6502 instruction set.",
+   "missing": false,
+   "qid": "Q1192691",
+   "redirects": {
+    "5A22": []
+   },
+   "title": "Ricoh 5A22",
+   "wikidata": []
+  },
+  "Rockchip RK3288": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Rockchip RK3288</b> is an ARM architecture System on Chip (SoC) from Rockchip. It is the first SoC, in August 2014, that uses the 32-bit ARM Cortex-A17 processor. It is a quad-core processor with a NEON coprocessor and hardware acceleration for video and 3D graphics. It is used in a number of Chromebooks and other low-power, low-performance devices.",
+   "missing": false,
+   "qid": "Q17638357",
+   "redirects": {
+    "RK3288": []
+   },
+   "title": "Rockchip RK3288",
+   "wikidata": [
+    "RK3288"
+   ]
+  },
+  "SigmaTel STMP3700": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SigmaTel STMP3700</b> is a low power System on Chip (SoC) made for PMP's (Portable Media Players). The STMP3700 is using a single ARM processor core clocked up to a maximum of 300 MHz. It was developed in 2007 for use in portable media players. It supports playing video in QVGA and decoding of various media formats. It is used in the Creative ZEN as of 2007, and the Creative ZEN X-Fi as of 2008. The STMP378x supports VGA resolutions of 640×480, higher clock frequencies and video hardware assist. Sony Walkman models using this product line include Salsa, Newton, and Freed which appeared at CES 2009. See Freescale's STMP3700 series site for more info.",
+   "missing": false,
+   "qid": "Q7512432",
+   "redirects": {
+    "Freescale STMP3700": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Freescale STMP3710": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Freescale STMP3731": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Freescale STMP3738": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Freescale STMP3750": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Freescale STMP3760": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Freescale STMP3770": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Freescale STMP37xx": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP3700": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP3710": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP3731": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP3738": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP3750": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP3760": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP3770": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "STMP37xx": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP3710": [
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP3731": [
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP3738": [
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP3750": [
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP3760": [
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP3770": [
+     "Redirects to related topics"
+    ],
+    "SigmaTel STMP37xx": [
+     "Redirects from short names",
+     "Redirects to related topics"
+    ],
+    "Sigmatel STMP3700": []
+   },
+   "title": "SigmaTel STMP3700",
+   "wikidata": []
+  },
+  "Sitara ARM processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Sitara Arm Processor</b> family, developed by Texas Instruments, features ARM9, ARM Cortex-A8, ARM Cortex-A9, ARM Cortex-A15, and ARM Cortex-A53 application cores, C66x DSP cores, imaging and multimedia acceleration cores, industrial communication IP, and other technology to serve a broad base of applications. Development using Sitara processors is supported by the open source Beagle community as well as Texas Instruments' open source development community.",
+   "missing": false,
+   "qid": "Q17146521",
+   "redirects": {
+    "Sitara ARM Microprocessor": [],
+    "Sitara ARM Processor": [
+     "Redirects from moves"
+    ],
+    "Sitara arm": [],
+    "Sitara processor": []
+   },
+   "title": "Sitara ARM processor",
+   "wikidata": []
+  },
+  "VEGA Microprocessors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VEGA Microprocessors</b> (also known as <b>VEGA Processors</b>) is an initiative to develop a portfolio of microprocessors, and their hardware ecosystem, by the Centre for Development of Advanced Computing (C-DAC) in India. The portfolio includes several indigenously-developed processors based on the RISC-V instruction set architecture (ISA).",
+   "missing": false,
+   "qid": "Q109170743",
+   "redirects": {
+    "VEGA Processor": [],
+    "Vega microprocessors": [],
+    "Vega processors": []
+   },
+   "title": "VEGA Microprocessors",
+   "wikidata": []
+  },
+  "Vortex86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Vortex86</b> is a computing system-on-a-chip (SoC) based on a core compatible with the x86 microprocessor family. It is produced by DM&amp;P Electronics, but originated with Rise Technology.",
+   "missing": false,
+   "qid": "Q2534600",
+   "redirects": {
+    "D&MP Electronics": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "PDX-600": [],
+    "PMX-1000": [],
+    "Vortex86DX": [],
+    "Vortex86DX3": [],
+    "Vortex86EX": [],
+    "Vortex86EX2": [],
+    "Vortex86MX": [],
+    "Vortex86MX+": [],
+    "Vortex86SX": [],
+    "Xcore86": []
+   },
+   "title": "Vortex86",
+   "wikidata": []
+  }
+ },
  "names": {
+  "16f628": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "2A07": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Ricoh 2A03"
+  },
+  "68HC11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68HC11"
+  },
+  "A10 chipset": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Allwinner A1X"
+  },
   "A12 Bionic": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -10,6 +1062,27 @@
    "redirect": true,
    "to": "Apple A12"
   },
+  "AMD Zynq-7000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Amazon Graviton5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ampere AmpereOne": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Annapurna Alpine": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -17,9 +1090,742 @@
    "redirect": false,
    "to": null
   },
+  "Armada 1500 Mini": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Atmel AT91CAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Atmel AT91CAP7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Azure Cobalt 100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BlueField": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Canon DIGIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "DIGIC"
+  },
+  "D&MP Electronics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Dimensity 700": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dimensity 800": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dimensity 900": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DragonBall MX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I.MX"
+  },
+  "DsPIC30": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "DsPIC33F": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "Energy Friendly Microcontrollers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EFM32"
+  },
+  "Energy Micro EFM32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "EFM32"
+  },
+  "Energy friendly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EFM32"
+  },
+  "Espressif ESP32-C6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Exynos 5 Octa 5422": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FSD chip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale Vybrid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX 8M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Freescale i.MX7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GS201": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GS301": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GS401": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GS501": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Geode GX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Geode (processor)"
+  },
+  "Geode LX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Geode (processor)"
+  },
+  "Geode NX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Geode (processor)"
+  },
+  "Hawaii": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hawaii"
+  },
+  "Helio G35": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Helio G85": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Helio G96": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Helio P22": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Helio P35": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Helio P65": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Huawei Kirin 620": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Huawei Kirin 810": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Huawei Kirin 9010S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Huawei Kunpeng 916": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "In-circuit debugging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "Infineon PSoC 4000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Infineon PSoC 4000S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Infotmic iMAPx820": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Infotmic iMAPx912": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Cyclone V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Stratix 10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kalama": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Kalama"
+  },
+  "Kirin 620": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirin 8000A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kona": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Kona"
+  },
+  "LX800": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Geode (processor)"
+  },
+  "Latte": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Latte"
+  },
+  "MC6805": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MC68360": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MC68HC11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MSM7501A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MSM7000"
+  },
+  "MSM7X30": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qualcomm Snapdragon"
+  },
+  "MT6985": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT6991": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT6993": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MediaTek MT673x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MediaTek MT675x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MediaTek MT6761V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microchip SAMA5D3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsemi SmartFusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mobile Station Modem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qualcomm Snapdragon"
+  },
+  "Motorola QUICC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NXP QorIQ LX2160A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NXP Vybrid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NXP i.MX5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NXP i.MX6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OMAP Zoom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "OMAP"
+  },
+  "Open Multimedia Application Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PDX-600": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "PIC microcontroller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects to plurals"
+   ],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "PIC microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "PICmicro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "PMX-1000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "PNX4008": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PS2 Emotion Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PSoC 4000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PSoC 4000S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PSoC Edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Peripheral interface controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "Pineapple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pineapple"
+  },
+  "Programmable SoC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cypress PSoC"
+  },
+  "Programmable system on a chip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Cypress PSoC"
+  },
+  "Programmable system-on-chip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Cypress PSoC"
+  },
+  "QorIQ LS1012A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "QorIQ LS1043A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "QorIQ LS2080A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "QorIQ LX2162A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quadroid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Qualcomm Snapdragon"
+  },
+  "Qualcomm APQ8009": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm APQ8030AB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm APQ8064": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm APQ8074AA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm APQ8074AB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Falkor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qualcomm Centriq"
+  },
   "Qualcomm MSM6175": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm MSM6250A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm MSM7200A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -31,9 +1837,357 @@
    "redirect": false,
    "to": null
   },
+  "Qualcomm Snapdragon 8 Elite Gen 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qualcomm Snapdragon"
+  },
+  "Qualcomm Snapdragon X2 Elite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RP2A03": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Ricoh 2A03"
+  },
+  "RP2A07": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Ricoh 2A03"
+  },
+  "Raspberry Pi Foundation RP2040": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car D3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car E3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car M3-N": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car S4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car V3H": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car V3M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car V3U": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car V4H": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car V4M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas R-Car X5H": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas RZ/G2UL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas RZ/G3E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas RZ/G3S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas RZ/V2L": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas RZ/V2N": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ricoh 2A07": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Ricoh 2A03"
+  },
+  "Ricoh RP2A03": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Ricoh 2A03"
+  },
+  "Ricoh RP2A07": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Ricoh 2A03"
+  },
+  "S5E9825": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S5L8940X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S5L8945X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S6 SiP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S7 SiP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S8 SiP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SCC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SCC"
+  },
+  "STn8820": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 1080": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 1580": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 2500": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 7570": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 7872": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 880": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung Exynos 9820": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung S3C2410": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "List of Samsung systems on a chip"
+  },
+  "Samsung S3C2440": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Samsung S3C44B0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Samsung S3C6410": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sitara ARM Microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sitara ARM processor"
+  },
+  "Sitara arm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sitara ARM processor"
+  },
+  "Sitara processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sitara ARM processor"
+  },
+  "SmartFusion2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon 200": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List of Qualcomm Snapdragon systems on chips"
+  },
+  "Snapdragon 210": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon 4 Gen 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -44,6 +2198,306 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Snapdragon 429": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon 439": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "List of Qualcomm Snapdragon systems on chips"
+  },
+  "Snapdragon 6 Gen 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon 653": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon 680": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon 730": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "List of Qualcomm Snapdragon systems on chips"
+  },
+  "Snapdragon 8 Elite Gen 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon 8 Plus Gen 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Snapdragon chipset": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qualcomm Snapdragon"
+  },
+  "Snapdragon soc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qualcomm Snapdragon"
+  },
+  "TI OMAP1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TI OMAP2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TI OMAP3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TI OMAP4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tensor G2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from products",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Google Tensor"
+  },
+  "Tensor G3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from products",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Google Tensor"
+  },
+  "Tensor G5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tensor G6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VEGA Processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VEGA Microprocessors"
+  },
+  "VEGA Processors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ventana": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ventana"
+  },
+  "Vortex86DX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Vortex86DX3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Vortex86EX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Vortex86EX2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Vortex86MX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Vortex86MX+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Vortex86SX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "Waipio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Waipiʻo, Hawaii"
+  },
+  "Xavier SoC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Xcore86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex86"
+  },
+  "innovative Multimedia eXtension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sun50i-a133": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sun50i-h700": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sun8i-h3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "t8020": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "t8030": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "t8101": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "t8110": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "t8120": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "uPD70320": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ASCII-only titles",
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NEC V20"
   }
  }
 }

@@ -1,0 +1,811 @@
+{
+ "articles": {
+  "Bray–Curtis dissimilarity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In ecology and biology, the <b>Bray–Curtis dissimilarity</b> is a statistic used to quantify the dissimilarity in species composition between two different sites, based on counts at each site. It is named after J. Roger Bray and John T. Curtis who first presented it in a paper in 1957.",
+   "missing": false,
+   "qid": "Q3030670",
+   "redirects": {
+    "Bray Curtis dissimilarity": [],
+    "Bray-Curtis": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Bray-Curtis dissimilarity": [
+     "Redirects from modifications"
+    ],
+    "Bray–Curtis": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Bray–Curtis dissimilarity",
+   "wikidata": []
+  },
+  "Cosine similarity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In data analysis, <b>cosine similarity</b> is a measure of similarity between two non-zero vectors defined in an inner product space. Cosine similarity is the cosine of the angle between the vectors; that is, it is the dot product of the vectors divided by the product of their lengths. It follows that the cosine similarity does not depend on the magnitudes of the vectors, but only on their angle. The cosine similarity always belongs to the interval <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mo stretchy=\"false\">−</mo><mn>1</mn><mo>,</mo><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math> For example, two proportional vectors have a cosine similarity of +1, two orthogonal vectors have a similarity of 0, and two opposite vectors have a similarity of −1. In some contexts, the component values of the vectors cannot be negative, in which case the cosine similarity is bounded in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q1784941",
+   "redirects": {
+    "Angle between vectors": [],
+    "Cosine distance": [
+     "Redirects to sections"
+    ],
+    "Otsuka-Ochiai coefficient": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations",
+     "Redirects to sections"
+    ],
+    "Otsuka–Ochiai coefficient": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Vector cosine": []
+   },
+   "title": "Cosine similarity",
+   "wikidata": []
+  },
+  "Damerau–Levenshtein distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory and computer science, the <b>Damerau–Levenshtein distance</b> (named after Frederick J. Damerau and Vladimir I. Levenshtein) is a string metric for measuring the edit distance between two sequences. Informally, the Damerau–Levenshtein distance between two words is the minimum number of operations (consisting of insertions, deletions or substitutions of a single character, or transposition of two adjacent characters) required to change one word into the other.",
+   "missing": false,
+   "qid": "Q2657425",
+   "redirects": {
+    "Damerau edit distance": [],
+    "Damerau-Levenshtein distance": [
+     "Redirects from alternative punctuations"
+    ],
+    "Damerau-Levenshtein metric": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Damerau–Levenshtein metric": []
+   },
+   "title": "Damerau–Levenshtein distance",
+   "wikidata": []
+  },
+  "Gestalt pattern matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gestalt pattern matching</b>, also <b>Ratcliff/Obershelp pattern recognition</b>, is a string-matching algorithm for determining the similarity of two strings. It was developed in 1983 by John W. Ratcliff and John A. Obershelp and published in the Dr. Dobb's Journal in July 1988.",
+   "missing": false,
+   "qid": "Q62024868",
+   "redirects": {
+    "Gestalt Pattern Matching": [
+     "Redirects from moves"
+    ],
+    "R/O": [],
+    "Ratcliff/Obershelp": [],
+    "Ratcliff/Obershelp Pattern Recognition": []
+   },
+   "title": "Gestalt pattern matching",
+   "wikidata": [
+    "Ratcliff/Obershelp pattern recognition"
+   ]
+  },
+  "Hamming distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory, the <b>Hamming distance</b> between two strings or vectors of equal length is the number of positions at which the corresponding symbols are different. In other words, it measures the minimum number of <i>substitutions</i> required to change one string into the other, or equivalently, the minimum number of <i>errors</i> that could have transformed one string into the other. In a more general context, the Hamming distance is one of several string metrics for measuring the edit distance between two sequences. It is named after the American mathematician Richard Hamming.",
+   "missing": false,
+   "qid": "Q272172",
+   "redirects": {
+    "Hamming Distance": [
+     "Redirects from alternative spellings"
+    ],
+    "Hamming cube": [],
+    "Hamming loss": [],
+    "Hamming metric": [],
+    "Hanning distance": [
+     "Redirects from misspellings"
+    ],
+    "Minimum Hamming distance": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Substitution distance": []
+   },
+   "title": "Hamming distance",
+   "wikidata": []
+  },
+  "Jaccard index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Jaccard index</b> is a statistic used for gauging the similarity and diversity of sample sets.\nIt is defined in general taking the ratio of two sizes (areas or volumes), the intersection size divided by the union size, also called <b>intersection over union</b> (<b>IoU</b>).",
+   "missing": false,
+   "qid": "Q865360",
+   "redirects": {
+    "Intersection over union": [
+     "Redirects from alternative names"
+    ],
+    "Jacard index": [
+     "Redirects from misspellings"
+    ],
+    "Jaccard Similarity Coefficient": [],
+    "Jaccard coefficient": [],
+    "Jaccard coefficient of similarity": [],
+    "Jaccard distance": [],
+    "Jaccard similarity": [],
+    "Jaccard similarity coefficent": [],
+    "Jaccard similarity coefficient": [],
+    "Tanimoto coefficient": [
+     "Redirects with possibilities"
+    ],
+    "Tanimoto score": []
+   },
+   "title": "Jaccard index",
+   "wikidata": [
+    "Jaccard similarity coefficient",
+    "Jaccard distance",
+    "ratio of verification",
+    "Critical Success Index",
+    "Tanimoto index",
+    "Tanimoto coefficient",
+    "intersection over union",
+    "IoU"
+   ]
+  },
+  "Jaro–Winkler distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and statistics, the <b>Jaro–Winkler similarity</b> is a string metric measuring an edit distance between two sequences. It is a variant of the <b>Jaro distance metric</b> (1989, Matthew A. Jaro) proposed in 1990 by William E. Winkler.",
+   "missing": false,
+   "qid": "Q3030677",
+   "redirects": {
+    "Jaro distance": [],
+    "Jaro-Winkler": [],
+    "Jaro-Winkler distance": [
+     "Redirects from alternative punctuations",
+     "Redirects from moves"
+    ],
+    "Jaro-Winkler similarity": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Jaro-winkler": [],
+    "Jaro–Winkler similarity": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Jaro–Winkler distance",
+   "wikidata": [
+    "Jaro-Winkler distance"
+   ]
+  },
+  "Lee distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, the <b>Lee distance</b> is a distance between two strings <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub><mo>…</mo><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msub></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><msub><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub><mo>…</mo><msub><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msub></mstyle></mrow></math> of equal length <i>n</i> over the <i>q</i>-ary alphabet <span>{0, 1, …, <i>q</i> − 1</span>} of size <span><i>q</i> ≥ 2</span>.  It is a metric defined as\n<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></munderover><mo>min</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mo>,</mo><mspace width=\"0.167em\"></mspace><mi>q</mi><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\nIf <span><i>q</i> = 2</span> or <span><i>q</i> = 3</span>  the Lee distance coincides with the Hamming distance, because both distances are 0 for two single equal symbols and 1 for two single non-equal symbols. For <span><i>q</i> > 3</span> this is not the case anymore; the Lee distance between single letters can become greater than 1. However, there exists a Gray isometry (weight-preserving bijection) between <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow data-mjx-texclass=\"ORD\"><mi>ℤ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mn>4</mn></mrow></msub></mstyle></mrow></math> with the Lee weight and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mrow data-mjx-texclass=\"ORD\"><mi>ℤ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msubsup></mstyle></mrow></math> with the Hamming weight.",
+   "missing": false,
+   "qid": "Q6515692",
+   "redirects": {
+    "Mannheim distance": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Mannheim distance function": [
+     "Redirects to related topics"
+    ],
+    "Mannheim metric": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Lee distance",
+   "wikidata": [
+    "Lee metric"
+   ]
+  },
+  "Levenshtein distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory, linguistics, and computer science, the <b>Levenshtein distance</b> is a string metric for measuring the difference between two sequences. For two strings, it is the minimum number of single-symbol edits—insertions, deletions, or substitutions—required to transform one string into the other. Each edit has unit cost in the classical definition.",
+   "missing": false,
+   "qid": "Q496939",
+   "redirects": {
+    "Applications of Levenshtein distance": [
+     "Redirects to sections"
+    ],
+    "Levenshtein Distance": [
+     "Redirects from other capitalisations"
+    ],
+    "Levenshtein edit distance": [],
+    "Levenshtein edit-distance": [],
+    "Levenshtein metric": [],
+    "Levenstein Distance": [
+     "Redirects from misspellings"
+    ],
+    "Levenstein distance": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Levenshtein distance",
+   "wikidata": [
+    "edit distance",
+    "Levenshtein edit distance"
+   ]
+  },
+  "Longest common subsequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>longest common subsequence</b> (<b>LCS</b>) is the longest subsequence common to all sequences in a set of sequences (often just two sequences). It differs from the longest common substring: unlike substrings, elements of subsequences are not required to occupy consecutive positions within the original sequences. The problem of computing longest common subsequences is a classic computer science problem. Because it is polynomial and has an efficient algorithm to solve it, it is employed to compare data and merge changes to files in programs such as the <code>diff</code> utility and revision control systems such as Git. It has similar applications in computational linguistics and bioinformatics.",
+   "missing": false,
+   "qid": "Q141001",
+   "redirects": {
+    "Difference Algorithm": [],
+    "LCS problem": [],
+    "Lcs problem": [],
+    "Longest common subsequence problem": [
+     "Redirects from moves"
+    ],
+    "Longest-common subsequence problem": [],
+    "Longest-common-subsequence problem": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Longest common subsequence",
+   "wikidata": [
+    "LCS"
+   ]
+  },
+  "Longest common substring problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>longest common substring</b> of two or more strings is a longest string that is a substring of all of them. There may be more than one longest common substring. Applications include data deduplication and plagiarism detection.",
+   "missing": false,
+   "qid": "Q1936797",
+   "redirects": {
+    "Longest common substring problem": [
+     "Redirects from moves"
+    ],
+    "Longest common subword": [],
+    "Longest-common substring problem": [],
+    "Longest-common-substring problem": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Longest common substring",
+   "wikidata": []
+  },
+  "Needleman–Wunsch algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Needleman–Wunsch algorithm</b> is an algorithm used in  bioinformatics to align protein or nucleotide sequences. It was one of the first applications of dynamic programming to compare biological sequences. The algorithm was developed by Saul B. Needleman and Christian D. Wunsch and published in 1970. The algorithm essentially divides a large problem (e.g. the full sequence) into a series of smaller problems, and it uses the solutions to the smaller problems to find an optimal solution to the larger problem. It is also sometimes referred to as the optimal matching algorithm and the global alignment technique. The Needleman–Wunsch algorithm is still widely used for optimal global alignment, particularly when the quality of the global alignment is of the utmost importance. The algorithm assigns a score to every possible alignment, and the purpose of the algorithm is to find all possible alignments having the highest score.",
+   "missing": false,
+   "qid": "Q583546",
+   "redirects": {
+    "Christian D. Wunsch": [],
+    "Christian Wunsch": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Needleman and wuncsh": [],
+    "Needleman wunsch": [],
+    "Needleman wunsch algorithm": [],
+    "Needleman-Wuncsh": [],
+    "Needleman-Wunsch": [
+     "Redirects from moves"
+    ],
+    "Needleman-Wunsch algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Needleman-Wunsch distance": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Needleman-wunsch algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Needleman–Wunsch": [],
+    "Needleman–Wunsch distance": [],
+    "Saul B. Needleman": [],
+    "Saul Needleman": []
+   },
+   "title": "Needleman–Wunsch algorithm",
+   "wikidata": []
+  },
+  "Overlap coefficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>overlap coefficient</b>, or <b>Szymkiewicz–Simpson coefficient</b>, is a similarity measure that measures the overlap between two finite sets. It is related to the Jaccard index and is defined as the size of the intersection divided by the size of the smaller of two sets:",
+   "missing": false,
+   "qid": "Q4237208",
+   "redirects": {},
+   "title": "Overlap coefficient",
+   "wikidata": []
+  },
+  "Simple matching coefficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>simple matching coefficient (SMC)</b> or <b>Rand similarity coefficient</b> is a statistic used for comparing the similarity and diversity of sample sets.",
+   "missing": false,
+   "qid": "Q25051431",
+   "redirects": {},
+   "title": "Simple matching coefficient",
+   "wikidata": []
+  },
+  "Smith–Waterman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Smith–Waterman algorithm</b> performs local sequence alignment; that is, for determining similar regions between two strings of nucleic acid sequences or protein sequences. Instead of looking at the entire sequence, the Smith–Waterman algorithm compares segments of all possible lengths and optimizes the similarity measure.",
+   "missing": false,
+   "qid": "Q1683352",
+   "redirects": {
+    "Local alignment": [],
+    "Smith Waterman": [],
+    "Smith Waterman algorithm": [],
+    "Smith algorithm": [],
+    "Smith waterman": [],
+    "Smith-Waterman": [
+     "Redirects from moves"
+    ],
+    "Smith-Waterman algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Smith–Waterman": []
+   },
+   "title": "Smith–Waterman algorithm",
+   "wikidata": []
+  },
+  "String kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning and data mining, a <b>string kernel</b> is a kernel function that operates on strings, i.e. finite sequences of symbols that need not be of the same length. String kernels can be intuitively understood as functions measuring the similarity of pairs of strings: the more similar two strings <i>a</i> and <i>b</i> are, the higher the value of a string kernel <i>K</i>(<i>a</i>, <i>b</i>) will be.",
+   "missing": false,
+   "qid": "Q7623983",
+   "redirects": {
+    "String Kernel": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "String kernel",
+   "wikidata": []
+  },
+  "Sørensen–Dice coefficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Dice-Sørensen coefficient</b> <span role=\"note\">(see below for other names)</span> is a statistic used to gauge the similarity of two samples. It was independently developed by the botanists Lee Raymond Dice and Thorvald Sørensen, who published in 1945 and 1948 respectively.",
+   "missing": false,
+   "qid": "Q2613728",
+   "redirects": {
+    "Dice coefficient": [
+     "Redirects from alternative names"
+    ],
+    "Dice similarity coefficient": [],
+    "Dice's coefficient": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Dice’s coefficient": [],
+    "Sorensen similarity index": [
+     "Redirects from titles without diacritics"
+    ],
+    "Sorensen-Dice coefficient": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Sorensen–Dice coefficient": [
+     "Redirects from titles without diacritics"
+    ],
+    "Sorenson index": [],
+    "Sørensen similarity index": [
+     "Redirects from alternative names",
+     "Redirects from merges"
+    ],
+    "Sørensen-Dice coefficent": [
+     "Redirects from misspellings"
+    ],
+    "Sørensen-Dice coefficient": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Sørensen–Dice coefficent": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Sørensen–Dice coefficient": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Dice-Sørensen coefficient",
+   "wikidata": [
+    "Sørensen–Dice coefficient",
+    "Sørensen index",
+    "Dice's coefficient"
+   ]
+  },
+  "Tversky index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Tversky index</b>, named after Amos Tversky, is an asymmetric similarity measure on sets that compares a variant to a prototype. The Tversky index can be seen as a generalization of the Sørensen–Dice coefficient and the Jaccard index.",
+   "missing": false,
+   "qid": "Q7857364",
+   "redirects": {},
+   "title": "Tversky index",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Angle between vectors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cosine similarity"
+  },
+  "Bray–Curtis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Bray–Curtis dissimilarity"
+  },
+  "Christian D. Wunsch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Christian Wunsch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Critical Success Index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DSC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DSC"
+  },
+  "Damerau edit distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Damerau–Levenshtein distance"
+  },
+  "Damerau–Levenshtein metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Damerau–Levenshtein distance"
+  },
+  "Dice": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dice"
+  },
+  "Dice similarity coefficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dice-Sørensen coefficient"
+  },
+  "Difference Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest common subsequence"
+  },
+  "Hamming cube": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hamming distance"
+  },
+  "Hamming loss": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hamming distance"
+  },
+  "Hamming metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hamming distance"
+  },
+  "IoU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jaccard coefficient of similarity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jaccard index"
+  },
+  "Jaccard similarity coefficent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jaccard index"
+  },
+  "Jaccard similarity coefficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jaccard index"
+  },
+  "Jaro distance metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LA kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LAK": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from merges",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Lak"
+  },
+  "LCS distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lee metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Levenshtein metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Levenshtein distance"
+  },
+  "Local alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Smith–Waterman algorithm"
+  },
+  "Longest common subword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest common substring"
+  },
+  "MFKC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Manhattan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Manhattan"
+  },
+  "Minimum Hamming distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Hamming distance"
+  },
+  "NID": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NID"
+  },
+  "Needleman and wuncsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Needleman-Wuncsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Needleman–Wunsch distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Rand similarity coefficient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ratcliff/Obershelp pattern recognition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSK": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSK"
+  },
+  "Saul B. Needleman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Saul Needleman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Smith algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Smith–Waterman algorithm"
+  },
+  "Sorensen similarity index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Dice-Sørensen coefficient"
+  },
+  "Sorenson index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dice-Sørensen coefficient"
+  },
+  "Substitution distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hamming distance"
+  },
+  "Sørensen index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sørensen similarity index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Dice-Sørensen coefficient"
+  },
+  "Tanimoto index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tanimoto score": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jaccard index"
+  },
+  "Vector cosine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cosine similarity"
+  },
+  "WDK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Windows Driver Kit"
+  },
+  "edit distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Edit distance"
+  },
+  "intersection over union": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Jaccard index"
+  },
+  "ratio of verification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "soft cosine similarity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

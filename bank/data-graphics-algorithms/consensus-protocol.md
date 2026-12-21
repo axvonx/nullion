@@ -3,7 +3,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 > Any named protocol from the literature or a system that lets distributed processes agree on a value or log.
 
 ## Off-by-one
-- Paxos | Paxos algorithm | The Part-Time Parliament | Basic Paxos (auto)
+- Paxos | Paxos algorithm | The Part-Time Parliament | Basic Paxos | Paxos distributed consensus algorithm (auto)
 - Raft | Raft consensus | Raft algorithm (auto)
 
 ## Works on my machine
@@ -11,7 +11,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - Multi-Paxos (auto)
 - Algorand | Algorand consensus | Algorand protocol (auto)
-- Avalanche | Avalanche consensus | Avalanche protocol (auto)
+- Avalanche | Avalanche consensus | Avalanche protocol | AVAX | Avalanche network | Avalanche blockchain (auto)
 - PBFT | Practical Byzantine Fault Tolerance | Practical BFT (auto)
 - Nakamoto consensus | Nakamoto consensus protocol | Bitcoin consensus protocol | Nakamoto (auto)
 - Tendermint | Tendermint consensus | Tendermint BFT (auto)

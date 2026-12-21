@@ -1,5 +1,178 @@
 {
  "articles": {
+  "Blarney (code name)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BLARNEY</b> is a communications surveillance program of the National Security Agency (NSA) of the United States. It started in 1978, operated under the Foreign Intelligence Surveillance Act  and was expanded after the September 11 attacks.",
+   "missing": false,
+   "qid": "Q15975372",
+   "redirects": {},
+   "title": "Blarney (code name)",
+   "wikidata": []
+  },
+  "Boundless Informant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Boundless Informant</b> (stylized as <b>BOUNDLESSINFORMANT</b>) is a big data analysis and data visualization tool used by the United States National Security Agency (NSA). It gives NSA managers summaries of the NSA's worldwide data collection activities by counting metadata. The existence of this tool was revealed in the Snowden disclosures. Those disclosed documents were in a direct contradiction to the NSA's assurance to United States Congress that it does not collect any type of data on millions of Americans.",
+   "missing": false,
+   "qid": "Q13424385",
+   "redirects": {
+    "BOUNDLESSINFORMANT": [],
+    "Boundless informant": [],
+    "Boundlessinformant": []
+   },
+   "title": "Boundless Informant",
+   "wikidata": []
+  },
+  "Bullrun (decryption program)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bullrun</b> (stylized <b>BULLRUN</b>) is a clandestine, highly classified program to crack encryption of online communications and data, which is run by the United States National Security Agency (NSA). The British Government Communications Headquarters (GCHQ) has a similar program codenamed <b>Edgehill</b>. According to the Bullrun classification guide published by <i>The Guardian</i>, the program uses multiple methods including computer network exploitation, interdiction, industry relationships, collaboration with other intelligence community entities, and advanced mathematical techniques.",
+   "missing": false,
+   "qid": "Q14831675",
+   "redirects": {
+    "BULLRUN": [
+     "Redirects from other capitalisations"
+    ],
+    "Bullrun (code name)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Bullrun program": [],
+    "Edgehill (code name)": [
+     "Redirects from moves"
+    ],
+    "Edgehill (decryption program)": [],
+    "Project Bullrun": []
+   },
+   "title": "Bullrun (decryption program)",
+   "wikidata": [
+    "BULLRUN"
+   ]
+  },
+  "CRISSCROSS/PROTON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CRISSCROSS/PROTON</b> is a top-secret signals intelligence database system used by the Central Intelligence Agency (CIA), the National Security Agency (NSA), the Drug Enforcement Administration (DEA), and the Defense Intelligence Agency (DIA). Its existence was revealed in documents leaked by former NSA contractor Edward Snowden.",
+   "missing": false,
+   "qid": "Q18379680",
+   "redirects": {},
+   "title": "CRISSCROSS/PROTON",
+   "wikidata": []
+  },
+  "Dishfire": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dishfire</b> (stylised <b>DISHFIRE</b>) is a covert global surveillance collection system and database run by the United States of America's National Security Agency (NSA) and the United Kingdom's Government Communications Headquarters (GCHQ) that collects hundreds of millions of text messages on a daily basis from around the world. A related analytic tool is known as <b>Prefer</b>.",
+   "missing": false,
+   "qid": "Q17088402",
+   "redirects": {
+    "DISHFIRE": [
+     "Redirects from other capitalisations"
+    ],
+    "Prefer (surveillance tool)": []
+   },
+   "title": "Dishfire",
+   "wikidata": [
+    "DISHFIRE"
+   ]
+  },
+  "DoublePulsar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DoublePulsar</b> is a backdoor implant tool developed by the U.S. National Security Agency's (NSA) Equation Group that was leaked by The Shadow Brokers in early 2017. The tool infected more than 200,000 Microsoft Windows computers in only a few weeks, and was used alongside EternalBlue in the May 2017 WannaCry ransomware attack.  A variant of DoublePulsar was first seen in the wild in March 2016, as discovered by Symantec.",
+   "missing": false,
+   "qid": "Q29971716",
+   "redirects": {
+    "DOUBLEPULSAR": [
+     "Redirects from other capitalisations"
+    ],
+    "DOUBLEPULSAR backdoor": [],
+    "DoublePulsar backdoor": [],
+    "DoublePulsar exploit": []
+   },
+   "title": "DoublePulsar",
+   "wikidata": []
+  },
+  "ECHELON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ECHELON</b>, originally a secret government code name, is a surveillance program (signals intelligence/SIGINT collection and analysis network) operated by the five signatory states to the UKUSA Security Agreement: Australia, Canada, New Zealand, the UK and the United States, also known as the \"Five Eyes\".",
+   "missing": false,
+   "qid": "Q217386",
+   "redirects": {
+    "ECHALON": [],
+    "ECHELON system": [],
+    "EcheloN": [
+     "Redirects with old history"
+    ],
+    "Echelon (SIGINT)": [],
+    "Echelon (signals intelligence)": [],
+    "Echelon intercept system": [],
+    "Echelon system": [],
+    "Eschelan": [],
+    "FORNSAT": [],
+    "FROSTING": [],
+    "Margaret Newsham": [
+     "Redirects with possibilities"
+    ],
+    "Project ECHELON": [],
+    "Project Echelon": [],
+    "TRANSIENT": [],
+    "Temporary Committee on ECHELON": [
+     "Redirects from moves"
+    ],
+    "Temporary Committee on the ECHELON Interception System": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "ECHELON",
+   "wikidata": []
+  },
+  "EternalBlue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EternalBlue</b> is a computer exploit software developed by the U.S. National Security Agency (NSA). It is based on a zero-day vulnerability in Microsoft Windows software that allowed attackers to gain access to any number of computers connected to a network. The NSA was aware of this vulnerability but did not disclose it to Microsoft for several years, as it intended to use the exploit as part of its offensive cyber operations. In 2017, the NSA discovered that the software had been stolen by a group of hackers known as The Shadow Brokers. Microsoft was subsequently informed of this and released security updates in March 2017 patching the vulnerability. While this was happening, the hacker group attempted to auction off the software, but did not succeed in finding a buyer. EternalBlue was then released publicly on April 14, 2017.",
+   "missing": false,
+   "qid": "Q29916946",
+   "redirects": {
+    "CVE-2017-0144": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "ETERNALBLUE": [],
+    "Eternal Blue (Software)": [
+     "Redirects from moves"
+    ],
+    "Eternal rocks ransomware": [
+     "Redirects from moves"
+    ],
+    "Eternal rocks worm": [
+     "Redirects from alternative names"
+    ],
+    "EternalRocks": [
+     "Redirects to sections"
+    ],
+    "EternalRocks worm": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Eternalblue": [],
+    "MS17-010": [],
+    "MS17-010/EternalBlue": [
+     "Redirects to related topics"
+    ],
+    "MicroBotMassiveNet": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "EternalBlue",
+   "wikidata": [
+    "MS17-010",
+    "ms17010",
+    "ETERNALBLUE"
+   ]
+  },
   "Fairview (surveillance program)": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -10,6 +183,242 @@
     "FAIRVIEW": []
    },
    "title": "Fairview (surveillance program)",
+   "wikidata": []
+  },
+  "Global Telecoms Exploitation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Global Telecoms Exploitation</b> is reportedly a secret British telephonic mass surveillance programme run by the British signals intelligence and computer security agency, the Government Communications Headquarters (GCHQ). Its existence was revealed along with its sister programme, Mastering the Internet, in June 2013, as part of the global surveillance disclosures by the former National Security Agency contractor Edward Snowden.",
+   "missing": false,
+   "qid": "Q16634737",
+   "redirects": {},
+   "title": "Global Telecoms Exploitation",
+   "wikidata": []
+  },
+  "ICREACH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ICREACH</b> is an alleged top-secret surveillance-related search engine created by the United States National Security Agency (NSA) after the September 11 attacks.",
+   "missing": false,
+   "qid": "Q17617019",
+   "redirects": {},
+   "title": "ICREACH",
+   "wikidata": []
+  },
+  "Karma Police (surveillance programme)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Karma Police</b> (usually capitalised as <b>KARMA POLICE</b>) is the code name for an Internet mass surveillance and data collection programme operated by the United Kingdom's Government Communications Headquarters (GCHQ).",
+   "missing": false,
+   "qid": "Q21190730",
+   "redirects": {
+    "Karma Police (surveillance program)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Karma Police (surveillance programme)",
+   "wikidata": []
+  },
+  "MAINWAY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MAINWAY</b> is a database maintained by the United States' National Security Agency (NSA) containing metadata for hundreds of billions of telephone calls made through the largest telephone carriers in the United States, including AT&amp;T, Verizon, and T-Mobile.",
+   "missing": false,
+   "qid": "Q4907611",
+   "redirects": {
+    "NSA Call Database": [
+     "Redirects from other capitalisations"
+    ],
+    "NSA Verizon Surveillance Scandal": [],
+    "NSA call database": [],
+    "NSA data mining": [],
+    "NSA telephone records controversy": [],
+    "NSA, Verizon Secret Surveillance Scandal": [],
+    "NSA-Verizon Phone Data Mining Scandal": [],
+    "NSA-Verizon Scandal": [],
+    "Nsa calling database": [],
+    "Nsa, verizon secret surveillance scandal": [],
+    "Verizon-NSA Spying Scandal": []
+   },
+   "title": "MAINWAY",
+   "wikidata": [
+    "NSA call database"
+   ]
+  },
+  "MARINA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MARINA</b> is an NSA database and analysis toolset for intercepted Internet metadata (DNI in NSA terminology). The database stores metadata up to a year. According to documents leaked by Edward Snowden:",
+   "missing": false,
+   "qid": "Q17080325",
+   "redirects": {},
+   "title": "MARINA",
+   "wikidata": []
+  },
+  "MUSCULAR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MUSCULAR (DS-200B)</b>, located in the United Kingdom, is a surveillance program primarily operated by Britain's Government Communications Headquarters (GCHQ), together with the U.S. National Security Agency (NSA). It was revealed in the Snowden disclosures and through interviews with knowledgeable officials. In the program, data was obtained through a network tap between individual data centers of Yahoo! and Google. To what extent the program exists as of 2026 is not publicly known.",
+   "missing": false,
+   "qid": "Q15435223",
+   "redirects": {
+    "MUSCULAR (surveillance program)": [],
+    "Muscular (surveillance program)": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Muscular (surveillance programme)": [
+     "Redirects from moves"
+    ],
+    "SSL added and removed here": [
+     "Redirects from quotations"
+    ]
+   },
+   "title": "MUSCULAR",
+   "wikidata": [
+    "Musucular"
+   ]
+  },
+  "MYSTIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MYSTIC</b> was a National Security Agency (NSA) program between 2009 and 2014 that collected metadata and telephony. The program's existence was revealed in March 2014 from documents leaked by Edward Snowden.",
+   "missing": false,
+   "qid": "Q15992260",
+   "redirects": {
+    "MYSTIC (surveillance program)": [
+     "Redirects from moves"
+    ],
+    "MYSTIC (surveillance)": [],
+    "SOMALGET": []
+   },
+   "title": "MYSTIC",
+   "wikidata": []
+  },
+  "Mastering the Internet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mastering the Internet</b> (<b>MTI</b>) is a mass surveillance project led by the British communications intelligence agency Government Communications Headquarters (GCHQ) budgeted at over £1 billion. According to reports in <i>The Register</i> and <i>The Sunday Times</i> in early May 2009, contracts with a total value of £200m had already been awarded to suppliers.",
+   "missing": false,
+   "qid": "Q6785370",
+   "redirects": {},
+   "title": "Mastering the Internet",
+   "wikidata": []
+  },
+  "MonsterMind": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MonsterMind</b> is an alleged program of the U.S. National Security Agency (NSA) that, according to Edward Snowden, can autonomously recognize and respond to a foreign cyberattack. The existence of this system has not been proven, but it has been actively discussed in society.",
+   "missing": false,
+   "qid": "Q17774652",
+   "redirects": {},
+   "title": "MonsterMind",
+   "wikidata": []
+  },
+  "Nitro Zeus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nitro Zeus</b> is the project name for a well funded comprehensive cyber attack plan created as a mitigation strategy after the Stuxnet malware campaign and its aftermath. Unlike Stuxnet, that was loaded onto a system after the design phase to affect its proper operation, Nitro Zeus's objectives are built into a system during the design phase unbeknownst to the system users. This built-in feature allows a more assured and effective cyber attack against the system's users.",
+   "missing": false,
+   "qid": "Q30114956",
+   "redirects": {},
+   "title": "Nitro Zeus",
+   "wikidata": []
+  },
+  "OAKSTAR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OAKSTAR</b> is a secret internet surveillance program of the National Security Agency (NSA) of the United States. It was disclosed in 2013 as part of the leaks by former NSA contractor Edward Snowden.",
+   "missing": false,
+   "qid": "Q17012873",
+   "redirects": {},
+   "title": "OAKSTAR",
+   "wikidata": []
+  },
+  "Operation Anarchist": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Operation Anarchist</b> was a joint operation between the American National Security Agency and British Government Communications Headquarters to monitor advanced weapons systems in the Middle East, with a particular focus on Israel. Begun in 1998, it was publicly exposed in January 2016 as a result of documents released by Edward Snowden. It has been called the worst intelligence breach in Israel's history.",
+   "missing": false,
+   "qid": "Q22343352",
+   "redirects": {},
+   "title": "Operation Anarchist",
+   "wikidata": []
+  },
+  "Operation Eikonal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Operation Eikonal</b> is a collaboration between the National Security Agency (NSA) and <i>Bundesnachrichtendienst</i> (BND) for the sharing of telephony and Internet data captured in Germany. It is based on an agreement that dates to 2002, and is part of the NSA operation \"RAMPART-A\". Surveillance started in 2003, telephony data was collected from 2004 onwards, and all Internet traffic from the Deutsche Telekom (DT) switching center in Frankfurt was captured starting in 2005.",
+   "missing": false,
+   "qid": "Q22907497",
+   "redirects": {},
+   "title": "Operation Eikonal",
+   "wikidata": []
+  },
+  "Operation Socialist": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Operation Socialist</b> is the code name given by the British signals and communications agency Government Communications Headquarters (GCHQ) to an operation in which GCHQ successfully breached the infrastructure of the Belgian telecommunications company Belgacom between 2010 and 2013. The operation's existence was first revealed in documents leaked by the former National Security Agency contractor Edward Snowden.",
+   "missing": false,
+   "qid": "Q19385481",
+   "redirects": {},
+   "title": "Operation Socialist",
+   "wikidata": []
+  },
+  "Optic Nerve (GCHQ)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Optic Nerve</b> is a mass surveillance programme run by the British signals intelligence agency Government Communications Headquarters (GCHQ), with help from the US National Security Agency, that surreptitiously collects private webcam still images from users while they are using a Yahoo! webcam application.",
+   "missing": false,
+   "qid": "Q15838955",
+   "redirects": {
+    "Operation Optic Nerve": []
+   },
+   "title": "Optic Nerve (GCHQ)",
+   "wikidata": []
+  },
+  "PRISM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PRISM</b> is a code name for a mass surveillance program under which the United States National Security Agency (NSA) collects internet communications from various U.S. internet companies. The program is also known by the SIGAD <span><b>US-984XN</b></span>. PRISM collects stored internet communications, such as audio, video, photographs, emails, documents, and connection logs, based on demands made to internet companies such as Google and Apple under Section 702 of the FISA Amendments Act of 2008 to turn over any data that match court-approved search terms. Among other things, the NSA can use these PRISM requests to target communications that were encrypted when they traveled across the internet backbone, to focus on stored data that telecommunication filtering systems discarded earlier, and to get data that is easier to handle.",
+   "missing": false,
+   "qid": "Q13420597",
+   "redirects": {
+    "NSA Prism leak": [],
+    "NSA Prism project": [],
+    "PRISM (NSA)": [],
+    "PRISM (National Security Agency)": [],
+    "PRISM (surveillance program)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "PRISM (surveillance programme)": [],
+    "PRISM program": [],
+    "PRISM scandal": [],
+    "PRISM surveillance": [],
+    "PRISM surveillance program": [],
+    "PRSIM (surveillance)": [],
+    "Prism (surveillance program)": [
+     "Redirects from other capitalisations"
+    ],
+    "Prism programme": [],
+    "Prism scandal": [],
+    "Snowden scandal": [],
+    "US-984XN": []
+   },
+   "title": "PRISM",
+   "wikidata": [
+    "US-984XN"
+   ]
+  },
+  "Perfect Citizen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Perfect Citizen</b> is a program designed in 2010 to perform vulnerability assessment by the United States National Security Agency on U.S. critical infrastructure.  It was originally reported to be a program to develop a system of sensors to detect cyber attacks on critical infrastructure computer networks in both the private and public sector through a network monitoring system named Einstein. It is funded by the Comprehensive National Cybersecurity Initiative and thus far Raytheon has received a contract for up to $100 million for the initial stage.",
+   "missing": false,
+   "qid": "Q3375303",
+   "redirects": {},
+   "title": "Perfect Citizen",
    "wikidata": []
   },
   "Pinwale": {
@@ -24,6 +433,177 @@
    "title": "Pinwale",
    "wikidata": []
   },
+  "RAMPART-A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RAMPART-A</b> is the code name for global mass surveillance and world-wide signals intelligence partnership program led by the United States National Security Agency (NSA). The aim of the program is to \"gain access to high-capacity international fiber-optic cables that transit at major congestion points around the world\".",
+   "missing": false,
+   "qid": "Q56276407",
+   "redirects": {},
+   "title": "RAMPART-A",
+   "wikidata": []
+  },
+  "Ragtime (code name)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ragtime</b> or RAGTIME is the code name of four secret surveillance programs conducted by the National Security Agency (NSA) of the United States. These programs date back to at least 2002 and were revealed in March 2013 in the book <i>Deep State: Inside the Government Secrecy Industry</i>, by Marc Ambinder and D.B. Grady.",
+   "missing": false,
+   "qid": "Q16000308",
+   "redirects": {},
+   "title": "Ragtime (code name)",
+   "wikidata": []
+  },
+  "Real Time Regional Gateway": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Real Time Regional Gateway</b> (<b>RT-RG</b>) is a data processing and data mining system introduced in 2007 by the US National Security Agency (NSA) and deployed during the American military operations in Iraq and Afghanistan. It is able to store, fuse, search and analyze data from numerous sources, from intercepted communications to open source information. It was effective in providing information about Iraqi insurgents who had eluded less comprehensive techniques.",
+   "missing": false,
+   "qid": "Q19429075",
+   "redirects": {
+    "RT-RG": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Real Time Regional Gateway",
+   "wikidata": []
+  },
+  "SKYNET (surveillance program)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SKYNET</b> is a program by the U.S. National Security Agency that performs machine learning analysis on communications data to extract information about possible terror suspects. The tool is used to identify targets, such as al-Qaeda couriers, who move between GSM cellular networks. Specifically, mobile usage patterns such as swapping SIM cards within phones that have the same ESN, MEID or IMEI number are deemed indicative of covert activities. Like many other security programs, SKYNET uses graphs that consist of a set of nodes and edges to visually represent social networks. The tool also uses classification techniques like random forest analysis. Because the data set includes a very large proportion of true negatives and a small training set, there is a risk of overfitting. Bruce Schneier argues that a false positive rate of 0.008% would be low for commercial applications where \"if Google makes a mistake, people see an ad for a car they don't want to buy\" but \"if the government makes a mistake, they kill innocents.\"",
+   "missing": false,
+   "qid": "Q25339760",
+   "redirects": {
+    "SKYNET (surveillance programme)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SKYNET (surveillance program)",
+   "wikidata": []
+  },
+  "STORMBREW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>STORMBREW</b> is a secret internet surveillance program of the National Security Agency (NSA) of the United States. It was disclosed in the summer of 2013 as part of the leaks by former NSA contractor Edward Snowden.",
+   "missing": false,
+   "qid": "Q16741376",
+   "redirects": {},
+   "title": "STORMBREW",
+   "wikidata": []
+  },
+  "Sentry Eagle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sentry Eagle</b>, the National Initiative Protection Program, is a compartmented program of the National Security Agency's (NSA) Central Security Service (CSS) and the US Strategic Command Joint Functional Component Command - Network Warfare (JFCC-NW). Its existence was revealed during the 2013 global surveillance disclosure by Edward Snowden.",
+   "missing": false,
+   "qid": "Q18356957",
+   "redirects": {},
+   "title": "Sentry Eagle",
+   "wikidata": []
+  },
+  "Squeaky Dolphin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Squeaky Dolphin</b> is a program developed by the Government Communications Headquarters (GCHQ), a British intelligence and security organization, to collect and analyze data from social media networks. The program was first revealed to the general public on NBC on 27 January 2014 based on documents previously leaked by Edward Snowden.",
+   "missing": false,
+   "qid": "Q17021767",
+   "redirects": {},
+   "title": "Squeaky Dolphin",
+   "wikidata": []
+  },
+  "Stateroom (surveillance program)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>STATEROOM</b> is the code name of a clandestine program for signals intelligence of international radio, telecommunications and Internet traffic. It is operated out of the diplomatic missions of the signatories to the UKUSA Agreement and the members of the ECHELON network including Australia, New Zealand, United Kingdom, Canada and the United States.",
+   "missing": false,
+   "qid": "Q16875300",
+   "redirects": {},
+   "title": "Stateroom (surveillance program)",
+   "wikidata": []
+  },
+  "Stellar Wind": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "\"<b>Stellar Wind</b>\" (or \"<b>Stellarwind</b>\") was the code name of a warrantless surveillance program begun under the George W. Bush administration's President's Surveillance Program (PSP). The National Security Agency (NSA) program was approved by President Bush shortly after the September 11, 2001 attacks and was revealed by Thomas Tamm to <i>The New York Times</i> in 2004. Stellar Wind was a prelude to new legal structures that allowed President Bush and President Barack Obama to reproduce each of those programs and expand their reach.",
+   "missing": false,
+   "qid": "Q7607195",
+   "redirects": {
+    "STELLAR WIND": [],
+    "STELLARWIND": [],
+    "STLW": [
+     "Redirects from abbreviations"
+    ],
+    "Stellar Wind (code name)": [
+     "Redirects from moves"
+    ],
+    "Stellar wind (code name)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Stellar Wind",
+   "wikidata": []
+  },
+  "TRAFFICTHIEF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Trafficthief (stylized TRAFFICTHIEF) is a database maintained by the United States' National Security Agency (NSA) and operated under the Turbulence program, containing \"Meta-data from a subset of tasked strong-selectors,\" according to an XKeyscore presentation. An example of a strong selector is an email address. In other words, it would be a database of the metadata associated with names, phone numbers, email addresses, and other identifying information that intelligence services are specifically targeting. Journalist Marc Ambinder speculates the program is a \"raw SIGINT viewer for data analysis.\"",
+   "missing": false,
+   "qid": "Q21071121",
+   "redirects": {},
+   "title": "TRAFFICTHIEF",
+   "wikidata": []
+  },
+  "TURBINE (US government project)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TURBINE</b> is the codename of an automated system which enables the United States National Security Agency (NSA) automated management and control of a large surveillance network.",
+   "missing": false,
+   "qid": "Q15978261",
+   "redirects": {
+    "TURBINE": []
+   },
+   "title": "TURBINE (US government project)",
+   "wikidata": []
+  },
+  "Tempora": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tempora</b> is the codeword for a formerly-secret computer system that is used by the British Government Communications Headquarters (GCHQ). This system is used to buffer most Internet communications that are extracted from fibre-optic cables, so these can be processed and searched at a later time. It was tested from 2008 and became operational in late 2011.",
+   "missing": false,
+   "qid": "Q13521865",
+   "redirects": {
+    "TEMPORA": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Tempora",
+   "wikidata": []
+  },
+  "ThinThread": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ThinThread</b> was an intelligence gathering project by the United States National Security Agency (NSA) conducted throughout the 1990s. The program involved wiretapping and sophisticated analysis of the resulting data. The program was discontinued three weeks before the September 11, 2001 attacks due to the changes in priorities and the consolidation of U.S. intelligence authority.",
+   "missing": false,
+   "qid": "Q7784249",
+   "redirects": {
+    "Thin Thread": [],
+    "Thinthread": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ThinThread",
+   "wikidata": []
+  },
+  "Trailblazer Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Trailblazer</b> was a United States National Security Agency (NSA) program intended to develop a capability to analyze data carried on communications networks like the Internet. It was intended to track entities using communication methods such as cell phones and e-mail.",
+   "missing": false,
+   "qid": "Q7832778",
+   "redirects": {},
+   "title": "Trailblazer Project",
+   "wikidata": []
+  },
   "Turbulence (NSA)": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -33,15 +613,330 @@
    "redirects": {},
    "title": "Turbulence (NSA)",
    "wikidata": []
+  },
+  "Upstream collection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Upstream collection</b> is a term used by the National Security Agency (NSA) of the United States for intercepting telephone and Internet traffic from the Internet backbone, meaning major Internet cables and switches, both domestic and foreign. Besides the Upstream collection, NSA also gathers information from Internet communications through arrangements with Internet companies under the program codenamed PRISM. Both the Upstream programs and PRISM are part of the Special Source Operations (SSO) division, which is responsible for collection in cooperation with corporate partners.",
+   "missing": false,
+   "qid": "Q15975538",
+   "redirects": {
+    "Upstream program": [],
+    "Upstream surveillance": []
+   },
+   "title": "Upstream collection",
+   "wikidata": []
+  },
+  "WARRIOR PRIDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WARRIOR PRIDE</b> is the Five Eyes code name for a pair of spyware kits that can be installed on the iPhone and Android-based smartphones. GCHQ and NSA developed the iOS version, while CSE developed the Android version. Information about these kits was published by the press on 27 January 2014 from the documents leaked by Edward Snowden.",
+   "missing": false,
+   "qid": "Q17041236",
+   "redirects": {
+    "DREAMY SMURF": [],
+    "NOSEY SMURF": [],
+    "PARANOID SMURF": [],
+    "TRACKER SMURF": []
+   },
+   "title": "WARRIOR PRIDE",
+   "wikidata": []
+  },
+  "XKeyscore": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XKeyscore</b> (<b>XKEYSCORE</b> or <b>XKS</b>) is a classified computer system used by the United States National Security Agency (NSA) for searching and analyzing global Internet data, which it collects in real time. The NSA has shared XKeyscore with other intelligence agencies, including the Australian Signals Directorate, Canada's Communications Security Establishment, New Zealand's Government Communications Security Bureau, Britain's Government Communications Headquarters, Japan's Defense Intelligence Headquarters, Germany's Bundesnachrichtendienst, and the Danish Defense Intelligence Service, the last of which proceeded to use it to spy on the UK, Germany, and other key allies for the US.",
+   "missing": false,
+   "qid": "Q14150139",
+   "redirects": {
+    "X-KEYSCORE": [],
+    "X-KeyScore": [],
+    "X-Keyscore": [],
+    "XKEYSCORE": [],
+    "XKeyScore": []
+   },
+   "title": "XKeyscore",
+   "wikidata": [
+    "X-Keyscore"
+   ]
   }
  },
  "names": {
+  "Bullrun program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bullrun (decryption program)"
+  },
+  "DoublePulsar backdoor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DoublePulsar"
+  },
+  "DoublePulsar exploit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DoublePulsar"
+  },
+  "ECHALON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "Echelon intercept system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "Echelon system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "Eschelan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "Eternal rocks ransomware": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "EternalBlue"
+  },
+  "EternalRocks worm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "EternalBlue"
+  },
+  "FORNSAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "FROSTING": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "Margaret Newsham": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "Musucular": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NSA Prism leak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PRISM"
+  },
+  "NSA Prism project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PRISM"
+  },
+  "NSA Verizon Surveillance Scandal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "NSA call database": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "NSA data mining": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "NSA telephone records controversy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "NSA, Verizon Secret Surveillance Scandal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "NSA-Verizon Phone Data Mining Scandal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "NSA-Verizon Scandal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "Nsa calling database": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
+  },
+  "Operation Optic Nerve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optic Nerve (GCHQ)"
+  },
+  "PRISM scandal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PRISM"
+  },
+  "PRISM surveillance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PRISM"
+  },
+  "PRISM surveillance program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PRISM"
+  },
+  "PRSIM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Prism programme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PRISM"
+  },
+  "Project ECHELON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "STLW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Stellar Wind"
+  },
+  "Snowden scandal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PRISM"
+  },
+  "TRANSIENT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ECHELON"
+  },
   "TURBULENCE": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Temporary Committee on ECHELON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ECHELON"
+  },
+  "Upstream program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Upstream collection"
+  },
+  "Upstream surveillance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Upstream collection"
+  },
+  "Verizon-NSA Spying Scandal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MAINWAY"
   }
  }
 }

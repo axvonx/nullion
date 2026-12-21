@@ -1,5 +1,568 @@
 {
  "articles": {
+  "BLAST model checker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Berkeley Lazy Abstraction Software verification Tool</b> (<b>BLAST</b>) is a software model checking tool for C programs. The task addressed by BLAST is the need to check whether software satisfies the behavioral requirements of its associated interfaces. BLAST employs counterexample-driven automatic abstraction refinement to construct an abstract model that is then model-checked for safety properties. The abstraction is constructed on the fly, and only to the requested precision.",
+   "missing": false,
+   "qid": "Q4034701",
+   "redirects": {
+    "BLAST (Berkeley Lazy Abstraction Software Verification Tool)": [],
+    "Berkeley lazy abstraction toolkit": [],
+    "Blast Model Checker": [
+     "Redirects from other capitalisations"
+    ],
+    "Blast model checker": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "BLAST model checker",
+   "wikidata": []
+  },
+  "Bauhaus Project (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bauhaus project</b> is a software research project collaboration among the University of Stuttgart, the University of Bremen, and a commercial spin-off company Axivion, also known as <i>Bauhaus Software Technologies</i>.",
+   "missing": false,
+   "qid": "Q4873490",
+   "redirects": {
+    "Axivion Bauhaus Suite": []
+   },
+   "title": "Bauhaus Project (computing)",
+   "wikidata": []
+  },
+  "C Bounded Model Checker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>C Bounded Model Checker</b> (<b>CBMC</b>) is a bounded model checker for computer programs written in C. It was the first such tool.",
+   "missing": false,
+   "qid": "Q123858006",
+   "redirects": {},
+   "title": "C Bounded Model Checker",
+   "wikidata": []
+  },
+  "CPAchecker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CPAchecker</b> is a framework and tool for formal software verification, and program analysis, of C programs. Some of its ideas and concepts, for example lazy abstraction, were inherited from the software model checker BLAST.\nCPAchecker is based on the idea of configurable program analysis\n\nwhich is a concept that allows expression of both model checking and program analysis with one formalism.\nWhen executed, CPAchecker performs a reachability analysis, i.e., it checks whether a certain state, which violates a given specification, can potentially be reached.",
+   "missing": false,
+   "qid": "Q5013609",
+   "redirects": {},
+   "title": "CPAchecker",
+   "wikidata": []
+  },
+  "Checkmarx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Checkmarx</b> is an information security company specializing in software application security testing and risk management for software supply chains. It is headquartered in Atlanta, Georgia in the United States. It has over 900 employees.",
+   "missing": false,
+   "qid": "Q99546157",
+   "redirects": {
+    "Sandeep Johri": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Checkmarx",
+   "wikidata": []
+  },
+  "Checkstyle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Checkstyle</b> is a static code analysis tool used in software development for checking if Java source code is compliant with specified coding rules.",
+   "missing": false,
+   "qid": "Q1068794",
+   "redirects": {},
+   "title": "Checkstyle",
+   "wikidata": [
+    "CS"
+   ]
+  },
+  "CodePeer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CodePeer</b> is a static analysis tool, which identifies constructs that are likely to lead to run-time errors such as buffer overflows, and it flags legal but suspect code, typical of logic errors  in Ada programs. All Ada run-time checks are exhaustively verified by CodePeer, using a variant of abstract interpretation.  In October 2014, CodePeer was qualified for use in safety-critical contexts  as a sound tool for identifying possible run-time errors. CodePeer also produces detailed as-built documentation of each subprogram, including pre- and post-conditions, to help with code review and to ease locating potential bugs and vulnerabilities early.",
+   "missing": false,
+   "qid": "Q17182531",
+   "redirects": {},
+   "title": "CodePeer",
+   "wikidata": []
+  },
+  "CodeScene": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CodeScene</b> is a software engineering intelligence platform that combines code quality metrics with behavioral code analysis. It provides visualizations based on version control data and machine learning algorithms that identify social patterns and hidden risks in source code.",
+   "missing": false,
+   "qid": "Q60749946",
+   "redirects": {
+    "Codescene.com": [
+     "Redirects from .com domain names"
+    ]
+   },
+   "title": "CodeScene",
+   "wikidata": []
+  },
+  "CodeSonar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CodeSonar</b> is a static code analysis tool from AdaCore, formerly by CodeSecure and GrammaTech. CodeSonar is used to find and fix bugs and security vulnerabilities in source and binary code. It performs whole-program, inter-procedural analysis with abstract interpretation on C, C++, C#, Java, as well as x86 and ARM binary executables and libraries. CodeSonar is typically used by teams developing or assessing software to track their quality or security weaknesses. CodeSonar supports Linux, BSD, FreeBSD, NetBSD, MacOS and Windows hosts and embedded operating systems and compilers.",
+   "missing": false,
+   "qid": "Q85753187",
+   "redirects": {},
+   "title": "CodeSonar",
+   "wikidata": []
+  },
+  "ConQAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Continuous Quality Assessment Toolkit</b> (<b>ConQAT</b>) is a configurable software quality analysis engine. ConQAT is based on a pipes and filters architecture that enables flexible complex analysis configurations using a graphical configuration language. This architecture differs from other analysis tools that usually have a fixed data model and hard-wired analysis logics.",
+   "missing": false,
+   "qid": "Q1123395",
+   "redirects": {},
+   "title": "ConQAT",
+   "wikidata": []
+  },
+  "Coverity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coverity</b> is a proprietary static code analysis tool from Black Duck, Inc. This product enables engineers and security teams to find and fix software defects.",
+   "missing": false,
+   "qid": "Q145270",
+   "redirects": {},
+   "title": "Coverity",
+   "wikidata": []
+  },
+  "Cppcheck": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cppcheck</b> is a static code analysis tool for the C and C++ programming languages. It is a versatile tool that can check non-standard code. The creator and lead developer is Daniel Marjamäki.",
+   "missing": false,
+   "qid": "Q1138363",
+   "redirects": {},
+   "title": "Cppcheck",
+   "wikidata": []
+  },
+  "ECLAIR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ECLAIR</b> is a commercial static code analysis tool developed by BUGSENG for automatic analysis, verification, testing and transformation of C and C++ programs.",
+   "missing": false,
+   "qid": "Q5322687",
+   "redirects": {},
+   "title": "ECLAIR",
+   "wikidata": []
+  },
+  "ESC/Java": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ESC/Java</b> (and more recently <b>ESC/Java2</b>), the \"Extended Static Checker for Java,\" is a programming tool that attempts to find common run-time errors in Java programs at compile time.  The underlying approach used in ESC/Java is referred to as extended static checking, which is a collective name referring to a range of techniques for statically checking the correctness of various program constraints.  For example, that an integer variable is greater-than-zero, or lies between the bounds of an array.  This technique was pioneered in ESC/Java (and its predecessor, ESC/Modula-3) and can be thought of as an extended form of type checking.  Extended static checking usually involves the use of an automated theorem prover and, in ESC/Java, the Simplify theorem prover was used.",
+   "missing": false,
+   "qid": "Q5324121",
+   "redirects": {
+    "ESC/Java2": [],
+    "Esc java": []
+   },
+   "title": "ESC/Java",
+   "wikidata": []
+  },
+  "ESLint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ESLint</b> is a static code analysis tool for identifying problematic patterns found in JavaScript code. It was created by Nicholas C. Zakas in 2013. Rules in ESLint are configurable,  and customized rules can be defined and loaded. ESLint covers both code quality and coding style issues. ESLint supports current standards of ECMAScript, and experimental syntax from drafts for future standards. Code using JSX or TypeScript can also be processed when a plugin or transpiler is used.",
+   "missing": false,
+   "qid": "Q55452824",
+   "redirects": {
+    "Eslint": [],
+    "Eslint.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "ESLint",
+   "wikidata": []
+  },
+  "FindBugs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FindBugs</b> is an open-source static code analyzer created by Bill Pugh and David Hovemeyer which detects possible bugs in Java programs, continued as SpotBugs. Potential errors are classified in four ranks: (i) scariest, (ii) scary, (iii) troubling and (iv) of concern. This is a hint to the developer about their possible impact or severity.. FindBugs operates on Java bytecode, rather than source code. The software is distributed as a stand-alone GUI application. There are also plug-ins available for Eclipse, NetBeans, IntelliJ IDEA, Gradle, Hudson, Maven, Bamboo and Jenkins.",
+   "missing": false,
+   "qid": "Q1416761",
+   "redirects": {
+    "SpotBugs": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "FindBugs",
+   "wikidata": []
+  },
+  "Fluctuat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fluctuat</b> has been developed by Commissariat à l'Énergie Atomique et aux Énergies Alternatives since 2001. Fluctuat enables the static analysis of C and Ada programs, with a special focus on floating-point operations.",
+   "missing": false,
+   "qid": "Q5462617",
+   "redirects": {},
+   "title": "Fluctuat",
+   "wikidata": []
+  },
+  "Fluid Attacks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fluid Attacks</b> is an application security (AppSec) company founded in 2001 in Colombia. It specializes in security testing for software development companies through automated tools (SaaS) and penetration testing (PTaaS).",
+   "missing": false,
+   "qid": "Q136702090",
+   "redirects": {},
+   "title": "Fluid Attacks",
+   "wikidata": []
+  },
+  "Fortify Software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fortify Software</b>, later known as <b>Fortify Inc.</b>, is a California-based software security vendor, founded in 2003 and acquired by Hewlett-Packard in 2010, Micro Focus in 2017, and OpenText in 2023.",
+   "missing": false,
+   "qid": "Q5472655",
+   "redirects": {
+    "Fortify (software)": []
+   },
+   "title": "Fortify Software",
+   "wikidata": []
+  },
+  "Frama-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Frama-C</b> is a set of interoperable program analyzers for C programs. The name <i>Frama-C</i> stands for <i>Framework for Modular Analysis of C programs</i>. Frama-C has been developed by the French Commissariat à l'Énergie Atomique et aux Énergies Alternatives (CEA-List) and Inria. It has also received funding from the Core Infrastructure Initiative. Frama-C, as a static analyzer, inspects programs without executing them. Despite its name, the software is not related to the French project Framasoft.",
+   "missing": false,
+   "qid": "Q5477849",
+   "redirects": {
+    "Frama-c": [
+     "Redirects from other capitalisations"
+    ],
+    "Why (software)": []
+   },
+   "title": "Frama-C",
+   "wikidata": []
+  },
+  "FxCop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FxCop</b> is a free static code analysis tool from Microsoft that checks .NET managed code assemblies for conformance to Microsoft's .NET Framework Design Guidelines.",
+   "missing": false,
+   "qid": "Q1478575",
+   "redirects": {
+    "FoxCop": [
+     "Redirects from misspellings"
+    ],
+    "Fxcop": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "FxCop",
+   "wikidata": []
+  },
+  "Helix QAC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Helix QAC</b>, formerly <b>QA·C</b>  is a commercial static code analysis software tool produced by Minneapolis, Minnesota-based software vendor Perforce Software. QAC means Quality Assurance and Control.  The software was originally developed in 1986 by UK-based Programming Research Limited (PRQA) for the C language.  Perforce acquired PRQA in May 2018.",
+   "missing": false,
+   "qid": "Q1645384",
+   "redirects": {
+    "QA-C": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Helix QAC",
+   "wikidata": [
+    "Helix QAC",
+    "QAC"
+   ]
+  },
+  "Imagix 4D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Imagix 4D</b> is a source code analysis tool from Imagix Corporation, used primarily for understanding, documenting, and evolving existing C, C++ and Java software.",
+   "missing": false,
+   "qid": "Q6002903",
+   "redirects": {
+    "Imagix": []
+   },
+   "title": "Imagix 4D",
+   "wikidata": []
+  },
+  "Infer Static Analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Infer</b>, sometimes referred to as \"Facebook Infer\",  is a static code analysis  tool developed by an engineering team at Facebook along with open-source contributors. It provides support for Java, C, C++, and Objective-C, and \nis deployed at Facebook in the analysis of its Android and iOS apps (including those for WhatsApp, Instagram, Messenger and the main Facebook app).",
+   "missing": false,
+   "qid": "Q48996266",
+   "redirects": {},
+   "title": "Infer Static Analyzer",
+   "wikidata": [
+    "Facebook Infer"
+   ]
+  },
+  "JArchitect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JArchitect</b> is a static analysis tool for Java code. This tool supports a large number of code metrics, allows for visualization of dependencies using directed graphs and dependency matrix. The tools also performs code base snapshots comparison, and validation of architectural and quality rules. User-defined rules can be written using LINQ queries. This possibility is named CQLinq. The tool also comes with a large number of predefined CQLinq code rules.",
+   "missing": false,
+   "qid": "Q16255103",
+   "redirects": {},
+   "title": "JArchitect",
+   "wikidata": []
+  },
+  "JSHint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JSHint</b> is a static code analysis tool used in software development for checking if JavaScript source code complies with coding rules. JSHint was created in 2011 by Anton Kovalyov as a fork of the JSLint project (by Douglas Crockford). Anton and others felt JSLint was getting \"too opinionated\", and did not allow enough customization options. The JSHint maintainers publish both an online version, and a command-line version.",
+   "missing": false,
+   "qid": "Q6108931",
+   "redirects": {
+    "Jshint": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JSHint",
+   "wikidata": []
+  },
+  "JSLint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JSLint</b> is a static code analysis tool used in software development for checking if JavaScript source code complies with coding rules. It is provided primarily as a browser-based web application accessible through the domain jslint.com, but there are also command-line adaptations. It was created in 2002 by Douglas Crockford.",
+   "missing": false,
+   "qid": "Q1338047",
+   "redirects": {
+    "Jslint": [
+     "Redirects from other capitalisations"
+    ],
+    "Jslint.com": [
+     "Redirects from .com domain names"
+    ],
+    "TSLint": []
+   },
+   "title": "JSLint",
+   "wikidata": []
+  },
+  "Java Pathfinder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Java Pathfinder</b> (JPF) is a system to verify executable Java bytecode programs. JPF was developed at the NASA Ames Research Center and open sourced in 2005. The acronym JPF is not to be confused with the unrelated <i>Java Plugin Framework</i> project.",
+   "missing": false,
+   "qid": "Q4041803",
+   "redirects": {},
+   "title": "Java Pathfinder",
+   "wikidata": []
+  },
+  "Jtest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jtest</b> is an automated Java software testing and static analysis product developed by Parasoft. The product includes technology for data-flow analysis, unit test-case generation and execution, static analysis, and more. Jtest is used by companies such as Cisco Systems and TransCore. It is also used by Lockheed Martin for the F-35 Joint Strike Fighter program (JSF).",
+   "missing": false,
+   "qid": "Q6298668",
+   "redirects": {
+    "JTest": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Jtest",
+   "wikidata": []
+  },
+  "KeY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KeY</b> is a formal verification tool for Java programs. It accepts specifications written in the Java Modeling Language to Java source files. These are transformed into theorems of dynamic logic and then compared against program semantics that are likewise defined in terms of dynamic logic. KeY is significantly powerful in that it supports both interactive (i.e. by hand) and fully automated correctness proofs. Failed proof attempts can be used for a more efficient debugging or verification-based testing. There have been several extensions to KeY in order to apply it to the verification of C programs or hybrid systems. KeY is jointly developed by Karlsruhe Institute of Technology, Germany; Technische Universität Darmstadt, Germany; and Chalmers University of Technology in Gothenburg, Sweden and is licensed under the GPL.",
+   "missing": false,
+   "qid": "Q6382043",
+   "redirects": {
+    "KeY System": []
+   },
+   "title": "KeY",
+   "wikidata": []
+  },
+  "Klocwork": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Klocwork</b> is a static code analysis tool owned by Minneapolis, Minnesota-based software developer Perforce. Klocwork software analyzes source code in real time, simplifies peer code reviews, and extends the life of complex software.",
+   "missing": false,
+   "qid": "Q6421208",
+   "redirects": {
+    "Klockwork": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Klocwork",
+   "wikidata": [
+    "Perforce Klocwork"
+   ]
+  },
+  "Lint (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lint</b> is a Unix utility that performs static program analysis on C language source code.  The software gives its name to modern computing tools responsible for checking for coding style or formatting errors, known as \"<b>linters</b>\" or \"<b>linting tools</b>\", even though the original Lint program performed static program analysis.",
+   "missing": false,
+   "qid": "Q1727373",
+   "redirects": {
+    "Code linter": [
+     "Redirects from alternative names"
+    ],
+    "Lint error": [],
+    "Lint programming tool": [],
+    "Lint tool": [
+     "Redirects to related topics"
+    ],
+    "Linter (software)": [],
+    "Linting software": [],
+    "Linting tool": [],
+    "Software linter": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Lint (software)",
+   "wikidata": []
+  },
+  "Liquid Haskell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Liquid Haskell</b> is a program verifier for the programming language Haskell which allows specifying correctness properties by using refinement types. Properties are verified using a satisfiability modulo theories (SMT) solver which is SMTLIB2-compliant, such as the Z3 Theorem Prover.",
+   "missing": false,
+   "qid": "Q65087872",
+   "redirects": {},
+   "title": "Liquid Haskell",
+   "wikidata": []
+  },
+  "MALPAS Software Static Analysis Toolset": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MALPAS</b> is a software toolset that provides a means of investigating and proving the correctness of software by applying a rigorous form of static program analysis. The tool uses directed graphs and regular algebra to represent the program under analysis. Using the automated tools in MALPAS an analyst can describe the structure of a program, classify the use made of data and provide the information relationships between input and output data. It also supports a formal proof that the code meets its specification.",
+   "missing": false,
+   "qid": "Q6714257",
+   "redirects": {},
+   "title": "MALPAS Software Static Analysis Toolset",
+   "wikidata": []
+  },
+  "NDepend": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NDepend</b> is a static analysis tool for C# and .NET code to manage code quality and security. The tool proposes a large number of features, from CI/CD Web Reporting to Quality Gate and Dependencies Visualization. For that reason, the community refers to it as the \"Swiss Army Knife\" for .NET Developers.",
+   "missing": false,
+   "qid": "Q3334327",
+   "redirects": {},
+   "title": "NDepend",
+   "wikidata": []
+  },
+  "PC-Lint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PC-lint</b> is a commercial software linting tool produced by Gimpel Software for the C/C++ languages.",
+   "missing": false,
+   "qid": "Q7118471",
+   "redirects": {
+    "FlexeLint": [],
+    "PC-lint": [
+     "Redirects from other capitalisations"
+    ],
+    "Pclint": []
+   },
+   "title": "PC-Lint",
+   "wikidata": []
+  },
+  "PVS-Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PVS-Studio</b> is a proprietary static code analyzer on guard of code quality, security, and code safety supporting C, C++, C++11, C++/CLI, C++/CX, C#, Java, JavaScript, TypeScript, Go.",
+   "missing": false,
+   "qid": "Q7121140",
+   "redirects": {},
+   "title": "PVS-Studio",
+   "wikidata": []
+  },
+  "Parasoft": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parasoft Corporation</b> is an independent software vendor that develops automated software testing and application security tools, with headquarters in Monrovia, California. It was founded in 1987 by four graduates of the California Institute of Technology who intended to commercialize parallel computing software tools developed for the Caltech Cosmic Cube project. The Cosmic Cube was the first operational hypercube computer.",
+   "missing": false,
+   "qid": "Q7135972",
+   "redirects": {},
+   "title": "Parasoft",
+   "wikidata": []
+  },
+  "Parasoft C/C++test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parasoft C/C++test</b> is an integrated set of tools for testing C and C++ source code that software developers use to analyze, test, find defects, and measure the quality and security of their applications. It supports software development practices that are part of development testing, including static code analysis, dynamic code analysis,  unit test case generation and execution, code coverage analysis, regression testing, runtime error detection, requirements traceability, and code review. It's a commercial tool that supports operation on Linux, Windows, and Solaris platforms as well as support for on-target embedded testing and cross compilers.",
+   "missing": false,
+   "qid": "Q7135974",
+   "redirects": {},
+   "title": "Parasoft C/C++test",
+   "wikidata": []
+  },
+  "Perl::Critic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Perl::Critic</b> is a static code analysis system for the Perl programming language. Perl::Critic is available as a source-code distribution on CPAN. It comes with a commandline tool, <b>perlcritic</b>, which can check Perl source code files and report on the code quality therein. Perl::Critic has an extensible architecture that allows the programmer to choose from many \"policies\" which enforce different Perl programming styles and tastes. The default policy is largely based on the recommendations in the book Perl Best Practices by Damian Conway.",
+   "missing": false,
+   "qid": "Q7169101",
+   "redirects": {},
+   "title": "Perl::Critic",
+   "wikidata": []
+  },
+  "Polyspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Polyspace</b> is a static code analysis tool for large-scale analysis by abstract interpretation to detect, or prove the absence of, certain run-time errors in source code for the C, C++, and Ada programming languages. The tool also checks source code for adherence to appropriate code standards.",
+   "missing": false,
+   "qid": "Q7226954",
+   "redirects": {},
+   "title": "Polyspace",
+   "wikidata": []
+  },
+  "Pylint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pylint</b> is a static code analysis tool for the Python programming language. It is named following a common convention in Python of a \"py\" prefix, and a nod to the C programming lint program. It follows the style recommended by PEP 8, the Python style guide. It is similar to Pychecker and Pyflakes, but includes the following features:",
+   "missing": false,
+   "qid": "Q772889",
+   "redirects": {},
+   "title": "Pylint",
+   "wikidata": [
+    "pylint"
+   ]
+  },
+  "Qodana": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Qodana</b>, created by developer tools company JetBrains, is a code quality platform with a static analysis engine that integrates into CI/CD pipelines. It is used by software development teams to improve code quality by assisting them with the code review process, mitigating some human error, enforcing quality guidelines, and building quality gates, among other features.",
+   "missing": false,
+   "qid": "Q123944190",
+   "redirects": {},
+   "title": "Qodana",
+   "wikidata": []
+  },
+  "RIPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RIPS</b> (<i>Research and Innovation to Promote Security</i>) is a static code analysis software, designed for automated detection of security vulnerabilities in PHP and Java applications. The initial tool was written by Johannes Dahse and released during the Month of PHP Security in May 2010 as open-source software. The open-source version is released under the GNU Lesser General Public License and was maintained until 2013.",
+   "missing": false,
+   "qid": "Q22682080",
+   "redirects": {},
+   "title": "RIPS",
+   "wikidata": [
+    "Re-Inforce PHP Security",
+    "RIPS Technologies"
+   ]
+  },
+  "Semgrep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Semgrep, Inc.</b> (formerly r2c) is a cybersecurity company based in San Francisco. The company develops the <b>Semgrep AppSec Platform</b>, a commercial offering for SAST, SCA, and secrets scanning, and maintains the open-source static code analysis tool <b>semgrep</b>, which supports over 30 programming languages.",
+   "missing": false,
+   "qid": "Q105563018",
+   "redirects": {},
+   "title": "Semgrep",
+   "wikidata": [
+    "Semgrep CLI",
+    "sgrep",
+    "semgrep"
+   ]
+  },
   "Semmle": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -12,12 +575,500 @@
    },
    "title": "Semmle",
    "wikidata": []
+  },
+  "SofCheck Inspector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SofCheck Inspector</b> is a static analysis tool for Java and Ada.  It statically determines and documents the pre- and postconditions of Java methods or Ada subprograms, and uses that information to identify logic flaws, race conditions, and redundant code in an individual Java class or Ada package, a subsystem, or a complete program.  The SofCheck Inspector is produced by SofCheck, Inc., a software product company in Burlington, Massachusetts.",
+   "missing": false,
+   "qid": "Q7553550",
+   "redirects": {},
+   "title": "SofCheck Inspector",
+   "wikidata": []
+  },
+  "SonarQube": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SonarQube</b> is an open-core static code analysis platform developed by Sonar. It scans source code to detect issues like bugs, vulnerabilities and code smells on various programming languages and infrastructure technologies. SonarQube offers reports on duplicated code, coding standards, unit tests, code coverage, technical debt, code complexity, comments, bugs, software bill of materials (SBOMs), and security recommendations.",
+   "missing": false,
+   "qid": "Q541691",
+   "redirects": {
+    "Sonar (software quality)": [],
+    "SonarLint": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Sonarqube": []
+   },
+   "title": "SonarQube",
+   "wikidata": [
+    "Sonar"
+   ]
+  },
+  "SourceMeter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SourceMeter</b> is a source code analyzer tool, which can perform deep static program analysis of the source code of complex programs in C, C++, Java, Python, C#, and RPG (AS/400). FrontEndART has developed SourceMeter based on the Columbus technology researched and developed at the Department of Software Engineering of the University of Szeged.",
+   "missing": false,
+   "qid": "Q22908935",
+   "redirects": {},
+   "title": "SourceMeter",
+   "wikidata": []
+  },
+  "Squale": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Squale (Software Quality Enhancement)</b> is an open-source platform that helps monitoring software quality for multi-language applications. It currently supports Java out-of-the-box, and can also analyse C/C++ and Cobol code with an adapter to McCabe tool. Squale is distributed under the terms of the LGPL v3 licence.",
+   "missing": false,
+   "qid": "Q3494425",
+   "redirects": {
+    "Squale (Software Quality)": [],
+    "Squale (software)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Squale",
+   "wikidata": []
+  },
+  "StyleCop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>StyleCop</b> is an open-source static code analysis tool from Microsoft that checks C# code for conformance to StyleCop's recommended coding styles and a subset of Microsoft's .NET Framework Design Guidelines. StyleCop analyses the source code, allowing it to enforce a different set of rules from FxCop (which, instead of source code, checks .NET managed code assemblies). The rules are classified into the following categories:",
+   "missing": false,
+   "qid": "Q7629378",
+   "redirects": {},
+   "title": "StyleCop",
+   "wikidata": []
+  },
+  "ThreadSafe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ThreadSafe</b> is a source code analysis tool that identifies application risks and security vulnerabilities associated with concurrency in Java code bases, using whole-program interprocedural analysis. ThreadSafe is used to identify and avoid software failures in concurrent applications running in complex environments.",
+   "missing": false,
+   "qid": "Q17183972",
+   "redirects": {},
+   "title": "ThreadSafe",
+   "wikidata": []
+  },
+  "Veracode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Veracode</b> is an application security company based in Burlington, Massachusetts. Founded in 2006, it provides SaaS application security that integrates application analysis into development pipelines.",
+   "missing": false,
+   "qid": "Q7920857",
+   "redirects": {},
+   "title": "Veracode",
+   "wikidata": [
+    "Veracode, Inc.     (Burlington, MA)"
+   ]
+  },
+  "VeriFlux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VeriFlux</b> is a formal methods based static analysis tool for programs written in Java.  It is optimized for use with JamaicaVM, but can be used for any Java program.  It can detect uncaught runtime exceptions, including RTSJ exceptions, and possible deadlocks in code using Java synchronization features.  It has also been used for resource analysis.  It can be used for both full program analysis and partial program analysis.",
+   "missing": false,
+   "qid": "Q7921298",
+   "redirects": {},
+   "title": "VeriFlux",
+   "wikidata": []
+  },
+  "Visual Expert": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Visual Expert</b> is a static code analysis tool, extracting design and technical information from software source code by reverse-engineering, used by programmers for software maintenance, modernization or optimization.",
+   "missing": false,
+   "qid": "Q30640379",
+   "redirects": {},
+   "title": "Visual Expert",
+   "wikidata": []
+  },
+  "Weeder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A number of common <b>weeding tools</b> are designed to ease the task of removing weeds from gardens and lawns.",
+   "missing": false,
+   "qid": "Q14031369",
+   "redirects": {
+    "Crack Weeder": [],
+    "Fulcrum weeder": [],
+    "Weeding tool": []
+   },
+   "title": "Weeder",
+   "wikidata": []
+  },
+  "Yasca": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yasca</b> is a free tool that scans over source code in order to analyze and assert security vulnerabilities, quality, performance, and conformance to best practices. It leverages external open source programs, such as FindBugs, PMD, JLint, JavaScript Lint, PHPLint, Cppcheck, ClamAV, Pixy, and RATS to scan specific file types, and also contains many custom scanners developed for Yasca. It is a command-line tool that generates reports in HTML, CSV, XML, MySQL, SQLite, and other formats. It is listed as an inactive project at the well-known OWASP security project, and also in a government software security tools review at the U.S Department of Homeland Security web site.",
+   "missing": false,
+   "qid": "Q8049654",
+   "redirects": {
+    "YASCA": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Yasca",
+   "wikidata": []
   }
  },
  "names": {
+  "Bauhaus Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Berkeley Lazy Abstraction Software verification Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Berkeley lazy abstraction toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BLAST model checker"
+  },
+  "CAST Application Intelligence Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CAST Software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAST (company)"
+  },
+  "Checkmarx KICS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Checkmarx SAST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Clang TSA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Continuous Quality Assessment Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Copy Paste Detector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Crack Weeder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weeder"
+  },
+  "Dawn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dawn"
+  },
+  "Facebook Flow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fulcrum weeder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weeder"
+  },
+  "GCC analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GCC static analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GHAS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Java Bounded Model Checker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "KeY System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "KeY"
+  },
+  "Lint error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lint (software)"
+  },
+  "Lint programming tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lint (software)"
+  },
+  "Linting software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lint (software)"
+  },
+  "Linting tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lint (software)"
+  },
+  "Oxidation Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PHP Magic Number Detector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Positive Technologies Application Inspector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pyre Check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RIPS Technologies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RSM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RSM"
+  },
+  "Rational AppScan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HCL AppScan"
+  },
+  "Re-Inforce PHP Security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rome": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Rome"
+  },
+  "SPARK Ada": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SecurityCodeScan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Semgrep AppSec Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Semgrep CLI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Semmle QL": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SemmleCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Semmle"
+  },
+  "Software linter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Lint (software)"
+  },
+  "Sonar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Sonar"
+  },
+  "SonarAnalyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ThunderScan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Veracode SAST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Weeding tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weeder"
+  },
+  "Whitespace Linter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Why": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Why"
+  },
+  "linters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "linting tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pep8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Python (programming language)"
+  },
+  "sgrep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "weeding tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

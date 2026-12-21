@@ -1,12 +1,189 @@
 {
- "articles": {},
+ "articles": {
+  "Alan Turing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Alan Mathison Turing</b> (<span></span>; 23 June 1912 – 7 June 1954) was an English mathematician and logician widely regarded as the father of theoretical computer science. He formalised the concepts of algorithm and computation with the Turing machine, a model of a general-purpose computer, and his contributions to cryptanalysis helped the Allies of World War II decipher messages encrypted by the German Enigma machine. He also contributed the Turing test to philosophy of artificial intelligence and the Turing pattern concept to mathematical and theoretical biology.",
+   "missing": false,
+   "qid": "Q7251",
+   "redirects": {
+    "A. M. Turing": [],
+    "A. Turing": [],
+    "Alan M. Turing": [
+     "Redirects from long names"
+    ],
+    "Alan Mathison Turing": [
+     "Redirects from long names"
+    ],
+    "Alan Mathison Turing, OBE, FRS": [],
+    "Alan Turning": [
+     "Redirects from misspellings"
+    ],
+    "Alan turing": [
+     "Redirects from miscapitalisations"
+    ],
+    "Allan Turing": [],
+    "Allen Touring": [],
+    "Pryce's Buoy": [
+     "Redirects from creative works",
+     "Redirects with possibilities"
+    ],
+    "Turing": [
+     "Redirects from surnames",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Turing, A.M.": [],
+    "Turing, Alan": [
+     "Redirects from sort names, T",
+     "Redirects from sort names by article title, A"
+    ]
+   },
+   "title": "Alan Turing",
+   "wikidata": [
+    "Alan Mathieson Turing",
+    "Turing",
+    "Alan M. Turing",
+    "Alan Mathison Turing"
+   ]
+  },
+  "Kate Starbird": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Catherine Evelyn Starbird</b> (born July 30, 1975) is an American computer scientist and former women's professional basketball player.",
+   "missing": false,
+   "qid": "Q3813333",
+   "redirects": {},
+   "title": "Kate Starbird",
+   "wikidata": [
+    "Catherine Evelyn Starbird"
+   ]
+  },
+  "Pamela Zave": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pamela Zave</b> (born 1948) is an American computer scientist who works at Princeton University. She is known for her work on networking, protocol modeling and verification, telecommunications services, and requirements engineering. She was named a Fellow of the Association for Computing Machinery in 2001 and was the 2017 recipient of the Harlan D. Mills Award from the IEEE Computer Society.\nZave is the author, with Jennifer Rexford, of <i>The Real Internet Architecture: Past, Present, and Future Evolution</i>, published in 2024 by Princeton University Press.",
+   "missing": false,
+   "qid": "Q20248679",
+   "redirects": {},
+   "title": "Pamela Zave",
+   "wikidata": [
+    "Pamela Zave Smith"
+   ]
+  },
+  "Sarah Jamie Lewis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sarah Jamie Lewis</b> is an anonymity and privacy researcher with published research in the fields of deanonymization and e-voting. She is the executive director of Open Privacy Research Society, a Canadian nonprofit organization specialized in privacy research and advocacy. In 2019, Lewis in collaboration with researchers from the University of Melbourne and UCLouvain published details of critical vulnerabilities impacting electronic voting systems in Switzerland and Australia.",
+   "missing": false,
+   "qid": "Q48816776",
+   "redirects": {},
+   "title": "Sarah Jamie Lewis",
+   "wikidata": []
+  }
+ },
  "names": {
+  "A. M. Turing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alan Turing"
+  },
+  "A. Turing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alan Turing"
+  },
+  "Alan M. Turing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Alan Turing"
+  },
+  "Alan Mathieson Turing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Alan Mathison Turing, OBE, FRS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alan Turing"
+  },
+  "Allan Turing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alan Turing"
+  },
+  "Allen Touring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alan Turing"
+  },
+  "Catherine Evelyn Starbird": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Chris Wylie": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Christopher Wylie"
+  },
   "Emma Iwao": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Maia Crimew": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pamela Zave Smith": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pryce's Buoy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from creative works",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Alan Turing"
+  },
+  "Turing, A.M.": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alan Turing"
   }
  }
 }

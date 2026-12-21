@@ -3,21 +3,21 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 > Any named library or framework that wires object dependencies by injection for a programming language, current or historical.
 
 ## Off-by-one
-- Spring Framework | Spring | Spring DI | Spring Boot (auto)
+- Spring Framework | Spring | Spring DI | Spring Boot | Spring IOC Framework | Java Spring (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
 - Microsoft.Extensions.DependencyInjection | MS.DI | Microsoft DI | .NET DI (auto)
 - Castle Windsor | Windsor | Castle Windsor Container (auto)
-- Unity | Unity Container | Unity Application Block (auto)
+- Unity | Unity Container | Unity Application Block | Microsoft Unity (auto)
 - Autofac | Autofac DI (auto)
 - Dagger | Dagger 2 | Dagger Hilt (auto)
 - Guice | Google Guice (auto)
 - Google Fruit (auto)
 - injection-js (auto)
 - Symfony DI | Symfony DependencyInjection | Symfony (auto)
-- NestJS (auto)
+- NestJS | Nest (auto)
 - Hilt | hilt-android (auto)
 - Angular (auto)
 
@@ -38,15 +38,15 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Simple Injector (auto)
 - Pico Container (auto)
 - Koin (auto)
-- JBoss Seam (auto)
+- JBoss Seam | Seam | Seam framework (auto)
 - Scaldi (auto)
 - Ninject | Ninject DI (auto)
 - Google Wire | wire (auto)
 - laminas-servicemanager | Zend ServiceManager (auto)
 - Fx (auto)
-- Zenject (auto)
+- Zenject | Extenject (auto)
 - Managed Extensibility Framework (MEF) | Managed Extensibility Framework Overview -- MSDN (auto)
-- League Container | https://github.com/thephpleague/container (auto)
+- League Container | https://github.com/thephpleague/container | thephpleague/container (auto)
 - Kodein | Kodein DI (auto)
 - Hyperf (auto)
 
@@ -85,7 +85,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - dry-container (auto)
 - HiveMind (auto)
 - Apache OpenWebBeans | OWB | OpenWebBeans (auto)
-- Jodd Petite (auto)
+- Jodd Petite | Petite (auto)
 - Pinject (auto)
 - Hypodermic (auto)
 - Bottle.js (auto)
@@ -166,7 +166,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - HK2 (auto)
 - Uber fx (auto)
 - Governator | Netflix Governator (auto)
-- VS MEF | Managed Extensibility Framework (auto)
+- VS MEF | Managed Extensibility Framework | Visual Studio MEF (auto)
 - Quarkus ArC (auto)
 - dependency-injector (auto)
 - injector (auto)
@@ -179,7 +179,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Auryn (auto)
 - Seasar2 | Java's Seasar2 (auto)
 - LinFu | LinFu.IOC (auto)
-- Puzzle.NFactory (auto)
+- Puzzle.NFactory | NFactory (auto)
 - Airframe (auto)
 - Dirk | https://github.com/hjohn/Dirk (auto)
 - feather | https://github.com/zsoltherpai/feather (auto)

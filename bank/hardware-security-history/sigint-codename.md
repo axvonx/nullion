@@ -3,23 +3,23 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 > Any codename of an NSA or GCHQ surveillance, hacking or code-breaking program or tool that became public through leaked documents, such as PRISM, XKeyscore, Tempora or EternalBlue, but not CIA programs, researcher-named malware, or facility, target and classification names.
 
 ## Off-by-one
-- PRISM | US-984XN | Prism program | NSA PRISM (auto)
+- PRISM | US-984XN | Prism program | NSA PRISM | Prism programme | NSA Prism project (auto)
 
 ## Null pointer exception
 - Boundless Informant (auto)
 - EternalBlue | MS17-010 (auto)
 - MUSCULAR | DS-200B (auto)
-- Bullrun | Project Bullrun (auto)
-- Stellar Wind | President's Surveillance Program | Terrorist Surveillance Program | Stellar Wind (code name) (auto)
+- Bullrun | Project Bullrun | Bullrun program (auto)
+- Stellar Wind | President's Surveillance Program | Terrorist Surveillance Program | Stellar Wind (code name) | STLW (auto)
 - XKeyscore | XKS (auto)
 - Tempora (auto)
 - FAIRVIEW | Fairview (surveillance program) (auto)
 - QUANTUM | QUANTUM attacks | QUANTUMINSERT (auto)
-- Upstream | Upstream collection (auto)
+- Upstream | Upstream collection | Upstream program (auto)
 - DoublePulsar (auto)
 - SKYNET | SKYNET (surveillance program) (auto)
 - Edgehill (auto)
-- ECHELON (auto)
+- ECHELON | Project ECHELON | Echelon system (auto)
 
 ## Memory leak
 - TURMOIL (auto)
@@ -109,7 +109,7 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 - WATERWITCH (auto)
 - WISTFULTOLL (auto)
 - DISHFIRE (auto)
-- Optic Nerve | Optic Nerve (GCHQ) (auto)
+- Optic Nerve | Optic Nerve (GCHQ) | Operation Optic Nerve (auto)
 - FOXACID (auto)
 - FUZZBUNCH (auto)
 - Blarney | Blarney (code name) (auto)

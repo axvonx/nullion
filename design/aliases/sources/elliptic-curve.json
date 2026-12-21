@@ -1,0 +1,148 @@
+{
+ "articles": {
+  "Curve25519": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Curve25519</b> is an elliptic curve used in elliptic-curve cryptography (ECC) offering 128 bits of security (256-bit key size) and designed for use with the Elliptic-curve Diffie–Hellman (ECDH) key agreement scheme, first described and implemented by Daniel J. Bernstein.  It is one of the fastest curves in ECC, and is not covered by any known patents. The reference implementation is public-domain software.",
+   "missing": false,
+   "qid": "Q15702839",
+   "redirects": {
+    "25519": [],
+    "Curve 25519": [],
+    "Cv25519": [
+     "Redirects from short names"
+    ],
+    "X25519": []
+   },
+   "title": "Curve25519",
+   "wikidata": []
+  },
+  "Curve448": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Curve448</b> or <b>Curve448-Goldilocks</b> is an elliptic curve potentially offering 224 bits of security. It has been adopted for use with the elliptic-curve Diffie–Hellman (ECDH) key agreement scheme (<b>X448</b>) and with the Edwards-curve Digital Signature Algorithm (EdDSA - <b>Ed448</b>).",
+   "missing": false,
+   "qid": "Q55608705",
+   "redirects": {
+    "X448": []
+   },
+   "title": "Curve448",
+   "wikidata": [
+    "Ed448",
+    "X448"
+   ]
+  },
+  "Edwards curve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>Edwards curves</b> are a family of elliptic curves studied by Harold Edwards in 2007. The concept of elliptic curves over finite fields is widely used in elliptic curve cryptography. Applications of Edwards curves to cryptography were developed by Daniel J. Bernstein and Tanja Lange: they pointed out several advantages of the Edwards form in comparison to the more well known Weierstrass form.",
+   "missing": false,
+   "qid": "Q3001190",
+   "redirects": {
+    "Edwards curves": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Edwards curve",
+   "wikidata": []
+  },
+  "P-384": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>P-384</b> is the elliptic curve currently specified in Commercial National Security Algorithm Suite (CNSA) for the Elliptic Curve Digital Signature Algorithm (ECDSA) and elliptic-curve Diffie–Hellman (ECDH) algorithms, which use elliptic-curve cryptography (ECC). It is a 384-bit curve over a finite field of prime order approximately <span><span data-sort-value=\"7115394000000000000♠\"></span>394<span>×</span>10<sup>113</sup></span>. Its binary representation has 384 bits, with a simple pattern. The curve is given by the equation <span><i>y</i><sup>2</sup> = <i>x</i><sup>3</sup> − 3<i>x</i> + <i>b</i></span>, where <span><i>b</i></span> is given by a certain 384-bit number.  The curve has order less than the field size.  The bit-length of a key is considered to be that of the order of the curve, which is also 384 bits.",
+   "missing": false,
+   "qid": "Q25106508",
+   "redirects": {
+    "NIST P-384": [],
+    "P384": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "P-384",
+   "wikidata": []
+  },
+  "Secp256k1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>Elliptic Curve Digital Signature Algorithm</b> (<b>ECDSA</b>) offers a variant of the Digital Signature Algorithm (DSA) which uses elliptic-curve cryptography.",
+   "missing": false,
+   "qid": "Q915079",
+   "redirects": {
+    "ECDSA": [
+     "Redirects from initialisms"
+    ],
+    "Elliptic Curve DSA": [
+     "Redirects from moves",
+     "Redirects from short names"
+    ],
+    "Elliptic curve DSA": [],
+    "Elliptic curve digital signature algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "P-256": [
+     "Redirects from subtopics"
+    ],
+    "Secp256k1": [
+     "Redirects with possibilities",
+     "Redirects with short description"
+    ]
+   },
+   "title": "Elliptic Curve Digital Signature Algorithm",
+   "wikidata": [
+    "ECDSA",
+    "Elliptic Curve DSA"
+   ]
+  }
+ },
+ "names": {
+  "25519": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Curve25519"
+  },
+  "Curve448-Goldilocks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cv25519": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Curve25519"
+  },
+  "Goldilocks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from fictional characters",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Goldilocks and the Three Bears"
+  },
+  "bn256": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "edwards448": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

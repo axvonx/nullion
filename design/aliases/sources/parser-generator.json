@@ -1,0 +1,431 @@
+{
+ "articles": {
+  "ANTLR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer-based language recognition, <b>ANTLR</b> (pronounced <i>antler</i>), or <b>ANother Tool for Language Recognition</b>, is a parser generator that uses a LL(*) algorithm for parsing. ANTLR is the successor to the <b>Purdue Compiler Construction Tool Set</b> (<b>PCCTS</b>), first developed in 1989, and is under active development. Its maintainer is Professor Terence Parr of the University of San Francisco.",
+   "missing": false,
+   "qid": "Q295801",
+   "redirects": {
+    "ANTLR Studio": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "ANTLR4": [
+     "Redirects to sections"
+    ],
+    "Antlr": [
+     "Redirects from other capitalisations"
+    ],
+    "Antlr studio": [
+     "Redirects from other capitalisations"
+    ],
+    "Antlrstudio": [],
+    "PCCTS": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "PCCTS (disambiguation)": [
+     "Redirects to disambiguation pages"
+    ],
+    "Purdue Compiler Construction Tool Set": [
+     "Redirects from former names"
+    ]
+   },
+   "title": "ANTLR",
+   "wikidata": [
+    "Antlr",
+    "Another Tool for Language Recognition"
+   ]
+  },
+  "Berkeley Yacc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Berkeley Yacc</b> (<b>byacc</b>) is a Unix parser generator designed to be compatible with Yacc. It was originally written by Robert Corbett and released in 1989. Due to its liberal license and because it was faster than the AT&amp;T Yacc, it quickly became the most popular version of Yacc. It has the advantages of being written in ANSI C89 and being public domain software.",
+   "missing": false,
+   "qid": "Q4892130",
+   "redirects": {
+    "BYACC/J": [],
+    "Backtracking Yacc": [],
+    "BtYacc": [],
+    "Btyacc": [],
+    "Byacc": []
+   },
+   "title": "Berkeley Yacc",
+   "wikidata": [
+    "byacc",
+    "yacc",
+    "yacc.1",
+    "yacc(1)"
+   ]
+  },
+  "Coco/R": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coco/R</b> is a compiler generator that takes wirth syntax notation grammars of a source language and generates a scanner and a parser for that language.",
+   "missing": false,
+   "qid": "Q446465",
+   "redirects": {
+    "Coco (compiler)": [
+     "Redirects to related topics"
+    ],
+    "Coco-2": [
+     "Redirects to related topics"
+    ],
+    "CocoR": []
+   },
+   "title": "Coco/R",
+   "wikidata": []
+  },
+  "Comparison of parser generators": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "This is a list of notable lexer generators and parser generators for various language classes.",
+   "missing": false,
+   "qid": "Q5155950",
+   "redirects": {
+    "Csharp lex generators": [],
+    "List of C Sharp lexer generators": [],
+    "List of Parsers": [],
+    "List of compiler-compilers": [],
+    "List of parser generators": [],
+    "List of parser generators for context-sensitive grammars": [],
+    "List of parser generators for context-sensitive languages": [],
+    "PEG.js": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Comparison of parser generators",
+   "wikidata": []
+  },
+  "Compiler Description Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Compiler Description Language (CDL)</b> is a programming language based on affix grammars. It is very similar to Backus–Naur form (BNF) notation. It was designed for the development of compilers. It is very limited in its capabilities and control flow, and intentionally so. The benefits of these limitations are twofold.",
+   "missing": false,
+   "qid": "Q5156377",
+   "redirects": {
+    "CDL2": [
+     "Redirects from abbreviations"
+    ]
+   },
+   "title": "Compiler Description Language",
+   "wikidata": [
+    "CDL"
+   ]
+  },
+  "GNU Bison": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNU Bison</b>, commonly known as <b>Bison</b>, is a parser generator that is part of the GNU Project. Bison reads a specification in Bison syntax (described as \"machine-readable BNF\"), warns about any parsing ambiguities, and generates a parser that reads sequences of tokens and decides whether the sequence conforms to the syntax specified by the grammar.",
+   "missing": false,
+   "qid": "Q1071969",
+   "redirects": {
+    "Bison (parser)": [
+     "Redirects from short names"
+    ],
+    "Bison (software)": [],
+    "Bison parser generator": [],
+    "GNU bison": [
+     "Redirects from moves"
+    ],
+    "Gnu bison": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "GNU Bison",
+   "wikidata": [
+    "Bison"
+   ]
+  },
+  "JavaCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JavaCC</b> (<b>Java Compiler Compiler</b>) is an open-source parser generator and lexical analyzer generator written in the Java programming language.",
+   "missing": false,
+   "qid": "Q1526210",
+   "redirects": {
+    "JJTree": [],
+    "Java Compiler Compiler": [],
+    "Javacc": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JavaCC",
+   "wikidata": []
+  },
+  "JetPAG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JetPAG</b> (<b>J</b>et <b>P</b>arser <b>A</b>uto-<b>G</b>enerator) is an open-source LL(k) parser and lexical analyzer generator, licensed under the GNU General Public License. It is a personal work of Tareq H. Sharafy, and is currently at final beta stages of development.",
+   "missing": false,
+   "qid": "Q6188758",
+   "redirects": {},
+   "title": "JetPAG",
+   "wikidata": [
+    "Jet Parser Auto-Generator"
+   ]
+  },
+  "META II": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>META II</b> is a domain-specific programming language for writing compilers. It was created in 1963–1964 by Dewey Val Schorre at University of California, Los Angeles (UCLA). META II uses what Schorre called <i>syntax equations</i>. Its operation is simply explained as:",
+   "missing": false,
+   "qid": "Q6715473",
+   "redirects": {
+    "Meta 2": [
+     "Redirects from alternative names"
+    ],
+    "Meta-2": [
+     "Redirects from alternative names"
+    ],
+    "Meta-II": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "META II",
+   "wikidata": []
+  },
+  "OMeta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OMeta</b> is a specialized object-oriented programming language for pattern matching, developed by Alessandro Warth and Ian Piumarta in 2007 at the Viewpoints Research Institute. The language is based on parsing expression grammars (PEGs), rather than context-free grammars, with the intent to provide \"a natural and convenient way for programmers to implement tokenizers, parsers, visitors, and tree-transformers\".",
+   "missing": false,
+   "qid": "Q18355607",
+   "redirects": {},
+   "title": "OMeta",
+   "wikidata": []
+  },
+  "SYNTAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SYNTAX</b> is a system used to generate lexical and syntactic analyzers (parsers) (both deterministic and non-deterministic) for all kinds of context-free grammars (CFGs) as well as some classes of contextual grammars. It has been developed at INRIA in France for several decades, mostly by Pierre Boullier, but has become free software since 2007 only. SYNTAX is distributed under the CeCILL license.",
+   "missing": false,
+   "qid": "Q3460320",
+   "redirects": {},
+   "title": "SYNTAX",
+   "wikidata": []
+  },
+  "SableCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SableCC</b> is an open-source compiler generator (or interpreter generator) in Java. Stable version is licensed under the GNU Lesser General Public License (LGPL). Rewritten version 4 is licensed under Apache License 2.0.",
+   "missing": false,
+   "qid": "Q1056217",
+   "redirects": {
+    "Sablecc": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SableCC",
+   "wikidata": []
+  },
+  "Scannerless Boolean Parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Scannerless Boolean Parser</b> is an open-source scannerless GLR parser generator for boolean grammars. It was implemented in the Java programming language and generates Java source code. SBP also integrates with Haskell via LambdaVM.",
+   "missing": false,
+   "qid": "Q7430054",
+   "redirects": {},
+   "title": "Scannerless Boolean Parser",
+   "wikidata": []
+  },
+  "Spirit Parser Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Spirit Parser Framework</b> is an object oriented recursive descent parser generator framework implemented using template metaprogramming techniques. Expression templates allow users to approximate the syntax of extended Backus–Naur form (EBNF) completely in C++. Parser objects are composed through operator overloading and the result is a backtracking LL(∞) parser that is capable of parsing rather ambiguous grammars.",
+   "missing": false,
+   "qid": "Q2311085",
+   "redirects": {
+    "Spirit Framework": [],
+    "Spirit parser framework": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Spirit Parser Framework",
+   "wikidata": [
+    "Boost.Sprit"
+   ]
+  },
+  "Syntax Definition Formalism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Syntax Definition Formalism</b> (<b>SDF</b>) is a metasyntax used to define context-free grammars: that is, a formal way to describe formal languages. It can express the entire range of context-free grammars. Its current version is SDF3. A parser and parser generator for SDF specifications are provided as part of the free ASF+SDF Meta Environment. These operate using the SGLR (Scannerless GLR parser). An SDF parser outputs parse trees or, in the case of ambiguities, parse forests.",
+   "missing": false,
+   "qid": "Q3429683",
+   "redirects": {
+    "Modular Syntax Definition Formalism": []
+   },
+   "title": "Syntax Definition Formalism",
+   "wikidata": [
+    "SDF"
+   ]
+  },
+  "TREE-META": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>TREE-META</b> (or <b>Tree Meta</b>, <b>TREEMETA</b>) Translator Writing System is a compiler-compiler system for context-free languages originally developed in the 1960s. Parsing statements of the metalanguage resemble augmented Backus–Naur form with embedded tree-building directives. Unparsing rules include extensive tree-scanning and code-generation constructs.",
+   "missing": false,
+   "qid": "Q7671308",
+   "redirects": {
+    "Tree Meta": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "TREE-META",
+   "wikidata": []
+  },
+  "Xtext": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xtext</b> is an open-source software framework for developing programming languages and domain-specific languages (DSLs). Unlike standard parser generators, Xtext generates not only a parser, but also a class model for the abstract syntax tree, as well as providing a fully featured, customizable Eclipse-based IDE.",
+   "missing": false,
+   "qid": "Q641368",
+   "redirects": {},
+   "title": "Xtext",
+   "wikidata": []
+  },
+  "Yacc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yacc</b> (<b>Yet Another Compiler-Compiler</b>) is a computer program for the Unix operating system developed by Stephen C. Johnson.  It is a lookahead left-to-right rightmost derivation (LALR) parser generator, generating a LALR parser (the part of a compiler that tries to make syntactic sense of the source code) based on a formal grammar, written in a notation similar to Backus–Naur form (BNF). Yacc is supplied as a standard utility on BSD and AT&amp;T Unix. GNU-based Linux distributions include Bison, a forward-compatible Yacc replacement.",
+   "missing": false,
+   "qid": "Q305932",
+   "redirects": {
+    ".y": [],
+    "Christopher F. Clark, Compiler Writer": [],
+    "YACC": [
+     "Redirects from other capitalisations"
+    ],
+    "Yacc programming language": [],
+    "Yet Another Compiler Compiler": [],
+    "Yet Another Compiler-Compiler": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Yacc",
+   "wikidata": [
+    "Yet Another Compiler Compiler",
+    "yet another compiler of compilers"
+   ]
+  }
+ },
+ "names": {
+  "Antlrstudio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ANTLR"
+  },
+  "Backtracking Yacc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley Yacc"
+  },
+  "Boost.Sprit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CDL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CDL"
+  },
+  "CDL2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Compiler Description Language"
+  },
+  "Christopher F. Clark, Compiler Writer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yacc"
+  },
+  "Coco": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Coco"
+  },
+  "Compile-Time Parser Generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JJTree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JavaCC"
+  },
+  "Jet Parser Auto-Generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Meta 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "META II"
+  },
+  "Modular Syntax Definition Formalism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Syntax Definition Formalism"
+  },
+  "Spirit": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Spirit"
+  },
+  "Spirit Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spirit Parser Framework"
+  },
+  "Yacc programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yacc"
+  },
+  "yet another compiler of compilers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

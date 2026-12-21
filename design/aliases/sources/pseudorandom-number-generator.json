@@ -1,0 +1,939 @@
+{
+ "articles": {
+  "Blum Blum Shub": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Blum Blum Shub</b> (<b>B.B.S.</b>) is a pseudorandom number generator proposed in 1986 by Lenore Blum, Manuel Blum and Michael Shub that is derived from Michael O. Rabin's one-way function.",
+   "missing": false,
+   "qid": "Q886155",
+   "redirects": {
+    "Blum Blum Shub PRNG": [],
+    "Blum Blum Shub generator": [],
+    "Blum blum shub": [
+     "Redirects from other capitalisations"
+    ],
+    "Blum blum shub PRNG": [],
+    "Blum-Blum-Shub": [],
+    "Blum-Blum-Shub PRNG": [],
+    "Blum-Blum-Shub pseudorandom number generator": [],
+    "Blum-blum shub": [],
+    "Blum-blum-shub": [],
+    "Blum-blum-shub PRNG": []
+   },
+   "title": "Blum Blum Shub",
+   "wikidata": [
+    "B.B.S."
+   ]
+  },
+  "Blum–Micali algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Blum–Micali algorithm</b> is a cryptographically secure pseudorandom number generator. The algorithm gets its security from the difficulty of computing discrete logarithms.",
+   "missing": false,
+   "qid": "Q886148",
+   "redirects": {
+    "Blum-Micali algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Blum–Micali algorithm",
+   "wikidata": []
+  },
+  "Combined linear congruential generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>combined linear congruential generator</b> (<b>CLCG</b>) is a pseudo-random number generator algorithm based on combining two or more linear congruential generators (LCG). A traditional LCG has a period which is inadequate for complex system simulation. By combining two or more LCGs, random numbers with a longer period and better statistical properties can be created.\nThe algorithm is defined as:\n<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub><mo stretchy=\"false\">≡</mo><mrow data-mjx-texclass=\"INNER\"><mo data-mjx-texclass=\"OPEN\">(</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow data-mjx-texclass=\"ORD\"><mi>k</mi></mrow></munderover><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>j</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><msub><mi>Y</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>i</mi><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo data-mjx-texclass=\"CLOSE\">)</mo></mrow><mrow data-mjx-texclass=\"ORD\"><mspace width=\"1em\"></mspace><mo stretchy=\"false\">(</mo><mi>mod</mi><mspace width=\"0.333em\"></mspace><mrow data-mjx-texclass=\"ORD\"><msub><mi>m</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo stretchy=\"false\">−</mo><mn>1</mn></mrow><mo stretchy=\"false\">)</mo></mrow></mstyle></mrow></math>\nwhere:",
+   "missing": false,
+   "qid": "Q5150868",
+   "redirects": {
+    "Combined Linear Congruential Generator": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Combined linear congruential generator",
+   "wikidata": []
+  },
+  "Dual EC DRBG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dual_EC_DRBG</b> (<b>Dual Elliptic Curve Deterministic Random Bit Generator</b>) is an algorithm  that was presented as a cryptographically secure pseudorandom number generator (CSPRNG) using methods in elliptic curve cryptography.  Despite wide public criticism, including the public identification of the possibility that the National Security Agency put a backdoor into a recommended implementation, it was, for seven years, one of four CSPRNGs standardized in NIST SP 800-90A as originally published circa June 2006, until it was withdrawn in 2014.",
+   "missing": false,
+   "qid": "Q309607",
+   "redirects": {
+    "DUAL EC DRBG": [],
+    "Dual EC": [
+     "Redirects from short names"
+    ],
+    "Dual Elliptic Curve DRBG": [],
+    "Dual Elliptic Curve Deterministic RBG": [],
+    "Dual Elliptic Curve Deterministic Random Bit Generator": [
+     "Redirects to initialisms"
+    ],
+    "Dual ec drbg": [
+     "Redirects from other capitalisations"
+    ],
+    "Dual elliptic curve deterministic random bit generator": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Dual EC DRBG",
+   "wikidata": [
+    "Dual Elliptic Curve Deterministic Random Bit Generator",
+    "DUAL EC DRBG",
+    "Dual Elliptic Curve Deterministic RBG"
+   ]
+  },
+  "Feedback with Carry Shift Registers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In sequence design, a <b>Feedback with Carry Shift Register</b> (or FCSR) is the arithmetic or with carry analog of a linear-feedback shift register (LFSR). An FCSR is a sequence generator that produces a sequence of numbers using a shift register and a small amount of internal memory. A shift register is a row of storage cells whose contents move by one position at each step, with a new value computed from the current contents and fed in at one end. Unlike an LFSR, an FCSR uses integer addition with carry instead of addition modulo <i>N</i>, and so has an additional memory integer.  If <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo>></mo><mn>1</mn></mstyle></mrow></math> is an integer, then an <i>N</i>-ary FCSR of length <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi></mstyle></mrow></math> is a finite state device with a state <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>a</mi><mo>;</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>r</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo>;</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> consisting of a vector of elements <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mi>i</mi></mrow></msub></mstyle></mrow></math> in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mo>…</mo><mo>,</mo><mi>N</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">=</mo><mi>S</mi></mstyle></mrow></math> and an integer <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math>.  The state change operation is determined by a set of coefficients <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>q</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>q</mi><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msub></mstyle></mrow></math> and is defined as follows: compute <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><msub><mi>q</mi><mrow data-mjx-texclass=\"ORD\"><mi>r</mi></mrow></msub><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>q</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>r</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><mo>⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>q</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>r</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">+</mo><mi>z</mi></mstyle></mrow></math>.  Express s as <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mi>r</mi></mrow></msub><mo stretchy=\"false\">+</mo><mi>N</mi><msup><mi>z</mi><mo>′</mo></msup></mstyle></mrow></math> with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mi>r</mi></mrow></msub></mstyle></mrow></math> in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math>.  Then the new state is <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mi>r</mi></mrow></msub><mo>;</mo><msup><mi>z</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.  By iterating the state change an FCSR generates an infinite, eventually periodic sequence of numbers in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q3931998",
+   "redirects": {
+    "FCSR": [
+     "Redirects from abbreviations"
+    ]
+   },
+   "title": "Feedback with Carry Shift Registers",
+   "wikidata": []
+  },
+  "Fortuna (PRNG)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fortuna</b> is a cryptographically secure pseudorandom number generator (CS-PRNG) devised by Bruce Schneier and Niels Ferguson and published in 2003. It is named after Fortuna, the Roman goddess of chance. FreeBSD uses Fortuna for /dev/random and /dev/urandom is symbolically linked to it since FreeBSD 11. Apple OSes have switched to Fortuna since 2020 Q1.",
+   "missing": false,
+   "qid": "Q719741",
+   "redirects": {
+    "Fortuna PRNG": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Fortuna (PRNG)",
+   "wikidata": []
+  },
+  "Generalized inversive congruential pseudorandom numbers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An approach to nonlinear congruential methods of generating uniform pseudorandom numbers in the interval [0,1) is the Inversive congruential generator with prime modulus. A generalization for arbitrary composite moduli <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">=</mo><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mi>r</mi></mrow></msub></mstyle></mrow></math> with arbitrary distinct primes   <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>p</mi><mrow data-mjx-texclass=\"ORD\"><mi>r</mi></mrow></msub><mo stretchy=\"false\">≥</mo><mn>5</mn></mstyle></mrow></math> will be present here.",
+   "missing": false,
+   "qid": "Q5532485",
+   "redirects": {},
+   "title": "Generalized inversive congruential pseudorandom numbers",
+   "wikidata": []
+  },
+  "ISAAC (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ISAAC</b> (<b>indirection, shift, accumulate, add, and count</b>) is a cryptographically secure pseudorandom number generator and a stream cipher designed by Robert J. Jenkins Jr. in 1993. The reference implementation source code was dedicated to the public domain.",
+   "missing": false,
+   "qid": "Q1994471",
+   "redirects": {
+    "ISAAC (cryptography)": [],
+    "Issac (cipher)": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "ISAAC (cipher)",
+   "wikidata": [
+    "indirection, shift, accumulate, add, and count"
+   ]
+  },
+  "Inversive congruential generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Inversive congruential generators</b> are a type of nonlinear congruential pseudorandom number generator, which use the modular multiplicative inverse (if it exists) to generate the next number in a sequence. The standard formula for an inversive congruential generator, modulo some prime <i>q</i> is:",
+   "missing": false,
+   "qid": "Q356767",
+   "redirects": {},
+   "title": "Inversive congruential generator",
+   "wikidata": []
+  },
+  "KISS (algorithm)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KISS</b> (Keep it Simple Stupid) is a family of pseudorandom number generators introduced by George Marsaglia. Starting from 1998 Marsaglia posted on various newsgroups including sci.math, comp.lang.c, comp.lang.fortran and sci.stat.math several versions of the generators. All KISS generators combine three or four independent random number generators with a view to improving the quality of randomness. KISS generators produce 32-bit or 64-bit random integers, from which random floating-point numbers can be constructed if desired. The original 1993 generator is based on the combination of a linear congruential generator and of two linear feedback shift-register generators. It has a period 2<sup>95</sup>, good speed and good statistical properties; however, it fails the LinearComplexity test in the Crush and BigCrush tests of the TestU01 suite. A newer version from 1999 is based on a linear congruential generator, a 3-shift linear feedback shift-register and two multiply-with-carry generators. It is 10–20% slower than the 1993 version but has a larger period 2<sup>123</sup> and passes all tests in TestU01. In 2009 Marsaglia presented a version based on 64-bit integers (appropriate for 64-bit processors) which combines a multiply-with-carry generator, a Xorshift generator and a linear congruential generator. It has a period of around 2<sup>250</sup> (around 10<sup>75</sup>).",
+   "missing": false,
+   "qid": "Q1718710",
+   "redirects": {
+    "KISS algorithm": []
+   },
+   "title": "KISS (algorithm)",
+   "wikidata": []
+  },
+  "Lagged Fibonacci generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Lagged Fibonacci generator</b> (<b>LFG</b> or sometimes <b>LFib</b>) is an example of a pseudorandom number generator. This class of random number generator is aimed at being an improvement on the 'standard' linear congruential generator. These are based on a generalisation of the Fibonacci sequence.",
+   "missing": false,
+   "qid": "Q2719731",
+   "redirects": {
+    "Lagged Fibonacci Generator": [],
+    "Lagged Fibonacci Generators": [],
+    "Lagged fibonacci generator": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Lagged Fibonacci generator",
+   "wikidata": []
+  },
+  "Lehmer random number generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Lehmer random number generator</b> (named after D. H. Lehmer), sometimes also referred to as the <b>Park–Miller random number generator</b> (after Stephen K. Park and Keith W. Miller), is a type of linear congruential generator (LCG) that operates in multiplicative group of integers modulo n. The general formula is",
+   "missing": false,
+   "qid": "Q114856",
+   "redirects": {
+    "Lehmer RNG": [
+     "Redirects from initialisms"
+    ],
+    "Lehmer generator": [
+     "Redirects from initialisms"
+    ],
+    "MINSTD": [
+     "Redirects to sections"
+    ],
+    "Park-Miller RNG": [],
+    "Park-Miller function": [],
+    "Park-Miller random number generator": [
+     "Redirects from modifications"
+    ],
+    "Park–Miller RNG": [],
+    "Park–Miller random number generator": [],
+    "Schrage's method": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Lehmer random number generator",
+   "wikidata": [
+    "Park–Miller random number generator",
+    "multiplicative linear congruential generator",
+    "MLCG",
+    "multiplicative congruential generator",
+    "MCG"
+   ]
+  },
+  "Linear congruential generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>linear congruential generator</b> (<b>LCG</b>) is an algorithm that yields a sequence of pseudo-randomized numbers calculated with a discontinuous piecewise linear equation. The method represents one of the oldest and best-known pseudorandom number generator algorithms. The theory behind them is relatively easy to understand, and they are easily implemented and fast, especially on computer hardware which can provide modular arithmetic by storage-bit truncation.",
+   "missing": false,
+   "qid": "Q1190228",
+   "redirects": {
+    "LCG (rng)": [],
+    "LCPRNG": [],
+    "LCRNG": [],
+    "Linear Congruential Generators": [],
+    "Linear congruence generator": [],
+    "Linear congruent method": [],
+    "Linear congruential method": [],
+    "Linear congruential pseudo-random number generator": [],
+    "Mixed congruential generator": [
+     "Redirects to related topics"
+    ],
+    "Multiplicative congruential generator": [
+     "Redirects to related topics"
+    ],
+    "Pure multiplicative generator": []
+   },
+   "title": "Linear congruential generator",
+   "wikidata": [
+    "LCG"
+   ]
+  },
+  "Linear-feedback shift register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>linear-feedback shift register</b> (<b>LFSR</b>) is a shift register whose input bit is a linear function of its previous state.",
+   "missing": false,
+   "qid": "Q681101",
+   "redirects": {
+    "ALFSR": [],
+    "GFSR": [],
+    "Generalised Feedback Shift Register": [],
+    "Generalised feedback shift register": [],
+    "LFSR": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "LSFR": [
+     "Redirects from misspellings"
+    ],
+    "Linear feedback register": [],
+    "Linear feedback shift register": [
+     "Redirects from moves"
+    ],
+    "Linear feedback shift registers": [
+     "Redirects from plurals"
+    ],
+    "Polynomial counter": []
+   },
+   "title": "Linear-feedback shift register",
+   "wikidata": [
+    "LFSR",
+    "Linear-feedback shift register"
+   ]
+  },
+  "MIXMAX generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MIXMAX generator</b> is a family of pseudorandom number generators (PRNG) and is based on Anosov C-systems (Anosov diffeomorphism) and Kolmogorov K-systems (Kolmogorov automorphism). It was introduced in a 1986 preprint by G. Savvidy and N. Ter-Arutyunyan-Savvidy and published in 1991.",
+   "missing": false,
+   "qid": "Q25305197",
+   "redirects": {
+    "MIXMAX": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "MIXMAX generator",
+   "wikidata": []
+  },
+  "Mersenne Twister": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Mersenne Twister</b> is a general-purpose pseudorandom number generator (PRNG) developed in 1997 by Makoto Matsumoto<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">松本 眞</span></span>)</span> and Takuji Nishimura<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">西村 拓士</span></span>)</span>. Its name derives from the choice of a Mersenne prime as its period length.",
+   "missing": false,
+   "qid": "Q1196406",
+   "redirects": {
+    "MT RAND": [],
+    "MT19937": [],
+    "Mersenne Twistor": [],
+    "Mersenne twister": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Mersenne Twister",
+   "wikidata": []
+  },
+  "Middle-square method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and computer science, the <b>middle-square method</b> or <b>midsquares method</b> is a method of generating pseudorandom numbers. In practice it is a highly flawed method for many practical purposes, since its period is usually very short and it has some severe weaknesses; repeated enough times, the middle-square method will either begin repeatedly generating the same number or cycle to a previous number in the sequence and loop indefinitely.",
+   "missing": false,
+   "qid": "Q466575",
+   "redirects": {
+    "Mid square method": [],
+    "Mid-square method": [],
+    "Middle square": [
+     "Redirects from abbreviations"
+    ],
+    "Middle square method": [],
+    "Middle-square algorithm": [],
+    "Midsquare method": []
+   },
+   "title": "Middle-square method",
+   "wikidata": []
+  },
+  "Multiply-with-carry": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>multiply-with-carry</b> (MWC) is a method invented by George Marsaglia for generating sequences of random integers based on an initial set from two to many thousands of randomly chosen seed values. It involves simple computational integer-arithmetic, and leads to high-speed generation of sequences of random numbers with immense periods (ranging from around <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mn>60</mn></mrow></msup></mstyle></mrow></math> to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mn>2</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow></mrow></msup></mstyle></mrow></math>); those are its main advantages.",
+   "missing": false,
+   "qid": "Q1952481",
+   "redirects": {
+    "Complementary multiply with carry": [
+     "Redirects to sections"
+    ],
+    "Complementary-multiply-with-carry": [
+     "Redirects to sections"
+    ],
+    "Multiply with Carry": [],
+    "Multiply-with-carry": [
+     "Redirects from moves"
+    ],
+    "Multiply-with-carry (random number generator)": []
+   },
+   "title": "Multiply-with-carry pseudorandom number generator",
+   "wikidata": []
+  },
+  "Naor–Reingold pseudorandom function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In 1997, Moni Naor and Omer Reingold described efficient constructions for various cryptographic primitives in private key as well as public-key cryptography. Their result is the construction of an efficient pseudorandom function. Let <i>p</i> and <i>l</i> be prime numbers with <span><i>l</i> | <i>p</i> − 1</span>, and select an element <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">∈</mo><msubsup><mrow data-mjx-texclass=\"ORD\"><mi>𝔽</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>p</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\">∗</mo></mrow></msubsup></mstyle></mrow></math> of multiplicative order <i>l</i>. Then for each (<i>n</i>+1)-dimensional vector <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><msubsup><mrow data-mjx-texclass=\"ORD\"><mi>𝔽</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>l</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msubsup><mo>,</mo></mstyle></mrow></math> they define the function<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow data-mjx-texclass=\"ORD\"><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mi>g</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><mo stretchy=\"false\">⋅</mo><msubsup><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow><mrow data-mjx-texclass=\"ORD\"><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub></mrow></msubsup><msubsup><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow><mrow data-mjx-texclass=\"ORD\"><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub></mrow></msubsup><mo stretchy=\"false\">⋯</mo><msubsup><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow><mrow data-mjx-texclass=\"ORD\"><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msub></mrow></msubsup></mrow></mrow></msup><mo stretchy=\"false\">∈</mo><msub><mrow data-mjx-texclass=\"ORD\"><mi>𝔽</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>p</mi></mrow></msub><mo>,</mo></mstyle></mrow></math>where <span><i>x</i> = <i>x</i><sub>1</sub>…<i>x</i><sub><i>n</i></sub></span> is the bit representation of the integer <i>x</i>, <span>0 ≤ <i>x</i> ≤ 2<sup><i>n</i>−1</sup></span>, with some extra leading zeros if necessary.",
+   "missing": false,
+   "qid": "Q6964725",
+   "redirects": {
+    "Naor-Reingold Pseudorandom Function": [
+     "Redirects from moves"
+    ],
+    "Naor-Reingold pseudorandom function": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Naor–Reingold pseudorandom function",
+   "wikidata": []
+  },
+  "Park–Miller random number generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Lehmer random number generator</b> (named after D. H. Lehmer), sometimes also referred to as the <b>Park–Miller random number generator</b> (after Stephen K. Park and Keith W. Miller), is a type of linear congruential generator (LCG) that operates in multiplicative group of integers modulo n. The general formula is",
+   "missing": false,
+   "qid": "Q114856",
+   "redirects": {
+    "Lehmer RNG": [
+     "Redirects from initialisms"
+    ],
+    "Lehmer generator": [
+     "Redirects from initialisms"
+    ],
+    "MINSTD": [
+     "Redirects to sections"
+    ],
+    "Park-Miller RNG": [],
+    "Park-Miller function": [],
+    "Park-Miller random number generator": [
+     "Redirects from modifications"
+    ],
+    "Park–Miller RNG": [],
+    "Park–Miller random number generator": [],
+    "Schrage's method": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Lehmer random number generator",
+   "wikidata": [
+    "Park–Miller random number generator",
+    "multiplicative linear congruential generator",
+    "MLCG",
+    "multiplicative congruential generator",
+    "MCG"
+   ]
+  },
+  "Permuted congruential generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>permuted congruential generator</b> (<b>PCG</b>) is a pseudorandom number generation algorithm developed in 2014 by Dr. M.E. O'Neill which applies an output permutation function to improve the statistical properties of a modulo-2<sup>n</sup> linear congruential generator (LCG).  It achieves excellent statistical performance with small and fast code, and small state size.",
+   "missing": false,
+   "qid": "Q48780402",
+   "redirects": {
+    "PCG32": [],
+    "Permuted Congruential Generator": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Permuted congruential generator",
+   "wikidata": [
+    "PCG"
+   ]
+  },
+  "RC4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>RC4</b> (also known as <b>ARC4</b> or <b>ARCFOUR</b>, meaning Alleged RC4, see below) is a stream cipher. While it is remarkable for its simplicity and speed in software, multiple vulnerabilities have been discovered in RC4, rendering it insecure. It is especially vulnerable when the beginning of the output keystream is not discarded, or when nonrandom or related keys are used. Particularly problematic uses of RC4 have led to insecure protocols such as the obsolete WEP protocol historically used to secure WiFi networks.",
+   "missing": false,
+   "qid": "Q846955",
+   "redirects": {
+    "ARC4": [],
+    "ARCFOUR": [],
+    "Arc4random": [],
+    "Arcfour": [],
+    "Key-scheduling algorithm": [],
+    "RC 4": [],
+    "RC4 (cipher)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "RC4 Cipher": [],
+    "RC4 Keyspace": [],
+    "RC4 cipher": [],
+    "RC4 decryption algorithm": [],
+    "RC4 stream cipher": [],
+    "Rc 4": [],
+    "Rc4": [
+     "Redirects from other capitalisations"
+    ],
+    "Rivest Cipher 4": [],
+    "Rivest Cipher4": [],
+    "Rivest cipher 4": [],
+    "Rivest cipher4": [],
+    "Spritz (cipher)": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "RC4",
+   "wikidata": [
+    "ARC4",
+    "ARCFOUR",
+    "Rivest Cipher 4",
+    "Ron's Code 4",
+    "RC4 Cipher Suites"
+   ]
+  },
+  "Rule 30": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rule 30</b> is an elementary cellular automaton introduced by Stephen Wolfram in 1983. Using Wolfram's classification scheme, Rule 30 is a Class III rule, displaying aperiodic, chaotic behaviour.",
+   "missing": false,
+   "qid": "Q2918510",
+   "redirects": {
+    "Rule30": []
+   },
+   "title": "Rule 30",
+   "wikidata": []
+  },
+  "Salsa20": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Salsa20</b> (formerly known as <b>Snuffle 2005</b>) and the closely related <b>ChaCha</b> are stream ciphers developed by Daniel J. Bernstein. Salsa20, the original cipher, was designed in 2005, then later submitted to the eSTREAM European Union cryptographic validation process by Bernstein. ChaCha is a modification of Salsa20 published in 2008. It uses a new round function that increases diffusion and increases performance on some architectures.",
+   "missing": false,
+   "qid": "Q2563030",
+   "redirects": {
+    "ChaCha (cipher)": [
+     "Redirects to sections"
+    ],
+    "ChaCha20": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Chacha20": [],
+    "Salsa 20": [],
+    "Salsa10": [],
+    "Salsa20 and ChaCha": [
+     "Redirects from moves"
+    ],
+    "Salsa20/12": [],
+    "Salsa20/8": [],
+    "Snuffle 2005": [],
+    "XChaCha": [
+     "Redirects to sections"
+    ],
+    "XSalsa20": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Salsa20",
+   "wikidata": []
+  },
+  "Self-shrinking generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>self-shrinking generator</b> is a pseudorandom generator that is based on the shrinking generator concept. Variants of the self-shrinking generator based on a linear-feedback shift register (LFSR) are studied for use in cryptography.",
+   "missing": false,
+   "qid": "Q17084187",
+   "redirects": {},
+   "title": "Self-shrinking generator",
+   "wikidata": []
+  },
+  "Shrinking generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>shrinking generator</b> is a form of pseudorandom number generator intended to be used in a stream cipher. It was published in Crypto 1993 by Don Coppersmith, Hugo Krawczyk and Yishay Mansour.",
+   "missing": false,
+   "qid": "Q3123151",
+   "redirects": {},
+   "title": "Shrinking generator",
+   "wikidata": []
+  },
+  "Well equidistributed long-period linear": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Well Equidistributed Long-period Linear (WELL)</b> is a family of pseudorandom number generators developed in 2006 by François Panneton, Pierre L'Ecuyer, and Makoto Matsumoto<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">松本 眞</span></span>)</span>. It is a form of linear-feedback shift register optimized for software implementation on a 32-bit machine.",
+   "missing": false,
+   "qid": "Q1759397",
+   "redirects": {
+    "Well Equidistributed Long-period Linear": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Well equidistributed long-period linear",
+   "wikidata": [
+    "WELL"
+   ]
+  },
+  "Wichmann–Hill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wichmann–Hill</b> is a pseudorandom number generator proposed in 1982 by Brian Wichmann and David Hill. It consists of three linear congruential generators with different prime moduli, each of which is used to produce a uniformly distributed number between 0 and 1. These are summed, modulo 1, to produce the result.",
+   "missing": false,
+   "qid": "Q22909767",
+   "redirects": {
+    "Wichmann-Hill": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Wichmann–Hill",
+   "wikidata": []
+  },
+  "Xorshift": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xorshift</b> random number generators, also called <b>shift-register generators</b>, are a class of pseudorandom number generators that were invented by George Marsaglia. They are a subset of linear-feedback shift registers (LFSRs) which allow a particularly efficient implementation in software without the excessive use of sparse polynomials. They generate the next number in their sequence by repeatedly taking the exclusive or of a number with a bit-shifted version of itself. This makes execution extremely efficient on modern computer architectures, but it does not benefit efficiency in a hardware implementation. Like all LFSRs, the parameters have to be chosen very carefully in order to achieve a long period.",
+   "missing": false,
+   "qid": "Q2576999",
+   "redirects": {
+    "XOR shift": [],
+    "Xor shift": [],
+    "XorShift": [],
+    "Xoroshiro128+": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Xoshiro": [],
+    "Xoshiro256**": [],
+    "Xoshiro256+": []
+   },
+   "title": "Xorshift",
+   "wikidata": [
+    "xorshift128",
+    "xorshift128+",
+    "xorshift1024+",
+    "xorshift1024*",
+    "xoshiro256**",
+    "xoshiro",
+    "xoroshiro",
+    "xoshiro256+",
+    "xoroshiro128**",
+    "xoroshiro128+",
+    "xoshiro128**",
+    "xoshiro128+",
+    "shift-register generator"
+   ]
+  },
+  "Yarrow algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Yarrow algorithm</b> is a family of cryptographic pseudorandom number generators (CSPRNG) devised by John Kelsey, Bruce Schneier, and Niels Ferguson and published in 1999. The Yarrow algorithm is explicitly unpatented, royalty-free, and open source; no license is required to use it.",
+   "missing": false,
+   "qid": "Q719738",
+   "redirects": {},
+   "title": "Yarrow algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "ALFSR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear-feedback shift register"
+  },
+  "ARCFOUR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "Arc4random": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "Blum-Blum-Shub PRNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blum Blum Shub"
+  },
+  "Counter mode Deterministic Random Bit Generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Double precision SIMD-oriented Fast Mersenne Twister": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dual Elliptic Curve DRBG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dual EC DRBG"
+  },
+  "Dual Elliptic Curve Deterministic RBG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dual EC DRBG"
+  },
+  "HMAC-based DRBG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Issac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Issac"
+  },
+  "Key-scheduling algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "LCPRNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear congruential generator"
+  },
+  "LCRNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear congruential generator"
+  },
+  "LFib": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Linear congruence generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear congruential generator"
+  },
+  "Linear congruent method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear congruential generator"
+  },
+  "Linear congruential pseudo-random number generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear congruential generator"
+  },
+  "Linear feedback register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear-feedback shift register"
+  },
+  "MCG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Melbourne Cricket Ground"
+  },
+  "MLCG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MT RAND": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mersenne Twister"
+  },
+  "Mersenne Twistor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mersenne Twister"
+  },
+  "Mid-square method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Middle-square method"
+  },
+  "Park-Miller RNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lehmer random number generator"
+  },
+  "Park–Miller random number generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lehmer random number generator"
+  },
+  "Polynomial counter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear-feedback shift register"
+  },
+  "Pure multiplicative generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear congruential generator"
+  },
+  "RC4 Cipher Suites": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RC4 Keyspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "RC4 decryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "RC4 stream cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "Rivest Cipher 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "Ron's Code 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SFC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SFC"
+  },
+  "SIMD-oriented Fast Mersenne Twister": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Salsa10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Salsa20"
+  },
+  "Salsa20 and ChaCha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Salsa20"
+  },
+  "Salsa20/12": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Salsa20"
+  },
+  "Salsa20/8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Salsa20"
+  },
+  "Snuffle 2005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Salsa20"
+  },
+  "Spritz": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Spritz"
+  },
+  "Tiny Mersenne Twister": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "midsquares method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "multiplicative linear congruential generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "shift-register generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "shift-register generators": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "xorshift1024+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

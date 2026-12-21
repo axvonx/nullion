@@ -1,0 +1,653 @@
+{
+ "articles": {
+  "/dev/random": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix-like operating systems, <b><span><span>/dev/random</span></span></b> and <b><span><span>/dev/urandom</span></span></b> are special files that provide random numbers from a cryptographically secure pseudorandom number generator (CSPRNG). The CSPRNG is seeded with entropy (a value that provides randomness) from environmental noise, collected from device drivers and other sources. Users can obtain random numbers from the CSPRNG simply by reading the file. Not all operating systems implement the same methods for <span><span>/dev/random</span></span> and <span><span>/dev/urandom</span></span>.",
+   "missing": false,
+   "qid": "Q720081",
+   "redirects": {
+    "/dev/urandom": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Dev-random": [],
+    "Dev/random": [],
+    "Urandom": []
+   },
+   "title": "/dev/random",
+   "wikidata": [
+    "/dev/urandom"
+   ]
+  },
+  "/dev/zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<span><b>/dev/zero</b></span> is a special file in Unix-like operating systems that provides as many null characters (ASCII NUL, 0x00) as are read from it. One of the typical uses is to provide a character stream for initializing data storage.",
+   "missing": false,
+   "qid": "Q287103",
+   "redirects": {
+    "Dev/zero": []
+   },
+   "title": "/dev/zero",
+   "wikidata": []
+  },
+  "Advanced Power Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Advanced power management</b> (<b>APM</b>) is a technical standard for power management developed by Intel and Microsoft and released in 1992 which enables an operating system running an IBM-compatible personal computer to work with the BIOS (part of the computer's firmware) to achieve power management.",
+   "missing": false,
+   "qid": "Q379704",
+   "redirects": {
+    "Advanced power management": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Advanced Power Management",
+   "wikidata": [
+    "APM"
+   ]
+  },
+  "Device mapper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>device mapper</b> is a framework provided by the Linux kernel for mapping physical block devices onto higher-level <i>virtual block devices</i>.  It forms the foundation of the logical volume manager (LVM), software RAIDs and dm-crypt disk encryption, and offers additional features such as file system snapshots.",
+   "missing": false,
+   "qid": "Q1206778",
+   "redirects": {
+    "Device Mapper": [
+     "Redirects from other capitalisations"
+    ],
+    "Device-Mapper": [],
+    "Device-mapper": [],
+    "Dm-log-writes": [
+     "Redirects to sections"
+    ],
+    "Dm-verity": [
+     "Redirects to sections"
+    ],
+    "Dmsetup": [],
+    "Linux DM": [],
+    "Linux dm": [],
+    "Virtual block device": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Device mapper",
+   "wikidata": [
+    "Dmraid",
+    "DM"
+   ]
+  },
+  "Direct-access storage device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>direct-access storage device</b> (<b>DASD</b>) (pronounced <span></span>) is a secondary storage device in which \"each physical record has a discrete location and a unique address\". The term was coined by IBM to describe devices that allowed random access to data, the main examples being drum memory and hard disk drives.  Later, optical disc drives and  flash memory units are also classified as DASD.",
+   "missing": false,
+   "qid": "Q1227430",
+   "redirects": {
+    "DASD": [
+     "Redirects from acronyms"
+    ],
+    "Dasd": [
+     "Redirects from miscapitalisations"
+    ],
+    "Direct Access Storage Device": [
+     "Redirects from other capitalisations"
+    ],
+    "Direct access storage device": [
+     "Redirects from alternative hyphenations",
+     "Redirects from moves"
+    ]
+   },
+   "title": "Direct-access storage device",
+   "wikidata": [
+    "DASD"
+   ]
+  },
+  "Distributed Replicated Block Device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Distributed Replicated Block Device</b> (<b>DRBD</b>) is a distributed replicated storage system for the Linux platform. It mirrors block devices between multiple hosts, functioning transparently to applications on the host systems. This replication can involve any type of block device, such as hard drives, partitions, RAID setups, or logical volumes.",
+   "missing": false,
+   "qid": "Q1155381",
+   "redirects": {
+    "Distributed Replicated Block Device": [
+     "Redirects from moves"
+    ],
+    "Drbd": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DRBD",
+   "wikidata": []
+  },
+  "High Precision Event Timer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>High Precision Event Timer</b> (<b>HPET</b>) is a hardware timer available in modern x86-compatible personal computers. Compared to older types of timers available in the x86 architecture, HPET allows more efficient processing of highly timing-sensitive applications, such as multimedia playback and OS task switching. It was developed jointly by Intel and Microsoft and has been incorporated in PC chipsets since 2005. Formerly referred to by Intel as a <b>Multimedia Timer</b>, the term HPET was selected to avoid confusion with the software multimedia timers introduced in the MultiMedia Extensions to Windows 3.0.",
+   "missing": false,
+   "qid": "Q1617829",
+   "redirects": {
+    "HPET": [
+     "Redirects from initialisms"
+    ],
+    "High Precision Event Timers": [
+     "Redirects from plurals"
+    ],
+    "Multimedia Timers": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Multimedia timers": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "High Precision Event Timer",
+   "wikidata": [
+    "Multimedia Timer"
+   ]
+  },
+  "InterMezzo (file system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>InterMezzo</b> was a distributed file system written for the Linux kernel, distributed under the GNU General Public License. It was included in the standard Linux kernel from version 2.4.15 but was dropped from version 2.6. InterMezzo is designed to work on top of an existing journaling file system such as ext3, JFS, ReiserFS or XFS. It was developed around 1999.",
+   "missing": false,
+   "qid": "Q3799504",
+   "redirects": {},
+   "title": "InterMezzo (file system)",
+   "wikidata": []
+  },
+  "Linux framebuffer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The framebuffer subsystem in the Linux kernel <b>fbdev</b> is used to show graphics on a computer monitor, typically on the system console.",
+   "missing": false,
+   "qid": "Q2981602",
+   "redirects": {
+    "Fbdev": [
+     "Redirects from technical names"
+    ]
+   },
+   "title": "Linux framebuffer",
+   "wikidata": []
+  },
+  "Loop device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix-like operating systems, a <b>loop device</b>, <b>vnd</b> (vnode disk), or <b>lofi</b> (loop file interface) is a pseudo-device that makes a computer file accessible as a block device.",
+   "missing": false,
+   "qid": "Q622559",
+   "redirects": {
+    "/dev/loop": [],
+    "Loopback file interface": [],
+    "Loopback mount": [
+     "Redirects from merges"
+    ],
+    "Losetup": [],
+    "Vnode disk": []
+   },
+   "title": "Loop device",
+   "wikidata": []
+  },
+  "Machine-check exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>machine check exception</b> (<b>MCE</b>) is a type of computer error that occurs when a problem involving the computer's hardware is detected. With most mass-market personal computers, an MCE indicates faulty or misconfigured hardware.",
+   "missing": false,
+   "qid": "Q6723635",
+   "redirects": {
+    "Machine Check Exception": [],
+    "Machine check": [],
+    "Machine check error": [],
+    "Machine check exception": [],
+    "Mcelog": [],
+    "Rasdaemon": []
+   },
+   "title": "Machine-check exception",
+   "wikidata": []
+  },
+  "Memory Technology Device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Memory Technology Device</b> (MTD) is a type of device file in Linux for interacting with flash memory.  The MTD subsystem was created to provide an abstraction layer between the hardware-specific device drivers and higher-level applications.  Although character and block device files already existed, their semantics don't map well to the way that flash memory devices operate.",
+   "missing": false,
+   "qid": "Q277041",
+   "redirects": {
+    "Memory Technology Devices": [],
+    "Memory technology device": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Memory Technology Device",
+   "wikidata": []
+  },
+  "Network block device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "On Linux, <b>network block device</b> (<b>NBD</b>) is a network protocol that can be used to forward a block device (typically a hard disk or partition) from one machine to a second machine.  As an example, a local machine can access a hard disk drive that is attached to another computer.",
+   "missing": false,
+   "qid": "Q1684595",
+   "redirects": {
+    "DNBD": [],
+    "Distributed network block device": [],
+    "GNBD": [],
+    "Ggate": [],
+    "Global network block device": []
+   },
+   "title": "Network block device",
+   "wikidata": [
+    "NBD"
+   ]
+  },
+  "Non-volatile random-access memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-volatile random-access memory</b> (<b>NVRAM</b>) is random-access memory that retains data without applied power. This is in contrast to dynamic random-access memory (DRAM) and static random-access memory (SRAM), which both maintain data only for as long as power is applied, or forms of sequential-access memory such as magnetic tape, which cannot be randomly accessed but which retains data indefinitely without electric power.",
+   "missing": false,
+   "qid": "Q499024",
+   "redirects": {
+    "NOVRAM": [
+     "Redirects to sections"
+    ],
+    "NV-RAM": [
+     "Redirects from initialisms"
+    ],
+    "NVRAM": [
+     "Redirects from initialisms"
+    ],
+    "Non-volatile RAM": [],
+    "Non-volatile random access memory": [],
+    "Nvram": []
+   },
+   "title": "Non-volatile random-access memory",
+   "wikidata": [
+    "NVRAM",
+    "non-volatile memory"
+   ]
+  },
+  "Null device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In some operating systems, the <b>null device</b> is a device file that discards all data written to it but reports that the write operation succeeded. This device is called <code>/dev/null</code> on Unix and Unix-like systems, <code>NUL:</code> (see TOPS-20) or <code>NUL</code> on CP/M and DOS (internally <code>\\DEV\\NUL</code>), <code>nul</code> on OS/2 and newer Windows systems (internally <code>\\Device\\Null</code> on Windows NT), <code>NIL:</code> on Amiga operating systems, and <code>NL:</code> on OpenVMS. In Windows Powershell, the equivalent is <code>$null</code>. It provides no data to any process that reads from it, yielding EOF immediately. In IBM operating systems  DOS/360 and successors and also in OS/360 and successors such files would be assigned in JCL to <code>DD DUMMY</code>.",
+   "missing": false,
+   "qid": "Q14671",
+   "redirects": {
+    "$null": [
+     "Redirects to related topics"
+    ],
+    "/DEV/NUL": [
+     "Redirects to related topics"
+    ],
+    "/dev/null": [
+     "Redirects from moves"
+    ],
+    "/dev/null/": [
+     "Redirects from modifications"
+    ],
+    "DD DUMMY": [
+     "Redirects to related topics"
+    ],
+    "Dev-null": [],
+    "Dev/null": [
+     "Redirects from alternative names"
+    ],
+    "NIL:": [
+     "Redirects to related topics"
+    ],
+    "NUL (Computer)": [],
+    "NUL (computer)": [],
+    "NUL (device)": [
+     "Redirects to related topics"
+    ],
+    "NUL:": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from alternative names",
+     "Redirects from merges"
+    ],
+    "The null device": [],
+    "Unix null device": [
+     "Redirects from moves"
+    ],
+    "VMS NL:": [
+     "Redirects to related topics"
+    ],
+    "\\DEV\\NUL": [
+     "Redirects to related topics"
+    ],
+    "\\Device\\Null": []
+   },
+   "title": "Null device",
+   "wikidata": [
+    "null device",
+    "NUL",
+    "\\Device\\Null"
+   ]
+  },
+  "Open Sound System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Open Sound System</b> (OSS) is an interface for making and capturing sound in Unix and Unix-like operating systems.  It is based on standard Unix devices system calls (i.e. POSIX read, write, ioctl, etc.). The term also sometimes refers to the software in a Unix kernel that provides the OSS interface; it can be thought of as a device driver (or a collection of device drivers) for sound controller hardware. The goal of OSS is to allow the writing of sound-based applications that are agnostic of the underlying sound hardware.",
+   "missing": false,
+   "qid": "Q902871",
+   "redirects": {
+    "/dev/dsp": [],
+    "OSS 3D": [],
+    "OSS/3D": [],
+    "OSS4": [
+     "Redirects from initialisms"
+    ],
+    "OSSv4": [
+     "Redirects from initialisms"
+    ],
+    "Oss 3d": [],
+    "Oss/3d": []
+   },
+   "title": "Open Sound System",
+   "wikidata": [
+    "OSS"
+   ]
+  },
+  "Pseudoterminal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In some operating systems, including Unix-like systems, a <b>pseudoterminal</b>, <b>pseudotty</b>, or <b>PTY</b> is a pair of pseudo-device endpoints (files) which establish an asynchronous, bidirectional communication (IPC) channel (with two ports) between two or more processes.",
+   "missing": false,
+   "qid": "Q360364",
+   "redirects": {
+    "Pseudo TTY": [],
+    "Pseudo terminal": [
+     "Redirects from moves"
+    ],
+    "Pseudo-TTY": [],
+    "Pseudo-terminal": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Pseudoterminal",
+   "wikidata": [
+    "pseudotty",
+    "PTY"
+   ]
+  },
+  "SocketCAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SocketCAN</b> is a set of open source CAN drivers and a networking stack contributed by Volkswagen Research to the Linux kernel. SocketCAN was formerly known as <i>Low Level CAN Framework</i> (LLCF).",
+   "missing": false,
+   "qid": "Q1400080",
+   "redirects": {
+    "Socketcan": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SocketCAN",
+   "wikidata": []
+  },
+  "Systrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Systrace</b> is a computer security utility which limits an application's access to the system by enforcing access policies for system calls. This can mitigate the effects of buffer overflows and other security vulnerabilities. It was developed by Niels Provos and runs on various Unix-like operating systems.",
+   "missing": false,
+   "qid": "Q7663906",
+   "redirects": {},
+   "title": "Systrace",
+   "wikidata": []
+  },
+  "TUN/TAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>TUN</b> and <b>TAP</b> are kernel virtual network devices. Being network devices supported entirely in software, they differ from ordinary network devices which are backed by physical network adapters.",
+   "missing": false,
+   "qid": "Q572351",
+   "redirects": {
+    "Macvlan": [
+     "Redirects to sections"
+    ],
+    "TAP (network driver)": [],
+    "Tuntap": []
+   },
+   "title": "TUN/TAP",
+   "wikidata": []
+  },
+  "VMEbus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VMEbus</b> (<b>VERSAmodule Eurocard bus</b> bus) is a computer bus standard physically based on Eurocard sizes.",
+   "missing": false,
+   "qid": "Q1377238",
+   "redirects": {
+    "Jack Kister": [],
+    "VERSAbus": [],
+    "VME board": [],
+    "VME bus": [],
+    "VME card": [],
+    "VMEbus International Trade Association": [
+     "Redirects to related topics"
+    ],
+    "Versa Module Eurocard": [],
+    "Versa Module Europa bus": [
+     "Redirects to initialisms"
+    ],
+    "Versabus": []
+   },
+   "title": "VMEbus",
+   "wikidata": []
+  },
+  "Video4Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Video4Linux</b> (<b>V4L</b> for short) is a collection of device drivers and an API for supporting realtime video capture on Linux systems. It supports USB webcams, TV tuners, CSI cameras, and related devices, standardizing their output, so programmers can easily add video support to their applications.",
+   "missing": false,
+   "qid": "Q2297950",
+   "redirects": {
+    "V4L": [],
+    "V4L2": [],
+    "V4l": [
+     "Redirects from abbreviations"
+    ],
+    "Video for linux": [],
+    "Video4linux": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Video4Linux",
+   "wikidata": [
+    "v4l",
+    "v4l2",
+    "libv4l"
+   ]
+  },
+  "VirtIO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Quick Emulator</b> (<b>QEMU</b>) is a free and open-source machine emulator and virtualizer. As a Virtual Machine Monitor (VMM) it supports a number of hypervisors, including the Linux-based Kernel-based Virtual Machine (KVM), Xen, MacOS's HVF, Windows' Hyper-V and a number of others. It is also capable of emulating a number of instruction set architectures on any supported host through its JIT binary translator known as the Tiny Code Generator (TCG). This allows it to emulate full systems or run individual programs compiled for one processor architecture on any other. QEMU supports the emulation of x86, ARM, PowerPC, RISC-V, and many others.",
+   "missing": false,
+   "qid": "Q624699",
+   "redirects": {
+    "KQEMU": [],
+    "Kqemu": [],
+    "QVM86": [],
+    "Qemu": [
+     "Redirects from other capitalisations"
+    ],
+    "Qemu-Launcher": [],
+    "Quemu": [],
+    "Qvm86": [],
+    "Tiny Code Generator": [
+     "Redirects to sections"
+    ],
+    "VirtIO": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "QEMU",
+   "wikidata": [
+    "Quick Emulator"
+   ]
+  },
+  "Virtual console": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>virtual console</b> (<b>VC</b>) – also known as a <b>virtual terminal</b> (<b>VT</b>) – is a conceptual combination of the keyboard and display for a computer user interface. It is a feature of some Unix-like operating systems such as Linux, BSD, illumos, UnixWare, and macOS in which the system console of the computer can be used to switch between multiple virtual consoles to access unrelated user interfaces. Virtual consoles date back at least to Xenix and Concurrent CP/M in the 1980s.",
+   "missing": false,
+   "qid": "Q2386274",
+   "redirects": {
+    "Linux Virtual Consoles": [],
+    "Virtual Terminal Emulator": [],
+    "Virtual console (PC)": [],
+    "Virtual console (computer user-interface)": []
+   },
+   "title": "Virtual console",
+   "wikidata": [
+    "virtual terminal"
+   ]
+  }
+ },
+ "names": {
+  "APM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "APM"
+  },
+  "Character device in Userspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HPET": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "High Precision Event Timer"
+  },
+  "Multimedia Timer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multimedia Timers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "High Precision Event Timer"
+  },
+  "NUL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NUL"
+  },
+  "PS/2 mouse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PS/2 port"
+  },
+  "RTC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RTC"
+  },
+  "The null device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Null device"
+  },
+  "Unix null device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Null device"
+  },
+  "WDT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "WDT"
+  },
+  "\\Device\\Null": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Null device"
+  },
+  "fbdev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names"
+   ],
+   "redirect": true,
+   "to": "Linux framebuffer"
+  },
+  "hardware random number generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hardware random number generator"
+  },
+  "line printer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Line printer"
+  },
+  "standard error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Standard error"
+  },
+  "standard input": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Standard streams"
+  },
+  "standard output": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Standard streams"
+  },
+  "userspace HID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

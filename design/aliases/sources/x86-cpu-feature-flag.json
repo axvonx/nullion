@@ -1,5 +1,610 @@
 {
  "articles": {
+  "3DNow!": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>3DNow!</b> is a deprecated extension to the x86 instruction set developed by Advanced Micro Devices (AMD). It adds single instruction multiple data  (SIMD) instructions to the base x86 instruction set, enabling it to perform vector processing of floating-point vector operations using vector registers. This improvement enhances the performance of many graphics-intensive applications. The first microprocessor to implement 3DNow! was the AMD K6-2, introduced in 1998. In appropriate applications, this enhancement raised the speed by about 2–4 times.",
+   "missing": false,
+   "qid": "Q229427",
+   "redirects": {
+    "3D Now": [],
+    "3DNow": [
+     "Redirects from modifications"
+    ],
+    "3dnow": [],
+    "3dnow!": [
+     "Redirects from other capitalisations"
+    ],
+    "PREFETCHW": []
+   },
+   "title": "3DNow!",
+   "wikidata": []
+  },
+  "AES instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>Advanced Encryption Standard instruction set</b> (<b>AES instruction set</b>) is a set of instructions that are specifically designed to perform AES encryption and decryption operations efficiently. These instructions are typically found in modern processors and can greatly accelerate AES operations compared to software implementations. An AES instruction set includes instructions for key expansion, encryption, and decryption using various key sizes (128-bit, 192-bit, and 256-bit).",
+   "missing": false,
+   "qid": "Q291503",
+   "redirects": {
+    "AES New Instructions": [],
+    "AES acceleration": [],
+    "AES-NI": [
+     "Redirects from initialisms",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "AESDEC": [],
+    "AESDECLAST": [],
+    "AESENC": [],
+    "AESENCLAST": [],
+    "AESIMC": [],
+    "AESKEYGENASSIST": [],
+    "AESNI": []
+   },
+   "title": "AES instruction set",
+   "wikidata": [
+    "AES-NI",
+    "AES New Instructions",
+    "Advanced Encryption Standard New Instructions"
+   ]
+  },
+  "AVX-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AVX-512</b> are 512-bit extensions to the 256-bit Advanced Vector Extensions SIMD instructions for x86 instruction set architecture (ISA) proposed by Intel in July 2013, and first implemented in the 2016 Intel Xeon Phi x200 (Knights Landing), and then later in a number of AMD and other Intel CPUs (see list below). AVX-512 consists of multiple extensions that may be implemented independently. This policy is a departure from the historical requirement of implementing the entire instruction block. Only the core extension AVX-512F (AVX-512 Foundation) is required by all AVX-512 implementations.",
+   "missing": false,
+   "qid": "Q16987723",
+   "redirects": {
+    "AVX3": [],
+    "AVX512": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Advanced Vector Extensions 512": [],
+    "GFNI": [],
+    "GFNI instruction set": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Intel AVX512": [],
+    "VNNI": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Vector Neural Network Instructions": []
+   },
+   "title": "AVX-512",
+   "wikidata": []
+  },
+  "Advanced Matrix Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Advanced Matrix Extensions</b> (<b>AMX</b>), also known as <b>Intel Advanced Matrix Extensions</b> (<b>Intel AMX</b>), are extensions to the x86 instruction set architecture (ISA) for microprocessors from Intel designed to work on matrices to accelerate artificial intelligence (AI) and machine learning (ML) workloads. They perform  matrix multiplication  at the hardware level, making them apt for problems and algorithms that use matrix multiplication as their core.",
+   "missing": false,
+   "qid": "Q96737629",
+   "redirects": {},
+   "title": "Advanced Matrix Extensions",
+   "wikidata": [
+    "AMX",
+    "Intel AMX",
+    "AMX Architecture"
+   ]
+  },
+  "Advanced Programmable Interrupt Controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Advanced Programmable Interrupt Controller</b> (<b>APIC</b>) is a family of programmable interrupt controllers developed by Intel. As its name suggests, the APIC is more advanced than Intel's 8259 Programmable Interrupt Controller (PIC), particularly enabling the construction of multiprocessor systems. It is one of several architectural designs intended to solve interrupt routing efficiency issues in multiprocessor computer systems.",
+   "missing": false,
+   "qid": "Q379711",
+   "redirects": {
+    "82489DX": [],
+    "Advanced PIC": [],
+    "I/O APIC": [],
+    "IO-APIC": [],
+    "IOAPIC": [],
+    "Intel APIC Architecture": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Intel APIC architecture": [
+     "Redirects to related topics"
+    ],
+    "LAPIC": [
+     "Redirects from initialisms"
+    ],
+    "Local APIC": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Local Advanced Programmable Interrupt Controller": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "X2APIC": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "XAPIC": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Advanced Programmable Interrupt Controller",
+   "wikidata": [
+    "APIC"
+   ]
+  },
+  "Advanced Vector Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Advanced Vector Extensions</b> (<b>AVX</b>, also known as <b>Gesher New Instructions</b> and then <b>Sandy Bridge New Instructions</b>) are SIMD extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).  They were proposed by Intel in March 2008 and first supported by Intel with the Sandy Bridge microarchitecture shipping in Q1 2011 and later by AMD with the Bulldozer microarchitecture shipping in Q4 2011. AVX provides new features, new instructions, and a new coding scheme.",
+   "missing": false,
+   "qid": "Q17600",
+   "redirects": {
+    "AVX-10": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "AVX-128": [
+     "Redirects to sections"
+    ],
+    "AVX-IFMA": [],
+    "AVX-VNNI": [],
+    "AVX1": [
+     "Redirects to sections"
+    ],
+    "AVX10": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "AVX10.1": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "AVX10.2": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "AVX2": [
+     "Redirects from initialisms"
+    ],
+    "Advanced Vector Extensions 2": [],
+    "Haswell New Instructions": [
+     "Redirects to sections"
+    ],
+    "YMM0 register": [
+     "Redirects to related topics"
+    ],
+    "YMM1 register": [
+     "Redirects to related topics"
+    ],
+    "YMM10 register": [
+     "Redirects to related topics"
+    ],
+    "YMM11 register": [
+     "Redirects to related topics"
+    ],
+    "YMM12 register": [
+     "Redirects to related topics"
+    ],
+    "YMM13 register": [
+     "Redirects to related topics"
+    ],
+    "YMM14 register": [
+     "Redirects to related topics"
+    ],
+    "YMM15 register": [
+     "Redirects to related topics"
+    ],
+    "YMM2 register": [
+     "Redirects to related topics"
+    ],
+    "YMM3 register": [
+     "Redirects to related topics"
+    ],
+    "YMM4 register": [
+     "Redirects to related topics"
+    ],
+    "YMM5 register": [
+     "Redirects to related topics"
+    ],
+    "YMM6 register": [
+     "Redirects to related topics"
+    ],
+    "YMM7 register": [
+     "Redirects to related topics"
+    ],
+    "YMM8 register": [
+     "Redirects to related topics"
+    ],
+    "YMM9 register": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Advanced Vector Extensions",
+   "wikidata": []
+  },
+  "CLMUL instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Carry-less Multiplication</b> (<b>CLMUL</b>) is an extension to the x86 instruction set used by microprocessors from Intel and AMD which was proposed by Intel in March 2008 and made available in the Intel Westmere processors announced in early 2010. Mathematically, the instruction implements multiplication of polynomials over the  finite field  GF(2) where the bitstring <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo stretchy=\"false\">…</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>63</mn></mrow></msub></mstyle></mrow></math> represents the polynomial <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mi>X</mi><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub><msup><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>63</mn></mrow></msub><msup><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mn>63</mn></mrow></msup></mstyle></mrow></math>. The CLMUL instruction also allows a more efficient implementation of the closely related multiplication of larger finite fields GF(2<sup><i>k</i></sup>) than the traditional instruction set.",
+   "missing": false,
+   "qid": "Q5012774",
+   "redirects": {
+    "CLMUL": [],
+    "PCLMULHQLQDQ": [],
+    "PCLMULLQLQDQ": [],
+    "PCLMULQDQ": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "CLMUL instruction set",
+   "wikidata": [
+    "Carry-less Multiplication"
+   ]
+  },
+  "F16C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>F16C</b> (previously/informally known as <b>CVT16</b>) instruction set is an x86 instruction set architecture extension which provides support for converting between half-precision and standard IEEE single-precision floating-point formats.",
+   "missing": false,
+   "qid": "Q5014786",
+   "redirects": {
+    "CVT16 instruction set": []
+   },
+   "title": "F16C",
+   "wikidata": []
+  },
+  "FMA instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>FMA instruction set</b> is an extension to the x86 microprocessor instruction set to perform fused multiply–add (FMA) operations on 128-bit and 256-bit operands. These operations were extended to 512-bit operands by the AVX-512 extension introduced by Intel and later supported by AMD.",
+   "missing": false,
+   "qid": "Q1389239",
+   "redirects": {
+    "FMA3": [],
+    "FMA3 instruction set": [],
+    "FMA4": [],
+    "FMA4 instruction set": []
+   },
+   "title": "FMA instruction set",
+   "wikidata": [
+    "Fused-multiply-add"
+   ]
+  },
+  "Hyper-threading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hyper-threading</b> (officially called <b>Hyper-Threading Technology</b> or <b>HT Technology</b> and abbreviated as <b>HTT</b> or <b>HT</b>) is Intel's proprietary simultaneous multithreading (SMT) implementation used to improve parallelization of computations (doing multiple tasks at once) performed on x86 microprocessors. It was introduced on Xeon server processors in February 2002 and on Pentium 4 desktop processors in November 2002. Since then, Intel has included this technology in Itanium, Atom, and Core series CPUs, among others.",
+   "missing": false,
+   "qid": "Q830955",
+   "redirects": {
+    "Ht technology": [],
+    "Hyper Threading": [],
+    "Hyper threading": [],
+    "Hyper-Threading": [
+     "Redirects from other capitalisations"
+    ],
+    "Hyper-Threading Technology": [],
+    "Hyper-threaded": [],
+    "HyperThreading": [],
+    "Hypertheading": [],
+    "Hyperthread": [],
+    "Hyperthreaded": [],
+    "Hyperthreading": [
+     "Redirects from modifications"
+    ],
+    "Hyperthreads": []
+   },
+   "title": "Hyper-threading",
+   "wikidata": [
+    "Hyper-Threading Technology",
+    "HTT",
+    "HT",
+    "Hyperthreading",
+    "Intel HT"
+   ]
+  },
+  "Intel 5-level paging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intel 5-level paging</b>, referred to simply as <i>5-level paging</i> in Intel documents, is a processor extension for the x86-64 line of processors. It extends the size of virtual addresses from 48 bits to 57 bits by adding an additional level to x86-64's multilevel page tables, increasing the addressable virtual memory from 256 TiB to 128 PiB. The extension was first implemented in the Ice Lake processors.",
+   "missing": false,
+   "qid": "Q54958906",
+   "redirects": {
+    "5-level paging": [
+     "Redirects from alternative names"
+    ],
+    "Intel LA57": [],
+    "LA57": []
+   },
+   "title": "Intel 5-level paging",
+   "wikidata": []
+  },
+  "Intel ADX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intel ADX</b> (<b>Multi-Precision Add-Carry Instruction Extensions</b>) is Intel's arbitrary-precision arithmetic extension to the x86 instruction set architecture (ISA).  Intel ADX was first supported in the Broadwell microarchitecture.",
+   "missing": false,
+   "qid": "Q16936905",
+   "redirects": {
+    "Intel ADX (Multi-Precision Add-Carry Instruction Extensions)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Multi-Precision Add-Carry Instruction Extensions": []
+   },
+   "title": "Intel ADX",
+   "wikidata": [
+    "Intel Multi-Precision Add-Carry Instruction Extensions",
+    "ADX",
+    "Multi-Precision Add-Carry Instruction Extensions"
+   ]
+  },
+  "Intel SHA extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>SHA instruction set</b> is a set of extensions to the ARM, Power, RISC-V and x86 instruction set architecture which support hardware acceleration of the Secure Hash Algorithm (SHA) family.",
+   "missing": false,
+   "qid": "Q16965123",
+   "redirects": {
+    "Intel SHA Extensions": [
+     "Redirects from moves"
+    ],
+    "Intel SHA extensions": [
+     "Redirects from moves"
+    ],
+    "SHA-NI": []
+   },
+   "title": "SHA instruction set",
+   "wikidata": []
+  },
+  "MMX (instruction set)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MMX</b> is a <i>single instruction, multiple data</i> (SIMD) instruction set architecture extension* designed by Intel, introduced on January 8, 1997 with its Pentium P5 (microarchitecture) based line of microprocessors, named \"Pentium with MMX Technology\". It developed out of a similar unit introduced on the Intel i860, and earlier the Intel i750 video pixel processor. MMX is a processor supplementary capability  that is supported on IA-32 processors by Intel and other vendors as of 1997. AMD also added MMX instruction set in its K6 processor.",
+   "missing": false,
+   "qid": "Q904336",
+   "redirects": {
+    "IwMMXt": [],
+    "MM0": [
+     "Redirects to sections"
+    ],
+    "MM0 register": [
+     "Redirects to sections"
+    ],
+    "MM1 register": [
+     "Redirects to sections"
+    ],
+    "MM2 register": [
+     "Redirects to sections"
+    ],
+    "MM3 register": [
+     "Redirects to sections"
+    ],
+    "MM4 register": [
+     "Redirects to sections"
+    ],
+    "MM5 register": [
+     "Redirects to sections"
+    ],
+    "MM6 register": [
+     "Redirects to sections"
+    ],
+    "MM7 register": [
+     "Redirects to sections"
+    ],
+    "Matrix Maths Extensions": [],
+    "Wireless MMX": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "MMX (instruction set)",
+   "wikidata": []
+  },
+  "Machine Check Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Machine Check Architecture</b> (<b>MCA</b>) is an Intel and AMD mechanism in which the CPU reports hardware errors to the operating system.",
+   "missing": false,
+   "qid": "Q6723705",
+   "redirects": {
+    "Machine check architecture": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Machine Check Architecture",
+   "wikidata": []
+  },
+  "Memory type range register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Memory type range registers</b> (<b>MTRRs</b>) are a set of processor supplementary capability control registers that provide system software with control of how accesses to memory ranges by the CPU are cached.  It uses a set of programmable model-specific registers (MSRs) which are special registers provided by most modern CPUs.  Possible access modes to memory ranges can be uncached, write-through, write-combining, write-protect, and write-back.  In write-back mode, writes are written to the CPU's cache and the cache is marked dirty, so that its contents are written to memory later.",
+   "missing": false,
+   "qid": "Q3502679",
+   "redirects": {
+    "Fixed-range MTRR": [
+     "Redirects to sections"
+    ],
+    "Memory Type Range Register": [
+     "Redirects from other capitalisations"
+    ],
+    "Memory Type Range Registers": [],
+    "Memory type range registers": [],
+    "Variable-range MTRR": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Memory type range register",
+   "wikidata": [
+    "MTRR"
+   ]
+  },
+  "NX bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>NX bit</b> (<b>no-execute bit</b>) is a processor feature that separates areas of a virtual address space (the memory layout a program uses) into sections for storing data or program instructions. An operating system supporting the NX bit can mark certain areas of the virtual address space as non-executable, preventing the processor from running any code stored there. This technique, known as executable-space protection or Write XOR Execute, protects computers from malicious software that attempts to insert harmful code into another program’s data storage area and execute it, such as in a buffer overflow attack.",
+   "missing": false,
+   "qid": "Q911952",
+   "redirects": {
+    "Enhanced Virus Protection": [],
+    "Execute disable": [
+     "Redirects from alternative names"
+    ],
+    "Execute disable bit": [
+     "Redirects from alternative names"
+    ],
+    "Execute inhibit": [
+     "Redirects from alternative names"
+    ],
+    "Execute inhibit bit": [
+     "Redirects from alternative names"
+    ],
+    "Execute never": [
+     "Redirects from alternative names"
+    ],
+    "Execute never bit": [
+     "Redirects from alternative names"
+    ],
+    "Hardware execute bit": [],
+    "Hardware execute permission": [],
+    "NX Bit": [
+     "Redirects from other capitalisations"
+    ],
+    "NX Flag": [],
+    "NX flag": [],
+    "NX instruction": [],
+    "No Execute": [],
+    "No Execute bit": [],
+    "No Execute flag": [],
+    "No eXecute": [],
+    "No eXecute bit": [],
+    "No eXecute flag": [],
+    "No execute": [],
+    "No execute bit": [],
+    "No execute flag": [],
+    "No-Execute bit": [],
+    "No-Execute flag": [],
+    "No-eXecute bit": [],
+    "No-eXecute flag": [],
+    "No-execute bit": [
+     "Redirects from long names"
+    ],
+    "No-execute flag": [],
+    "Nx Flag": [],
+    "Nx bit": [
+     "Redirects from other capitalisations"
+    ],
+    "Nx flag": [],
+    "Nx-bit": [],
+    "XD Bit": [],
+    "XD bit": [
+     "Redirects from alternative names"
+    ],
+    "XI bit": [
+     "Redirects from alternative names"
+    ],
+    "XN bit": [
+     "Redirects from alternative names"
+    ],
+    "Xd bit": []
+   },
+   "title": "NX bit",
+   "wikidata": []
+  },
+  "Page Size Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Page Size Extension</b> (<b>PSE</b>) refers to a feature of x86 processors that allows for pages larger than the traditional 4 KiB size. It was introduced in the original Pentium processor, but it was only publicly documented by Intel with the release of the Pentium Pro. The CPUID instruction can be used to identify the availability of PSE on x86 CPUs.",
+   "missing": false,
+   "qid": "Q4046255",
+   "redirects": {
+    "Page Size Extensions": [],
+    "Page-Size Extension": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Page Size Extension",
+   "wikidata": [
+    "PSE"
+   ]
+  },
+  "Page attribute table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>page attribute table</b> (<b>PAT</b>) is a processor supplementary capability extension to the page table format of certain x86 and x86-64 microprocessors.  Like memory type range registers (MTRRs), they allow for fine-grained control over how areas of memory are cached, and are a companion feature to the MTRRs.",
+   "missing": false,
+   "qid": "Q3360422",
+   "redirects": {
+    "Page Allocation Table": [],
+    "Page Attribute Table": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Page attribute table",
+   "wikidata": [
+    "PAT"
+   ]
+  },
+  "Physical Address Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Physical Address Extension</b> (<b>PAE</b>), sometimes referred to as <b>Page Address Extension</b>,\nis a memory management feature for the x86 architecture. PAE was first introduced by Intel in the Pentium Pro, and later by AMD in the Athlon processor. It defines a page table hierarchy of three levels (instead of two), with table entries of 64 bits each instead of 32, allowing these CPUs to directly access a physical address space larger than 4 gigabytes (2<sup>32</sup> bytes).",
+   "missing": false,
+   "qid": "Q1062251",
+   "redirects": {
+    "PAE extension": [],
+    "Page Address Extension": [],
+    "Physical Address Extensions": [],
+    "Physical Addressing Extension": [],
+    "Physical Addressing Extensions": [],
+    "Physical address extension": [
+     "Redirects from other capitalisations"
+    ],
+    "Physical address extensions": [],
+    "Physical addressing extension": [],
+    "Physical addressing extensions": []
+   },
+   "title": "Physical Address Extension",
+   "wikidata": []
+  },
+  "RDRAND": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>RDRAND</code></b> (for \"read random\") is an instruction for returning random numbers from an Intel on-chip hardware random number generator which has been seeded by an on-chip entropy source. It is also known as <b>Intel Secure Key Technology</b>, codenamed <b>Bull Mountain</b>. Intel introduced the feature around 2012, and AMD added support for the instruction in June 2015. <code>RDRAND</code> is available in Ivy Bridge processors and is part of the Intel 64 and IA-32 instruction set architectures.",
+   "missing": false,
+   "qid": "Q7299894",
+   "redirects": {
+    "ARCH RANDOM": [
+     "Redirects from related words"
+    ],
+    "Bull Mountain (instruction)": [
+     "Redirects from former names"
+    ],
+    "CROSSTalk": [
+     "Redirects to sections"
+    ],
+    "Intel Secure Key": [],
+    "RDSEED": [
+     "Redirects to sections"
+    ],
+    "RdRand": [
+     "Redirects from moves"
+    ],
+    "RdSeed": [
+     "Redirects from related words"
+    ],
+    "SRBDS": [
+     "Redirects to sections"
+    ],
+    "Special Register Buffer Data Sampling": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "RDRAND",
+   "wikidata": [
+    "RDSEED"
+   ]
+  },
   "SSE2": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -21,9 +626,1783 @@
     "SSE2",
     "SSE 2"
    ]
+  },
+  "SSE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SSE3</b>, <b>Streaming SIMD Extensions 3</b>, also known by its Intel code name <b>Prescott New Instructions</b> (<b>PNI</b>), is the third iteration of the SSE instruction set for the IA-32 (x86) architecture. Intel introduced SSE3 in 2004 with the Prescott revision of their Pentium 4 and Celeron D CPUs. In April 2005, AMD introduced a subset of SSE3 in revision E (Venice and San Diego) of their Athlon 64 CPUs. The earlier SIMD instruction sets on the x86 platform, from oldest to newest, are MMX, 3DNow! (developed by AMD, no longer supported on newer CPUs), SSE, and SSE2.",
+   "missing": false,
+   "qid": "Q1152888",
+   "redirects": {
+    "Prescott New Instructions": [],
+    "SSE 3": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "SSE3",
+   "wikidata": [
+    "SSE3",
+    "SSE 3"
+   ]
+  },
+  "SSE4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SSE4</b> (<b>Streaming SIMD Extensions 4</b>) is a SIMD CPU instruction set used in the Intel Core microarchitecture and AMD K10 (K8L). It was announced on September 27, 2006, at the Fall 2006 Intel Developer Forum, with vague details in a white paper; more precise details of 47 instructions became available at the Spring 2007 Intel Developer Forum in Beijing, in the presentation.  SSE4 extended the SSE3 instruction set which was released in early 2004. All software using previous Intel SIMD instructions (ex. SSE3) are compatible with modern microprocessors supporting SSE4 instructions. All existing software continues to run correctly without modification on microprocessors that incorporate SSE4, as well as in the presence of existing and new applications that incorporate SSE4.",
+   "missing": false,
+   "qid": "Q6011196",
+   "redirects": {
+    "Gesher New Instructions": [
+     "Redirects from alternative names"
+    ],
+    "HD Boost": [],
+    "POPCNT": [
+     "Redirects to sections"
+    ],
+    "SSE 4": [
+     "Redirects from modifications"
+    ],
+    "SSE 4.1": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "SSE 4.2": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "SSE4.1": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SSE4.2": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "SSE4A": [
+     "Redirects from other capitalisations"
+    ],
+    "SSE4a": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "SSE4",
+   "wikidata": []
+  },
+  "SSSE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Supplemental Streaming SIMD Extensions 3</b> (<b>SSSE3</b> or <b>SSE3S</b>) is a SIMD instruction set created by Intel and is the fourth iteration of the SSE technology.",
+   "missing": false,
+   "qid": "Q1366124",
+   "redirects": {
+    "Merom New Instructions": [],
+    "Supplemental Streaming SIMD Extension 3": [],
+    "Tejas New Instructions": []
+   },
+   "title": "SSSE3",
+   "wikidata": [
+    "SSE3S",
+    "SSSE3",
+    "SSSE 3"
+   ]
+  },
+  "Second Level Address Translation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Second Level Address Translation (SLAT)</b>, also known as <b>nested paging</b>, is a hardware-assisted virtualization technology which makes it possible to avoid the overhead associated with software-managed shadow page tables.",
+   "missing": false,
+   "qid": "Q5421824",
+   "redirects": {
+    "AMD-V Nested Paging": [],
+    "Extended Page Table": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "GMET": [
+     "Redirects from alternative names",
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Intel ept": [],
+    "MBEC": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Mode-based Execution Control": [
+     "Redirects to sections"
+    ],
+    "Nested Page Table": [
+     "Redirects to related topics"
+    ],
+    "Nested Page Tables": [],
+    "Nested paging": [],
+    "Rapid Virtualization Indexing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "SLAT": [
+     "Redirects from acronyms"
+    ],
+    "SLAT-enabled processors": [],
+    "Second-level address translation": []
+   },
+   "title": "Second Level Address Translation",
+   "wikidata": [
+    "SLAT",
+    "nested paging"
+   ]
+  },
+  "Software Guard Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intel Software Guard Extensions</b> (<b>SGX</b>) is a set of instruction codes implementing trusted execution environment that are built into some Intel central processing units (CPUs). They allow user-level and operating system code to define protected private regions of memory, called <i>enclaves</i>. SGX is designed to be useful for implementing secure remote computation, secure web browsing, and digital rights management (DRM). Other applications include concealment of proprietary algorithms and of encryption keys.",
+   "missing": false,
+   "qid": "Q19842961",
+   "redirects": {
+    "Intel SGX": [],
+    "Intel Software Guard Extensions": [
+     "Redirects from long names"
+    ],
+    "Plundervolt": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "SGAxe": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Software Guard Extension": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Software Guard Extensions",
+   "wikidata": [
+    "SGX"
+   ]
+  },
+  "Spectre (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spectre</b> is a class of speculative execution CPU vulnerabilities that involve side-channel attacks, first discovered in 2017. There are multiple variants that affect modern microprocessors capable of performing branch prediction and other forms of speculative execution. On most processors, the speculative execution resulting from a branch misprediction may leave observable side effects that may reveal private data to attackers. For example, if the pattern of memory accesses performed by such speculative execution depends on private data, the resulting state of the data cache constitutes a side-channel through which an attacker may be able to extract information about the private data using a timing attack.",
+   "missing": false,
+   "qid": "Q47037422",
+   "redirects": {
+    "Bounds Check Bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds Check Bypass Store": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass store": [
+     "Redirects to related topics"
+    ],
+    "Branch Target Injection": [
+     "Redirects to related topics"
+    ],
+    "Branch target injection": [
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5715": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5753": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3640": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3693": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "Dynamically Allocated Way Guard": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "GPZ V1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ V2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Retpoline": [
+     "Redirects to related topics"
+    ],
+    "HP PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "Intel SA-00115": [
+     "Redirects to related topics"
+    ],
+    "NetSpectre": [
+     "Redirects to related topics"
+    ],
+    "PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "RSRR": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Read-only Protection Bypass": [
+     "Redirects to related topics"
+    ],
+    "Ret2spec": [
+     "Redirects to related topics"
+    ],
+    "Retpoline": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Retpoline code": [
+     "Redirects to related topics"
+    ],
+    "Retpoline sequence": [
+     "Redirects to related topics"
+    ],
+    "Return trampoline": [
+     "Redirects to related topics"
+    ],
+    "Rogue System Register Read": [
+     "Redirects to related topics"
+    ],
+    "Rogue system register read": [
+     "Redirects to related topics"
+    ],
+    "SA-00115": [
+     "Redirects to related topics"
+    ],
+    "Skyfall (security vulnerability)": [],
+    "Skyfall and Solace": [],
+    "Solace (security vulnerability)": [],
+    "Spectre (security bug)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Spectre (vulnerability)": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 3.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V1.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre attack": [],
+    "Spectre bug": [],
+    "Spectre exploit": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre v5": [
+     "Redirects to related topics"
+    ],
+    "Spectre variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre vulnerability": [],
+    "Spectre-NG": [
+     "Redirects to related topics"
+    ],
+    "Spectre-NG 1": [
+     "Redirects to related topics"
+    ],
+    "Spectre-Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre-V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-class flaw": [
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerabilities": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerability": [
+     "Redirects to related topics"
+    ],
+    "Spectre-ng": [],
+    "Spectre1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre3.1": [
+     "Redirects to related topics"
+    ],
+    "SpectreRSB": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Spectre (security vulnerability)",
+   "wikidata": []
+  },
+  "SpeedStep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Enhanced SpeedStep</b> is a series of dynamic frequency scaling technologies (codenamed <b>Geyserville</b> and including SpeedStep, <b>SpeedStep II</b>, and <b>SpeedStep III</b>) built into some Intel's microprocessors that allow the clock speed of the processor to be dynamically changed (to different <i>P-states</i>) by software. This allows the processor to meet the instantaneous performance needs of the operation being performed, while minimizing power draw and heat generation. EIST (SpeedStep III) was introduced in several Prescott 6 series in the first quarter of 2005, namely the Pentium 4 660. Intel Speed Shift Technology (SST) was introduced with Intel's Skylake microarchitecture.",
+   "missing": false,
+   "qid": "Q1152875",
+   "redirects": {
+    "EIST": [
+     "Redirects from initialisms"
+    ],
+    "Enhanced SpeedStep": [],
+    "Enhanced SpeedStep Technology": [],
+    "Intel Enhanced SpeedStep": [],
+    "Intel Enhanced SpeedStep Technology": [],
+    "Intel SpeedStep Technology": [],
+    "Intel speed step": [],
+    "Intel speedstep": [],
+    "Speed step": [],
+    "SpeedStep Technology": [],
+    "Speedstep": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SpeedStep",
+   "wikidata": [
+    "Intel SpeedStep"
+   ]
+  },
+  "Streaming SIMD Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Streaming SIMD Extensions</b> (<b>SSE</b>) is a single instruction, multiple data (SIMD) instruction set extension to the x86 architecture, designed by Intel and introduced in 1999 in its Pentium III series of central processing units (CPUs) shortly after the appearance of Advanced Micro Devices (AMD's) 3DNow!. SSE contains 70 new instructions (65 unique mnemonics using 70 encodings), most of which work on single precision floating-point data. SIMD instructions can greatly increase performance when exactly the same operations are to be performed on multiple data objects. Typical applications are digital signal processing and graphics processing.",
+   "missing": false,
+   "qid": "Q741291",
+   "redirects": {
+    "Cat my new instructions": [],
+    "Internet Streaming SIMD Extensions": [
+     "Redirects from alternative names"
+    ],
+    "Katmai New Instructions": [],
+    "MXCSR register": [
+     "Redirects to sections"
+    ],
+    "SSE 1": [
+     "Redirects from initialisms",
+     "Redirects from modifications"
+    ],
+    "SSE instructions": [],
+    "SSE1": [],
+    "Screaming SIMD": [],
+    "Streaming SIMD extensions": [],
+    "XMM register": [],
+    "XMM0 register": [
+     "Redirects to sections"
+    ],
+    "XMM1 register": [
+     "Redirects to sections"
+    ],
+    "XMM10 register": [
+     "Redirects to sections"
+    ],
+    "XMM11 register": [
+     "Redirects to sections"
+    ],
+    "XMM12 register": [
+     "Redirects to sections"
+    ],
+    "XMM13 register": [
+     "Redirects to sections"
+    ],
+    "XMM14 register": [
+     "Redirects to sections"
+    ],
+    "XMM15 register": [
+     "Redirects to sections"
+    ],
+    "XMM2 register": [
+     "Redirects to sections"
+    ],
+    "XMM3 register": [
+     "Redirects to sections"
+    ],
+    "XMM4 register": [
+     "Redirects to sections"
+    ],
+    "XMM5 register": [
+     "Redirects to sections"
+    ],
+    "XMM6 register": [
+     "Redirects to sections"
+    ],
+    "XMM7 register": [
+     "Redirects to sections"
+    ],
+    "XMM8 register": [
+     "Redirects to sections"
+    ],
+    "XMM9 register": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Streaming SIMD Extensions",
+   "wikidata": [
+    "Internet Streaming SIMD Extensions",
+    "SSE",
+    "ISSE",
+    "Streaming_SIMD_Extensions"
+   ]
+  },
+  "Supervisor Mode Access Prevention": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Supervisor Mode Access Prevention</b> (<b>SMAP</b>) is a feature of some CPU implementations such as the Intel Broadwell microarchitecture that allows supervisor mode programs to optionally set user-space memory mappings so that access to those mappings from supervisor mode will cause a trap. This makes it harder for malicious programs to \"trick\" the kernel into using instructions or data from a user-space program.",
+   "missing": false,
+   "qid": "Q25021295",
+   "redirects": {
+    "Supervisor mode access prevention": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Supervisor Mode Access Prevention",
+   "wikidata": []
+  },
+  "Supervisor Mode Execution Prevention": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>control register</b> is a processor register that changes or controls the general behavior of a CPU or other digital device. Common tasks performed by control registers include interrupt control, switching the addressing mode, paging control, and coprocessor control.",
+   "missing": false,
+   "qid": "Q5165884",
+   "redirects": {
+    "CR0": [],
+    "CR0 register": [
+     "Redirects to sections"
+    ],
+    "CR1 register": [
+     "Redirects to sections"
+    ],
+    "CR2 register": [
+     "Redirects to sections"
+    ],
+    "CR3 register": [
+     "Redirects to sections"
+    ],
+    "CR4 register": [
+     "Redirects to sections"
+    ],
+    "CR5 register": [
+     "Redirects to sections"
+    ],
+    "CR6 register": [
+     "Redirects to sections"
+    ],
+    "CR7 register": [
+     "Redirects to sections"
+    ],
+    "Control Register": [
+     "Redirects from other capitalisations"
+    ],
+    "Control Registers": [
+     "Redirects from merges"
+    ],
+    "Control registers": [],
+    "Cr0": [],
+    "EFER": [],
+    "FSGSBASE": [
+     "Redirects to sections"
+    ],
+    "Supervisor Mode Execution Prevention": [],
+    "Supervisor mode execution protection": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Control register",
+   "wikidata": []
+  },
+  "Time Stamp Counter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Time Stamp Counter</b> (<b>TSC</b>) is a 64-bit register present on all x86 processors since the Pentium. It counts the number of CPU cycles since its reset. The instruction <code>RDTSC</code> returns the TSC in EDX:EAX. In x86-64 mode, <code>RDTSC</code> also clears the upper 32 bits of RAX and RDX. Its opcode is <code>0F 31</code>. Pentium competitors such as the Cyrix 6x86 did not always have a TSC and may consider <code>RDTSC</code> an illegal instruction. Cyrix included a Time Stamp Counter in their MII.",
+   "missing": false,
+   "qid": "Q3415128",
+   "redirects": {
+    "RDTSC": [
+     "Redirects from subtopics"
+    ],
+    "Rdtsc": [
+     "Redirects from other capitalisations"
+    ],
+    "Read time stamp counter": []
+   },
+   "title": "Time Stamp Counter",
+   "wikidata": []
+  },
+  "Transactional Synchronization Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Transactional Synchronization Extensions</b> (<b>TSX</b>), also called <b>Transactional Synchronization Extensions New Instructions</b> (<b>TSX-NI</b>), is an extension to the x86 instruction set architecture (ISA) that adds hardware transactional memory support, speeding up execution of multi-threaded software through lock elision.  According to different benchmarks, TSX/TSX-NI can provide around 40% faster applications execution in specific workloads, and 4–5 times more database transactions per second (TPS).",
+   "missing": false,
+   "qid": "Q7833723",
+   "redirects": {
+    "Hardware Lock Elision": [],
+    "Intel TSX": [],
+    "Restricted Transactional Memory": [],
+    "TSX-NI": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Transactional Synchronization Extensions",
+   "wikidata": [
+    "TSX"
+   ]
+  },
+  "Trust Domain Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intel Trust Domain Extensions</b> (<b>Intel</b> <b>TDX</b>) is a CPU-level technology proposed by Intel in May 2021 for implementing a trusted execution environment in which virtual machines (called \"Trust Domains\", or TDs) are hardware-isolated from the host's Virtual Machine Monitor (VMM), hypervisor, and other software on the host. This hardware isolation is intended to prevent threat actors with administrative access or physical access to the virtual machine host from compromising aspects of the TD virtual machine's confidentiality and integrity. Intel TDX also supports a remote attestation feature which allows users to determine that a remote system has Intel TDX protections enabled prior to sending it sensitive data.",
+   "missing": false,
+   "qid": "Q123515791",
+   "redirects": {
+    "Intel TDX": []
+   },
+   "title": "Trust Domain Extensions",
+   "wikidata": []
+  },
+  "Trusted Execution Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intel Trusted Execution Technology</b> (<b>Intel TXT</b>, formerly known as <b>LaGrande Technology</b>)  is a computer hardware technology of which the primary goals are:",
+   "missing": false,
+   "qid": "Q744862",
+   "redirects": {
+    "Boot strap processor": [
+     "Redirects to sections"
+    ],
+    "Boot-strap-processor": [
+     "Redirects to sections"
+    ],
+    "Intel La Grande": [],
+    "Intel LaGrande": [],
+    "Intel TXT": [],
+    "LaGrande": [],
+    "LaGrande Technology": [
+     "Redirects from alternative names"
+    ],
+    "Lagrande": [],
+    "PCR7": [
+     "Redirects to related topics"
+    ],
+    "Safer Mode Extensions": [],
+    "Tboot": [
+     "Redirects to sections"
+    ],
+    "Trusted Execution technology": [
+     "Redirects from other capitalisations"
+    ],
+    "Trusted execution": [],
+    "Trusted execution technology": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Trusted Execution Technology",
+   "wikidata": [
+    "Intel Trusted Execution Technology"
+   ]
+  },
+  "VIA PadLock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VIA PadLock</b> is a central processing unit (CPU) instruction set extension to the x86 microprocessor instruction set architecture (ISA) found on processors produced by VIA Technologies and Zhaoxin. Introduced in 2003 with the VIA Centaur CPUs, the additional instructions provide hardware-accelerated random number generation (RNG), Advanced Encryption Standard (AES), SHA-1, SHA256, and Montgomery modular multiplication.",
+   "missing": false,
+   "qid": "Q96413211",
+   "redirects": {},
+   "title": "VIA PadLock",
+   "wikidata": []
+  },
+  "Virtual 8086 mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the 80386 microprocessor and later, <b>virtual 8086 mode</b> (also called <b>virtual real mode</b>, <b>V86-mode</b>, or <b>VM86</b>) allows the execution of real mode applications that are incapable of running directly in protected mode while the processor is running a protected mode operating system. It is a hardware virtualization technique that allowed multiple 8086 processors to be emulated by the 386 chip. It emerged from the painful experiences with the 80286 protected mode, which by itself was not suitable to run concurrent real-mode applications well. John Crawford developed the Virtual Mode bit at the register set, paving the way to this environment.",
+   "missing": false,
+   "qid": "Q1196217",
+   "redirects": {
+    "Intel VME": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Intel Virtual 8086 Mode Enhancements": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Intel Virtual Mode Extensions": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Pentium VME": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Pentium Virtual Mode Extensions": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "V86": [],
+    "V86 mode": [],
+    "V86-mode": [],
+    "VM86": [
+     "Redirects from abbreviations"
+    ],
+    "Virtual 8086 Mode": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual 8086 Mode Enhancements": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Virtual 8086 Mode Extensions": [],
+    "Virtual 8086-mode": [],
+    "Virtual Mode Extensions": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Virtual real mode": [],
+    "Virtual x86 mode": []
+   },
+   "title": "Virtual 8086 mode",
+   "wikidata": [
+    "virtual real mode",
+    "V86-mode",
+    "VM86"
+   ]
+  },
+  "X86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>x86</b> (also known as <b>80x86</b> or the <b>8086 family</b>) is a family of complex instruction set computer (CISC) instruction set architectures initially developed by Intel, based on the 8086 microprocessor and its 8-bit-external-bus variant, the 8088. The 8086 was introduced in 1978 as a fully 16-bit extension of Intel's 8-bit 8080 microprocessor, with memory segmentation as a solution for addressing more memory than can be covered by a plain 16-bit address. The term \"x86\" came into being because the names of several successors to Intel's 8086 processor end in \"86\", including the 80186, 80286, 80386 and 80486. Colloquially, their names were \"186\", \"286\", \"386\" and \"486\".",
+   "missing": false,
+   "qid": "Q182933",
+   "redirects": {
+    "80786": [],
+    "8086 family": [
+     "Redirects from alternative names"
+    ],
+    "80x86": [
+     "Redirects from alternative names"
+    ],
+    "8x86": [],
+    "AH register": [],
+    "AL register": [],
+    "AX register": [],
+    "Accumulator eXtended": [],
+    "Advanced Performance Extensions": [
+     "Redirects to initialisms",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Advanced performance extensions": [
+     "Redirects from miscapitalisations"
+    ],
+    "BH register": [],
+    "BL register": [],
+    "BP register": [
+     "Redirects to sections"
+    ],
+    "BX register": [],
+    "Base pointer": [],
+    "CH register": [],
+    "CL register": [],
+    "CS register": [],
+    "CX register": [],
+    "DH register": [],
+    "DI register": [],
+    "DL register": [],
+    "DS register": [],
+    "DX register": [],
+    "Destination index": [],
+    "EAX register": [
+     "Redirects to sections"
+    ],
+    "EBP register": [
+     "Redirects to sections"
+    ],
+    "EBX register": [
+     "Redirects to sections"
+    ],
+    "ECX register": [
+     "Redirects to sections"
+    ],
+    "EDI register": [
+     "Redirects to sections"
+    ],
+    "EDX register": [
+     "Redirects to sections"
+    ],
+    "EIP register": [
+     "Redirects to sections"
+    ],
+    "ES register": [],
+    "ESI register": [
+     "Redirects to sections"
+    ],
+    "ESP register": [
+     "Redirects to sections"
+    ],
+    "FS register": [],
+    "GDTR register": [
+     "Redirects to sections"
+    ],
+    "GS register": [],
+    "IA 32": [],
+    "IAPX 86 series": [],
+    "IDTR register": [
+     "Redirects to sections"
+    ],
+    "IP register": [],
+    "Intel 16": [],
+    "Intel 80786": [],
+    "Intel 80x86": [
+     "Redirects from long names"
+    ],
+    "Intel clone": [
+     "Redirects from alternative names"
+    ],
+    "Intel compatible": [],
+    "Intel x86": [],
+    "Intel-based CPU": [],
+    "Intel-based cpu": [],
+    "Intel-compatible": [],
+    "LDTR register": [
+     "Redirects to sections"
+    ],
+    "RAX register": [
+     "Redirects to sections"
+    ],
+    "RBP register": [
+     "Redirects to sections"
+    ],
+    "RBX register": [
+     "Redirects to sections"
+    ],
+    "RCX register": [
+     "Redirects to sections"
+    ],
+    "RDI register": [
+     "Redirects to sections"
+    ],
+    "RDX register": [
+     "Redirects to sections"
+    ],
+    "RFLAGS register": [
+     "Redirects to sections"
+    ],
+    "RIP register": [
+     "Redirects to sections"
+    ],
+    "RSI register": [
+     "Redirects to sections"
+    ],
+    "RSP register": [
+     "Redirects to sections"
+    ],
+    "SI register": [],
+    "SS register": [],
+    "Source index": [],
+    "TR register": [
+     "Redirects to sections"
+    ],
+    "X-86": [
+     "Redirects from modifications"
+    ],
+    "X86 Ecosystem Advisory Group": [],
+    "X86 architecture": [
+     "Redirects from more specific names",
+     "Redirects from moves"
+    ],
+    "X86 based": [],
+    "X86 clone": [],
+    "X86 compatible": [],
+    "X86 microprocessor": [],
+    "X86 pro": [],
+    "X86 registers": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "X86-16": [],
+    "X86-S": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "X86-based CPU": [],
+    "X86-based system": [],
+    "X86S": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "X86",
+   "wikidata": [
+    "X86 Architecture"
+   ]
+  },
+  "X87": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>x87</b> is a floating-point-related subset of the x86 architecture instruction set. It originated as an extension of the 8086 instruction set in the form of optional floating-point coprocessors (FPU) that work in tandem with corresponding x86 CPUs. These microchips have names ending in \"87\". This is also known as the NPX (numeric processor extension). Like other extensions to the basic instruction set, x87 instructions are not strictly needed to construct working programs, but provide hardware and microcode implementations of common numerical tasks, allowing these tasks to be performed much faster than corresponding machine code routines can. The x87 instruction set includes instructions for basic floating-point operations such as addition, subtraction and comparison, but also for more complex numerical operations, such as the computation of the tangent function and its inverse, for example.",
+   "missing": false,
+   "qid": "Q291904",
+   "redirects": {
+    "80187": [
+     "Redirects to sections"
+    ],
+    "80287": [],
+    "80287 Microprocessor": [],
+    "80387": [],
+    "80387 Microprocessor": [],
+    "80487": [],
+    "80x87": [],
+    "I287": [],
+    "I387": [],
+    "I487": [],
+    "I487SX": [
+     "Redirects to sections"
+    ],
+    "IAPX 187": [
+     "Redirects from incorrect names",
+     "Redirects to sections"
+    ],
+    "IAPX 287": [
+     "Redirects from incorrect names",
+     "Redirects to sections"
+    ],
+    "Intel 387": [],
+    "Intel 80187": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Intel 80287": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Intel 80387": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Intel 80487": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Intel 80487SX": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Intel 80C187": [
+     "Redirects to sections"
+    ],
+    "Intel 80x87": [],
+    "Numeric processor extension": [],
+    "X87 FPU": []
+   },
+   "title": "X87",
+   "wikidata": []
+  },
+  "XOP instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>XOP</b> (<i>eXtended Operations</i>) instruction set, announced by AMD on May 1, 2009, is an extension to the 128-bit SSE core instructions in the x86 and AMD64 instruction set for the Bulldozer processor core, which was released on October 12, 2011. However AMD removed support for XOP from Zen (microarchitecture) onward.",
+   "missing": false,
+   "qid": "Q8042372",
+   "redirects": {},
+   "title": "XOP instruction set",
+   "wikidata": []
+  },
+  "Zen (first generation)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zen</b> is the first iteration in the Zen family of computer processor microarchitectures from AMD. It was first used with their Ryzen series of CPUs in February 2017. The first Zen-based preview system was demonstrated at E3 2016, and first substantially detailed at an event hosted a block away from the Intel Developer Forum 2016. The first Zen-based CPUs, codenamed \"Summit Ridge\", reached the market in early March 2017, Zen-derived Epyc server processors launched in June 2017 and Zen-based APUs arrived in November 2017.",
+   "missing": false,
+   "qid": "Q19599373",
+   "redirects": {
+    "AMD K17": [],
+    "AMD SEV": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "AMD SME": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "AMD Secure Encrypted Virtualization": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "AMD Secure Memory Encryption": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Secure Encrypted Virtualization": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Secure Memory Encryption": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Zen (first generation microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "Zen 1": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Zen (first generation)",
+   "wikidata": [
+    "AMD Zen",
+    "Zen 1"
+   ]
   }
  },
  "names": {
+  "36-bit Page Size Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "3DNowPrefetch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "80287": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "80287 Microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "80387": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "80387 Microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "80487": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "80x87": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "AES acceleration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AES instruction set"
+  },
+  "AESDEC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AES instruction set"
+  },
+  "AESDECLAST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AES instruction set"
+  },
+  "AESENC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AES instruction set"
+  },
+  "AESENCLAST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AES instruction set"
+  },
+  "AESIMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AES instruction set"
+  },
+  "AESKEYGENASSIST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AES instruction set"
+  },
+  "AMD SME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Zen (first generation)"
+  },
+  "AMD-V Nested Paging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Second Level Address Translation"
+  },
+  "AMX Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 BFloat16": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Length": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-512 Vector Length Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX-IFMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Vector Extensions"
+  },
+  "AVX3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "Advanced Encryption Standard instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Advanced Vector Extensions 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Vector Extensions"
+  },
+  "Advanced Vector Extensions 512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "Bit Manipulation Instruction Set 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bit Manipulation Instruction Set 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bull Mountain": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bull Mountain"
+  },
+  "Bus Lock Detection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CVT16": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CVT16"
+  },
+  "CVT16 instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "F16C"
+  },
+  "Cat my new instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "Enhanced 3DNow!": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Enhanced SpeedStep Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SpeedStep"
+  },
+  "Enhanced Virus Protection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Execute disable bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Execute inhibit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Execute inhibit bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Execute never": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Execute never bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "FMA3 instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FMA instruction set"
+  },
+  "FMA4 instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FMA instruction set"
+  },
+  "Fused-multiply-add": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Geyserville": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Geyserville, California"
+  },
+  "HD Boost": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SSE4"
+  },
+  "HT Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HTT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HTT"
+  },
+  "Hardware execute bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Hardware execute permission": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Hypertheading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hyper-threading"
+  },
+  "Hyperthread": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hyper-threading"
+  },
+  "Hyperthreaded": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hyper-threading"
+  },
+  "Hyperthreads": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hyper-threading"
+  },
+  "I287": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "I387": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "I487": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "ISSE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ISSE"
+  },
+  "Intel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Intel"
+  },
+  "Intel 387": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "Intel 80187": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "X87"
+  },
+  "Intel 80287": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "X87"
+  },
+  "Intel 80x87": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "Intel AVX512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "Intel Advanced Matrix Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Enhanced SpeedStep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SpeedStep"
+  },
+  "Intel Enhanced SpeedStep Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SpeedStep"
+  },
+  "Intel HT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel LA57": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 5-level paging"
+  },
+  "Intel La Grande": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trusted Execution Technology"
+  },
+  "Intel Multi-Precision Add-Carry Instruction Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel SHA Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "SHA instruction set"
+  },
+  "Intel Secure Key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RDRAND"
+  },
+  "Intel Secure Key Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Software Guard Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Software Guard Extensions"
+  },
+  "Intel SpeedStep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel SpeedStep Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SpeedStep"
+  },
+  "Intel Trusted Execution Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Internet Streaming SIMD Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "Invariant Time Stamp Counter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IwMMXt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MMX (instruction set)"
+  },
+  "Katmai New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "LaGrande": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trusted Execution Technology"
+  },
+  "LaGrande Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Trusted Execution Technology"
+  },
+  "MWAIT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Matrix Maths Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MMX (instruction set)"
+  },
+  "Merom New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SSSE3"
+  },
+  "NX instruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "Numeric processor extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "PCLMULHQLQDQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CLMUL instruction set"
+  },
+  "PCLMULLQLQDQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CLMUL instruction set"
+  },
+  "Page Address Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Physical Address Extension"
+  },
+  "Page Allocation Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Page attribute table"
+  },
+  "Physical Addressing Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Physical Address Extension"
+  },
+  "Physical Addressing Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Physical Address Extension"
+  },
+  "RVI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RVI"
+  },
+  "Rapid Virtualization Indexing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Second Level Address Translation"
+  },
+  "Read time stamp counter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Time Stamp Counter"
+  },
+  "Restricted Transactional Memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transactional Synchronization Extensions"
+  },
+  "SLAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms"
+   ],
+   "redirect": true,
+   "to": "Second Level Address Translation"
+  },
+  "SLAT-enabled processors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Second Level Address Translation"
+  },
+  "SSE instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
   "SSE2": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -38,12 +2417,198 @@
    "redirect": true,
    "to": "SSE2"
   },
+  "Safer Mode Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trusted Execution Technology"
+  },
+  "Sandy Bridge New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Screaming SIMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "Secure Memory Encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Zen (first generation)"
+  },
+  "SpeedStep Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SpeedStep"
+  },
   "Streaming SIMD Extensions 2": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "SSE2"
+  },
+  "Streaming SIMD Extensions 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Streaming SIMD Extensions 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Streaming SIMD Extensions 4.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Streaming SIMD Extensions 4.2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Streaming SIMD Extensions 4a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Supplemental SSE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Supplemental Streaming SIMD Extension 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SSSE3"
+  },
+  "Supplemental Streaming SIMD Extensions 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TSX-NI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Transactional Synchronization Extensions"
+  },
+  "Tejas New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SSSE3"
+  },
+  "Transactional Synchronization Extensions New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Trusted execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trusted Execution Technology"
+  },
+  "Vanderpool Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86 virtualization"
+  },
+  "Vector Neural Network Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "X87 FPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X87"
+  },
+  "XI bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "XMM register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "XN bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "no-execute bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "NX bit"
+  },
+  "user_shstk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

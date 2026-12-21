@@ -4,7 +4,7 @@ id: unix-signal · domain: os-systems · status: approved
 
 ## Off-by-one
 - SIGINT | INT (auto)
-- SIGSEGV | SEGV | segmentation fault | segfault | segmentation violation (auto)
+- SIGSEGV | SEGV | segmentation fault | segfault | segmentation violation | access violation | STATUS ACCESS VIOLATION (auto)
 - SIGTERM | TERM (auto)
 - SIGKILL | KILL (auto)
 - SIGABRT | ABRT | SIGIOT | IOT (auto)
@@ -64,7 +64,7 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGRTMIN | RTMIN (auto)
 - SIGVIRT | VIRT (auto)
 - SIGMSG | MSG (auto)
-- SIGSAK | secure attention key (auto)
+- SIGSAK | secure attention key | SAK (auto)
 - SIGINFO (auto)
 - SIGLWP | LWP (auto)
 - SIGXRES (auto)

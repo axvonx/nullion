@@ -1,0 +1,1379 @@
+{
+ "articles": {
+  "Bfloat16 floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>bfloat16</b> (<b>brain floating point</b>) floating-point format is a computer number format occupying 16 bits in computer memory; it represents a wide dynamic range of numeric values by using a floating radix point. This format is a shortened (16-bit) version of the 32-bit IEEE 754 single-precision floating-point format (binary32) with the intent of accelerating machine learning and near-sensor computing. It preserves the approximate dynamic range of 32-bit floating-point numbers by retaining 8 exponent bits, but supports only an 8-bit precision rather than the 24-bit significand of the binary32 format. More so than single-precision 32-bit floating-point numbers, bfloat16 numbers are unsuitable for integer calculations, but this is not their intended use. Bfloat16 is used to reduce the storage requirements and increase the calculation speed of machine learning algorithms.",
+   "missing": false,
+   "qid": "Q54083815",
+   "redirects": {
+    "BF16": [],
+    "Bf16": [],
+    "Bfloat16": [],
+    "Brain floating-point format": []
+   },
+   "title": "Bfloat16 floating-point format",
+   "wikidata": [
+    "bf16",
+    "bfloat16 floating-point format"
+   ]
+  },
+  "Decimal floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Decimal floating-point</b> (<b>DFP</b>) arithmetic refers to both a representation and operations on decimal floating-point numbers. Working directly with decimal (base-10) fractions can avoid the rounding errors that otherwise typically occur when converting between decimal fractions (common in human-entered data, such as measurements or financial information) and binary (base-2) fractions.",
+   "missing": false,
+   "qid": "Q5249173",
+   "redirects": {
+    "64-bit decimal floating-point format": [
+     "Redirects to related topics"
+    ],
+    "96-bit decimal floating-point format": [
+     "Redirects to related topics"
+    ],
+    "Base 10 floating point": [
+     "Redirects to related topics"
+    ],
+    "Base-10 floating point": [
+     "Redirects to related topics"
+    ],
+    "Decimal Floating Point": [
+     "Redirects from other capitalisations"
+    ],
+    "Decimal floating point number system": [
+     "Redirects to related topics"
+    ],
+    "Decimal floating point numbering system": [
+     "Redirects to related topics"
+    ],
+    "Decimal floating-point": [
+     "Redirects from modifications"
+    ],
+    "Decimal floating-point arithmetic": [
+     "Redirects to related topics"
+    ],
+    "Decimal floating-point number": [
+     "Redirects to related topics"
+    ],
+    "Decimal floating-point number system": [
+     "Redirects to related topics"
+    ],
+    "Decimal floating-point numbering system": [
+     "Redirects to related topics"
+    ],
+    "Decimal256": [
+     "Redirects to related topics"
+    ],
+    "Decimal512": [
+     "Redirects to related topics"
+    ],
+    "Radix 10 floating point": [
+     "Redirects to related topics"
+    ],
+    "Radix-10 floating point": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Decimal floating point",
+   "wikidata": [
+    "DFP"
+   ]
+  },
+  "Decimal128 floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>decimal128</b> is a decimal floating-point number format defined by the IEEE 754 Standard for Floating-Point Arithmetic. It is one of the standard's basic interchange formats, designed to offer exact decimal representation with high precision, intended for applications such as financial and tax computations where decimal rounding must be reproduced exactly. Introduced in IEEE 754-2008 and retained in IEEE 754-2019, decimal128 encodes a sign, a base-10 significand, and an exponent into 128 bits (16 bytes). The exponent provides an extremely wide dynamic range, so that 34-digit precision, not range, is the notable characteristic of decimal128.",
+   "missing": false,
+   "qid": "Q5249163",
+   "redirects": {
+    "Decimal128": []
+   },
+   "title": "Decimal128 floating-point format",
+   "wikidata": [
+    "decimal128"
+   ]
+  },
+  "Decimal32 floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>decimal32</b> is a decimal floating-point computer numbering format that occupies 4 bytes (32 bits) in computer memory.",
+   "missing": false,
+   "qid": "Q5249164",
+   "redirects": {
+    "Decimal32": []
+   },
+   "title": "Decimal32 floating-point format",
+   "wikidata": [
+    "decimal32"
+   ]
+  },
+  "Decimal64 floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>decimal64</b> is a decimal floating-point computer number format that occupies 8 bytes (64 bits) in computer memory. The format was formally introduced in the 2008 revision of the IEEE 754 standard, an US norm, 1:1 reflected in the international standard ISO/IEC/IEEE 60559:2011.",
+   "missing": false,
+   "qid": "Q5249165",
+   "redirects": {
+    "Decimal64": []
+   },
+   "title": "Decimal64 floating-point format",
+   "wikidata": [
+    "decimal64"
+   ]
+  },
+  "Double-double arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>quadruple precision</b> (or <b>quad precision</b>) is a binary floating-point–based computer number format that occupies 16 bytes (128 bits) with precision at least twice the 53-bit double precision.",
+   "missing": false,
+   "qid": "Q448573",
+   "redirects": {
+    "128-bit binary floating point format": [
+     "Redirects from alternative names"
+    ],
+    "128-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating point": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating point format": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating-point": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "Binary128": [
+     "Redirects to related topics"
+    ],
+    "Double double arithmetic": [],
+    "Double-double (arithmetic)": [],
+    "Double-double (computing)": [
+     "Redirects to sections"
+    ],
+    "Double-double arithmetic": [
+     "Redirects to sections"
+    ],
+    "Doubledouble arithmetic": [
+     "Redirects to sections"
+    ],
+    "Float128": [
+     "Redirects to related topics"
+    ],
+    "IEEE 754 quadruple-precision floating-point format": [
+     "Redirects to sections"
+    ],
+    "IEEE quad precision": [
+     "Redirects to sections"
+    ],
+    "IEEE quadruple precision": [
+     "Redirects to sections"
+    ],
+    "Quad precision": [],
+    "Quad precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quad precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quad precision floating-point": [
+     "Redirects from alternative names"
+    ],
+    "Quad precision floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision": [
+     "Redirects to related topics"
+    ],
+    "Quad-precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision floating-point": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision": [],
+    "Quadruple precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision floating-point": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision floating-point format": [],
+    "Quadruple-precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple-precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple-precision floating-point": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Quadruple-precision floating-point format",
+   "wikidata": [
+    "binary128",
+    "quad precision",
+    "float128",
+    "f128",
+    "quadruple precision",
+    "128-bit floating point number",
+    "128-bit floating point"
+   ]
+  },
+  "Double-precision floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Double-precision floating-point format</b> (sometimes called <b>FP64</b> or <b>float64</b>) is a floating-point number format, usually occupying 64 bits in computer memory; it represents a wide range of numeric values by using a floating radix point.",
+   "missing": false,
+   "qid": "Q1243369",
+   "redirects": {
+    "64-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "64-bit floating point": [],
+    "64-bit floating point format": [
+     "Redirects to related topics"
+    ],
+    "64-bit floating-point": [],
+    "64-bit floating-point format": [],
+    "9007199254740992": [],
+    "Binary64": [
+     "Redirects to related topics"
+    ],
+    "Double (data type)": [
+     "Redirects from alternative names"
+    ],
+    "Double (type)": [],
+    "Double Precision": [
+     "Redirects from other capitalisations"
+    ],
+    "Double data type": [
+     "Redirects from alternative names"
+    ],
+    "Double float": [],
+    "Double precision": [],
+    "Double precision float": [],
+    "Double precision floating point": [],
+    "Double precision floating-point format": [
+     "Redirects from alternative hyphenations",
+     "Redirects from moves"
+    ],
+    "Double precison": [
+     "Redirects from misspellings"
+    ],
+    "Double-precision": [],
+    "Double-precision floating point": [],
+    "Double-precision floating-point": [],
+    "Dual-precision floating point": [],
+    "FP64": [],
+    "Float64": [
+     "Redirects to related topics"
+    ],
+    "IEEE double": [],
+    "Real*8": []
+   },
+   "title": "Double-precision floating-point format",
+   "wikidata": [
+    "binary64",
+    "double",
+    "FP64",
+    "float64",
+    "f64",
+    "double precision",
+    "FP64 (double)",
+    "64-bit floating point number",
+    "64-bit floating point",
+    "64-bit float"
+   ]
+  },
+  "Extended precision": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Extended precision</b> refers to floating-point number formats that provide greater precision than the basic floating-point formats. Extended-precision formats support a basic format by minimizing roundoff and overflow errors in intermediate values of expressions on the base format.  In contrast to <i>extended precision</i>, arbitrary-precision arithmetic refers to implementations of much larger numeric types (with a storage count that usually is not a power of two) using special software (or, rarely, hardware).",
+   "missing": false,
+   "qid": "Q5421900",
+   "redirects": {
+    "40-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "40-bit floating point format": [
+     "Redirects to related topics"
+    ],
+    "40-bit floating-point format": [],
+    "80-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "80-bit floating point format": [
+     "Redirects to sections"
+    ],
+    "80-bit floating-point format": [],
+    "Double extended precision floating point": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double extended precision floating point format": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double extended precision format": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double extended-precision floating-point": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double extended-precision floating-point format": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double extended-precision format": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double-extended-precision floating-point": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double-extended-precision floating-point format": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Double-extended-precision format": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Extended precision floating point": [
+     "Redirects to related topics"
+    ],
+    "Extended precision floating point format": [
+     "Redirects to related topics"
+    ],
+    "Extended precision format": [
+     "Redirects to related topics"
+    ],
+    "Extended-precision floating-point": [
+     "Redirects to related topics"
+    ],
+    "Extended-precision floating-point format": [
+     "Redirects to related topics"
+    ],
+    "Extended-precision format": [
+     "Redirects to related topics"
+    ],
+    "Float40": [
+     "Redirects to related topics"
+    ],
+    "Float80": [
+     "Redirects to related topics"
+    ],
+    "Float96": [
+     "Redirects to related topics"
+    ],
+    "IEEE double extended precision": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Extended precision",
+   "wikidata": [
+    "Extended precision floating point number"
+   ]
+  },
+  "Half-precision floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Half precision</b> (sometimes called <b>FP16</b> or <b>float16</b>) is a binary floating-point computer number format that occupies 16 bits (two bytes in modern computers) in computer memory. It is intended for storage of floating-point values in applications where higher precision is not essential, in particular image processing and neural networks.",
+   "missing": false,
+   "qid": "Q1994657",
+   "redirects": {
+    "16-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "16-bit floating point format": [
+     "Redirects to related topics"
+    ],
+    "16-bit floating-point format": [],
+    "Binary16": [
+     "Redirects to related topics"
+    ],
+    "FP16": [],
+    "Float16": [
+     "Redirects to related topics"
+    ],
+    "Half float": [],
+    "Half precision": [],
+    "Half precision floating point": [],
+    "Half precision floating-point": [],
+    "Half precision floating-point format": [],
+    "Half-float": [],
+    "Half-precision": [],
+    "Half‐precision floating-point format": [],
+    "IEEE 754-2008 half precision": []
+   },
+   "title": "Half-precision floating-point format",
+   "wikidata": [
+    "binary16"
+   ]
+  },
+  "Hexadecimal floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hexadecimal floating point</b> may refer to:",
+   "missing": false,
+   "qid": "Q66565946",
+   "redirects": {
+    "Base 16 floating point": [
+     "Redirects from ambiguous terms"
+    ],
+    "Base-16 floating point": [
+     "Redirects from ambiguous terms"
+    ],
+    "Hexadecimal floating point (disambiguation)": [
+     "Redirects to disambiguation pages"
+    ],
+    "Hexadecimal floating-point": [
+     "Redirects from ambiguous terms"
+    ],
+    "Hexadecimal floating-point arithmetic": [
+     "Redirects from ambiguous terms"
+    ],
+    "Hexadecimal floating-point arithmetic (disambiguation)": [
+     "Redirects to disambiguation pages"
+    ],
+    "Hexadecimal floating-point number": [
+     "Redirects from ambiguous terms"
+    ],
+    "Radix 16 floating point": [
+     "Redirects from ambiguous terms"
+    ],
+    "Radix-16 floating point": [
+     "Redirects from ambiguous terms"
+    ]
+   },
+   "title": "Hexadecimal floating point",
+   "wikidata": []
+  },
+  "Minifloat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>minifloats</b> are floating-point values represented with very few bits. This reduced precision makes them ill-suited for general-purpose numerical calculations, but they are useful for special purposes such as:",
+   "missing": false,
+   "qid": "Q449270",
+   "redirects": {
+    "8-bit floating point": [],
+    "FP8": [
+     "Redirects from initialisms",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Float8": [],
+    "Microfloat": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Minifloat",
+   "wikidata": [
+    "minifloats",
+    "FP16 (half)"
+   ]
+  },
+  "Octuple-precision floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>octuple precision</b> is a binary floating-point-based computer number format that occupies 32 bytes (256 bits) in computer memory. This 256-bit octuple precision is for applications requiring results in higher than quadruple precision.",
+   "missing": false,
+   "qid": "Q25109769",
+   "redirects": {
+    "256-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "256-bit floating point format": [
+     "Redirects to related topics"
+    ],
+    "256-bit floating-point format": [],
+    "Binary 256": [],
+    "Binary256": [],
+    "Float256": [
+     "Redirects to related topics"
+    ],
+    "Oct-precision": [
+     "Redirects to related topics"
+    ],
+    "Oct-precision floating point": [
+     "Redirects to related topics"
+    ],
+    "Octuple arithmetic": [],
+    "Octuple precision": [
+     "Redirects to related topics"
+    ],
+    "Octuple precision floating point": [
+     "Redirects to related topics"
+    ],
+    "Octuple-precision": [],
+    "Octuple-precision arithmetic": [],
+    "Octuple-precision floating": [],
+    "Octuple-precision floating arithmetic": [],
+    "Octuple-precision floating-point arithmetic": [],
+    "Octuple-precision floating-point format arithmetic": []
+   },
+   "title": "Octuple-precision floating-point format",
+   "wikidata": [
+    "binary256"
+   ]
+  },
+  "Quadruple-precision floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>quadruple precision</b> (or <b>quad precision</b>) is a binary floating-point–based computer number format that occupies 16 bytes (128 bits) with precision at least twice the 53-bit double precision.",
+   "missing": false,
+   "qid": "Q448573",
+   "redirects": {
+    "128-bit binary floating point format": [
+     "Redirects from alternative names"
+    ],
+    "128-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating point": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating point format": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating-point": [
+     "Redirects from alternative names"
+    ],
+    "128-bit floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "Binary128": [
+     "Redirects to related topics"
+    ],
+    "Double double arithmetic": [],
+    "Double-double (arithmetic)": [],
+    "Double-double (computing)": [
+     "Redirects to sections"
+    ],
+    "Double-double arithmetic": [
+     "Redirects to sections"
+    ],
+    "Doubledouble arithmetic": [
+     "Redirects to sections"
+    ],
+    "Float128": [
+     "Redirects to related topics"
+    ],
+    "IEEE 754 quadruple-precision floating-point format": [
+     "Redirects to sections"
+    ],
+    "IEEE quad precision": [
+     "Redirects to sections"
+    ],
+    "IEEE quadruple precision": [
+     "Redirects to sections"
+    ],
+    "Quad precision": [],
+    "Quad precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quad precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quad precision floating-point": [
+     "Redirects from alternative names"
+    ],
+    "Quad precision floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision": [
+     "Redirects to related topics"
+    ],
+    "Quad-precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision floating-point": [
+     "Redirects from alternative names"
+    ],
+    "Quad-precision floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision": [],
+    "Quadruple precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision floating-point": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple precision floating-point format": [],
+    "Quadruple-precision floating point": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple-precision floating point format": [
+     "Redirects from alternative names"
+    ],
+    "Quadruple-precision floating-point": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Quadruple-precision floating-point format",
+   "wikidata": [
+    "binary128",
+    "quad precision",
+    "float128",
+    "f128",
+    "quadruple precision",
+    "128-bit floating point number",
+    "128-bit floating point"
+   ]
+  },
+  "RGBE image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RGBE</b> or <b>Radiance HDR</b> is an image format invented by Gregory Ward Larson for the Radiance rendering system. It stores pixels as one byte each for RGB (red, green, and blue) values with a one byte shared exponent. Thus it stores four bytes per pixel.",
+   "missing": false,
+   "qid": "Q3928271",
+   "redirects": {
+    "Radiance HDR": [],
+    "Rgb exponent": []
+   },
+   "title": "RGBE image format",
+   "wikidata": [
+    "Radiance RGBE",
+    ".hdr",
+    "Radiance HDR",
+    "RGBE",
+    "Radiance Picture",
+    ".rgbe",
+    ".xyze",
+    ".pic",
+    ".rad",
+    "Radiance RGBE image format"
+   ]
+  },
+  "Single-precision floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Single-precision floating-point format</b> (sometimes called <b>FP32</b>, <b>float32</b>, or <b>float</b>) is a computer number format, usually occupying 32 bits in computer memory; it represents a wide range of numeric values by using a floating radix point.",
+   "missing": false,
+   "qid": "Q1307173",
+   "redirects": {
+    "32-bit binary floating-point format": [
+     "Redirects from alternative names"
+    ],
+    "32-bit floating point": [],
+    "32-bit floating point format": [
+     "Redirects to related topics"
+    ],
+    "32-bit floating-point format": [],
+    "Binary32": [
+     "Redirects to related topics"
+    ],
+    "FP32": [],
+    "Float32": [
+     "Redirects to related topics"
+    ],
+    "Single Precision": [
+     "Redirects from other capitalisations"
+    ],
+    "Single data type": [],
+    "Single float": [],
+    "Single precision": [],
+    "Single precision float": [],
+    "Single precision floating-point format": [],
+    "Single-precision": [
+     "Redirects from short names"
+    ],
+    "Single-precision floating point": [
+     "Redirects from less specific names"
+    ],
+    "Single-precision floating-point": [
+     "Redirects from less specific names"
+    ]
+   },
+   "title": "Single-precision floating-point format",
+   "wikidata": [
+    "single",
+    "f32",
+    "single precision",
+    "32-bit floating point number",
+    "32-bit floating point",
+    "32-bit float",
+    "FP32"
+   ]
+  },
+  "TensorFloat-32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TensorFloat-32</b> (<b>TF32</b>) is a numeric floating point format designed for Tensor Core running on certain Nvidia GPUs. It was first implemented in the Ampere architecture. TensorFloat-32 combines the 8-bit exponent size of IEEE single precision with the 10-bit mantissa size of half precision for a total of 19 bits per number. It is comparable to the bfloat16 format, which uses a 7-bit mantissa.",
+   "missing": false,
+   "qid": "Q126391625",
+   "redirects": {
+    "TF32": [
+     "Redirects from abbreviations"
+    ]
+   },
+   "title": "TensorFloat-32",
+   "wikidata": []
+  },
+  "Unum (number format)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unums</b> (<i>universal numbers</i>) are a family of number formats and arithmetic for implementing real numbers on a computer, proposed by John L. Gustafson in 2015. They are designed as an alternative to the ubiquitous IEEE 754 floating-point standard. The latest version is known as <i>posits</i>.",
+   "missing": false,
+   "qid": "Q25211958",
+   "redirects": {
+    "Arbitrary subset SORN": [
+     "Redirects to related topics"
+    ],
+    "Contiguous subset SORN": [
+     "Redirects to related topics"
+    ],
+    "NaR": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Posit (number format)": [
+     "Redirects to related topics"
+    ],
+    "Posit number": [
+     "Redirects to related topics"
+    ],
+    "SORN (number format)": [
+     "Redirects to related topics"
+    ],
+    "SORN arithmetic": [
+     "Redirects to related topics"
+    ],
+    "Set of Real Number": [
+     "Redirects to related topics"
+    ],
+    "U-bound": [
+     "Redirects from alternative spellings",
+     "Redirects to related topics"
+    ],
+    "U-lattice": [
+     "Redirects from alternative spellings",
+     "Redirects to related topics"
+    ],
+    "U-tag": [
+     "Redirects from alternative spellings",
+     "Redirects to related topics"
+    ],
+    "Ubound": [
+     "Redirects to related topics"
+    ],
+    "Ubox (number format)": [
+     "Redirects to related topics"
+    ],
+    "Ulattice": [
+     "Redirects to related topics"
+    ],
+    "Universal numbers (data format)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Unum 1": [
+     "Redirects to related topics"
+    ],
+    "Unum 1.0": [
+     "Redirects to related topics"
+    ],
+    "Unum 2": [
+     "Redirects to related topics"
+    ],
+    "Unum 2.0": [
+     "Redirects to related topics"
+    ],
+    "Unum 3": [
+     "Redirects to related topics"
+    ],
+    "Unum 3.0": [
+     "Redirects to related topics"
+    ],
+    "Unum I": [
+     "Redirects to related topics"
+    ],
+    "Unum II": [
+     "Redirects to related topics"
+    ],
+    "Unum type 1": [
+     "Redirects to related topics"
+    ],
+    "Unum type 2": [
+     "Redirects to related topics"
+    ],
+    "Unum type 3": [
+     "Redirects to related topics"
+    ],
+    "Unum type I": [
+     "Redirects to related topics"
+    ],
+    "Unum type II": [
+     "Redirects to related topics"
+    ],
+    "Unum type III": [
+     "Redirects to related topics"
+    ],
+    "Unums": [
+     "Redirects from plurals"
+    ],
+    "Utag": [
+     "Redirects to related topics"
+    ],
+    "Valid (number format)": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Unum (number format)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  ".hdr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".pic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "Autodesk Softimage"
+  },
+  ".rad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".xyze": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "128-bit binary floating point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Quadruple-precision floating-point format"
+  },
+  "128-bit floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Quadruple-precision floating-point format"
+  },
+  "128-bit floating point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Quadruple-precision floating-point format"
+  },
+  "128-bit floating point number": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "16-bit binary floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Half-precision floating-point format"
+  },
+  "16-bit floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Half-precision floating-point format"
+  },
+  "256-bit binary floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "256-bit floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "32-bit binary floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Single-precision floating-point format"
+  },
+  "32-bit float": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "32-bit floating point number": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "32-bit floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Single-precision floating-point format"
+  },
+  "64-bit binary floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "64-bit float": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "64-bit floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "64-bit floating point number": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "64-bit floating-point format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "68881 extended precision": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "8-bit floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minifloat"
+  },
+  "80-bit extended": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "80-bit extended precision": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "9007199254740992": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "BID": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Bid"
+  },
+  "Cray-1 floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Double data type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "Double double arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadruple-precision floating-point format"
+  },
+  "Double float": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "Double precision float": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "Dual-precision floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "Float8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minifloat"
+  },
+  "Half-float": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Half-precision floating-point format"
+  },
+  "Hexadecimal floating-point arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "Hexadecimal floating point"
+  },
+  "IBM double-double": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IBM hexadecimal extended": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE 754-2008 decimal128": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE 754-2008 half precision": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Half-precision floating-point format"
+  },
+  "IEEE decimal32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE decimal64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Octuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Octuple arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "Octuple-precision arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "Octuple-precision floating": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "Octuple-precision floating arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "Octuple-precision floating-point arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "Octuple-precision floating-point format arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octuple-precision floating-point format"
+  },
+  "Quad-precision floating-point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Quadruple-precision floating-point format"
+  },
+  "R11F_G11F_B10F": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance HDR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RGBE image format"
+  },
+  "Radiance Picture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance RGBE image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Real*8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-precision floating-point format"
+  },
+  "Rgb exponent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RGBE image format"
+  },
+  "S/360 floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SANE extended": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Single data type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Single-precision floating-point format"
+  },
+  "Single float": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Single-precision floating-point format"
+  },
+  "Single precision float": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Single-precision floating-point format"
+  },
+  "System/360 floating point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Type I unum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Type II unum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Universal numbers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "f128": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "f32": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "F32"
+  },
+  "f64": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "F64"
+  },
+  "float128": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Quadruple-precision floating-point format"
+  },
+  "universal number": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Universal number"
+  },
+  "unum type III": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Unum (number format)"
+  }
+ }
+}

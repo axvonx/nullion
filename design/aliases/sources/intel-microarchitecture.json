@@ -1,0 +1,2399 @@
+{
+ "articles": {
+  "Alder Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Alder Lake</b> is Intel's codename for the 12th generation of Intel Core processors based on a hybrid architecture utilizing Golden Cove performance cores and Gracemont efficient cores. It was launched on November 4, 2021. It is fabricated using Intel's Intel 7 process, previously referred to as Intel 10 nm Enhanced SuperFin (10ESF). The 10ESF has a 10–15% boost in performance over the 10SF used in the mobile Tiger Lake processors. Intel officially announced 12th Gen Intel Core CPUs on October 27, 2021, mobile CPUs and non-K series desktop CPUs on January 4, 2022, Alder Lake-P and -U series on February 23, 2022, and Alder Lake-HX series on May 10, 2022.",
+   "missing": false,
+   "qid": "Q96417607",
+   "redirects": {
+    "Alder Lake (microarchitecture)": [],
+    "Alder Lake (microprocessor)": [
+     "Redirects from moves"
+    ],
+    "Alder Lake-S": [
+     "Redirects to sections"
+    ],
+    "Alder lake": [],
+    "Alderlake": [],
+    "Intel 12000": [],
+    "Intel 12th gen": [],
+    "Intel Alder Lake": [],
+    "Intel Thread Director": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Intel alder lake": []
+   },
+   "title": "Alder Lake",
+   "wikidata": [
+    "Alder Lake (microprocessor)",
+    "ADL",
+    "Intel Alder Lake"
+   ]
+  },
+  "Bonnell (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bonnell</b> is a CPU microarchitecture used by Intel Atom processors which can execute up to two instructions per cycle. Like many other x86 microprocessors, it translates x86 instructions (CISC instructions) into simpler internal operations (sometimes referred to as micro-ops, effectively RISC style instructions) prior to execution. The majority of instructions produce one micro-op when translated, with around 4% of instructions used in typical programs producing multiple micro-ops. The number of instructions that produce more than one micro-op is significantly fewer than the P6 and NetBurst microarchitectures. In the Bonnell microarchitecture, internal micro-ops can contain both a memory load and a memory store in connection with an ALU operation, thus being more similar to the x86 level and more powerful than the micro-ops used in previous designs. This enables relatively good performance with only two integer ALUs, and without any instruction reordering, speculative execution or register renaming. A side effect of having no speculative execution is invulnerability against Meltdown and Spectre.",
+   "missing": false,
+   "qid": "Q4942176",
+   "redirects": {
+    "Berryville (SoC)": [
+     "Redirects to embedded anchors"
+    ],
+    "Bonnell microarchitecture": [],
+    "Briarwood (SoC)": [
+     "Redirects to embedded anchors"
+    ],
+    "Cedar Trail-M (microprocessor)": [],
+    "Cedarview (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Centerton (SoC)": [
+     "Redirects to embedded anchors"
+    ],
+    "Centerton (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Cloverview (SoC)": [
+     "Redirects to embedded anchors"
+    ],
+    "Cloverview (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Diamondville (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Groveland (SoC)": [
+     "Redirects to embedded anchors"
+    ],
+    "Intel Bonnell": [],
+    "Lincroft (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Oak Trail": [],
+    "Oaktrail": [],
+    "Penwell (SoC)": [
+     "Redirects to embedded anchors"
+    ],
+    "Penwell (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Pineview (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Saltwell (microarchitecture)": [],
+    "Silverthorne (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Sodaville (SoC)": [
+     "Redirects to embedded anchors"
+    ],
+    "Sodaville (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Stellarton (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Tunnel Creek (microprocessor)": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Bonnell (microarchitecture)",
+   "wikidata": []
+  },
+  "Broadwell (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Broadwell</b> (previously <b>Rockwell</b>) is an CPU microarchitecture designed by Intel, based on the x86-64 instruction set. As a \"tick\" generation of the company's tick–tock model, Broadwell is a die shrink of its predecessor, Haswell, manufactured with the newer 14 nm FinFET process node. Broadwell-based products are marketed as the fifth generation <i>Core</i>, v4-suffixed <i>Xeon</i>, and various models of <i>Pentium</i> and <i>Celeron</i>. Like some of the previous tick-tock iterations, Broadwell did not completely replace the full range of Haswell CPUs, as there were no low-end desktop CPUs based on Broadwell. The microarchitecture also introduced the <i>Core M</i> processor branding for the first time.",
+   "missing": false,
+   "qid": "Q764978",
+   "redirects": {
+    "Broadwell (CPU)": [
+     "Redirects from incorrect names",
+     "Redirects from moves"
+    ],
+    "Broadwell (Microarchitecture)": [
+     "Redirects from other capitalisations"
+    ],
+    "Broadwell µarch": [],
+    "Broadwell-C": [
+     "Redirects to sections"
+    ],
+    "Broadwell-E": [],
+    "Broadwell-EP": [
+     "Redirects to sections"
+    ],
+    "Broadwell-EX": [
+     "Redirects to sections"
+    ],
+    "Broadwell-H": [
+     "Redirects to sections"
+    ],
+    "Broadwell-K": [
+     "Redirects to sections"
+    ],
+    "Broadwell-U": [
+     "Redirects to sections"
+    ],
+    "Broadwell-Y": [
+     "Redirects to sections"
+    ],
+    "Core i7-6800K": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Core i7-6850K": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Core i7-6900K": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Core i7-6950X": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Core-M": [
+     "Redirects to sections"
+    ],
+    "Intel 5th gen": [],
+    "Intel Broadwell": [],
+    "Intel Broadwell (microarchitecture)": [],
+    "Intel Core i7-6800K": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Intel Core i7-6850K": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Intel Core i7-6900K": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Intel Core i7-6950X": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "List of Broadwell processors": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Rockwell (microarchitecture)": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Broadwell (microarchitecture)",
+   "wikidata": [
+    "BDW"
+   ]
+  },
+  "Cascade Lake (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cascade Lake</b> is an Intel codename for a 14 nm server, workstation and enthusiast processor generation, launched in April 2019. In Intel's process–architecture–optimization model, Cascade Lake is an optimization of Skylake. Intel states that this will be their first generation to support 3D XPoint-based memory modules. It also features Deep Learning Boost (DPL) instructions and mitigations for Meltdown and Spectre. Intel officially launched new Xeon Scalable SKUs on February 24, 2020.",
+   "missing": false,
+   "qid": "Q55606717",
+   "redirects": {
+    "Cascade Lake (microarchitecture)": [],
+    "Cascade Lake (microprocessor)": [],
+    "Cascade Lake-SP": [
+     "Redirects from alternative names"
+    ],
+    "Cascade Lake-X": [],
+    "Xeon Gold 6252": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Cascade Lake",
+   "wikidata": []
+  },
+  "Coffee Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coffee Lake</b> is Intel's codename for its eighth-generation Core-branded microprocessor family, announced on September 25, 2017. It is manufactured using Intel's second 14 nm process node refinement. Desktop Coffee Lake processors introduced i5 and i7 CPUs featuring six cores (along with hyper-threading in the case of the latter) and Core i3 CPUs with four cores and no hyperthreading.",
+   "missing": false,
+   "qid": "Q27995423",
+   "redirects": {
+    "Coffee Lake (CPU)": [
+     "Redirects from incorrect names"
+    ],
+    "Coffee Lake (microarchitecture)": [],
+    "Coffee Lake (microprocessor)": [],
+    "Coffee Lake Refresh": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Coffee Lake-E": [
+     "Redirects from alternative names"
+    ],
+    "Coffee lake": [],
+    "Coffee lake (microarchitecture)": [],
+    "Coffeelake": [],
+    "I7-9700 CPU": [],
+    "Intel 8th gen": [],
+    "Intel 9th gen": [],
+    "Intel Coffee Lake": []
+   },
+   "title": "Coffee Lake",
+   "wikidata": [
+    "CFL"
+   ]
+  },
+  "Comet Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Comet Lake</b> is Intel's 10th-generation Core-branded processor family. They are manufactured using Intel's third 14 nm Skylake process revision, succeeding the Whiskey Lake U-series mobile processor and Coffee Lake desktop processor families. Intel announced low-power mobile Comet Lake-U CPUs on August 21, 2019, H-series mobile CPUs on April 2, 2020, desktop Comet Lake-S CPUs on April 30, 2020, and Xeon W-1200 series workstation CPUs on May 13, 2020. Comet Lake processors and Ice Lake 10 nm processors are together branded as the Intel \"10th Generation Core\" family. In March 2021, Intel officially launched Comet Lake-Refresh Core i3 and Pentium CPUs on the same day as the 11th Gen Core Rocket Lake launch. The low-power mobile Comet Lake-U Core and Celeron 5205U CPUs were discontinued on July 7, 2021.",
+   "missing": false,
+   "qid": "Q66660880",
+   "redirects": {
+    "Comet Lake (microarchitecture)": [],
+    "Comet Lake (microprocessor)": [
+     "Redirects from moves"
+    ],
+    "Comet Lake-H": [],
+    "Comet Lake-S": [],
+    "Intel 10th gen": [],
+    "Intel Comet Lake": []
+   },
+   "title": "Comet Lake",
+   "wikidata": [
+    "Comet Lake (microprocessor)",
+    "CML"
+   ]
+  },
+  "Cooper Lake (microprocessor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cooper Lake</b> is Intel's codename for the third-generation of their Xeon Scalable processors, developed as the successor to Cascade Lake-SP. Cooper Lake processors are targeted at the 4S and 8S segments of the server market; Ice Lake-SP serves the 1S and 2S segment.",
+   "missing": false,
+   "qid": "Q85754020",
+   "redirects": {
+    "Cooper Lake (microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "List of Intel Cooper Lake-based Xeon microprocessors": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Cooper Lake (microprocessor)",
+   "wikidata": []
+  },
+  "Core 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intel Core 2</b> is a processor family encompassing a range of Intel's mainstream 64-bit x86-64 single-, dual-, and quad-core microprocessors based on the Core microarchitecture. The single- and dual-core models are single-die, whereas the quad-core models comprise two dies, each containing two cores, packaged in a multi-chip module. The Core 2 range is the last flagship range of Intel desktop processors to use a front-side bus (FSB).",
+   "missing": false,
+   "qid": "Q216334",
+   "redirects": {
+    "Core 2": [],
+    "Core 2 duo e8400": [],
+    "Core i2": [
+     "Redirects from incorrect names"
+    ],
+    "Core2": [
+     "Redirects from alternative spacings"
+    ],
+    "Intel Core2": [
+     "Redirects from misspellings"
+    ],
+    "Intel core 2": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Intel Core 2",
+   "wikidata": []
+  },
+  "Emerald Rapids": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Emerald Rapids</b> is the codename for Intel's fifth generation Xeon Scalable server processors based on the Intel 7 node. Emerald Rapids CPUs are designed for data centers; the roughly contemporary Raptor Lake is intended for desktop and mobile usage. Nevine Nassif is a chief engineer for this generation.",
+   "missing": false,
+   "qid": "Q111160258",
+   "redirects": {
+    "Emerald Rapids (microarchitecture)": [],
+    "Emerald Rapids (microprocessor)": [],
+    "Emerald Rapids-SP": [
+     "Redirects from alternative names"
+    ],
+    "Intel Emerald Rapids": []
+   },
+   "title": "Emerald Rapids",
+   "wikidata": []
+  },
+  "Golden Cove": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Golden Cove</b> is a codename for a CPU microarchitecture developed by Intel and released in November 2021. It succeeds four microarchitectures: Sunny Cove, Skylake, Willow Cove, and Cypress Cove. It is fabricated using Intel's Intel 7 process node, previously referred to as 10<span> </span>nm Enhanced SuperFin (10ESF).",
+   "missing": false,
+   "qid": "Q106570713",
+   "redirects": {
+    "Golden Cove (microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "Golden Cove (microprocessor)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Raptor Cove": [
+     "Redirects to sections"
+    ],
+    "Raptor Cove (microarchitecture)": [],
+    "Redwood Cove (microarchitecture)": []
+   },
+   "title": "Golden Cove",
+   "wikidata": []
+  },
+  "Goldmont (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Goldmont</b> is a microarchitecture for low-power Atom, Celeron and Pentium branded processors used in systems on a chip (SoCs) made by Intel. They allow only one thread per core.",
+   "missing": false,
+   "qid": "Q25351469",
+   "redirects": {
+    "Apollo Lake": [
+     "Redirects from alternative names"
+    ],
+    "Goldmont (microarchitecture)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Goldmont",
+   "wikidata": []
+  },
+  "Gracemont (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gracemont</b> is a microarchitecture for low-power processors used in systems on a chip (SoCs) made by Intel, and is the successor to Tremont. Like its predecessor, it is also implemented as low-power cores in a hybrid design of the Alder Lake, Raptor Lake and Raptor Lake Refresh processors.",
+   "missing": false,
+   "qid": "Q104863894",
+   "redirects": {},
+   "title": "Gracemont (microarchitecture)",
+   "wikidata": []
+  },
+  "Haswell (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Haswell</b> is a microarchitecture for central processing units (CPUs) developed by Intel. First released in 2013, Haswell implements the x86-64 instruction set, which is the 64-bit variant of x86. It is the <i>tock</i> part of Intel's Tick–tock model, the stage where new architectural designs are implemented, while inheriting the previous generation's manufacturing process; Haswell chips share the same 22 nm FinFET with its predecessor, Ivy Bridge. Instead, Haswell is focused on microarchitectural improvements. Products based on Haswell were marketed as the <i>4th generation Core</i>, v3-suffixed <i>Xeon</i> processors, and various other models of <i>Pentium</i> and <i>Celeron</i>. The earliest demonstration of Haswell-based chips took place at the 2011 Intel Developer Forum, with products officially announced on June 4, 2013, at that year's Computex Taipei. Commercial sales began for manufacturers and OEMs in mid-2013, and standalone desktop chips in September 2013. Haswell CPUs are compatible with motherboards using Intel series 8, 9, C220 and C610 chipsets.",
+   "missing": false,
+   "qid": "Q59069",
+   "redirects": {
+    "Celeron G1830": [],
+    "Cluster On Die": [
+     "Redirects to embedded anchors"
+    ],
+    "Cluster on die": [
+     "Redirects to embedded anchors"
+    ],
+    "Cluster-on-die": [
+     "Redirects to embedded anchors"
+    ],
+    "Devil's Canyon (CPU)": [
+     "Redirects to sections"
+    ],
+    "Haswell (CPU)": [
+     "Redirects from incorrect names"
+    ],
+    "Haswell Refresh": [
+     "Redirects to sections"
+    ],
+    "Haswell microarchitecture": [],
+    "Haswell refresh": [
+     "Redirects to sections"
+    ],
+    "Haswell µarch": [],
+    "Haswell-E": [
+     "Redirects to sections"
+    ],
+    "Haswell-EN": [],
+    "Haswell-EX": [],
+    "Haswell-WS": [
+     "Redirects to sections"
+    ],
+    "Intel 4th gen": [],
+    "Intel COD": [
+     "Redirects to embedded anchors"
+    ],
+    "Intel Haswell": [],
+    "Intel Haswell (microarchitecture)": [],
+    "Intel Rockwell (microarchitecture)": [],
+    "Intel i5-4590": [],
+    "List of Haswell processors": [
+     "Redirects to sections"
+    ],
+    "NGPTIM": [
+     "Redirects to sections"
+    ],
+    "Pentium Anniversary Edition": [
+     "Redirects to sections"
+    ],
+    "Pentium anniversary edition": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Haswell (microarchitecture)",
+   "wikidata": [
+    "HSW"
+   ]
+  },
+  "I486": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>i486</b> (also known as the <b>80486</b>) is a 32-bit microprocessor introduced by Intel in 1989 as the fourth generation of the x86 processor family. It builds on the i386 architecture with pipelined instruction execution and on-chip cache while maintaining binary compatibility with software for earlier x86 processors.",
+   "missing": false,
+   "qid": "Q213423",
+   "redirects": {
+    "486 (CPU)": [],
+    "486 (Intel)": [],
+    "486 (PC)": [],
+    "486 (computer)": [],
+    "486 (computing)": [],
+    "486 DX": [],
+    "486 SL": [],
+    "486 processor": [],
+    "486DX": [],
+    "486SL": [],
+    "486dx": [],
+    "80-486": [],
+    "80486": [],
+    "80486DX": [],
+    "80486SX": [],
+    "I486DX": [],
+    "I486SL": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "I80486": [],
+    "Intel 486": [
+     "Redirects from short names"
+    ],
+    "Intel 80486": [
+     "Redirects from moves"
+    ],
+    "Intel 80486 (microarchitecture)": [],
+    "Intel 80486DX": [],
+    "Intel 80486SL": [
+     "Redirects from moves"
+    ],
+    "Intel I486": [
+     "Redirects from other capitalisations"
+    ],
+    "Intel i486": [],
+    "Intel i486 (Processor)": [],
+    "Intel i486SL": [],
+    "SL-enhanced 486": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "I486",
+   "wikidata": [
+    "486",
+    "i486",
+    "Intel 486",
+    "486 model",
+    "80486",
+    "486 CPU",
+    "80486 model",
+    "80486 CPU"
+   ]
+  },
+  "Ice Lake (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ice Lake</b> is Intel's codename for the 10th-generation Intel Core mobile and 3rd-generation Xeon Scalable server processors based on the Sunny Cove microarchitecture. Ice Lake represents an Architecture step in Intel's process–architecture–optimization model. Produced on the second generation of Intel's 10 nm process, 10 nm+, Ice Lake is Intel's second microarchitecture to be manufactured on the 10 nm process, following the limited launch of Cannon Lake in 2018. However, Intel altered their naming scheme in 2020 for the 10 nm process. In this new naming scheme, Ice Lake's manufacturing process is called simply 10 nm, without any appended pluses.",
+   "missing": false,
+   "qid": "Q31888920",
+   "redirects": {
+    "Ice Lake (microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "Icelake (CPU)": [
+     "Redirects from incorrect names"
+    ],
+    "Intel Ice Lake (microprocessor)": []
+   },
+   "title": "Ice Lake (microprocessor)",
+   "wikidata": [
+    "ICL"
+   ]
+  },
+  "Ivy Bridge (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ivy Bridge</b> is a 2012 CPU microarchitecture developed by Intel, and is used for third generation Core and Xeon v2-branded processors. As a 22 nm die shrink of its 32 nm predecessor, Sandy Bridge, it is the first Intel product to feature FinFET transistors. Ivy Bridge is the <i>tick</i> in the company's tick–tock model. Ivy Bridge is manufactured mainly as multi-core processors, with number of cores ranging from 1 to up to 15.",
+   "missing": false,
+   "qid": "Q70475",
+   "redirects": {
+    "3210M": [],
+    "IVB (CPU)": [],
+    "IVB (Intel)": [],
+    "IVB µarch": [],
+    "Intel 3rd gen": [],
+    "Intel IVB": [],
+    "Intel Ivy Bridge": [],
+    "Intel Ivy Bridge (microarchitecture)": [
+     "Redirects to embedded anchors"
+    ],
+    "Ivy Bridge (CPU architecture)": [],
+    "Ivy Bridge (CPU)": [
+     "Redirects from incorrect names"
+    ],
+    "Ivy Bridge (Intel)": [],
+    "Ivy Bridge (computer processor)": [],
+    "Ivy Bridge (microprocessor)": [],
+    "Ivy Bridge µarch": [],
+    "Ivy Bridge-EN": [
+     "Redirects to sections"
+    ],
+    "Ivy Bridge-EP": [
+     "Redirects to sections"
+    ],
+    "Ivy Bridge-EX": [
+     "Redirects to sections"
+    ],
+    "List of Ivy Bridge processors": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Ivy Bridge (microarchitecture)",
+   "wikidata": [
+    "IVB"
+   ]
+  },
+  "Kaby Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kaby Lake</b> is Intel's codename for its seventh generation Core-branded microprocessor family announced on August 30, 2016. Like the preceding Skylake, Kaby Lake is produced using a 14 nanometer manufacturing process technology. Breaking with Intel's previous \"tick–tock\" manufacturing and design model, Kaby Lake represents the optimized step of the newer process–architecture–optimization model. Kaby Lake began shipping to manufacturers and OEMs in the second quarter of 2016, with its desktop chips officially launched in January 2017.",
+   "missing": false,
+   "qid": "Q20671116",
+   "redirects": {
+    "Amber Lake (microarchitecture)": [
+     "Redirects to embedded anchors"
+    ],
+    "Amber Lake (microprocessor)": [
+     "Redirects to sections"
+    ],
+    "Intel 7th gen": [],
+    "Intel KBL": [],
+    "Intel Kaby Lake": [],
+    "KBL (CPU)": [],
+    "KBL (Intel)": [],
+    "Kaby Lake (CPU)": [
+     "Redirects from incorrect names"
+    ],
+    "Kaby Lake (microarchitecture)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Kaby Lake (microprocessor)": [],
+    "Kaby Lake R": [
+     "Redirects to sections"
+    ],
+    "Kaby Lake Refresh": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "Kaby Lake µarch": [],
+    "Kaby Lake-G": [],
+    "Kaby Lake-X": [],
+    "Kabylake": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Kaby Lake",
+   "wikidata": [
+    "KBL"
+   ]
+  },
+  "Lion Cove": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lion Cove</b> is a 64-bit x86 CPU core architecture designed by Intel. The Lion Cove core is featured in Core Ultra Series 2 Arrow Lake and Lunar Lake processors.",
+   "missing": false,
+   "qid": "Q131459719",
+   "redirects": {},
+   "title": "Lion Cove",
+   "wikidata": []
+  },
+  "Lunar Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lunar Lake</b> is the codename for Core Ultra 200V Series mobile processors designed by Intel, released in September 2024. It is a successor to Meteor Lake which saw Intel move from monolithic silicon to a disaggregated MCM design.",
+   "missing": false,
+   "qid": "Q106540822",
+   "redirects": {},
+   "title": "Lunar Lake",
+   "wikidata": []
+  },
+  "Meteor Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Meteor Lake</b> is the codename for Core Ultra Series 1 mobile processors, designed by Intel and officially released on December 14, 2023. It is the first generation of Intel mobile processors to use a chiplet architecture which means that the processor is a multi-chip module. Meteor Lake's design effort was led by Tim Wilson.",
+   "missing": false,
+   "qid": "Q97304421",
+   "redirects": {
+    "Intel Meteor Lake": [],
+    "Meteor Lake (microarchitecture)": [],
+    "Meteor lake": [
+     "Redirects from miscapitalisations"
+    ],
+    "Meteorlake": []
+   },
+   "title": "Meteor Lake",
+   "wikidata": [
+    "Intel Meteor Lake",
+    "MTL"
+   ]
+  },
+  "Nehalem (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nehalem</b> <span></span> is the codename for Intel's 45 nm microarchitecture released in November 2008. It was used in the first generation of the Intel Core i5 and i7 processors, and is a major evolution over the older Core microarchitecture, which is used by Core 2 processors and is the previous iteration of the P6 microarchitecture series which started in 1995 with the Pentium Pro. The term \"Nehalem\" comes from the Nehalem River.",
+   "missing": false,
+   "qid": "Q425484",
+   "redirects": {
+    "I986": [],
+    "Intel Nehalem": [],
+    "Intel Nehalem (microarchitecture)": [],
+    "Intel nehalem": [],
+    "Intel nehalem microarchitecture": [],
+    "List of Nehalem processors": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Nehalem (CPU architecture)": [],
+    "Nehalem (processor)": [],
+    "Nehalem microarchitecture": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Nehalem (microarchitecture)",
+   "wikidata": []
+  },
+  "NetBurst": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>NetBurst microarchitecture</b>, called <b>P68</b> inside Intel, was the successor to the P6 microarchitecture in the x86 family of central processing units (CPUs) made by Intel. The first CPU to use this architecture was the Willamette-core Pentium 4, released on November 20, 2000, and the first of the Pentium 4 CPUs; all subsequent Pentium 4 and Pentium D variants have also been based on NetBurst. In mid-2001, Intel released the <i>Foster</i> core, which was also based on NetBurst, thus switching the Xeon CPUs to the new architecture as well. Pentium 4-based Celeron CPUs also use the NetBurst architecture. It was discontinued in 2010 and replaced with the Core microarchitecture based on P6, released in July 2006.",
+   "missing": false,
+   "qid": "Q1062113",
+   "redirects": {
+    "Execution trace cache": [
+     "Redirects to sections"
+    ],
+    "Hyper Pipelined Technology": [
+     "Redirects to sections"
+    ],
+    "I6886": [
+     "Redirects from alternative names"
+    ],
+    "Intel NetBurst": [],
+    "Intel NetBurst (microarchitecture)": [],
+    "Intel P68": [],
+    "Intel P7": [],
+    "Net Burst": [],
+    "NetBurst (microarchitecture)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Netburst": [],
+    "P68 (microarchitecture)": [
+     "Redirects from alternative names"
+    ],
+    "Rapid Execution Engine": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "NetBurst",
+   "wikidata": []
+  },
+  "Nova Lake (microprocessor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nova Lake</b> is a codename for Core Ultra Series 4 desktop and mobile processors developed by Intel. Nova Lake is expected to use a new LGA 1954 socket. The first Nova Lake processors were expected to launch in late 2026.",
+   "missing": false,
+   "qid": "Q136549148",
+   "redirects": {
+    "Nova Lake": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Nova Lake (microprocessor)",
+   "wikidata": [
+    "NVL"
+   ]
+  },
+  "P5 (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Pentium</b> is a 32-bit microprocessor introduced by Intel in 1993 as the fifth generation of the x86 processor family. It was the first processor to use the Pentium brand and succeeded the i486 as Intel's flagship x86 processor. It was also sometimes referred to as the <b>i586</b>. Its microarchitecture was internally designated <b>P5</b>.",
+   "missing": false,
+   "qid": "Q12353724",
+   "redirects": {
+    "586 (CPU)": [],
+    "I586": [
+     "Redirects from alternative names"
+    ],
+    "Intel 80501": [
+     "Redirects from subtopics"
+    ],
+    "Intel 80502": [
+     "Redirects from subtopics"
+    ],
+    "Intel 80503": [
+     "Redirects from subtopics"
+    ],
+    "Intel 80586": [],
+    "Intel P5": [],
+    "Intel P5 (microarchitecture)": [],
+    "Intel Pentium (P5 microarchitecture)": [],
+    "Intel Pentium 1": [],
+    "Intel Pentium I": [],
+    "Intel i586": [],
+    "Original Intel Pentium (P5 microarchitecture)": [],
+    "Original Pentium": [],
+    "P5 (microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "P5 (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "P54C": [],
+    "P54C (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "P54CS (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "P55C": [
+     "Redirects to embedded anchors"
+    ],
+    "P55C (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "P55c processor": [
+     "Redirects to embedded anchors"
+    ],
+    "Pentium 1": [],
+    "Pentium 55C": [
+     "Redirects to embedded anchors"
+    ],
+    "Pentium Classic": [],
+    "Pentium Compatible Processor": [
+     "Redirects from other capitalisations"
+    ],
+    "Pentium I": [],
+    "Pentium MMX": [],
+    "Pentium class": [],
+    "Pentium classic": [],
+    "Pentium clone": [],
+    "Pentium compatible processor": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Pentium mmx": [
+     "Redirects to sections"
+    ],
+    "Pentium p55c": [
+     "Redirects to embedded anchors"
+    ],
+    "Pentium-compatible processor": [],
+    "PentiumMMX": [],
+    "Tillamook (microprocessor)": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Pentium (original)",
+   "wikidata": [
+    "Intel Pentium P5",
+    "P5 (microarchitecture)"
+   ]
+  },
+  "P6 (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>Intel</b> <b>P6</b> is a microarchitecture for central processing units (CPUs), developed and used by Intel, for their Pentium-branded processors. It is the company's sixth major x86 design and the first of the company to support out-of-order execution featuring a 32-bit P6 was first implemented in the Pentium Pro line in 1995, and the Pentium III in 1999; it was partially succeeded by the NetBurst microarchitecture used by the Pentium 4 in 2000, though it continued to be used in new processors through the mid-2000s. Both Pentium 4 and the P6 was succeeded by the 2006 Core microarchitecture, which was derived from the <i>Enhanced Pentium M</i> variant of P6 with added support for 64-bit computing capabilities, NX bit, and SSE3 SIMD instructions.",
+   "missing": false,
+   "qid": "Q1364041",
+   "redirects": {
+    "80686": [],
+    "Enhanced Pentium M (microarchitecture)": [
+     "Redirects to sections"
+    ],
+    "Hexium": [],
+    "I686": [
+     "Redirects from alternative names"
+    ],
+    "I686 architecture": [],
+    "Intel Enhanced Pentium M (microarchitecture)": [
+     "Redirects to sections"
+    ],
+    "Intel P6": [],
+    "Intel P6 (microarchitecture)": [],
+    "Intel Pentium M (microarchitecture)": [
+     "Redirects to sections"
+    ],
+    "P6 class": [],
+    "P6 microarchitecture": [],
+    "Pentium M (microarchitecture)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "P6 (microarchitecture)",
+   "wikidata": []
+  },
+  "Panther Lake (microprocessor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\n<b>Panther Lake</b> or <b>PTL</b> is the Core Ultra Series 3 mobile processor line developed by Intel. The architecture was launched in January 2026 at CES 2026. It succeeds and extends Lunar Lake and is designed as a scalable mobile platform spanning a wider range of power and performance targets, from thin-and-light laptops to higher-performance mobile systems. The Core Ultra X9 378H CPU was launched separately, without a formal announcement, in April 2026.",
+   "missing": false,
+   "qid": "Q131830820",
+   "redirects": {
+    "Wildcat Lake": []
+   },
+   "title": "Panther Lake (microprocessor)",
+   "wikidata": [
+    "Panther Lake architecture"
+   ]
+  },
+  "Penryn (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Penryn</b> in Intel's Tick-Tock cycle was the 2007/2008 \"Tick\" die shrink of the Core microarchitecture to 45 nanometers as CPUID model 23. In Core 2 processors, it is used with the code names <b>Penryn</b> (Socket P), Wolfdale (LGA 775) and Yorkfield (MCM, LGA 775), some of which are also sold as Celeron, Pentium and Xeon processors. In the Xeon brand, the Wolfdale-DP and Harpertown code names are used for LGA 771 based MCMs with two or four active Wolfdale cores.",
+   "missing": false,
+   "qid": "Q3374815",
+   "redirects": {
+    "Enhanced Intel Core Architecture": [],
+    "Intel Penryn (microarchitecture)": []
+   },
+   "title": "Penryn (microarchitecture)",
+   "wikidata": []
+  },
+  "Pentium II": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Pentium II</b> is a brand of sixth-generation Intel x86 microprocessors based on the P6 microarchitecture, introduced on May 7, 1997. It combined the <i>P6</i> microarchitecture seen on the Pentium Pro with the MMX instruction set of the Pentium MMX, and is the second major generation of the Pentium, succeeding the original Pentium (P5) as the series flagship under the Intel brand.",
+   "missing": false,
+   "qid": "Q221257",
+   "redirects": {
+    "Deschutes (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Dixon (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Intel 80522": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Intel Pentium II": [],
+    "Intel Pentium II Processor": [
+     "Redirects from manufacturers' designations"
+    ],
+    "Klamath (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "Mobile Pentium II": [],
+    "Pentium 2": [],
+    "Pentium II class": [],
+    "Pentium ii": [
+     "Redirects from other capitalisations"
+    ],
+    "Tonga (microprocessor)": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Pentium II",
+   "wikidata": [
+    "Intel Pentium II",
+    "PentiumII",
+    "PentiumⅡ",
+    "Pentium 2",
+    "Pentium2",
+    "Intel PentiumII",
+    "Intel Pentium 2",
+    "Intel Pentium2"
+   ]
+  },
+  "Pentium Pro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Pentium Pro</b> is the first sixth-generation x86-based microprocessor developed and manufactured by Intel and introduced on November 1, 1995. It was the second Intel processor to bear the name <i>Pentium</i>, and the first x86-based Intel processor to implement the P6 microarchitecture (sometimes termed i686), itself being the successor to the P5 architecture of the original Pentium.",
+   "missing": false,
+   "qid": "Q628189",
+   "redirects": {
+    "686 (CPU)": [],
+    "Intel 80686": [],
+    "Intel Pentium Pro": [],
+    "Intel Pentium Pro Processor": [],
+    "Intel pentium pro": [],
+    "Pentium Pro class": [],
+    "Pentium pro": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Pentium Pro",
+   "wikidata": [
+    "Intel Pentium Pro"
+   ]
+  },
+  "Raptor Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Raptor Lake</b> is Intel's codename for the 13th and 14th generations of Intel Core-branded microprocessors as well as some Core Series 1 and 2 processors. It is based on a hybrid architecture, utilizing Raptor Cove performance cores and Gracemont efficient cores. Some lower-end SKUs branded as Raptor Lake are based on Alder Lake, with Golden Cove P-cores and Alder Lake-equivalent cache and memory configurations. Like Alder Lake, Raptor Lake is fabricated using Intel's Intel 7 process. Raptor Lake features up to 24 cores (8 performance cores plus 16 efficiency cores) and 32 threads and is socket compatible with Alder Lake systems (LGA 1700, BGA 1744, BGA 1964). Like earlier generations, Raptor Lake processors also need accompanying chipsets.",
+   "missing": false,
+   "qid": "Q111303806",
+   "redirects": {
+    "Intel 13000": [],
+    "Intel 13th gen": [],
+    "Intel 14000": [],
+    "Intel 14th gen": [],
+    "Intel Raptor Lake": [],
+    "Raptor Lake (microarchitecture)": [],
+    "Raptor Lake (microprocessor)": [],
+    "Raptor Lake Refresh": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Raptor Lake",
+   "wikidata": [
+    "RPL",
+    "Intel Raptor Lake"
+   ]
+  },
+  "Rocket Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rocket Lake</b> is Intel's codename for its 11th-generation Core-branded microprocessors. Released on March 30, 2021, it is based on the Cypress Cove microarchitecture, a variant of Sunny Cove (used by Intel's Ice Lake mobile processors) backported to Intel's 14 nm process node. Rocket Lake cores contain significantly more transistors than Skylake-derived Comet Lake cores.",
+   "missing": false,
+   "qid": "Q97359551",
+   "redirects": {
+    "I5-11400": [],
+    "I5-11600k": [],
+    "Intel 11th gen": [],
+    "Intel Rocket Lake": [],
+    "Rocket Lake (microarchitecture)": [],
+    "Rocket Lake (microprocessor)": []
+   },
+   "title": "Rocket Lake",
+   "wikidata": [
+    "RKL",
+    "Intel Rocket Lake"
+   ]
+  },
+  "Sandy Bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sandy Bridge</b> (<b>SNB</b>) is a 2011 CPU microarchitecture designed by Intel, manufactured using the company's 32 nm process; as the <i>tock</i> in Intel's Tick–tock model, it succeeds both Nehalem and Westmere. Sandy Bridge-based processors are marketed as the second generation Core, in addition to various models of the Xeon, Pentium and Celeron lineups. Intel demonstrated an A1 stepping Sandy Bridge processor in 2009 during Intel Developer Forum (IDF), and released first products based on the architecture in January 2011.",
+   "missing": false,
+   "qid": "Q278624",
+   "redirects": {
+    "2nd gen Core (Intel)": [],
+    "80986": [],
+    "Gesher (CPU architecture)": [],
+    "Intel Core gen 2": [],
+    "Intel SNB": [],
+    "Intel Sandy Bridge": [],
+    "Intel Sandy Bridge (microarchitecture)": [],
+    "Intel Sandybridge": [],
+    "Keifer (microprocessor)": [],
+    "List of Sandy Bridge processors": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Pentium G550": [],
+    "SNB (CPU)": [],
+    "SNB (Intel)": [],
+    "SNB µarch": [],
+    "Sandy Bridge (CPU architecture)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Sandy Bridge (CPU)": [
+     "Redirects from incorrect names"
+    ],
+    "Sandy Bridge (microarchitecture)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Sandy Bridge E": [],
+    "Sandy Bridge µarch": [],
+    "Sandy bridge": [
+     "Redirects from other capitalisations"
+    ],
+    "Sandybridge": []
+   },
+   "title": "Sandy Bridge",
+   "wikidata": [
+    "SNB"
+   ]
+  },
+  "Sapphire Rapids": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sapphire Rapids</b> is a codename for Intel's server (fourth generation Xeon Scalable) and workstation (Xeon W-2400/2500 and Xeon W-3400/3500) processors based on the Golden Cove microarchitecture and produced using Intel 7. It features up to 60 cores and an array of accelerators, and it is the first generation of Intel server and workstation processors to use a chiplet design.",
+   "missing": false,
+   "qid": "Q116790107",
+   "redirects": {
+    "Sapphire Rapids (microarchitecture)": [
+     "Redirects from merges"
+    ],
+    "Sapphire Rapids (microprocessor)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves"
+    ]
+   },
+   "title": "Sapphire Rapids",
+   "wikidata": []
+  },
+  "Sierra Forest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sierra Forest</b> is the codename for sixth generation Xeon Scalable server processors designed by Intel, launched in June 2024. It is the first generation of Xeon processors to exclusively feature density-optimized E-cores. Sierra Forest processors are targeted towards cloud server customers with up to 288 Crestmont E-cores.",
+   "missing": false,
+   "qid": "Q111312638",
+   "redirects": {
+    "Sierra Forest (microarchitecture)": [],
+    "Sierra Forest (microprocessor)": []
+   },
+   "title": "Sierra Forest",
+   "wikidata": []
+  },
+  "Silvermont": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Silvermont</b> is a microarchitecture for low-power Atom, Celeron and Pentium branded processors used in systems on a chip (SoCs) made by Intel. Silvermont forms the basis for a total of four SoC families:",
+   "missing": false,
+   "qid": "Q17157212",
+   "redirects": {
+    "Airmont (microarchitecture)": [],
+    "Airmont microarchitecture": [],
+    "Avoton": [],
+    "Bay Trail (Intel)": [],
+    "Bay Trail (SoC)": [],
+    "BayTrail (Intel)": [],
+    "Braswell (SOC)": [],
+    "Cherry Trail": [],
+    "Intel Bay Trail": [],
+    "Intel J1900": [],
+    "Intel Silvermont": [],
+    "Silvermont (microarchitecture)": [],
+    "Silvermont microarchitecture": []
+   },
+   "title": "Silvermont",
+   "wikidata": [
+    "Bay Trail-M",
+    "Braswell"
+   ]
+  },
+  "Skylake (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Skylake</b> is Intel's codename for its sixth generation Core-branded microprocessor family that was launched on August 5, 2015, replacing the Haswell and Broadwell microarchitectures. Skylake is a microarchitecture redesign using the same 14 nm manufacturing process technology as its predecessor, serving as a tock in Intel's tick–tock manufacturing and design model. According to Intel, the redesign brings greater CPU and GPU performance and reduced power consumption. Skylake CPUs share their microarchitecture with Kaby Lake, Coffee Lake, Whiskey Lake, and Comet Lake CPUs.",
+   "missing": false,
+   "qid": "Q1058943",
+   "redirects": {
+    "Basin Falls Refresh": [
+     "Redirects to sections"
+    ],
+    "Intel 6th gen": [],
+    "Intel SKL": [],
+    "Intel Skylake": [],
+    "Intel Skylake (microarchitecture)": [],
+    "Intel Xeon W": [
+     "Redirects to sections"
+    ],
+    "List of Skylake processors": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "SKL (Intel)": [],
+    "SKL-H": [],
+    "SKL-S": [],
+    "SKL-U": [],
+    "SKL-Y": [],
+    "SkyLake": [],
+    "SkyLake (microarchitecture)": [
+     "Redirects from other capitalisations"
+    ],
+    "Skylake (CPU)": [
+     "Redirects from incorrect names"
+    ],
+    "Skylake microarchitecture": [],
+    "Skylake µarch": [],
+    "Skylake-E": [
+     "Redirects with possibilities"
+    ],
+    "Skylake-SP": [
+     "Redirects to sections"
+    ],
+    "Skylake-X": [],
+    "Skylake-X Refresh": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Skylake (microarchitecture)",
+   "wikidata": [
+    "Intel Xeon W",
+    "SKL"
+   ]
+  },
+  "Tejas and Jayhawk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tejas</b> was a code name for Intel's microprocessor, which was to be a successor to the latest Pentium 4 with the Prescott core and was sometimes referred to as <b>Pentium V</b>. <b>Jayhawk</b> was a code name for its Xeon counterpart. The cancellation of the processors in May 2004 underscored Intel's historical transition of its focus on single-core processors to multi-core processors.",
+   "missing": false,
+   "qid": "Q3982614",
+   "redirects": {
+    "Pentium 5": [],
+    "Pentium V": [],
+    "Tejas & Jayhawk": [
+     "Redirects from alternative spellings"
+    ],
+    "Tejas and jayhawk": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Tejas and Jayhawk",
+   "wikidata": []
+  },
+  "Tiger Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tiger Lake</b> is Intel's codename for the 11th generation Intel Core mobile processors based on the Willow Cove Core microarchitecture, manufactured using Intel's third-generation 10 nm process node known as 10SF (\"10 nm SuperFin\"). Tiger Lake replaces the Ice Lake family of mobile processors, representing an optimization step in Intel's process–architecture–optimization model.",
+   "missing": false,
+   "qid": "Q25024949",
+   "redirects": {
+    "Intel Tiger Lake": [
+     "Redirects from more specific names"
+    ],
+    "List of Intel Tiger Lake-based Xeon microprocessors": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Tiger Lake (microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "Tiger Lake (microprocessor)": [
+     "Redirects from moves"
+    ],
+    "Tigerlake": [
+     "Redirects from moves"
+    ],
+    "Tigerlake (CPU)": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Tiger Lake",
+   "wikidata": [
+    "Tiger Lake (microarchitecture)",
+    "TGL"
+   ]
+  },
+  "Tremont (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tremont</b> is a microarchitecture for low-power Atom, Celeron and Pentium Silver branded processors used in systems on a chip (SoCs) made by Intel. It is the successor to Goldmont Plus. Intel launched Elkhart Lake platform with 10 nm Tremont core on September 23, 2020. Intel launched Jasper Lake platform with 10 nm Tremont core on January 11, 2021.",
+   "missing": false,
+   "qid": "Q96410769",
+   "redirects": {
+    "Elkhart Lake (microprocessor)": [],
+    "Intel Lakefield": [],
+    "Intel Tremont": [],
+    "Intel Tremont (microarchitecture)": []
+   },
+   "title": "Tremont (microarchitecture)",
+   "wikidata": []
+  },
+  "Westmere (microarchitecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Westmere</b> (formerly <b>Nehalem-C</b>) is a CPU microarchitecture developed by Intel. It is a scaled-down version of its predecessor, <i>Nehalem</i>, and shares the same CPU sockets with it. Some Westmere models have integrated graphics processors, branded as Intel HD Graphics, that support DirectX 10.1 and OpenGL 2.1 API.",
+   "missing": false,
+   "qid": "Q1118075",
+   "redirects": {
+    "Intel Westmere": [],
+    "Intel Westmere (microarchitecture)": [],
+    "List of Westmere processors": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Nehalem-C": [],
+    "Westmare (microarchitecture)": [],
+    "Westmere (CPU architecture)": [],
+    "Westmere (CPU microarchitecture)": [],
+    "Westmere (CPU)": [],
+    "Westmere (Microarchitecture)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Westmere (microarchitecture)",
+   "wikidata": []
+  },
+  "Whiskey Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Whiskey Lake</b> is Intel's codename for a family of third-generation 14nm Skylake low-power mobile processors. Intel announced Whiskey Lake on August 28, 2018.",
+   "missing": false,
+   "qid": "Q53700422",
+   "redirects": {
+    "Whiskey Lake (microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "Whiskey Lake (microprocessor)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Whiskey Lake",
+   "wikidata": []
+  },
+  "Willow Cove": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Willow Cove</b> is a codename for a CPU microarchitecture developed by Intel and released in September 2020. Willow Cove is the successor to the Sunny Cove microarchitecture, and is fabricated using Intel's enhanced 10 nm process node called 10 nm SuperFin (10SF). The microarchitecture powers 11th-generation Intel Core mobile processors (codenamed \"Tiger Lake\").",
+   "missing": false,
+   "qid": "Q106609984",
+   "redirects": {
+    "Willow Cove (microarchitecture)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Willow Cove",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "2nd gen Core": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "3210M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ivy Bridge (microarchitecture)"
+  },
+  "486 CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "486 DX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "486 SL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "486 model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "486 processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "586": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "586"
+  },
+  "686": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "686"
+  },
+  "80486 CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "80486 model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "80486DX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "80486SX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "80686": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P6 (microarchitecture)"
+  },
+  "80986": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "ARL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ARL"
+  },
+  "Avoton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Silvermont"
+  },
+  "Bay Trail": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bay Trail"
+  },
+  "Bay Trail-M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List of Intel Celeron processors"
+  },
+  "Braswell": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Braswell"
+  },
+  "Broadwell µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Broadwell (microarchitecture)"
+  },
+  "Cascade Lake-SP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Cascade Lake"
+  },
+  "Cedar Trail-M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Celeron G1830": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haswell (microarchitecture)"
+  },
+  "Cherry Trail": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Silvermont"
+  },
+  "Coffee Lake-E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Coffee Lake"
+  },
+  "Comet Lake-H": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Comet Lake"
+  },
+  "DMR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DMR"
+  },
+  "EMR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EMR"
+  },
+  "Emerald Rapids-SP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Emerald Rapids"
+  },
+  "Enhanced Intel Core Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penryn (microarchitecture)"
+  },
+  "GLK": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "GLK"
+  },
+  "GNR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "GNR"
+  },
+  "Gesher": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Gesher"
+  },
+  "Haswell µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haswell (microarchitecture)"
+  },
+  "Haswell-EN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haswell (microarchitecture)"
+  },
+  "Haswell-EX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haswell (microarchitecture)"
+  },
+  "Hexium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P6 (microarchitecture)"
+  },
+  "I486DX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "I486SL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "I486"
+  },
+  "I5-11400": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rocket Lake"
+  },
+  "I5-11600k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rocket Lake"
+  },
+  "I686": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "P6 (microarchitecture)"
+  },
+  "I686 architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P6 (microarchitecture)"
+  },
+  "I6886": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "NetBurst"
+  },
+  "I7-9700 CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coffee Lake"
+  },
+  "I80486": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "I986": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nehalem (microarchitecture)"
+  },
+  "IVB µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ivy Bridge (microarchitecture)"
+  },
+  "Intel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Intel"
+  },
+  "Intel 10th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Comet Lake"
+  },
+  "Intel 11th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rocket Lake"
+  },
+  "Intel 12000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alder Lake"
+  },
+  "Intel 12th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alder Lake"
+  },
+  "Intel 13000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Raptor Lake"
+  },
+  "Intel 13th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Raptor Lake"
+  },
+  "Intel 14000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Raptor Lake"
+  },
+  "Intel 14th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Raptor Lake"
+  },
+  "Intel 3rd gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ivy Bridge (microarchitecture)"
+  },
+  "Intel 486": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "I486"
+  },
+  "Intel 4th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haswell (microarchitecture)"
+  },
+  "Intel 5th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Broadwell (microarchitecture)"
+  },
+  "Intel 6th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "Intel 7th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kaby Lake"
+  },
+  "Intel 80486": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "I486"
+  },
+  "Intel 80486DX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "Intel 80486SL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "I486"
+  },
+  "Intel 80586": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Intel 80686": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium Pro"
+  },
+  "Intel 8th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coffee Lake"
+  },
+  "Intel 9th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coffee Lake"
+  },
+  "Intel Alder Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alder Lake"
+  },
+  "Intel Bay Trail": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Silvermont"
+  },
+  "Intel Bonnell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bonnell (microarchitecture)"
+  },
+  "Intel Broadwell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Broadwell (microarchitecture)"
+  },
+  "Intel Coffee Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coffee Lake"
+  },
+  "Intel Comet Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Comet Lake"
+  },
+  "Intel Core gen 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "Intel Emerald Rapids": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Emerald Rapids"
+  },
+  "Intel Haswell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haswell (microarchitecture)"
+  },
+  "Intel IVB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ivy Bridge (microarchitecture)"
+  },
+  "Intel Ice Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Ivy Bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ivy Bridge (microarchitecture)"
+  },
+  "Intel J1900": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Silvermont"
+  },
+  "Intel KBL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kaby Lake"
+  },
+  "Intel Kaby Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kaby Lake"
+  },
+  "Intel Lakefield": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremont (microarchitecture)"
+  },
+  "Intel Meteor Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meteor Lake"
+  },
+  "Intel Nehalem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nehalem (microarchitecture)"
+  },
+  "Intel NetBurst": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBurst"
+  },
+  "Intel P5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Intel P6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P6 (microarchitecture)"
+  },
+  "Intel P68": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBurst"
+  },
+  "Intel P7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBurst"
+  },
+  "Intel Penryn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penryn (microprocessor)"
+  },
+  "Intel Pentium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Pentium"
+  },
+  "Intel Pentium 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Intel Pentium I": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Intel Pentium P5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Pentium Pro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium Pro"
+  },
+  "Intel Pentium Pro Processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium Pro"
+  },
+  "Intel Raptor Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Raptor Lake"
+  },
+  "Intel Rocket Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rocket Lake"
+  },
+  "Intel Rockwell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel SKL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "Intel SNB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "Intel Sandy Bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "Intel Silvermont": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Silvermont"
+  },
+  "Intel Skylake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "Intel Tiger Lake": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from more specific names"
+   ],
+   "redirect": true,
+   "to": "Tiger Lake"
+  },
+  "Intel Tremont": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tremont (microarchitecture)"
+  },
+  "Intel Westmere": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Westmere (microarchitecture)"
+  },
+  "Intel Xeon W": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "Intel i486": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "Intel i486SL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "I486"
+  },
+  "Intel i5-4590": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haswell (microarchitecture)"
+  },
+  "Intel i586": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Intel nehalem microarchitecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nehalem (microarchitecture)"
+  },
+  "Ivy Bridge µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ivy Bridge (microarchitecture)"
+  },
+  "JSL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "JSL"
+  },
+  "Jayhawk": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Jayhawk"
+  },
+  "Kaby Lake µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kaby Lake"
+  },
+  "Kaby Lake-G": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kaby Lake"
+  },
+  "Keifer": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Keifer"
+  },
+  "NVL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NVL"
+  },
+  "Nehalem-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Westmere (microarchitecture)"
+  },
+  "Oak Trail": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bonnell (microarchitecture)"
+  },
+  "Original Intel Pentium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Original Pentium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "P6 class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P6 (microarchitecture)"
+  },
+  "P68": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "P68"
+  },
+  "PTL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PTL"
+  },
+  "Pentium 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tejas and Jayhawk"
+  },
+  "Pentium G550": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "Pentium MMX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Pentium Pro class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium Pro"
+  },
+  "Pentium V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tejas and Jayhawk"
+  },
+  "Pentium class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Pentium classic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Pentium clone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Pentium compatible processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Pentium (original)"
+  },
+  "Rockwell": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Rockwell"
+  },
+  "SKL-H": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "SKL-U": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "SKL-Y": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "SNB µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "SPR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SPR"
+  },
+  "SRF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SRF"
+  },
+  "Sandy Bridge E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "Sandy Bridge µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sandy Bridge"
+  },
+  "Skylake µarch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "Skylake-E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "Skylake-X Refresh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Skylake (microarchitecture)"
+  },
+  "Tejas & Jayhawk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Tejas and Jayhawk"
+  },
+  "Westmare": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "i586": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Pentium (original)"
+  }
+ }
+}

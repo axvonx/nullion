@@ -1,5 +1,510 @@
 {
  "articles": {
+  "Abstract factory pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>abstract factory pattern</b> in software engineering is a design pattern that provides a way to create families of related objects without imposing their concrete classes, by encapsulating a group of individual factories that have a common theme without specifying their concrete classes. According to this pattern, a client software component creates a concrete implementation of the abstract factory and then uses the generic interface of the factory to create the concrete objects that are part of the family. The client does not know which concrete objects it receives from each of these internal factories, as it uses only the generic interfaces of their products. This pattern separates the details of implementation of a set of objects from their general usage and relies on object composition, as object creation is implemented in methods exposed in the factory interface.",
+   "missing": false,
+   "qid": "Q333348",
+   "redirects": {
+    "Abstract Factory": [],
+    "Abstract Factory Method": [],
+    "Abstract Factory Method Pattern": [],
+    "Abstract Factory Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Abstract Factory method": [],
+    "Abstract Factory method Pattern": [],
+    "Abstract Factory method pattern": [],
+    "Abstract Factory pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Abstract factory": [],
+    "Abstract factory method pattern": [],
+    "Design Pattern - Abstract Factory": []
+   },
+   "title": "Abstract factory pattern",
+   "wikidata": []
+  },
+  "Action–domain–responder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Action–domain–responder</b> (<b>ADR</b>) is a software architectural pattern that was proposed by Paul M. Jones as a refinement of Model–view–controller (MVC) that is better suited for web applications. ADR was devised to match the request-response flow of HTTP communications more closely than MVC, which was originally designed for desktop software applications. Similar to MVC, the pattern is divided into three parts.",
+   "missing": false,
+   "qid": "Q30682515",
+   "redirects": {
+    "Action-Domain-Responder": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Action-domain-responder": [
+     "Redirects from modifications"
+    ],
+    "Action–Domain–Responder": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Action–domain–responder",
+   "wikidata": []
+  },
+  "Active object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>active object</b> design pattern decouples method execution from method invocation for objects that each reside in their own thread of control. The goal is to introduce concurrency, by using asynchronous method invocation and a scheduler for handling requests.",
+   "missing": false,
+   "qid": "Q2341242",
+   "redirects": {
+    "Active Object": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Active object",
+   "wikidata": []
+  },
+  "Active record pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>active record pattern</b> is an architectural pattern. It is found in software that stores in-memory object data in relational databases. It was named by Martin Fowler in his 2003 book <i>Patterns of Enterprise Application Architecture</i>. The interface of an object conforming to this pattern would include functions such as Insert, Update, and Delete, plus properties that correspond more or less directly to the columns in the underlying database table.",
+   "missing": false,
+   "qid": "Q344181",
+   "redirects": {
+    "Active Record": [],
+    "Active Record Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Active record": [],
+    "Active record Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Active record design pattern": [],
+    "ActiveRecord": [],
+    "ActiveRecord (Castle)": [],
+    "ActiveRecord (Rails)": [],
+    "Architectural pattern, Active Record": [],
+    "Castle ActiveRecord": [],
+    "PHP ActiveRecord": []
+   },
+   "title": "Active record pattern",
+   "wikidata": [
+    "active record"
+   ]
+  },
+  "Adapter pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>adapter pattern</b> is a software design pattern (also known as wrapper, an alternative naming shared with the decorator pattern) that allows the interface of an existing class to be used as another interface. It is often used to make existing classes work with others without modifying their source code.",
+   "missing": false,
+   "qid": "Q23836",
+   "redirects": {
+    "Adaptee": [],
+    "Adapter (programming)": [],
+    "Adapter Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Adapter design pattern": [],
+    "Adaptor (programming)": [],
+    "Adaptor pattern": [],
+    "Class Adapter pattern": [],
+    "Class adapter pattern": [],
+    "Design Pattern - Adapter": [],
+    "Object Adapter pattern": [],
+    "Object adapter pattern": [],
+    "Wrapper (pattern)": [
+     "Redirects to related topics"
+    ],
+    "Wrapper pattern": [],
+    "Wrapper program": []
+   },
+   "title": "Adapter pattern",
+   "wikidata": [
+    "wrapper pattern",
+    "wrapper"
+   ]
+  },
+  "Aggregate pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>Aggregate pattern</b> can refer to concepts in either statistics or computer programming. Both uses simplify complexity into smaller, simpler parts.",
+   "missing": false,
+   "qid": "Q4692255",
+   "redirects": {
+    "Aggregate Pattern": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Aggregate pattern",
+   "wikidata": []
+  },
+  "Balking pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>balking pattern</b> is a software design pattern that only executes an action on an object when the object is in a particular  state. For example, if an object reads ZIP files and a calling method invokes a get method on the object when the ZIP file is not open, the object would \"balk\" at the request.  In the Java programming language, for example, an <code>IllegalStateException</code> might be thrown under these circumstances. In C# it would be <code>InvalidOperationException</code>.",
+   "missing": false,
+   "qid": "Q4851131",
+   "redirects": {},
+   "title": "Balking pattern",
+   "wikidata": []
+  },
+  "Binding properties pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>binding properties pattern</b> is combining multiple observers to force properties in different objects to be synchronized or coordinated in some way.  This pattern was first described as a technique by Victor Porton.  This pattern comes under concurrency patterns.",
+   "missing": false,
+   "qid": "Q25345935",
+   "redirects": {
+    "Binding Properties Pattern": []
+   },
+   "title": "Binding properties pattern",
+   "wikidata": []
+  },
+  "Blackboard (design pattern)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>blackboard pattern</b> is a behavioral design pattern that provides a computational framework for the design and implementation of systems that integrate large and diverse specialized modules, and implement complex, non-deterministic control strategies.",
+   "missing": false,
+   "qid": "Q23601418",
+   "redirects": {
+    "Blackboard architectural model": [],
+    "Blackboard architecture": [],
+    "Blackboard design pattern": [
+     "Redirects from moves"
+    ],
+    "Blackboard pattern": []
+   },
+   "title": "Blackboard (design pattern)",
+   "wikidata": []
+  },
+  "Bridge pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>bridge pattern</b> is a design pattern used in software engineering that is meant to <i>\"decouple an abstraction from its implementation so that the two can vary independently\"</i>, introduced by the Gang of Four. The <i>bridge</i> uses encapsulation, aggregation, and can use inheritance to separate responsibilities into different classes.",
+   "missing": false,
+   "qid": "Q23802",
+   "redirects": {
+    "Bridge Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Cheshire Cat idiom": [],
+    "Design Pattern - Bridge": [],
+    "Pimpl": [],
+    "Pimpl idiom": []
+   },
+   "title": "Bridge pattern",
+   "wikidata": []
+  },
+  "Builder pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>builder pattern</b> is a design pattern that provides a flexible solution to various object creation problems in object-oriented programming. The builder pattern separates the construction of a complex object from its representation. It is one of the 23 classic design patterns described in the book <i>Design Patterns</i> and is sub-categorized as a creational pattern.",
+   "missing": false,
+   "qid": "Q765164",
+   "redirects": {
+    "Design Pattern - Builder": []
+   },
+   "title": "Builder pattern",
+   "wikidata": []
+  },
+  "Business delegate pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Business delegate</b> is a Java EE design pattern.\n This pattern is directed towards reducing the coupling in between business services and the connected presentation tier, and to hide the implementation details of services (including lookup and accessibility of EJB architecture). Business delegates acts as an adaptor to invoke business objects from the presentation tier.",
+   "missing": false,
+   "qid": "Q24900876",
+   "redirects": {},
+   "title": "Business delegate pattern",
+   "wikidata": []
+  },
+  "Canonical model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>canonical model</b> is a design pattern used to communicate between different data formats.  Essentially:  create a data model which is a superset of all the others (\"canonical\"), and create a \"translator\" module or layer to/from which all existing modules exchange data with other modules. The canonical model acts as a middleman. Each model now only needs to know how to communicate with the canonical model and doesn't need to know the implementation details of the other modules.",
+   "missing": false,
+   "qid": "Q5033354",
+   "redirects": {
+    "Canonical Data Model": [],
+    "Canonical Model": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Canonical model",
+   "wikidata": []
+  },
+  "Chain-of-responsibility pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented design, the <b>chain-of-responsibility pattern</b> is a behavioral design pattern consisting of a source of command objects and a series of <b>processing objects</b>.  Each processing object contains logic that defines the types of command objects that it can handle; the rest are passed to the next processing object in the chain. A mechanism also exists for adding new processing objects to the end of this chain.",
+   "missing": false,
+   "qid": "Q231062",
+   "redirects": {
+    "Chain of resonsibility": [],
+    "Chain of responsibility pattern": []
+   },
+   "title": "Chain-of-responsibility pattern",
+   "wikidata": []
+  },
+  "Circuit breaker design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Circuit Breaker</b> is a design pattern commonly used in software development to improve system resilience and fault tolerance. It can prevent cascading failures, particularly in distributed systems. In distributed systems, the Circuit Breaker pattern can be used to monitor service health and can detect failures dynamically. Unlike timeout-based methods, which can lead to delayed error responses or the premature failure of healthy requests, the Circuit Breaker pattern can proactively identify unresponsive services and can prevent repeated attempts. This approach can enhance the user experience.",
+   "missing": false,
+   "qid": "Q5121595",
+   "redirects": {
+    "Circuit breaker pattern": []
+   },
+   "title": "Circuit breaker design pattern",
+   "wikidata": []
+  },
+  "Command Query Responsibility Segregation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In modern enterprise systems, increasing architectural complexity has introduced significant challenges related to scalability, maintainability, and runtime performance. Implementations of <b>Command Query Responsibility Segregation</b> (<b>CQRS</b>) and event-driven designs frequently integrate core business logic with cross-cutting concerns such as logging, retry policies, and audit propagation. This combination can lead to tightly coupled components, reducing modularity and complicating long-term evolution.",
+   "missing": false,
+   "qid": "Q17346887",
+   "redirects": {
+    "CQRS": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Command Query Responsibility Segregation",
+   "wikidata": [
+    "CQRS"
+   ]
+  },
+  "Command pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, the <b>command pattern</b> is a behavioral design pattern in which an object is used to encapsulate all information needed to perform an action or trigger an event at a later time. This information includes the method name, the object that owns the method and values for the method parameters.",
+   "missing": false,
+   "qid": "Q386776",
+   "redirects": {
+    "Command Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Command design pattern": [],
+    "The command pattern": []
+   },
+   "title": "Command pattern",
+   "wikidata": []
+  },
+  "Composite pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>composite pattern</b> is a partitioning design pattern. The composite pattern describes a group of objects that are treated the same way as a single instance of the same type of object. The intent of a composite is to \"compose\" objects into tree structures to represent part-whole hierarchies. Implementing the composite pattern lets clients treat individual objects and compositions uniformly.",
+   "missing": false,
+   "qid": "Q1061379",
+   "redirects": {
+    "Composite Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Design Pattern - Composite": []
+   },
+   "title": "Composite pattern",
+   "wikidata": []
+  },
+  "Data access object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software, a <b>data access object</b> (<b>DAO</b>) is a pattern that provides an abstract interface to some type of database or other persistence mechanism. By mapping application calls to the persistence layer, the DAO provides data operations without exposing database details. This isolation supports the single responsibility principle. It separates the data access the application needs, in terms of domain-specific objects and data types (the DAO's public interface), from how these needs can be satisfied with a specific DBMS (the implementation of the DAO).",
+   "missing": false,
+   "qid": "Q741137",
+   "redirects": {
+    "DAO Pattern": [],
+    "Data Access Object": [
+     "Redirects from other capitalisations"
+    ],
+    "Data access object (DAO) design pattern": [
+     "Redirects from long names"
+    ],
+    "Data access object design pattern": [
+     "Redirects from long names"
+    ],
+    "Data access object pattern": [
+     "Redirects from long names"
+    ],
+    "ORMLite": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Data access object",
+   "wikidata": [
+    "DAO"
+   ]
+  },
+  "Data mapper pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>data mapper pattern</b> is an architectural pattern. It was named by Martin Fowler in his 2003 book <i>Patterns of Enterprise Application Architecture</i>. The interface of an object conforming to this pattern would include functions such as Create, Read, Update, and Delete, that operate on objects that represent domain entity types in a data store.",
+   "missing": false,
+   "qid": "Q5227311",
+   "redirects": {
+    "Datamapper": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Data mapper pattern",
+   "wikidata": []
+  },
+  "Data transfer object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the field of programming a <b>data transfer object</b> (<b>DTO</b>) is an object that carries data between processes. The motivation for its use is that communication between processes is usually done resorting to remote interfaces (e.g., web services), where each call is an expensive operation. Because the majority of the cost of each call is related to the round-trip time between the client and the server, one way of reducing the number of calls is to use an object (the DTO) that aggregates the data that would have been transferred by the several calls, but that is served by one call only.",
+   "missing": false,
+   "qid": "Q1630603",
+   "redirects": {
+    "Data Transfer Object": [
+     "Redirects from other capitalisations"
+    ],
+    "Model Objects": [
+     "Redirects from alternative names"
+    ],
+    "Transfer object": [],
+    "Transfer object pattern": []
+   },
+   "title": "Data transfer object",
+   "wikidata": [
+    "DTO"
+   ]
+  },
+  "Decorator pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, the <b>decorator pattern</b> is a design pattern that allows behavior to be added to an individual object dynamically, without affecting the behavior of other instances of the same class. The decorator pattern is often useful for adhering to the Single Responsibility Principle, as it enables functionality to be distributed across classes with distinct concerns. It also supports the Open–Closed Principle, since a class's functionality can be extended without modifying its source code. Using decorators can be more flexible and efficient than subclassing, as an object's behavior can be augmented or combined at runtime without creating an entirely new class hierarchy.",
+   "missing": false,
+   "qid": "Q23839",
+   "redirects": {
+    "Decorator Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Decorator design pattern": [],
+    "Design Pattern - Decorator": []
+   },
+   "title": "Decorator pattern",
+   "wikidata": []
+  },
+  "Delegation pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>delegation pattern</b> is an object-oriented design pattern that allows object composition to achieve the same code reuse as inheritance.",
+   "missing": false,
+   "qid": "Q23805",
+   "redirects": {
+    "Delegate method": []
+   },
+   "title": "Delegation pattern",
+   "wikidata": []
+  },
+  "Dependency injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, <b>dependency injection</b> is a programming technique in which an object or function receives other objects or functions that it requires, as opposed to creating them internally.\nFor example: <code>f(g(x))</code> is better than <code>f(x){ ... g(x) ... }</code>",
+   "missing": false,
+   "qid": "Q635336",
+   "redirects": {
+    "Contexts and Dependency Injection": [],
+    "Dependency Injection": [
+     "Redirects from other capitalisations"
+    ],
+    "Service container pattern": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Dependency injection",
+   "wikidata": [
+    "DI"
+   ]
+  },
+  "Dispose pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, the <b>dispose pattern</b> is a design pattern for resource management. In this pattern, a resource is held by an object, and released by calling a conventional method – usually called <code>close</code>, <code>dispose</code>, <code>free</code>, <code>release</code> depending on the language – which releases any resources the object is holding onto. Many programming languages offer language constructs to avoid having to call the dispose method explicitly in common situations.",
+   "missing": false,
+   "qid": "Q5282669",
+   "redirects": {
+    "Dispose": []
+   },
+   "title": "Dispose pattern",
+   "wikidata": []
+  },
+  "Domain model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, a <b>domain model</b> is a conceptual model of the domain that incorporates both behavior and data. In ontology engineering, a domain model is a formal representation of a knowledge domain with concepts, roles, datatypes, individuals, and rules, typically grounded in a description logic.",
+   "missing": false,
+   "qid": "Q2262868",
+   "redirects": {
+    "Conceptual model (computer science)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Domain Model": [
+     "Redirects from other capitalisations"
+    ],
+    "Domain Object Model": [],
+    "Domain object model": []
+   },
+   "title": "Domain model",
+   "wikidata": []
+  },
+  "Double dispatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, <b>double dispatch</b> is a special form of multiple dispatch, and a mechanism that dispatches a function call to different concrete functions depending on the runtime types of two objects involved in the call. In most object-oriented systems, the concrete function that is called from a function call in the code depends on the dynamic type of a single object and therefore they are known as single dispatch calls, or simply virtual function calls.",
+   "missing": false,
+   "qid": "Q5300017",
+   "redirects": {
+    "Double dispatching": [],
+    "Double-Dispatching": [],
+    "Multiple polymorphism": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Double dispatch",
+   "wikidata": []
+  },
+  "Double-checked locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, <b>double-checked locking</b> (also known as \"double-checked locking optimization\") is a software design pattern used to reduce the overhead of acquiring a lock by testing the locking criterion (the \"lock hint\") before acquiring the lock.  Locking occurs only if the locking criterion check indicates that locking is required.",
+   "missing": false,
+   "qid": "Q2712542",
+   "redirects": {
+    "Double check locking": [],
+    "Double checked locking": [],
+    "Double checked locking pattern": [],
+    "Double-checked locking optimisation": [],
+    "Double-checked locking optimization": []
+   },
+   "title": "Double-checked locking",
+   "wikidata": [
+    "double-checked locking optimization"
+   ]
+  },
+  "Entity component system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Entity component system</b> (<b>ECS</b>) is a software architectural pattern following a data-oriented architectural style. It is most associated with video game development for the representation of game world objects, and is often characterized by the use of structures of arrays to improve runtime performance.",
+   "missing": false,
+   "qid": "Q17089065",
+   "redirects": {
+    "Entity-component-system": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Entity–component–system": [
+     "Redirects from moves"
+    ],
+    "Unique Entity ID": [],
+    "Unique Entity Identifier": []
+   },
+   "title": "Entity component system",
+   "wikidata": [
+    "ECS",
+    "entity–component–system"
+   ]
+  },
   "Facade pattern": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -20,6 +525,166 @@
     "façade pattern"
    ]
   },
+  "Factory (object-oriented programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, a <b>factory</b> is an object for creating other objects; formally, it is a function or method that returns objects of a varying prototype or class from some method call, which is assumed to be <i>new</i>. More broadly, a subroutine that returns a <i>new</i> object may be referred to as a <i>factory</i>, as in <i>factory method</i> or <i>factory function</i>. The factory pattern is the basis for a number of related software design patterns.",
+   "missing": false,
+   "qid": "Q5620977",
+   "redirects": {
+    "Factory (design pattern)": [
+     "Redirects from alternative names",
+     "Redirects from incorrect names"
+    ],
+    "Factory (software concept)": [
+     "Redirects from moves"
+    ],
+    "Factory function": [],
+    "Factory object": [],
+    "Factory pattern": []
+   },
+   "title": "Factory (object-oriented programming)",
+   "wikidata": [
+    "factory design pattern"
+   ]
+  },
+  "Factory method pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, the <b>factory method pattern</b> is a design pattern that uses factory methods to deal with the problem of creating objects without having to specify their exact classes. Rather than by calling a constructor, this is accomplished by invoking a factory method to create an object. Factory methods can be specified in an interface and implemented by subclasses or implemented in a base class and optionally overridden by subclasses. It is one of the 23 classic design patterns described in the book <i>Design Patterns</i> and is subcategorized as a creational pattern.",
+   "missing": false,
+   "qid": "Q637921",
+   "redirects": {
+    "Design Pattern - Factory Method": [],
+    "Factory Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Factory class": [],
+    "Factory design pattern": [],
+    "Factory method": [],
+    "Object factory pattern": []
+   },
+   "title": "Factory method pattern",
+   "wikidata": []
+  },
+  "Fluent interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, a <b>fluent interface</b> is an object-oriented API whose design relies extensively on method chaining. Its goal is to increase code legibility by creating a domain-specific language (DSL). The term was coined in 2005 by Eric Evans and Martin Fowler.",
+   "missing": false,
+   "qid": "Q1430599",
+   "redirects": {
+    "Fluent API": [],
+    "Fluent interfaces": []
+   },
+   "title": "Fluent interface",
+   "wikidata": []
+  },
+  "Flyweight pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>flyweight</b> software design pattern refers to an object that minimizes memory usage by sharing some of its data with other similar objects. The flyweight pattern is one of twenty-three <i>GoF design patterns</i>.",
+   "missing": false,
+   "qid": "Q1060964",
+   "redirects": {
+    "Design Pattern - Flyweight": [],
+    "Flyweight Pattern": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Flyweight pattern",
+   "wikidata": []
+  },
+  "Fork–join model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In parallel computing, the <b>fork–join model</b> is a way of setting up and executing parallel programs, such that execution branches off in parallel at designated points in the program, to \"join\" (merge) at a subsequent point and resume sequential execution. Parallel sections may fork recursively until a certain task granularity is reached.  Fork–join can be considered a parallel design pattern. It was formulated as early as 1963.",
+   "missing": false,
+   "qid": "Q17090179",
+   "redirects": {
+    "Fork-join model": []
+   },
+   "title": "Fork–join model",
+   "wikidata": []
+  },
+  "Front controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>front controller</b> software design pattern is listed in several pattern catalogs and is related to the design of web applications. It is \"a controller that handles all requests for a website,\" which is a useful structure for web application developers to achieve flexibility and reuse without code redundancy.",
+   "missing": false,
+   "qid": "Q910165",
+   "redirects": {
+    "Front Controller Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Front Controller pattern": [
+     "Redirects from moves"
+    ],
+    "Front controller pattern": [
+     "Redirects from moves"
+    ],
+    "FrontController": []
+   },
+   "title": "Front controller",
+   "wikidata": [
+    "front controller pattern"
+   ]
+  },
+  "Guarded suspension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In concurrent programming, <b>guarded suspension</b> is a software design pattern for managing operations that require both a lock to be acquired and a precondition to be satisfied before the operation can be executed. The guarded suspension pattern is typically applied to method calls in object-oriented programs, and involves suspending the method call, and the calling thread, until the precondition (acting as a guard) is satisfied.",
+   "missing": false,
+   "qid": "Q5614004",
+   "redirects": {
+    "Guarded suspension pattern": []
+   },
+   "title": "Guarded suspension",
+   "wikidata": []
+  },
+  "Hexagonal architecture (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>hexagonal architecture</b>, or <b>ports and adapters architecture</b>, is an architectural style used in software design. It aims at creating loosely coupled application components that can be easily connected to their software environment by means of ports and adapters. This makes components exchangeable at any level and facilitates test automation.",
+   "missing": false,
+   "qid": "Q66403655",
+   "redirects": {
+    "Hexagonal Architecture": [],
+    "Hexagonal architecture (software)": [
+     "Redirects from moves"
+    ],
+    "Ports and adapters architecture": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Hexagonal architecture",
+   "wikidata": []
+  },
+  "Hierarchical model–view–controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hierarchical model–view–controller</b> (<b>HMVC</b>) is a software architectural pattern, a variation of model–view–controller (MVC) similar to presentation–abstraction–control (PAC), that was published in 2000 in an article in JavaWorld Magazine. The authors were apparently unaware of PAC, which was published 13 years earlier.",
+   "missing": false,
+   "qid": "Q4040281",
+   "redirects": {
+    "HMVC": [],
+    "Hierarchical model-view-controller": []
+   },
+   "title": "Hierarchical model–view–controller",
+   "wikidata": [
+    "Hierarchical-Model-View-Controller"
+   ]
+  },
+  "Identity map pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In database design, the <b>identity map pattern</b> is a database access design pattern used to improve performance by providing a context-specific, in-memory cache to prevent duplicate retrieval of the same object data from the database.",
+   "missing": false,
+   "qid": "Q5988392",
+   "redirects": {},
+   "title": "Identity map pattern",
+   "wikidata": []
+  },
   "Inbox and outbox pattern": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -29,9 +694,1276 @@
    "redirects": {},
    "title": "Inbox and outbox pattern",
    "wikidata": []
+  },
+  "Initialization-on-demand holder idiom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>initialization-on-demand holder</b> (design pattern) idiom is a lazy-loaded singleton. In all versions of Java, the idiom enables a safe, highly concurrent lazy initialization of static fields with good performance.",
+   "missing": false,
+   "qid": "Q3504872",
+   "redirects": {
+    "Initialization on Demand Holder Idiom": [
+     "Redirects from other capitalisations"
+    ],
+    "Initialization on demand holder idiom": []
+   },
+   "title": "Initialization-on-demand holder idiom",
+   "wikidata": []
+  },
+  "Intercepting filter pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intercepting Filter</b> is a JavaEE pattern which creates pluggable filters to process common services in a standard manner without requiring changes to core request processing code.  The filters intercept incoming requests and outgoing responses, allowing preprocessing and post-processing, and these filters can be added or removed unobtrusively without changing existing code.  This pattern applies reusable processing transparently before and after the actual request execution by the front and page controllers.",
+   "missing": false,
+   "qid": "Q25345937",
+   "redirects": {
+    "Intercepting Filter Pattern": []
+   },
+   "title": "Intercepting filter pattern",
+   "wikidata": []
+  },
+  "Interpreter pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>interpreter pattern</b> is a design pattern that specifies how to evaluate sentences in a language.\nThe basic idea is to have a class for each symbol (terminal or nonterminal) in a specialized computer language. The syntax tree of a sentence in the language is an instance of the composite pattern and is used to evaluate (interpret) the sentence for a client. See also Composite pattern.",
+   "missing": false,
+   "qid": "Q1537002",
+   "redirects": {
+    "Interpreter Pattern": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Interpreter pattern",
+   "wikidata": []
+  },
+  "Iterator pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, the <b>iterator pattern</b> is a design pattern in which an iterator is used to traverse a container and access the container's elements. The iterator pattern decouples algorithms from containers; in some cases, algorithms are necessarily container-specific and thus cannot be decoupled.",
+   "missing": false,
+   "qid": "Q2142696",
+   "redirects": {
+    "Cursor pattern": [],
+    "Iterator Pattern": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Iterator pattern",
+   "wikidata": []
+  },
+  "Lazy loading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lazy loading</b> (also known as <b>asynchronous loading</b>) is a technique used in computer programming, especially web design and web development, to defer initialization of an object until it is needed. It can contribute to efficiency in the program's operation if properly and appropriately used. This makes it ideal in use cases where network content is accessed and initialization times are to be kept at a minimum, such as in the case of web pages. For example, deferring loading of images on a web page until they are needed for viewing can make the initial display of the web page faster. The opposite of lazy loading is <b>eager loading</b>.",
+   "missing": false,
+   "qid": "Q6506159",
+   "redirects": {
+    "Lazy load": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Lazy loading",
+   "wikidata": [
+    "lazy load",
+    "infinite scroll"
+   ]
+  },
+  "Leader election": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In distributed computing, <b>leader election</b> is the process of designating a single process as the organizer of some task distributed among several computers (nodes). Before the task has begun, all network nodes are either unaware which node will serve as the \"leader\" (or coordinator) of the task, or unable to communicate with the current coordinator. After a leader election algorithm has been run, however, each node throughout the network recognizes a particular, unique node as the task leader.",
+   "missing": false,
+   "qid": "Q1424189",
+   "redirects": {
+    "Election in rings": [],
+    "Leader Election": [],
+    "Leader election protocols": []
+   },
+   "title": "Leader election",
+   "wikidata": [
+    "election algorithm",
+    "coordinator election algorithm",
+    "leader election algorithm",
+    "coordinator election"
+   ]
+  },
+  "Marker interface pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>marker interface pattern</b> is a design pattern in computer science, used with languages that provide run-time type information about objects. It provides a means to associate metadata with a class where the language does not have explicit support for such metadata.",
+   "missing": false,
+   "qid": "Q1900757",
+   "redirects": {
+    "Marker Interface": [],
+    "Marker Interface pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Marker interface": [],
+    "Marker interfaces": [],
+    "Tagging interface": []
+   },
+   "title": "Marker interface pattern",
+   "wikidata": [
+    "marker interface"
+   ]
+  },
+  "Mediator pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>mediator pattern</b> defines an object that encapsulates how a set of objects interact. This pattern is considered to be a behavioral pattern due to the way it can alter the program's running behavior.",
+   "missing": false,
+   "qid": "Q1546118",
+   "redirects": {
+    "Mediator Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Mediator design pattern": []
+   },
+   "title": "Mediator pattern",
+   "wikidata": []
+  },
+  "Memento pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>memento pattern</b> is a software design pattern in the field of object-oriented programming that allows reverting the state of an object.\nUses of this design pattern include undo, version control, and serialization.",
+   "missing": false,
+   "qid": "Q1418619",
+   "redirects": {
+    "Memento Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Memento design pattern": [],
+    "Mementto pattern": []
+   },
+   "title": "Memento pattern",
+   "wikidata": []
+  },
+  "Mixin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming languages, a <b>mixin</b> (or <b>mix-in</b>) is a class that contains methods for use by other classes without having to be the parent class of those other classes. How those other classes gain access to the mixin's methods depends on the language. Mixins are sometimes described as being \"included\" rather than \"inherited\".",
+   "missing": false,
+   "qid": "Q775794",
+   "redirects": {
+    "Mix ins": [],
+    "Mixin base class": [],
+    "Mixin class": [],
+    "Mixin classes": [],
+    "Mixins": []
+   },
+   "title": "Mixin",
+   "wikidata": [
+    "mix-in"
+   ]
+  },
+  "Mock object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, a <b>mock object</b> is an object that imitates a production object in limited ways. \nA programmer might use a mock object as a test double for software testing. A mock object can also be used in generic programming.",
+   "missing": false,
+   "qid": "Q582253",
+   "redirects": {
+    "Fake object": [
+     "Redirects from alternative names"
+    ],
+    "Impersonator pattern": [],
+    "Mock Object": [
+     "Redirects from other capitalisations"
+    ],
+    "Mock-object": [],
+    "Virtual mock": []
+   },
+   "title": "Mock object",
+   "wikidata": [
+    "mock"
+   ]
+  },
+  "Model–view–adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Model–view–adapter</b> (<b>MVA</b>) or <b>mediating-controller MVC</b> is a software architectural pattern and multitier architecture. In complex computer applications that present large amounts of data to users, developers often wish to separate data (model) and user interface (view) concerns so that changes to the user interface will not affect data handling and that the data can be reorganized without changing the user interface. MVA and traditional MVC both attempt to solve this same problem, but with two different styles of solution. Traditional MVC arranges model (e.g., data structures and storage), view (e.g., user interface), and controller (e.g., business logic) in a triangle, with model, view, and controller as vertices, so that some information flows between the model and views outside of the controller's direct control. The model–view–adapter solves this rather differently from the model–view–controller by arranging model, adapter or mediating controller and view linearly without any connections whatsoever directly between model and view.",
+   "missing": false,
+   "qid": "Q6888441",
+   "redirects": {
+    "Model-view-adapter": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Model–view–adapter",
+   "wikidata": [
+    "mediating-controller MVC"
+   ]
+  },
+  "Model–view–controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Model–view–controller</b> (<b>MVC</b>) is a software architectural pattern commonly used for developing user interfaces that divides the related program logic into three interconnected elements. These elements are:",
+   "missing": false,
+   "qid": "Q44860",
+   "redirects": {
+    "Controller (MVC)": [
+     "Redirects to sections"
+    ],
+    "MVC Design Pattern": [
+     "Redirects from modifications"
+    ],
+    "MVC Pattern": [
+     "Redirects from modifications"
+    ],
+    "MVC architecture": [],
+    "MVC controller": [
+     "Redirects to sections"
+    ],
+    "MVC framework": [
+     "Redirects from subtopics"
+    ],
+    "MVC model": [
+     "Redirects to sections"
+    ],
+    "MVC view": [
+     "Redirects to sections"
+    ],
+    "Model (MVC)": [
+     "Redirects to sections"
+    ],
+    "Model View Controller": [
+     "Redirects from modifications"
+    ],
+    "Model view controller": [
+     "Redirects from alternative spacings"
+    ],
+    "Model view controller triad": [
+     "Redirects from long names"
+    ],
+    "Model, view, controller": [],
+    "Model-Template-View": [
+     "Redirects from modifications"
+    ],
+    "Model-View-Controller": [
+     "Redirects from modifications"
+    ],
+    "Model-View-Controller paradigm": [],
+    "Model-template-view": [],
+    "Model-view": [
+     "Redirects from incomplete names"
+    ],
+    "Model-view controller": [
+     "Redirects from modifications"
+    ],
+    "Model-view-controller": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Model-view-controller design pattern": [
+     "Redirects from long names"
+    ],
+    "Model-view-controller/": [
+     "Redirects from modifications"
+    ],
+    "Model/View/Controller": [
+     "Redirects from modifications"
+    ],
+    "Model–View–Controller": [
+     "Redirects from other capitalisations"
+    ],
+    "View (MVC)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Model–view–controller",
+   "wikidata": [
+    "model-view-controller"
+   ]
+  },
+  "Model–view–presenter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Model–view–presenter</b> (<b>MVP</b>) is a derivation of the model–view–controller (MVC) architectural pattern, and is used mostly for building user interfaces.",
+   "missing": false,
+   "qid": "Q944207",
+   "redirects": {
+    "MVP Pattern": [],
+    "Model View Presenter": [],
+    "Model-View-Presenter": [],
+    "Model-view-presenter": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Model–view–presenter",
+   "wikidata": [
+    "MVP"
+   ]
+  },
+  "Model–view–viewmodel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Model–view–viewmodel</b> (<b>MVVM</b>) is a layer architecture design in computer software that facilitates the separation of the development of a graphical user interface (GUI; the <i>view</i>)—be it via a markup language or GUI code—from the development of the business logic or back-end logic (the <i>model</i>) such that the view is not dependent upon any specific model platform.",
+   "missing": false,
+   "qid": "Q1247905",
+   "redirects": {
+    "MVVM": [
+     "Redirects from initialisms"
+    ],
+    "Model View ViewModel": [
+     "Redirects from moves"
+    ],
+    "Model View ViewModel (MVVM)": [],
+    "Model view viewmodel": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Model-View-ViewModel": [],
+    "Model-view-binder": [],
+    "Model-view-viewmodel": [],
+    "Model–View–ViewModel": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Model–view–viewmodel",
+   "wikidata": [
+    "MVVM",
+    "Model View ViewModel",
+    "model–view–binder"
+   ]
+  },
+  "Module pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>module pattern</b> is a design pattern used to implement the concept of software modules, defined by modular programming, in a programming language with incomplete direct support for the concept.",
+   "missing": false,
+   "qid": "Q6889793",
+   "redirects": {},
+   "title": "Module pattern",
+   "wikidata": []
+  },
+  "Monitor (synchronization)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In concurrent programming, a <b>monitor</b> is a synchronization construct that prevents threads from concurrently accessing a shared object's state <i>and</i> allows them to wait for the state to change.  They provide a mechanism for threads to temporarily give up exclusive access in order to wait for some condition to be met, before regaining exclusive access and resuming their task.  A monitor consists of a mutex (lock) and at least one condition variable.  A <b>condition variable</b> is explicitly 'signalled' when the object's state is modified, temporarily passing the mutex to another thread 'waiting' on the condition variable.",
+   "missing": false,
+   "qid": "Q1062162",
+   "redirects": {
+    "Condition object": [],
+    "Condition variable": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Condition variables": [
+     "Redirects from plurals"
+    ],
+    "Condvar": [],
+    "Monitor-based concurrency": []
+   },
+   "title": "Monitor (synchronization)",
+   "wikidata": []
+  },
+  "Multiton pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>multiton pattern</b> is a design pattern which generalizes the singleton pattern. Whereas the  singleton allows only one instance of a class to be created, the multiton pattern allows for the controlled creation of multiple instances, which it manages through the use of a map.",
+   "missing": false,
+   "qid": "Q186468",
+   "redirects": {
+    "Multiton": []
+   },
+   "title": "Multiton pattern",
+   "wikidata": []
+  },
+  "Naked objects": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Naked objects</b> is an architectural pattern used in software engineering. It is defined by three principles:",
+   "missing": false,
+   "qid": "Q1129649",
+   "redirects": {
+    "Naked Objects for C++": []
+   },
+   "title": "Naked objects",
+   "wikidata": []
+  },
+  "Non-virtual interface pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>non-virtual interface pattern</b> (<b>NVI</b>) controls how methods in a base class are overridden. Such methods may be called by clients and overridable methods with core functionality. It is a pattern that is strongly related to the template method pattern. The NVI pattern recognizes the benefits of a non-abstract method invoking the subordinate abstract methods. This level of indirection allows for pre and post operations relative to the abstract operations both immediately and with future unforeseen changes. The NVI pattern can be deployed with very little software production and runtime cost. Many commercial software frameworks employ the NVI pattern.",
+   "missing": false,
+   "qid": "Q7049069",
+   "redirects": {
+    "Non-virtual interface": []
+   },
+   "title": "Non-virtual interface pattern",
+   "wikidata": [
+    "NVI"
+   ]
+  },
+  "Null object pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented computer programming, a <b>null object</b> is an object with no referenced value or with defined neutral (<i>null</i>) behavior. The null object design pattern, which describes the uses of such objects and their behavior (or lack thereof), was first published as \"Void Value\" \nand later in the <i>Pattern Languages of Program Design</i> book series as \"Null Object\".",
+   "missing": false,
+   "qid": "Q1809585",
+   "redirects": {
+    "Null Object pattern": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Null object": [],
+    "Null objects": [],
+    "Special case pattern": []
+   },
+   "title": "Null object pattern",
+   "wikidata": []
+  },
+  "Object pool pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>object pool pattern</b> is a software creational design pattern that uses a set of initialized objects kept ready to use – a \"pool\" – rather than allocating and destroying them on demand. A client of the pool will request an object from the pool and perform operations on the returned object. When the client has finished, it returns the object to the pool rather than destroying it; this can be done manually or automatically.",
+   "missing": false,
+   "qid": "Q2621189",
+   "redirects": {
+    "Design Pattern - Object Pool": [],
+    "Object Cespool": [],
+    "Object cesspool": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Object pool": []
+   },
+   "title": "Object pool pattern",
+   "wikidata": []
+  },
+  "Observer pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software design and software engineering, the <b>observer pattern</b> is a software design pattern in which an object, called the <i><b>subject</b></i> (also known as <i><b>event source</b></i> or <i><b>event stream</b></i>), maintains a list of its dependents, called <b>observers</b> (also known as <i><b>event sinks</b></i>), and automatically notifies them of any state changes, typically by calling one of their methods. The subject knows its observers through a standardized interface and manages the subscription list directly.",
+   "missing": false,
+   "qid": "Q818562",
+   "redirects": {
+    "Event listeners": [],
+    "Observer Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Observer design pattern": []
+   },
+   "title": "Observer pattern",
+   "wikidata": []
+  },
+  "Pipeline (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\nIn software engineering, a <b>pipeline</b> consists of a chain of processing elements (processes, threads, coroutines, functions, <i>etc.</i>), arranged so that the output of each element is the input of the next. The concept is analogous to a physical pipeline. Usually some amount of buffering is provided between consecutive elements. The information that flows in these pipelines is often a stream of records, bytes, or bits, and the elements of a pipeline may be called filters. This is also called the <b>pipe(s) and filters</b> design pattern which is monolithic. Its advantages are simplicity and low cost while its disadvantages are lack of elasticity, fault tolerance and scalability. Connecting elements into a pipeline is analogous to function composition.",
+   "missing": false,
+   "qid": "Q2165493",
+   "redirects": {
+    "Filters and pipes": [],
+    "Pipe (computer science)": [],
+    "Pipe and Filter Architecture": [],
+    "Pipe and filter": [],
+    "Pipe and filter architecture": [],
+    "Pipe and filters": [],
+    "Pipe-and-filter": [],
+    "Pipeline Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Pipeline programming": [],
+    "Pipes (computing)": [],
+    "Pipes and Filters": [],
+    "Pipes and filters": []
+   },
+   "title": "Pipeline (software)",
+   "wikidata": [
+    "pipes and filters design pattern",
+    "pipeline"
+   ]
+  },
+  "Presentation–abstraction–control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Presentation–abstraction–control</b> (<b>PAC</b>) is a software architectural pattern. It is an interaction-oriented software architecture, and is somewhat similar to model–view–controller (MVC) in that it separates an interactive system into three types of components responsible for specific aspects of the application's functionality. The <b>abstraction</b> component retrieves and processes the data, the <b>presentation</b> component formats the visual and audio presentation of data, and the <b>control</b> component handles things such as the flow of control and communication between the other two components.",
+   "missing": false,
+   "qid": "Q655553",
+   "redirects": {
+    "Hierarchical Model-View-Controller": [],
+    "Hierarchical Model-view-controller": [],
+    "Hierarchical-Model-View-Controller": [],
+    "Hierarchical-model-view-controller": [],
+    "PAC*": [],
+    "PAC-Amodeus": [],
+    "Presentation Abstraction Control": [],
+    "Presentation-Abstraction-Control": [
+     "Redirects from other capitalisations"
+    ],
+    "Presentation-abstraction-control": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Presentation–abstraction–control",
+   "wikidata": []
+  },
+  "Proactor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Proactor</b> is a software design pattern for event handling in which long running activities are running in an asynchronous part. A <i>completion handler</i> is called after the asynchronous part has terminated. \nThe proactor pattern can be considered to be an asynchronous variant of the synchronous reactor pattern.",
+   "missing": false,
+   "qid": "Q142948",
+   "redirects": {
+    "Proactor (design pattern)": [],
+    "Proactor design pattern": []
+   },
+   "title": "Proactor pattern",
+   "wikidata": []
+  },
+  "Producer–consumer problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>producer-consumer problem</b> (also known as the <b>bounded-buffer problem</b>) is a family of problems described by Edsger W. Dijkstra since 1965.",
+   "missing": false,
+   "qid": "Q1366130",
+   "redirects": {
+    "Bounded buffer problem": [],
+    "Bounded-buffer problem": [],
+    "Cooperating sequential processes": [],
+    "Producer consumer problem": [],
+    "Producer-consumer": [],
+    "Producer-consumer problem": [
+     "Redirects from ASCII-only titles"
+    ],
+    "Producers-consumers": [],
+    "Producers-consumers problem": []
+   },
+   "title": "Producer–consumer problem",
+   "wikidata": [
+    "PCP"
+   ]
+  },
+  "Prototype pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>prototype pattern</b> is a creational design pattern in software development. It is used when the types of objects to create is determined by a prototypical instance, which is cloned to produce new objects. This pattern is used to avoid subclasses of an object creator in the client application, like the factory method pattern does, and to avoid the inherent cost of creating a new object in the standard way (e.g., using the 'new' keyword) when it is prohibitively expensive for a given application.",
+   "missing": false,
+   "qid": "Q928696",
+   "redirects": {
+    "Design Pattern - Prototype": [],
+    "Virtual constructor": []
+   },
+   "title": "Prototype pattern",
+   "wikidata": []
+  },
+  "Proxy pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>proxy pattern</b> is a software design pattern which is a class functioning as an interface to something else. The proxy could interface to anything: a network connection, a large object in memory, a file, or some other resource that is expensive or impossible to duplicate. In short, a proxy is a wrapper or agent object that is being called by the client to access the real serving object behind the scenes. Use of the proxy can simply be forwarding to the real object, or can provide additional logic. In the proxy, extra functionality can be provided, for example caching when operations on the real object are resource intensive, or checking preconditions before operations on the real object are invoked. For the client, usage of a proxy object is similar to using the real object, because both implement the same interface.",
+   "missing": false,
+   "qid": "Q23846",
+   "redirects": {
+    "Design Pattern - Proxy": [],
+    "Proxy class": [],
+    "Proxy design pattern": [],
+    "Proxy object": [],
+    "Remote Proxy": []
+   },
+   "title": "Proxy pattern",
+   "wikidata": []
+  },
+  "Publish–subscribe pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software architecture, the <b>publish–subscribe pattern</b> (<b>pub/sub</b>) is a messaging pattern in which message senders, called <b>publishers</b>, categorize messages into classes (or <i>topics</i>), and send them without needing to know which components will receive them. Message recipients, called <b>subscribers</b>, express interest in one or more classes and only receive messages in those classes, without needing to know the identity of the publishers.",
+   "missing": false,
+   "qid": "Q1071360",
+   "redirects": {
+    "Pub sub": [],
+    "Pub/sub": [],
+    "PubSub": [],
+    "Publish & subscribe": [
+     "Redirects from alternative names"
+    ],
+    "Publish and Subscribe": [],
+    "Publish and subscribe": [
+     "Redirects from alternative names"
+    ],
+    "Publish and subscribe messaging": [
+     "Redirects from alternative names"
+    ],
+    "Publish subscribe": [],
+    "Publish-subscribe": [
+     "Redirects from modifications"
+    ],
+    "Publish-subscribe pattern": [
+     "Redirects from modifications"
+    ],
+    "Publish/subscribe": [],
+    "Publish–subscribe": [],
+    "Pubsub": []
+   },
+   "title": "Publish–subscribe pattern",
+   "wikidata": [
+    "publish/subscribe",
+    "publish and subscribe",
+    "pub/sub",
+    "pubsub",
+    "publish-subscribe pattern"
+   ]
+  },
+  "Reactor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>reactor</b> software design pattern is an event handling strategy that can respond to many potential service requests concurrently. The pattern's key component is an event loop, running in a <i>single</i> thread or process, which demultiplexes incoming requests and dispatches them to the correct request handler.",
+   "missing": false,
+   "qid": "Q1122024",
+   "redirects": {
+    "Multireactor (design pattern)": [],
+    "Multireactor design pattern": [],
+    "Multireactor pattern": [],
+    "Reactor (design pattern)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Reactor design pattern": []
+   },
+   "title": "Reactor pattern",
+   "wikidata": []
+  },
+  "Readers–writer lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>readers–writer</b> (<b>single-writer</b> lock, a <b>multi-reader</b> lock, a <b>push lock</b>, or an <b>MRSW lock</b>) is a synchronization primitive that solves one of the readers–writers problems. An RW lock allows concurrent access for read-only operations, whereas write operations require exclusive access. This means that multiple threads can read the data in parallel but an exclusive lock is needed for writing or modifying data. When a writer is writing the data, all other writers and readers will be blocked until the writer is finished writing. A common use might be to control access to a data structure in memory that cannot be updated atomically and is invalid (and should not be read by another thread) until the update is complete.",
+   "missing": false,
+   "qid": "Q7300441",
+   "redirects": {
+    "Multi-reader lock": [
+     "Redirects from alternative names"
+    ],
+    "RW lock": [
+     "Redirects from initialisms"
+    ],
+    "Read and write lock pattern": [
+     "Redirects from alternative names"
+    ],
+    "Read write lock pattern": [
+     "Redirects from alternative names"
+    ],
+    "Read-write lock": [
+     "Redirects from alternative names"
+    ],
+    "Read/write lock": [
+     "Redirects from alternative names"
+    ],
+    "Read/write lock pattern": [
+     "Redirects from alternative names"
+    ],
+    "Reader-writer lock": [],
+    "Readers-writer lock": [
+     "Redirects from modifications"
+    ],
+    "Readers-writers lock": [],
+    "Readers/writers lock": [
+     "Redirects from alternative names"
+    ],
+    "Rw lock": [
+     "Redirects from initialisms"
+    ],
+    "Shared lock": []
+   },
+   "title": "Readers–writer lock",
+   "wikidata": [
+    "RW lock"
+   ]
+  },
+  "Resource acquisition is initialization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Resource acquisition is initialization</b> (<b>RAII</b>) is a programming idiom used in several object-oriented, statically typed programming languages to describe a particular language behavior. In RAII, holding a resource is a class invariant, and is tied to object lifetime. Resource allocation (or acquisition) is done during object creation (specifically initialization), by the constructor, while resource deallocation (release) is done during object destruction (specifically finalization), by the destructor. In other words, resource acquisition must succeed for initialization to succeed. Thus, the resource is guaranteed to be held between when initialization finishes and finalization starts (holding the resources is a class invariant), and to be held only when the object is alive. Thus, if there are no object leaks, there are no resource leaks.",
+   "missing": false,
+   "qid": "Q1714630",
+   "redirects": {
+    "Constructor Acquires Destructor Releases": [],
+    "RAII": [
+     "Redirects from abbreviations"
+    ],
+    "Resource Acquisition Is Initialisation": [],
+    "Resource Acquisition Is Initialization": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Resource Acquisition is Initialization": [
+     "Redirects from other capitalisations"
+    ],
+    "Resource Allocation is Initialization": [
+     "Redirects from abbreviations"
+    ],
+    "Resource Initialization Is Acquisition": [],
+    "Resource initialization is acquisition": [],
+    "SBRM": [],
+    "Scope-based Resource Management": []
+   },
+   "title": "Resource acquisition is initialization",
+   "wikidata": [
+    "RAII",
+    "Constructor Acquires, Destructor Releases",
+    "CADRe"
+   ]
+  },
+  "Row data gateway": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Row Data Gateway</b> is a design pattern in which an object acts as a gateway to a single database row.",
+   "missing": false,
+   "qid": "Q7371762",
+   "redirects": {
+    "Row Data Gateway": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Row data gateway",
+   "wikidata": []
+  },
+  "Servant (design pattern)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>servant pattern</b> defines an object used to offer some functionality to a group of classes without defining that functionality in each of them.  A Servant is a class whose instance (or even just class) provides methods that take care of a desired service, while objects for which (or with whom) the servant does something, are taken as parameters.",
+   "missing": false,
+   "qid": "Q283086",
+   "redirects": {
+    "Design pattern Servant": []
+   },
+   "title": "Servant (design pattern)",
+   "wikidata": []
+  },
+  "Service locator pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>service locator pattern</b> is a design pattern used in software development to encapsulate the processes involved in obtaining a service with a strong abstraction layer. This pattern uses a central registry known as the \"service locator\", which on request returns the information necessary to perform a certain task. Proponents of the pattern say the approach simplifies component-based applications where all dependencies are cleanly listed at the beginning of the whole application design, consequently making traditional dependency injection a more complex way of connecting objects. Critics of the pattern argue that it is an anti-pattern which obscures dependencies and makes software harder to test.",
+   "missing": false,
+   "qid": "Q7455762",
+   "redirects": {
+    "Service locator": []
+   },
+   "title": "Service locator pattern",
+   "wikidata": [
+    "resource locator"
+   ]
+  },
+  "Shard (database architecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>database shard</b>, or simply a <b>shard</b>, is a horizontal partition of data within a database or search engine. Each shard may be held on a separate database server instance in order to spread across multiple servers.",
+   "missing": false,
+   "qid": "Q13424607",
+   "redirects": {
+    "Database shard": [],
+    "Database sharding": [],
+    "Shard (data)": [
+     "Redirects from short names"
+    ],
+    "Shard (database)": [
+     "Redirects from alternative names"
+    ],
+    "Sharding": [
+     "Redirects from gerunds"
+    ],
+    "Sharding (blockchain)": []
+   },
+   "title": "Shard (database architecture)",
+   "wikidata": [
+    "database shard"
+   ]
+  },
+  "Single-serving visitor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>single-serving visitor pattern</b> is a design pattern . Its intent is to optimise the implementation of a visitor that is allocated, used only once, and then deleted (which is the case of most visitors).",
+   "missing": false,
+   "qid": "Q7523769",
+   "redirects": {
+    "Single-Serving Visitor pattern": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Single-serving visitor pattern",
+   "wikidata": []
+  },
+  "Singleton pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, the <b>singleton pattern</b> is a software design pattern that restricts the instantiation of a class to a singular instance. It is one of the well-known \"Gang of Four\" design patterns, which describe how to solve recurring problems in object-oriented software. The pattern is useful when exactly one object is needed to coordinate actions across a system.",
+   "missing": false,
+   "qid": "Q746699",
+   "redirects": {
+    "Design Pattern - Singleton": [],
+    "Meyers singleton": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Singleton Pattern": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Singleton pattern",
+   "wikidata": [
+    "singleton"
+   ]
+  },
+  "Specification pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>specification pattern</b> is a particular software design pattern, whereby business rules can be recombined by chaining the business rules together using Boolean logic. The pattern is frequently used in the context of domain-driven design.",
+   "missing": false,
+   "qid": "Q7575013",
+   "redirects": {
+    "Criteria Pattern": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ]
+   },
+   "title": "Specification pattern",
+   "wikidata": []
+  },
+  "State pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>state pattern</b> is a behavioral software design pattern that allows an object to alter its behavior when its internal state changes. This pattern is close to the concept of finite-state machines. The state pattern can be interpreted as a strategy pattern, which is able to switch a strategy through invocations of methods defined in the pattern's interface.",
+   "missing": false,
+   "qid": "Q230866",
+   "redirects": {},
+   "title": "State pattern",
+   "wikidata": []
+  },
+  "Strategy pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>strategy pattern</b> (also known as the <b>policy pattern</b>) is a behavioral software design pattern that enables selecting an algorithm at runtime. Instead of implementing a single algorithm directly, code receives runtime instructions as to which in a family of algorithms to use.",
+   "missing": false,
+   "qid": "Q775349",
+   "redirects": {
+    "Policy pattern": [],
+    "Strategy Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Strategy design pattern": []
+   },
+   "title": "Strategy pattern",
+   "wikidata": [
+    "policy pattern"
+   ]
+  },
+  "Table data gateway": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Table Data Gateway</b> is a design pattern in which an object acts as a gateway to a database table. The idea is to separate the responsibility of fetching items from a database from the actual usages of those objects. Users of the gateway are then insulated from changes to the way objects are stored in the database.",
+   "missing": false,
+   "qid": "Q7673192",
+   "redirects": {
+    "Table Data Gateway": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Table data gateway",
+   "wikidata": []
+  },
+  "Template method pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, the <b>template method</b> is one of the behavioral design patterns identified by Gamma et al. in the book <i>Design Patterns</i>.  The template method is a method in a superclass, usually an abstract superclass, and defines the skeleton of an operation in terms of a number of high-level steps.  These steps are themselves implemented by additional <i>helper methods</i> in the same class as the <i>template method</i>.",
+   "missing": false,
+   "qid": "Q771778",
+   "redirects": {
+    "Hook method": [],
+    "Template Method": [],
+    "Template Method Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Template Method pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Template Pattern": [],
+    "Template method": [],
+    "Template method design pattern": [],
+    "Template pattern": []
+   },
+   "title": "Template method pattern",
+   "wikidata": []
+  },
+  "Test double": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>test double</b> is software used in software test automation that satisfies a dependency so that the test need not depend on production code. A test double provides functionality via an interface that the software under test cannot distinguish from production code.",
+   "missing": false,
+   "qid": "Q11319265",
+   "redirects": {
+    "Test Double": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Test double",
+   "wikidata": []
+  },
+  "Thread pool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, a <b>thread pool</b> is a software design pattern for achieving concurrency of execution in a computer program. Often also called a <b>replicated workers</b> or <b>worker-crew model</b>, a thread pool maintains multiple threads waiting for tasks to be allocated for concurrent execution by the supervising program. By maintaining a pool of threads, the model increases performance and avoids latency in execution due to frequent creation and destruction of threads for short-lived tasks. Another good property - the ability to limit system load, when we use fewer threads than available. The number of available threads is tuned to the computing resources available to the program, such as a parallel  task queue after completion of execution.",
+   "missing": false,
+   "qid": "Q3990847",
+   "redirects": {
+    "Thread pool pattern": [
+     "Redirects from moves"
+    ],
+    "Thread pooling": [],
+    "Thread-pool": []
+   },
+   "title": "Thread pool",
+   "wikidata": [
+    "thread pool pattern",
+    "replicated workers",
+    "worker-crew model"
+   ]
+  },
+  "Thread-local storage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>thread-local storage</b> (<b>TLS</b>) is a memory management method that uses static or global memory local to a thread. The concept allows storage of data that appears to be global in a system with separate threads.",
+   "missing": false,
+   "qid": "Q3121132",
+   "redirects": {
+    "Thread Local Storage": [],
+    "Thread local storage": [],
+    "Thread pointer": [],
+    "Thread-Local Storage": [
+     "Redirects from other capitalisations"
+    ],
+    "Thread-Specific Data": [],
+    "Thread-Specific Storage": [],
+    "Thread-local": [],
+    "Thread-specific storage": []
+   },
+   "title": "Thread-local storage",
+   "wikidata": []
+  },
+  "Trampoline (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the word <b>trampoline</b> has a number of meanings, and is generally associated with jump instructions (i.e. moving to different code paths).",
+   "missing": false,
+   "qid": "Q2448621",
+   "redirects": {
+    "Code trampoline": [
+     "Redirects to related topics"
+    ],
+    "Trampoline (computers)": [],
+    "Trampolining (computing)": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Trampoline (computing)",
+   "wikidata": []
+  },
+  "Twin pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>Twin pattern</b> is a software design pattern that allows developers to model multiple inheritance in programming languages that do not support multiple inheritance.  This pattern avoids many of the problems with multiple inheritance.",
+   "missing": false,
+   "qid": "Q244778",
+   "redirects": {
+    "Twin Pattern": []
+   },
+   "title": "Twin pattern",
+   "wikidata": [
+    "twin class"
+   ]
+  },
+  "Value object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>value object</b> is a small object that represents an entity whose equality is not based on identity: i.e. two value objects are <i>equal</i> when they <i>have</i> the same <i>value</i>, not necessarily being the <i>same object</i>.",
+   "missing": false,
+   "qid": "Q7912762",
+   "redirects": {
+    "VALJO": [],
+    "ValJO": [],
+    "Valjo": [],
+    "Value Objects": [
+     "Redirects from alternative names"
+    ],
+    "Value objects": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Value object",
+   "wikidata": [
+    "VO"
+   ]
+  },
+  "Visitor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>visitor pattern</b> is a software design pattern that separates the algorithm from the object structure. Because of this separation, new operations can be added to existing object structures without modifying the structures. It is one way to follow the open/closed principle in object-oriented programming and software engineering.",
+   "missing": false,
+   "qid": "Q830719",
+   "redirects": {
+    "Hierarchical visitor pattern": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Visitor (design pattern)": [],
+    "Visitor Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Visitor design pattern": [],
+    "Visitor technique": [],
+    "Visitors pattern": []
+   },
+   "title": "Visitor pattern",
+   "wikidata": [
+    "visitor"
+   ]
+  },
+  "Write-ahead logging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>write-ahead logging</b> (<b>WAL</b>) is a family of techniques for providing atomicity and durability (two of the ACID properties) in database systems.",
+   "missing": false,
+   "qid": "Q627688",
+   "redirects": {
+    "Waldo file": [],
+    "Write ahead log": [],
+    "Write ahead logging": [],
+    "Write-ahead log": [],
+    "Writeahead log": []
+   },
+   "title": "Write-ahead logging",
+   "wikidata": [
+    "WAL"
+   ]
   }
  },
  "names": {
+  "AMI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ami"
+  },
+  "Abstract Factory method pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Abstract factory pattern"
+  },
+  "Adaptee": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter pattern"
+  },
+  "Adaptor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter"
+  },
+  "Adaptor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter pattern"
+  },
+  "Architectural pattern, Active Record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active record pattern"
+  },
+  "Bill Pugh singleton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Blackboard architectural model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackboard (design pattern)"
+  },
+  "Blackboard architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackboard (design pattern)"
+  },
+  "Borg pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CADRe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CTI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CTI"
+  },
+  "Castle ActiveRecord": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active record pattern"
+  },
+  "Chain of resonsibility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chain-of-responsibility pattern"
+  },
+  "Cheshire Cat idiom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bridge pattern"
+  },
+  "Class adapter pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter pattern"
+  },
+  "Conceptual model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Conceptual model"
+  },
+  "Condition object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Monitor (synchronization)"
+  },
+  "Condvar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Monitor (synchronization)"
+  },
+  "Constructor Acquires, Destructor Releases": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Contexts and Dependency Injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dependency injection"
+  },
+  "Cooperating sequential processes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Producer–consumer problem"
+  },
+  "Criteria Pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Specification pattern"
+  },
+  "Cursor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator pattern"
+  },
+  "Data access object (DAO) design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Data access object"
+  },
+  "Delegate method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delegation pattern"
+  },
+  "Design Pattern - Abstract Factory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Abstract factory pattern"
+  },
+  "Design Pattern - Adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter pattern"
+  },
+  "Design Pattern - Bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bridge pattern"
+  },
+  "Design Pattern - Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Builder pattern"
+  },
+  "Design Pattern - Composite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Composite pattern"
+  },
+  "Design Pattern - Decorator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decorator pattern"
+  },
   "Design Pattern - Facade": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -39,9 +1971,698 @@
    "redirect": true,
    "to": "Facade pattern"
   },
+  "Design Pattern - Factory Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Factory method pattern"
+  },
+  "Design Pattern - Flyweight": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flyweight pattern"
+  },
+  "Design Pattern - Object Pool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object pool pattern"
+  },
+  "Design Pattern - Prototype": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype pattern"
+  },
+  "Design Pattern - Proxy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proxy pattern"
+  },
+  "Design Pattern - Singleton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Singleton pattern"
+  },
+  "Design pattern Servant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Servant (design pattern)"
+  },
+  "Domain object model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Domain model"
+  },
+  "Double check locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-checked locking"
+  },
+  "Double dispatching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double dispatch"
+  },
+  "Double-checked locking optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-checked locking"
+  },
+  "Election in rings": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leader election"
+  },
+  "Event listeners": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Observer pattern"
+  },
+  "Factory class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Factory method pattern"
+  },
+  "Factory object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Factory (object-oriented programming)"
+  },
+  "Fluent API": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fluent interface"
+  },
+  "Flux architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hierarchical visitor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Visitor pattern"
+  },
+  "Holder idiom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hook method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Template method pattern"
+  },
+  "Impersonator pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mock object"
+  },
+  "Loan Pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MRSW lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MVA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MVA"
+  },
+  "MVC 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MVC architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Mementto pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Memento pattern"
+  },
+  "Mixin base class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mixin"
+  },
+  "Mixin class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mixin"
+  },
+  "Mixin classes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mixin"
+  },
+  "Model Objects": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Data transfer object"
+  },
+  "Model view controller triad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Model-View-Controller paradigm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Model-template-view": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Model-view": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from incomplete names"
+   ],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Monitor-based concurrency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Monitor (synchronization)"
+  },
+  "Multi-reader lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Readers–writer lock"
+  },
+  "Multiple polymorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Double dispatch"
+  },
+  "Multireactor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multireactor design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reactor pattern"
+  },
+  "Multireactor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reactor pattern"
+  },
+  "Naked Objects for C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Naked objects"
+  },
+  "Object Cespool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object pool pattern"
+  },
+  "Object adapter pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter pattern"
+  },
+  "Object factory pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Factory method pattern"
+  },
   "Outbox pattern": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PAC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PAC"
+  },
+  "PAC*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Presentation–abstraction–control"
+  },
+  "PAC-Amodeus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Presentation–abstraction–control"
+  },
+  "PCP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PCP"
+  },
+  "PHP ActiveRecord": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active record pattern"
+  },
+  "POM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Pom"
+  },
+  "Pimpl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bridge pattern"
+  },
+  "Pimpl idiom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bridge pattern"
+  },
+  "Producers-consumers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Producer–consumer problem"
+  },
+  "Producers-consumers problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Producer–consumer problem"
+  },
+  "Proxy class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proxy pattern"
+  },
+  "Proxy object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proxy pattern"
+  },
+  "Publish and subscribe messaging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Publish–subscribe pattern"
+  },
+  "Read and write lock pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Readers–writer lock"
+  },
+  "Reader-writer lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Readers–writer lock"
+  },
+  "Readers-writers lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Readers–writer lock"
+  },
+  "Remote Proxy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proxy pattern"
+  },
+  "Resource Acquisition Is Initialisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resource acquisition is initialization"
+  },
+  "Resource Allocation is Initialization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Resource acquisition is initialization"
+  },
+  "Resource initialization is acquisition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resource acquisition is initialization"
+  },
+  "SBRM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resource acquisition is initialization"
+  },
+  "Scope-based Resource Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resource acquisition is initialization"
+  },
+  "Shared lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Readers–writer lock"
+  },
+  "Strangler Application": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tagging interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Marker interface pattern"
+  },
+  "Thread pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Thread-local storage"
+  },
+  "Thread pooling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Thread pool"
+  },
+  "Thread-Specific Data": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Thread-local storage"
+  },
+  "Thread-local": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Thread-local storage"
+  },
+  "Transfer object": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data transfer object"
+  },
+  "Transfer object pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data transfer object"
+  },
+  "Unique Entity ID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity component system"
+  },
+  "Unique Entity Identifier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity component system"
+  },
+  "UoW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VALJO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Value object"
+  },
+  "Virtual mock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mock object"
+  },
+  "Waldo file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Write-ahead logging"
+  },
+  "Wrapper program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter pattern"
+  },
+  "asynchronous loading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bounded-buffer problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Producer–consumer problem"
+  },
+  "condition variable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from related words",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Monitor (synchronization)"
+  },
+  "coordinator election": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "coordinator election algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dirty bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dirty bit"
+  },
+  "double-checked locking optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-checked locking"
+  },
+  "eager loading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "election algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "event sinks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "event source": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "event stream": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -63,12 +2684,158 @@
    "redirect": false,
    "to": null
   },
+  "infinite scroll": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Infinite scrolling"
+  },
+  "initialization-on-demand holder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mediating-controller MVC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "model–view–binder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "multi-reader": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "outbox pattern": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "policy pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Strategy pattern"
+  },
+  "ports and adapters architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hexagonal architecture"
+  },
+  "processing objects": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "publish and subscribe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Publish–subscribe pattern"
+  },
+  "publishers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Publishing"
+  },
+  "push lock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "readers–writer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "replicated workers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "resource locator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "single-writer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "staged builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "subscribers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Subscription business model"
+  },
+  "twin class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "worker-crew model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "wrapper pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adapter pattern"
   }
  }
 }

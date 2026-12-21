@@ -1,0 +1,2843 @@
+{
+ "articles": {
+  "Acyclic dependencies principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>acyclic dependencies principle</b> (<b>ADP</b>) is a software design principle defined by Robert C. Martin that states that \"<i>the dependency graph of packages or components should have no cycles</i>\".  This implies that the dependencies form a directed acyclic graph.",
+   "missing": false,
+   "qid": "Q16001697",
+   "redirects": {},
+   "title": "Acyclic dependencies principle",
+   "wikidata": []
+  },
+  "Amdahl's law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer architecture, <b>Amdahl's law</b> (or <b>Amdahl's argument</b>) is a formula limiting the speedup of a task as resources are added to the system executing that task.",
+   "missing": false,
+   "qid": "Q460419",
+   "redirects": {
+    "Ahmdal's Law": [],
+    "Amdahl law": [],
+    "Amdahl s Law": [],
+    "Amdahl s law": [],
+    "Amdahl's Law": [
+     "Redirects from other capitalisations"
+    ],
+    "Amdahl's curse": [],
+    "Amdahl's rule of thumb": [],
+    "Amdahls Law": [],
+    "Amdahls law": [
+     "Redirects from misspellings"
+    ],
+    "Amdahl’s law": [],
+    "Amdal's law": []
+   },
+   "title": "Amdahl's law",
+   "wikidata": [
+    "Amdahl's argument"
+   ]
+  },
+  "Brooks's law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Brooks's law</b> is an observation about software project management that \"Adding manpower to a late software project makes it later.\" It was coined by Fred Brooks in his 1975 book <i>The Mythical Man-Month</i>. According to Brooks, under certain conditions, an incremental person when added to a project makes it take more, not less time.",
+   "missing": false,
+   "qid": "Q850028",
+   "redirects": {
+    "Bermuda plan": [],
+    "Brook's Law": [],
+    "Brook's law": [],
+    "Brooke's Law": [],
+    "Brooks Law": [],
+    "Brooks law": [],
+    "Brooks' Law": [],
+    "Brooks' law": [
+     "Redirects from moves"
+    ],
+    "Brooks's Law": [
+     "Redirects from other capitalisations"
+    ],
+    "Brooks’ law": [
+     "Redirects from moves"
+    ],
+    "Brooks’s law": []
+   },
+   "title": "Brooks's law",
+   "wikidata": [
+    "Brooks's law"
+   ]
+  },
+  "Cohesion (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>cohesion</b> refers to the <i>degree to which the elements inside a module belong together</i>. In one sense, it is a measure of the strength of relationship between the methods and data of a class and some unifying purpose or concept served by that class. In another sense, it is a measure of the strength of relationship between the class's methods and data.",
+   "missing": false,
+   "qid": "Q1353987",
+   "redirects": {
+    "Atomic cohesion": [
+     "Redirects to related topics"
+    ],
+    "Coincidental cohesion": [
+     "Redirects to related topics"
+    ],
+    "Communicational cohesion": [
+     "Redirects to related topics"
+    ],
+    "Functional cohesion": [
+     "Redirects to related topics"
+    ],
+    "High cohesion": [],
+    "Informational cohesion": [
+     "Redirects to related topics"
+    ],
+    "Logical cohesion": [
+     "Redirects to related topics"
+    ],
+    "Perfect cohesion": [
+     "Redirects to related topics"
+    ],
+    "Procedural cohesion": [
+     "Redirects to related topics"
+    ],
+    "Sequential cohesion": [
+     "Redirects to related topics"
+    ],
+    "Temporal cohesion": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Cohesion (computer science)",
+   "wikidata": []
+  },
+  "Command–query separation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Command–query separation</b> (<b>CQS</b>) is a principle of imperative computer programming. It was devised by Bertrand Meyer as part of his pioneering work on the Eiffel programming language.",
+   "missing": false,
+   "qid": "Q3954590",
+   "redirects": {
+    "Command query responsibility segregation": [
+     "Redirects to sections"
+    ],
+    "Command query separation": [],
+    "Command-Query Separation": [
+     "Redirects from other capitalisations"
+    ],
+    "Command-query separation": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Command–query separation",
+   "wikidata": []
+  },
+  "Composition over inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, <b>composition over inheritance</b> (sometimes <b>composition with forwarding</b> or <b>composite reuse</b>) is a common design pattern that tries to achieve code reuse without requiring inheritance. Instead of having two child classes inherit functionality from a common parent, composition simulates inheritance by having the children include a copy of a \"pseudo-parent\" class as a field, which implements the functionality common to the two classes. Then, methods that would have been called on the child are instead called on the pseudo-parent, a technique called <b>method forwarding</b>.",
+   "missing": false,
+   "qid": "Q1780968",
+   "redirects": {
+    "Composite reuse principle": [],
+    "Composition not inheritance": []
+   },
+   "title": "Composition over inheritance",
+   "wikidata": []
+  },
+  "Conceptual integrity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<i><b>The Mythical Man-Month: Essays on Software Engineering</b></i> is a book on software engineering and project management by Fred Brooks first published in 1975, with subsequent editions in 1982 and 1995. Its central theme is that adding manpower to a software project that is behind schedule delays it even longer. This idea is known as Brooks's law, and is presented along with the second-system effect and advocacy of prototyping.",
+   "missing": false,
+   "qid": "Q1192316",
+   "redirects": {
+    "Conceptual integrity": [],
+    "MM-M": [],
+    "Mythical Man Month": [],
+    "Mythical Man-Month": [],
+    "Mythical man month": [],
+    "Mythical man-month": [],
+    "The Mythical Man Month": [],
+    "The Mythical Man-Month: Essays on Software Engineering": [],
+    "The Mythical Man-month": [
+     "Redirects from other capitalisations"
+    ],
+    "The mythical man-month": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "The Mythical Man-Month",
+   "wikidata": []
+  },
+  "Convention over configuration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Convention over configuration</b> (also known as <b>coding by convention</b>) is a software design paradigm used by software frameworks that attempts to decrease the number of decisions that a developer using the framework is required to make without necessarily losing flexibility and don't repeat yourself (DRY) principles.",
+   "missing": false,
+   "qid": "Q1462470",
+   "redirects": {
+    "Coding by convention": [],
+    "Convention not configuration": [
+     "Redirects from alternative names"
+    ],
+    "Convention over Configuration": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Convention over configuration",
+   "wikidata": [
+    "coding by convention"
+   ]
+  },
+  "Conway's law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Conway's law</b> describes the link between communication structure of organizations and the systems they design. It is named after the computer scientist and programmer Melvin Conway, who introduced the idea in 1967. His original wording was:",
+   "missing": false,
+   "qid": "Q1518855",
+   "redirects": {
+    "Conway's Law": [
+     "Redirects from other capitalisations"
+    ],
+    "Conways Law": [
+     "Redirects from modifications"
+    ],
+    "Conway’s law": [
+     "Redirects to ASCII-only titles"
+    ],
+    "Mirroring hypothesis": []
+   },
+   "title": "Conway's law",
+   "wikidata": []
+  },
+  "Data minimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Data minimization</b> is the principle of collecting, processing and storing only the necessary amount of personal information required for a specific purpose. The principle emanates from the realisation that processing unnecessary data is creating unnecessary risks for the data subject without creating any current benefit or value. The risks of processing personal data vary from identity theft to unreliable inferences resulting in incorrect, wrongful and potentially dangerous decisions.",
+   "missing": false,
+   "qid": "Q128799351",
+   "redirects": {
+    "Data minimisation": []
+   },
+   "title": "Data minimization",
+   "wikidata": []
+  },
+  "Defense in depth (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Defense in depth</b> is a concept used in information security in which multiple layers of security controls (defense) are placed throughout an information technology (IT) system. Its intent is to provide redundancy in the event a security control fails or a vulnerability is exploited.",
+   "missing": false,
+   "qid": "Q11430672",
+   "redirects": {
+    "Defense in Depth (computing)": [
+     "Redirects from other capitalisations"
+    ],
+    "Layered approach": [],
+    "Security-in-depth": []
+   },
+   "title": "Defense in depth (computing)",
+   "wikidata": [
+    "layered security"
+   ]
+  },
+  "Dependency inversion principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented design, the <b>dependency inversion principle</b> is a specific methodology for loosely coupled software modules. When following this principle, the conventional dependency relationships established from high-level, policy-setting modules to low-level, dependency modules are reversed, thus rendering high-level modules independent of the low-level module implementation details. The principle states:",
+   "missing": false,
+   "qid": "Q392035",
+   "redirects": {
+    "Dependency Inversion Principle": [],
+    "Dependency inversion": []
+   },
+   "title": "Dependency inversion principle",
+   "wikidata": [
+    "DIP"
+   ]
+  },
+  "Deutsch limit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Deutsch limit</b> is an aphorism, originated by L. Peter Deutsch, about the information density of visual programming languages:",
+   "missing": false,
+   "qid": "Q5266268",
+   "redirects": {
+    "Deutsch Limit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Deutsch limit",
+   "wikidata": []
+  },
+  "Don't repeat yourself": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "\"<b>Don't repeat yourself</b>\" (<b>DRY</b>) is a principle of software development aimed at reducing repetition of information which is likely to change, replacing it with abstractions that are less likely to change, or using data normalization which avoids redundancy in the first place.",
+   "missing": false,
+   "qid": "Q1242407",
+   "redirects": {
+    "Avoid hasty abstractions": [],
+    "DRY code": [],
+    "DRY principle": [],
+    "Do not repeat yourself": [],
+    "Don t Repeat Yourself": [],
+    "Don't Repeat Yourself": [
+     "Redirects from other capitalisations"
+    ],
+    "Dont repeat yourself": [],
+    "Don´t repeat yourself": [],
+    "Duplication is evil": [],
+    "Once and only once": [],
+    "Once-and-only-once": [],
+    "OnceAndOnlyOnce": [],
+    "Single Point of Maintenance": [],
+    "Single choice principle": [],
+    "Write everything twice": []
+   },
+   "title": "Don't repeat yourself",
+   "wikidata": [
+    "once and only once",
+    "DRY",
+    "DRY principle"
+   ]
+  },
+  "End-to-end principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>end-to-end</b> (<b>E2E</b>) <b>principle</b> is a design principle in computer networking that requires application-specific features (such as reliability and security) to be implemented in the communicating end nodes of the network, instead of in the network itself. Intermediary nodes (such as gateways and routers) that exist to establish the network may still implement these features to improve efficiency but do not guarantee end-to-end functionality.",
+   "missing": false,
+   "qid": "Q2527392",
+   "redirects": {
+    "End to end argument": [],
+    "End to end principle": [],
+    "End-end principle": [],
+    "End-to-end argument": [],
+    "End-to-end arguments in system design": [],
+    "End-to-end communication": [],
+    "End-to-end connection": [],
+    "End-to-end connectivity": []
+   },
+   "title": "End-to-end principle",
+   "wikidata": []
+  },
+  "Form follows function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Form follows function</b> is a principle of design associated with late 19th- and early 20th-century architecture and industrial design in general, which states that the appearance and structure of a building or object (architectural form) should primarily relate to its intended function or purpose.",
+   "missing": false,
+   "qid": "Q83474",
+   "redirects": {
+    "Designing shape for functioning": [],
+    "Form and function": [
+     "Redirects from less specific names"
+    ],
+    "Form ever follows function": [],
+    "Form over function": [
+     "Redirects to related topics"
+    ],
+    "Form versus function": [
+     "Redirects from less specific names"
+    ],
+    "Form vs. function": [
+     "Redirects from less specific names"
+    ],
+    "Function and form": [
+     "Redirects from less specific names"
+    ],
+    "Function over form": [
+     "Redirects from less specific names"
+    ],
+    "Function versus form": [
+     "Redirects from less specific names"
+    ],
+    "Function vs. form": [
+     "Redirects from less specific names"
+    ],
+    "Functional formism": [],
+    "Utilitarian (architecture)": [],
+    "Utilitarianism (architecture)": []
+   },
+   "title": "Form follows function",
+   "wikidata": []
+  },
+  "Graceful degradation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fault tolerance</b> is the ability of a system to contain the propagation of faults (e.g. failed transistor, shorted connector, intermittent data bus). Faults may manifest as errors (e.g. bad data value, missing message) causing incorrect system state. Failure tolerant systems mask errors and maintain failure-free operation in the presence of one or more faulty components. This capability is essential for high-availability, mission-critical, or even life-critical systems.",
+   "missing": false,
+   "qid": "Q3140932",
+   "redirects": {
+    "Damage tolerant design": [],
+    "Degrade gracefully": [],
+    "Degrades gracefully": [
+     "Redirects from alternative names"
+    ],
+    "Fail gracefully": [],
+    "Fail soft": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Fail-safe (computer)": [],
+    "Fail-soft operation": [],
+    "Failure oblivious computing": [],
+    "Failure resistance": [],
+    "Failure tolerance": [],
+    "Failure-oblivious computing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Fault Tolerance": [],
+    "Fault resilient": [],
+    "Fault tolerant": [
+     "Redirects from adjectives"
+    ],
+    "Fault tolerant design": [],
+    "Fault tolerant designs": [],
+    "Fault tolerant system": [],
+    "Fault tolerant systems": [],
+    "Fault-tolerance": [],
+    "Fault-tolerant": [],
+    "Fault-tolerant computer system": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects from more specific names"
+    ],
+    "Fault-tolerant computer systems": [],
+    "Fault-tolerant computing": [],
+    "Fault-tolerant design": [
+     "Redirects from merges",
+     "Redirects from more specific names"
+    ],
+    "Fault-tolerant designs": [],
+    "Fault-tolerant system": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from alternative names",
+     "Redirects from merges"
+    ],
+    "Fault-tolerant systems": [],
+    "Graceful degradation": [],
+    "Graceful failure": [],
+    "Single Fault Condition": [
+     "Redirects from moves"
+    ],
+    "Single fault condition": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Fault tolerance",
+   "wikidata": [
+    "fault tolerant control",
+    "fault-tolerant design"
+   ]
+  },
+  "Gustafson's law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer architecture, <b>Gustafson's law</b> (or <b>Gustafson–Barsis's law</b>) gives the speedup in the execution time of a task that theoretically gains from parallel computing, using a hypothetical run of <i>the task</i> on a single-core processor as the baseline. To put it another way, it is the theoretical <i>slowdown</i> of an <i>already parallelized</i> task if running on a serial processor. The law is named after computer scientist John L. Gustafson and his colleague Edwin H. Barsis, and was presented in the article <i>Reevaluating Amdahl's Law</i> in 1988.",
+   "missing": false,
+   "qid": "Q1276790",
+   "redirects": {
+    "Gustafson's Law": [
+     "Redirects from other capitalisations"
+    ],
+    "Gustafson-Barsis' law": [],
+    "Gustafson-Barsis's law": [],
+    "Gustafson-Barsis’s law": [
+     "Redirects from modifications"
+    ],
+    "Gustafson–Barsis's law": [],
+    "Gustafson–Barsis’s law": [],
+    "Gustafson’s law": []
+   },
+   "title": "Gustafson's law",
+   "wikidata": [
+    "Gustafson–Barsis's law",
+    "Gesetz von Gustafson-Barsis"
+   ]
+  },
+  "Hollywood principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software design, <b>inversion of control</b> (<b>IoC</b>) is a design principle in which custom-written portions of a computer program receive the flow of control from an external source (e.g. a framework). The term \"inversion\" is historical: a software architecture with this design \"inverts\" control as compared to procedural programming. In procedural programming, a program's custom code calls reusable libraries to take care of generic tasks, but with inversion of control, it is the external code or framework that is in control and calls the custom code.",
+   "missing": false,
+   "qid": "Q666438",
+   "redirects": {
+    "Hollywood Principle": [],
+    "Hollywood principle": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Hollywood principle (computer programming)": [],
+    "Inversion of Control": [
+     "Redirects from other capitalisations"
+    ],
+    "Inversion of Responsibility": [],
+    "The Hollywood Principle": [],
+    "The Hollywood principle": [],
+    "The hollywood Principle": [],
+    "The hollywood principle": []
+   },
+   "title": "Inversion of control",
+   "wikidata": [
+    "IOC",
+    "IoC"
+   ]
+  },
+  "Information hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>information hiding</b> is the principle of segregation of the <i>design decisions</i> in a computer program that are most likely to change, thus protecting other parts of the program from extensive modification if the design decision is changed. The protection involves providing a stable interface which protects the remainder of the program from the implementation (whose details are likely to change). Written in another way, information hiding is the ability to prevent certain aspects of a class or software component from being accessible to its clients, using either programming language features (like private variables) or an explicit exporting policy.",
+   "missing": false,
+   "qid": "Q15912075",
+   "redirects": {
+    "Compartmentalization (computer science)": [],
+    "Data hiding": [],
+    "Implementation Hiding": [],
+    "Information Hiding": [
+     "Redirects from other capitalisations"
+    ],
+    "Modulization": [],
+    "Private (Java)": [],
+    "Visibility (computer science)": []
+   },
+   "title": "Information hiding",
+   "wikidata": []
+  },
+  "KISS principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KISS</b> (\"<b>Keep it simple, stupid</b>\") is a design principle first noted by the U.S. Navy in 1960. First seen partly in American English by at least 1938, KISS implies that simplicity should be a design goal. The phrase has been associated with aircraft engineer Kelly Johnson. The term \"KISS principle\" was in popular use by 1970. Variations on the phrase (usually as some euphemism for the more churlish \"stupid\") include \"keep it simple, silly\", \"keep it simple and straightforward\", \"keep it simple, soldier\", and \"keep it simple, sweetie\".",
+   "missing": false,
+   "qid": "Q131560",
+   "redirects": {
+    "K-I-S-S": [
+     "Redirects from abbreviations"
+    ],
+    "K-I-S-S!": [],
+    "K.I.S.S": [],
+    "K.I.S.S.": [
+     "Redirects from acronyms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "KISS Principle": [
+     "Redirects from other capitalisations"
+    ],
+    "KISS concept": [],
+    "KISS rule": [],
+    "KISS-principle": [],
+    "KISS: Keep It Simple, Stupid": [],
+    "Keep It Simple Stupid": [],
+    "Keep It Simple, Stupid": [],
+    "Keep it Simple Stupid": [],
+    "Keep it Simple, Stupid": [],
+    "Keep it simple": [
+     "Redirects from related words"
+    ],
+    "Keep it simple sailor": [],
+    "Keep it simple soldier": [],
+    "Keep it simple stupid": [],
+    "Keep it simple, soldier": [],
+    "Keep it simple, stupid": [],
+    "Keep it simple, stupid!": [],
+    "Kiss principle": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "KISS principle",
+   "wikidata": [
+    "KISS principle",
+    "keep it simple, stupid",
+    "keep it simple stupid",
+    "Keep it simple, silly",
+    "keep it short and simple",
+    "keep it simple and straightforward",
+    "keep it small and simple",
+    "keep it stupid simple",
+    "Keep It Simple Sailor",
+    "K.I.S.S."
+   ]
+  },
+  "Kerckhoffs's principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kerckhoffs's principle</b> (also called <b>Kerckhoffs's desideratum</b>, <b>assumption</b>, <b>axiom</b>, <b>doctrine</b> or <b>law</b>) of cryptography was stated by the Dutch cryptographer Auguste Kerckhoffs in the 19th century. The principle holds that a cryptosystem should be secure, even if everything about the system, except the key, is public knowledge. This concept is widely embraced by cryptographers, in contrast to security through obscurity, which is not.",
+   "missing": false,
+   "qid": "Q1331187",
+   "redirects": {
+    "Kerchkoffs' Law": [],
+    "Kerchoff's Law": [],
+    "Kerchoff's assumption": [],
+    "Kerchoff's law": [],
+    "Kerchoffs law": [],
+    "Kerchoffs' Law": [],
+    "Kerckhoff principle": [
+     "Redirects from incorrect names"
+    ],
+    "Kerckhoff's Assumption": [],
+    "Kerckhoff's law": [],
+    "Kerckhoff's principle": [
+     "Redirects from misspellings"
+    ],
+    "Kerckhoffs law": [],
+    "Kerckhoffs principle": [
+     "Redirects from modifications"
+    ],
+    "Kerckhoffs' Assumption": [],
+    "Kerckhoffs' Law": [],
+    "Kerckhoffs' Principle": [
+     "Redirects from other capitalisations"
+    ],
+    "Kerckhoffs' assumption": [],
+    "Kerckhoffs' law": [],
+    "Kerckhoffs' principle": [
+     "Redirects from modifications"
+    ],
+    "Kerckhoffs's Desiderata": [],
+    "Kerckhoffs's Principle": [
+     "Redirects from other capitalisations"
+    ],
+    "Kerckhoffs's desiderata": [],
+    "Kerckhoffs’ law": [],
+    "Kerkchoffs law": [],
+    "Kerkhoffs law": [],
+    "Kerkhoffs' Law": [],
+    "Kerkhoffs' law": [],
+    "Kerkhoffs' laws": [],
+    "Kirckhoffs law": [],
+    "Security through transparency": [],
+    "Shannon's Maxim": [],
+    "Shannon's maxim": [],
+    "The enemy knows the system": []
+   },
+   "title": "Kerckhoffs's principle",
+   "wikidata": [
+    "Kerckhoffs’s Principle",
+    "Kerckhoffs’s assumption",
+    "Kerckhoffs’s desideratum",
+    "Kerckhoffs’s axiom",
+    "Kerckhoffs’s doctrine",
+    "Kerckhoffs’s law",
+    "Shannon’s maxim"
+   ]
+  },
+  "Law of Demeter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Law of Demeter</b> (<b>LoD</b>) or <b>principle of least knowledge</b> is a design guideline for developing software, particularly object-oriented programs. In its general form, the LoD is a specific case of loose coupling. The guideline was proposed by Ian Holland at Northeastern University towards the end of 1987, and the following three recommendations serve as a succinct summary:",
+   "missing": false,
+   "qid": "Q499585",
+   "redirects": {
+    "Demeter principle": [],
+    "Demeter's Law": [],
+    "Law Of Demeter": [
+     "Redirects from other capitalisations"
+    ],
+    "Principle of Least Knowledge": [],
+    "Principle of least knowledge": [],
+    "Rule of Demeter": [],
+    "The Law of Demeter": []
+   },
+   "title": "Law of Demeter",
+   "wikidata": [
+    "principle of least knowledge"
+   ]
+  },
+  "Leaky abstraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>leaky abstraction</b> in software development refers to a design flaw where an abstraction, intended to simplify and hide the underlying complexity of a system, fails to completely do so. This results in some of the implementation details becoming exposed or 'leaking' through the abstraction, forcing users to have knowledge of these underlying complexities to effectively use or troubleshoot the system.",
+   "missing": false,
+   "qid": "Q6509341",
+   "redirects": {
+    "Law of leaky abstractions": [],
+    "Spolsky's Law": [],
+    "Sposky's law": []
+   },
+   "title": "Leaky abstraction",
+   "wikidata": []
+  },
+  "Liskov substitution principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Liskov substitution principle</b> (<b>LSP</b>) is a particular definition of a subtyping relation, called strong behavioral subtyping, that was initially introduced by Barbara Liskov in a 1987 conference keynote address titled <i>Data abstraction and hierarchy</i>. It is based on the concept of \"substitutability\" – a principle in object-oriented programming stating that an object of a superclass may be replaced by an object of a subclass without breaking the program. It is a semantic rather than merely syntactic relation, because it intends to guarantee semantic interoperability of types in a hierarchy, object types in particular. Barbara Liskov and Jeannette Wing described the principle succinctly in a 1994 paper as follows:",
+   "missing": false,
+   "qid": "Q957386",
+   "redirects": {
+    "Liskov Substitution Principle": [
+     "Redirects from other capitalisations"
+    ],
+    "Liskov substitution": [],
+    "Substitutability": []
+   },
+   "title": "Liskov substitution principle",
+   "wikidata": [
+    "LSP",
+    "strong behavioral subtyping",
+    "strong behavioural subtyping",
+    "Liskov substitutibility"
+   ]
+  },
+  "Locality of reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>locality of reference</b>, also known as the <b>principle of locality</b>, is the tendency of a processor to access the same set of memory locations repetitively over a short period of time. There are two basic types of reference locality – temporal and spatial locality. Temporal locality refers to the reuse of specific data and/or resources within a relatively small time duration. Spatial locality (also termed <i>data locality</i>) refers to the use of data elements within relatively close storage locations. Sequential locality, a special case of spatial locality, occurs when data elements are arranged and accessed linearly, such as traversing the elements in a one-dimensional array.",
+   "missing": false,
+   "qid": "Q1868547",
+   "redirects": {
+    "Application locality": [],
+    "Cache locality": [],
+    "Code locality": [],
+    "Data locality": [],
+    "Locality (computing)": [
+     "Redirects from alternative names"
+    ],
+    "Memory Locality": [
+     "Redirects from other capitalisations"
+    ],
+    "Memory locality": [],
+    "Sequential locality": [],
+    "Space locality": [],
+    "Spatial Locality": [
+     "Redirects to sections"
+    ],
+    "Temporal Locality": [
+     "Redirects to sections"
+    ],
+    "Temporal locality": []
+   },
+   "title": "Locality of reference",
+   "wikidata": []
+  },
+  "Natural mapping (interface design)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The term <b>natural mapping</b> comes from proper and natural arrangements for the relations between controls and their movements to the outcome from such action into the world. The real function of natural mappings is to reduce the need for any information from a user’s memory to perform a task. This term is widely used in the areas of human-computer interaction (HCI) and interactive design. Leveraging the concept of mapping helps bridge the gulf of evaluation and the gulf of execution, which refer to the gap between the user's understanding of the system and the actual state of the system and the gap between the user's goal and how to achieve that goal with the interface, respectively. By mapping controls to mirror the real world, the user will find it easier to create a mental model of the control and use the control to achieve their desired intention.",
+   "missing": false,
+   "qid": "Q6980731",
+   "redirects": {},
+   "title": "Natural mapping (interface design)",
+   "wikidata": []
+  },
+  "Occam's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In philosophy, <b>Occam's razor</b> (also spelled <b>Ockham's razor</b> or <b>Ocham's razor</b>; Latin: <i lang=\"la\">novacula Occami</i>) is the problem-solving principle that recommends searching for explanations constructed with the smallest possible set of elements. It is also known as the <b>principle of parsimony</b> or the <b>law of parsimony</b> (Latin: <i lang=\"la\">lex parsimoniae</i>). Attributed to William of Ockham, a 14th-century English philosopher and theologian, it is frequently cited as <span title=\"Latin-language text\"><i lang=\"la\">Entia non sunt multiplicanda praeter necessitatem</i></span>, which translates as \"Entities must not be multiplied beyond necessity\", although Occam never used those words. Popularly, the principle is sometimes paraphrased as \"of two competing theories, the simpler explanation of an entity is to be preferred\".",
+   "missing": false,
+   "qid": "Q131012",
+   "redirects": {
+    "Achems razor": [],
+    "Ackham's Razor": [],
+    "Anti-razor": [
+     "Redirects to sections"
+    ],
+    "Arcum's razor": [],
+    "Aristotle's razor": [],
+    "Complexity (fallacy)": [],
+    "Diagnostic parsimony": [],
+    "Economy Principle (philosophy)": [
+     "Redirects from alternative names"
+    ],
+    "Economy of hypothesis": [],
+    "Economy principle": [
+     "Redirects from related words",
+     "Redirects to related topics"
+    ],
+    "Law Of Economy": [],
+    "Law Of Parsimony": [],
+    "Law of Parsimony": [],
+    "Law of economy": [],
+    "Law of parsimony": [],
+    "Law of succinctness": [],
+    "Lex parsimoniae": [],
+    "Lex parsimoniæ": [],
+    "Malcolm's razor": [
+     "Redirects from incorrect names"
+    ],
+    "Methodological reductionism": [],
+    "Morgan's law": [],
+    "Ocam's razor": [],
+    "Occaam's razor": [],
+    "Occam razor": [],
+    "Occam's Rasor": [],
+    "Occam's Razor": [
+     "Redirects from other capitalisations"
+    ],
+    "Occam's razzor": [
+     "Redirects from misspellings"
+    ],
+    "Occams Razor": [],
+    "Occams razor": [
+     "Redirects from incorrect names"
+    ],
+    "Occams razzor": [],
+    "Occams's Razor": [],
+    "Occam’s Razor": [],
+    "Occham's Razor": [],
+    "Occom's razor": [],
+    "Occoms razor": [],
+    "Occum's Razor": [],
+    "Occum's razor": [],
+    "Occums razor": [],
+    "Ocham's razor": [
+     "Redirects from alternative spellings"
+    ],
+    "Ochkham's razor": [
+     "Redirects from alternative spellings",
+     "Redirects from merges"
+    ],
+    "Ockam's Razor": [],
+    "Ockam's razor": [],
+    "Ockham razor": [],
+    "Ockham's Razor": [
+     "Redirects from alternative names"
+    ],
+    "Ockham's razor": [
+     "Redirects from alternative spellings",
+     "Redirects from merges"
+    ],
+    "Ockham's razor.": [],
+    "Ockhams Razor": [],
+    "Ockhams razor": [],
+    "Ockham’s Razor": [],
+    "Ockham’s razor": [],
+    "Ockman's razor": [],
+    "Okham's Razor": [],
+    "Okham's razor": [],
+    "Okhams razor": [],
+    "Okkam's razor": [],
+    "Okkum's razor": [],
+    "Ontological economy": [],
+    "Ontological parsimony": [],
+    "Ontological simplicity": [],
+    "Parsimoney": [
+     "Redirects from misspellings"
+    ],
+    "Parsimonious": [
+     "Redirects from related words"
+    ],
+    "Parsimonious explanation": [],
+    "Parsimoniously": [],
+    "Parsimoniousness": [],
+    "Principle of Economy": [],
+    "Principle of Parsimony": [],
+    "Principle of Simplicity": [],
+    "Principle of economy": [],
+    "Principle of economy of hypothesis": [],
+    "Principle of parsimony": [],
+    "Principle of parsimony (philosophy)": [],
+    "Principle of simplicity": [],
+    "Simplest explanation": [],
+    "Thargola's sword": []
+   },
+   "title": "Occam's razor",
+   "wikidata": [
+    "Occam's Razor",
+    "law of parsimony",
+    "Occam razor",
+    "Ockham razor",
+    "law of economy",
+    "Ockham's Razor",
+    "principle of parsimony"
+   ]
+  },
+  "Offensive programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Offensive programming</b> is a software development philosophy that deals with software bugs by having the program fail fast and visibly, rather than attempting to hide or recover from them. The goal is to make bugs obvious during development and testing, under the assumption that unexpected internal errors should be fixed by the programmer, not tolerated by the running software.",
+   "missing": false,
+   "qid": "Q28455621",
+   "redirects": {},
+   "title": "Offensive programming",
+   "wikidata": []
+  },
+  "Orthogonality (programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>orthogonality</b> means that operations change just one thing without affecting others.  The term is most-frequently used regarding assembly instruction sets, as orthogonal instruction set.",
+   "missing": false,
+   "qid": "Q1296729",
+   "redirects": {
+    "Orthogonality programming": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Orthogonality (programming)",
+   "wikidata": []
+  },
+  "Package principles": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>package principles</b> are a way of organizing classes in larger systems to make them more organized and manageable. They aid in understanding which classes should go into which packages (package cohesion) and how these packages should relate with one another (package coupling).  Package principles also includes software package metrics, which help to quantify the dependency structure, giving different and/or more precise insights into the overall structure of classes and packages.",
+   "missing": false,
+   "qid": "Q2110784",
+   "redirects": {
+    "Common closure principle": [],
+    "Common reuse principle": [],
+    "Common-closure principle": [],
+    "Common-reuse principle": [],
+    "Package Principles": [
+     "Redirects from moves"
+    ],
+    "Reuse release equivalence principle": [],
+    "Reuse-release Equivalence Principle": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Reuse-release equivalence principle": [],
+    "Stable abstractions principle": [],
+    "Stable dependencies principle": [],
+    "Stable-Abstractions Principle": [
+     "Redirects to sections"
+    ],
+    "Stable-abstractions principle": [],
+    "Stable-dependencies principle": []
+   },
+   "title": "Package principles",
+   "wikidata": [
+    "Package Principles"
+   ]
+  },
+  "Principle of least astonishment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In user interface design and software design, \nthe <b>principle of least astonishment</b> (<b>POLA</b>), also known as <b>principle of least surprise</b> (<b>POLS</b>), proposes that a component of a system should behave in a way that most users will expect it to behave, and therefore not astonish or surprise users. The following is a corollary of the principle: \"If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.\"",
+   "missing": false,
+   "qid": "Q22668",
+   "redirects": {
+    "Law of least astonishment": [
+     "Redirects from alternative names"
+    ],
+    "Least astonishment": [],
+    "Least surprise": [],
+    "Least surprise principle": [
+     "Redirects from alternative names"
+    ],
+    "Least-surprise principle": [],
+    "Minimum astonishment": [],
+    "POLAstonishment": [],
+    "POLS": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Principal of least astonishment": [
+     "Redirects from misspellings"
+    ],
+    "Principle of Least Astonishment": [
+     "Redirects from other capitalisations"
+    ],
+    "Principle of least suprise": [],
+    "Principle of least surprise": [],
+    "Principle of maximum boredom": [],
+    "Principle of minimum astonishment": [],
+    "Principle of minimum surprise": [],
+    "Rule of least astonishment": [],
+    "Rule of least surprise": []
+   },
+   "title": "Principle of least astonishment",
+   "wikidata": [
+    "law of least astonishment",
+    "principle of least surprise",
+    "law of least surprise",
+    "POLA",
+    "rule of least astonishment",
+    "rule of least surprise"
+   ]
+  },
+  "Principle of least privilege": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information security and computer science, the <b>principle of least privilege</b> (<b>PoLP</b>), <b>principle of minimal privilege</b> (<b>PoMP</b>), or <b>principle of least authority</b> (<b>PoLA</b>) requires that, in a particular abstraction layer of a computing environment, every module (such as a process, a user, or a program, depending on the subject) must be able to access only the information and resources that are necessary for its legitimate purpose.",
+   "missing": false,
+   "qid": "Q1083272",
+   "redirects": {
+    "LUA bug": [],
+    "Least User Access": [],
+    "Least privilege": [],
+    "Least user access": [],
+    "Least-privilege User Account": [],
+    "POLP": [
+     "Redirects from initialisms"
+    ],
+    "Principle of Least Authority": [],
+    "Principle of Least Privilege": [],
+    "Principle of least access": [],
+    "Principle of least authority": [],
+    "Principle of minimal privilege": [],
+    "Principle of minimum privilege": [],
+    "Rule of least privilege": []
+   },
+   "title": "Principle of least privilege",
+   "wikidata": [
+    "principle of minimum privilege",
+    "principle of least authority",
+    "PoLP",
+    "PoMP",
+    "PoLA",
+    "least privilege",
+    "least authority"
+   ]
+  },
+  "Privacy by design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Privacy by design</b> (<b>PbD</b>) is an approach to systems engineering initially developed by Ann Cavoukian and formalized in a joint report on privacy-enhancing technologies by a joint team of the Information and Privacy Commissioner of Ontario (Canada), the Dutch Data Protection Authority, and the Netherlands Organisation for Applied Scientific Research in 1995. The privacy by design framework was published in 2009 and adopted by the International Assembly of Privacy Commissioners and Data Protection Authorities in 2010. Privacy by design calls for privacy to be taken into account throughout the whole engineering process. The concept is an example of value sensitive design, i.e. taking human values into account in a well-defined manner throughout the design process.",
+   "missing": false,
+   "qid": "Q7246028",
+   "redirects": {
+    "Privacy by Design": [
+     "Redirects from moves"
+    ],
+    "Privacy by default": []
+   },
+   "title": "Privacy by design",
+   "wikidata": [
+    "data reduction and data economy"
+   ]
+  },
+  "Progressive enhancement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Progressive enhancement</b> is a strategy in web design that puts emphasis on web content first, allowing everyone to access the basic content and functionality of a web page, while users with additional browser features or faster Internet access receive the enhanced version instead. This strategy speeds up loading and facilitates crawling by web search engines, as text on a page is loaded immediately through the HTML source code rather than having to wait for JavaScript to initiate and load the content subsequently, meaning content ready for consumption \"out of the box\" is served immediately, and not behind additional layers.",
+   "missing": false,
+   "qid": "Q1527899",
+   "redirects": {
+    "Progressive Enhancement": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Progressive enhancement",
+   "wikidata": []
+  },
+  "Robustness principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>robustness principle</b> is a design guideline for software that states: \"be conservative in what you do, be liberal in what you accept from others\". It is often reworded as: \"be conservative in what you send, be liberal in what you accept\". The principle is also known as <b>Postel's law</b>, after Jon Postel, who used the wording in an early specification of TCP.",
+   "missing": false,
+   "qid": "Q633480",
+   "redirects": {
+    "Be conservative in what you send, be liberal in what you accept": [],
+    "Postel principle": [],
+    "Postel's Law": [],
+    "Postel's law": [
+     "Redirects from alternative names"
+    ],
+    "Postel's principle": [],
+    "Postels law": [],
+    "Postel’s Law": [],
+    "Robustness Principle": [
+     "Redirects from other capitalisations"
+    ],
+    "Robustness principal": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Robustness principle",
+   "wikidata": [
+    "Postel's law"
+   ]
+  },
+  "Rule of least power": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In programming, the <b>rule of least power</b> is a design principle that \n\"suggests choosing the least powerful [computer] language suitable for a given purpose\". Stated alternatively, given a choice among computer languages, classes of which range from descriptive (or <i>declarative</i>) to procedural, the less procedural, more descriptive the language one chooses, the more one can do with the data stored in that language.",
+   "missing": false,
+   "qid": "Q7378965",
+   "redirects": {
+    "Principle of Least Power": [],
+    "Rule of Least Power": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Rule of least power",
+   "wikidata": [
+    "principle of least power"
+   ]
+  },
+  "SOLID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming and functional programming, <b>SOLID</b> is a mnemonic acronym for five principles intended to make source code more understandable, flexible, and maintainable. Although the principles apply to object-oriented programming, they also form a core philosophy for methodologies such as agile software development and adaptive software development.",
+   "missing": false,
+   "qid": "Q2583627",
+   "redirects": {
+    "SOLID (object-oriented design)": [
+     "Redirects from moves"
+    ],
+    "SOLID principle": [
+     "Redirects from alternative names"
+    ],
+    "SOLID principles": [],
+    "Solid (Object Oriented Design)": [],
+    "Solid (object-oriented design)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SOLID",
+   "wikidata": [
+    "SOLID principles"
+   ]
+  },
+  "Separation of concerns": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and software engineering, <b>separation of concerns</b> (<b>SoC</b>) is a software design pattern stating a complex problem should be divided into distinct \"concerns\" — aspects or issues — that can be analyzed, addressed or managed individually, even when they belong to the same system. This allows focusing on one issue at a time, reducing cognitive load and complexity.",
+   "missing": false,
+   "qid": "Q2465506",
+   "redirects": {
+    "Separation of Concerns": [
+     "Redirects from other capitalisations"
+    ],
+    "Separation of concern": []
+   },
+   "title": "Separation of concerns",
+   "wikidata": []
+  },
+  "Separation of content and presentation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Separation of content and presentation</b> (or <b>separation of content and style</b>) is the application of the <i>separation of concerns (SoC)</i> design principle to the authoring and presentation of (normally digital) content. Under this principle, visual and design aspects (presentation and style) are separated from the core material and structure (content) of a document.<b></b> A typical analogy used to explain this principle is the distinction between the human skeleton (as the structural component) and human flesh (as the visual component) which makes up the body's appearance. Common applications of this principle are seen in Web design (HTML vs. CSS) and document typesetting (LaTeX body vs. its preamble).",
+   "missing": false,
+   "qid": "Q3511030",
+   "redirects": {
+    "Content and presentation": [
+     "Redirects from less specific names",
+     "Redirects from short names"
+    ],
+    "Content and style": [
+     "Redirects from less specific names"
+    ],
+    "Content versus presentation": [
+     "Redirects from less specific names"
+    ],
+    "Content versus style": [
+     "Redirects from less specific names"
+    ],
+    "Content vs. presentation": [
+     "Redirects from less specific names"
+    ],
+    "Content vs. style": [
+     "Redirects from less specific names"
+    ],
+    "Presentation and content": [
+     "Redirects from less specific names"
+    ],
+    "Presentation follows content": [
+     "Redirects from alternative names"
+    ],
+    "Presentation versus content": [
+     "Redirects from less specific names"
+    ],
+    "Presentation vs. content": [
+     "Redirects from less specific names"
+    ],
+    "Separation of content and style": [
+     "Redirects from alternative names"
+    ],
+    "Separation of content from presentation": [
+     "Redirects from modifications"
+    ],
+    "Separation of content from style": [
+     "Redirects from alternative names"
+    ],
+    "Separation of presentation and content": [
+     "Redirects from modifications",
+     "Redirects from moves"
+    ],
+    "Separation of presentation from content": [
+     "Redirects from modifications"
+    ],
+    "Separation of style and content": [
+     "Redirects from alternative names"
+    ],
+    "Separation of style from content": [
+     "Redirects from alternative names"
+    ],
+    "Seperation of content and presentation": [
+     "Redirects from misspellings"
+    ],
+    "Style and content": [
+     "Redirects from less specific names"
+    ],
+    "Style versus content": [
+     "Redirects from less specific names"
+    ],
+    "Style vs. content": [
+     "Redirects from less specific names"
+    ]
+   },
+   "title": "Separation of content and presentation",
+   "wikidata": [
+    "separation of content and style"
+   ]
+  },
+  "Separation of duties": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Separation of duties</b> (<b>SoD</b>), also known as <b>segregation of duties</b>, is the concept of having more than one person required to complete a task. It is an administrative control used by organizations to prevent fraud, sabotage, theft, misuse of information, and other security compromises. In the political realm, it is known as the separation of powers, as can be seen in democracies in which the government is divided into three independent branches: a legislature, an executive, and a judiciary.",
+   "missing": false,
+   "qid": "Q1474665",
+   "redirects": {
+    "Segregation of duties": [
+     "Redirects from related words"
+    ],
+    "Separation of roles": [],
+    "Separations of Duties": []
+   },
+   "title": "Separation of duties",
+   "wikidata": [
+    "segregation of duties",
+    "separation of duty"
+   ]
+  },
+  "Separation of mechanism and policy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>separation of mechanism and policy</b> is a design principle in computer science.  It states that mechanisms (those parts of a system implementation that control the authorization of operations and the allocation of resources) should not dictate (or overly restrict) the policies according to which decisions are made about which operations to authorize, and which resources to allocate.",
+   "missing": false,
+   "qid": "Q7451821",
+   "redirects": {
+    "Policies and mechanisms": [],
+    "Separation of mechanism from policy": []
+   },
+   "title": "Separation of mechanism and policy",
+   "wikidata": []
+  },
+  "Single source of truth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information science and information technology, <b>single source of truth</b> (<b>SSOT</b>) architecture, or <b>single point of truth</b> (<b>SPOT</b>) architecture, for information systems is the practice of structuring information models and associated data schemas such that every data element is mastered (or edited) in only one place, providing data normalization to a canonical form (for example, in database normalization or content transclusion).",
+   "missing": false,
+   "qid": "Q7523885",
+   "redirects": {
+    "Content forking": [],
+    "Golden Source of data": [
+     "Redirects from related words"
+    ],
+    "Single Point Of Truth": [],
+    "Single Point of Truth": [],
+    "Single Source of Truth": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Single point of truth": []
+   },
+   "title": "Single source of truth",
+   "wikidata": [
+    "SSOT",
+    "SSoT"
+   ]
+  },
+  "Twelve-Factor App methodology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Twelve-Factor App methodology</b> is a methodology for building software-as-a-service applications.  These best practices are designed to enable applications to be built with portability and resilience when deployed to the web.",
+   "missing": false,
+   "qid": "Q47520121",
+   "redirects": {
+    "Twelve-factor app": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Twelve-Factor App methodology",
+   "wikidata": []
+  },
+  "Uniform access principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>uniform access principle</b> of computer programming was put forth by Bertrand Meyer (originally in his book <i>Object-Oriented Software Construction</i>). It states \"All services offered by a module should be available through a uniform notation, which does not betray whether they are implemented through storage or through computation.\" This principle applies generally to the syntax of object-oriented programming languages. In simpler form, it states that there should be no syntactical difference between working with an attribute, pre-computed property, or method/query of an object.",
+   "missing": false,
+   "qid": "Q7885095",
+   "redirects": {
+    "Uniform Access Principle": [
+     "Redirects from other capitalisations"
+    ],
+    "Uniform-Access Principle": []
+   },
+   "title": "Uniform access principle",
+   "wikidata": []
+  },
+  "Unix philosophy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Unix philosophy</b>, originated by Ken Thompson, is a set of cultural norms and philosophical approaches to minimalist, modular software development. It is based on the experience of leading developers of the Unix operating system. Early Unix developers were important in bringing the concepts of modularity and reusability into software engineering practice, spawning a \"software tools\" movement. Over time, the leading developers of Unix (and programs that ran on it) established a set of cultural norms for developing software; these norms became as important and influential as the technology of Unix itself, and have been termed the \"Unix philosophy.\"",
+   "missing": false,
+   "qid": "Q14652",
+   "redirects": {
+    "Do One Thing and Do It Well": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Do One Thing and Do It Well (Unix)": [],
+    "Do one Thing and Do It Well (Unix)": [
+     "Redirects from alternative names"
+    ],
+    "Do one thing well": [],
+    "The Unix philosophy": [],
+    "The unix philosophy": [],
+    "Tools philosophy": [],
+    "UNIX Philosophy": [],
+    "UNIX philosophy": [
+     "Redirects from other capitalisations"
+    ],
+    "Unix Philosophy": [],
+    "Unix philopshy": [
+     "Redirects from misspellings"
+    ],
+    "Unix philopsohy": [
+     "Redirects from misspellings"
+    ],
+    "Unix way": []
+   },
+   "title": "Unix philosophy",
+   "wikidata": []
+  },
+  "You aren't gonna need it": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "\"<b>You aren't gonna need it</b>\" (<b>YAGNI</b>) is a principle which arose from extreme programming (XP) that states a programmer should not add functionality until deemed necessary. Other forms of the phrase include \"You aren't going to need it\"  and \"You ain't gonna need it\".",
+   "missing": false,
+   "qid": "Q556987",
+   "redirects": {
+    "YAGNI": [],
+    "YAGNI principle": [],
+    "YANGTI": [],
+    "You Ain't Gonna Need It": [
+     "Redirects from other capitalisations"
+    ],
+    "You Aren't Gonna Need It": [
+     "Redirects from modifications"
+    ],
+    "You ain't going to need it": [],
+    "You ain't gonna need it": [
+     "Redirects from related words"
+    ],
+    "You aint gonna need it": [
+     "Redirects from modifications"
+    ],
+    "You aren't going to need it": []
+   },
+   "title": "You aren't gonna need it",
+   "wikidata": [
+    "YAGNI",
+    "You ain't gonna need it"
+   ]
+  },
+  "Zen of Python": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Zen of Python</b> is a collection of 19 \"guiding principles\" for writing computer programs that influence the design of the Python programming language. Python code that aligns with these principles is often referred to as \"Pythonic\".",
+   "missing": false,
+   "qid": "Q12016641",
+   "redirects": {
+    "Import This": [
+     "Redirects from alternative names"
+    ],
+    "Import this": [],
+    "PEP 20": [],
+    "The Zen of Python": [],
+    "There should be one obvious way to do it": [],
+    "There should be one — and preferably only one — obvious way to do it": [],
+    "There should be one, and preferably only one, obvious way to do it": [],
+    "There should be one— and preferably only one —obvious way to do it": [],
+    "There should be one—and preferably only one—obvious way to do it": []
+   },
+   "title": "Zen of Python",
+   "wikidata": [
+    "PEP 20"
+   ]
+  }
+ },
+ "names": {
+  "Achems razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ackham's Razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ahmdal's Law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Amdahl's law"
+  },
+  "Amdahl law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Amdahl's law"
+  },
+  "Amdahl's argument": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Amdahl's curse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Amdahl's law"
+  },
+  "Amdahl's rule of thumb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Amdahl's law"
+  },
+  "Amdal's law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Amdahl's law"
+  },
+  "Application locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Arcum's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Aristotle's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Avoid hasty abstractions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Don't repeat yourself"
+  },
+  "Be conservative in what you send, be liberal in what you accept": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Robustness principle"
+  },
+  "Bermuda plan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brooks's law"
+  },
+  "Brooke's Law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brooks's law"
+  },
+  "Brooks Law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brooks's law"
+  },
+  "Cache locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Code locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Compartmentalization": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Compartmentalization"
+  },
+  "Complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Complexity"
+  },
+  "Composite reuse principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Composition over inheritance"
+  },
+  "Composition not inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Composition over inheritance"
+  },
+  "Content and presentation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names",
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Content and style": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Content forking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Single source of truth"
+  },
+  "Content versus presentation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Content versus style": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Content vs. presentation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Content vs. style": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Convention not configuration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Convention over configuration"
+  },
+  "DOTADIW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DRY code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Don't repeat yourself"
+  },
+  "Data hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Information hiding"
+  },
+  "Data locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Demeter's Law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Law of Demeter"
+  },
+  "Designing shape for functioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Diagnostic parsimony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Do not repeat yourself": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Don't repeat yourself"
+  },
+  "Duplication is evil": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Don't repeat yourself"
+  },
+  "E2E": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "E2E"
+  },
+  "Economy Principle": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Economy Principle"
+  },
+  "Economy of hypothesis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "End-end principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "End-to-end principle"
+  },
+  "End-to-end arguments in system design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "End-to-end principle"
+  },
+  "End-to-end communication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "End-to-end principle"
+  },
+  "End-to-end connection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "End-to-end principle"
+  },
+  "End-to-end connectivity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "End-to-end principle"
+  },
+  "Form and function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Form ever follows function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Form versus function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Form vs. function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Function and form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Function over form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Function versus form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Function vs. form": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Functional formism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Form follows function"
+  },
+  "Gesetz von Gustafson-Barsis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gustafson–Barsis law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gustafson–Barsis's law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gustafson's law"
+  },
+  "Implementation Hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Information hiding"
+  },
+  "Import this": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zen of Python"
+  },
+  "KISS concept": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "KISS principle"
+  },
+  "KISS: Keep It Simple, Stupid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "KISS principle"
+  },
+  "Keep It Simple Sailor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Keep it simple, silly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Keep it simple, soldier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "KISS principle"
+  },
+  "Kerchkoffs' Law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerchoff's assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerchoffs law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerckhoffs law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerckhoffs' assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerckhoffs's Desiderata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerckhoffs's desideratum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kerckhoffs’s assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kerckhoffs’s axiom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kerckhoffs’s doctrine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kerkchoffs law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerkhoffs' law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kerkhoffs' laws": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Kirckhoffs law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "LUA bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least privilege"
+  },
+  "Law of parsimony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Law of succinctness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Layered approach": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Defense in depth (computing)"
+  },
+  "Least astonishment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Least surprise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Least surprise principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Least user access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least privilege"
+  },
+  "Least-privilege User Account": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least privilege"
+  },
+  "Lex parsimoniae": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Lex parsimoniæ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Liskov substitutibility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LoD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Lod (disambiguation)"
+  },
+  "Locality": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Locality"
+  },
+  "Mechanism-policy separation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Memory locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Methodological reductionism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Minimum astonishment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Mirroring hypothesis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conway's law"
+  },
+  "Modulization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Information hiding"
+  },
+  "Morgan's law": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ocam's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occaam's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occam razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occam's Rasor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occams razzor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occams's Razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occham's Razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occom's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Occum's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ocham's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ochkham's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ockam's Razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ockham razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ockman's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Okhams razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Okkam's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Okkum's razor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ontological economy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ontological parsimony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Ontological simplicity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "PEP 20": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zen of Python"
+  },
+  "POLAstonishment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "POLS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Parnas principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Parsimonious explanation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Parsimoniously": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Parsimoniousness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "PoMP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Policies and mechanisms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Separation of mechanism and policy"
+  },
+  "Policy-mechanism separation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Presentation and content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Presentation follows content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Presentation versus content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Presentation vs. content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Principle of Economy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Principle of Simplicity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Principle of economy of hypothesis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Principle of least access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least privilege"
+  },
+  "Principle of least suprise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Principle of maximum boredom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Principle of minimum astonishment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Principle of minimum surprise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "Privacy by default": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Privacy by design"
+  },
+  "Private": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Private"
+  },
+  "REP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Rep"
+  },
+  "Rule of Demeter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Law of Demeter"
+  },
+  "Rule of least privilege": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least privilege"
+  },
+  "SLAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SPOT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Spot"
+  },
+  "SbD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Security through transparency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "Security-in-depth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Defense in depth (computing)"
+  },
+  "Separation of content from style": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Separation of mechanism from policy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Separation of mechanism and policy"
+  },
+  "Separation of roles": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Separation of duties"
+  },
+  "Separation of style and content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Separation of style from content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Separations of Duties": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Separation of duties"
+  },
+  "Sequential locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Simplest explanation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "Single Point of Maintenance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Don't repeat yourself"
+  },
+  "Single choice principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Don't repeat yourself"
+  },
+  "Single version of truth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SoD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Sod (disambiguation)"
+  },
+  "Space locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Style and content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Style versus content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Style vs. content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from less specific names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "Substitutability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Liskov substitution principle"
+  },
+  "Temporal locality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality of reference"
+  },
+  "Thargola's sword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "The enemy knows the system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kerckhoffs's principle"
+  },
+  "There should be one obvious way to do it": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zen of Python"
+  },
+  "There should be one— and preferably only one —obvious way to do it": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zen of Python"
+  },
+  "Utilitarian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from adjectives"
+   ],
+   "redirect": true,
+   "to": "Utilitarianism"
+  },
+  "Utilitarianism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Utilitarianism"
+  },
+  "Visibility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Visibility"
+  },
+  "Write everything twice": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Don't repeat yourself"
+  },
+  "YANGTI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "You aren't gonna need it"
+  },
+  "You ain't going to need it": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "You aren't gonna need it"
+  },
+  "You aren't going to need it": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "You aren't gonna need it"
+  },
+  "coding by convention": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convention over configuration"
+  },
+  "composite reuse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "composition with forwarding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "data reduction and data economy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "keep it short and simple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "keep it simple and straightforward": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "keep it small and simple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "law of economy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "law of least astonishment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "law of least surprise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "layered security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "least authority": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "method forwarding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "principle of minimal privilege": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least privilege"
+  },
+  "principle of minimum privilege": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least privilege"
+  },
+  "principle of parsimony": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Occam's razor"
+  },
+  "rule of least astonishment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Principle of least astonishment"
+  },
+  "separation of content and style": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Separation of content and presentation"
+  },
+  "strong behavioral subtyping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "strong behavioural subtyping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

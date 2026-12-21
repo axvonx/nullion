@@ -1,0 +1,693 @@
+{
+ "articles": {
+  "AG Grid": {
+   "fetched": "2026-12-21",
+   "missing": true,
+   "title": "AG Grid"
+  },
+  "AngularJS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AngularJS</b> (also known as <b>Angular 1</b>) is a discontinued free and open-source JavaScript-based web framework for developing single-page applications. It was maintained mainly by Google and a community of individuals and corporations. It aimed to simplify both the development and the testing of such applications by providing a framework for client-side model–view–controller (MVC) and model–view–viewmodel (MVVM) architectures, along with components commonly used in web applications and progressive web applications.",
+   "missing": false,
+   "qid": "Q2849803",
+   "redirects": {
+    "Angular JS": [],
+    "Angular.js": [],
+    "Angularjs": [],
+    "Angularjs.org": [
+     "Redirects from .org domain names"
+    ],
+    "MVW framework": [],
+    "Scope (AngularJS)": []
+   },
+   "title": "AngularJS",
+   "wikidata": [
+    "Angular.js",
+    "Angular JS",
+    "Angular 1."
+   ]
+  },
+  "Backbone.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Backbone.js</b> is a JavaScript rich-client web app framework based on the model–view–controller design paradigm, intended to connect to an API over a RESTful JSON interface.  Backbone has only hard dependency, which is on one JavaScript library, Underscore.js,. jQuery can also be optionally used for the library. It is designed for developing single-page web applications, and for keeping various parts of web applications (e.g. multiple clients and the server) synchronized. Backbone was created by Jeremy Ashkenas, who is also known for CoffeeScript and Underscore.js.",
+   "missing": false,
+   "qid": "Q3736988",
+   "redirects": {
+    "Backbone JS": [],
+    "Backbonejs": [
+     "Redirects from modifications"
+    ],
+    "Backbonejs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Backbone.js",
+   "wikidata": []
+  },
+  "Blazor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Blazor</b> is a free and open-source web framework that enables developers to create web user interfaces (UI) based on components, using C# and HTML. It is being developed by Microsoft, as part of the ASP.NET Core web app framework.",
+   "missing": false,
+   "qid": "Q60749742",
+   "redirects": {},
+   "title": "Blazor",
+   "wikidata": []
+  },
+  "Bootstrap (front-end framework)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bootstrap</b> (formerly <b>Twitter Bootstrap</b>) is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains HTML, CSS and (optionally) JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.",
+   "missing": false,
+   "qid": "Q893195",
+   "redirects": {
+    "Bootstrap (framework)": [],
+    "Bootstrap (frontend framework)": [
+     "Redirects from alternative spellings"
+    ],
+    "Bootstrap UI": [],
+    "Bootstrap.js": [],
+    "Getbootstrap.com": [
+     "Redirects from .com domain names"
+    ],
+    "Jacob Thornton": [],
+    "Mark Otto": [],
+    "Twitter Bootstrap": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Twitter UI": []
+   },
+   "title": "Bootstrap (front-end framework)",
+   "wikidata": []
+  },
+  "Dojo Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dojo</b> (stylized as <b>Dojo Toolkit</b> or <b>dōjō toolkit</b> before 2.0) is an open-source modular JavaScript library (or more specifically toolkit or UI framework) designed to ease the rapid development of cross-platform, JavaScript/Ajax-based applications and web sites. It was started by Alex Russell, Dylan Schiemann, David Schontzler, and others in 2004 and is dual-licensed under the modified BSD license or the Academic Free License (≥ 2.1).",
+   "missing": false,
+   "qid": "Q956343",
+   "redirects": {
+    "Alex Russell dojo": [],
+    "Dijit Editor": [],
+    "Dojo 2": [],
+    "Dojo Toolkit": [
+     "Redirects from moves"
+    ],
+    "Dojo toolkit": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Dojo (web framework)",
+   "wikidata": [
+    "dōjō toolkit",
+    "Dojo Toolkit",
+    "ng-dhtml",
+    "Dojo 2"
+   ]
+  },
+  "Ember.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ember.js</b> is an open-source JavaScript web framework that utilizes a component-service pattern. It is designed with the aim to allow developers to create scalable single-page web applications by incorporating common idioms, best practices, and patterns from other single-page-app ecosystem patterns into the framework.",
+   "missing": false,
+   "qid": "Q13592527",
+   "redirects": {
+    "Ember (software)": [],
+    "EmberJS": [],
+    "Emberjs.com": [
+     "Redirects from .com domain names"
+    ]
+   },
+   "title": "Ember.js",
+   "wikidata": []
+  },
+  "Ext JS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ext JS</b> is a JavaScript application framework for building interactive cross-platform web applications using techniques such as Ajax, DHTML and DOM scripting. It can be used as a simple component framework (for example, to create dynamic grids on otherwise static pages) but also as a full framework for building single-page applications (SPAs).",
+   "missing": false,
+   "qid": "Q515393",
+   "redirects": {
+    "Ext (JavaScript library)": [],
+    "Ext (javascript library)": [
+     "Redirects from other capitalisations"
+    ],
+    "Ext Core": [],
+    "ExtJS": [],
+    "Extjs": []
+   },
+   "title": "Ext JS",
+   "wikidata": []
+  },
+  "JQuery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>jQuery</b> is a JavaScript library designed to simplify HTML DOM tree traversal and manipulation, as well as event handling, CSS animations, and Ajax. It is free, open-source software using the permissive MIT License. As of October 2026, jQuery is used by 65.3% of the 10 million most popular websites. Web analysis indicates that it is the most widely deployed JavaScript library by a large margin, having at least three to four times more usage than any other JavaScript library.",
+   "missing": false,
+   "qid": "Q230036",
+   "redirects": {
+    "CssQuery": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Jquery": [
+     "Redirects from other capitalisations"
+    ],
+    "Jquery Library": [],
+    "Jquery.com": [
+     "Redirects from .com domain names"
+    ],
+    "Sizzle (selector engine)": [],
+    "Write less, do more": [
+     "Redirects from slogans"
+    ]
+   },
+   "title": "JQuery",
+   "wikidata": [
+    "$",
+    "jquery"
+   ]
+  },
+  "JQuery UI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>jQuery UI</b> is a collection of GUI widgets, animated visual effects, and themes implemented with jQuery (a JavaScript library), Cascading Style Sheets, and HTML.",
+   "missing": false,
+   "qid": "Q285960",
+   "redirects": {
+    "JQueryUI": []
+   },
+   "title": "JQuery UI",
+   "wikidata": [
+    "jQueryUI"
+   ]
+  },
+  "JsRender/JsViews": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JsRender/JsViews</b> is an open-source JavaScript library for writing single-page web applications using templates and the model–view–viewmodel (MVVM) design pattern.",
+   "missing": false,
+   "qid": "Q59165018",
+   "redirects": {
+    "JsRender": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "JsRender/JsViews",
+   "wikidata": [
+    "JsRender",
+    "JsViews"
+   ]
+  },
+  "Knockout.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Knockout</b> is a standalone JavaScript implementation of the model–view–viewmodel (MVVM) pattern with templates. The underlying principles are therefore:",
+   "missing": false,
+   "qid": "Q1100240",
+   "redirects": {
+    "Knockout.js": [],
+    "KnockoutJS": [
+     "Redirects from moves"
+    ],
+    "KnockoutJs": [
+     "Redirects from other capitalisations"
+    ],
+    "Knockoutjs": []
+   },
+   "title": "Knockout (web framework)",
+   "wikidata": [
+    "KnockoutJS",
+    "Knockout"
+   ]
+  },
+  "Next.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Next.js</b> is an open-source full-stack web development framework created by the private company Vercel providing React-based web applications with server-side rendering and static rendering.",
+   "missing": false,
+   "qid": "Q56062435",
+   "redirects": {
+    "Next js": [],
+    "NextJS": [
+     "Redirects from alternative names"
+    ],
+    "Nextjs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Next.js",
+   "wikidata": [
+    "NextJS"
+   ]
+  },
+  "Polymer (library)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Polymer</b> is a discontinued open-source JavaScript library for building web applications using Web Components. Google and outside contributors developed it on GitHub. At Google I/O 2018 Google announced a successor base class, LitElement, and the Polymer documentation recommends it for new projects. Modern design principles are implemented as a separate project using Google's Material Design design principles.",
+   "missing": false,
+   "qid": "Q21463129",
+   "redirects": {
+    "Google Polymer": [
+     "Redirects from moves"
+    ],
+    "Lit Element": [],
+    "LitElement": [],
+    "Polymer software": []
+   },
+   "title": "Polymer (library)",
+   "wikidata": []
+  },
+  "Prototype.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Prototype JavaScript Framework</b> is a JavaScript framework created by Sam Stephenson in February 2005 as part of Ajax support in Ruby on Rails. It is implemented as a single file of JavaScript code, usually named <code>prototype.js</code>.",
+   "missing": false,
+   "qid": "Q746599",
+   "redirects": {
+    "Prototype JavaScript": [],
+    "Prototype Javascript": [],
+    "Prototype Javascript Framework": [
+     "Redirects from other capitalisations"
+    ],
+    "Prototype.js": [
+     "Redirects from merges"
+    ],
+    "Sam Stephenson (programmer)": [],
+    "Script.aculo.us": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Scriptaculous": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Prototype JavaScript Framework",
+   "wikidata": [
+    "prototype.js"
+   ]
+  },
+  "React (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>React</b> (also known as <b>React.js</b> or <b>ReactJS</b>) is a free and open-source front-end JavaScript library that aims to make building user interfaces based on components more \"seamless\". It is maintained by Meta (formerly Facebook) and a community of individual developers and companies. According to the 2025 Stack Overflow Developer Survey, React is one of the most commonly used web technologies. Based on W3Techs, it is used by 6% of all websites as of November 2026.",
+   "missing": false,
+   "qid": "Q19399674",
+   "redirects": {
+    ".react": [
+     "Redirects from file extensions"
+    ],
+    "Facebook React": [
+     "Redirects from alternative names"
+    ],
+    "React (JavaScript library)": [
+     "Redirects from moves"
+    ],
+    "React (web framework)": [
+     "Redirects from moves"
+    ],
+    "React Fiber": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "React JS": [
+     "Redirects from alternative names"
+    ],
+    "React Server Components": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "React component": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "React.dev": [
+     "Redirects from .dev domain names"
+    ],
+    "React.js": [
+     "Redirects from alternative names"
+    ],
+    "React2Shell": [],
+    "ReactJS": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Reactjs": [
+     "Redirects from alternative names"
+    ],
+    "Reactjs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "React (software)",
+   "wikidata": [
+    "React.js",
+    "Reactjs"
+   ]
+  },
+  "Script.aculo.us": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Prototype JavaScript Framework</b> is a JavaScript framework created by Sam Stephenson in February 2005 as part of Ajax support in Ruby on Rails. It is implemented as a single file of JavaScript code, usually named <code>prototype.js</code>.",
+   "missing": false,
+   "qid": "Q746599",
+   "redirects": {
+    "Prototype JavaScript": [],
+    "Prototype Javascript": [],
+    "Prototype Javascript Framework": [
+     "Redirects from other capitalisations"
+    ],
+    "Prototype.js": [
+     "Redirects from merges"
+    ],
+    "Sam Stephenson (programmer)": [],
+    "Script.aculo.us": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Scriptaculous": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Prototype JavaScript Framework",
+   "wikidata": [
+    "prototype.js"
+   ]
+  },
+  "Sencha Touch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sencha Touch</b>  is a user interface (UI) JavaScript library, or web framework, specifically built for the Mobile Web. It can be used by Web developers to develop user interfaces for mobile web applications that look and feel like native applications on supported  mobile devices. It is based on web standards such as HTML5, CSS3 and JavaScript. The goal of Sencha Touch is to facilitate quick and easy development of HTML5 based mobile apps which run on Android, iOS, Windows, Tizen and BlackBerry devices, simultaneously allowing a native look and feel to the apps.",
+   "missing": false,
+   "qid": "Q886130",
+   "redirects": {
+    "Sencha touch (mobile app framework)": [],
+    "Senchatouch": []
+   },
+   "title": "Sencha Touch",
+   "wikidata": []
+  },
+  "Tailwind CSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tailwind CSS</b> is an open-source CSS framework. Unlike other frameworks, like Bootstrap, it does not provide a series of predefined classes for elements such as buttons or tables. Instead, it creates a list of \"utility\" CSS classes that can be used to style each element by mixing and matching.",
+   "missing": false,
+   "qid": "Q102173844",
+   "redirects": {},
+   "title": "Tailwind CSS",
+   "wikidata": [
+    "Tailwind",
+    "TailwindCSS"
+   ]
+  },
+  "Vue.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vue.js</b> (commonly referred to as <b>Vue</b>; pronounced \"view\") is an open-source model–view–viewmodel front end JavaScript framework for building user interfaces and single-page applications. It was created by Evan You and is maintained by him and the rest of the active core team members. Vue features an incrementally adaptable architecture that focuses on declarative rendering and component composition.",
+   "missing": false,
+   "qid": "Q24589705",
+   "redirects": {
+    "Evan You": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Vuejs": [],
+    "Vuejs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Vue.js",
+   "wikidata": [
+    "Vue",
+    "VueJS"
+   ]
+  },
+  "YUI Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>The Yahoo! User Interface Library</b> (<b>YUI</b>) is a discontinued open-source JavaScript library for building richly interactive web applications using techniques such as Ajax, DHTML, and DOM scripting. YUI includes several cores CSS resources. It is available under a BSD License. Development on YUI began in 2005 and Yahoo! properties such as My Yahoo! and the Yahoo! front page began using YUI in the summer of that year. YUI was released for public use in February 2006. It was actively developed by a core team of Yahoo! engineers.",
+   "missing": false,
+   "qid": "Q2300096",
+   "redirects": {
+    "The Yahoo! User Interface Library": [],
+    "YUI 2": [],
+    "YUI 3": [],
+    "YUI2": [],
+    "YUI3": [],
+    "Yahoo! UI Library": [],
+    "Yahoo! User Interface Library": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "YUI Library",
+   "wikidata": [
+    "Yahoo! UI Library"
+   ]
+  }
+ },
+ "names": {
+  "ASP.NET Atlas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Alex Russell dojo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dojo (web framework)"
+  },
+  "Blaze.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bootstrap.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "CssQuery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "JQuery"
+  },
+  "Dijit Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dojo (web framework)"
+  },
+  "Evan You": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Vue.js"
+  },
+  "Ext": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ext"
+  },
+  "Ext Core": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ext JS"
+  },
+  "Facebook React": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "React (software)"
+  },
+  "Google Polymer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Polymer (library)"
+  },
+  "Jacob Thornton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "JsRender": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "JsRender/JsViews"
+  },
+  "JsViews": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Laszlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "László"
+  },
+  "MVW framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AngularJS"
+  },
+  "Mark Otto": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "Polymer software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polymer (library)"
+  },
+  "Prototype": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Prototype"
+  },
+  "Pure": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pure"
+  },
+  "Radix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Radix"
+  },
+  "React2Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "React (software)"
+  },
+  "SAPUI5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scope": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Scope"
+  },
+  "Sizzle": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Sizzle"
+  },
+  "The Yahoo! User Interface Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "YUI Library"
+  },
+  "Twitter UI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootstrap (front-end framework)"
+  },
+  "Webix UI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Write less, do more": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from slogans"
+   ],
+   "redirect": true,
+   "to": "JQuery"
+  },
+  "Yahoo! User Interface Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "YUI Library"
+  },
+  "ng-dhtml": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "selectpicker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

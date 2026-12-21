@@ -1,0 +1,993 @@
+{
+ "articles": {
+  "Chown": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">chown</code></b> <span></span>, short for <b>ch</b>ange <b>own</b>er, is a shell command for changing the owning user of Unix-based file system files – including special files such as directories.",
+   "missing": false,
+   "qid": "Q283954",
+   "redirects": {
+    "Chowned": [],
+    "Linux Command: chown": []
+   },
+   "title": "Chown",
+   "wikidata": []
+  },
+  "Chroot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>chroot</code></b> is a shell command and a system call on Unix and Unix-like operating systems that changes the apparent root directory for the current running process and its children. A program that is run in such a modified environment cannot name (and therefore normally cannot access) files outside the designated directory tree. The term <i>chroot</i> may refer to the <span>chroot(2)</span> system call or the <span>chroot(8)</span> command-line utility. The modified environment is called a <b>chroot jail</b>.",
+   "missing": false,
+   "qid": "Q175297",
+   "redirects": {
+    "Chroot (Unix)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Chroot environment": [],
+    "Chroot jail": [],
+    "Chroot jails": [],
+    "Chroot prison": [],
+    "Chrooted": [],
+    "Chrooted X": [],
+    "Chrooted environment": []
+   },
+   "title": "Chroot",
+   "wikidata": []
+  },
+  "Clone (Linux system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>fork</b> is an operation whereby a process creates a copy of itself. It is usually implemented as a C standard library wrapper to the fork, clone, or other system calls of the kernel. For many years, fork was the primary method of process creation on Unix and Unix-like operating systems, and it remains a required interface for compliance with POSIX. Despite this, it has fallen out of favor in recent years as a result of flaws including poor performance, a lack of thread safety, and its status as a common source of security vulnerabilities.",
+   "missing": false,
+   "qid": "Q14675",
+   "redirects": {
+    "Clone (Linux system call)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Fork (UNIX)": [],
+    "Fork (Unix)": [],
+    "Fork (computers)": [],
+    "Fork (operating system)": [],
+    "Fork Paging": [],
+    "Fork syscall": [
+     "Redirects to related topics"
+    ],
+    "Fork()": [],
+    "Process fork": [],
+    "Rfork": [],
+    "Vfork": []
+   },
+   "title": "Fork (system call)",
+   "wikidata": [
+    "fork operation",
+    "fork syscall",
+    "fork()",
+    "Unix fork",
+    "process fork",
+    "forking a process"
+   ]
+  },
+  "Dup (system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix-like operating systems, <b><span>dup</span></b> (short for \"duplicate\") and <b><span>dup2</span></b> system calls create a copy of a given file descriptor. This new descriptor actually does not behave like a copy, but like an alias of the old one.",
+   "missing": false,
+   "qid": "Q5315910",
+   "redirects": {
+    "Dup2": []
+   },
+   "title": "Dup (system call)",
+   "wikidata": []
+  },
+  "Epoll": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>epoll</code></b> is a Linux kernel system call for a scalable I/O event notification mechanism, first introduced in version 2.5.45 of the Linux kernel in October, 2002. Its function is to monitor multiple file descriptors to see whether I/O is possible on any of them. It is meant to replace the older POSIX <code>select(2)</code> and <code>poll(2)</code> system calls, to achieve better performance in more demanding applications, where the number of watched file descriptors is large (unlike the older system calls, which operate in <i>O</i>(<i>n</i>) time, <code>epoll</code> operates in <i>O</i>(1) time).",
+   "missing": false,
+   "qid": "Q307505",
+   "redirects": {},
+   "title": "Epoll",
+   "wikidata": []
+  },
+  "Exec (system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><span>exec</span></b> is a functionality of an operating system that runs an executable file in the context of an already existing process, replacing the previous executable. This may also referred to as an <i>overlay</i>, although overlay is usually reserved for the technique of swapping sections of programs. It is especially important in Unix-like systems, although it also exists elsewhere. As no new process is created, the process identifier (PID) does not change, but the machine code, data, heap, and stack of the process are replaced by those of the new program.",
+   "missing": false,
+   "qid": "Q2522382",
+   "redirects": {
+    "Exec (Unix)": [],
+    "Exec (operating system)": [],
+    "Exec()": [],
+    "Execl": [],
+    "Execle": [],
+    "Execv": [],
+    "Execve": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Execve()": [],
+    "Execvp": []
+   },
+   "title": "Exec (system call)",
+   "wikidata": [
+    "execve(2)",
+    "exec(3)",
+    "execl(3)"
+   ]
+  },
+  "Fcntl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix and Unix-like computer operating systems, a <b>file descriptor</b> (<b>FD</b>, less frequently <b>fildes</b>) is a process-unique identifier (handle) for a file or other input/output resource, such as a pipe or network socket.",
+   "missing": false,
+   "qid": "Q1060813",
+   "redirects": {
+    "Fcntl": [],
+    "Fcntl.h": [],
+    "File Descriptor": [
+     "Redirects from other capitalisations"
+    ],
+    "File descriptor table": [
+     "Redirects to embedded anchors"
+    ],
+    "File descriptors": [],
+    "File handle": [],
+    "File handles": [],
+    "File table": [
+     "Redirects to embedded anchors"
+    ],
+    "Filehandle": [
+     "Redirects from alternative names"
+    ],
+    "Lseek": [],
+    "Unbuffered IO": []
+   },
+   "title": "File descriptor",
+   "wikidata": [
+    "fd",
+    "file handle",
+    "open file"
+   ]
+  },
+  "Fork (system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>fork</b> is an operation whereby a process creates a copy of itself. It is usually implemented as a C standard library wrapper to the fork, clone, or other system calls of the kernel. For many years, fork was the primary method of process creation on Unix and Unix-like operating systems, and it remains a required interface for compliance with POSIX. Despite this, it has fallen out of favor in recent years as a result of flaws including poor performance, a lack of thread safety, and its status as a common source of security vulnerabilities.",
+   "missing": false,
+   "qid": "Q14675",
+   "redirects": {
+    "Clone (Linux system call)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Fork (UNIX)": [],
+    "Fork (Unix)": [],
+    "Fork (computers)": [],
+    "Fork (operating system)": [],
+    "Fork Paging": [],
+    "Fork syscall": [
+     "Redirects to related topics"
+    ],
+    "Fork()": [],
+    "Process fork": [],
+    "Rfork": [],
+    "Vfork": []
+   },
+   "title": "Fork (system call)",
+   "wikidata": [
+    "fork operation",
+    "fork syscall",
+    "fork()",
+    "Unix fork",
+    "process fork",
+    "forking a process"
+   ]
+  },
+  "Getpid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>process identifier</b> (a.k.a. <b>process ID</b> or <b>PID</b>) is a number used by most operating system kernels—such as those of Unix, macOS and Windows—to uniquely identify an active process. This number may be used as a parameter in various function calls, allowing processes to be manipulated, such as adjusting the process's priority or killing it altogether.",
+   "missing": false,
+   "qid": "Q1541645",
+   "redirects": {
+    "Getpid": [],
+    "PID file": [],
+    "Pidfile": [],
+    "Process ID": [],
+    "Process identifier file": []
+   },
+   "title": "Process identifier",
+   "wikidata": [
+    "PID",
+    "process ID",
+    "pid"
+   ]
+  },
+  "Inotify": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>inotify</b> (inode notify) is a Linux kernel subsystem created by John McCutchan, which monitors changes to the filesystem, and reports those changes to applications. It can be used to automatically update directory views, reload configuration files, log changes, backup, synchronize, and upload. The <i>inotifywait</i> and <i>inotifywatch</i> commands (maintained by Eric Curtin as part of the inotify-tools project) allow using the inotify subsystem from the command line. One major use is in desktop search utilities like Beagle, where its functionality permits reindexing of changed files without scanning the filesystem for changes every few minutes, which would be very inefficient.",
+   "missing": false,
+   "qid": "Q307101",
+   "redirects": {
+    "Fanotify": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Inoti.fyi": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Inotifywait": [],
+    "Inotifywatch": []
+   },
+   "title": "Inotify",
+   "wikidata": []
+  },
+  "Ioctl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <code><b>ioctl</b></code> (an abbreviation of <b>input/output control</b>) is a system call for device-specific input/output operations and other operations which cannot be expressed by read/write/seek regular file semantics. It takes a parameter specifying a request code; the effect of a call depends completely on the request code. Request codes are often device-specific. For instance, a CD-ROM device driver which can instruct a physical device to eject a disc would provide an <code>ioctl</code> request code to do so. Device-independent request codes are sometimes used to give userspace access to kernel functions which are only used by core system software or still under development.",
+   "missing": false,
+   "qid": "Q837975",
+   "redirects": {
+    "Ioctl()": [],
+    "Ioctl(2)": [],
+    "Ioctls": []
+   },
+   "title": "Ioctl",
+   "wikidata": [
+    "DeviceIoControl",
+    "WSAIoctl"
+   ]
+  },
+  "Kill (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>kill</code></b> is a command that is used in several popular operating systems to send signals to running processes.",
+   "missing": false,
+   "qid": "Q283834",
+   "redirects": {
+    "End a process": [],
+    "Force Quit": [],
+    "Kill (Unix)": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Kill (computing)": [],
+    "Kill (system call)": [],
+    "Kill -9": [],
+    "Kill -9 -1": [],
+    "Kill command": [],
+    "Kill process": [],
+    "Kill()": [],
+    "Taskkill": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Taskkill.exe": [
+     "Redirects from filenames",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Kill (command)",
+   "wikidata": []
+  },
+  "Lseek": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix and Unix-like computer operating systems, a <b>file descriptor</b> (<b>FD</b>, less frequently <b>fildes</b>) is a process-unique identifier (handle) for a file or other input/output resource, such as a pipe or network socket.",
+   "missing": false,
+   "qid": "Q1060813",
+   "redirects": {
+    "Fcntl": [],
+    "Fcntl.h": [],
+    "File Descriptor": [
+     "Redirects from other capitalisations"
+    ],
+    "File descriptor table": [
+     "Redirects to embedded anchors"
+    ],
+    "File descriptors": [],
+    "File handle": [],
+    "File handles": [],
+    "File table": [
+     "Redirects to embedded anchors"
+    ],
+    "Filehandle": [
+     "Redirects from alternative names"
+    ],
+    "Lseek": [],
+    "Unbuffered IO": []
+   },
+   "title": "File descriptor",
+   "wikidata": [
+    "fd",
+    "file handle",
+    "open file"
+   ]
+  },
+  "Mkdir": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b><code>mkdir</code></b> (<b>m</b>a<b>k</b>e <b>dir</b>ectory) command in the Unix, DOS, DR FlexOS, IBM OS/2, Microsoft Windows, and ReactOS operating systems is used to make a new directory. It is also available in the EFI shell and in the PHP scripting language. In DOS, OS/2, Windows and ReactOS, the command is often abbreviated to <code><b>md</b></code>.",
+   "missing": false,
+   "qid": "Q709350",
+   "redirects": {
+    "MAKEDIR": [],
+    "MD (DOS command)": [],
+    "MKDIR": [
+     "Redirects from alternative spellings"
+    ],
+    "MKDIR (DOS command)": [],
+    "MKDIR (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Make directory": [],
+    "Mkdir (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mkdir (command)": []
+   },
+   "title": "Mkdir",
+   "wikidata": [
+    "Make directory"
+   ]
+  },
+  "Mmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>mmap()</code></b> is a POSIX-compliant Unix system call that maps files or devices into memory. It is a method of memory-mapped file I/O. It implements demand paging because file contents are not immediately read from disk and initially use no physical RAM at all. The actual reads from disk are performed after a specific location is accessed, in a lazy manner. After the mapping is no longer needed, the pointers must be unmapped with <code>munmap()</code>. Protection information—for example, marking mapped regions as executable—can be managed using <code>mprotect()</code>, and special treatment can be enforced using <code>madvise()</code>.",
+   "missing": false,
+   "qid": "Q1935626",
+   "redirects": {
+    "Munmap": []
+   },
+   "title": "Mmap",
+   "wikidata": []
+  },
+  "Mount (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>mount</code></b> is a command in various operating systems. Before a user can access a file on a Unix-like machine, the file system on the device which contains the file needs to be mounted with the <b>mount</b> command. Frequently <b><code>mount</code></b> is used for SD card, USB storage, DVD and other removable storage devices. The command is also available in the EFI shell.",
+   "missing": false,
+   "qid": "Q14710",
+   "redirects": {
+    "Gnome-mount": [
+     "Redirects to sections"
+    ],
+    "MOUNT (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mount (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mount (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Mount unix": [],
+    "Pmount": [
+     "Redirects to sections"
+    ],
+    "Umount": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Mount (Unix)",
+   "wikidata": [
+    "mount command",
+    "Unix mount command"
+   ]
+  },
+  "Nice (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>nice</b></code> is a program found on Unix and Unix-like operating systems such as Linux. It directly maps to a kernel call of the same name. <code>nice</code> is used to invoke a utility or shell script with a particular CPU priority, thus giving the process more or less CPU time than other processes. A niceness of −20 is the lowest niceness, or highest priority. The default niceness for processes is inherited from its parent process and is usually 0.",
+   "missing": false,
+   "qid": "Q1050563",
+   "redirects": {
+    "IO scheduling class": [],
+    "Ionice": [],
+    "Nice (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Nice level": [],
+    "Niceness (Unix)": [],
+    "Niceness level": [
+     "Redirects from alternative names"
+    ],
+    "Niceness value": [
+     "Redirects from subtopics"
+    ],
+    "Renice": []
+   },
+   "title": "Nice (Unix)",
+   "wikidata": []
+  },
+  "Open (system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix-like operating systems, a program initializes access to a file in a file system using the <b>open</b> system call. This allocates resources associated to the file (the file descriptor), and returns a handle that the process will use to refer to that file.  In some cases, the open is performed by the first access.",
+   "missing": false,
+   "qid": "Q7095932",
+   "redirects": {
+    "Open system call": [
+     "Redirects from modifications"
+    ],
+    "Openat (system call)": []
+   },
+   "title": "Open (system call)",
+   "wikidata": [
+    "sys_open()",
+    "sys_open"
+   ]
+  },
+  "Poll (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<span><b>poll</b></span> is a POSIX system call to wait for one or more file descriptors to become ready for use.",
+   "missing": false,
+   "qid": "Q56291529",
+   "redirects": {},
+   "title": "Poll (Unix)",
+   "wikidata": []
+  },
+  "Ptrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\n<b>ptrace</b> is a system call found in Unix and several Unix-like operating systems.  By using ptrace (an abbreviation of \"process trace\") one process can control another, enabling the controller to inspect and manipulate the internal state of its target. ptrace is used by debuggers and other code-analysis tools, mostly as aids to software development.",
+   "missing": false,
+   "qid": "Q5236842",
+   "redirects": {},
+   "title": "Ptrace",
+   "wikidata": []
+  },
+  "Read (system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In modern POSIX compliant operating systems, a program that needs to access data from a file stored in a file system uses the <b>read system call</b>. The file is identified by a file descriptor that is normally obtained from a previous call to open. This system call reads in data in bytes, the number of which is specified by the caller, from the file and stores then into a buffer supplied by the calling process.",
+   "missing": false,
+   "qid": "Q7300358",
+   "redirects": {
+    "Read (POSIX)": [],
+    "Read()": []
+   },
+   "title": "Read (system call)",
+   "wikidata": [
+    "sys_read()"
+   ]
+  },
+  "Rmdir": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>rmdir</code></b> (or <b><code>rd</code></b>) is a command which will remove an empty directory on various operating systems.",
+   "missing": false,
+   "qid": "Q218127",
+   "redirects": {
+    "RD (DOS command)": [
+     "Redirects to related topics"
+    ],
+    "RMDIR": [
+     "Redirects from alternative spellings"
+    ],
+    "RMDIR (DOS command)": [
+     "Redirects to related topics"
+    ],
+    "Remove directory": []
+   },
+   "title": "Rmdir",
+   "wikidata": [
+    "rd"
+   ]
+  },
+  "Sbrk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span>brk</span></b> and <b><span>sbrk</span></b> are basic memory management system calls used in Unix and Unix-like operating systems to control the amount of memory allocated to the heap segment of the process. These functions are typically called from a higher-level memory management library function such as <span>malloc</span>. In the original Unix system, <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">brk()</code> and <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">sbrk()</code> were the only ways in which applications could acquire additional heap space; later versions allowed this to also be done using the <span>mmap</span> call. It is found in header <span>&lt;unistd.h></span>, in the C POSIX library.",
+   "missing": false,
+   "qid": "Q7429549",
+   "redirects": {},
+   "title": "Sbrk",
+   "wikidata": [
+    "brk"
+   ]
+  },
+  "Seccomp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>seccomp</b> (short for <b>secure computing</b>) is a computer security facility in the Linux kernel. seccomp allows a process to make a one-way transition into a \"secure\" state where it cannot make any system calls except <code>exit()</code>, <code>sigreturn()</code>, <code>read()</code> and <code>write()</code> to already-open file descriptors. Should it attempt any other system calls, the kernel will either just log the event or terminate the process with SIGKILL or SIGSYS. In this sense, it does not virtualize the system's resources but isolates the process from them entirely.",
+   "missing": false,
+   "qid": "Q7442878",
+   "redirects": {
+    "Mbox (sandbox)": [
+     "Redirects to sections"
+    ],
+    "Seccomp-bpf": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Seccomp",
+   "wikidata": []
+  },
+  "Select (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<span><b>select</b></span> is a system call and application programming interface (API) in Unix-like and POSIX-compliant operating systems for examining the status of file descriptors of open input/output channels. An enhanced facility with support for signal masking is <span>pselect</span>. The select system call is similar to the newer <span>poll</span> facility introduced in UNIX System V and later operating systems.  However, with the C10k problem, both select and poll have been superseded by the likes of <span>kqueue</span>, /dev/poll, <span>epoll</span> and I/O completion ports.",
+   "missing": false,
+   "qid": "Q307386",
+   "redirects": {
+    "Select (system call)": []
+   },
+   "title": "Select (Unix)",
+   "wikidata": [
+    "sys_select"
+   ]
+  },
+  "Stat (system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">stat()</code></b> is a Unix system call that queries the file system for metadata about a file (including special files such as directories). The metadata contains many fields including type, size, ownership, permissions and timestamps.",
+   "missing": false,
+   "qid": "Q665327",
+   "redirects": {
+    "Atime (Unix)": [
+     "Redirects to embedded anchors"
+    ],
+    "Fstat": [
+     "Redirects to related topics"
+    ],
+    "Fstat (Unix)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Lazytime": [
+     "Redirects to sections"
+    ],
+    "Lstat": [],
+    "Lstat (Unix)": [],
+    "Nlink": [],
+    "Noatime": [
+     "Redirects to sections"
+    ],
+    "Rdev": [],
+    "Relatime": [
+     "Redirects to sections"
+    ],
+    "St mtime": [],
+    "Stat (Unix)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Stat(2)": [],
+    "Sys/stat.h": []
+   },
+   "title": "Stat (system call)",
+   "wikidata": [
+    "Stat (UNIX)"
+   ]
+  },
+  "Sync (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>sync</b> is a standard system call in the Unix operating system, which commits all data from the kernel filesystem buffers to non-volatile storage, i.e., data which has been scheduled for writing via low-level I/O system calls. Higher-level I/O layers such as stdio may maintain separate buffers of their own.",
+   "missing": false,
+   "qid": "Q1956265",
+   "redirects": {
+    "Fsync": []
+   },
+   "title": "Sync (Unix)",
+   "wikidata": []
+  },
+  "System call": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>system call</b> (<b>syscall</b>) is the programmatic way in which a computer program requests a service from the operating system on which it is executed. This may include hardware-related services (for example, accessing a hard disk drive or accessing the device's camera), creation and execution of new processes, and communication with integral kernel services such as process scheduling.  System calls provide an essential interface between a process and the operating system.",
+   "missing": false,
+   "qid": "Q722192",
+   "redirects": {
+    "INT 0x80": [],
+    "Int 0x80": [],
+    "Syscall": [],
+    "System Call": [
+     "Redirects from other capitalisations"
+    ],
+    "System calls": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "System call",
+   "wikidata": [
+    "syscall"
+   ]
+  },
+  "Umask": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>umask</code></b> is a shell command that reports or sets the mask value that limits the file permissions for newly created files in many Unix and Unix-like file systems. A system call with the same name, <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">umask()</code>, provides access to the mask value stored in the operating system (OS), and the command provides shell user access to the system call. Additionally, the mask value, formally <i>file mode creation mask</i>, is often referred to as the <i>umask</i>.",
+   "missing": false,
+   "qid": "Q1050397",
+   "redirects": {
+    "File mode creation mask": []
+   },
+   "title": "Umask",
+   "wikidata": []
+  },
+  "Uname": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>uname</b> (short for <i>unix name</i>) is a computer program in Unix and Unix-like computer operating systems that prints the name, version and other details about the current machine and the operating system running on it.",
+   "missing": false,
+   "qid": "Q310597",
+   "redirects": {},
+   "title": "Uname",
+   "wikidata": []
+  },
+  "Unlink (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix-like operating systems, <b>unlink</b> is a system call and a command line utility to delete files. The program directly interfaces the system call, which removes the file name and (but not on GNU systems) directories like rm and rmdir. If the file name was the last hard link to the file, the file itself is deleted as soon as no program has it open.",
+   "missing": false,
+   "qid": "Q3550167",
+   "redirects": {},
+   "title": "Unlink (Unix)",
+   "wikidata": []
+  },
+  "Write (system call)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\nThe <b>write</b> is one of the most basic routines provided by a Unix-like operating system kernel. It writes data from a buffer declared by the user to a given device, such as a file. This is the primary way to output data from a program by directly using a system call. The destination is identified by a numeric code. The data to be written, for instance a piece of text, is defined by a pointer and a size, given in number of bytes.",
+   "missing": false,
+   "qid": "Q8038397",
+   "redirects": {
+    "Write()": []
+   },
+   "title": "Write (system call)",
+   "wikidata": [
+    "sys_write"
+   ]
+  }
+ },
+ "names": {
+  "Chowned": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chown"
+  },
+  "Chroot environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chroot jails": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chroot prison": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chrooted": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chrooted X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chrooted environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "DeviceIoControl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "End a process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "Execle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exec (system call)"
+  },
+  "File mode creation mask": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Umask"
+  },
+  "Force Quit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "Fork Paging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fork (system call)"
+  },
+  "IO scheduling class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "Int 0x80": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "System call"
+  },
+  "Ionice": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "Kill -9 -1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "Kill process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "Linux Command: chown": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chown"
+  },
+  "MAKEDIR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mkdir"
+  },
+  "Make directory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mkdir"
+  },
+  "Nice level": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "Niceness": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Niceness"
+  },
+  "Niceness level": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "Nlink": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stat (system call)"
+  },
+  "Rdev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stat (system call)"
+  },
+  "Remove directory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rmdir"
+  },
+  "Renice": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "Rfork": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fork (system call)"
+  },
+  "St mtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stat (system call)"
+  },
+  "Sys/stat.h": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stat (system call)"
+  },
+  "Unix fork": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Unix mount command": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WSAIoctl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "chroot jail": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "dir": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dir"
+  },
+  "ebpf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "execl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exec (system call)"
+  },
+  "fork operation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "fork syscall": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Fork (system call)"
+  },
+  "forking a process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "input/output control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "process fork": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fork (system call)"
+  },
+  "secure computing": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Secure computing"
+  },
+  "sys_open": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sys_read": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sys_select": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sys_write": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

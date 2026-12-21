@@ -1,5 +1,268 @@
 {
  "articles": {
+  "Ancient Egyptian multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, <b>ancient Egyptian multiplication</b> (also known as <b>Egyptian multiplication</b>, <b>Ethiopian multiplication</b>, <b>Russian multiplication</b>, or <b>peasant multiplication</b>), one of two multiplication methods used by scribes, is a systematic method for multiplying two numbers that does not require the multiplication table, only the ability to multiply and divide by 2, and to add. It decomposes one of the multiplicands (preferably the smaller) into a set of numbers of powers of two and then creates a table of doublings of the second multiplicand by every value of the set which is summed up to give result of multiplication.",
+   "missing": false,
+   "qid": "Q1346420",
+   "redirects": {
+    "Ancient egyptian multiplication": [
+     "Redirects from other capitalisations"
+    ],
+    "Duplation": [],
+    "Egyptian Multiplication": [],
+    "Egyptian multiplication": [],
+    "Egyptian multiplication algorithm": [],
+    "Ethiopian multiplication": [],
+    "Halving and doubling": [],
+    "Mediation and doubling": [],
+    "Mediation and duplation": [],
+    "Mediation and duplication": [],
+    "Multiplication a la russe": [],
+    "Peasant multiplication": [
+     "Redirects from alternative names",
+     "Redirects from merges"
+    ],
+    "Russian multiplication": [],
+    "Russian peasant algorithm": [],
+    "Russian peasant multiplication": []
+   },
+   "title": "Ancient Egyptian multiplication",
+   "wikidata": []
+  },
+  "Barrett reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In modular arithmetic, <b>Barrett reduction</b> is an algorithm designed to optimize the calculation of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mspace width=\"0.167em\"></mspace><mrow data-mjx-texclass=\"ORD\"><mo lspace=\"0.278em\" rspace=\"0.278em\">mod</mo><mrow data-mjx-texclass=\"ORD\"><mspace width=\"0.167em\"></mspace></mrow><mrow data-mjx-texclass=\"ORD\"><mspace width=\"0.167em\"></mspace></mrow></mrow><mi>n</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> without needing a fast division algorithm. It replaces divisions with multiplications, and can be used when <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> is constant and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo>&lt;</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup></mstyle></mrow></math>. It was introduced in 1986 by P.D. Barrett.",
+   "missing": false,
+   "qid": "Q808880",
+   "redirects": {},
+   "title": "Barrett reduction",
+   "wikidata": []
+  },
+  "Binary multiplier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>binary multiplier</b> is an electronic circuit used in digital electronics, such as a computer, to multiply two binary numbers.",
+   "missing": false,
+   "qid": "Q1377144",
+   "redirects": {
+    "Hardware multiplier": [],
+    "Hardware multiply": [],
+    "Multiplication ALU": []
+   },
+   "title": "Binary multiplier",
+   "wikidata": [
+    "multiplier",
+    "binary multiplier circuit",
+    "multiplier circuit"
+   ]
+  },
+  "Booth's multiplication algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Booth's multiplication algorithm</b> is a multiplication algorithm that multiplies two signed binary numbers in two's complement notation. The algorithm was invented by Andrew Donald Booth in 1950 while doing research on crystallography at Birkbeck College in Bloomsbury, London. Booth's algorithm is of interest in the study of computer architecture.",
+   "missing": false,
+   "qid": "Q477049",
+   "redirects": {
+    "Booth Multiplication": [],
+    "Booth algorithm": [],
+    "Booth encoding": [],
+    "Booth multiplication algorithm": [],
+    "Booth multiplier": [],
+    "Booth recoding": [],
+    "Booth's algorithm": [],
+    "Booth's notation": []
+   },
+   "title": "Booth's multiplication algorithm",
+   "wikidata": []
+  },
+  "Canonical signed digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>non-adjacent form</b> (<b>NAF</b>) of a number is a unique signed-digit representation, in which non-zero values cannot be adjacent.  For example:",
+   "missing": false,
+   "qid": "Q7048830",
+   "redirects": {
+    "Canonical signed digit": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Non-adjacent form",
+   "wikidata": [
+    "NAF"
+   ]
+  },
+  "Dadda multiplier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Dadda multiplier</b> is a hardware binary multiplier design invented by computer scientist Luigi Dadda in 1965. It uses a selection of full and half adders to sum the partial products in stages (the <b>Dadda tree</b> or <b>Dadda reduction</b>) until two numbers are left. The design is similar to the Wallace multiplier, but the different reduction tree reduces the required number of gates (for all but the smallest operand sizes) and makes it slightly faster (for all operand sizes).",
+   "missing": false,
+   "qid": "Q5207932",
+   "redirects": {
+    "Dadda Adder": [
+     "Redirects to related topics"
+    ],
+    "Dadda Multiplier": [
+     "Redirects to related topics"
+    ],
+    "Dadda Tree": [
+     "Redirects to related topics"
+    ],
+    "Dadda Tree Adder": [
+     "Redirects to related topics"
+    ],
+    "Dadda Tree Multiplier": [
+     "Redirects to related topics"
+    ],
+    "Dadda adder": [
+     "Redirects to related topics"
+    ],
+    "Dadda multipliers": [],
+    "Dadda tree": [],
+    "Dadda tree adder": [
+     "Redirects to related topics"
+    ],
+    "Dadda tree multiplier": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Dadda multiplier",
+   "wikidata": []
+  },
+  "FOIL method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In elementary algebra, <i><b>FOIL</b></i> is a mnemonic for the standard method of multiplying two binomials—hence the method may be referred to as the <b>FOIL method</b>. The word <i>FOIL</i> is an acronym for the four terms of the product:",
+   "missing": false,
+   "qid": "Q5426847",
+   "redirects": {
+    "FOIL (mathematics)": [],
+    "FOIL Method": [
+     "Redirects from other capitalisations"
+    ],
+    "FOIL rule": [],
+    "Foil rule": [
+     "Redirects from other capitalisations"
+    ],
+    "Mathimatic's Foil": [
+     "Redirects from alternative names",
+     "Redirects from colloquial names",
+     "Redirects from modifications"
+    ]
+   },
+   "title": "FOIL method",
+   "wikidata": []
+  },
+  "Fürer's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>multiplication algorithm</b> is an algorithm (or method) to multiply two numbers. Depending on the size of the numbers, different algorithms are more efficient than others. Numerous algorithms are known and there has been much research into the topic.",
+   "missing": false,
+   "qid": "Q130762",
+   "redirects": {
+    "Computational complexity of multiplication": [
+     "Redirects to sections"
+    ],
+    "FFT multiplication": [
+     "Redirects to sections"
+    ],
+    "Fast multiplication": [],
+    "Furer's algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Fürer algorithm": [],
+    "Fürer multiplication": [],
+    "Fürer's algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to an article without mention",
+     "Redirects to sections"
+    ],
+    "Harvey-Hoeven algorithm": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Integer multiplication algorithm": [],
+    "Long multiplication": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Multi-digit multiplication": [],
+    "Multiplication algorithms": [
+     "Redirects from plurals"
+    ],
+    "Multiplication algorthim": [],
+    "Shift and add algorithm": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Shift-and-add algorithm": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Signed digit multiplication": [
+     "Redirects to related topics"
+    ],
+    "Signed-digit multiplication": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Multiplication algorithm",
+   "wikidata": []
+  },
+  "Grid method multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>grid method</b> (also known as the <b>box method</b> or <b>matrix method</b>) of multiplication is an introductory approach to multi-digit multiplication calculations that involve numbers larger than ten.",
+   "missing": false,
+   "qid": "Q5608616",
+   "redirects": {
+    "Box method": [],
+    "Box multiplication": [],
+    "Grid method": [],
+    "Grid multiplication": [],
+    "Grid multiplication method": [],
+    "Partial products algorithm": [],
+    "Partial products method": []
+   },
+   "title": "Grid method multiplication",
+   "wikidata": []
+  },
+  "Irish logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Irish logarithm</b> was a system of number manipulation invented by Percy Ludgate for machine multiplication. The system used a combination of mechanical cams as lookup tables and mechanical addition to sum pseudo-logarithmic indices to produce partial products, which were then added to produce results.",
+   "missing": false,
+   "qid": "Q80128030",
+   "redirects": {
+    "Irish Logarithm": [],
+    "Irish Logarithms": [],
+    "Irish logarithms": []
+   },
+   "title": "Irish logarithm",
+   "wikidata": []
+  },
+  "Karatsuba algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Karatsuba algorithm</b> is a fast multiplication algorithm for integers. It was discovered by Anatoly Karatsuba in 1960 and published in 1962. It is a divide-and-conquer algorithm that reduces the multiplication of two <i>n</i>-digit numbers to three multiplications of <i>n</i>/2-digit numbers and, by repeating this reduction, to  at most <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><msub><mi>log</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub><mn>3</mn></mrow></mrow></msup><mo stretchy=\"false\">≈</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>1.58</mn></mrow></msup></mstyle></mrow></math> single-digit multiplications. It is therefore asymptotically faster than the traditional algorithm, which performs <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup></mstyle></mrow></math> single-digit products.",
+   "missing": false,
+   "qid": "Q629940",
+   "redirects": {
+    "Karatsuba Multiplication": [],
+    "Karatsuba multiplication": [],
+    "Karatsuba's algorithm": [],
+    "Karatsuba-Ofman algorithm": [],
+    "The Karatsuba multiplication": []
+   },
+   "title": "Karatsuba algorithm",
+   "wikidata": []
+  },
   "Kochanski multiplication": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,15 +272,588 @@
    "redirects": {},
    "title": "Kochanski multiplication",
    "wikidata": []
+  },
+  "Montgomery modular multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In modular arithmetic computation, <b>Montgomery modular multiplication</b>, more commonly referred to as <b>Montgomery multiplication</b>, is a method for performing fast modular multiplication.  It was introduced in 1985 by the American mathematician Peter L. Montgomery.",
+   "missing": false,
+   "qid": "Q2506594",
+   "redirects": {
+    "Montgomery modular reduction": [],
+    "Montgomery multiplication": [],
+    "Montgomery reduction": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Montgomery modular multiplication",
+   "wikidata": []
+  },
+  "Multiplication algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>multiplication algorithm</b> is an algorithm (or method) to multiply two numbers. Depending on the size of the numbers, different algorithms are more efficient than others. Numerous algorithms are known and there has been much research into the topic.",
+   "missing": false,
+   "qid": "Q130762",
+   "redirects": {
+    "Computational complexity of multiplication": [
+     "Redirects to sections"
+    ],
+    "FFT multiplication": [
+     "Redirects to sections"
+    ],
+    "Fast multiplication": [],
+    "Furer's algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Fürer algorithm": [],
+    "Fürer multiplication": [],
+    "Fürer's algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to an article without mention",
+     "Redirects to sections"
+    ],
+    "Harvey-Hoeven algorithm": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Integer multiplication algorithm": [],
+    "Long multiplication": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Multi-digit multiplication": [],
+    "Multiplication algorithms": [
+     "Redirects from plurals"
+    ],
+    "Multiplication algorthim": [],
+    "Shift and add algorithm": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Shift-and-add algorithm": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Signed digit multiplication": [
+     "Redirects to related topics"
+    ],
+    "Signed-digit multiplication": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Multiplication algorithm",
+   "wikidata": []
+  },
+  "Napier's bones": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Napier's bones</b> is a manually operated calculating device created by John Napier of Merchiston, Scotland for the calculation of products and quotients of numbers. The method was based on lattice multiplication, and also called <i>rabdology</i>, a word invented by Napier. Napier published his version in 1617. It was printed in Edinburgh and dedicated to his patron Alexander Seton.",
+   "missing": false,
+   "qid": "Q1358538",
+   "redirects": {
+    "Napier Bones": [],
+    "Napier bones": [],
+    "Napier rods": [],
+    "Napier's Bones": [
+     "Redirects from other capitalisations"
+    ],
+    "Napier's Rods": [],
+    "Napier's rods": [
+     "Redirects from alternative names"
+    ],
+    "Napiers Bones": [],
+    "Napiers stick": [],
+    "Napiers' Bones": [],
+    "Napier’s Bones": [],
+    "Rabdologia": [],
+    "Rhabdology": []
+   },
+   "title": "Napier's bones",
+   "wikidata": [
+    "Napier bones",
+    "Napier rods",
+    "Napier's rods"
+   ]
+  },
+  "Number-theoretic transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>discrete Fourier transform over a ring</b> generalizes the discrete Fourier transform (DFT), of a function whose values are commonly complex numbers, over an arbitrary ring.",
+   "missing": false,
+   "qid": "Q1006032",
+   "redirects": {
+    "Discrete Fourier transform (general)": [
+     "Redirects from moves"
+    ],
+    "Discrete weighted transform": [
+     "Redirects from merges"
+    ],
+    "Number theoretic transform": [],
+    "Number-theoretic transform": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "Discrete Fourier transform over a ring",
+   "wikidata": [
+    "number-theoretic transform"
+   ]
+  },
+  "Residue number system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>residue number system</b> or <b>residue numeral system</b> (<b>RNS</b>) is a numeral system representing integers by their values modulo several pairwise coprime integers called the moduli. This representation is allowed by the Chinese remainder theorem, which asserts that, if <span>M</span> is the product of the moduli, there is, in an interval of length <span>M</span>, exactly one integer having any given set of modular values. \nUsing a residue numeral system for arithmetic operations is also called <b>multi-modular arithmetic</b>.",
+   "missing": false,
+   "qid": "Q3086516",
+   "redirects": {
+    "Multi-modular arithmetic": [],
+    "RNS arithmetic": [
+     "Redirects to related topics"
+    ],
+    "Redundant RNS": [
+     "Redirects to related topics"
+    ],
+    "Redundant Residue Number System": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Redundant residue number system": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Residual arithmetic": [],
+    "Residual number system": [
+     "Redirects from alternative names"
+    ],
+    "Residual numeral system": [
+     "Redirects from alternative names"
+    ],
+    "Residual numerical system": [
+     "Redirects from incorrect names"
+    ],
+    "Residue (modular arithmetic)": [],
+    "Residue Number System": [
+     "Redirects from other capitalisations"
+    ],
+    "Residue arithmetic": [],
+    "Residue number system arithmetic": [
+     "Redirects to related topics"
+    ],
+    "Residue numeral system": [
+     "Redirects from moves"
+    ],
+    "Residue numeral system arithmetic": [
+     "Redirects to related topics"
+    ],
+    "Residue numerical system": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Residue number system",
+   "wikidata": []
+  },
+  "Schönhage–Strassen algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Schönhage–Strassen algorithm</b> is an asymptotically fast multiplication algorithm for large integers, published by Arnold Schönhage and Volker Strassen in 1971. It works by recursively applying fast Fourier transform (FFT) over the integers modulo <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup><mo stretchy=\"false\">+</mo><mn>1</mn></mstyle></mrow></math>. The run-time bit complexity to multiply two <span>n</span>-digit numbers using the algorithm is <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">⋅</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">⋅</mo><mi>log</mi><mo>⁡</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> in big <span>O</span> notation.",
+   "missing": false,
+   "qid": "Q1938391",
+   "redirects": {
+    "Schoenhage Strassen": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schoenhage-Strassen algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schoenhage-strassen": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schonhage Strassen": [],
+    "Schonhage algorithm": [],
+    "Schonhage-Strassen": [],
+    "Schonhage-Strassen algorithm": [],
+    "Schonhage-Strassen multiplication": [],
+    "Schonhage-strassen": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schonhage–Strassen algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schönhage Strassen": [],
+    "Schönhage Strassen algorithm": [],
+    "Schönhage algorithm": [],
+    "Schönhage-Strassen": [],
+    "Schönhage-Strassen algorithm": [
+     "Redirects from modifications"
+    ],
+    "Schönhage-Strassen multiplication": [],
+    "Schönhage-strassen": []
+   },
+   "title": "Schönhage–Strassen algorithm",
+   "wikidata": []
+  },
+  "Toom–Cook multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Toom–Cook</b>, sometimes known as <b>Toom-3</b>, named after Andrei Toom, who introduced the new algorithm with its low complexity, and Stephen Cook, who cleaned the description of it, is a multiplication algorithm for large integers.",
+   "missing": false,
+   "qid": "Q1522355",
+   "redirects": {
+    "Tom-Cook multiplication": [],
+    "Tom-Cook multiplication algorithm": [],
+    "Toom multiplication": [
+     "Redirects from alternative names"
+    ],
+    "Toom-Cook": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Toom-Cook algorithm": [],
+    "Toom-Cook multiplication": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Toom3": []
+   },
+   "title": "Toom–Cook multiplication",
+   "wikidata": [
+    "Toom–Cook",
+    "Toom-3"
+   ]
+  },
+  "Vedic mathematics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<i><b>Vedic Mathematics</b></i> is a book written by Indian <i>Shankaracharya</i> Bharati Krishna Tirtha and first published in 1965. It contains a list of mathematical techniques which were falsely claimed to contain advanced mathematical knowledge. The book was posthumously published under its deceptive title by editor V. S. Agrawala, who noted in the foreword that the claim of Vedic origin, made by the original author and implied by the title, was unsupported.",
+   "missing": false,
+   "qid": "Q1199521",
+   "redirects": {
+    "Auxiliary Fractions": [],
+    "Auxiliary fraction": [
+     "Redirects to an article without mention",
+     "Redirects with history"
+    ],
+    "Auxilliary Fractions": [],
+    "Bharati Krishna Tirtha's Vedic mathematics": [],
+    "Swami Bharati Krishna Tirtha's Vedic mathematics": [],
+    "Vedic Mathematics (book)": [],
+    "Vedic Maths": [
+     "Redirects from moves"
+    ],
+    "Vedic math": [],
+    "Vedic mathematics": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Vedic mathematics (book)": [
+     "Redirects from other capitalisations"
+    ],
+    "Vedic mental mathematics": []
+   },
+   "title": "Vedic Mathematics",
+   "wikidata": [
+    "Auxiliary fraction",
+    "Vedic Maths"
+   ]
+  },
+  "Wallace tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Wallace multiplier</b> is a hardware implementation of a binary multiplier, a digital circuit that multiplies two integers. It uses a selection of full and half adders (the <b>Wallace tree</b> or <b>Wallace reduction</b>) to sum partial products in stages until two numbers are left. Wallace multipliers reduce as much as possible on each layer, whereas Dadda multipliers try to minimize the required number of gates by postponing the reduction to the upper layers.",
+   "missing": false,
+   "qid": "Q2542512",
+   "redirects": {
+    "Wallace Adder": [
+     "Redirects to related topics"
+    ],
+    "Wallace Multiplier": [
+     "Redirects to related topics"
+    ],
+    "Wallace Tree": [
+     "Redirects to related topics"
+    ],
+    "Wallace Tree Adder": [
+     "Redirects to related topics"
+    ],
+    "Wallace Tree Multiplier": [
+     "Redirects to related topics"
+    ],
+    "Wallace adder": [
+     "Redirects to related topics"
+    ],
+    "Wallace multiplier": [],
+    "Wallace tree adder": [
+     "Redirects to related topics"
+    ],
+    "Wallace tree multiplier": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Wallace tree",
+   "wikidata": []
   }
  },
  "names": {
+  "Booth encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Booth's multiplication algorithm"
+  },
+  "Booth multiplier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Booth's multiplication algorithm"
+  },
+  "Booth's notation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Booth's multiplication algorithm"
+  },
+  "Booth-Wallace multiplier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Box multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grid method multiplication"
+  },
+  "Chinese fingers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dadda reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dadda tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dadda multiplier"
+  },
+  "Fast Fourier transform multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grid multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grid method multiplication"
+  },
+  "Karatsuba-Ofman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karatsuba algorithm"
+  },
   "Kochanski multiplication": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Kochanski multiplication"
+  },
+  "MBE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MBE"
+  },
+  "Montgomery modular reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Montgomery modular multiplication"
+  },
+  "Napier bones": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Napier's bones"
+  },
+  "Napier rods": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Napier's bones"
+  },
+  "Napier's rods": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Napier's bones"
+  },
+  "Napiers stick": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Napier's bones"
+  },
+  "Partial products algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grid method multiplication"
+  },
+  "Partial products method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grid method multiplication"
+  },
+  "Plantard modular multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quarter-square multiplier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RNS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RNS"
+  },
+  "Rabdologia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Napier's bones"
+  },
+  "Rhabdology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Napier's bones"
+  },
+  "Schoenhage-Strassen algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Schönhage–Strassen algorithm"
+  },
+  "Schönhage-Strassen multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Schönhage–Strassen algorithm"
+  },
+  "Tom-Cook multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Toom–Cook multiplication"
+  },
+  "Tom-Cook multiplication algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Toom–Cook multiplication"
+  },
+  "Toom multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Toom–Cook multiplication"
+  },
+  "Trachtenberg speed system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Wallace reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "canonical signed digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Non-adjacent form"
+  },
+  "matrix method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Matrix method"
+  },
+  "product scanning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "shift-add multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

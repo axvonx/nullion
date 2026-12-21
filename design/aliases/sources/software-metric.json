@@ -1,0 +1,975 @@
+{
+ "articles": {
+  "Apdex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apdex (Application Performance Index)</b> is an open standard developed by an alliance of companies for measuring performance of software applications in computing. Its purpose is to convert measurements into insights about user satisfaction, by specifying a uniform way to analyze and report on the degree to which measured performance meets user expectations. It is based on counts of \"satisfied\", \"tolerating\", and \"frustrated\" users, given a maximum satisfactory response time of <i>t</i>, a maximum tolerable response time of <i>4t</i>, and where users are assumed to be frustrated above <i>4t</i>. The score is equivalent to a weighted average of these user counts with weights 1, 0.5, and 0, respectively.",
+   "missing": false,
+   "qid": "Q4779265",
+   "redirects": {},
+   "title": "Apdex",
+   "wikidata": []
+  },
+  "Availability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In reliability engineering, the term <b>availability</b> has the following meanings:",
+   "missing": false,
+   "qid": "Q384871",
+   "redirects": {
+    "Availabilities": [
+     "Redirects from ambiguous terms",
+     "Redirects from plurals"
+    ],
+    "Available": [
+     "Redirects from adjectives"
+    ],
+    "Availableness": [
+     "Redirects from synonyms"
+    ],
+    "Avilability": [],
+    "Mission capable rate": [
+     "Redirects with possibilities"
+    ],
+    "Network availability": [],
+    "Unavailability": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Unavailable": [
+     "Redirects from adjectives"
+    ]
+   },
+   "title": "Availability",
+   "wikidata": []
+  },
+  "COSMIC functional size measurement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>COSMIC functional size measurement</b> is a method to measure a standard functional size of a piece of software. COSMIC is an acronym of COmmon Software Measurement International Consortium, a voluntary organization that has developed the method and is still expanding its use to more software domains.",
+   "missing": false,
+   "qid": "Q55606341",
+   "redirects": {},
+   "title": "COSMIC functional size measurement",
+   "wikidata": []
+  },
+  "Code coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, <b>code coverage</b>, also called <b>test coverage</b>, is a percentage measure of the degree to which the source code of a program is executed when a particular test suite is run. A program with high code coverage has more of its source code executed during testing, which suggests it has a lower chance of containing undetected software bugs compared to a program with low code coverage. Many different metrics can be used to calculate test coverage. Some of the most basic are the percentage of program subroutines and the percentage of program statements called during execution of the test suite.",
+   "missing": false,
+   "qid": "Q1211721",
+   "redirects": {
+    "Branch coverage": [],
+    "Code Coverage": [
+     "Redirects from other capitalisations"
+    ],
+    "Condition coverage": [],
+    "Coverage testing": [],
+    "Data-flow coverage": [],
+    "Edge coverage": [],
+    "Entry/exit coverage": [],
+    "Function coverage": [],
+    "Loop coverage": [],
+    "Parameter value coverage": [],
+    "Path coverage": [],
+    "State coverage": [],
+    "Statement coverage": [],
+    "Structural coverage": []
+   },
+   "title": "Code coverage",
+   "wikidata": []
+  },
+  "Cognitive complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cognitive complexity</b> describes cognition along a simplicity-complexity axis. It is the subject of academic study in fields including personal construct psychology, organisational theory and human–computer interaction.",
+   "missing": false,
+   "qid": "Q5141199",
+   "redirects": {
+    "Behavioral complexity": [],
+    "Cognitive Complexity Theory": [],
+    "Cognitive complexity theory": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Cognitive complexity",
+   "wikidata": []
+  },
+  "Cohesion (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>cohesion</b> refers to the <i>degree to which the elements inside a module belong together</i>. In one sense, it is a measure of the strength of relationship between the methods and data of a class and some unifying purpose or concept served by that class. In another sense, it is a measure of the strength of relationship between the class's methods and data.",
+   "missing": false,
+   "qid": "Q1353987",
+   "redirects": {
+    "Atomic cohesion": [
+     "Redirects to related topics"
+    ],
+    "Coincidental cohesion": [
+     "Redirects to related topics"
+    ],
+    "Communicational cohesion": [
+     "Redirects to related topics"
+    ],
+    "Functional cohesion": [
+     "Redirects to related topics"
+    ],
+    "High cohesion": [],
+    "Informational cohesion": [
+     "Redirects to related topics"
+    ],
+    "Logical cohesion": [
+     "Redirects to related topics"
+    ],
+    "Perfect cohesion": [
+     "Redirects to related topics"
+    ],
+    "Procedural cohesion": [
+     "Redirects to related topics"
+    ],
+    "Sequential cohesion": [
+     "Redirects to related topics"
+    ],
+    "Temporal cohesion": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Cohesion (computer science)",
+   "wikidata": []
+  },
+  "Cyclomatic complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cyclomatic complexity</b> is a software metric used to indicate the complexity of a program. It is a quantitative measure of the number of linearly independent paths through a program's source code. It was developed by Thomas J. McCabe, Sr. in 1976.",
+   "missing": false,
+   "qid": "Q867330",
+   "redirects": {
+    "CCN complexity": [],
+    "Cyclic complexity": [
+     "Redirects from incorrect names"
+    ],
+    "Cyclomatic Complexity Number": [
+     "Redirects from long names"
+    ],
+    "Cyclometric complexity": [],
+    "McCabe Cyclomatic Complexity": [
+     "Redirects from long names"
+    ],
+    "McCabe Measure": [],
+    "McCabe Metric": [
+     "Redirects from alternative names"
+    ],
+    "McCabe Values": [],
+    "McCabe complexity": [],
+    "McCabe measure": [],
+    "McCabe values": [],
+    "Synchronization Complexity": [
+     "Redirects from other capitalisations"
+    ],
+    "Synchronization complexity": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Cyclomatic complexity",
+   "wikidata": []
+  },
+  "DSQI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DSQI</b> (design structure quality index) is an architectural design metric used to evaluate a computer program's design structure and the efficiency of its modules. The metric was developed by the United States Air Force Systems Command.",
+   "missing": false,
+   "qid": "Q5206178",
+   "redirects": {},
+   "title": "DSQI",
+   "wikidata": []
+  },
+  "Domain-to-range ratio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>domain-to-range ratio (DRR)</b> is a ratio which describes how the number of outputs corresponds to the number of inputs of a given logical function or software component. The domain-to-range ratio is a mathematical ratio of cardinality between the set of the function's possible inputs (the domain) and the set of possible outputs (the range). For a function defined on a domain, <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>D</mi></mstyle></mrow></math>, and a range, <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>R</mi></mstyle></mrow></math>, the domain-to-range ratio is given as:<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>D</mi><mi>R</mi><mi>R</mi><mo stretchy=\"false\">=</mo><mrow data-mjx-texclass=\"ORD\"><mfrac><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\">|</mo><mi>D</mi><mo stretchy=\"false\">|</mo></mrow></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\">|</mo><mi>R</mi><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>It can be used to measure the risk of missing potential errors when testing the range of outputs alone.",
+   "missing": false,
+   "qid": "Q25207301",
+   "redirects": {
+    "Domain Range Ratio (DRR)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Domain-to-range ratio",
+   "wikidata": []
+  },
+  "Efferent coupling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Efferent coupling</b> is a coupling metric in software development. It measures the number of data types a class knows about.",
+   "missing": false,
+   "qid": "Q5347403",
+   "redirects": {
+    "Efferent Coupling": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Efferent coupling",
+   "wikidata": []
+  },
+  "Essential complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Essential complexity</b> is a numerical measure defined by Thomas J. McCabe, Sr., in his highly cited, 1976 paper better known for introducing cyclomatic complexity. McCabe defined essential complexity as the cyclomatic complexity of the reduced CFG (control-flow graph) after iteratively replacing (reducing) all structured programming control structures, i.e. those having a single entry point and a single exit point (for example if-then-else and while loops) with placeholder single statements.",
+   "missing": false,
+   "qid": "Q5399576",
+   "redirects": {
+    "Essential complexity (numerical measure of \"structuredness\")": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Essential complexity",
+   "wikidata": []
+  },
+  "Fan-in": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fan-in</b> is the number of inputs a logic gate can handle. For instance the fan-in for the AND gate shown in the figure is 3.  Physical logic gates with a large fan-in tend to be slower than those with a small fan-in. This is because the complexity of the input circuitry increases the input capacitance of the device. Using logic gates with higher fan-in will help in reducing the depth of a logic circuit; this is because circuit design is realized by the target logic family at a digital level, meaning any large fan-in logic gates are simply the smaller fan-in gates chained together in series at a given depth to widen the circuit instead.",
+   "missing": false,
+   "qid": "Q1760638",
+   "redirects": {
+    "Fan in": [],
+    "Fan-In": [
+     "Redirects from other capitalisations"
+    ],
+    "Fanin": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Fan-in",
+   "wikidata": []
+  },
+  "Function point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>function point</b> is a \"unit of measurement\" to express the amount of business functionality an information system (as a product) provides to a user. Function points are used to compute a functional size measurement (FSM) of software. The cost (in dollars or hours) of a single unit is calculated from past projects.",
+   "missing": false,
+   "qid": "Q1277601",
+   "redirects": {
+    "Automated Function Point": [],
+    "Function Point": [
+     "Redirects from other capitalisations"
+    ],
+    "Function Point Analysis": [],
+    "Function point analysis": [],
+    "Function point model": [],
+    "Function points": [],
+    "Function-point": [],
+    "Function-points": []
+   },
+   "title": "Function point",
+   "wikidata": []
+  },
+  "Halstead complexity measures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Halstead complexity measures</b> are software metrics introduced by Maurice Howard Halstead in 1977 as part of his treatise on establishing an empirical science of software development.\nHalstead made the observation that metrics of the software should reflect the implementation or expression of algorithms in different languages, but be independent of their execution on a specific platform.\nThese metrics are therefore computed statically from the code.",
+   "missing": false,
+   "qid": "Q1466620",
+   "redirects": {
+    "Halstead Complexity Measures": [
+     "Redirects from other capitalisations"
+    ],
+    "Halstead's Software Science": []
+   },
+   "title": "Halstead complexity measures",
+   "wikidata": []
+  },
+  "Linear code sequence and jump": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Linear code sequence and jump</b> (<b>LCSAJ</b>), in the broad sense, is a software analysis method used to identify structural units in code under test.  Its primary use is with dynamic software analysis to help answer the question \"How much testing is enough?\".  Dynamic software analysis is used to measure the quality and efficacy of software test data, where the quantification is performed in terms of structural units of the code under test.  When used to quantify the structural units exercised by a given set of test data, dynamic analysis is also referred to as structural coverage analysis.",
+   "missing": false,
+   "qid": "Q6553422",
+   "redirects": {
+    "JJ-path": [],
+    "LCSAJ": [
+     "Redirects from initialisms"
+    ],
+    "Linear Code Sequence and Jump": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Linear code sequence and jump",
+   "wikidata": [
+    "LCSAJ",
+    "JJ-path"
+   ]
+  },
+  "MK II FPA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MK II Method</b> is one of the software sizing methods in functional point group of measurements. This is a method for analysis and measurement of information processing applications based on end user functional view of the system. The MK II Method (ISO/IEC 20968 Software engineering—Mk II Function Point Analysis—Counting Practices Manual) is one of five currently recognized ISO standards for Functionally sizing software.",
+   "missing": false,
+   "qid": "Q17104061",
+   "redirects": {},
+   "title": "MK II FPA",
+   "wikidata": []
+  },
+  "Mean time between failures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mean time between failures</b> (<b>MTBF</b>) is the predicted elapsed time between inherent failures of a mechanical or electronic system during normal system operation. MTBF can be calculated as the arithmetic mean (average) time between failures of a system. The term is used for repairable systems while <b>mean time to failure</b> (<b>MTTF</b>) denotes the expected time to failure for a non-repairable system.",
+   "missing": false,
+   "qid": "Q754940",
+   "redirects": {
+    "MTBF": [
+     "Redirects from initialisms"
+    ],
+    "MTBUR": [
+     "Redirects to sections"
+    ],
+    "MTTF": [],
+    "Mean Time Between Failure": [],
+    "Mean Time Between Failures": [
+     "Redirects from other capitalisations"
+    ],
+    "Mean time before failure": [],
+    "Mean time before failures": [],
+    "Mean time between failure": [
+     "Redirects to plurals"
+    ],
+    "Mean time to fail": [],
+    "Mean time to failure": []
+   },
+   "title": "Mean time between failures",
+   "wikidata": [
+    "MTBF"
+   ]
+  },
+  "Mean time to failure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mean time between failures</b> (<b>MTBF</b>) is the predicted elapsed time between inherent failures of a mechanical or electronic system during normal system operation. MTBF can be calculated as the arithmetic mean (average) time between failures of a system. The term is used for repairable systems while <b>mean time to failure</b> (<b>MTTF</b>) denotes the expected time to failure for a non-repairable system.",
+   "missing": false,
+   "qid": "Q754940",
+   "redirects": {
+    "MTBF": [
+     "Redirects from initialisms"
+    ],
+    "MTBUR": [
+     "Redirects to sections"
+    ],
+    "MTTF": [],
+    "Mean Time Between Failure": [],
+    "Mean Time Between Failures": [
+     "Redirects from other capitalisations"
+    ],
+    "Mean time before failure": [],
+    "Mean time before failures": [],
+    "Mean time between failure": [
+     "Redirects to plurals"
+    ],
+    "Mean time to fail": [],
+    "Mean time to failure": []
+   },
+   "title": "Mean time between failures",
+   "wikidata": [
+    "MTBF"
+   ]
+  },
+  "Mean time to repair": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mean time to repair</b>  (<b>MTTR</b>) is a basic measure of the maintainability of repairable items.  It represents the average time required to repair a failed component or device.  Expressed mathematically, it is the total corrective maintenance time for failures divided by the total number of corrective maintenance actions for failures during a given period of time.  It generally does not include lead time for parts not readily available or other Administrative or Logistic Downtime (ALDT).",
+   "missing": false,
+   "qid": "Q3983339",
+   "redirects": {},
+   "title": "Mean time to repair",
+   "wikidata": [
+    "MTTR"
+   ]
+  },
+  "Modified condition/decision coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modified condition/decision coverage</b> (<b>MC/DC</b>) is a code coverage criterion used in software testing.",
+   "missing": false,
+   "qid": "Q2139093",
+   "redirects": {
+    "MC/DC": [],
+    "MCDC testing": [],
+    "Modified Condition/Decision Coverage": [
+     "Redirects from other capitalisations"
+    ],
+    "RC/DC": [
+     "Redirects to sections"
+    ],
+    "Reinforced condition/decision coverage": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Modified condition/decision coverage",
+   "wikidata": [
+    "MC/DC"
+   ]
+  },
+  "Software package metrics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Various <b>software package metrics</b> are used in modular programming. They have been mentioned by Robert Cecil Martin in his 2002 book <i>Agile software development: principles, patterns, and practices</i>.",
+   "missing": false,
+   "qid": "Q7554330",
+   "redirects": {
+    "Afferent Couplings": [],
+    "Afferent couplings": []
+   },
+   "title": "Software package metrics",
+   "wikidata": []
+  },
+  "Source lines of code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Source lines of code</b> (<b>SLOC</b>), also known as <b>lines of code</b> (<b>LOC</b>), is a software metric used to measure the size of a computer program by counting the number of lines in the text of the program's source code. SLOC is typically used to predict the amount of effort that will be required to develop a program, as well as to estimate programming productivity or maintainability once the software is produced.",
+   "missing": false,
+   "qid": "Q942695",
+   "redirects": {
+    "KDLOC": [],
+    "KSLOC": [],
+    "Kaylock": [],
+    "Line of code": [],
+    "Lines of Code": [],
+    "Lines of code": [],
+    "NCLOC": [],
+    "Source line of code": [
+     "Redirects to plurals"
+    ],
+    "Teraloc": [],
+    "Unified Code Count": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Unified Code Count (UCC)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Source lines of code",
+   "wikidata": [
+    "SLOC"
+   ]
+  },
+  "Throughput": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Network throughput</b> (or just <b>throughput</b>, when in context) refers to the rate of message delivery over a communication channel in a communication network, such as Ethernet or packet radio. The data that these messages contain may be delivered over physical or logical links, or through network nodes. Throughput is usually measured in bits per second (<span>bit/s</span>, sometimes abbreviated bps), and sometimes in <b>packets per second</b> (<span>p/s</span> or pps) or data packets per time slot.",
+   "missing": false,
+   "qid": "Q1383412",
+   "redirects": {
+    "Aggregate throughput": [],
+    "Asymptotic bandwidth": [],
+    "Asymptotic throughput": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Bandwidth utilization efficiency": [],
+    "Channel efficiency": [],
+    "Channel utilization": [],
+    "Kpps": [],
+    "Maximum throughput": [
+     "Redirects to sections"
+    ],
+    "P/s": [],
+    "Packet per second": [],
+    "Packets per second": [
+     "Redirects from related words"
+    ],
+    "Thoroughput": [
+     "Redirects from misspellings"
+    ],
+    "Throughput": [
+     "Redirects from moves",
+     "Redirects from short names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Thruput": []
+   },
+   "title": "Network throughput",
+   "wikidata": [
+    "system throughput",
+    "aggregate throughput"
+   ]
+  },
+  "Use case points": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Use case points</b> (<b>UCP</b> or <b>UCPs</b>) is a software estimation technique used to forecast the software size for software development projects. UCP is used when the Unified Modeling Language (UML) and Rational Unified Process (RUP) methodologies are being used for the software design and development. The concept of UCP is based on the requirements for the system being written using use cases, which is part of the UML set of modeling techniques. The software size (UCP) is calculated based on elements of the system use cases with factoring to account for technical and environmental considerations.  The UCP for a project can then be used to calculate the estimated effort for a project.",
+   "missing": false,
+   "qid": "Q7901734",
+   "redirects": {
+    "Unadjusted actor weight": [],
+    "Use Case Points": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Use case points",
+   "wikidata": []
+  },
+  "Weighted Micro Function Points": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Weighted Micro Function Points</b> (<b>WMFP</b>) is a modern software sizing algorithm which is a successor to solid ancestor scientific methods as COCOMO, COSYSMO, maintainability index, cyclomatic complexity, function points, and Halstead complexity. It produces more accurate results than traditional software sizing methodologies, while requiring less configuration and knowledge from the end user, as most of the estimation is based on automatic measurements of an existing source code.",
+   "missing": false,
+   "qid": "Q7979891",
+   "redirects": {},
+   "title": "Weighted Micro Function Points",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Asymptotic bandwidth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "Automated Function Point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Function point"
+  },
+  "Available": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from adjectives"
+   ],
+   "redirect": true,
+   "to": "Availability"
+  },
+  "Availableness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from synonyms"
+   ],
+   "redirect": true,
+   "to": "Availability"
+  },
+  "Avilability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Availability"
+  },
+  "Bandwidth utilization efficiency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "Behavioral complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cognitive complexity"
+  },
+  "CCN complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "CCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Chinese Communist Party"
+  },
+  "CFP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CFP"
+  },
+  "COSMIC function points": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Channel efficiency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "Channel utilization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "Cognitive Complexity Theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cognitive complexity"
+  },
+  "Coverage testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "Cyclomatic Complexity Number": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "Cyclometric complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "Data-flow coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "Domain Range Ratio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Edge coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "Entry/exit coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "Function point analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Function point"
+  },
+  "Function point model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Function point"
+  },
+  "Halstead's Software Science": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Halstead complexity measures"
+  },
+  "IPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "IPL"
+  },
+  "JJ-path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Linear code sequence and jump"
+  },
+  "KDLOC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "KSLOC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "Kaylock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "Kpps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "Line of code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "Loop coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "MK II Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "McCabe Cyclomatic Complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "McCabe Measure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "McCabe Metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "McCabe values": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "Mission capable rate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Availability"
+  },
+  "NCLOC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "Network availability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Availability"
+  },
+  "Packet per second": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "Parameter value coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "RPS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RPS"
+  },
+  "Source line of code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to plurals"
+   ],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "State coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "Structural coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code coverage"
+  },
+  "Synchronization complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Cyclomatic complexity"
+  },
+  "Teraloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "Thruput": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "Unadjusted actor weight": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Use case points"
+  },
+  "Unavailability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Availability"
+  },
+  "Unavailable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from adjectives"
+   ],
+   "redirect": true,
+   "to": "Availability"
+  },
+  "Unified Code Count": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Source lines of code"
+  },
+  "aggregate throughput": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "burndown chart": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Burndown chart"
+  },
+  "essential cyclomatic complexity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mean time to resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "modified condition/decision coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Modified condition/decision coverage"
+  },
+  "packets per second": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Network throughput"
+  },
+  "system throughput": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

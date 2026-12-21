@@ -330,7 +330,7 @@ id: systemd-directive · domain: os-systems · status: approved
 - StartLimitBurst (auto)
 - AmbientCapabilities (auto)
 - OOMScoreAdjust (auto)
-- IOWeight (auto)
+- IOWeight | BlockIOWeight (auto)
 - ExecCondition (auto)
 - AllowedMemoryNodes (auto)
 - BPFDelegateAttachments (auto)

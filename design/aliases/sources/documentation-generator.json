@@ -1,0 +1,334 @@
+{
+ "articles": {
+  "Doxygen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Doxygen</b> (<span></span> <i title=\"English pronunciation respelling\"><span>DOK</span>-see-jən</i>) is a documentation generator that works with many programming languages. It extracts information from specially-formatted source code comments and saves the information in one of various supported formats.",
+   "missing": false,
+   "qid": "Q1253530",
+   "redirects": {
+    "Dimitri van Heesch": [],
+    "Doxygate": [],
+    "Doxygen -- Versions list": []
+   },
+   "title": "Doxygen",
+   "wikidata": []
+  },
+  "Haddock (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Haddock</b> is a free, portable command-line program documentation generator for Haskell.",
+   "missing": false,
+   "qid": "Q2243417",
+   "redirects": {
+    "Haddock software": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Haddock (software)",
+   "wikidata": []
+  },
+  "HeaderDoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HeaderDoc</b> is a documentation generator developed and maintained by Apple Inc.  Using specially commented source code files as input, HeaderDoc generates documentation for the code in HTML or XML format.  Syntax for HeaderDoc comment tags is largely similar to, and as of HeaderDoc version 8, supportive of Javadoc tags.  HeaderDoc 8.7 and later also provides partial support for many Doxygen tags (@ form only, and must conform to HeaderDoc tag ordering rules). Apple's HeaderDoc project is free, open source software distributed under the Apple Public Source License.",
+   "missing": false,
+   "qid": "Q17054924",
+   "redirects": {},
+   "title": "HeaderDoc",
+   "wikidata": []
+  },
+  "Imagix 4D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Imagix 4D</b> is a source code analysis tool from Imagix Corporation, used primarily for understanding, documenting, and evolving existing C, C++ and Java software.",
+   "missing": false,
+   "qid": "Q6002903",
+   "redirects": {
+    "Imagix": []
+   },
+   "title": "Imagix 4D",
+   "wikidata": []
+  },
+  "JSDoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JSDoc</b> is a markup language used to annotate and document JavaScript code. The comments can be processed by tools to produce documentation in formats such as HTML. The JSDoc specification is released under CC BY-SA 3.0, while its companion documentation generator and parser library is licensed under the Apache License 2.0.",
+   "missing": false,
+   "qid": "Q2089685",
+   "redirects": {
+    "Jsdoc": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JSDoc",
+   "wikidata": []
+  },
+  "Javadoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Javadoc</b> (also capitalized as <b>JavaDoc</b> or <b>javadoc</b>) is an API documentation generator for the Java programming language. Based on information in Java source code, Javadoc generates documentation formatted as HTML and other formats via extensions. Javadoc was created by Sun Microsystems and is owned by Oracle today.",
+   "missing": false,
+   "qid": "Q1413077",
+   "redirects": {
+    "Doc comments": [],
+    "Doclet": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Doclets": [],
+    "Java Doc": [],
+    "Java doc": [],
+    "JavaDoc": [
+     "Redirects from other capitalisations"
+    ],
+    "Javadocs": []
+   },
+   "title": "Javadoc",
+   "wikidata": []
+  },
+  "MkDocs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MkDocs</b> is static site generator designed for building project documentation. It is written in Python, and also used in other environments.",
+   "missing": false,
+   "qid": "Q102565362",
+   "redirects": {},
+   "title": "MkDocs",
+   "wikidata": []
+  },
+  "NDoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NDoc</b> is a code documentation generator for the Common Language Infrastructure created by Jason Diamond, Jean-Claude Manoli and Kral Ferch. It is licensed under the GNU General Public License.",
+   "missing": false,
+   "qid": "Q4994647",
+   "redirects": {
+    "NDoc MSDN": []
+   },
+   "title": "NDoc",
+   "wikidata": []
+  },
+  "Natural Docs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Natural Docs</b> is a multi-language documentation generator.  It is written in C# and available as free software under the terms of the AGPL.  It attempts to keep the comments written in source code just as readable as the generated documentation.  It is written and maintained by Greg Valure.",
+   "missing": false,
+   "qid": "Q119872",
+   "redirects": {
+    "NaturalDocs": [],
+    "Naturaldocs": []
+   },
+   "title": "Natural Docs",
+   "wikidata": []
+  },
+  "Noweb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Noweb</b>, stylised in lowercase as <b>noweb</b>, is a literate programming tool, created in 1989–1999 by Norman Ramsey, and designed to be simple, easily extensible and language independent.",
+   "missing": false,
+   "qid": "Q1530690",
+   "redirects": {},
+   "title": "Noweb",
+   "wikidata": []
+  },
+  "Pdoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pdoc</b> is a software package for generating API documentation for Python programming language. Built as a successor to Epydoc, Pdoc uses introspection to extract documentation from source code docstrings and allows programmers to generate HTML documentation for chosen Python modules. It is thus functionally similar to Pydoc, Perldoc and Javadoc. It supports identifier cross-linking and Markdown for its doc string format.",
+   "missing": false,
+   "qid": "Q60738926",
+   "redirects": {},
+   "title": "Pdoc",
+   "wikidata": []
+  },
+  "PhpDocumentor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>phpDocumentor</b> is an open-source documentation generator written in PHP. It automatically parses PHP source code and produces readable API and source code documentation, based on PHPDoc-formatted comments and the structure of the source code itself.  It supports documentation of both object-oriented and procedural code. phpDocumentor runs at the command line to create documentation in HTML format.  It has support for linking between documentation, incorporating user level documents like tutorials, and creation of highlighted source code with cross referencing to PHP general documentation.",
+   "missing": false,
+   "qid": "Q287155",
+   "redirects": {
+    "PHPDocumentor": [
+     "Redirects from other capitalisations"
+    ],
+    "PhpDocumentor2": [],
+    "Phpdocumentor": [
+     "Redirects from other capitalisations"
+    ],
+    "Phpdocumentor2": []
+   },
+   "title": "PhpDocumentor",
+   "wikidata": []
+  },
+  "RDoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RDoc</b>, designed by Dave Thomas, is an embedded documentation generator for the Ruby programming language.\nIt analyzes Ruby source code, generating a structured collection of pages for Ruby objects and methods.\nCode comments can be added in a natural style.\nRDoc is included as part of the Ruby core distribution. The RDoc software and format are successors to the Ruby Document format (with associated software RD).",
+   "missing": false,
+   "qid": "Q3415130",
+   "redirects": {
+    ".rdoc": [],
+    "Rdoc": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "RDoc",
+   "wikidata": []
+  },
+  "ROBODoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ROBODoc</b> is a documentation tool similar to Javadoc and licensed under the GPL. It is used to extract API documentation from source code. It can be used with any language that supports comments and works by extracting specially formatted headers.  These are then reformatted into HTML, DocBook, TROFF, ASCII, LaTeX, PDF, or RTF.",
+   "missing": false,
+   "qid": "Q7277313",
+   "redirects": {},
+   "title": "ROBODoc",
+   "wikidata": []
+  },
+  "Sphinx (documentation generator)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sphinx</b> is a documentation generator written and used by the Python community. It is written in Python, and also used in other environments.",
+   "missing": false,
+   "qid": "Q1633731",
+   "redirects": {},
+   "title": "Sphinx (documentation generator)",
+   "wikidata": [
+    "sphinx-doc",
+    "sphinx"
+   ]
+  },
+  "VBdocman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VBdocman</b> allows commenting and the automatic generation of technical documentation from Visual Basic 6 source code files.",
+   "missing": false,
+   "qid": "Q7906605",
+   "redirects": {},
+   "title": "VBdocman",
+   "wikidata": []
+  },
+  "Web (programming system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Web</b>, traditionally styled WEB, is a computer programming system created by Donald Knuth as the first implementation of what he called \"literate programming\": his idea that one could create software as works of literature, by embedding source code in descriptive text, rather than the reverse. Unlike standard programming practice which relegates documentation to comments, the WEB approach is to write an article to document the making of the source code, and to include all the source code in that article, so as to be compilable therefrom.",
+   "missing": false,
+   "qid": "Q1141484",
+   "redirects": {
+    "C web": [],
+    "CWEB": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "CWeb": [
+     "Redirects from other capitalisations"
+    ],
+    "Cweb": [
+     "Redirects from other capitalisations"
+    ],
+    "TANGLE": [
+     "Redirects with possibilities"
+    ],
+    "Tangle and weave": [],
+    "WEAVE": [
+     "Redirects with possibilities"
+    ],
+    "WEB": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Web (programming system)",
+   "wikidata": [
+    "Web"
+   ]
+  },
+  "YARD (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>YARD</b> (<b>Yay! A Ruby Documentation Tool</b>) is an embedded documentation generator for the Ruby programming language. It analyzes the Ruby source code, generating a structured collection of pages for Ruby objects and methods. Code comments can be added in a natural style.",
+   "missing": false,
+   "qid": "Q8045822",
+   "redirects": {
+    "YARD": []
+   },
+   "title": "YARD (software)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Dimitri van Heesch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Doxygen"
+  },
+  "Doc comments": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Javadoc"
+  },
+  "Doclets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Javadoc"
+  },
+  "Doxygate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Doxygen"
+  },
+  "Doxygen -- Versions list": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Doxygen"
+  },
+  "NDoc MSDN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NDoc"
+  },
+  "SHFB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scalar API Reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Yay! A Ruby Documentation Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Yet Another Swagger Generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

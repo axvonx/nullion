@@ -1,5 +1,645 @@
 {
  "articles": {
+  "CUDA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CUDA</b> (originally an acronym for <b>Compute Unified Device Architecture</b>) is a proprietary parallel computing platform and application programming interface (API) developed by Nvidia that allows software to use certain types of graphics processing units (GPUs) for accelerated general-purpose processing, significantly broadening their utility in artificial intelligence, scientific and high-performance computing. CUDA was created in 2004 and was officially released in 2007.",
+   "missing": false,
+   "qid": "Q477690",
+   "redirects": {
+    "Compute Unified Device Architecture": [
+     "Redirects to acronyms"
+    ],
+    "Compute unified device architecture": [
+     "Redirects from long names"
+    ],
+    "CuBLAS": [
+     "Redirects to sections"
+    ],
+    "CuFFT": [
+     "Redirects to sections"
+    ],
+    "Cuda Nvidia framework": [
+     "Redirects to related topics"
+    ],
+    "Cuda framework": [],
+    "Cuda nvidia": [],
+    "Cuda nvidia framework": [],
+    "Cuda nvidia platform": [],
+    "Cuda platform": [],
+    "GPUCC": [
+     "Redirects with possibilities"
+    ],
+    "NVIDIA CUDA": [
+     "Redirects from long names"
+    ],
+    "Nvidia CUDA": [
+     "Redirects from long names"
+    ],
+    "Nvidia CUDA framework": [
+     "Redirects to related topics"
+    ],
+    "Nvidia CUDA platform": [
+     "Redirects to related topics"
+    ],
+    "Nvidia Compute Unified Device Architecture": [
+     "Redirects from long names"
+    ],
+    "Nvidia Cuda framework": [
+     "Redirects to related topics"
+    ],
+    "Nvidia cuda": [],
+    "Nvidia cuda framework": [],
+    "Nvidia cuda platform": [],
+    "UE8M0": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "CUDA",
+   "wikidata": [
+    "Compute Unified Device Architecture",
+    "Nvidia CUDA",
+    "Nvidia Compute Unified Device Architecture",
+    "NVIDIA CUDA",
+    "NVIDIA Compute Unified Device Architecture",
+    "Cuda",
+    "Nvidia Cuda",
+    "NVIDIA Cuda"
+   ]
+  },
+  "Cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cairo</b> is the capital and largest city of Egypt and the Cairo Governorate. It is home to more than 9.8 million people. The city is also part of the largest urban agglomeration in Africa, the Arab world, and the Middle East. The Greater Cairo metropolitan area is one of the largest in the world by population with over 22 million people. Areas of what would become Cairo were inhabited from pre-dynastic and early-dynastic ancient Egypt c. 6000 years ago, as the Giza pyramid complex and the ancient cities of Memphis and Heliopolis are today within the city.",
+   "missing": false,
+   "qid": "Q85",
+   "redirects": {
+    "Abdeen (Cairo)": [],
+    "Air pollution in Cairo": [],
+    "Ancient cairo": [],
+    "Cairene": [
+     "Redirects from demonyms"
+    ],
+    "Cairo (Egypt)": [],
+    "Cairo in the middle ages": [],
+    "Cairo, Arab Republic of Egypt": [],
+    "Cairo, Cairo Governorate": [
+     "Redirects from more specific geographic names"
+    ],
+    "Cairo, EG": [],
+    "Cairo, Egypt": [],
+    "Classical cairo": [],
+    "Demographics of Cairo": [],
+    "Economy of Cairo": [
+     "Redirects to sections"
+    ],
+    "Football in Cairo": [
+     "Redirects to sections"
+    ],
+    "Geography of Cairo": [],
+    "History of Cairo": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "History of cairo": [
+     "Redirects from other capitalisations"
+    ],
+    "List of people from Cairo": [
+     "Redirects to sections"
+    ],
+    "Pollution in Cairo": [],
+    "The Capital Cairo": [],
+    "The City of A Thousand Minarets": [
+     "Redirects from alternative names"
+    ],
+    "The weather in Cairo": [],
+    "UN/LOCODE:EGCAI": [
+     "Redirects from UN/LOCODE"
+    ],
+    "القاهرة": [
+     "Redirects from Arabic-language terms",
+     "Redirects to undetermined-language terms"
+    ]
+   },
+   "title": "Cairo",
+   "wikidata": [
+    "Qahira",
+    "Cairo, Egypt"
+   ]
+  },
+  "Coin3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coin3D</b> is a free and open-source implementation (library) of the Open Inventor API. Coin3D was originally developed and maintained as commercial software by the Norwegian company Kongsberg Oil &amp; Gas Technologies (formerly Kongsberg SIM). Coin3D, like Open Inventor, is a C++ object-oriented retained mode 3D graphics API used to provide a higher layer of programming for OpenGL. The API provides a number of common graphics rendering constructs to developers such as scene graphs to accomplish this. Coin3D is fully compatible with the Open Inventor API version 2.1. Coin3D can be used to drive advanced visualization solutions in a wide range of application domains such as geo-modelling, CAD, medical visualization, robotics and presentation.",
+   "missing": false,
+   "qid": "Q5141530",
+   "redirects": {},
+   "title": "Coin3D",
+   "wikidata": []
+  },
+  "Core Animation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Core Animation</b> is an animation graphics compositing framework used by macOS (Mac OS X Leopard and later), iOS, watchOS, and tvOS to produce animated user interfaces.",
+   "missing": false,
+   "qid": "Q1132468",
+   "redirects": {},
+   "title": "Core Animation",
+   "wikidata": []
+  },
+  "Core Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Core Image</b> is a pixel-accurate, near-realtime, non-destructive image processing technology in Mac OS X. Implemented as part of the QuartzCore framework of Mac OS X 10.4 and later, Core Image provides a plugin-based architecture for applying filters and effects within the Quartz graphics rendering layer. The framework was later added to iOS in iOS 5.",
+   "missing": false,
+   "qid": "Q370467",
+   "redirects": {
+    "Apple Core Image": [],
+    "Core image": [
+     "Redirects from other capitalisations"
+    ],
+    "CoreImage": [],
+    "Image Units": []
+   },
+   "title": "Core Image",
+   "wikidata": []
+  },
+  "CyberGraphX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CyberGraphX</b> (pronounced \"cybergraphics\"), is the standard ReTargetable Graphics API available for the Amiga and compatible systems. It was developed by Thomas Sontowski and Frank Mariak and later adopted by Phase5 for use with their graphics cards. Many other graphics card manufacturers who offered hardware for Amiga and compatible systems used it as well.",
+   "missing": false,
+   "qid": "Q5197685",
+   "redirects": {
+    "CGX": [],
+    "Cybergraphics": []
+   },
+   "title": "CyberGraphX",
+   "wikidata": []
+  },
+  "Direct2D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Direct2D</b> is a 2D vector graphics application programming interface (API) designed by Microsoft and implemented in Windows 10, Windows 8, Windows 7 and Windows Server 2008 R2, and also Windows Vista and Windows Server 2008 (with Platform Update installed).",
+   "missing": false,
+   "qid": "Q1364560",
+   "redirects": {
+    "Direct 2d": [],
+    "Direct2d": [
+     "Redirects from other capitalisations"
+    ],
+    "Win2D": []
+   },
+   "title": "Direct2D",
+   "wikidata": []
+  },
+  "Direct3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Direct3D</b> is a graphics application programming interface (API) for Microsoft Windows. Part of DirectX, Direct3D is used to render three-dimensional graphics in applications where performance is important, such as games. Direct3D uses hardware acceleration if available on the graphics card, allowing for hardware acceleration of the entire 3D rendering pipeline or even only partial acceleration. Direct3D exposes the advanced graphics capabilities of 3D graphics hardware, including Z-buffering, W-buffering, stencil buffering, spatial anti-aliasing, alpha blending, color blending, mipmapping, texture blending, clipping, culling, atmospheric effects, perspective-correct texture mapping, programmable HLSL shaders and effects. Integration with other DirectX technologies enables Direct3D to deliver such features as video mapping, hardware 3D rendering in 2D overlay planes, and even sprites, providing the use of 2D and 3D graphics in interactive media ties.",
+   "missing": false,
+   "qid": "Q939208",
+   "redirects": {
+    "D3D 10": [
+     "Redirects to sections"
+    ],
+    "D3D10": [
+     "Redirects to sections"
+    ],
+    "D3D11": [],
+    "D3D12": [],
+    "D3D6": [],
+    "D3D7": [],
+    "D3D8": [],
+    "D3D9": [],
+    "D3D9Ex": [],
+    "DX11": [],
+    "Direct 3D": [],
+    "Direct 3d": [],
+    "Direct3D 10": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Direct3D 10 Level 9": [],
+    "Direct3D 10.0": [
+     "Redirects to sections"
+    ],
+    "Direct3D 10.1": [],
+    "Direct3D 11": [
+     "Redirects to sections"
+    ],
+    "Direct3D 11.0": [
+     "Redirects to sections"
+    ],
+    "Direct3D 11.1": [],
+    "Direct3D 11.2": [
+     "Redirects to sections"
+    ],
+    "Direct3D 11.3": [],
+    "Direct3D 11.4": [
+     "Redirects to sections"
+    ],
+    "Direct3D 12": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Direct3D 9": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Direct3D 9.0": [
+     "Redirects to sections"
+    ],
+    "Direct3D 9.1": [],
+    "Direct3D 9.2": [],
+    "Direct3D 9.3": [],
+    "Direct3D 9Ex": [
+     "Redirects to sections"
+    ],
+    "Direct3D Feature Levels": [],
+    "Direct3D Feature level": [],
+    "Direct3D Feature levels": [],
+    "Direct3D Mobile": [],
+    "Direct3D feature level": [],
+    "Direct3D feature levels": [],
+    "Direct3D10": [],
+    "Direct3d": [
+     "Redirects from miscapitalisations"
+    ],
+    "DirectML": [],
+    "DirectX 9.1": [],
+    "DirectX 9.2": [],
+    "DirectX 9.3": [],
+    "Dx11": [],
+    "Microsoft Direct3D": [
+     "Redirects from moves"
+    ],
+    "WGF": [
+     "Redirects to sections"
+    ],
+    "Windows Graphics Foundation": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Direct3D",
+   "wikidata": [
+    "D3D",
+    "Microsoft Direct3D"
+   ]
+  },
+  "DirectCompute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft DirectCompute</b> is an application programming interface (API) that allows executing compute kernels on GPUs. It is supported on Microsoft's Windows Vista, Windows 7 and later versions. DirectCompute is part of the Microsoft DirectX collection of APIs, and was initially released with the Direct3D 11 API but runs on graphics processing units that support either Direct3D 10 or Direct3D 11.",
+   "missing": false,
+   "qid": "Q1132225",
+   "redirects": {},
+   "title": "DirectCompute",
+   "wikidata": []
+  },
+  "DirectDraw": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DirectDraw</b> (ddraw.dll) is an API that used to be a part of Microsoft's DirectX API. DirectDraw is used to accelerate rendering of 2D graphics in applications. DirectDraw also allows applications to run fullscreen or embedded in a window such as most other MS Windows applications. DirectDraw uses hardware acceleration if it is available on the client's computer. DirectDraw allows direct access to video memory, hardware overlays, hardware blitters, and page flipping. Its video memory manager can manipulate video memory with ease, taking full advantage of the blitting and color decompression capabilities of different types of display adapters.",
+   "missing": false,
+   "qid": "Q1153883",
+   "redirects": {
+    "Ddraw.dll": [
+     "Redirects from alternative names"
+    ],
+    "Direct Draw": [],
+    "Direct draw": [],
+    "Directdraw": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DirectDraw",
+   "wikidata": []
+  },
+  "DirectFB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DirectFB</b> (<b>Direct Frame Buffer</b>), now continued as <b>DirectFB2</b>, is a software library with a small memory footprint that provides graphics acceleration, input device handling and abstraction layer, and integrated windowing system with support for translucent windows and multiple display layers on top of the Linux framebuffer without requiring any kernel modifications. DirectFB is free and open-source software subject to the terms of the GNU Lesser General Public License (LGPL).",
+   "missing": false,
+   "qid": "Q978940",
+   "redirects": {
+    "Directfb": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DirectFB",
+   "wikidata": []
+  },
+  "DirectX Raytracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DirectX Raytracing</b> (<b>DXR</b>) is a feature introduced in Microsoft's DirectX 12 that implements ray tracing, for video graphic rendering. DXR was released with the Windows 10 October update (version 1809) on October 10, 2018. It requires an AMD Radeon RX 6000, 7000, or 9000 series, Intel Arc A or B series, or Nvidia GeForce RTX 20, 30, 40, or 50 series video card, which is designed to handle the high computing load used for ray tracing.",
+   "missing": false,
+   "qid": "Q56279879",
+   "redirects": {
+    "Microsoft DXR": []
+   },
+   "title": "DirectX Raytracing",
+   "wikidata": [
+    "DXR"
+   ]
+  },
+  "Graphics Device Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Graphics Device Interface</b> (<b>GDI</b>) is a legacy component of Microsoft Windows responsible for representing graphical objects and transmitting them to output devices such as monitors and printers. It was superseded by DirectDraw API and later Direct2D API. Windows apps use Windows API to interact with GDI, for such tasks as drawing lines and curves, rendering fonts, and handling palettes. The Windows USER subsystem uses GDI to render such UI elements as window frames and menus. Other systems have components that are similar to GDI; for example: Mac OS had QuickDraw, and Linux and Unix have X Window System core protocol.",
+   "missing": false,
+   "qid": "Q1046656",
+   "redirects": {
+    "Device Context": [],
+    "Device context": [],
+    "GDI Plus": [
+     "Redirects from alternative names"
+    ],
+    "GDI printer": [
+     "Redirects from alternative names"
+    ],
+    "GDI printers": [],
+    "GDI+": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from alternative names"
+    ],
+    "Gdi printer": [],
+    "Gdi printers": [],
+    "GdiPlus": [],
+    "Graphical Device Interface": [
+     "Redirects from alternative names"
+    ],
+    "Graphical device interface": [
+     "Redirects from alternative names"
+    ],
+    "Handle of Device Context": [],
+    "Windows GDI": [],
+    "Windows Printing System": [],
+    "Winprinter": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Graphics Device Interface",
+   "wikidata": [
+    "GDI",
+    "GDI.EXE",
+    "GDI32.DLL"
+   ]
+  },
+  "HOOPS Visualize": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HOOPS Visualize</b> is a 3D computer graphics software designed to render graphics across both mobile and desktop platforms. HOOPS Visualize provides 3D Graphics API to render CAD models. It's part of the HOOPS 3D Application Framework SDK. Since June 2018 it's licensed via Siemens PLM Software.",
+   "missing": false,
+   "qid": "Q5635456",
+   "redirects": {
+    "HOOPS 3D Graphics System": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "HOOPS Visualize",
+   "wikidata": []
+  },
+  "Java 3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Java 3D</b> is a scene graph-based 3D application programming interface (API) for the Java platform. It runs on top of either OpenGL or Direct3D until version 1.6.0, which runs on top of Java OpenGL (JOGL). Since version 1.2, Java 3D has been developed under the Java Community Process. A Java 3D scene graph is a directed acyclic graph (DAG).",
+   "missing": false,
+   "qid": "Q432365",
+   "redirects": {
+    "JSR 912": [],
+    "JSR 926": [],
+    "Java 3d": [
+     "Redirects from other capitalisations"
+    ],
+    "Java3D": [],
+    "Java3d": []
+   },
+   "title": "Java 3D",
+   "wikidata": []
+  },
+  "Mantle (API)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mantle</b> was a low-overhead rendering API targeted at 3D video games. AMD originally developed Mantle in cooperation with DICE, starting in 2013. Mantle was designed as an alternative to Direct3D and OpenGL, primarily for use on personal computers. In 2015, Mantle's public development was suspended and in 2019 completely discontinued, as DirectX 12 and the Mantle-derived Vulkan rose in popularity.",
+   "missing": false,
+   "qid": "Q15039395",
+   "redirects": {
+    "AMD Mantle": [],
+    "Amd mantle": [],
+    "Amd mantle api": [],
+    "GRVK": [
+     "Redirects to related topics"
+    ],
+    "Gaming Evolved": [],
+    "Mantle (GPU API)": [],
+    "Mantle (Graphics API)": [],
+    "Mantle API": [],
+    "Mantle amd": [],
+    "Mantle amd api": [],
+    "Mantle api": []
+   },
+   "title": "Mantle (API)",
+   "wikidata": [
+    "AMD Mantle"
+   ]
+  },
+  "Matrox Simple Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Matrox Simple Interface</b> (in short MSI) is the name of a proprietary DOS and Windows 95 application programming interface for Matrox Mystique graphics cards made by Matrox. MSI API supported a maximum of 640x480x16 resolution with z-buffer and no bilinear filtering. It used color look up tables to save memory. When Matrox released the Matrox m3D (using the PowerVR PCX2 chipset), MSI was completely abandoned.",
+   "missing": false,
+   "qid": "Q6787930",
+   "redirects": {},
+   "title": "Matrox Simple Interface",
+   "wikidata": []
+  },
+  "Metal (API)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Metal</b> is a low-level, low-overhead hardware-accelerated 3D graphic and compute shader API created by Apple, debuting in iOS 8. Metal combines functions similar to OpenGL and OpenCL in one API. It is intended to improve performance by offering low-level access to the GPU hardware for apps on iOS, iPadOS, macOS, tvOS and visionOS (though not watchOS). It is similar to low-level APIs on other platforms such as Vulkan and DirectX 12.",
+   "missing": false,
+   "qid": "Q18154350",
+   "redirects": {
+    "Apple Metal": [],
+    "Metal (Apple API)": [
+     "Redirects from moves"
+    ],
+    "Metal (iOS API)": [
+     "Redirects from moves"
+    ],
+    "Metal API": [
+     "Redirects from modifications"
+    ],
+    "Metal Shading Language": []
+   },
+   "title": "Metal (API)",
+   "wikidata": []
+  },
+  "Mobile 3D Graphics API": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Mobile 3D Graphics API</b>, commonly referred to as <b>M3G</b>, is an open source graphics API and file format specification for developing Java ME applications that produce 3D computer graphics on embedded devices such as mobile phones and PDAs.",
+   "missing": false,
+   "qid": "Q2024038",
+   "redirects": {
+    "JSR 184": [],
+    "JSR-184": [],
+    "JSR184": [],
+    "Java Mobile 3D Graphics": [],
+    "M3G": [],
+    "Mobile 3D": [],
+    "Mobile 3D Graphics API for J2ME": [],
+    "Mobile 3D Graphics API for Java ME": [],
+    "Mobile 3D Graphics file format": [],
+    "Mobile 3D Graphics for J2ME": []
+   },
+   "title": "Mobile 3D Graphics API",
+   "wikidata": [
+    "M3G"
+   ]
+  },
+  "Open Inventor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Open Inventor</b>, originally <b>IRIS Inventor</b>, is a C++ object-oriented retained mode 3D graphics toolkit designed by SGI to provide a higher layer of programming for OpenGL. Its main goals are better programmer convenience and efficiency. Open Inventor exists as both proprietary software and free and open-source software, subject to the requirements of the GNU Lesser General Public License (LGPL), version 2.1.",
+   "missing": false,
+   "qid": "Q1798124",
+   "redirects": {
+    "IRIS Inventor": []
+   },
+   "title": "Open Inventor",
+   "wikidata": []
+  },
+  "OpenCL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenCL</b> (<b>Open Computing Language</b>) is a framework for writing programs that execute across heterogeneous platforms consisting of central processing units (CPUs), graphics processing units (GPUs), digital signal processors (DSPs), field-programmable gate arrays (FPGAs) and other processors or hardware accelerators. OpenCL specifies a programming language (based on C99) for programming these devices and application programming interfaces (APIs) to control the platform and execute programs on the compute devices. OpenCL provides a standard interface for parallel computing using task- and data-based parallelism.",
+   "missing": false,
+   "qid": "Q681360",
+   "redirects": {
+    "Clinfo": [
+     "Redirects to sections"
+    ],
+    "Compute device": [],
+    "Open CL": [
+     "Redirects from alternative spacings"
+    ],
+    "Open Compute Library": [],
+    "Open Computing Language": [
+     "Redirects to initialisms"
+    ],
+    "OpenCL 1.1": [
+     "Redirects to sections"
+    ],
+    "OpenCL 1.2": [
+     "Redirects to sections"
+    ],
+    "OpenCL 2.0": [
+     "Redirects to sections"
+    ],
+    "OpenCL 3.0": [
+     "Redirects to sections"
+    ],
+    "OpenCL C": [],
+    "Opencl": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenCL",
+   "wikidata": [
+    "Open Computing Language"
+   ]
+  },
+  "OpenGL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenGL</b> (<b>Open Graphics Library</b>) is a cross-language, cross-platform application programming interface (API) for rendering 2D and 3D vector graphics. The API is typically used to interact with a graphics processing unit (GPU), to achieve hardware-accelerated rendering.",
+   "missing": false,
+   "qid": "Q178570",
+   "redirects": {
+    "Direct State Access": [
+     "Redirects to sections"
+    ],
+    "GLEEOpenGL Easy Extension library": [],
+    "GLEW": [],
+    "GLUI": [],
+    "GLee": [],
+    "LibGLEW": [
+     "Redirects from short names"
+    ],
+    "Open GL": [
+     "Redirects from alternative spacings"
+    ],
+    "Open Graphics Language": [],
+    "Open Graphics Library": [],
+    "Open gl": [],
+    "Open glNext": [],
+    "Open graphics library": [],
+    "OpenGL 1": [],
+    "OpenGL 2": [],
+    "OpenGL 3": [],
+    "OpenGL 3.0": [],
+    "OpenGL 4": [],
+    "OpenGL Easy Extension library": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "OpenGL Extension Wrangler Library": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "OpenGL User Interface Library": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "OpenGL2": [],
+    "OpenGL3": [],
+    "OpenGl": [
+     "Redirects from other capitalisations"
+    ],
+    "Opengl": [
+     "Redirects from other capitalisations"
+    ],
+    "Opengl Next": [],
+    "Opengl easy extension library": [
+     "Redirects from other capitalisations"
+    ],
+    "OpenglNext": []
+   },
+   "title": "OpenGL",
+   "wikidata": [
+    "OGL",
+    "GL"
+   ]
+  },
+  "OpenGL ES": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenGL for Embedded Systems</b> (<b>OpenGL ES</b> or <b>GLES</b>) is a subset of the OpenGL computer graphics rendering application programming interface (API) for rendering 2D and 3D computer graphics such as those used by video games, typically hardware-accelerated using a graphics processing unit (GPU). It is designed for embedded systems like smartphones, tablet computers, video game consoles and PDAs. OpenGL ES is the \"most widely deployed 3D graphics API in history\".",
+   "missing": false,
+   "qid": "Q1137220",
+   "redirects": {
+    "GLES": [],
+    "Open GL ES": [],
+    "OpenGL ES 2.0": [
+     "Redirects to sections"
+    ],
+    "OpenGL ES 3.0": [
+     "Redirects to sections"
+    ],
+    "OpenGL ES 3.1": [],
+    "OpenGL for Embedded Systems": [],
+    "OpenGL-ES": [],
+    "OpenGLES": [],
+    "Opengl es": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenGL ES",
+   "wikidata": []
+  },
   "OpenGL Performer": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -12,15 +652,1029 @@
    },
    "title": "OpenGL Performer",
    "wikidata": []
+  },
+  "OpenGL++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenGL++</b> was a graphics library written in C++ that supported object-oriented data structures on top of the OpenGL 3D graphics system. The project started as the result of a partnership between SGI, IBM and Intel, and later, Digital Equipment Corporation. It was intended to provide a higher level API than the \"bare metal\" support of OpenGL, as well as being an implementation for Java3D. Work on OpenGL++ ended when SGI decided to partner with Microsoft instead, leading to the Fahrenheit project, which also died.",
+   "missing": false,
+   "qid": "Q7095790",
+   "redirects": {
+    "OpenGL plus plus": []
+   },
+   "title": "OpenGL++",
+   "wikidata": []
+  },
+  "OpenVG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenVG</b> is an API designed for hardware-accelerated 2D vector graphics. Its primary platforms are mobile phones, gaming &amp; media consoles and consumer electronic devices. It was designed to help manufacturers create more attractive user interfaces by offloading computationally intensive graphics processing from the CPU onto a GPU to save energy. The OpenGL ES library provides similar functionality for 3D graphics. OpenVG is managed by the non-profit technology consortium Khronos Group.",
+   "missing": false,
+   "qid": "Q930132",
+   "redirects": {
+    "Openvg": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenVG",
+   "wikidata": []
+  },
+  "OptiX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nvidia OptiX</b> (<b>OptiX Application Acceleration Engine</b>) is a ray tracing API that was first developed around 2009. The computations are offloaded to the GPUs through either the low-level or the high-level API introduced with CUDA. CUDA is only available for Nvidia's graphics products. Nvidia OptiX is part of Nvidia GameWorks. OptiX is a high-level, or \"to-the-algorithm\" API, meaning that it is designed to encapsulate the entire algorithm of which ray tracing is a part, not just the ray tracing itself. This is meant to allow the OptiX engine to execute the larger algorithm with great flexibility without application-side changes.",
+   "missing": false,
+   "qid": "Q4045938",
+   "redirects": {
+    "Nvidia OptiX": [],
+    "Nvidia OptiX Application Acceleration Engine": [],
+    "OptiX Application Acceleration Engine": []
+   },
+   "title": "OptiX",
+   "wikidata": [
+    "NVIDIA OptiX",
+    "Nvidia OptiX"
+   ]
+  },
+  "PHIGS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PHIGS</b> (<b>Programmer's Hierarchical Interactive Graphics System</b>) is an application programming interface (API) standard for rendering 3D computer graphics, considered to be the 3D graphics standard for the 1980s through the early 1990s. Subsequently, a combination of features and power led to the rise of OpenGL, which became the most popular professional 3D API of the mid to late 1990s.",
+   "missing": false,
+   "qid": "Q2044144",
+   "redirects": {
+    "Central Structure Store": [
+     "Redirects to sections"
+    ],
+    "Central structure store": [],
+    "DEC PHIGS": [],
+    "FIPS 153": [],
+    "GraPHIGS": [],
+    "IEC 9592": [],
+    "IEC 9593": [],
+    "ISO 9592": [],
+    "ISO 9593": [],
+    "ISO/IEC 9592": [],
+    "ISO/IEC 9593": [],
+    "ISO9592": [],
+    "ISO9593": [],
+    "PHIGS+": [],
+    "Phigs": [
+     "Redirects from other capitalisations"
+    ],
+    "Programmer's Hierarchical Interactive Graphics System": [
+     "Redirects to acronyms"
+    ],
+    "Programmer's hierarchical interactive graphics system": [],
+    "SunPHIGS": []
+   },
+   "title": "PHIGS",
+   "wikidata": [
+    "Programmer's Hierarchical Interactive Graphics System",
+    "ISO/IEC 9593",
+    "ISO/IEC 9592",
+    "FIPS 153",
+    "ANSI X3.144-1988"
+   ]
+  },
+  "PSGL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PSGL</b> is a rendering API available additionally to GCM and OpenGL for Sony's PlayStation 3. PSGL is based on OpenGL ES and Nvidia's CG. A previous version of PSGL was available for the PlayStation 2 but was largely unused.",
+   "missing": false,
+   "qid": "Q7120645",
+   "redirects": {},
+   "title": "PSGL",
+   "wikidata": []
+  },
+  "Quartz 2D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quartz 2D</b> is the native two-dimensional graphics rendering API for macOS and iOS platforms, part of the Core Graphics framework.",
+   "missing": false,
+   "qid": "Q2633268",
+   "redirects": {},
+   "title": "Quartz 2D",
+   "wikidata": []
+  },
+  "QuickDraw 3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QuickDraw 3D</b> (<b>QD3D</b>) is a 3D graphics API developed by Apple Inc. (then Apple Computer, Inc.) starting in 1995, originally for their Macintosh computers, but delivered as a cross-platform system.",
+   "missing": false,
+   "qid": "Q3927832",
+   "redirects": {
+    "3DMF": [
+     "Redirects with possibilities"
+    ],
+    "QD3D": [],
+    "QuickDraw3D": [],
+    "Quickdraw 3D": [
+     "Redirects from other capitalisations"
+    ],
+    "Rendering Acceleration Virtual Engine": []
+   },
+   "title": "QuickDraw 3D",
+   "wikidata": []
+  },
+  "QuickDraw GX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QuickDraw GX</b> was a replacement for the QuickDraw (QD) 2D graphics engine and Printing Manager inside the classic Mac OS. Its underlying drawing platform was an object oriented, resolution-independent, retained mode system, making it much easier for programmers to perform common tasks (compared to the original QuickDraw). Additionally, GX added various curve-drawing commands that had been lacking from QD, as well as introducing TrueType as its basic font system.",
+   "missing": false,
+   "qid": "Q1522362",
+   "redirects": {
+    "Quickdraw GX": [
+     "Redirects from other capitalisations"
+    ],
+    "TrueType GX": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "QuickDraw GX",
+   "wikidata": []
+  },
+  "Raylib": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>raylib</b> is a cross-platform open-source software development library. The library was made to create graphical applications and games.",
+   "missing": false,
+   "qid": "Q104843174",
+   "redirects": {},
+   "title": "Raylib",
+   "wikidata": []
+  },
+  "RenderScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RenderScript</b> is a deprecated component of the Android operating system for mobile devices that offers an API for acceleration that takes advantage of heterogeneous hardware. It allows developers to increase the performance of their applications at the cost of writing more complex (lower-level) code.",
+   "missing": false,
+   "qid": "Q3425228",
+   "redirects": {
+    "Renderscript": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "RenderScript",
+   "wikidata": []
+  },
+  "RenderWare": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RenderWare</b> is a 3D rendering engine developed by the British game developer Criterion Games. It is cross-platform, allowing for the creation of games that work with Windows, Mac OS X, and many video game consoles of the time, until the 8th generation.",
+   "missing": false,
+   "qid": "Q1377750",
+   "redirects": {
+    "Renderware": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "RenderWare",
+   "wikidata": []
+  },
+  "SYCL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SYCL</b> (pronounced \"sickle\") is a higher-level programming model to improve programming productivity on various hardware accelerators. It is a single-source embedded domain-specific language (eDSL) based on pure C++17. It is a standard developed by Khronos Group, announced in March 2014.",
+   "missing": false,
+   "qid": "Q41776209",
+   "redirects": {},
+   "title": "SYCL",
+   "wikidata": []
+  },
+  "SceneKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SceneKit</b>, sometimes rendered <b>Scene Kit</b>, is a 3D graphics application programming interface (API) for Apple Inc. platforms written in Objective-C. It is a high-level framework designed to provide an easy-to-use layer over the lower level APIs like OpenGL and Metal. SceneKit maintains an object based scene graph, along with a physics engine, particle system, and links to Core Animation and other frameworks to easily animate that display. SceneKit views can be mixed with other views, for instance, allowing a SpriteKit 2D display to be mapped onto the surface of an object in SceneKit, or a UIBezierPath from Core Graphics to define the geometry of a SceneKit object. SceneKit also supports import and export of 3D scenes using the COLLADA format. SceneKit was first released for macOS in 2012, and iOS in 2014.",
+   "missing": false,
+   "qid": "Q25101008",
+   "redirects": {},
+   "title": "SceneKit",
+   "wikidata": []
+  },
+  "Simple DirectMedia Layer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Simple DirectMedia Layer</b> (<b>SDL</b>) is a cross-platform software development library designed to provide a hardware abstraction layer for computer multimedia hardware components. Software developers can use it to write high-performance computer games and other multimedia applications that can run on many operating systems such as AmigaOS, Android, iOS, Linux, MorphOS, macOS, and Windows.",
+   "missing": false,
+   "qid": "Q727439",
+   "redirects": {
+    "David Y. Hudson": [],
+    "LibSDL": [],
+    "Libsdl": [],
+    "SDL Collide": [],
+    "SDL image": [],
+    "SDL library": [
+     "Redirects from initialisms"
+    ],
+    "SDL net": [],
+    "SDL.NET": [],
+    "SDL2": [
+     "Redirects from initialisms"
+    ],
+    "SDL3": [
+     "Redirects from initialisms"
+    ],
+    "Sdl collide": [
+     "Redirects from other capitalisations"
+    ],
+    "Sdl image": [],
+    "Simple Direct Media Layer": [],
+    "Simple DirectMedia Library": [],
+    "Simple DirectMedia layer": [
+     "Redirects from other capitalisations"
+    ],
+    "Simple Directmedia Layer": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Simple DirectMedia Layer",
+   "wikidata": [
+    "SDL"
+   ]
+  },
+  "Simple and Fast Multimedia Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Simple and Fast Multimedia Library</b> (<b>SFML</b>) is a cross-platform software development library designed to provide a simple application programming interface (API) to various multimedia components in computers. It is written in C++ with \n bindings available for Ada, C, Crystal, D, Euphoria, Go, Java, Julia, .NET, Nim, OCaml, Python, Ruby, Rust, Node.js, Beef and Zuko. Experimental mobile ports were made available for Android and iOS with the release of SFML 2.2.",
+   "missing": false,
+   "qid": "Q919155",
+   "redirects": {
+    "SFML": [
+     "Redirects from initialisms",
+     "Redirects from moves"
+    ]
+   },
+   "title": "Simple and Fast Multimedia Library",
+   "wikidata": [
+    "Simple and Fast MultiMedia Library"
+   ]
+  },
+  "Stage3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stage3D</b> (codenamed <i>Molehill</i>) is an Adobe Flash Player API for rendering interactive 3D graphics with GPU-acceleration, within Flash games and applications. Flash Player or AIR applications written in ActionScript 3 may use Stage3D to render 3D graphics, and such applications run natively on Windows, Mac OS X, Linux, Apple iOS and Google Android. Stage3D is similar in purpose and design to WebGL.",
+   "missing": false,
+   "qid": "Q18155466",
+   "redirects": {
+    "Adobe Graphics Assembly Language": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Stage3D",
+   "wikidata": [
+    "Molehill"
+   ]
+  },
+  "Three.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Three.js</b> is a cross-browser JavaScript library and application programming interface (API) used to create and display animated 3D computer graphics in a web browser using WebGL. The source code is hosted in a repository on GitHub.",
+   "missing": false,
+   "qid": "Q3525922",
+   "redirects": {
+    "Threejs": [
+     "Redirects from modifications"
+    ],
+    "Threejs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Three.js",
+   "wikidata": [
+    "ThreeJS"
+   ]
+  },
+  "Utah GLX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Utah GLX</b> was a project aimed at creating a fully free and open-source basic hardware-accelerated 3D renderer using the OpenGL rendering API on Linux kernel-based operating systems. Utah GLX predates Direct Rendering Infrastructure, which is what is used as of 2014.",
+   "missing": false,
+   "qid": "Q7902366",
+   "redirects": {
+    "Utah-GLX": []
+   },
+   "title": "Utah GLX",
+   "wikidata": []
+  },
+  "Vulkan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vulkan</b> is a cross-platform API and open standard for 3D graphics and parallelized computing. It was intended to address the shortcomings of OpenGL, and allow developers more control over the GPU. It is designed to support a wide variety of GPUs, CPUs and operating systems, and  modern multi-core CPUs also.",
+   "missing": false,
+   "qid": "Q19407678",
+   "redirects": {
+    "GlNext": [
+     "Redirects from former names",
+     "Redirects to sections"
+    ],
+    "Vulkan (API)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Vulkan (computing)": [],
+    "Vulkan API": [],
+    "Vulkan SC": [],
+    "Vulkan WSI": [
+     "Redirects to sections"
+    ],
+    "Vulkan graphics API": [],
+    "VulkanRT": [],
+    "Window System Interface": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Vulkan",
+   "wikidata": [
+    "glNext",
+    "Vulkan API",
+    "OpenGL Next"
+   ]
+  },
+  "Warp3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Warp3D</b> was a project founded by Haage &amp; Partner in 1998 that aimed to provide a standard API that would enable programmers to access, and therefore use, 3D hardware on the Amiga.",
+   "missing": false,
+   "qid": "Q7969856",
+   "redirects": {},
+   "title": "Warp3D",
+   "wikidata": []
+  },
+  "WebGL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WebGL</b> (short for <b>Web Graphics Library</b>) is a JavaScript API for rendering interactive 2D and 3D graphics within any compatible web browser without the use of plug-ins. WebGL is fully integrated with other web standards, allowing GPU-accelerated usage of physics, image processing, and effects in the HTML canvas. WebGL elements can be mixed with other HTML elements and composited with other parts of the page or page background.",
+   "missing": false,
+   "qid": "Q375913",
+   "redirects": {
+    "Canvas 3D": [],
+    "Canvas3D": [],
+    "Sylvester.js": [],
+    "Web GL": [],
+    "Web Graphics Library": [
+     "Redirects to initialisms"
+    ],
+    "WebGL 2": [],
+    "WebGL2": [],
+    "Webgl": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "WebGL",
+   "wikidata": [
+    "Web Graphics Library"
+   ]
+  },
+  "WebGPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WebGPU API</b> is a JavaScript API, standardized by the W3C, for cross-platform efficient graphics processing unit (GPU) access, with native implementations also usable from Rust, C++, and C. Using a system's underlying Vulkan, Metal, or Direct3D 12 technologies, WebGPU allows for graphics processing, games, and more, as well as AI and machine learning applications. WebGPU is intended to supersede the older WebGL as the main graphics standard for the Web.",
+   "missing": false,
+   "qid": "Q28957081",
+   "redirects": {
+    "Webgpu": [
+     "Redirects from other capitalisations"
+    ],
+    "Wgpu": []
+   },
+   "title": "WebGPU",
+   "wikidata": []
   }
  },
  "names": {
+  "3DMF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "QuickDraw 3D"
+  },
+  "ANSI X3.144-1988": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Abdeen": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Abedin"
+  },
+  "Air pollution in Cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Ancient cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Apple Core Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Core Image"
+  },
+  "Cairene": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from demonyms"
+   ],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Cairo in the middle ages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Cairo, Arab Republic of Egypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Cairo, Cairo Governorate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from more specific geographic names"
+   ],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Cairo, EG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Cairo, Egypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Canvas 3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebGL"
+  },
+  "Canvas API": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Central structure store": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "Classical cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Coin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Coin"
+  },
+  "Compute device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenCL"
+  },
+  "Cuda framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Cuda nvidia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Cuda nvidia framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Cuda nvidia platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Cuda platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Cybergraphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CyberGraphX"
+  },
+  "D3D9Ex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Direct3D"
+  },
+  "DEC PHIGS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "David Y. Hudson": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simple DirectMedia Layer"
+  },
+  "Ddraw.dll": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "DirectDraw"
+  },
+  "Demographics of Cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Device Context": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graphics Device Interface"
+  },
+  "Direct3D 10 Level 9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Direct3D"
+  },
+  "Direct3D feature level": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Direct3D"
+  },
+  "Direct3D feature levels": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Direct3D"
+  },
+  "DirectML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Direct3D"
+  },
+  "Embedded-System Graphics Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FIPS 153": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "GDI printer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Graphics Device Interface"
+  },
+  "GDI printers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graphics Device Interface"
+  },
+  "GDI.EXE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GLEEOpenGL Easy Extension library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "GLEW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "GLUI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "GLee": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "GPUCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Gaming Evolved": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mantle (API)"
+  },
+  "Geography of Cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "GraPHIGS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "Graphical Device Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Graphics Device Interface"
+  },
+  "Graphics Device Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Graphics Device Interface"
+  },
+  "Handle of Device Context": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graphics Device Interface"
+  },
+  "IEC 9592": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "IEC 9593": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "IRIS Inventor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Inventor"
+  },
   "IRIS Performer": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "ISO/IEC 9592": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "ISO/IEC 9593": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "ISO9592": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "ISO9593": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "Image Units": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Core Image"
+  },
+  "JSR 912": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java 3D"
+  },
+  "JSR 926": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java 3D"
+  },
+  "JSR-184": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mobile 3D Graphics API"
+  },
+  "Java Mobile 3D Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mobile 3D Graphics API"
+  },
+  "LibGLEW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "LibSDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simple DirectMedia Layer"
+  },
+  "Mantle amd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mantle (API)"
+  },
+  "Mantle amd api": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mantle (API)"
+  },
+  "Metal Shading Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Metal (API)"
+  },
+  "Microsoft DXR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DirectX Raytracing"
+  },
+  "Microsoft Direct3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Direct3D"
+  },
+  "Microsoft DirectCompute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mobile 3D Graphics API for J2ME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mobile 3D Graphics API"
+  },
+  "Mobile 3D Graphics API for Java ME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mobile 3D Graphics API"
+  },
+  "Mobile 3D Graphics for J2ME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mobile 3D Graphics API"
+  },
+  "Molehill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Molehill"
+  },
+  "Nvidia Compute Unified Device Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Nvidia OptiX Application Acceleration Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OptiX"
+  },
+  "Nvidia cuda framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Nvidia cuda platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CUDA"
+  },
+  "Open Compute Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenCL"
+  },
+  "Open Graphics Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "Open Graphics Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "OpenCL C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenCL"
+  },
+  "OpenGL Easy Extension library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "OpenGL Extension Wrangler Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "OpenGL"
+  },
+  "OptiX Application Acceleration Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OptiX"
+  },
+  "PRMan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pixar RenderMan"
   },
   "Performer": {
    "disambiguation": false,
@@ -30,6 +1684,225 @@
    ],
    "redirect": true,
    "to": "Performing arts"
+  },
+  "PlayStation GL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PlayStation Graphics Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pollution in Cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Qahira": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Al Qahirah"
+  },
+  "RISpec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RenderMan Interface Specification"
+  },
+  "RenderMan Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RenderMan Interface Specification"
+  },
+  "Rendering Acceleration Virtual Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickDraw 3D"
+  },
+  "SDL Collide": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simple DirectMedia Layer"
+  },
+  "SDL image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simple DirectMedia Layer"
+  },
+  "SDL library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Simple DirectMedia Layer"
+  },
+  "SDL net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simple DirectMedia Layer"
+  },
+  "Simple DirectMedia Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simple DirectMedia Layer"
+  },
+  "SunPHIGS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PHIGS"
+  },
+  "Sylvester.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebGL"
+  },
+  "Talisman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Talisman"
+  },
+  "The Capital Cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "The City of A Thousand Minarets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "The weather in Cairo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "UN/LOCODE:EGCAI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from UN/LOCODE"
+   ],
+   "redirect": true,
+   "to": "Cairo"
+  },
+  "Verite": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Verite"
+  },
+  "Vulkan SC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vulkan"
+  },
+  "VulkanRT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vulkan"
+  },
+  "Web Graphics Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "WebGL"
+  },
+  "Win2D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Direct2D"
+  },
+  "Windows Graphics Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Direct3D"
+  },
+  "Windows OpenGL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Printing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graphics Device Interface"
+  },
+  "glNext": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Vulkan"
+  },
+  "القاهرة": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Arabic-language terms",
+    "Redirects to undetermined-language terms"
+   ],
+   "redirect": true,
+   "to": "Cairo"
   }
  }
 }

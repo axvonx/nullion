@@ -1,5 +1,23 @@
 {
  "articles": {
+  "Diamond-square algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>diamond-square algorithm</b> is a method for generating heightmaps for computer graphics. It is a slightly better algorithm than the three-dimensional implementation of the midpoint displacement algorithm, which produces two-dimensional landscapes.  It is also known as the <b>random midpoint displacement fractal</b>, the <b>cloud fractal</b> or the <b>plasma fractal</b>, because of the plasma effect produced when applied.",
+   "missing": false,
+   "qid": "Q1208641",
+   "redirects": {
+    "Diamond squares algorithm": [],
+    "Midpoint displacement algorithm": [],
+    "Plasma fractal": []
+   },
+   "title": "Diamond-square algorithm",
+   "wikidata": [
+    "random midpoint displacement fractal",
+    "cloud fractal",
+    "plasma fractal"
+   ]
+  },
   "Fractional Brownian motion": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -21,6 +39,76 @@
    "title": "Fractional Brownian motion",
    "wikidata": []
   },
+  "Perlin noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Perlin noise</b> is a type of gradient noise developed by Ken Perlin in 1983. Its applications include procedurally generating terrain, applying pseudo-random changes to a variable, and assisting in the creation of image textures. It can be formulated in arbitrary dimensions, but is commonly implemented in two, three, or four dimensions for digital image and video processing.",
+   "missing": false,
+   "qid": "Q1404167",
+   "redirects": {
+    "Perlian noise": []
+   },
+   "title": "Perlin noise",
+   "wikidata": []
+  },
+  "Random field": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In physics and mathematics, a <b>random field</b> is a random function over an arbitrary domain (usually a multi-dimensional space such as <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow data-mjx-texclass=\"ORD\"><mi>ℝ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup></mstyle></mrow></math>). That is, it is a function <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> that takes on a random value at each point <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><msup><mrow data-mjx-texclass=\"ORD\"><mi>ℝ</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup></mstyle></mrow></math>(or some other domain). It is also sometimes thought of as a synonym for a stochastic process with some restriction on its index set. That is, by modern definitions, a random field is a generalization of a stochastic process where the underlying parameter need no longer be real or integer valued \"time\" but can instead take values that are multidimensional vectors or points on some manifold.",
+   "missing": false,
+   "qid": "Q5361768",
+   "redirects": {
+    "Applications of random fields": [
+     "Redirects to sections"
+    ],
+    "Random fields": [],
+    "Random-field": []
+   },
+   "title": "Random field",
+   "wikidata": [
+    "random fields"
+   ]
+  },
+  "Simplex noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Simplex noise</b> is the result of an <i>n</i>-dimensional noise function comparable to Perlin noise (\"classic\" noise) but with fewer directional artifacts, in higher dimensions, and a lower computational overhead.  Ken Perlin designed the algorithm in 2001 to address the limitations of his classic noise function, especially in higher dimensions.",
+   "missing": false,
+   "qid": "Q7520885",
+   "redirects": {
+    "Perlin simplex noise": []
+   },
+   "title": "Simplex noise",
+   "wikidata": []
+  },
+  "Value noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Value noise</b> is a type of noise commonly used as a procedural texture primitive in computer graphics. It is conceptually different from, and often confused with gradient noise, examples of which are Perlin noise and Simplex noise. This method consists of the creation of a lattice of points which are assigned random values. The noise function then returns the interpolated number based on the values of the surrounding lattice points.",
+   "missing": false,
+   "qid": "Q2926529",
+   "redirects": {
+    "Value Noise": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Value noise",
+   "wikidata": []
+  },
+  "Wavelet noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wavelet noise</b> is an alternative to Perlin noise which reduces the problems of aliasing and detail loss that are encountered when Perlin noise is summed into a fractal.",
+   "missing": false,
+   "qid": "Q7975370",
+   "redirects": {
+    "Wavelet Noise": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Wavelet noise",
+   "wikidata": []
+  },
   "Weierstrass–Mandelbrot function": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -33,6 +121,25 @@
    "title": "Weierstrass–Mandelbrot function",
    "wikidata": [
     "W-M function"
+   ]
+  },
+  "Worley noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Worley noise</b>, also called <b>Voronoi noise</b> and <b>cellular noise</b>, is a noise function introduced by Steven Worley in 1996. Worley noise is an extension of the Voronoi diagram that outputs a real value at a given coordinate that corresponds to the distance of the <i>n</i>th nearest seed (usually <i>n</i>=1) and the seeds are distributed evenly through the region. Worley noise is used to create procedural textures.",
+   "missing": false,
+   "qid": "Q2593908",
+   "redirects": {
+    "Voronoi noise": [],
+    "Worley Noise": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Worley noise",
+   "wikidata": [
+    "cell noise",
+    "cellular noise",
+    "Voronoi noise"
    ]
   }
  },
@@ -53,9 +160,58 @@
    "redirect": true,
    "to": "Fractional Brownian motion"
   },
+  "Midpoint displacement algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diamond-square algorithm"
+  },
+  "Perlian noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perlin noise"
+  },
+  "Perlin simplex noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simplex noise"
+  },
   "W-M function": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cloud fractal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "iq gradient noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "plasma fractal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diamond-square algorithm"
+  },
+  "random midpoint displacement fractal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

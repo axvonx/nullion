@@ -1,0 +1,411 @@
+{
+ "articles": {
+  "Algodoo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Algodoo</b> (<span></span>) is a physics-based 2D freeware sandbox from Algoryx Simulation AB (known simply as Algoryx) as the successor to the popular physics application <b>Phun</b>. It was released on 31 August 2009 and is presented as a learning tool, an open-ended computer game, an animation tool, and an engineering tool.",
+   "missing": false,
+   "qid": "Q4724280",
+   "redirects": {
+    "Phun": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Phun (2D Physics Sandbox)": []
+   },
+   "title": "Algodoo",
+   "wikidata": []
+  },
+  "Box2D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Box2D</b> is a free and open-source 2D physics simulation game engine written in C by Erin Catto and published under the MIT license. It has been used in <i>Crayon Physics Deluxe</i>, <i>Limbo</i>, <i>Rolando</i>, <i>Incredibots</i>, <i>Angry Birds</i>, <i>Tiny Wings</i>, <i>Shovel Knight</i>, <i>Transformice</i>, <i>Happy Wheels</i>, <i>Noita</i>, and many online Flash games, as well as Android and iOS games using the Cocos2d or Moscrif game engine and Solar2D framework. It has also been used in the Unity game engine and is available as an extension for the Scratch-based programming languages TurboWarp (in its Extension Gallery website) and PenguinMod (built-in extension).",
+   "missing": false,
+   "qid": "Q2579122",
+   "redirects": {
+    "Box 2D": [],
+    "Box2d": [
+     "Redirects from other capitalisations"
+    ],
+    "Box2d.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Box2D",
+   "wikidata": []
+  },
+  "Bullet (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bullet</b> is a physics engine which simulates collision detection as well as soft and rigid body dynamics. It has been used in video games and for visual effects in movies. Erwin Coumans, its main author, won an Academy Scientific and Technical Award (Technical Achievement Award) for his work on Bullet.  He worked for Sony Computer Entertainment US R&amp;D from 2003 until 2010, for AMD until 2014, for Google until 2022 and he now works for Nvidia.",
+   "missing": false,
+   "qid": "Q1114626",
+   "redirects": {
+    "Bullet 3": [],
+    "Bullet Physics": [],
+    "Bullet Physics Library": [],
+    "Bullet engine": [],
+    "Bullet physics": []
+   },
+   "title": "Bullet (software)",
+   "wikidata": []
+  },
+  "Chipmunk (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Chipmunk2D</b> is a 2-dimensional real-time rigid body physics engine written by Scott Lembcke that is designed to be portable, lightweight, fast, and easy to use. Prior to version 7, two main versions of the library existed. <i>Chipmunk2D Free</i> was written purely in C99, and freely available under the terms of the MIT License. <i>Chipmunk2D Pro</i> was a proprietary upgrade designed for development on mobile devices. It included several high-level subroutines in Objective-C, and floating-point optimizations for the ARM processor. However, after version 7 the project was fully open-sourced.",
+   "missing": false,
+   "qid": "Q2963864",
+   "redirects": {
+    "Chipmunk (physics engine)": [],
+    "Chipmunk physics engine": []
+   },
+   "title": "Chipmunk (software)",
+   "wikidata": [
+    "Chipmunk"
+   ]
+  },
+  "Havok (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Havok</b> is a middleware software suite developed by the Irish company Havok (originally <b>Telekynesis Research Limited</b>). Havok provides physics engine, navigation, and cloth simulation components that can be integrated into video game engines.",
+   "missing": false,
+   "qid": "Q616957",
+   "redirects": {
+    "Havok (engine)": [],
+    "Havok (game engine)": [],
+    "Havok (physics engine)": [],
+    "Havok 2": [],
+    "Havok 2.0": [],
+    "Havok 3 Physics Engine": [],
+    "Havok 3.0": [],
+    "Havok Game Dynamics SDK": [],
+    "Havok Physics": [],
+    "Havok Physics Engine": [],
+    "Havok Technology Suites": [],
+    "Havok engine": [],
+    "Havok physics": [],
+    "Havok physics engine": [],
+    "Ipion Virtual Physics": []
+   },
+   "title": "Havok (software)",
+   "wikidata": [
+    "Havok Physics",
+    "Havok Game Dynamics SDK"
+   ]
+  },
+  "Meqon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Meqon</b> (formally known as <b>Meqon Game Dynamics</b>) was a real-time physics engine middleware developed by the Swedish software company Meqon Research AB, which were founded in 2002. Designed mainly for video game development, the middleware handled collision detection and rigid-body physics simulations. In September 2005, the company and its technology were acquired by Ageia, and the Meqon engine was subsequently integrated into the PhysX SDK.",
+   "missing": false,
+   "qid": "Q1684542",
+   "redirects": {},
+   "title": "Meqon",
+   "wikidata": []
+  },
+  "Newton Game Dynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Newton Game Dynamics</b> is an open-source physics engine for realistically simulating rigid bodies in games and other real-time applications.  Its solver is deterministic and not based on traditional LCP or iterative methods.",
+   "missing": false,
+   "qid": "Q3339165",
+   "redirects": {},
+   "title": "Newton Game Dynamics",
+   "wikidata": []
+  },
+  "OE-Cake!": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OE-Cake</b>, <b>OE-CAKE!</b> or <b>OE Cake</b> is a 2D fluid physics sandbox application used to demonstrate the multi-physics simulation of the Octave Engine created by Prometech Software Inc. It was one of the first engines with the ability to realistically process water and other materials in real-time. In the program, which acts as a physics-based paint program, users can insert objects and see them interact under the laws of physics. It has advanced fluid simulation, and support for gases, rigid objects, elastic reactions, friction, weight, pressure, textured particles, copy-and-paste, transparency, foreground and background images, and easy file sharing.",
+   "missing": false,
+   "qid": "Q7072440",
+   "redirects": {
+    ".OEC": [
+     "Redirects to sections"
+    ],
+    "OE-CAKE!": [
+     "Redirects from other capitalisations"
+    ],
+    "OE-Cake": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "OE-Cake!",
+   "wikidata": [
+    "OE Cake",
+    "OE-Cake"
+   ]
+  },
+  "Open Dynamics Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Open Dynamics Engine</b> (<b>ODE</b>) is a physics engine written in C/C++. Its two main components are a rigid body dynamics simulation engine and a collision detection engine. It is free software licensed both under the BSD license and the LGPL.",
+   "missing": false,
+   "qid": "Q2025673",
+   "redirects": {
+    "Open dynamics engine": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Open Dynamics Engine",
+   "wikidata": [
+    "ODE"
+   ]
+  },
+  "PhysX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PhysX</b> is an open-source realtime physics engine middleware SDK developed by Nvidia as part of the Nvidia GameWorks software suite.",
+   "missing": false,
+   "qid": "Q705442",
+   "redirects": {
+    "Ageia PhysX": [],
+    "Apex framework": [],
+    "Apex nvidia": [],
+    "Apex physx": [],
+    "FleX": [],
+    "NVIDIA PhysX": [],
+    "NovodeX": [],
+    "Novodex": [],
+    "Novodex SDK": [],
+    "Novodex sdk": [],
+    "Nvidia FleX": [],
+    "Nvidia PhysX": [
+     "Redirects from long names"
+    ],
+    "Nvidia Physx": [],
+    "Nvidia apex": [],
+    "Nvidia apex framework": [],
+    "Nvidia physx": [],
+    "Nvidia physx sdk": [],
+    "PhysX in video games": [],
+    "Physx": [
+     "Redirects from other capitalisations"
+    ],
+    "Physx apex": [],
+    "Physx nvidia": [],
+    "Physx sdk": []
+   },
+   "title": "PhysX",
+   "wikidata": []
+  },
+  "Phyz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Phyz</b> (Dax Phyz) is a public domain, 2.5D physics engine with built-in editor and DirectX graphics and sound. In contrast to most other real-time physics engines, it is vertex based and stochastic. Its integrator is based on a SIMD-enabled assembly version of the Mersenne Twister random number generator, instead of traditional LCP or iterative methods, allowing simulation of large numbers of micro objects with Brownian motion and macro effects such as object resonance and deformation.",
+   "missing": false,
+   "qid": "Q13479435",
+   "redirects": {
+    "Dax Phyz": [],
+    "Phyz/": []
+   },
+   "title": "Phyz",
+   "wikidata": []
+  },
+  "Project Chrono": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Project Chrono</b> is a physics engine developed by University of Parma, University of Wisconsin-Madison and members of its open source community. It supports simulating rigid and soft body dynamics, collision detection, vehicle dynamics, fluid-solid interaction (SPH, TDPF), deformable terrain, and granular dynamics, among other physical systems. The latest developments are in the area of sensor simulation, robotics simulation, human-autonomous agent interaction (real-time simulation), and autonomous vehicle simulation, where the emphasis is on off-road scenarios. Parts of the code run on the GPU, multi-core CPUs, and distributed memory architectures via MPI. It is used at tens of universities, in industry, and federal research labs.",
+   "missing": false,
+   "qid": "Q25345947",
+   "redirects": {},
+   "title": "Project Chrono",
+   "wikidata": []
+  },
+  "RealFlow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RealFlow</b> is a fluid and dynamics simulation tool for the 3D and visual effects industry, developed by Next Limit Technologies in Madrid, Spain. This stand-alone application can be used in conjunction with other 3D programs to simulate fluids, water surfaces, fluid-solid interactions, rigid bodies, soft bodies and meshes. In 2008, Next Limit Technologies was awarded a Technical Achievement Award by the Academy of Motion Picture Arts and Sciences for their development of the RealFlow software and its contribution to the production of motion pictures. In 2015, Next Limit Technologies announced the release of RealFlow Core for Cinema 4D.",
+   "missing": false,
+   "qid": "Q1331305",
+   "redirects": {
+    "RealFlow 4": []
+   },
+   "title": "RealFlow",
+   "wikidata": []
+  },
+  "Simulation Open Framework Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Simulation Open Framework Architecture</b> (<b>SOFA</b>) is an open source framework primarily targeted at real-time physical simulation, with an emphasis on <b>medical simulation</b>.",
+   "missing": false,
+   "qid": "Q7521316",
+   "redirects": {
+    "SOFA (Simulation Open Framework Architecture)": []
+   },
+   "title": "Simulation Open Framework Architecture",
+   "wikidata": []
+  },
+  "Vortex (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vortex Studio</b> is a simulation software platform developed by CM Labs Simulations. It features a real-time physics engine that simulates rigid body dynamics, collision detection, contact determination, and dynamic reactions. It also contains model import and preparation tools, an image generator, and networking tools for distributed simulation which is accessed through a desktop editor via a GUI. Vortex adds accurate physical motion and interactions to objects in visual-simulation applications for operator training, mission planning, product concept validation, heavy machinery and robotics design and testing, haptics devices, immersive and virtual reality (VR) environments.",
+   "missing": false,
+   "qid": "Q7941912",
+   "redirects": {
+    "CMLabs Simulations": [],
+    "Cmlabs": [],
+    "Vortex (physics engine)": []
+   },
+   "title": "Vortex (software)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Apex framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Apex nvidia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Apex physx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Automatic Dynamic Analysis of Mechanical Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CMLabs Simulations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex (software)"
+  },
+  "Cmlabs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vortex (software)"
+  },
+  "Dax Phyz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phyz"
+  },
+  "Havok 3 Physics Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Havok (software)"
+  },
+  "Havok Game Dynamics SDK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Havok (software)"
+  },
+  "Havok Technology Suites": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Havok (software)"
+  },
+  "Jitter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Jitter"
+  },
+  "Meqon Game Dynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Novodex SDK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Nvidia apex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Nvidia apex framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Nvidia physx sdk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Oimo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PhysX in video games": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Physx apex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Physx nvidia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PhysX"
+  },
+  "Vortex Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "medical simulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Medical simulation"
+  }
+ }
+}

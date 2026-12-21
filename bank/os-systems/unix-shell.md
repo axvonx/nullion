@@ -3,18 +3,18 @@ id: unix-shell · domain: os-systems · status: approved
 > Any named command interpreter that runs scripts or interactive sessions on a Unix-like system, including historic and niche shells.
 
 ## Off-by-one
-- bash | Bourne Again shell | GNU bash (auto)
+- bash | Bourne Again shell | GNU bash | Born Again Shell | GNU Bourne-Again SHell | GNU Born-Again Shell (auto)
 - sh | Bourne shell | Bourne | POSIX sh (auto)
 
 ## Null pointer exception
 - dash | Debian Almquist shell | Debian shell (auto)
-- ash | Almquist shell | Almquist | busybox ash | busybox sh (auto)
+- ash | Almquist shell | Almquist | busybox ash | busybox sh | A Shell (auto)
 - ksh | Korn shell | Korn (auto)
 - zsh | Z shell (auto)
 - fish | fish shell | Friendly Interactive Shell (auto)
 - csh | 44bsd-csh | C shell (auto)
 - nushell | Nu (auto)
-- PowerShell | PowerShell on Linux | pwsh | PowerShell Core (auto)
+- PowerShell | PowerShell on Linux | pwsh | PowerShell Core | MSH | Monad shell | Microsoft PowerShell (auto)
 
 ## Memory leak
 - elvish | elvish shell (auto)
@@ -25,14 +25,14 @@ id: unix-shell · domain: os-systems · status: approved
 - Eshell | Emacs shell eshell (auto)
 
 ## Race condition
-- mksh | MirBSD Korn shell | MirOS Korn shell (auto)
+- mksh | MirBSD Korn shell | MirOS Korn shell | MirBSD ksh | MirOS ksh (auto)
 - oksh | OpenBSD Korn shell | OpenBSD ksh (auto)
 - yash | yet another shell (auto)
 - murex (auto)
 - brush (auto)
 - Closh (auto)
 - Nash (auto)
-- dgsh (auto)
+- dgsh | Directed graph shell (auto)
 - toysh (auto)
 - NGS | Next Generation Shell (auto)
 - Crush | liljencrantz/crush (auto)
@@ -41,10 +41,10 @@ id: unix-shell · domain: os-systems · status: approved
 
 ## Heisenbug
 - ksh93 | ast-ksh | Korn shell 93 (auto)
-- heirloom-sh (auto)
+- heirloom-sh | Heirloom Bourne shell (auto)
 - sash | Stand-alone shell (auto)
 - ion | Ion shell (auto)
-- rush (auto)
+- rush | Restricted Unix shell (auto)
 - v7sh (auto)
 - nsh | NuttX shell (auto)
 - lshell | Limited shell (auto)

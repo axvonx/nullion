@@ -1047,6 +1047,13 @@
   }
  },
  "names": {
+  "ABCE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ABCREM": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1060,6 +1067,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Bounds-checking elimination"
+  },
+  "Automatic Vectorisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Automatic parallelizing": {
    "disambiguation": false,
@@ -1104,6 +1118,15 @@
    "rcats": [],
    "redirect": true,
    "to": "Common subexpression elimination"
+  },
+  "Compile time execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Compile-time function execution"
   },
   "Compile-time execution": {
    "disambiguation": false,
@@ -1209,6 +1232,20 @@
    "redirect": true,
    "to": "Register allocation"
   },
+  "In-line expand": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline expansion"
+  },
+  "In-line substitution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline expansion"
+  },
   "In-line-expand": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1253,6 +1290,15 @@
    "redirect": true,
    "to": "Interprocedural optimization"
   },
+  "Interprocedural optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Interprocedural optimization"
+  },
   "Irregular algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1273,6 +1319,13 @@
    "rcats": [],
    "redirect": false,
    "to": "LNO"
+  },
+  "LSR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LSR"
   },
   "Live range": {
    "disambiguation": false,
@@ -1336,6 +1389,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Partial evaluation"
+  },
+  "Peep hole optimizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peephole optimization"
   },
   "Peephole optimizer": {
    "disambiguation": false,
@@ -1472,6 +1532,13 @@
    "redirect": true,
    "to": "Partial evaluation"
   },
+  "array bounds check elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "auto-parallelisation": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1500,6 +1567,13 @@
   "automatic vectorisation": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "autovectorisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1611,9 +1685,23 @@
    "redirect": true,
    "to": "Instruction scheduling"
   },
+  "operator strength reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "peephole optimisation": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "procedure integration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

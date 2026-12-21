@@ -1,0 +1,1605 @@
+{
+ "articles": {
+  "Adaptive histogram equalization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adaptive histogram equalization</b> (AHE) is a computer image processing technique used to improve contrast in images. It differs from ordinary histogram equalization in the respect that the adaptive method computes several histograms, each corresponding to a distinct section of the image, and uses them to redistribute the lightness values of the image. It is therefore suitable for improving the local contrast and enhancing the definitions of edges in each region of an image.",
+   "missing": false,
+   "qid": "Q4680744",
+   "redirects": {
+    "CLAHE": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Clahe": [
+     "Redirects from other capitalisations"
+    ],
+    "Contrast limited adaptive histogram equalization": []
+   },
+   "title": "Adaptive histogram equalization",
+   "wikidata": [
+    "AHE"
+   ]
+  },
+  "Anisotropic diffusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In image processing and computer vision, <b>anisotropic diffusion</b>, also called <b>Perona–Malik diffusion</b>, is a technique aiming at reducing image noise without removing significant parts of the image content, typically edges, lines or other details that are important for the interpretation of the image.   Anisotropic diffusion resembles the process that creates a scale space, where an image generates a parameterized family of successively more and more blurred images based on a diffusion process. Each of the resulting images in this family are given as a convolution between the image and a 2D isotropic Gaussian filter, where the width of the filter increases with the parameter. This diffusion process is a <i>linear</i> and <i>space-invariant</i> transformation of the original image.  Anisotropic diffusion is a generalization of this diffusion process: it produces a family of parameterized images, but each resulting image is a combination between the original image and a filter that depends on the local content of the original image. As a consequence, anisotropic diffusion is a <i>non-linear</i> and <i>space-variant</i> transformation of the original image.",
+   "missing": false,
+   "qid": "Q4765461",
+   "redirects": {
+    "Anisotropic Diffusion": [
+     "Redirects from other capitalisations"
+    ],
+    "Anisotropic smoothing": [],
+    "Applications of anisotropic diffusion": [
+     "Redirects to sections"
+    ],
+    "Diffusion-based image processing": [],
+    "Difusión Anisotrópica": []
+   },
+   "title": "Anisotropic diffusion",
+   "wikidata": [
+    "Perona–Malik diffusion"
+   ]
+  },
+  "Atkinson dithering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Atkinson dithering</b> is a variant of Floyd–Steinberg dithering designed by Bill Atkinson at Apple Computer, and used in the original Macintosh computer.",
+   "missing": false,
+   "qid": "Q115768171",
+   "redirects": {
+    "Atkinson algorithm": [],
+    "Atkinson dither": []
+   },
+   "title": "Atkinson dithering",
+   "wikidata": []
+  },
+  "Bicubic interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, <b>bicubic interpolation</b> is an extension of cubic spline interpolation (a method of applying cubic interpolation to a data set) for interpolating data points on a two-dimensional regular grid. The interpolated surface (meaning the kernel shape, not the image) is smoother than corresponding surfaces obtained by bilinear interpolation or nearest-neighbor interpolation. Bicubic interpolation can be accomplished using either Lagrange polynomials, cubic splines, or cubic convolution algorithm.",
+   "missing": false,
+   "qid": "Q611705",
+   "redirects": {
+    "Bi-cubic": [],
+    "Bi-cubic interpolation": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Bicubic": [
+     "Redirects from adjectives"
+    ],
+    "Bicubic filtering": [],
+    "Bicubic resampling": []
+   },
+   "title": "Bicubic interpolation",
+   "wikidata": []
+  },
+  "Bilateral filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>bilateral filter</b> is a non-linear, edge-preserving, and noise-reducing smoothing filter for images. It replaces the intensity of each pixel with a weighted average of intensity values from nearby pixels. This weight can be based on a Gaussian distribution. Crucially, the weights depend not only on Euclidean distance of pixels, but also on the radiometric differences (e.g., variations in color intensity or depth). This dual dependency preserves sharp edges while suppressing noise.",
+   "missing": false,
+   "qid": "Q860417",
+   "redirects": {
+    "Bilateral filtering": [],
+    "Bilateral filters": []
+   },
+   "title": "Bilateral filter",
+   "wikidata": []
+  },
+  "Bilinear interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, <b>bilinear interpolation</b> is a method for interpolating functions of two variables (e.g., <i>x</i> and <i>y</i>) using repeated linear interpolation. It is usually applied to functions sampled on a 2D rectilinear grid, though it can be generalized to functions defined on the vertices of (a mesh of) arbitrary convex quadrilaterals.",
+   "missing": false,
+   "qid": "Q612143",
+   "redirects": {
+    "Bi-linear filtering": [],
+    "Bi-linear interpolation": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Bilerp": [],
+    "Bilinear Interpolation": [
+     "Redirects from other capitalisations"
+    ],
+    "Bilinear filter": [],
+    "Bilinear filtering": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from alternative names",
+     "Redirects with history"
+    ],
+    "Bilinear interperlation": [],
+    "Bilinear sampling": [],
+    "Bilinear texture mapping": []
+   },
+   "title": "Bilinear interpolation",
+   "wikidata": []
+  },
+  "Box blur": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>box blur</b> (also known as a box linear filter) is a spatial domain linear filter in which each pixel in the resulting image has a value equal to the average value of its neighboring pixels in the input image. It is a form of low-pass (\"blurring\")  filter. A 3 by 3 box blur (\"radius 1\") can be written as matrix",
+   "missing": false,
+   "qid": "Q1138050",
+   "redirects": {
+    "Box filter": []
+   },
+   "title": "Box blur",
+   "wikidata": []
+  },
+  "Butterworth filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Butterworth filter</b> is a type of signal processing filter designed to have a frequency response that is as flat as possible in the passband. It is also referred to as a <b>maximally flat magnitude filter</b>. It was first described in 1930 by the British engineer and physicist Stephen Butterworth in his paper entitled \"On the Theory of Filter Amplifiers\".",
+   "missing": false,
+   "qid": "Q1018162",
+   "redirects": {
+    "Butterworth polynomials": [],
+    "Butterworth response": [],
+    "Maximally flat": [],
+    "Maximally flat filter": []
+   },
+   "title": "Butterworth filter",
+   "wikidata": []
+  },
+  "Canny edge detector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Canny edge detector</b> is an edge detection operator that uses a multi-stage algorithm to detect a wide range of edges in images. It was developed by John F. Canny in 1986. Canny also produced a <i>computational theory of edge detection</i> explaining why the technique works.",
+   "missing": false,
+   "qid": "Q597183",
+   "redirects": {
+    "Canny edge detection": [],
+    "Canny edge detection operator": [],
+    "Canny operator": []
+   },
+   "title": "Canny edge detector",
+   "wikidata": []
+  },
+  "Closing (morphology)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical morphology, the <b>closing </b> of a set (binary image) <i>A</i> by a structuring element <i>B</i> is the erosion of the dilation of that set,",
+   "missing": false,
+   "qid": "Q1102508",
+   "redirects": {
+    "Binary closing": []
+   },
+   "title": "Closing (morphology)",
+   "wikidata": []
+  },
+  "Difference of Gaussians": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In imaging science, <b>difference of Gaussians</b> (<b>DoG</b>) is a feature enhancement algorithm that involves the subtraction of one Gaussian blurred version of an original image from another, less blurred version of the original. In the simple case of grayscale images, the blurred images are obtained by convolving the original grayscale images with Gaussian kernels having differing width (standard deviations). Blurring an image using a Gaussian kernel suppresses only high-frequency spatial information. Subtracting one image from the other preserves spatial information that lies between the range of frequencies that are preserved in the two blurred images. Thus, the DoG is a spatial band-pass filter that attenuates frequencies in the original grayscale image that are far from the band center.",
+   "missing": false,
+   "qid": "Q143067",
+   "redirects": {
+    "Difference of Gaussian": [],
+    "Difference of gaussians": [
+     "Redirects from other capitalisations"
+    ],
+    "DoG": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Difference of Gaussians",
+   "wikidata": []
+  },
+  "Dilation (morphology)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dilation</b> (usually represented by <b>⊕</b>) is one of the basic operations in mathematical morphology. Originally developed for binary images, it has been expanded first to grayscale images, and then to complete lattices. The dilation operation usually uses a structuring element for probing and expanding the shapes contained in the input image.",
+   "missing": false,
+   "qid": "Q1225412",
+   "redirects": {
+    "Morphological dilation": []
+   },
+   "title": "Dilation (morphology)",
+   "wikidata": []
+  },
+  "Discrete Laplace operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>discrete Laplace operator</b> is an analog of the continuous Laplace operator, defined so that it has meaning on a graph or a discrete grid. For the case of a finite-dimensional graph (having a finite number of edges and vertices), the discrete Laplace operator is more commonly called the Laplacian matrix.",
+   "missing": false,
+   "qid": "Q451881",
+   "redirects": {
+    "Discrete Green's function": [],
+    "Discrete Laplacian operator": [],
+    "Discrete Schrodinger operator": [
+     "Redirects from titles without diacritics"
+    ],
+    "Discrete Schroedinger operator": [
+     "Redirects from titles without diacritics"
+    ],
+    "Discrete Schrödinger operator": [],
+    "Discrete laplace operator": [
+     "Redirects from other capitalisations"
+    ],
+    "Laplace filter": []
+   },
+   "title": "Discrete Laplace operator",
+   "wikidata": [
+    "discrete Laplacian"
+   ]
+  },
+  "Erosion (morphology)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Erosion</b> (usually represented by <b>⊖</b>) is one of two fundamental operations (the other being dilation) in morphological image processing from which all other morphological operations are based. It was originally defined for binary images, later being extended to grayscale images, and subsequently to complete lattices. The erosion operation usually uses a structuring element for probing and reducing the shapes contained in the input image.",
+   "missing": false,
+   "qid": "Q279926",
+   "redirects": {
+    "Grayscale erosion": [],
+    "Morphological erosion": []
+   },
+   "title": "Erosion (morphology)",
+   "wikidata": []
+  },
+  "Floyd–Steinberg dithering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Floyd–Steinberg dithering</b> is an image dithering algorithm first published in 1976 by Robert W. Floyd and Louis Steinberg. It is commonly used by image manipulation software, for example, when converting an image from a 24 bpp PNG into a GIF, which is restricted to a maximum of 256 colors.",
+   "missing": false,
+   "qid": "Q1324107",
+   "redirects": {
+    "An Adaptive Algorithm for Spatial Grey Scale": [],
+    "Floyd Steinberg": [],
+    "Floyd Steinberg dithering": [],
+    "Floyd-Steinberg": [],
+    "Floyd-Steinberg algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Floyd-Steinberg dithering": [
+     "Redirects from modifications",
+     "Redirects from moves"
+    ],
+    "Floyd–Steinberg algorithm": [
+     "Redirects from less specific names"
+    ]
+   },
+   "title": "Floyd–Steinberg dithering",
+   "wikidata": []
+  },
+  "Gabor filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In image processing, a <b>Gabor filter</b>, named after Dennis Gabor, who first proposed it as a 1D filter, is a linear filter used for texture analysis, which essentially means that it analyzes whether there is any specific frequency content in the image in specific directions in a localized region around the point or region of analysis. The Gabor filter was first generalized to 2D by Gösta Granlund, by adding a reference direction. Frequency and orientation representations of Gabor filters are claimed by many contemporary vision scientists to be similar to those of the human visual system. They have been found to be particularly appropriate for texture representation and discrimination. In the spatial domain, a 2D Gabor filter is a Gaussian kernel function modulated by a sinusoidal plane wave (see Gabor transform).",
+   "missing": false,
+   "qid": "Q2447890",
+   "redirects": {
+    "Gabor Filter": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Gabor filter",
+   "wikidata": []
+  },
+  "Gamma correction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gamma correction</b> or <b>gamma</b> is a nonlinear operation used to encode and decode luminance in video or images.",
+   "missing": false,
+   "qid": "Q1144257",
+   "redirects": {
+    "CRT gamma": [],
+    "Camera gamma": [],
+    "Display gamma": [],
+    "Gamma Correction": [
+     "Redirects from other capitalisations"
+    ],
+    "Gamma balance": [],
+    "Gamma characteristic": [],
+    "Gamma compression": [],
+    "Gamma correct": [],
+    "Gamma corrected": [],
+    "Gamma curve": [],
+    "Image gamma": [],
+    "LUT gamma": [],
+    "Video gamma": [],
+    "Viewing gamma": []
+   },
+   "title": "Gamma correction",
+   "wikidata": []
+  },
+  "Gaussian blur": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In image processing, a <b>Gaussian blur</b> (also known as <b>Gaussian smoothing</b>) is the result of blurring an image by a Gaussian function (named after mathematician and scientist Carl Friedrich Gauss).",
+   "missing": false,
+   "qid": "Q1894545",
+   "redirects": {
+    "BLURRING FILTERS": [],
+    "Blurring technology": [],
+    "Gaussian Blur": [
+     "Redirects from other capitalisations"
+    ],
+    "Gaussian interpolation": [],
+    "Gaussian smoothing": []
+   },
+   "title": "Gaussian blur",
+   "wikidata": [
+    "Gaussian smoothing"
+   ]
+  },
+  "General mn-type image filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "These filters are electrical wave filters designed using the image method.  They are an invention of Otto Zobel at AT&amp;T Corp.  They are a generalisation of the m-type filter in that a transform is applied that modifies the transfer function while keeping the image impedance unchanged.  For filters that have only one stopband there is no distinction with the m-type filter.  However, for a filter that has multiple stopbands, there is the possibility that the form of the transfer function in each stopband can be different.  For instance, it may be required to filter one band with the sharpest possible cut-off, but in another to minimise phase distortion while still achieving some attenuation.  If the form is identical at each transition from passband to stopband the filter will be the same as an m-type filter (k-type filter in the limiting case of <i>m</i>=1).  If they are different, then the general case described here pertains.",
+   "missing": false,
+   "qid": "Q5532365",
+   "redirects": {
+    "General mn-type image filters": [
+     "Redirects from moves",
+     "Redirects from plurals"
+    ]
+   },
+   "title": "General mn-type image filter",
+   "wikidata": []
+  },
+  "Guided filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>guided filter</b> is an edge-preserving smoothing image filter. As with a bilateral filter, it can filter out noise or texture while retaining sharp edges.",
+   "missing": false,
+   "qid": "Q104844752",
+   "redirects": {},
+   "title": "Guided filter",
+   "wikidata": []
+  },
+  "High-pass filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>high-pass filter</b> (<b>HPF</b>) is an electronic filter that passes signals with a frequency higher than a certain cutoff frequency and attenuates signals with frequencies lower than the cutoff frequency. The amount of attenuation for each frequency depends on the filter design.  A high-pass filter is usually modeled as a linear time-invariant system. It is sometimes called a <b>low-cut filter</b> or <b>bass-cut filter</b> in the context of audio engineering. High-pass filters have many uses, such as blocking DC from circuitry sensitive to non-zero average voltages or radio frequency devices. They can also be used in conjunction with a low-pass filter to produce a band-pass filter.",
+   "missing": false,
+   "qid": "Q262754",
+   "redirects": {
+    "Bass blocker": [],
+    "Bass blockers": [],
+    "Bass cut filter": [],
+    "Bass-cut filter": [],
+    "Hi pass filter": [],
+    "High pass filter": [
+     "Redirects from alternative spacings"
+    ],
+    "High-pass": [],
+    "High-pass filter (digital image processing)": [],
+    "High-pass filters": [
+     "Redirects from plurals"
+    ],
+    "Highpass": [],
+    "Highpass filter": [
+     "Redirects from modifications"
+    ],
+    "Low cut filter": [],
+    "Low-cut filter": [],
+    "Rumble filter": [],
+    "Subsonic filter": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "High-pass filter",
+   "wikidata": [
+    "Rumble filters"
+   ]
+  },
+  "Histogram equalization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In image processing, <b>Histogram equalization</b> is a method of contrast adjustment using the image's histogram.",
+   "missing": false,
+   "qid": "Q1970240",
+   "redirects": {
+    "Back project": [],
+    "Histogram Eqaulization": [],
+    "Histogram Equalization": [
+     "Redirects from other capitalisations"
+    ],
+    "Histogram equalisation": [
+     "Redirects from British spelling"
+    ]
+   },
+   "title": "Histogram equalization",
+   "wikidata": []
+  },
+  "Kirsch operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Kirsch operator</b> or <b>Kirsch compass kernel</b> is a non-linear edge detector that finds the maximum edge strength in a few predetermined directions. It is named after the computer scientist Russell Kirsch.",
+   "missing": false,
+   "qid": "Q1743578",
+   "redirects": {
+    "Kirsch-Operator": []
+   },
+   "title": "Kirsch operator",
+   "wikidata": []
+  },
+  "Kuwahara filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Kuwahara filter</b> is a non-linear smoothing filter used in image processing for adaptive noise reduction. Most filters that are used for image smoothing are linear low-pass filters that effectively reduce noise but also blur out the edges. However, the Kuwahara filter is able to apply smoothing on the image while preserving the edges.\nIt is named after Michiyoshi Kuwahara, Ph.D., who worked at Kyoto and Osaka Sangyo universities in Japan, developing early medical imaging of dynamic heart muscle in the 1970s and 1980s.",
+   "missing": false,
+   "qid": "Q17063775",
+   "redirects": {},
+   "title": "Kuwahara filter",
+   "wikidata": []
+  },
+  "Lanczos resampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lanczos filtering</b> and <b>Lanczos resampling</b> are two applications of a certain mathematical formula. It can be used as a low-pass filter or used to smoothly interpolate the value of a digital signal between its samples.  In the latter case, it maps each sample of the given signal to a translated and scaled copy of the <b>Lanczos kernel</b>, which is a sinc function windowed by the central lobe of a second, longer, sinc function.  The sum of these translated and scaled kernels is then evaluated at the desired points.",
+   "missing": false,
+   "qid": "Q913012",
+   "redirects": {
+    "Lanczos filter": [],
+    "Lanczos interpolation": [],
+    "Lanczos kernel": [],
+    "Lanczos window": [
+     "Redirects to embedded anchors"
+    ],
+    "Lanczos3": []
+   },
+   "title": "Lanczos resampling",
+   "wikidata": []
+  },
+  "Low-pass filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>low-pass filter</b> is a filter that passes signals with a frequency lower than a selected cutoff frequency and attenuates signals with frequencies higher than the cutoff frequency. The exact frequency response of the filter depends on the filter design. The filter is sometimes called a <b>high-cut filter</b>, or <b>treble-cut filter</b> in audio applications. A low-pass filter is the complement of a high-pass filter.",
+   "missing": false,
+   "qid": "Q918242",
+   "redirects": {
+    "Electronic low-pass filter": [],
+    "High cut filter": [],
+    "High-cut filter": [],
+    "Integrator circuit": [],
+    "LP filter": [],
+    "Long-pass filter": [
+     "Redirects from alternative names"
+    ],
+    "Low Pass Filter": [
+     "Redirects from alternative names"
+    ],
+    "Low pass filter": [
+     "Redirects from alternative spacings"
+    ],
+    "Low-Pass Filter": [
+     "Redirects from other capitalisations"
+    ],
+    "Low-pass": [
+     "Redirects from adjectives"
+    ],
+    "Low-pass filtering": [
+     "Redirects from gerunds"
+    ],
+    "Low-pass filters": [
+     "Redirects from plurals"
+    ],
+    "Lowpass": [],
+    "Lowpass filter": [
+     "Redirects from modifications"
+    ],
+    "Low‑pass filter": [],
+    "Passive integrator circuit": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Treble cut filter": [],
+    "Treble-cut filter": []
+   },
+   "title": "Low-pass filter",
+   "wikidata": [
+    "LPF"
+   ]
+  },
+  "Marr–Hildreth algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer vision, the <b>Marr–Hildreth algorithm</b> is a method of detecting edges in digital images, that is, continuous curves where there are strong and rapid variations in image brightness. The Marr–Hildreth edge detection method is simple and operates by convolving the image with the Laplacian of the Gaussian function, or, as a fast approximation by difference of Gaussians. Then, zero crossings are detected in the filtered result to obtain the edges. The Laplacian-of-Gaussian image operator is sometimes also referred to as the Mexican hat wavelet due to its visual shape when turned upside-down.  David Marr and Ellen C. Hildreth are two of the inventors.",
+   "missing": false,
+   "qid": "Q118394015",
+   "redirects": {
+    "Marr-Hildreth": [],
+    "Marr-Hildreth algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Marr–Hildreth algorithm",
+   "wikidata": []
+  },
+  "Median filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>median filter</b> is a non-linear digital filtering technique, often used to remove noise from an image, signal, and video. Such noise reduction is a typical pre-processing step to improve the results of later processing (for example, edge detection on an image). Median filtering is very widely used in digital image processing because, under certain conditions, it preserves edges while removing noise (but see the discussion below for which kinds of noise), also having applications in signal processing.",
+   "missing": false,
+   "qid": "Q304247",
+   "redirects": {
+    "Median filtering": [],
+    "Rank filter": []
+   },
+   "title": "Median filter",
+   "wikidata": []
+  },
+  "Mitchell–Netravali filters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Mitchell–Netravali filters</b> or <b>BC-splines</b> are a group of reconstruction filters used primarily in computer graphics, which can be used, for example, for anti-aliasing or for scaling raster graphics. They are also known as bicubic filters in image editing programs because they are bi-dimensional cubic splines.",
+   "missing": false,
+   "qid": "Q1562267",
+   "redirects": {
+    "BC-spline": [],
+    "BC-splines": [],
+    "Mitchell-Netravali filters": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Mitchell–Netravali filters",
+   "wikidata": []
+  },
+  "Motion blur": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Motion blur</b> is the apparent streaking of moving objects in a photograph or a sequence of frames, such as a film or animation. It results when the image being recorded changes during the recording of a single exposure, due to rapid movement or long exposure.",
+   "missing": false,
+   "qid": "Q852589",
+   "redirects": {
+    "Motion blur (media)": [
+     "Redirects from moves"
+    ],
+    "Motion blurring": [],
+    "Motion vlur": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Motion blur",
+   "wikidata": [
+    "blur",
+    "smear",
+    "smudge",
+    "blot",
+    "blurry",
+    "blurred",
+    "blurring"
+   ]
+  },
+  "Nearest-neighbor interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nearest-neighbor interpolation</b> (also known as <b>proximal interpolation</b> or, in some contexts, <b>point sampling</b>) is a simple method of multivariate interpolation in one or more dimensions.",
+   "missing": false,
+   "qid": "Q4202129",
+   "redirects": {
+    "Nearest Neighbor Interpolation": [
+     "Redirects from other capitalisations"
+    ],
+    "Nearest neighbor interpolation": [],
+    "Nearest neighbor interpolation algorithm": [],
+    "Nearest neighbor interpolator": [],
+    "Nearest neighbour interpolation": [
+     "Redirects from alternative spellings"
+    ],
+    "Nearest-neighbour interpolation": [
+     "Redirects from British spelling"
+    ],
+    "Point sampling": [],
+    "Proximal interpolation": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "Nearest-neighbor interpolation",
+   "wikidata": [
+    "proximal interpolation",
+    "point sampling",
+    "nearest neighbor interpolation"
+   ]
+  },
+  "Non-local means": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-local means</b> is an algorithm in image processing for image denoising. Unlike \"local mean\" filters, which take the mean value of a group of pixels surrounding a target pixel to smooth the image, non-local means filtering takes a mean of all pixels in the image, weighted by how similar these pixels are to the target pixel. This results in much greater post-filtering clarity, and less loss of detail in the image compared with local mean algorithms.",
+   "missing": false,
+   "qid": "Q7048948",
+   "redirects": {
+    "Non-local means filter": []
+   },
+   "title": "Non-local means",
+   "wikidata": [
+    "NLmeans",
+    "NL-means"
+   ]
+  },
+  "Opening (morphology)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical morphology, <b>opening</b> is the dilation of the erosion of a set A by a structuring element B:",
+   "missing": false,
+   "qid": "Q2025821",
+   "redirects": {},
+   "title": "Opening (morphology)",
+   "wikidata": []
+  },
+  "Optimum \"L\" filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Optimum \"L\" filter</b> (also known as a <b>Legendre–Papoulis filter</b>) was proposed by Athanasios Papoulis in 1958. It has the maximum roll-off rate for a given filter order while maintaining a monotonic frequency response. It provides a compromise between the Butterworth filter, which is monotonic but has a slower roll-off, and the Chebyshev filter, which has a faster roll-off but has ripple in either the passband or the stopband. The filter design is based on Legendre polynomials; this is the reason for its alternate name and the <i>L</i> in <i>Optimum \"L\"</i>.",
+   "missing": false,
+   "qid": "Q1757775",
+   "redirects": {
+    "Legendre filter": [],
+    "Optimum \"L\" Filter": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Optimum \"L\" filter",
+   "wikidata": [
+    "Legendre–Papoulis filter"
+   ]
+  },
+  "Ordered dithering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ordered dithering</b> is any image dithering algorithm which uses a pre-set threshold map tiled across an image. It is commonly used to display a continuous image on a display of smaller color depth. For example, Microsoft Windows uses it in 16-color graphics modes. With the most common \"Bayer\" threshold map, the algorithm is characterized by noticeable crosshatch patterns in the result.",
+   "missing": false,
+   "qid": "Q7100708",
+   "redirects": {
+    "Bayer dither": [],
+    "Bayer dithering": [],
+    "Index matrix": [
+     "Redirects to sections"
+    ],
+    "Ordered dither": []
+   },
+   "title": "Ordered dithering",
+   "wikidata": []
+  },
+  "Pixelation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>pixelation</b> (also spelled <b>pixellation</b> in British English) is caused by displaying a bitmap or a section of a bitmap at such a large size that individual pixels, small single-colored square display elements that comprise the bitmap, are visible. Such an image is said to be <b>pixelated</b> (<b>pixellated</b> in the UK).",
+   "missing": false,
+   "qid": "Q3006273",
+   "redirects": {
+    "Pixellate": [],
+    "Pixellated": [],
+    "Pixellating": [],
+    "Pixellation": []
+   },
+   "title": "Pixelation",
+   "wikidata": [
+    "pixellation",
+    "pixelated",
+    "pixilation"
+   ]
+  },
+  "Posterization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Posterization</b> or <b>posterisation</b> of an image is the conversion of a continuous gradation of tone to several regions of fewer tones, causing abrupt changes from one tone to another. This was originally done with photographic processes to create posters. It can now be done photographically or with digital image processing, and may be deliberate or an unintended artifact of color quantization. Posterization is often the first step in vectorization (tracing) of an image.",
+   "missing": false,
+   "qid": "Q582035",
+   "redirects": {
+    "Postarization": [
+     "Redirects from misspellings"
+    ],
+    "Posterisation": [
+     "Redirects from British spelling"
+    ],
+    "Posterise": [],
+    "Posterize": [],
+    "Posterizing": [],
+    "Temporal posterization": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Posterization",
+   "wikidata": []
+  },
+  "Prewitt operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Prewitt operator</b> is used in image processing, particularly within edge detection algorithms. Technically, it is a discrete differentiation operator, computing an approximation of the gradient of the image intensity function.  At each point in the image, the result of the Prewitt operator is either the corresponding gradient vector or the norm of this vector.  The Prewitt operator is based on convolving the image with a small, separable, and integer valued filter in horizontal and vertical directions and is therefore relatively inexpensive in terms of computations like Sobel and Kayyali operators.  On the other hand, the gradient approximation which it produces is relatively crude, in particular for high frequency variations in the image. The Prewitt operator was developed by Judith M. S. Prewitt.",
+   "missing": false,
+   "qid": "Q451898",
+   "redirects": {},
+   "title": "Prewitt operator",
+   "wikidata": []
+  },
+  "Retinex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Color constancy</b> is a feature of the human color perception system which ensures that the perceived color of objects remains relatively constant under varying illumination conditions. A green apple for instance looks green at midday, when the main illumination is white sunlight, and also at sunset, when the main illumination is red. This helps with object identification. It is an example of subjective constancy.",
+   "missing": false,
+   "qid": "Q2563885",
+   "redirects": {
+    "Color-constancy": [],
+    "Colour constancy": [
+     "Redirects from British spelling"
+    ],
+    "Land effect": [
+     "Redirects to sections"
+    ],
+    "Retinex": [
+     "Redirects to sections"
+    ],
+    "Retinex theory": []
+   },
+   "title": "Color constancy",
+   "wikidata": []
+  },
+  "Roberts cross": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Roberts cross</b> operator is used in image processing and computer vision for edge detection.  It was one of the first edge detectors and was initially proposed by Lawrence Roberts in 1963. As a differential operator, the idea behind the Roberts cross operator is to approximate the gradient of an image through discrete differentiation which is achieved by computing the sum of the squares of the differences between diagonally adjacent pixels.",
+   "missing": false,
+   "qid": "Q1753515",
+   "redirects": {
+    "Roberts Cross": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Roberts cross",
+   "wikidata": []
+  },
+  "Savitzky–Golay filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Savitzky–Golay filter</b> is a digital filter that can be applied to a set of digital data points for the purpose of smoothing the data, that is, to increase the precision of the data without distorting the signal tendency. This is achieved, in a process known as convolution, by fitting successive sub-sets of adjacent data points with a low-degree polynomial by the method of linear least squares. When the data points are equally spaced, an analytical solution to the least-squares equations can be found, in the form of a single set of \"convolution coefficients\" that can be applied to all data sub-sets, to give estimates of the smoothed signal, (or derivatives of the smoothed signal) at the central point of each sub-set. The method, based on established mathematical procedures, was popularized by Abraham Savitzky and Marcel J. E. Golay, who published tables of convolution coefficients for various polynomials and sub-set sizes in 1964. Some errors in the tables have been corrected. The method has been extended for the treatment of 2- and 3-dimensional data.",
+   "missing": false,
+   "qid": "Q1228952",
+   "redirects": {
+    "Lanczos differentiator": [
+     "Redirects to related topics"
+    ],
+    "Numerical smoothing": [],
+    "Numerical smoothing and differentiation": [
+     "Redirects from merges"
+    ],
+    "Savitsky Golay": [],
+    "Savitsky-Golay": [],
+    "Savitsky-Golay Smoothing Filter": [],
+    "Savitzky-Golay Smoothing Filter": [],
+    "Savitzky-Golay filter": [],
+    "Savitzky-Golay filter for smoothing and differentiation": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Savitzky-Golay smoothing filter": [
+     "Redirects from modifications"
+    ],
+    "Savitzky–Golay filter for smoothing and differentiation": [
+     "Redirects from moves"
+    ],
+    "Savitzky–Golay smoothing filter": []
+   },
+   "title": "Savitzky–Golay filter",
+   "wikidata": [
+    "Numerical smoothing and differentiation",
+    "Savitzky–Golay filter"
+   ]
+  },
+  "Scale2x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pixel art scaling algorithms</b> are graphical filters that attempt to enhance the appearance of hand-drawn 2D pixel art graphics. These algorithms are a form of automatic image enhancement. Pixel art scaling algorithms employ methods significantly different than the common methods of image rescaling, which have the goal of preserving the appearance of images.",
+   "missing": false,
+   "qid": "Q4060698",
+   "redirects": {
+    "2xSaI": [],
+    "2xSai": [],
+    "2×SaI": [],
+    "Eric's Pixel Expansion": [],
+    "Pixel art re-scaling": [],
+    "Pixel art scaling": [],
+    "Pixel art scaling algorithm": [],
+    "Pixel art scaling algorithms": [
+     "Redirects from moves"
+    ],
+    "Pixel-art scaling algorithms": [
+     "Redirects from moves",
+     "Redirects from plurals"
+    ],
+    "RotSprite": [],
+    "Scale2x": [],
+    "Super 2xSaI": [],
+    "Super Eagle": [],
+    "Super2xsai": [],
+    "SuperEagle": []
+   },
+   "title": "Pixel-art scaling algorithm",
+   "wikidata": [
+    "pixel art scaling algorithm"
+   ]
+  },
+  "Sepia toning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In photography, <b>toning</b> is a method of altering the color of monochrome photography. In analog photography, it is a chemical process carried out on metal salt-based prints, such as silver prints, iron-based prints (cyanotype or Van Dyke brown), or platinum or palladium prints. This darkroom process cannot be performed with a color photograph. The effects of this process can be emulated with software in digital photography. Sepia toning, the most familiar such process, is considered a form of black-and-white or monochrome photography.",
+   "missing": false,
+   "qid": "Q2468960",
+   "redirects": {
+    "Brownscale": [],
+    "Selenium toned": [],
+    "Selenium toning": [],
+    "Sepia Tone": [
+     "Redirects from other capitalisations"
+    ],
+    "Sepia photograph": [],
+    "Sepia tint": [
+     "Redirects to sections"
+    ],
+    "Sepia tone": [
+     "Redirects to sections"
+    ],
+    "Sepia toning": [],
+    "Sepiatone": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "Photographic print toning",
+   "wikidata": [
+    "toning"
+   ]
+  },
+  "Sobel operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Sobel operator</b>, sometimes called the <b>Sobel–Feldman operator</b> or <b>Sobel filter</b>, is used in image processing and computer vision, particularly within edge detection algorithms where it creates an image emphasizing edges. It is named after Irwin Sobel and Gary M. Feldman, colleagues at the Stanford Artificial Intelligence Laboratory (SAIL). Sobel and Feldman presented the idea of an \"Isotropic 3 × 3 Image Gradient Operator\" at a talk at SAIL in 1968. Technically, it is a discrete differentiation operator, computing an approximation of the gradient of the image intensity function. At each point in the image, the result of the Sobel–Feldman operator is either the corresponding gradient vector or the norm of this vector. The Sobel–Feldman operator is based on convolving the image with a small, separable, and integer-valued filter in the horizontal and vertical directions and is therefore relatively inexpensive in terms of computations. On the other hand, the gradient approximation that it produces is relatively crude, in particular for high-frequency variations in the image.",
+   "missing": false,
+   "qid": "Q1757673",
+   "redirects": {
+    "Scharr operator": [
+     "Redirects to sections"
+    ],
+    "Sobel filter": [],
+    "Sobel transform": [
+     "Redirects from alternative names"
+    ],
+    "Sobel-Feldman operator": [],
+    "Sobel–Feldman operator": []
+   },
+   "title": "Sobel operator",
+   "wikidata": []
+  },
+  "Solarization (photography)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In analog photography, <b>solarization</b> is the effect of <i>tone reversal</i> observed in cases of extreme overexposure of the photographic film in the camera. Most likely, the effect was first observed in landscape photographs including the sun. The sun, instead of being the whitest spot in the image, turned black or grey. For instance, Minor White's photograph of a winter scene, <i>The Black Sun 1955</i>, was a result of the shutter of his camera freezing in the open position, producing severe overexposure. Ansel Adams also earlier created a solarized sun image, titled <i>Black Sun, Owens Valley, California, 1939</i>, by overexposure.",
+   "missing": false,
+   "qid": "Q981136",
+   "redirects": {},
+   "title": "Solarization (photography)",
+   "wikidata": []
+  },
+  "Top-hat transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical morphology and digital image processing, a <b>top-hat transform</b> is an operation that extracts small elements and details from given images. There exist two types of top-hat transform: the <i>white top-hat transform</i> is defined as the difference between the input image and its opening by some structuring element, while the <i>black top-hat transform</i> is defined dually as the difference between the closing and the input image. Top-hat transforms are used for various image processing tasks, such as feature extraction, background equalization, image enhancement, and others.",
+   "missing": false,
+   "qid": "Q2880017",
+   "redirects": {},
+   "title": "Top-hat transform",
+   "wikidata": []
+  },
+  "Unsharp masking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unsharp masking</b> (<b>USM</b>) is an image sharpening technique, first implemented in darkroom photography, but now commonly used in digital image processing software. Its name derives from the fact that the technique uses a blurred, or \"unsharp\", negative image to create a mask of the original image. The unsharp mask is then combined with the original positive image, creating an image that is less blurry than the original. The resulting image, although clearer, may be a less accurate representation of the image's subject.",
+   "missing": false,
+   "qid": "Q365715",
+   "redirects": {
+    "Sharpen (digital image)": [],
+    "Unsharp Mask": [],
+    "Unsharp filter": [],
+    "Unsharp mask": [],
+    "Unsharp masks": []
+   },
+   "title": "Unsharp masking",
+   "wikidata": []
+  },
+  "Vignetting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In photography and optics, <b>vignetting</b> (<span></span> <i title=\"English pronunciation respelling\">vin-<span>YET</span>-ing</i>) is a reduction of an image's brightness or saturation toward the periphery compared to the image center. The word <i>vignette</i>, from the same root as <i>vine</i>, originally referred to a decorative border in a book. Later, the word came to be used for a photographic portrait that is clear at the center and fades off toward the edges. A similar effect is visible in photographs of projected images or videos off a projection screen, resulting in a so-called \"hotspot\" effect.",
+   "missing": false,
+   "qid": "Q1136665",
+   "redirects": {
+    "Peripheral illumination": [],
+    "Pixel vignetting": [
+     "Redirects to sections"
+    ],
+    "Unvignetted": [
+     "Redirects from adjectives"
+    ],
+    "Vingette": [
+     "Redirects from misspellings"
+    ],
+    "Vingetting": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Vignetting",
+   "wikidata": []
+  },
+  "Wiener filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In signal processing, the <b>Wiener filter</b> (named after Norbert Wiener) is a filter used to produce an estimate of a desired or target random process by linear time-invariant (LTI) filtering of an observed noisy process, assuming known stationary signal and noise spectra, and additive noise. The Wiener filter minimizes the mean square error between the estimated random process and the desired process.",
+   "missing": false,
+   "qid": "Q25523",
+   "redirects": {
+    "Kolmogorov-Wiener filter": [],
+    "Weiner filter": [
+     "Redirects from misspellings"
+    ],
+    "Wiener filtering": [],
+    "Wienerov filter": []
+   },
+   "title": "Wiener filter",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "An Adaptive Algorithm for Spatial Grey Scale": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Steinberg dithering"
+  },
+  "Anisotropic smoothing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anisotropic diffusion"
+  },
+  "Atkinson dither": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Atkinson dithering"
+  },
+  "BC-spline": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mitchell–Netravali filters"
+  },
+  "BC-splines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mitchell–Netravali filters"
+  },
+  "BLURRING FILTERS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gaussian blur"
+  },
+  "Back project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Histogram equalization"
+  },
+  "Bass blocker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-pass filter"
+  },
+  "Bass blockers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-pass filter"
+  },
+  "Bicubic filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bicubic interpolation"
+  },
+  "Bicubic resampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bicubic interpolation"
+  },
+  "Bilateral filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bilateral filter"
+  },
+  "Bilerp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bilinear interpolation"
+  },
+  "Bilinear filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from alternative names",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Bilinear interpolation"
+  },
+  "Bilinear interperlation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bilinear interpolation"
+  },
+  "Bilinear sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bilinear interpolation"
+  },
+  "Bilinear texture mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bilinear interpolation"
+  },
+  "Blurring technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gaussian blur"
+  },
+  "Butterworth polynomials": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Butterworth filter"
+  },
+  "Butterworth response": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Butterworth filter"
+  },
+  "CRT gamma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Camera gamma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Canny edge detection operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Canny edge detector"
+  },
+  "Canny operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Canny edge detector"
+  },
+  "Contrast Limited Adaptive Histogram Equalization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Diffusion-based image processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anisotropic diffusion"
+  },
+  "Difusión Anisotrópica": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anisotropic diffusion"
+  },
+  "Display gamma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "DoG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Difference of Gaussians"
+  },
+  "Eagle2x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Electronic low-pass filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Low-pass filter"
+  },
+  "Gamma balance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Gamma characteristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Gamma compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Gamma correct": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Gamma corrected": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Gamma curve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Gaussian interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gaussian blur"
+  },
+  "Gray world assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grayscale erosion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Erosion (morphology)"
+  },
+  "HPF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HPF"
+  },
+  "Hi pass filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-pass filter"
+  },
+  "Histogram Eqaulization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Histogram equalization"
+  },
+  "Image gamma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Integrator circuit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Low-pass filter"
+  },
+  "Kirsch compass kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kolmogorov-Wiener filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wiener filter"
+  },
+  "LP filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Low-pass filter"
+  },
+  "LUT gamma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Lanczos filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lanczos interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lanczos resampling"
+  },
+  "Lanczos kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lanczos resampling"
+  },
+  "Legendre filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optimum \"L\" filter"
+  },
+  "Legendre–Papoulis filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LoG": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Log"
+  },
+  "Long-pass filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Low-pass filter"
+  },
+  "Low-pass filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from gerunds"
+   ],
+   "redirect": true,
+   "to": "Low-pass filter"
+  },
+  "Maximally flat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Butterworth filter"
+  },
+  "Maximally flat filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Butterworth filter"
+  },
+  "Motion blurring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motion blur"
+  },
+  "Nearest neighbor interpolator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nearest-neighbor interpolation"
+  },
+  "Nearest neighbour interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Nearest-neighbor interpolation"
+  },
+  "Numerical smoothing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Savitzky–Golay filter"
+  },
+  "Numerical smoothing and differentiation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Savitzky–Golay filter"
+  },
+  "PST": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PST"
+  },
+  "Reinhard operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rumble filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-pass filter"
+  },
+  "Rumble filters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Savitsky-Golay": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Savitzky–Golay filter"
+  },
+  "Savitsky-Golay Smoothing Filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Savitzky–Golay filter"
+  },
+  "Savitzky-Golay Smoothing Filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Savitzky–Golay filter"
+  },
+  "Savitzky–Golay filter for smoothing and differentiation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Savitzky–Golay filter"
+  },
+  "Sharpen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Sharpening"
+  },
+  "Sobel transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Sobel operator"
+  },
+  "USM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "USM"
+  },
+  "Video gamma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Viewing gamma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gamma correction"
+  },
+  "Wiener filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wiener filter"
+  },
+  "Wienerov filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wiener filter"
+  },
+  "YCbCr conversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bass-cut filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-pass filter"
+  },
+  "blurring": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from gerunds"
+   ],
+   "redirect": true,
+   "to": "Blur"
+  },
+  "closing": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Closing"
+  },
+  "high-cut filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Low-pass filter"
+  },
+  "low-cut filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High-pass filter"
+  },
+  "maximally flat magnitude filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "point sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nearest-neighbor interpolation"
+  },
+  "proximal interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Nearest-neighbor interpolation"
+  },
+  "treble-cut filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Low-pass filter"
+  },
+  "white top-hat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

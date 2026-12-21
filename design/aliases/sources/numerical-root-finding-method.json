@@ -1,0 +1,948 @@
+{
+ "articles": {
+  "Aberth method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Aberth method</b>, or <b>Aberth–Ehrlich method</b> or <b>Ehrlich–Aberth method</b>, named after Oliver Aberth and Louis W. Ehrlich, is a root-finding algorithm developed in 1967 for simultaneous approximation of all the roots of a univariate polynomial.",
+   "missing": false,
+   "qid": "Q4667181",
+   "redirects": {},
+   "title": "Aberth method",
+   "wikidata": []
+  },
+  "Aitken's delta-squared process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Aitken's delta-squared process</b> or <b>Aitken extrapolation</b> is a series acceleration method used for accelerating the rate of convergence of a sequence. It is named after Alexander Aitken, who introduced this method in 1926 as part of an extension to Bernoulli's method. It is most useful for accelerating the convergence of a sequence that is converging linearly. A precursor form was known to Seki Kōwa (1642 – 1708) and applied to the rectification of the circle, i.e., to the calculation of π.",
+   "missing": false,
+   "qid": "Q492177",
+   "redirects": {
+    "Aitken acceleration": [],
+    "Aitken delta-squared process": [],
+    "Aitken extrapolation": [],
+    "Aitken method": [],
+    "Aitken process": [],
+    "Aitken's Delta-Squared Process": [
+     "Redirects from other capitalisations"
+    ],
+    "Aitken's method": []
+   },
+   "title": "Aitken's delta-squared process",
+   "wikidata": [
+    "Aitken extrapolation",
+    "Aitken's Δ² process"
+   ]
+  },
+  "Anderson acceleration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, <b>Anderson acceleration</b>, also called <b>Anderson mixing</b>, is a method for the acceleration of the convergence rate of fixed-point iterations. Introduced by Donald G. Anderson, this technique can be used to find the solution to fixed point equations <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>x</mi></mstyle></mrow></math> often arising in the field of computational science.",
+   "missing": false,
+   "qid": "Q96651274",
+   "redirects": {},
+   "title": "Anderson acceleration",
+   "wikidata": [
+    "Anderson mixing"
+   ]
+  },
+  "Bairstow's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Bairstow's method</b> is an efficient algorithm for finding the roots of a real polynomial of arbitrary degree.  The algorithm first appeared in the appendix of the 1920 book <i>Applied Aerodynamics</i> by Leonard Bairstow. The algorithm finds the roots in complex conjugate pairs using only real arithmetic.",
+   "missing": false,
+   "qid": "Q384021",
+   "redirects": {
+    "Bairstow method": []
+   },
+   "title": "Bairstow's method",
+   "wikidata": []
+  },
+  "Bernoulli's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Bernoulli's method</b>, named after Daniel Bernoulli, is a root-finding algorithm which calculates the root of largest absolute value of a univariate polynomial. The method works under the condition that there is only one root (possibly multiple) of  maximal absolute value. The method computes the root of maximal absolute value as the limit of the quotients of two successive terms of a sequence defined by a linear recurrence whose coefficients are those of  the polynomial.",
+   "missing": false,
+   "qid": "Q133981269",
+   "redirects": {},
+   "title": "Bernoulli's method",
+   "wikidata": [
+    "Bernoulli's Method"
+   ]
+  },
+  "Bisection method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>bisection method</b> is a root-finding method that applies to any continuous function for which one knows two values with opposite signs. The method consists of repeatedly bisecting the interval defined by these values, then selecting the  subinterval in which the function changes sign, which therefore must contain a root. It is a very simple and robust method, but it is also relatively slow. Because of this, it is often used to obtain a rough approximation to a solution which is then used as a starting point for more rapidly converging methods. The method is also called the <b>interval halving</b> method, the <b>binary search method</b>, or the <b>dichotomy method</b>.",
+   "missing": false,
+   "qid": "Q866300",
+   "redirects": {
+    "Bisection algorithm": [],
+    "Bisection search": [],
+    "Bolzano bisection": [],
+    "Interval bisection": [],
+    "Interval halving": [],
+    "Interval halving converges linearly": [],
+    "Method of bisection": []
+   },
+   "title": "Bisection method",
+   "wikidata": [
+    "interval halving method",
+    "dichotomy method",
+    "binary search method"
+   ]
+  },
+  "Brent's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Brent's method</b> is a hybrid root-finding algorithm combining the bisection method, the secant method and inverse quadratic interpolation. It has the reliability of bisection but it can be as quick as some of the less-reliable methods. The algorithm tries to use the potentially fast-converging secant method or inverse quadratic interpolation if possible, but it falls back to the more robust bisection method if necessary. Brent's method is due to Richard Brent and builds on an earlier algorithm by Theodorus Dekker. Consequently, the method is also known as the <b>Brent–Dekker method</b>.",
+   "missing": false,
+   "qid": "Q905988",
+   "redirects": {
+    "Brent method": [],
+    "Brent-Dekker method": [
+     "Redirects from alternative names"
+    ],
+    "Brents method": [
+     "Redirects from modifications"
+    ],
+    "Brent–Dekker method": [
+     "Redirects from alternative names"
+    ],
+    "Chandrupatla's method": [],
+    "Dekker's method": [],
+    "Van Wijngaarden-Dekker-Brent method": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Van Wijngaarden–Dekker–Brent method": []
+   },
+   "title": "Brent's method",
+   "wikidata": []
+  },
+  "Broyden's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Broyden's method</b> is a quasi-Newton method for finding roots in <span><i>k</i></span> variables. It was originally described by C. G. Broyden in 1965.",
+   "missing": false,
+   "qid": "Q761993",
+   "redirects": {
+    "Broyden method": [],
+    "Broyden's Method": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Broyden's method",
+   "wikidata": []
+  },
+  "Dekker's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Brent's method</b> is a hybrid root-finding algorithm combining the bisection method, the secant method and inverse quadratic interpolation. It has the reliability of bisection but it can be as quick as some of the less-reliable methods. The algorithm tries to use the potentially fast-converging secant method or inverse quadratic interpolation if possible, but it falls back to the more robust bisection method if necessary. Brent's method is due to Richard Brent and builds on an earlier algorithm by Theodorus Dekker. Consequently, the method is also known as the <b>Brent–Dekker method</b>.",
+   "missing": false,
+   "qid": "Q905988",
+   "redirects": {
+    "Brent method": [],
+    "Brent-Dekker method": [
+     "Redirects from alternative names"
+    ],
+    "Brents method": [
+     "Redirects from modifications"
+    ],
+    "Brent–Dekker method": [
+     "Redirects from alternative names"
+    ],
+    "Chandrupatla's method": [],
+    "Dekker's method": [],
+    "Van Wijngaarden-Dekker-Brent method": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Van Wijngaarden–Dekker–Brent method": []
+   },
+   "title": "Brent's method",
+   "wikidata": []
+  },
+  "Durand–Kerner method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>Weierstrass method</b> or <b>Durand–Kerner method</b>, discovered by Karl Weierstrass in 1891 and rediscovered independently by Durand in 1960 and Kerner in 1966, is a root-finding algorithm for solving polynomial equations. In other words, the method can be used to solve numerically the equation <i>f</i>(<i>x</i>)=0, where <i>f</i> is a given polynomial, which can be taken to be scaled so that the leading coefficient is 1.",
+   "missing": false,
+   "qid": "Q1299016",
+   "redirects": {
+    "Durand-Kerner method": [
+     "Redirects from modifications"
+    ],
+    "Weierstrass method": []
+   },
+   "title": "Durand–Kerner method",
+   "wikidata": []
+  },
+  "False position method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <i><b>regula falsi</b></i>, <b>method of false position</b>, or <b>false position method</b> is a family of algorithms used to solve linear equations and smooth nonlinear equations for a single unknown value.\nIn its oldest known examples found in cuneiform and hieroglyphic writings, the method replaces simple trial and error with proportional correction of an initial guess.  In modern usage, the method relies on linear interpolation based on two different guesses.",
+   "missing": false,
+   "qid": "Q1476057",
+   "redirects": {
+    "False position": [],
+    "False position method": [
+     "Redirects from moves"
+    ],
+    "False position search": [],
+    "Illinois Method": [],
+    "Illinois algorithm": [],
+    "Method of false position": [],
+    "Regula falsi method": [],
+    "Rule of false position": []
+   },
+   "title": "Regula falsi",
+   "wikidata": [
+    "method of false position",
+    "method of false assumption",
+    "single false position method",
+    "method of single false position",
+    "method of single false assumption",
+    "regula falsi"
+   ]
+  },
+  "Fixed-point iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>fixed-point iteration</b> is a method of computing fixed points of a function.",
+   "missing": false,
+   "qid": "Q1030759",
+   "redirects": {
+    "Attractive fixed point": [
+     "Redirects with possibilities"
+    ],
+    "Fixed point algorithm": [],
+    "Fixed point iteration": [],
+    "Fixed point iteration method": [],
+    "Fixed point method": [],
+    "Fixpoint algorithm": [],
+    "Fixpoint iteration": [],
+    "Picard iteration": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Fixed-point iteration",
+   "wikidata": []
+  },
+  "Halley's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Halley's method</b> is a root-finding algorithm used for functions of one real variable with a continuous second derivative. Edmond Halley was an English mathematician and astronomer who introduced the method now called by his name.",
+   "missing": false,
+   "qid": "Q1476051",
+   "redirects": {
+    "Bailey's method (root finding)": [],
+    "Halley method": []
+   },
+   "title": "Halley's method",
+   "wikidata": []
+  },
+  "Householder's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, and more specifically in numerical analysis, <b>Householder's methods</b> are a class of root-finding algorithms that are used for functions of one real variable with continuous derivatives up to some order <span><i>d</i> + 1</span>. Each of these methods is characterized by the number <span>d</span>, which is known as the <i>order</i> of the method. The algorithm is iterative and has an order of convergence of <span><i>d</i> + 1</span>.",
+   "missing": false,
+   "qid": "Q1631446",
+   "redirects": {},
+   "title": "Householder's method",
+   "wikidata": []
+  },
+  "ITP method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>ITP method</b> (<i>Interpolate Truncate and Project method</i>) is the first root-finding algorithm that achieves the superlinear convergence of the secant method while retaining the optimal worst-case performance of the bisection method. It is also the first method with guaranteed average performance strictly better than the bisection method under any continuous distribution. In practice it performs better than traditional interpolation and hybrid based strategies (Brent's Method, Ridders, Illinois), since it not only converges super-linearly over well behaved functions but also guarantees fast performance under ill-behaved functions where interpolations fail.",
+   "missing": false,
+   "qid": "Q104880843",
+   "redirects": {
+    "ITP Method": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "ITP method",
+   "wikidata": []
+  },
+  "Illinois algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <i><b>regula falsi</b></i>, <b>method of false position</b>, or <b>false position method</b> is a family of algorithms used to solve linear equations and smooth nonlinear equations for a single unknown value.\nIn its oldest known examples found in cuneiform and hieroglyphic writings, the method replaces simple trial and error with proportional correction of an initial guess.  In modern usage, the method relies on linear interpolation based on two different guesses.",
+   "missing": false,
+   "qid": "Q1476057",
+   "redirects": {
+    "False position": [],
+    "False position method": [
+     "Redirects from moves"
+    ],
+    "False position search": [],
+    "Illinois Method": [],
+    "Illinois algorithm": [],
+    "Method of false position": [],
+    "Regula falsi method": [],
+    "Rule of false position": []
+   },
+   "title": "Regula falsi",
+   "wikidata": [
+    "method of false position",
+    "method of false assumption",
+    "single false position method",
+    "method of single false position",
+    "method of single false assumption",
+    "regula falsi"
+   ]
+  },
+  "Inverse quadratic interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>inverse quadratic interpolation</b> is a root-finding algorithm, meaning that it is an algorithm for solving equations of the form <i>f</i>(<i>x</i>) = 0. The idea is to use quadratic interpolation to approximate the inverse of <i>f</i>. This algorithm is rarely used on its own, but it is important because it forms part of the popular Brent's method.",
+   "missing": false,
+   "qid": "Q3153554",
+   "redirects": {},
+   "title": "Inverse quadratic interpolation",
+   "wikidata": []
+  },
+  "Jenkins–Traub algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Jenkins–Traub algorithm for polynomial zeros</b> is a fast globally convergent iterative polynomial root-finding method published in 1970 by Michael A. Jenkins and Joseph F. Traub. They gave two variants, one for general polynomials with complex coefficients, commonly known as the \"CPOLY\" algorithm, and a more complicated variant for the special case of polynomials with real coefficients, commonly known as the \"RPOLY\" algorithm. The latter is \"practically a standard in black-box polynomial root-finders\".",
+   "missing": false,
+   "qid": "Q6177639",
+   "redirects": {
+    "Jenkins-Traub Algorithm for Polynomial Zeros": [],
+    "Jenkins-Traub algorithm": [
+     "Redirects from modifications"
+    ],
+    "Jenkins-Traub method": [],
+    "Jenkins–Traub method": []
+   },
+   "title": "Jenkins–Traub algorithm",
+   "wikidata": []
+  },
+  "Laguerre's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Laguerre's method</b> is a root-finding algorithm tailored to polynomials. In other words, Laguerre's method can be used to numerically solve the equation <span><i>p</i>(<i>x</i>) = 0</span> for a given polynomial <span><i>p</i>(<i>x</i>)</span>.  One of the most useful properties of this method is that it is, from extensive empirical study, very close to being a \"sure-fire\" method, meaning that it is almost guaranteed to always converge to <i>some</i> root of the polynomial, no matter what initial guess is chosen. However, for computer computation, more efficient methods are known, with which it is guaranteed to find all roots (see Root-finding algorithm § Roots of polynomials) or all real roots (see Real-root isolation).",
+   "missing": false,
+   "qid": "Q1171964",
+   "redirects": {
+    "Laguerre method": []
+   },
+   "title": "Laguerre's method",
+   "wikidata": []
+  },
+  "Lehmer–Schur algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>Lehmer–Schur algorithm</b> (named after Derrick Henry Lehmer and Issai Schur) is a root-finding algorithm for complex polynomials, extending the idea of enclosing roots like in the one-dimensional bisection method to the complex plane. It uses the Schur-Cohn test to test increasingly smaller disks for the presence or absence of roots.",
+   "missing": false,
+   "qid": "Q6518935",
+   "redirects": {
+    "Lehmer-Schur Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Lehmer-Schur Method": [],
+    "Lehmer-Schur algorithm": [
+     "Redirects from modifications"
+    ],
+    "Lehmer-Schur method": [],
+    "Lehmer–Schur method": []
+   },
+   "title": "Lehmer–Schur algorithm",
+   "wikidata": []
+  },
+  "Muller's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Muller's method</b> is a root-finding algorithm, a numerical method for solving equations of the form <span><i>f</i>(<i>x</i>) = 0</span>. It was first presented by David E. Muller in 1956.",
+   "missing": false,
+   "qid": "Q2090477",
+   "redirects": {
+    "Mueller method": [
+     "Redirects from titles without diacritics"
+    ],
+    "Mueller's method": [],
+    "Muller method": [],
+    "Muller-Traub": [],
+    "Müller method": [],
+    "Müller's method": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Muller's method",
+   "wikidata": []
+  },
+  "Newton's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>Newton–Raphson method</b>, also known simply as <b>Newton's method</b>, named after Isaac Newton and Joseph Raphson, is a root-finding algorithm which produces successively better approximations to the roots of a real-valued function. The most basic version takes a real-valued function  <span>f</span>, its derivative <span>f<span>′</span></span>, and an initial guess <span><var style=\"padding-right: 1px;\">x</var><sub>0</sub></span> for a root of <span>f</span>. If <span>f</span> satisfies certain assumptions and the initial guess is close, then",
+   "missing": false,
+   "qid": "Q374195",
+   "redirects": {
+    "Multidimensional Newton's method": [
+     "Redirects to embedded anchors"
+    ],
+    "Newton Method": [],
+    "Newton Raphson": [],
+    "Newton Raphson Method": [],
+    "Newton Rhapson": [],
+    "Newton iteration": [],
+    "Newton iterations": [],
+    "Newton method": [
+     "Redirects from modifications"
+    ],
+    "Newton raphson method": [],
+    "Newton s method": [],
+    "Newton's Method": [
+     "Redirects from other capitalisations"
+    ],
+    "Newton's iteration": [],
+    "Newton's method for finding a root": [],
+    "Newton-Raphson": [],
+    "Newton-Raphson Algorithm": [],
+    "Newton-Raphson Method": [],
+    "Newton-Raphson formula": [],
+    "Newton-Raphson iteration": [],
+    "Newton-Raphson method": [
+     "Redirects from alternative names"
+    ],
+    "Newton-Raphson method?": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Newton-Raphston": [],
+    "Newton-Rapson Method": [],
+    "Newton-Rapson algorithm": [],
+    "Newton-Rhapson": [],
+    "Newton-Rhapson algorithm": [],
+    "Newton-Rhapson method": [
+     "Redirects from misspellings"
+    ],
+    "Newton-raphson method": [],
+    "Newtonian iteration": [],
+    "Newtons method": [
+     "Redirects from misspellings"
+    ],
+    "Newton–Raphson": [],
+    "Newton–Raphson Method": [],
+    "Newton–Raphson iteration": [],
+    "Newton–Raphson method": [],
+    "Newton–Raphson method?": [
+     "Redirects from moves"
+    ],
+    "Raphson Method": [],
+    "Raphson's Method": [],
+    "Solving nonlinear systems of equations using Newton's method": [
+     "Redirects to sections"
+    ],
+    "Solving systems of equations using Newton's method": [
+     "Redirects to sections"
+    ],
+    "The Newton Raphson Method": [],
+    "The Newton method": [],
+    "The Newton-Raphson method": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "The Newton–Raphson method": [],
+    "The Raphson method": []
+   },
+   "title": "Newton's method",
+   "wikidata": [
+    "Newton–Raphson method"
+   ]
+  },
+  "Newton–Krylov method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Newton–Krylov methods</b> are numerical methods for solving non-linear problems using Krylov subspace linear solvers.",
+   "missing": false,
+   "qid": "Q25111860",
+   "redirects": {
+    "Newton-Krylov method": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Newton–Krylov method",
+   "wikidata": []
+  },
+  "Powell's dog leg method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Powell's dog leg method</b>, also called Powell's hybrid method, is an iterative optimisation algorithm for the solution of non-linear least squares problems, introduced in 1970 by Michael J. D. Powell. Similarly to the Levenberg–Marquardt algorithm, it combines the Gauss–Newton algorithm with gradient descent, but it uses an explicit trust region. At each iteration, if the step from the Gauss–Newton algorithm is within the trust region, it is used to update the current solution. If not, the algorithm searches for the minimum of the objective function along the steepest descent direction, known as Cauchy point. If the Cauchy point is outside of the trust region, it is truncated to the boundary of the latter and it is taken as the new solution. If the Cauchy point is inside the trust region, the new solution is taken at the intersection between the trust region boundary and the line joining the Cauchy point and the Gauss-Newton step (dog leg step).",
+   "missing": false,
+   "qid": "Q90418510",
+   "redirects": {},
+   "title": "Powell's dog leg method",
+   "wikidata": []
+  },
+  "Quasi-Newton method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, a <b>quasi-Newton method</b> is an iterative numerical method used either to find zeroes or to find local maxima and minima of functions via an iterative recurrence formula much like the one for Newton's method, except using approximations of the derivatives of the functions in place of exact derivatives. Newton's method requires the Jacobian matrix of all partial derivatives of a multivariate function when used to search for zeros or the Hessian matrix when used for finding extrema. Quasi-Newton methods, on the other hand, can be used when the Jacobian matrices or Hessian matrices are unavailable or are impractical to compute at every iteration.",
+   "missing": false,
+   "qid": "Q1476018",
+   "redirects": {
+    "Quasi-Newton Inverse Least Squares Method": [
+     "Redirects from moves"
+    ],
+    "Quasi-Newton Least Squares Method": [
+     "Redirects from moves"
+    ],
+    "Quasi-Newton algorithm": [],
+    "Quasi-Newton algorithms": [],
+    "Quasi-Newton inverse least squares method": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Quasi-Newton least squares method": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Quasi-Newton methods": [],
+    "Quasi-newton methods": [],
+    "Variable metric method": [],
+    "Variable metric methods": [],
+    "Variable-metric": [],
+    "Variable-metric method": []
+   },
+   "title": "Quasi-Newton method",
+   "wikidata": []
+  },
+  "Ridders' method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Ridders' method</b> is a root-finding algorithm based on the false position method and the use of an exponential function to successively approximate a root of a continuous function <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The method is due to C.<span> </span>Ridders.",
+   "missing": false,
+   "qid": "Q1864934",
+   "redirects": {
+    "Ridder's method": [
+     "Redirects from modifications"
+    ],
+    "Ridders method": [
+     "Redirects from modifications"
+    ],
+    "Ridders's method": []
+   },
+   "title": "Ridders' method",
+   "wikidata": []
+  },
+  "Secant method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>secant method</b> is a root-finding algorithm that uses a succession of roots of secant lines to better approximate a root of a function <i>f</i>.  The secant method can be thought of as a finite-difference approximation of Newton's method, so it is considered a quasi-Newton method. Historically, it is as an evolution of the method of false position, which predates Newton's method by over 3000 years.",
+   "missing": false,
+   "qid": "Q14915286",
+   "redirects": {
+    "Secant Method": [
+     "Redirects from other capitalisations"
+    ],
+    "Secant search": []
+   },
+   "title": "Secant method",
+   "wikidata": []
+  },
+  "Sidi's generalized secant method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sidi's generalized secant method</b> is a root-finding algorithm, that is, a numerical method for solving equations of the form <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math> . The method was published\nby Avram Sidi.",
+   "missing": false,
+   "qid": "Q14920680",
+   "redirects": {
+    "Sidi's method": []
+   },
+   "title": "Sidi's generalized secant method",
+   "wikidata": []
+  },
+  "Steffensen's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Steffensen's method</b> is an iterative method named after Johan Frederik Steffensen for numerical root-finding that is similar to the secant method and to Newton's method. <b>Steffensen's method</b> achieves a quadratic order of convergence without using derivatives, whereas the more familiar Newton's method also converges quadratically, but requires derivatives and the secant method does not require derivatives but also converges less quickly than quadratically.",
+   "missing": false,
+   "qid": "Q7606635",
+   "redirects": {
+    "Stephensen's method": []
+   },
+   "title": "Steffensen's method",
+   "wikidata": []
+  },
+  "Wilf's global bisection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wilf's global bisection algorithm</b> is a root-finding algorithm extending the idea of enclosing roots, as in the one-dimensional bisection method, to find the roots of a polynomial inside any rectangular region in  the complex plane.",
+   "missing": false,
+   "qid": "Q136483653",
+   "redirects": {
+    "Wilf's global bisection method": [],
+    "Wilf′s global bisection algorithm": [],
+    "Wilf′s global bisection method": []
+   },
+   "title": "Wilf's global bisection algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Aberth–Ehrlich method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Aitken delta-squared process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aitken's delta-squared process"
+  },
+  "Aitken extrapolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aitken's delta-squared process"
+  },
+  "Aitken method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aitken's delta-squared process"
+  },
+  "Aitken process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aitken's delta-squared process"
+  },
+  "Aitken's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aitken's delta-squared process"
+  },
+  "Attractive fixed point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Fixed-point iteration"
+  },
+  "Bisection search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bisection method"
+  },
+  "Bolzano bisection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bisection method"
+  },
+  "Ehrlich method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "False position search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Regula falsi"
+  },
+  "Fixpoint algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fixed-point iteration"
+  },
+  "Fixpoint iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fixed-point iteration"
+  },
+  "Interval bisection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bisection method"
+  },
+  "Interval halving converges linearly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bisection method"
+  },
+  "JFNK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jacobian-free Newton–Krylov method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jenkins–Traub algorithm for polynomial zeros": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Method of bisection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bisection method"
+  },
+  "Muller-Traub": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Muller's method"
+  },
+  "Newton Rhapson": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton iterations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton's method for finding a root": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton-Raphson formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton-Raphson iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton-Raphston": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton-Rapson Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton-Rapson algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton-Rhapson algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newtonian iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Newton–Raphson method for systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quasi-Newton inverse least squares method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Quasi-Newton method"
+  },
+  "Quasi-Newton least squares method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Quasi-Newton method"
+  },
+  "Raphson Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Raphson's Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Rule of false position": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Regula falsi"
+  },
+  "Secant search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Secant method"
+  },
+  "Sidi's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sidi's generalized secant method"
+  },
+  "Stephensen's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Steffensen's method"
+  },
+  "The Raphson method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method"
+  },
+  "Van Wijngaarden–Dekker–Brent method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brent's method"
+  },
+  "Variable metric method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quasi-Newton method"
+  },
+  "Variable metric methods": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quasi-Newton method"
+  },
+  "Variable-metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quasi-Newton method"
+  },
+  "binary search method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dichotomy method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "method of false assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "method of single false assumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "method of single false position": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "single false position method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

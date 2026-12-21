@@ -3,34 +3,34 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 > Any named measure of similarity or distance between two strings, including alignment scores.
 
 ## Off-by-one
-- Levenshtein distance | Levenshtein | Levenshtein edit distance | Levenshtein detailed distance | Wagner–Fischer algorithm | adist (auto)
+- Levenshtein distance | Levenshtein | Levenshtein edit distance | Levenshtein detailed distance | Wagner–Fischer algorithm | adist | Levenshtein metric (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- Hamming distance | Hamming (auto)
+- Hamming distance | Hamming | Hamming metric (auto)
 - cosine similarity | cosine | cosine distance | TF-IDF cosine similarity | TF-IDF cosine (auto)
 - Jaro-Winkler | Jaro–Winkler distance | Jaro-Winkler distance | Jaro–Winkler similarity (auto)
-- Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient | Tanimoto coefficient (auto)
-- Damerau-Levenshtein distance | Damerau–Levenshtein distance | DamerauLevenshtein (auto)
+- Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient | Tanimoto coefficient | intersection over union | IoU | Jaccard similarity coefficient | Tanimoto index | Jaccard coefficient of similarity (auto)
+- Damerau-Levenshtein distance | Damerau–Levenshtein distance | DamerauLevenshtein | Damerau–Levenshtein metric (auto)
 - Jaro | Jaro distance | Jaro similarity (auto)
 - LCSseq | Longest common subsequence | LCS (auto)
-- Sorensen-Dice coefficient | Dice-Sørensen coefficient | Dice coefficient | Sorensen-Dice | Sørensen-Dice | Dice's coefficient | Sørensen–Dice coefficient | Sorensen (auto)
+- Sorensen-Dice coefficient | Dice-Sørensen coefficient | Dice coefficient | Sorensen-Dice | Sørensen-Dice | Dice's coefficient | Sørensen–Dice coefficient | Sorensen | Dice | DSC | Sørensen index | Sørensen similarity index | Sorensen similarity index | Sorenson index | Dice similarity coefficient (auto)
 - Editex (auto)
 - Jaccard distance (auto)
 
 ## Memory leak
-- Longest common subsequence distance (auto)
+- Longest common subsequence distance | LCS distance (auto)
 - TF–IDF distance | TFIDF distance metric [ 6 ] (auto)
 
 ## Race condition
 - Needleman-Wunsch | Needleman–Wunsch algorithm | Needleman (auto)
 - Smith-Waterman | Smith–Waterman algorithm (auto)
-- Manhattan distance | Block distance or L1 distance or City block distance | Block distance | Taxicab distance (auto)
+- Manhattan distance | Block distance or L1 distance or City block distance | Block distance | Taxicab distance | Manhattan (auto)
 - Fuzzy score (auto)
 
 ## Heisenbug
-- Lee distance (auto)
+- Lee distance | Lee metric (auto)
 - Gotoh's affine-gap alignment (auto)
 - Braun-Blanquet coefficient (auto)
 - Ruzicka similarity (auto)
@@ -67,13 +67,13 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - bag distance (auto)
 - Ochiai coefficient | Ochiai-Barkman coefficient | Otsuka-Ochiai coefficient | Ochiai (auto)
 - Kulczynski coefficient (auto)
-- Bray-Curtis dissimilarity | Bray-Curtis distance (auto)
+- Bray-Curtis dissimilarity | Bray-Curtis distance | Bray–Curtis (auto)
 - soft cosine measure (auto)
 - strcmp95 (auto)
 - spectrum kernel (auto)
 - string subsequence kernel (auto)
 - greedy string tiling | GST (auto)
-- simple matching coefficient | SMC (auto)
+- simple matching coefficient | SMC | Rand similarity coefficient (auto)
 - Ratcliff/Obershelp | Gestalt pattern matching (auto)
 - Strike a Match (auto)
 - Trigram similarity (auto)

@@ -1,0 +1,77 @@
+{
+ "articles": {
+  "Backbone.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Backbone.js</b> is a JavaScript rich-client web app framework based on the model–view–controller design paradigm, intended to connect to an API over a RESTful JSON interface.  Backbone has only hard dependency, which is on one JavaScript library, Underscore.js,. jQuery can also be optionally used for the library. It is designed for developing single-page web applications, and for keeping various parts of web applications (e.g. multiple clients and the server) synchronized. Backbone was created by Jeremy Ashkenas, who is also known for CoffeeScript and Underscore.js.",
+   "missing": false,
+   "qid": "Q3736988",
+   "redirects": {
+    "Backbone JS": [],
+    "Backbonejs": [
+     "Redirects from modifications"
+    ],
+    "Backbonejs.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Backbone.js",
+   "wikidata": []
+  },
+  "Knockout.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Knockout</b> is a standalone JavaScript implementation of the model–view–viewmodel (MVVM) pattern with templates. The underlying principles are therefore:",
+   "missing": false,
+   "qid": "Q1100240",
+   "redirects": {
+    "Knockout.js": [],
+    "KnockoutJS": [
+     "Redirects from moves"
+    ],
+    "KnockoutJs": [
+     "Redirects from other capitalisations"
+    ],
+    "Knockoutjs": []
+   },
+   "title": "Knockout (web framework)",
+   "wikidata": [
+    "KnockoutJS",
+    "Knockout"
+   ]
+  }
+ },
+ "names": {
+  "Ampersand": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ampersand"
+  },
+  "Angular Redux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Redux Toolkit Query": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TEA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Tea (disambiguation)"
+  }
+ }
+}

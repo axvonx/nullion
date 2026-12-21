@@ -14,9 +14,9 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - LR parser | LR parsing (auto)
 - PEG parsing | PEG parser | Parsing expression grammar (auto)
-- CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser | CKY | CKY parser (auto)
-- simple LR parser | SLR(1) | SLR parser | Simple LR | SLR | SLR parsing (auto)
-- LALR parser | LALR(1) | LALR(1) parser | LALR parsing | LALR | LookAhead LR (auto)
+- CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser | CKY | CKY parser | CYK parsing | CKY parsing | Cocke-Kasami-Younger algorithm | Cocke-Kasami-Younger (auto)
+- simple LR parser | SLR(1) | SLR parser | Simple LR | SLR | SLR parsing | SLR(1) parsing (auto)
+- LALR parser | LALR(1) | LALR(1) parser | LALR parsing | LALR | LookAhead LR | LALR(1) parsing | look-ahead, left-to-right, rightmost derivation parser | Lookahead LR parser (auto)
 - operator-precedence parser | operator precedence parsing | Operator precedence (auto)
 - LL(*) parsing | LL(*) parser | LL star (auto)
 - LR(0) parsing | LR(0) parser | LR(0) (auto)
@@ -27,7 +27,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - Predictive parser (auto)
 
 ## Memory leak
-- Simple precedence parser | Precedence Simple (auto)
+- Simple precedence parser | Precedence Simple | Wirth-Weber precedence parser (auto)
 
 ## Race condition
 - Marpa | Marpa parser | Marpa algorithm (auto)
@@ -35,10 +35,10 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - Bounded-context parser (auto)
 - Canonical LR(1) parser | Canonical LR (auto)
 - GLL | GGLL (auto)
-- ALL(*) | basis of ANTLR 4 (auto)
+- ALL(*) | basis of ANTLR 4 | Adaptive LL(*) (auto)
 - SLL (auto)
 - Burke–Fisher error repair (auto)
-- Scannerless parsing (auto)
+- Scannerless parsing | lexerless parsing | Scannerless parser (auto)
 
 ## Heisenbug
 - tail recursive parser (auto)
@@ -52,17 +52,17 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - LR-regular parsing | LRR | LRR parsing (auto)
 - canonical LR parser | canonical LR(1) | LR(1) parser | CLR | CLR(1) | LR(1) (auto)
 - left corner parser | Left corner | Left corner parsing (auto)
-- canonical LR(1) parsing (auto)
+- canonical LR(1) parsing | CLR parser | CLR parsing (auto)
 - simple precedence parsing | Wirth-Weber precedence parsing (auto)
-- GLR parser | GLR | Generalized LR | Tomita parser | Masaru Tomita | Scannerless GLR | Generalized LR parsing | Generalised LR parsing algorithms | SGLR | SDF /SGLR | Scannerless generalized LR parsing (auto)
+- GLR parser | GLR | Generalized LR | Tomita parser | Masaru Tomita | Scannerless GLR | Generalized LR parsing | Generalised LR parsing algorithms | SGLR | SDF /SGLR | Scannerless generalized LR parsing | GLR parsing | Generalized LR parser | generalized left-to-right rightmost derivation parser (auto)
 - chart parser | chart parsing (auto)
 - recursive ascent parser | recursive ascent parsing | Recursive ascent (auto)
-- ALL(*) parsing | ALL(*) parser (auto)
+- ALL(*) parsing | ALL(*) parser | Adaptive LL(*) parsing (auto)
 - precedence climbing (auto)
 - Kasami's algorithm (auto)
 - IELR(1) parsing | IELR | IELR(1) parser | Inadequacy elimination LR (auto)
 - packrat parser | packrat parsing | Packrat (auto)
-- GLL parser | GLL parsing (auto)
+- GLL parser | GLL parsing | Generalized LL parser (auto)
 - Left-corner chart parser | Chart Left corner (auto)
 - Augmented transition network | simulates augmented recursive transition networks | Augmented transition network parser (auto)
 

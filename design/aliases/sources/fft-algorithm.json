@@ -1,0 +1,527 @@
+{
+ "articles": {
+  "Bailey's FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bailey's FFT</b> (also known as a <b>4-step FFT</b>) is a high-performance algorithm for computing the fast Fourier transform (FFT). This variation of the Cooley–Tukey FFT algorithm was originally designed for systems with hierarchical memory, as is common in modern computers, and was the first FFT algorithm in this \"out of core\" class. The algorithm treats the samples as a two dimensional matrix (thus another name, a <b>matrix FFT algorithm</b>) and executes short FFT operations on the columns and rows of the matrix, with multiplication by correction \"twiddle factors\" in between.",
+   "missing": false,
+   "qid": "Q118943846",
+   "redirects": {
+    "4-step FFT": [
+     "Redirects from alternative names"
+    ],
+    "Four-step FFT": [
+     "Redirects from alternative names"
+    ],
+    "Matrix FFT algorithm": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Bailey's FFT algorithm",
+   "wikidata": [
+    "4-step FFT"
+   ]
+  },
+  "Bruun's FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bruun's algorithm</b> is a fast Fourier transform (FFT) algorithm based on an unusual recursive polynomial-factorization approach, proposed for powers of two by G. Bruun in 1978 and generalized to arbitrary even composite sizes by H. Murakami in 1996. Because its operations involve only real coefficients until the last computation stage, it was initially proposed as a way to efficiently compute the discrete Fourier transform (DFT) of real data. Bruun's algorithm has not seen widespread use, however, as approaches based on the ordinary Cooley–Tukey FFT algorithm have been successfully adapted to real data with at least as much efficiency. Furthermore, there is evidence that Bruun's algorithm may be intrinsically less accurate than Cooley–Tukey in the face of finite numerical precision (Storn 1993).",
+   "missing": false,
+   "qid": "Q4979897",
+   "redirects": {
+    "Bruun FFT algorithm": []
+   },
+   "title": "Bruun's FFT algorithm",
+   "wikidata": []
+  },
+  "Cache-oblivious algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>cache-oblivious algorithm</b> (or cache-transcendent algorithm) is an algorithm designed to take advantage of a processor cache without having the size of the cache (or the length of the cache lines, etc.) as an explicit parameter. An <b>optimal cache-oblivious algorithm</b> is a cache-oblivious algorithm that uses the cache optimally (in an asymptotic sense, ignoring constant factors). Thus, a cache-oblivious algorithm is designed to perform well, without modification, on multiple machines with different cache sizes, or for a memory hierarchy with different levels of cache having different sizes. Cache-oblivious algorithms are contrasted with explicit <i>loop tiling</i>, which explicitly breaks a problem into blocks that are optimally sized for a given cache.",
+   "missing": false,
+   "qid": "Q5015938",
+   "redirects": {
+    "Cache oblivious": [],
+    "Cache oblivious model": [],
+    "Cache-oblivious": [],
+    "Cache-oblivious model": []
+   },
+   "title": "Cache-oblivious algorithm",
+   "wikidata": []
+  },
+  "Chirp z-transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>chirp Z-transform</b> (<b>CZT</b>) is a generalization of the discrete Fourier transform (DFT).  While the DFT samples the Z plane at uniformly-spaced points along the unit circle, the chirp Z-transform samples along spiral arcs in the Z-plane, corresponding to straight lines in the S plane.  The DFT, real DFT, and zoom DFT can be calculated as special cases of the CZT.",
+   "missing": false,
+   "qid": "Q886077",
+   "redirects": {
+    "Bluestein FFT algorithm": [],
+    "Bluestein's FFT algorithm": [
+     "Redirects from moves"
+    ],
+    "Chirp z-transform": [
+     "Redirects from other capitalisations"
+    ],
+    "Chirp z-transform algorithm": [],
+    "Chirp-Z FFT algorithm": [],
+    "Chirp-z FFT algorithm": [],
+    "Chirp-z algorithm": [],
+    "ICZT": []
+   },
+   "title": "Chirp Z-transform",
+   "wikidata": [
+    "Chirp Z-transform"
+   ]
+  },
+  "Cooley–Tukey FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cooley–Tukey algorithm</b>, named after J. W. Cooley and John Tukey, is the most common fast Fourier transform (FFT) algorithm.  It re-expresses the discrete Fourier transform (DFT) of an arbitrary composite size <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">=</mo><msub><mi>N</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><msub><mi>N</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub></mstyle></mrow></math> in terms of <i>N</i><sub>1</sub> smaller DFTs of sizes <i>N</i><sub>2</sub>, recursively, to reduce the computation time to O(<i>N</i> log <i>N</i>) for highly composite <i>N</i> (smooth numbers). Because of the algorithm's importance, specific variants and implementation styles have become known by their own names, as described below.",
+   "missing": false,
+   "qid": "Q5167446",
+   "redirects": {
+    "Cooley Tukey Algorithm": [],
+    "Cooley Tukey algorithm": [],
+    "Cooley-Tukey FFT": [],
+    "Cooley-Tukey FFT algorithm": [
+     "Redirects from modifications"
+    ],
+    "Cooley–Tukey FFT": [],
+    "Danielson-Lanczos lemma": [],
+    "Danielson–Lanczos lemma": [],
+    "Stockham FFT": [
+     "Redirects from related words",
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Cooley–Tukey FFT algorithm",
+   "wikidata": [
+    "Cooley and Tukey",
+    "Cooley–Tukey algorithm"
+   ]
+  },
+  "Cyclotomic fast Fourier transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>cyclotomic fast Fourier transform</b> is a type of fast Fourier transform algorithm over finite fields. This algorithm first decomposes a discrete Fourier transform into several circular convolutions. This then derives the discrete Fourier transform results from the circular convolution results. When applied to a discrete Fourier transform over <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi mathvariant=\"normal\">G</mi><mi mathvariant=\"normal\">F</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mi>m</mi></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, this algorithm has a very low multiplicative complexity. In practice, since there usually exist efficient algorithms for circular convolutions with specific lengths, this algorithm is very efficient.",
+   "missing": false,
+   "qid": "Q17006372",
+   "redirects": {},
+   "title": "Cyclotomic fast Fourier transform",
+   "wikidata": []
+  },
+  "Fastest Fourier Transform in the West": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Fastest Fourier Transform in the West</b> (<b>FFTW</b>) is a software library for computing discrete Fourier transforms (DFTs) developed by Matteo Frigo and Steven G. Johnson at the Massachusetts Institute of Technology.",
+   "missing": false,
+   "qid": "Q2251820",
+   "redirects": {
+    "FFTW3": []
+   },
+   "title": "Fastest Fourier Transform in the West",
+   "wikidata": [
+    "Fastest Fourier Transform in the West"
+   ]
+  },
+  "Goertzel algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Goertzel algorithm</b> is a technique in digital signal processing (DSP) for efficient evaluation of the individual terms of the discrete Fourier transform (DFT). It is useful in certain practical applications, such as recognition of dual-tone multi-frequency signaling (DTMF) tones produced by the push buttons of the keypad of a traditional analog telephone. The algorithm was first described by Gerald Goertzel in 1958.",
+   "missing": false,
+   "qid": "Q1472192",
+   "redirects": {
+    "Goertzel filter": []
+   },
+   "title": "Goertzel algorithm",
+   "wikidata": []
+  },
+  "Irrational base discrete weighted transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>irrational base discrete weighted transform</b> (<b>IBDWT</b>) is a variant of the fast Fourier transform using an irrational base; it was developed by Richard Crandall (Reed College), Barry Fagin (Dartmouth College) and Joshua Doenias (NeXT Software) in the early 1990s using Mathematica. It implies a fast, practical implementation of large-number modular multiplication on modern computers, at asymptotically 2× faster than non-modular FFT multiplication.",
+   "missing": false,
+   "qid": "Q6073530",
+   "redirects": {
+    "IBDWT": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Irrational base discrete weighted transform",
+   "wikidata": []
+  },
+  "Number-theoretic transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>discrete Fourier transform over a ring</b> generalizes the discrete Fourier transform (DFT), of a function whose values are commonly complex numbers, over an arbitrary ring.",
+   "missing": false,
+   "qid": "Q1006032",
+   "redirects": {
+    "Discrete Fourier transform (general)": [
+     "Redirects from moves"
+    ],
+    "Discrete weighted transform": [
+     "Redirects from merges"
+    ],
+    "Number theoretic transform": [],
+    "Number-theoretic transform": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "Discrete Fourier transform over a ring",
+   "wikidata": [
+    "number-theoretic transform"
+   ]
+  },
+  "Prime-factor FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>prime-factor algorithm (PFA)</b>, also called the <b>Good–Thomas algorithm</b> (1958/1963), is a fast Fourier transform (FFT) algorithm that re-expresses the discrete Fourier transform (DFT) of a size <span><i>N</i> = <i>N</i><sub>1</sub><i>N</i><sub>2</sub></span> as a two-dimensional <span><i>N</i><sub>1</sub> × <i>N</i><sub>2</sub></span> DFT, but <i>only</i> for the case where <i>N</i><sub>1</sub> and <i>N</i><sub>2</sub> are relatively prime. These smaller transforms of size <i>N</i><sub>1</sub> and <i>N</i><sub>2</sub> can then be evaluated by applying PFA recursively or by using some other FFT algorithm.",
+   "missing": false,
+   "qid": "Q7243214",
+   "redirects": {
+    "Prime-factor FFT algorithm.": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Prime-factor FFT algorithm",
+   "wikidata": [
+    "Prime Factor Algorithm",
+    "PFA",
+    "Good–Thomas Algorithm"
+   ]
+  },
+  "Rader's FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rader's algorithm</b> (1968), named for Charles M. Rader of MIT Lincoln Laboratory, is a fast Fourier transform (FFT) algorithm that computes the discrete Fourier transform (DFT) of prime sizes by re-expressing the DFT as a cyclic convolution (the other algorithm for FFTs of prime sizes, Bluestein's algorithm, also works by rewriting the DFT as a convolution).",
+   "missing": false,
+   "qid": "Q7280126",
+   "redirects": {
+    "Rader FFT algorithm": []
+   },
+   "title": "Rader's FFT algorithm",
+   "wikidata": []
+  },
+  "Schönhage–Strassen algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Schönhage–Strassen algorithm</b> is an asymptotically fast multiplication algorithm for large integers, published by Arnold Schönhage and Volker Strassen in 1971. It works by recursively applying fast Fourier transform (FFT) over the integers modulo <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msup><mo stretchy=\"false\">+</mo><mn>1</mn></mstyle></mrow></math>. The run-time bit complexity to multiply two <span>n</span>-digit numbers using the algorithm is <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">⋅</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">⋅</mo><mi>log</mi><mo>⁡</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> in big <span>O</span> notation.",
+   "missing": false,
+   "qid": "Q1938391",
+   "redirects": {
+    "Schoenhage Strassen": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schoenhage-Strassen algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schoenhage-strassen": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schonhage Strassen": [],
+    "Schonhage algorithm": [],
+    "Schonhage-Strassen": [],
+    "Schonhage-Strassen algorithm": [],
+    "Schonhage-Strassen multiplication": [],
+    "Schonhage-strassen": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schonhage–Strassen algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schönhage Strassen": [],
+    "Schönhage Strassen algorithm": [],
+    "Schönhage algorithm": [],
+    "Schönhage-Strassen": [],
+    "Schönhage-Strassen algorithm": [
+     "Redirects from modifications"
+    ],
+    "Schönhage-Strassen multiplication": [],
+    "Schönhage-strassen": []
+   },
+   "title": "Schönhage–Strassen algorithm",
+   "wikidata": []
+  },
+  "Sliding DFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In digital signal processing, the <b>sliding discrete Fourier transform</b> (<b>sliding DFT</b> or <b>SDFT</b>) is a recursive algorithm for computing a sequence of discrete Fourier transforms on overlapping data windows. Successive windows differ by only one sample, so the transform for the new window can be obtained by updating the transform of the previous window rather than recomputing it from scratch.",
+   "missing": false,
+   "qid": "Q96405843",
+   "redirects": {
+    "Sliding discrete Fourier transform": [
+     "Redirects from long names"
+    ],
+    "Sliding windowed infinite Fourier transform": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Sliding DFT",
+   "wikidata": [
+    "sDFT",
+    "sliding discrete Fourier transform"
+   ]
+  },
+  "Vector-radix FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>vector-radix FFT algorithm</b>, is a multidimensional fast Fourier transform (FFT) algorithm, which is a generalization of the ordinary Cooley–Tukey FFT algorithm that divides the transform dimensions by arbitrary radices. It breaks a multidimensional (MD) discrete Fourier transform (DFT) down into successively smaller MD DFTs until, ultimately, only trivial MD DFTs need to be evaluated.",
+   "missing": false,
+   "qid": "Q28136083",
+   "redirects": {},
+   "title": "Vector-radix FFT algorithm",
+   "wikidata": []
+  },
+  "Winograd FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>fast Fourier transform</b> (<b>FFT</b>) is an algorithm that computes the discrete Fourier transform (DFT), or its inverse (IDFT), of a sequence. A Fourier transform converts a signal from its original domain (often time or space) to a representation in the frequency domain and vice versa.",
+   "missing": false,
+   "qid": "Q623950",
+   "redirects": {
+    "Applications of the fast Fourier transform": [
+     "Redirects to sections"
+    ],
+    "Approximations of the fast Fourier transform": [
+     "Redirects to sections"
+    ],
+    "Arithmetic complexity of the discrete Fourier transform": [],
+    "Arithmetic complexity of the discrete fourier transform": [
+     "Redirects from other capitalisations"
+    ],
+    "FFT": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "FFT algorithm": [],
+    "FFT complexity": [],
+    "Fast Fourier": [
+     "Redirects from short names"
+    ],
+    "Fast Fourier Transform": [
+     "Redirects from other capitalisations"
+    ],
+    "Fast Fourier Transforms": [],
+    "Fast fourier": [],
+    "Fast fourier transform": [
+     "Redirects from other capitalisations"
+    ],
+    "IFFT": [],
+    "Interaction algorithm": [
+     "Redirects to related topics"
+    ],
+    "Inverse fast fourier transform": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Multidimensional fast Fourier transform": [
+     "Redirects to sections"
+    ],
+    "Row-column FFT algorithm": [
+     "Redirects to sections"
+    ],
+    "Winograd FFT algorithm": []
+   },
+   "title": "Fast Fourier transform",
+   "wikidata": [
+    "FFT",
+    "fast Fourier transformation"
+   ]
+  }
+ },
+ "names": {
+  "4-step FFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bailey's FFT algorithm"
+  },
+  "CPSR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CPSR"
+  },
+  "Cache oblivious model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cache-oblivious algorithm"
+  },
+  "Cooley and Tukey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DIF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DIF"
+  },
+  "DIT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DIT"
+  },
+  "Danielson-Lanczos lemma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cooley–Tukey FFT algorithm"
+  },
+  "Gentleman-Sande": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Goertzel filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goertzel algorithm"
+  },
+  "Hexagonal FFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ICZT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chirp Z-transform"
+  },
+  "Nussbaumer polynomial transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SFT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SFT"
+  },
+  "SRFFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSA"
+  },
+  "Schoenhage Strassen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Schönhage–Strassen algorithm"
+  },
+  "Schoenhage-Strassen algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Schönhage–Strassen algorithm"
+  },
+  "Schönhage algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Schönhage–Strassen algorithm"
+  },
+  "Schönhage-Strassen multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Schönhage–Strassen algorithm"
+  },
+  "matrix FFT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bailey's FFT algorithm"
+  },
+  "optimal cache-oblivious algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "radix-16": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "radix-5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "radix-7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "radix-8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sliding discrete Fourier transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Sliding DFT"
+  }
+ }
+}

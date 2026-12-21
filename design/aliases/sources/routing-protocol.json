@@ -1,5 +1,395 @@
 {
  "articles": {
+  "Ad hoc On-Demand Distance Vector Routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ad hoc On-Demand Distance Vector</b> (<b>AODV</b>) <b>Routing</b> is a routing protocol for mobile ad hoc networks (MANETs) and other wireless ad hoc networks. It was jointly developed by Charles Perkins (Sun Microsystems) and Elizabeth Royer (now Elizabeth Belding) (University of California, Santa Barbara) and was first published in the ACM 2nd IEEE Workshop on Mobile Computing Systems and Applications in February 1999.",
+   "missing": false,
+   "qid": "Q345335",
+   "redirects": {
+    "AODV": [
+     "Redirects from initialisms"
+    ],
+    "Ad hoc On-demand Distance Vector": [],
+    "Ad-hoc On-demand Distance Vector": []
+   },
+   "title": "Ad hoc On-Demand Distance Vector Routing",
+   "wikidata": []
+  },
+  "AppleTalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AppleTalk</b> is a discontinued proprietary suite of networking protocols developed by Apple Computer for their Macintosh computers. AppleTalk includes a number of features that allow local area networks to be connected with no prior setup or the need for a centralized router or server of any sort. Connected AppleTalk-equipped systems automatically assign addresses, update the distributed namespace, and configure any required inter-networking routing.",
+   "missing": false,
+   "qid": "Q200606",
+   "redirects": {
+    "AARP probe packet": [],
+    "AARP probe packets": [],
+    "Apple Address Resolution Protocol": [],
+    "Apple Address Resolution Protocol probe packet": [],
+    "Apple Address Resolution Protocol probe packets": [],
+    "Apple talk": [],
+    "AppleBus": [],
+    "AppleNet": [],
+    "AppleTalk Address Resolution Protocol": [
+     "Redirects to sections"
+    ],
+    "AppleTalk Address Resolution Protocol probe packet": [],
+    "AppleTalk Address Resolution Protocol probe packets": [],
+    "AppleTalk Echo Protocol": [
+     "Redirects to sections"
+    ],
+    "AppleTalk Session Protocol": [],
+    "AppleTalk Transport Protocol": [],
+    "AppleTalk address resolution protocol": [],
+    "Appletalk": [
+     "Redirects from miscapitalisations"
+    ],
+    "EtherTalk": [
+     "Redirects to sections"
+    ],
+    "Name Binding Protocol": [],
+    "Routing Table Maintenance Protocol": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "TokenTalk": [],
+    "Zone Information Protocol": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "AppleTalk",
+   "wikidata": []
+  },
+  "Associativity-based routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Associativity-based routing</b> (commonly known as <b>ABR</b>) is a mobile routing protocol invented for wireless ad hoc networks, also known as mobile ad hoc networks (MANETs) and wireless mesh networks. ABR was invented in 1993, filed for a U.S. patent in 1996, and granted the patent in 1999. ABR was invented by Chai Keong Toh while doing his Ph.D. at Cambridge University.",
+   "missing": false,
+   "qid": "Q28456344",
+   "redirects": {
+    "Associativity-Based Routing": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Associativity-based routing",
+   "wikidata": [
+    "ABR"
+   ]
+  },
+  "Augmented tree-based routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Augmented tree-based routing (ATR)</b> protocol, first proposed in 2007, is a multi-path DHT-based routing protocol for scalable networks. ATR resorts to an augmented tree-based address space structure and a hierarchical multi-path routing protocol in order to gain scalability and good resilience against node failure/mobility and link congestion/instability.",
+   "missing": false,
+   "qid": "Q4820450",
+   "redirects": {
+    "Augmented Tree-based Routing": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Augmented tree-based routing",
+   "wikidata": []
+  },
+  "Babel (protocol)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Babel</b> routing protocol is a distance-vector routing protocol for Internet Protocol packet-switched networks that is designed to be robust and efficient on both wireless mesh networks and wired networks.  Babel is described in RFC 8966.",
+   "missing": false,
+   "qid": "Q797622",
+   "redirects": {},
+   "title": "Babel (protocol)",
+   "wikidata": []
+  },
+  "Border Gateway Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Border Gateway Protocol</b> (<b>BGP</b>) is a standardized exterior gateway protocol designed to exchange routing and reachability information among autonomous systems (AS) on the Internet. BGP is classified as a path-vector routing protocol, and it makes routing decisions based on paths, network policies, or rule-sets configured by a network administrator.",
+   "missing": false,
+   "qid": "Q11155",
+   "redirects": {
+    "512K": [
+     "Redirects from moves"
+    ],
+    "512K Day": [
+     "Redirects from moves"
+    ],
+    "512K day": [],
+    "512k day": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "AS TRANS": [
+     "Redirects from technical names"
+    ],
+    "AS23456": [
+     "Redirects from technical names"
+    ],
+    "BGP": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "BGP announcement": [],
+    "BGP communities": [],
+    "BGP confederation": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "BGP prefix": [],
+    "BGP prefixes": [],
+    "BGP routes": [],
+    "BGP session": [],
+    "BGP4": [],
+    "Bgp": [],
+    "Bgp injection": [],
+    "Border Gateway Protocol (BGP)": [],
+    "Border gateway protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "EBGP": [
+     "Redirects from initialisms"
+    ],
+    "Ebgp": [],
+    "Exterior Border Gateway Protocol": [],
+    "External BGP": [],
+    "External Border Gateway Protocol": [],
+    "External border gateway protocol": [
+     "Redirects from moves"
+    ],
+    "Gated daemon": [],
+    "IBGP": [
+     "Redirects from initialisms"
+    ],
+    "Ibgp": [],
+    "Interior Border Gateway Protocol": [],
+    "Internal BGP": [],
+    "Internal Border Gateway Protocol": [],
+    "Internal border gateway protocol": [
+     "Redirects from moves"
+    ],
+    "LOCAL PREF": [
+     "Redirects from subtopics"
+    ],
+    "Multi exit discriminator": [],
+    "Route reflection": [],
+    "Route reflector": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Three-napkin protocol": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Border Gateway Protocol",
+   "wikidata": [
+    "BGP"
+   ]
+  },
+  "CBRP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CBRP</b>, or <b>Cluster Based Routing Protocol</b>, is a routing protocol for wireless mesh networks. CBRP was originally designed in mid 1998 by the National University of Singapore and subsequently published as an Internet Draft in August 1998. CBRP is one of the earlier hierarchical ad-hoc routing protocols. In CBRP, nodes dynamically form clusters to maintain structural routing support and to minimize excessive discovery traffic typical for ad-hoc routing.",
+   "missing": false,
+   "qid": "Q60741252",
+   "redirects": {
+    "Cluster Based Routing Protocol": []
+   },
+   "title": "CBRP",
+   "wikidata": []
+  },
+  "Collection Tree Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Collection Tree Protocol</b> (CTP) is a routing protocol for wireless sensor networks.  It is used for transferring data from one or more sensors to one or more root nodes.",
+   "missing": false,
+   "qid": "Q5146091",
+   "redirects": {},
+   "title": "Collection Tree Protocol",
+   "wikidata": []
+  },
+  "DECnet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DECnet</b> is a suite of network protocols created by Digital Equipment Corporation. Originally released in 1975 in order to connect two PDP-11 minicomputers, it evolved into one of the first peer-to-peer network architectures, thus transforming DEC into a networking powerhouse in the 1980s. Initially built with three layers, it later (1982) evolved into a seven-layer OSI-compliant networking protocol.",
+   "missing": false,
+   "qid": "Q1152931",
+   "redirects": {
+    "DECNET": [
+     "Redirects from other capitalisations"
+    ],
+    "DECNet": [
+     "Redirects from other capitalisations"
+    ],
+    "DIGITAL Network Architecture": [],
+    "Decnet": [
+     "Redirects from other capitalisations"
+    ],
+    "Digital Ethernet Local Network Interconnect": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "File Access Listener": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Replacement DELNI": []
+   },
+   "title": "DECnet",
+   "wikidata": []
+  },
+  "DREAM (protocol)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DREAM</b> is an ad hoc location-based routing protocol. DREAM stands for Distance Routing Effect Algorithm for Mobility.",
+   "missing": false,
+   "qid": "Q5206043",
+   "redirects": {},
+   "title": "DREAM (protocol)",
+   "wikidata": []
+  },
+  "DSRFLOW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DSRFLOW</b>, the Flow-State extensions to Dynamic Source Routing (DSR), are a set of extensions that provide all of the benefits of source routing, without most of the per-packet overhead that is associated with source routing. It works by allowing most packets to be sent without a source route header, thus substantially reducing overhead. Indeed, one of the disadvantages of DSR was that the longer the source route of the packet was, the bigger the packet header became. The technique used is called <b>implicit source routing</b>. Flow state extensions to DSR were first described in \"Implicit Source Routes for On-Demand Ad Hoc Network Routing\" by Yih-Chun Hu and David B. Johnson (2001).",
+   "missing": false,
+   "qid": "Q5206182",
+   "redirects": {},
+   "title": "DSRFLOW",
+   "wikidata": []
+  },
+  "DYMO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>DYMO</b> routing protocol is successor to the popular Ad hoc On-Demand Distance Vector (AODV) Routing protocol and shares many of its benefits. It is, however, slightly easier to implement and designed with future enhancements in mind.",
+   "missing": false,
+   "qid": "Q5206849",
+   "redirects": {},
+   "title": "DYMO",
+   "wikidata": []
+  },
+  "Destination-Sequenced Distance Vector routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Destination-Sequenced Distance-Vector Routing (DSDV)</b> is a table-driven routing scheme for ad hoc mobile networks based on the Bellman–Ford algorithm. It was developed by C. Perkins and P. Bhagwat in 1994. The main contribution of the algorithm was to solve the routing loop problem. Each entry in the routing table contains a sequence number, the sequence numbers are generally even if a link is present; else, an odd number is used. The number is generated by the destination, and the emitter needs to send out the next update with this number. Routing information is distributed between nodes by sending <i>full dumps</i> infrequently and smaller incremental updates more frequently.",
+   "missing": false,
+   "qid": "Q3700557",
+   "redirects": {
+    "DSDV": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Destination-Sequenced Distance Vector routing",
+   "wikidata": []
+  },
+  "Distance Vector Multicast Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Distance Vector Multicast Routing Protocol</b> (<b>DVMRP</b>), defined in RFC 1075, is a routing protocol used to share information between routers to facilitate the transportation of IP multicast packets among networks. It formed the basis of the Internet's historic multicast backbone, Mbone.",
+   "missing": false,
+   "qid": "Q1229379",
+   "redirects": {
+    "DVMRP": [
+     "Redirects from initialisms"
+    ],
+    "Distance vector multicast routing protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Dvmrp": []
+   },
+   "title": "Distance Vector Multicast Routing Protocol",
+   "wikidata": [
+    "DVMRP"
+   ]
+  },
+  "Dynamic Source Routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dynamic source routing</b> (<b>DSR</b>) is a routing protocol for wireless mesh networks.  It is similar to AODV in that it forms a route on-demand when a transmitting node requests one.  However, it uses source routing instead of relying on the routing table at each intermediate device.",
+   "missing": false,
+   "qid": "Q1268903",
+   "redirects": {},
+   "title": "Dynamic Source Routing",
+   "wikidata": []
+  },
+  "Enhanced Interior Gateway Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Enhanced Interior Gateway Routing Protocol</b> (<b>EIGRP</b>) is an advanced distance-vector routing protocol that is used on a computer network for automating routing decisions and configuration. The protocol was designed by Cisco Systems as a proprietary protocol, available only on Cisco routers. In 2013, Cisco permitted other vendors to freely implement a limited version of EIGRP with some of its associated features such as High Availability (HA), while withholding other EIGRP features such as EIGRP stub, needed for DMVPN and large-scale campus deployment. Information needed for implementation was published with informational status as RFC 7868 in 2016, which did not advance to Internet Standards Track level, and allowed Cisco to retain control of the EIGRP protocol.",
+   "missing": false,
+   "qid": "Q1091139",
+   "redirects": {
+    "EIGRP": [
+     "Redirects from initialisms"
+    ],
+    "Enhanced igrp": [],
+    "Enhanced interior gateway routing protocol": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Enhanced Interior Gateway Routing Protocol",
+   "wikidata": [
+    "EIGRP"
+   ]
+  },
+  "EraMobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EraMobile</b> (Epidemic-based Reliable and Adaptive Multicast for Mobile ad hoc networks) is a bio-inspired reliable multicast protocol targeting mission critical ad hoc networks. EraMobile supports group applications that require high reliability and low overhead with loose delivery time constraints. The protocol aims to deliver multicast data with maximum reliability and minimal network overhead under adverse network conditions.",
+   "missing": false,
+   "qid": "Q5384770",
+   "redirects": {},
+   "title": "EraMobile",
+   "wikidata": []
+  },
+  "Etch (protocol)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Etch</b> was an open-source, cross-platform framework for building network services, first announced  in May 2008 by Cisco Systems. Etch encompasses a service description language, a compiler, and a number of language bindings. It is intended to supplement SOAP and CORBA as methods of communicating between networked pieces of software, especially where there is an emphasis on portability, transport independence, small size, and high performance. Etch was designed to be incorporated into existing applications and systems, enabling a transition to a service-oriented architecture. It was derived from work on the Cisco Unified Application Environment, the product acquired by Cisco as part of the Metreos acquisition.",
+   "missing": false,
+   "qid": "Q1370963",
+   "redirects": {},
+   "title": "Etch (protocol)",
+   "wikidata": []
+  },
+  "ExOR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Extremely Opportunistic Routing (ExOR)</b> is a combination of routing protocol and media access control for a wireless ad hoc network, invented by Sanjit Biswas and Robert Morris of the MIT Artificial Intelligence Laboratory, and described in a 2005 paper.",
+   "missing": false,
+   "qid": "Q5419145",
+   "redirects": {
+    "ExOR (wireless network protocol)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "ExOR",
+   "wikidata": []
+  },
+  "Exterior Gateway Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Exterior Gateway Protocol</b> (<b>EGP</b>) was a routing protocol used to connect different autonomous systems on the Internet from the mid-1980s until the mid-1990s, when it was replaced by Border Gateway Protocol (BGP).",
+   "missing": false,
+   "qid": "Q1385050",
+   "redirects": {},
+   "title": "Exterior Gateway Protocol",
+   "wikidata": [
+    "EGP"
+   ]
+  },
+  "Fisheye State Routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fisheye State Routing</b> (FSR) is a proposal for an implicit hierarchical routing protocol targeted to ad hoc networks. The basic principles of FSR are shared with other proactive, link-state routing protocols. Fisheye state routing, along with hierarchical state routing, was introduced and their relative performances modelled by simulation by Iwata et al. (1999). In proactive link-state protocols every network node constantly updates a topology map that makes it possible to compute the shortest path (and thus the next hop) to any destination in the network. The originality of FSR is inspired by the \"fisheye\" technique to reduce the size of information required to represent network graph data: The eye of a fish captures with high detail the pixels near the focal point, while the detail decreases as the distance from the focal point increases.",
+   "missing": false,
+   "qid": "Q17119265",
+   "redirects": {},
+   "title": "Fisheye State Routing",
+   "wikidata": []
+  },
   "Gateway-to-Gateway Protocol": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -13,6 +403,500 @@
    "title": "Gateway-to-Gateway Protocol",
    "wikidata": [
     "GGP"
+   ]
+  },
+  "Greedy Perimeter Stateless Routing in Wireless Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Greedy Perimeter Stateless Routing in Wireless Networks</b> (GPSR) is a routing protocol for mobile ad-hoc networks. It was developed by B. Karp. It uses a greedy algorithm to do the routing and orbits around a perimeter.",
+   "missing": false,
+   "qid": "Q1544540",
+   "redirects": {
+    "GPSR": []
+   },
+   "title": "Greedy Perimeter Stateless Routing in Wireless Networks",
+   "wikidata": []
+  },
+  "Hazy Sighted Link State Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hazy-Sighted Link State Routing Protocol</b> (<b>HSLS</b>) is a wireless mesh network routing protocol being developed by the CUWiN Foundation.  This is an algorithm allowing computers communicating via digital radio in a mesh network to forward messages to computers that are out of reach of direct radio contact. Its network overhead is theoretically optimal, utilizing both proactive and reactive link-state routing to limit network updates in space and time. Its inventors believe it is a more efficient protocol to route wired networks as well.  HSLS was invented by researchers at BBN Technologies.",
+   "missing": false,
+   "qid": "Q5688460",
+   "redirects": {
+    "Hazy-Sighted Link State Routing Protocol": []
+   },
+   "title": "Hazy Sighted Link State Routing Protocol",
+   "wikidata": [
+    "HSLS"
+   ]
+  },
+  "Hybrid Wireless Mesh Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hybrid Wireless Mesh Protocol</b> (<b>HWMP</b>), part of IEEE 802.11s, is a basic routing protocol for a wireless mesh network.  It is based on Ad hoc On-Demand Distance Vector (AODV) Routing (RFC 3561) and tree-based routing.  It relies on a Peer Link Management protocol by which each Mesh Point discovers and tracks neighboring nodes.  If any of these are connected to a wired backhaul, there is no need for HWMP, which selects paths from those assembled by compiling all mesh point peers into one composite map.",
+   "missing": false,
+   "qid": "Q5953152",
+   "redirects": {
+    "HWMP": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Hybrid Wireless Mesh Protocol",
+   "wikidata": [
+    "HWMP"
+   ]
+  },
+  "IPv6 Routing Protocol for Low-Power and Lossy Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Routing Protocol for Low-Power and Lossy Networks</b> (RPL) is a routing protocol for wireless networks with low power consumption and generally susceptible to packet loss. It is a proactive protocol based on distance vectors and operates on IEEE 802.15.4,  optimized for multi-hop and many-to-one communication, but also supports one-to-one messages.",
+   "missing": false,
+   "qid": "Q60746608",
+   "redirects": {
+    "RPL (IPv6 Routing Protocol for LLNs)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "IPv6 Routing Protocol for Low-Power and Lossy Networks",
+   "wikidata": []
+  },
+  "IS-IS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intermediate System to Intermediate System </b> (<b>IS-IS</b>, also written <b>ISIS</b>) is a link-state interior gateway protocol (IGP), typically deployed within a single autonomous system, and is used in large enterprise and service-provider networks to exchange routing information. The IS-IS protocol is defined in ISO/IEC 10589:2002 as an international standard in the Open Systems Interconnection (OSI) model.",
+   "missing": false,
+   "qid": "Q1165964",
+   "redirects": {
+    "ISO 10589": [],
+    "Intermediate System to Intermediate System": [],
+    "Intermediate System to Intermediate System Intra-domain Routing Protocol": [],
+    "Intermediate system to intermediate system": []
+   },
+   "title": "IS-IS",
+   "wikidata": [
+    "IS-IS"
+   ]
+  },
+  "Interior Gateway Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Interior Gateway Routing Protocol</b> (<b>IGRP</b>) is a distance vector interior gateway protocol (IGP) developed by Cisco. It is used by routers to exchange routing data within an autonomous system.",
+   "missing": false,
+   "qid": "Q784844",
+   "redirects": {
+    "IGRP": [
+     "Redirects from initialisms"
+    ],
+    "Interior gateway routing protocol": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Interior Gateway Routing Protocol",
+   "wikidata": [
+    "IGRP"
+   ]
+  },
+  "Internetwork Packet Exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internetwork Packet Exchange</b> (<b>IPX</b>) is the network-layer protocol in the IPX/SPX protocol suite. IPX is derived from Xerox Network Systems' IDP. It also has the ability to act as a transport layer protocol. The IPX/SPX protocol suite was used by Novell's network operating system, NetWare, from the late 1980s through the late 1990s.",
+   "missing": false,
+   "qid": "Q855158",
+   "redirects": {
+    "IPX": [
+     "Redirects from initialisms",
+     "Redirects from moves",
+     "Redirects mentioned in hatnotes"
+    ]
+   },
+   "title": "Internetwork Packet Exchange",
+   "wikidata": [
+    "Internetwork Packet Exchange"
+   ]
+  },
+  "Locator/Identifier Separation Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Locator/ID Separation Protocol</b> (<b>LISP</b>) is a \"map-and-encapsulate\" protocol which is developed by the Internet Engineering Task Force LISP Working Group. The basic idea behind the separation is that the Internet architecture combines two functions, routing locators (where a client is attached to the network) and identifiers (who the client is) in one number space: the IP address. LISP supports the separation of the IPv4 and IPv6 address space following a network-based map-and-encapsulate scheme (RFC 1955). In LISP, both identifiers and locators can be IP addresses or arbitrary elements like a set of GPS coordinates or a MAC address.",
+   "missing": false,
+   "qid": "Q907146",
+   "redirects": {},
+   "title": "Locator/Identifier Separation Protocol",
+   "wikidata": [
+    "LISP",
+    "Locator/ID Separation Protocol"
+   ]
+  },
+  "Low-energy adaptive clustering hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Low-energy adaptive clustering hierarchy (\"LEACH\")</b> is a TDMA-based MAC protocol which is integrated with clustering and a simple routing protocol in wireless sensor networks (WSNs). The goal of LEACH is to lower the energy consumption required to create and maintain clusters in order to improve the life time of a wireless sensor network.",
+   "missing": false,
+   "qid": "Q6692849",
+   "redirects": {
+    "Low Energy Adaptive Clustering Hierarchy": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Low-energy adaptive clustering hierarchy",
+   "wikidata": []
+  },
+  "Multicast Source Discovery Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multicast Source Discovery Protocol</b> (<b>MSDP</b>) is a Protocol Independent Multicast (PIM) family multicast routing protocol defined by Experimental RFC 3618. Despite becoming the IPv4 de facto standard for inter-domain multicast, development of the protocol stopped in 2006 and it was decided by the authors not to proceed with making it a proposed standard.  MSDP interconnects multiple IPv4 PIM Sparse-Mode (PIM-SM) domains which enables PIM-SM to have Rendezvous Point (RP) redundancy and inter-domain multicasting RFC 4611.",
+   "missing": false,
+   "qid": "Q6934586",
+   "redirects": {
+    "MSDP": [
+     "Redirects from initialisms"
+    ],
+    "Msdp": []
+   },
+   "title": "Multicast Source Discovery Protocol",
+   "wikidata": [
+    "MSDP"
+   ]
+  },
+  "Multipath On-demand Routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Multipath On-demand Routing</b> (MOR) protocol is a protocol to connect nodes in wireless sensor networks.  It is an ad hoc routing protocol which is reactive or on-demand, meaning that it establishes routes as needed.  The advantage of this approach is obvious if only a few routes are needed, since the routing overhead is less compared to the proactive approach of establishing routes whether or not they are needed.  The disadvantage of on-demand establishment of routes is that connections take more time if the route needs to be established.",
+   "missing": false,
+   "qid": "Q6934839",
+   "redirects": {},
+   "title": "Multipath On-demand Routing",
+   "wikidata": []
+  },
+  "Narada multicast protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Narada multicast protocol</b> is a set of specifications which can be used to implement overlay multicast functionality on computer networks.",
+   "missing": false,
+   "qid": "Q6965262",
+   "redirects": {},
+   "title": "Narada multicast protocol",
+   "wikidata": []
+  },
+  "NetWare Link Services Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetWare Link Services Protocol</b> (NLSP) is a routing protocol for Internetwork Packet Exchange based on the Intermediate-System-to-Intermediate-System (IS-IS) protocol developed by the International Organization for Standardization (ISO).  NLSP enables NetWare servers to exchange routing and service information without the high broadcast overhead generated by Routing Information Protocol and Service Advertising Protocol.  Instead of periodically retransmitting its information every few minutes like RIP and SAP, NLSP only transmits every two hours, or when there is a change in a route or service, making it much more suitable for use over a wide area network.",
+   "missing": false,
+   "qid": "Q1978565",
+   "redirects": {},
+   "title": "NetWare Link Services Protocol",
+   "wikidata": []
+  },
+  "ODMRP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In wireless networking, <b>On-Demand Multicast Routing Protocol</b> is a protocol for routing multicast and unicast traffic throughout Ad hoc wireless mesh networks.",
+   "missing": false,
+   "qid": "Q3347532",
+   "redirects": {},
+   "title": "ODMRP",
+   "wikidata": []
+  },
+  "On Demand Routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>On-Demand Routing (\"ODR\")</b> is an enhancement to Cisco Discovery Protocol (CDP), a protocol used to discover other Cisco devices on either broadcast or non-broadcast media.",
+   "missing": false,
+   "qid": "Q7090950",
+   "redirects": {
+    "On-demand routing protocol": []
+   },
+   "title": "On Demand Routing",
+   "wikidata": []
+  },
+  "Open Shortest Path First": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Open Shortest Path First</b> (<b>OSPF</b>) is a routing protocol for Internet Protocol (IP) networks. It uses a link state routing (LSR) algorithm and falls into the group of interior gateway protocols (IGPs), operating within a single autonomous system (AS).",
+   "missing": false,
+   "qid": "Q220169",
+   "redirects": {
+    "ASBR": [],
+    "Area Border Router": [],
+    "Autonomous system boundary router": [],
+    "Backup Designated Router": [],
+    "Database description": [],
+    "Database descriptor": [],
+    "Designated router": [],
+    "Internal router": [],
+    "LSAck": [],
+    "Link state acknowledgement": [],
+    "Link state request": [],
+    "Link state update": [],
+    "MOSPF": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Multicast Open Shortest Path First": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Multiport open shortest path first": [],
+    "Not-so-stubby area": [],
+    "OSPF": [
+     "Redirects from initialisms"
+    ],
+    "OSPF DBD": [],
+    "OSPF LSAck": [],
+    "OSPF LSR": [],
+    "OSPF database description": [],
+    "OSPF database descriptor": [],
+    "OSPF hello": [],
+    "OSPF link state acknowledgement": [],
+    "OSPF link state request": [],
+    "OSPF link state update": [],
+    "OSPF-TE": [],
+    "OSPFv2": [],
+    "OSPFv3": [],
+    "Open shortest path first": [
+     "Redirects from other capitalisations"
+    ],
+    "Ospf": []
+   },
+   "title": "Open Shortest Path First",
+   "wikidata": [
+    "OSPF",
+    "OSPFIGP"
+   ]
+  },
+  "Optimized Link State Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Optimized Link State Routing Protocol</b> (<b>OLSR</b>) is an IP routing protocol for wireless ad hoc networks.  OLSR is a proactive link-state routing protocol, which uses <i>hello</i> and <i>topology control</i> (TC) messages to discover and then disseminate link state information throughout the mobile ad hoc network.  Individual nodes use this topology information to compute next hop destinations for all nodes in the network using shortest hop forwarding paths.",
+   "missing": false,
+   "qid": "Q1368373",
+   "redirects": {
+    "Multipoint relay": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "OLSR": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "OSLR": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Olsrd": [],
+    "Optimized Link State Routing protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Optimized link state routing protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Optimized link-state routing protocol": []
+   },
+   "title": "Optimized Link State Routing Protocol",
+   "wikidata": [
+    "OSLR",
+    "OLSR"
+   ]
+  },
+  "Order One Network Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>OrderOne MANET Routing Protocol</b> is an algorithm for computers communicating by digital radio in a mesh network to find each other, and send messages to each other along a reasonably efficient path. It was designed for, and promoted as working with wireless mesh networks.",
+   "missing": false,
+   "qid": "Q7100423",
+   "redirects": {
+    "OORP": []
+   },
+   "title": "Order One Network Protocol",
+   "wikidata": []
+  },
+  "PAROLI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PAROLI</b> is a proprietary protocol used inside a multi-shelf Carrier Routing System from Cisco and stands for \"<b>parallel optical link</b>.\"",
+   "missing": false,
+   "qid": "Q7118220",
+   "redirects": {},
+   "title": "PAROLI",
+   "wikidata": []
+  },
+  "Private Network-to-Network Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Private Network-to-Network Interface</b> (<b>PNNI</b>) is a link-state routing protocol used in Asynchronous Transfer Mode (ATM) networks. PNNI is similar to the Open Shortest Path First (OSPF) used for IP routing.",
+   "missing": false,
+   "qid": "Q3888133",
+   "redirects": {
+    "PNNI": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Private Network-to-Network Interface",
+   "wikidata": [
+    "Private Network-to-Network Interface over IP",
+    "PNNI over IP",
+    "PNNI"
+   ]
+  },
+  "Protocol Independent Multicast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Protocol-Independent Multicast</b> (<b>PIM</b>) is a family of multicast routing protocols for Internet Protocol (IP) networks that provide one-to-many and many-to-many distribution of data over a LAN, WAN or the Internet.  It is termed <i>protocol-independent</i> because PIM does not include its own topology discovery mechanism, but instead uses routing information supplied by other routing protocols. PIM is not dependent on a specific unicast routing protocol; it can make use of any unicast routing protocol in use on the network. PIM does not build its own routing tables. PIM uses the unicast routing table for reverse-path forwarding.",
+   "missing": false,
+   "qid": "Q782752",
+   "redirects": {
+    "Dense multicast": [
+     "Redirects to sections"
+    ],
+    "PIM Dense Mode": [],
+    "PIM Sparse Mode": [],
+    "PIM-DM": [],
+    "PIM-SM": [],
+    "Pim sparse": [],
+    "Protocol Independent Multicast": [
+     "Redirects from moves"
+    ],
+    "Sparse multicast": []
+   },
+   "title": "Protocol-Independent Multicast",
+   "wikidata": [
+    "PIM"
+   ]
+  },
+  "RIPng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Routing Information Protocol</b> (<b>RIP</b>) is one of the oldest distance-vector routing protocols which employs the hop count as a routing metric. RIP prevents routing loops by implementing a limit on the number of hops allowed in a path from source to destination. The largest number of hops allowed for RIP is 15, which limits the size of networks that RIP can support.",
+   "missing": false,
+   "qid": "Q207580",
+   "redirects": {
+    "BSD RIP": [],
+    "Comparing RIP v1 and v2": [],
+    "RIP1": [],
+    "RIP2": [],
+    "RIPng": [
+     "Redirects to sections"
+    ],
+    "RIPv1": [],
+    "RIPv2": [],
+    "RIPv6": [],
+    "Routed daemon": [],
+    "Router Information Protocol": [],
+    "Routing information protocol": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Routing Information Protocol",
+   "wikidata": [
+    "RIP"
+   ]
+  },
+  "Routing Information Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Routing Information Protocol</b> (<b>RIP</b>) is one of the oldest distance-vector routing protocols which employs the hop count as a routing metric. RIP prevents routing loops by implementing a limit on the number of hops allowed in a path from source to destination. The largest number of hops allowed for RIP is 15, which limits the size of networks that RIP can support.",
+   "missing": false,
+   "qid": "Q207580",
+   "redirects": {
+    "BSD RIP": [],
+    "Comparing RIP v1 and v2": [],
+    "RIP1": [],
+    "RIP2": [],
+    "RIPng": [
+     "Redirects to sections"
+    ],
+    "RIPv1": [],
+    "RIPv2": [],
+    "RIPv6": [],
+    "Routed daemon": [],
+    "Router Information Protocol": [],
+    "Routing information protocol": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Routing Information Protocol",
+   "wikidata": [
+    "RIP"
+   ]
+  },
+  "Routing Table Maintenance Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AppleTalk</b> is a discontinued proprietary suite of networking protocols developed by Apple Computer for their Macintosh computers. AppleTalk includes a number of features that allow local area networks to be connected with no prior setup or the need for a centralized router or server of any sort. Connected AppleTalk-equipped systems automatically assign addresses, update the distributed namespace, and configure any required inter-networking routing.",
+   "missing": false,
+   "qid": "Q200606",
+   "redirects": {
+    "AARP probe packet": [],
+    "AARP probe packets": [],
+    "Apple Address Resolution Protocol": [],
+    "Apple Address Resolution Protocol probe packet": [],
+    "Apple Address Resolution Protocol probe packets": [],
+    "Apple talk": [],
+    "AppleBus": [],
+    "AppleNet": [],
+    "AppleTalk Address Resolution Protocol": [
+     "Redirects to sections"
+    ],
+    "AppleTalk Address Resolution Protocol probe packet": [],
+    "AppleTalk Address Resolution Protocol probe packets": [],
+    "AppleTalk Echo Protocol": [
+     "Redirects to sections"
+    ],
+    "AppleTalk Session Protocol": [],
+    "AppleTalk Transport Protocol": [],
+    "AppleTalk address resolution protocol": [],
+    "Appletalk": [
+     "Redirects from miscapitalisations"
+    ],
+    "EtherTalk": [
+     "Redirects to sections"
+    ],
+    "Name Binding Protocol": [],
+    "Routing Table Maintenance Protocol": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "TokenTalk": [],
+    "Zone Information Protocol": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "AppleTalk",
+   "wikidata": []
+  },
+  "Scalable Source Routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scalable Source Routing</b> (SSR) is a routing protocol for unstructured networks such as mobile ad hoc networks, mesh networks, or sensor networks. It combines source routing with routing along a virtual ring, and is based on the idea of \"pushing Chord into the underlay\".",
+   "missing": false,
+   "qid": "Q7429668",
+   "redirects": {},
+   "title": "Scalable Source Routing",
+   "wikidata": []
+  },
+  "Segment routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Segment routing</b> <b>(SR)</b> is a computer networking technology that enables packets to be forwarded through a network according to an ordered list of instructions, referred to as <b>segments.</b> It was developed within the SPRING an IPv6 working group of the Internet Engineering Task Force (IETF) as an extension of source routing concepts for IP and MPLS.",
+   "missing": false,
+   "qid": "Q48968454",
+   "redirects": {
+    "5f00::/16": [
+     "Redirects from technical names"
+    ],
+    "SRv6": [],
+    "Segment Routing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Segment routing",
+   "wikidata": [
+    "SR"
    ]
   },
   "Temporally ordered routing algorithm": {
@@ -33,15 +917,652 @@
    "wikidata": [
     "TORA"
    ]
+  },
+  "Vehicular Reactive Routing protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vehicular Reactive Routing protocol</b> (<b>VRR</b>) is a reactive routing protocol with geographical features which is specifically designed for Wireless Access for the Vehicular Environment (WAVE) standard in vehicular ad hoc networks (VANETs). The protocol takes advantages of the multichannel scheme defined in WAVE and uses the Control Channel (CCH) for signalling, and relies on one of the multiple Service Channels (SCHs) for payload data dissemination.",
+   "missing": false,
+   "qid": "Q7918616",
+   "redirects": {},
+   "title": "Vehicular Reactive Routing protocol",
+   "wikidata": []
+  },
+  "Wireless Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Wireless Routing Protocol (WRP)</b> is a proactive unicast routing protocol for mobile ad hoc networks (MANETs).",
+   "missing": false,
+   "qid": "Q8026863",
+   "redirects": {},
+   "title": "Wireless Routing Protocol",
+   "wikidata": []
+  },
+  "Xerox Network Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xerox Network Systems</b> (<b>XNS</b>) is a computer networking protocol suite developed by Xerox within the <b>Xerox Network Systems Architecture</b>. It provided general purpose network communications, internetwork routing and packet delivery, and higher level functions such as a reliable stream, and remote procedure calls. XNS predated and influenced the development of the Open Systems Interconnection (OSI) networking model, and was very influential in local area networking designs during the 1980s.",
+   "missing": false,
+   "qid": "Q966967",
+   "redirects": {
+    "Internet Datagram Protocol": [],
+    "Internetwork Datagram Protocol": [],
+    "Packet Exchange Protocol": [],
+    "Sequenced Packet Protocol": [],
+    "XEROX Network Services": [
+     "Redirects from other capitalisations"
+    ],
+    "Xerox Network Services": [],
+    "Xerox Network Systems Architecture": [],
+    "Xerox XNS": [],
+    "Xerox network services": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Xerox Network Systems",
+   "wikidata": [
+    "XNS"
+   ]
+  },
+  "ZHLS-GF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ZHLS-GF (Zone-Based Hierarchical Link State Routing Protocol with Gateway Flooding)</b> is a hybrid routing protocol for computer networks that is based on ZHLS.",
+   "missing": false,
+   "qid": "Q8063097",
+   "redirects": {},
+   "title": "ZHLS-GF",
+   "wikidata": []
+  },
+  "Zone Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zone Routing Protocol,</b> or  <b>ZRP</b> is a hybrid wireless networking routing protocol that uses both proactive and reactive routing protocols when sending information over the network.  ZRP was designed to speed up delivery and reduce processing overhead by selecting the most efficient type of protocol to use throughout the route.",
+   "missing": false,
+   "qid": "Q8073926",
+   "redirects": {},
+   "title": "Zone Routing Protocol",
+   "wikidata": []
   }
  },
  "names": {
+  "512K": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "512K day": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "5f00::/16": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names"
+   ],
+   "redirect": true,
+   "to": "Segment routing"
+  },
+  "AODV-bis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AS TRANS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names"
+   ],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "AS23456": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names"
+   ],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "ASBR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Area Border Router": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Autonomous system boundary router": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "BGP announcement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "BGP communities": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "BGP prefix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "BGP prefixes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "BGP routes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "BGP session": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "BSD RIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Routing Information Protocol"
+  },
+  "Backup Designated Router": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Bgp injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Bidirectional PIM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Comparing RIP v1 and v2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Routing Information Protocol"
+  },
+  "Database description": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Database descriptor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Designated router": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Ebgp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Exterior Border Gateway Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "External BGP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "External Border Gateway Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
   "GGP": {
    "disambiguation": true,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "GGP"
+  },
+  "Gated daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "HSR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HSR"
+  },
+  "ISO 10589": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IS-IS"
+  },
+  "Ibgp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Interior Border Gateway Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Intermediate System to Intermediate System Intra-domain Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IS-IS"
+  },
+  "Internal BGP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Internal Border Gateway Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Internal router": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "LSAck": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Link state acknowledgement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Link state request": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Link state update": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "Locator/ID Separation Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multi exit discriminator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Multicast AODV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multicast OSPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multiport open shortest path first": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "NetWare RIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Not-so-stubby area": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OLSR version 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OORP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Order One Network Protocol"
+  },
+  "OSLR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Optimized Link State Routing Protocol"
+  },
+  "OSPF DBD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF LSAck": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF LSR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF database description": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF database descriptor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF for IPv6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OSPF hello": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF link state acknowledgement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF link state request": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF link state update": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPF-TE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open Shortest Path First"
+  },
+  "OSPFIGP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Olsrd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optimized Link State Routing Protocol"
+  },
+  "Optimized Link State Routing Protocol version 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OrderOne MANET Routing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PIM Source-Specific Multicast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PNNI over IP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pim sparse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protocol-Independent Multicast"
+  },
+  "Private Network-to-Network Interface over IP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Protocol Independent Multicast Dense Mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Route reflection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Border Gateway Protocol"
+  },
+  "Routed daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Routing Information Protocol"
+  },
+  "Router Information Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Routing Information Protocol"
+  },
+  "Routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Routing"
+  },
+  "Scalability Control and Isolation On Next-Generation Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sparse multicast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Protocol-Independent Multicast"
+  },
+  "VRR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "VRR"
+  },
+  "implicit source routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "parallel optical link": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "segments.": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

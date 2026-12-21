@@ -1,0 +1,294 @@
+{
+ "articles": {
+  "Segmentation fault": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>segmentation fault</b> (often shortened to <b>segfault</b>) or <b>access violation</b> is a failure condition raised by hardware with memory protection, notifying an operating system (OS) that the software has attempted to access a restricted area of memory (a memory access violation). On standard x86 computers, this is a form of general protection fault. The operating system kernel will, in response, usually perform some corrective action, generally passing the fault on to the offending process by sending the process a signal. Processes can in some cases install a custom signal handler, allowing them to recover on their own, but otherwise the OS default signal handler is used, generally causing abnormal termination of the process (a program crash), and sometimes a core dump.",
+   "missing": false,
+   "qid": "Q1062340",
+   "redirects": {
+    "Access violation": [],
+    "Addressing exception": [],
+    "Null pointer dereference": [
+     "Redirects to sections"
+    ],
+    "SIGSEGV": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from technical names"
+    ],
+    "STATUS ACCESS VIOLATION": [
+     "Redirects from technical names"
+    ],
+    "Seg fault": [],
+    "Segfault": [
+     "Redirects from short names"
+    ],
+    "Segfaults": [],
+    "Segmentation Fault": [
+     "Redirects from other capitalisations"
+    ],
+    "Segmentation violation": [],
+    "Segv": [
+     "Redirects from technical names"
+    ],
+    "Seqfault": [],
+    "Sigsegv": []
+   },
+   "title": "Segmentation fault",
+   "wikidata": [
+    "segfault",
+    "access violation",
+    "segmentation violation"
+   ]
+  },
+  "Signal (IPC)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Signals</b> are standardized messages sent to a running computer program to trigger specific behavior, such as quitting or error handling. They are a limited form of inter-process communication (IPC), typically used in Unix, Unix-like, and other POSIX-compliant operating systems.",
+   "missing": false,
+   "qid": "Q1412443",
+   "redirects": {
+    "Async signal safe": [],
+    "Async-signal safe": [],
+    "FPE INTDIV": [],
+    "FPE INTOVF": [],
+    "Floating-point exception": [],
+    "Killall -9": [],
+    "POSIX signal": [],
+    "Process signal": [],
+    "Real-time signal": [],
+    "Real-time signals": [],
+    "Realtime signal": [],
+    "Realtime signals": [],
+    "SIGABRT": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGALRM": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGEMT": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGFPE": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGILL": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGINFO": [
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGINT (POSIX)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGINT (Posix)": [
+     "Redirects from other capitalisations"
+    ],
+    "SIGINT (UNIX)": [
+     "Redirects from modifications"
+    ],
+    "SIGINT (Unix)": [
+     "Redirects from modifications"
+    ],
+    "SIGIO": [
+     "Redirects from alternative spellings"
+    ],
+    "SIGIOT": [],
+    "SIGKILL": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGLOST": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGPIPE": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGPOLL": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGPROF": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGPWR": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGQUIT": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGRTMAX": [
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGRTMIN": [],
+    "SIGRTMIN and SIGRTMAX": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SIGRTMIN-SIGRTMAX": [],
+    "SIGSTKFLT": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SIGSYS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGTERM": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGTRAP": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGUNUSED": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SIGUSR1": [],
+    "SIGUSR1 and SIGUSR2": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SIGUSR2": [
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGVTALRM": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGWINCH": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGXCPU": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "SIGXFSZ": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "Signal (computing)": [],
+    "Signal 11": [],
+    "Signal 14": [],
+    "Signal 15": [],
+    "Signal 2 (POSIX)": [],
+    "Signal 3": [],
+    "Signal 5": [],
+    "Signal 6": [],
+    "Signal 9": [],
+    "Signal handler": [],
+    "Signal handling": [
+     "Redirects to related topics"
+    ],
+    "Sigprocmask (Unix)": [],
+    "Siguser1": [],
+    "Strsignal": [],
+    "Unix signal": [
+     "Redirects from moves"
+    ],
+    "Unix signals": []
+   },
+   "title": "Signal (IPC)",
+   "wikidata": [
+    "Signals",
+    "Unix signal",
+    "POSIX signal"
+   ]
+  }
+ },
+ "names": {
+  "Addressing exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Segmentation fault"
+  },
+  "SAK": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SAK"
+  },
+  "STATUS ACCESS VIOLATION": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names"
+   ],
+   "redirect": true,
+   "to": "Segmentation fault"
+  },
+  "Seqfault": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Segmentation fault"
+  },
+  "access violation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Segmentation fault"
+  }
+ }
+}

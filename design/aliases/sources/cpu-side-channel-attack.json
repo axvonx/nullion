@@ -1,0 +1,1116 @@
+{
+ "articles": {
+  "Acoustic cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Acoustic cryptanalysis</b> is a type of side-channel attack that exploits sounds emitted by computers or other devices.",
+   "missing": false,
+   "qid": "Q955164",
+   "redirects": {
+    "Acoustic keylogger": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Acoustic cryptanalysis",
+   "wikidata": []
+  },
+  "Electromagnetic attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>electromagnetic attacks</b> are side-channel attacks performed by measuring the electromagnetic radiation emitted from a device and performing signal analysis on it. These attacks are a more specific type of what is sometimes referred to as Van Eck phreaking, with the intention to capture encryption keys. Electromagnetic attacks are typically non-invasive and passive, meaning that these attacks are able to be performed by observing the normal functioning of the target device without causing physical damage. However, an attacker may get a better signal with less noise by depackaging the chip and collecting the signal closer to the source. These attacks are successful against cryptographic implementations that perform different operations based on the data currently being processed, such as the square-and-multiply implementation of RSA. Different operations emit different amounts of radiation and an electromagnetic trace of encryption may show the exact operations being performed, allowing an attacker to retrieve full or partial private keys.",
+   "missing": false,
+   "qid": "Q25305279",
+   "redirects": {},
+   "title": "Electromagnetic attack",
+   "wikidata": [
+    "EMA"
+   ]
+  },
+  "Foreshadow (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Foreshadow</b>, known as <b>L1 Terminal Fault</b> (<b>L1TF</b>) by Intel, is a vulnerability that affects modern microprocessors that was first discovered by two independent teams of researchers in January 2018, but was first disclosed to the public on 14 August 2018. The vulnerability is a speculative execution attack on Intel processors that may result in the disclosure of sensitive information stored in personal computers and third-party clouds. There are two versions: the first version (original/Foreshadow) (CVE-2018-3615) targets data from SGX enclaves; and the second version (next-generation/Foreshadow-NG) (CVE-2018-3620 and CVE-2018-3646) targets virtual machines (VMs), hypervisors (VMM), operating systems (OS) kernel memory, and System Management Mode (SMM) memory. A listing of affected Intel hardware has been posted.",
+   "missing": false,
+   "qid": "Q56150766",
+   "redirects": {
+    "CVE-2018-3615": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3620": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3646": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "Foreshadow (security vulnerability)": [],
+    "Foreshadow-NG": [],
+    "Foreshadow-NG (security vulnerability)": [],
+    "L1 Terminal Fault": [
+     "Redirects to related topics"
+    ],
+    "L1 Terminal Fault - SGX": [
+     "Redirects to related topics"
+    ],
+    "L1 terminal fault": [
+     "Redirects to related topics"
+    ],
+    "L1TF": [
+     "Redirects from initialisms",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Foreshadow",
+   "wikidata": [
+    "Foreshadow (security vulnerability)"
+   ]
+  },
+  "Hertzbleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hertzbleed</b> is a hardware security attack which describes exploiting dynamic frequency scaling to reveal secret data. The attack is a kind of timing attack, bearing similarity to previous power analysis vulnerabilities. Hertzbleed is more dangerous than power analysis, as it can be exploited by a remote attacker. Disclosure of cryptographic keys is the main concern regarding the exploit but other uses of the attack have been demonstrated since its initial discovery.",
+   "missing": false,
+   "qid": "Q112573766",
+   "redirects": {
+    "CVE-2022-24436": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ]
+   },
+   "title": "Hertzbleed",
+   "wikidata": []
+  },
+  "Lazy FP state restore": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lazy FPU state leak</b> (CVE-2018-3665), also referred to as <b>Lazy FP State Restore</b> or <b>LazyFP</b>, is a security vulnerability affecting Intel Core CPUs. The vulnerability is caused by a combination of flaws in the speculative execution technology present within the affected CPUs and how certain operating systems handle context switching on the floating point unit (FPU). By exploiting this vulnerability, a local process can leak the content of the FPU registers that belong to another process. This vulnerability is related to the Spectre and Meltdown vulnerabilities that were publicly disclosed in January 2018.",
+   "missing": false,
+   "qid": "Q55616664",
+   "redirects": {
+    "CVE-2018-3665": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "Intel SA-00145": [
+     "Redirects to related topics"
+    ],
+    "Lazy FP State Restore": [
+     "Redirects to related topics"
+    ],
+    "Lazy FPU state leak": [
+     "Redirects from moves"
+    ],
+    "LazyFP": [
+     "Redirects to related topics"
+    ],
+    "LazyFP state restore": [
+     "Redirects from moves"
+    ],
+    "SA-00145": [
+     "Redirects to related topics"
+    ],
+    "Spectre-NG 3": [
+     "Redirects to related topics"
+    ],
+    "XSA-267": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Lazy FP state restore",
+   "wikidata": [
+    "Lazy FPU state leak",
+    "LazyFP",
+    "CVE-2018-3665"
+   ]
+  },
+  "Load value injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Load value injection</b> (<b>LVI</b>) is an attack on Intel microprocessors that can be used to attack Intel's Software Guard Extensions (SGX) technology. It is a development of the previously known Meltdown security vulnerability. Unlike Meltdown, which can only read hidden data, LVI can inject data values, and is resistant to the countermeasures so far used to mitigate the Meltdown vulnerability.",
+   "missing": false,
+   "qid": "Q87473867",
+   "redirects": {
+    "CVE-2020-0551": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "Load Value Injection": []
+   },
+   "title": "Load value injection",
+   "wikidata": [
+    "LVI",
+    "load value injection"
+   ]
+  },
+  "Meltdown (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Meltdown</b> is one of the two original speculative execution CPU vulnerabilities (the other being Spectre). Meltdown affects Intel x86 microprocessors, IBM Power microprocessors, and some ARM-based microprocessors. It allows a rogue process to read all memory, even when it is not authorized to do so.",
+   "missing": false,
+   "qid": "Q47036859",
+   "redirects": {
+    "CPUgate": [],
+    "CVE-2017-5754": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "GPZ V3": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 3": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 3": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 3": [
+     "Redirects from alternative names"
+    ],
+    "Intel KPTI flaw": [
+     "Redirects from merges"
+    ],
+    "Intel LKML flaw": [
+     "Redirects from moves"
+    ],
+    "Intelbleed": [
+     "Redirects from moves"
+    ],
+    "Meltdown (security bug)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Meltdown V3": [
+     "Redirects from incorrect names"
+    ],
+    "Meltdown attack": [],
+    "Meltdown bug": [],
+    "Meltdown exploit": [
+     "Redirects from other disambiguation"
+    ],
+    "Meltdown vulnerability": [],
+    "Meltdown-V3": [
+     "Redirects from incorrect names"
+    ],
+    "RDCL": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Rogue Data Cache Load": [
+     "Redirects to related topics"
+    ],
+    "Rogue data cache load": [
+     "Redirects to related topics"
+    ],
+    "Spectre 3.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre3.0": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Meltdown (security vulnerability)",
+   "wikidata": [
+    "CVE-2017-5754"
+   ]
+  },
+  "Microarchitectural Data Sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Microarchitectural Data Sampling</b> (<b>MDS</b>) vulnerabilities are a set of weaknesses in Intel x86 microprocessors that use hyper-threading, and leak data across protection boundaries that are architecturally supposed to be secure. The attacks exploiting the vulnerabilities have been labeled <b>Fallout</b>, <b>RIDL</b> (<i>Rogue In-Flight Data Load</i>), <b>ZombieLoad</b>., and <b>ZombieLoad 2</b>.",
+   "missing": false,
+   "qid": "Q63858759",
+   "redirects": {
+    "CVE-2018-12126": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2018-12127": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2018-12130": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2019-11091": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2019-11135": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CacheOut": [
+     "Redirects from subtopics"
+    ],
+    "Fallout (security vulnerability)": [],
+    "Fallout (vulnerability)": [],
+    "L1D Eviction Sampling": [
+     "Redirects from subtopics"
+    ],
+    "L1DES": [
+     "Redirects from subtopics"
+    ],
+    "ZombieLoad": [],
+    "Zombieload": []
+   },
+   "title": "Microarchitectural Data Sampling",
+   "wikidata": [
+    "zombieloadattack",
+    "RIDL",
+    "Fallout",
+    "ZombieLoad",
+    "Transactional Asynchronous Abort",
+    "Microarchitectural Store Buffer Data Sampling",
+    "Microarchitectural Load Port Data Sampling",
+    "Microarchitectural Fill Buffer Data Sampling",
+    "Microarchitectural Data Sampling Uncacheable Memory",
+    "MDS"
+   ]
+  },
+  "Plundervolt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Intel Software Guard Extensions</b> (<b>SGX</b>) is a set of instruction codes implementing trusted execution environment that are built into some Intel central processing units (CPUs). They allow user-level and operating system code to define protected private regions of memory, called <i>enclaves</i>. SGX is designed to be useful for implementing secure remote computation, secure web browsing, and digital rights management (DRM). Other applications include concealment of proprietary algorithms and of encryption keys.",
+   "missing": false,
+   "qid": "Q19842961",
+   "redirects": {
+    "Intel SGX": [],
+    "Intel Software Guard Extensions": [
+     "Redirects from long names"
+    ],
+    "Plundervolt": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "SGAxe": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Software Guard Extension": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Software Guard Extensions",
+   "wikidata": [
+    "SGX"
+   ]
+  },
+  "Power analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Power analysis</b> is a form of side channel attack in which the attacker studies the power consumption of a cryptographic hardware device. These attacks rely on basic physical properties of the device: semiconductor devices are governed by the laws of physics, which dictate that changes in voltages within the device require very small movements of electric charges (currents). By measuring those currents, it is possible to learn a small amount of information about the data being manipulated.",
+   "missing": false,
+   "qid": "Q2845210",
+   "redirects": {
+    "Differential Power Analysis": [
+     "Redirects to sections"
+    ],
+    "Differential power analysis": [
+     "Redirects to sections"
+    ],
+    "HO-DPA": [
+     "Redirects to sections"
+    ],
+    "High-order Differential Power Analysis": [
+     "Redirects to sections"
+    ],
+    "High-order differential power analysis": [
+     "Redirects to sections"
+    ],
+    "Simple Power Analysis": [],
+    "Simple power analysis": []
+   },
+   "title": "Power analysis",
+   "wikidata": []
+  },
+  "Retbleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Retbleed</b> is a speculative execution attack on x86-64 and ARM processors, including some recent Intel and AMD chips. First made public in 2022, it is a variant of the Spectre vulnerability which exploits retpoline (return trampoline), which was a mitigation for speculative execution attacks.",
+   "missing": false,
+   "qid": "Q113028409",
+   "redirects": {
+    "CVE-2022-28693": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2022-29900": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2022-29901": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "RETBLEED": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Retbleed",
+   "wikidata": []
+  },
+  "Row hammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rowhammer</b> (also written as <b>row hammer</b> or <b>RowHammer</b>) is a computer security exploit that takes advantage of an unintended and undesirable side effect in dynamic random-access memory (DRAM) in which memory cells interact electrically between themselves by leaking their charges, possibly changing the contents of nearby memory rows that were not addressed in the original memory access. This circumvention of the isolation between DRAM memory cells results from the high cell density in modern DRAM, and can be triggered by specially crafted memory access patterns that rapidly activate the same memory rows numerous times.",
+   "missing": false,
+   "qid": "Q19545664",
+   "redirects": {
+    "CVE-2015-0565": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "Disturbance error": [
+     "Redirects to sections"
+    ],
+    "Double-sided hammering": [
+     "Redirects to sections"
+    ],
+    "Hammer Test": [
+     "Redirects to sections"
+    ],
+    "Hammer test": [
+     "Redirects to sections"
+    ],
+    "Maximum activate count": [
+     "Redirects to sections"
+    ],
+    "Maximum activate window": [
+     "Redirects to sections"
+    ],
+    "PTRR": [
+     "Redirects to sections"
+    ],
+    "Pseudo Target Row Refresh": [
+     "Redirects to sections"
+    ],
+    "Pseudo target row refresh": [
+     "Redirects to sections"
+    ],
+    "Row Hammer": [],
+    "Row Hammering": [],
+    "Row hammer effect": [],
+    "Row hammering": [],
+    "RowHammer": [],
+    "Rowhammer": [],
+    "Rowhammer effect": [],
+    "Rowhammer.js": [
+     "Redirects to sections"
+    ],
+    "Target Row Refresh": [
+     "Redirects to sections"
+    ],
+    "Target row refresh": [
+     "Redirects to sections"
+    ],
+    "Victim row": [
+     "Redirects to sections"
+    ],
+    "ZenHammer": [],
+    "Zenhammer": []
+   },
+   "title": "Row hammer",
+   "wikidata": [
+    "rowhammer"
+   ]
+  },
+  "SWAPGS (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SWAPGS</b>, also known as <b>Spectre variant 1</b>, is a computer security vulnerability that utilizes the branch prediction used in modern microprocessors. Most modern processors use a form of speculative execution, where the processor begins work on a task before it is known if that task needs to be executed or not. Even if it is determined that the task was not needed, this speculation can leave traces in the processor's cache. Attackers can then extract these artifacts using a timing attack, similar to side-channel exploitation of Spectre.",
+   "missing": false,
+   "qid": "Q85851843",
+   "redirects": {
+    "CVE-2019-1125": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "SWAPGS (Security vulnerability)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SWAPGS (security vulnerability)",
+   "wikidata": []
+  },
+  "Spectre (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spectre</b> is a class of speculative execution CPU vulnerabilities that involve side-channel attacks, first discovered in 2017. There are multiple variants that affect modern microprocessors capable of performing branch prediction and other forms of speculative execution. On most processors, the speculative execution resulting from a branch misprediction may leave observable side effects that may reveal private data to attackers. For example, if the pattern of memory accesses performed by such speculative execution depends on private data, the resulting state of the data cache constitutes a side-channel through which an attacker may be able to extract information about the private data using a timing attack.",
+   "missing": false,
+   "qid": "Q47037422",
+   "redirects": {
+    "Bounds Check Bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds Check Bypass Store": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass store": [
+     "Redirects to related topics"
+    ],
+    "Branch Target Injection": [
+     "Redirects to related topics"
+    ],
+    "Branch target injection": [
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5715": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5753": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3640": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3693": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "Dynamically Allocated Way Guard": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "GPZ V1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ V2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Retpoline": [
+     "Redirects to related topics"
+    ],
+    "HP PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "Intel SA-00115": [
+     "Redirects to related topics"
+    ],
+    "NetSpectre": [
+     "Redirects to related topics"
+    ],
+    "PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "RSRR": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Read-only Protection Bypass": [
+     "Redirects to related topics"
+    ],
+    "Ret2spec": [
+     "Redirects to related topics"
+    ],
+    "Retpoline": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Retpoline code": [
+     "Redirects to related topics"
+    ],
+    "Retpoline sequence": [
+     "Redirects to related topics"
+    ],
+    "Return trampoline": [
+     "Redirects to related topics"
+    ],
+    "Rogue System Register Read": [
+     "Redirects to related topics"
+    ],
+    "Rogue system register read": [
+     "Redirects to related topics"
+    ],
+    "SA-00115": [
+     "Redirects to related topics"
+    ],
+    "Skyfall (security vulnerability)": [],
+    "Skyfall and Solace": [],
+    "Solace (security vulnerability)": [],
+    "Spectre (security bug)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Spectre (vulnerability)": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 3.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V1.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre attack": [],
+    "Spectre bug": [],
+    "Spectre exploit": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre v5": [
+     "Redirects to related topics"
+    ],
+    "Spectre variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre vulnerability": [],
+    "Spectre-NG": [
+     "Redirects to related topics"
+    ],
+    "Spectre-NG 1": [
+     "Redirects to related topics"
+    ],
+    "Spectre-Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre-V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-class flaw": [
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerabilities": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerability": [
+     "Redirects to related topics"
+    ],
+    "Spectre-ng": [],
+    "Spectre1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre3.1": [
+     "Redirects to related topics"
+    ],
+    "SpectreRSB": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Spectre (security vulnerability)",
+   "wikidata": []
+  },
+  "TLBleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TLBleed</b> is a cryptographic side-channel attack that uses machine learning to exploit a timing side-channel via the translation look-aside buffer (TLB) on modern microprocessors that use simultaneous multithreading. As of June 2018, the attack has only been demonstrated experimentally on Intel processors; it is speculated that other processors may also potentially be vulnerable to a variant of the attack, but no proof of concept has been demonstrated. AMD had indicated that their processors would not be vulnerable to this attack.",
+   "missing": false,
+   "qid": "Q55391968",
+   "redirects": {},
+   "title": "TLBleed",
+   "wikidata": []
+  },
+  "Timing attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>timing attack</b> is a side-channel attack in which the attacker attempts to compromise a cryptosystem by analyzing the time taken to execute cryptographic algorithms. Every logical operation in a computer takes time to execute, and the time can differ based on the input; with precise measurements of the time for each operation, an attacker may be able to work backwards to the input.",
+   "missing": false,
+   "qid": "Q2665075",
+   "redirects": {
+    "Constant-time cryptography": [],
+    "Constant-time implementations": [],
+    "Timing attacks": [],
+    "Timing side-channel attack": [],
+    "Timing-channel attack": []
+   },
+   "title": "Timing attack",
+   "wikidata": [
+    "timing side-channel attack",
+    "timing-channel attack"
+   ]
+  },
+  "Zenbleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Transient execution CPU vulnerabilities</b> are vulnerabilities in which instructions, most often optimized using speculative execution, are executed temporarily by a microprocessor, without committing their results due to a misprediction or error, resulting in leaking secret data to an unauthorized party. The archetype is Spectre, and transient execution attacks like Spectre belong to the cache-attack category, one of several categories of side-channel attacks. Since January 2018 many different cache-attack vulnerabilities have been identified.",
+   "missing": false,
+   "qid": "Q65045107",
+   "redirects": {
+    "Register File Data Sampling": [
+     "Redirects to sections"
+    ],
+    "Speculative execution CPU vulnerabilities": [
+     "Redirects from moves"
+    ],
+    "Transient execution CPU vulnerabilities": [
+     "Redirects from moves"
+    ],
+    "Zenbleed": []
+   },
+   "title": "Transient execution CPU vulnerability",
+   "wikidata": [
+    "transient execution CPU vulnerabilities",
+    "CWE-1342: Information Exposure through Microarchitectural State after Transient Execution"
+   ]
+  }
+ },
+ "names": {
+  "CPUgate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "CVE-2020-0549": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CVE-2020-0551": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Load value injection"
+  },
+  "CVE-2022-24436": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Hertzbleed"
+  },
+  "CVE-2022-28693": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Retbleed"
+  },
+  "CVE-2022-29900": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Retbleed"
+  },
+  "CVE-2023-20593": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CVE-2024-28956": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CVE-2024-45332": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Constant-time cryptography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Timing attack"
+  },
+  "Constant-time implementations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Timing attack"
+  },
+  "EMA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EMA"
+  },
+  "Foreshadow-NG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Foreshadow"
+  },
+  "GPZ V1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ V2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ V3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "GPZ Variant 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ Variant 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ Variant 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Google Project Zero Variant 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Google Project Zero Variant 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Google Project Zero Variant 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Intel KPTI flaw": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Intel LKML flaw": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Intelbleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "L1D Eviction Sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "L1DES": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "Lazy FPU state leak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Lazy FP state restore"
+  },
+  "Meltdown bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Meltdown vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "RDCL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "RSRR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Row hammer effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Row hammer"
+  },
+  "Row hammering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Row hammer"
+  },
+  "Simple Power Analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power analysis"
+  },
+  "Skyfall": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Skyfall"
+  },
+  "Skyfall and Solace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Solace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Consolation"
+  },
+  "Spectre bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre variant 3a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre-ng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre3.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Speculative Linear Address Masking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TSA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Transportation Security Administration"
+  },
+  "ZenHammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Row hammer"
+  },
+  "timing-channel attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Timing attack"
+  }
+ }
+}

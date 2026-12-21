@@ -1,9 +1,73 @@
 {
- "articles": {},
+ "articles": {
+  "DWARF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DWARF</b> is a widely used, standardized debugging data format. DWARF was originally designed along with Executable and Linkable Format (ELF), although it is independent of object file formats. The name is a medieval fantasy complement to \"ELF\" that had no official meaning, although the name \"Debugging With Arbitrary Record Formats\" has since been proposed as a backronym.",
+   "missing": false,
+   "qid": "Q5206423",
+   "redirects": {
+    ".debug info": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Call Frame Information": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "DWARF II": [],
+    "DWARF-2": [],
+    "DWARF2": [],
+    "Debug With Arbitrary Record Format": [],
+    "Dwarf II": []
+   },
+   "title": "DWARF",
+   "wikidata": []
+  },
+  "Global Offset Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Global Offset Table</b>, or <b>GOT</b>, is a section of a computer program's (executables and shared libraries) memory used to enable computer program code compiled as an ELF file to run correctly, independent of the memory address where the program's code or data is loaded at runtime.",
+   "missing": false,
+   "qid": "Q30673295",
+   "redirects": {},
+   "title": "Global Offset Table",
+   "wikidata": []
+  },
+  "Symbol table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>symbol table</b> is a data structure where each identifier or symbol (referring to variables, constants, procedures, functions, etc.) in a program's code is associated with the necessary information for its functioning. This may come in two main forms:",
+   "missing": false,
+   "qid": "Q1890437",
+   "redirects": {
+    "Linker symbol": [],
+    "Symbol tables": [],
+    "Symtab": []
+   },
+   "title": "Symbol table",
+   "wikidata": []
+  }
+ },
  "names": {
+  "Linker symbol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbol table"
+  },
   "dynamic string table": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dynamic symbol table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

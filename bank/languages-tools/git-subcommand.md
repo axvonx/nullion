@@ -113,7 +113,7 @@ id: git-subcommand · domain: languages-tools · status: approved
 - merge-one-file | git-merge-one-file (auto)
 - mktag | git-mktag (auto)
 - mktree | git-mktree (auto)
-- multi-pack-index | git-multi-pack-index (auto)
+- multi-pack-index | git-multi-pack-index | midx (auto)
 - pack-redundant | git-pack-redundant (auto)
 - patch-id | git-patch-id (auto)
 - prune-packed | git-prune-packed (auto)

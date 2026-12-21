@@ -1,5 +1,664 @@
 {
  "articles": {
+  "ADALINE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ADALINE</b> (<b>Adaptive Linear Neuron</b> or later <b>Adaptive Linear Element</b>) is an early single-layer artificial neural network and the name of the physical device that implemented it. It was developed by professor Bernard Widrow and his doctoral student Marcian Hoff at Stanford University in 1960. It is based on the perceptron and consists of weights, a bias, and a summation function. The weights and biases were implemented by rheostats (as seen in the \"knobby ADALINE\"), and later, memistors. It found extensive use in adaptive signal processing, especially of adaptive noise filtering.",
+   "missing": false,
+   "qid": "Q348261",
+   "redirects": {
+    "Adaptive Linear Element": [],
+    "Adaptive Linear Neuron": [],
+    "MADALINE": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "ADALINE",
+   "wikidata": []
+  },
+  "Adaptive neuro fuzzy inference system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>adaptive neuro-fuzzy inference system</b> or <b>adaptive network-based fuzzy inference system</b> (<b>ANFIS</b>) is a kind of artificial neural network that is based on Takagi–Sugeno fuzzy inference system, a class of fuzzy models introduced by Tomohiro Takagi and Michio Sugeno for system identification and control. The technique was developed in the early 1990s. Since it integrates both neural networks and fuzzy logic principles, it has potential to capture the benefits of both in a single framework.",
+   "missing": false,
+   "qid": "Q352530",
+   "redirects": {
+    "ANFIS": [
+     "Redirects from abbreviations"
+    ],
+    "Adaptive Neuro Fuzzy Inference System": [
+     "Redirects from other capitalisations"
+    ],
+    "Adaptive network-based fuzzy inference system": [],
+    "Adaptive neuro-fuzzy inference system": [],
+    "Adaptive-network-based fuzzy inference system": [],
+    "Adaptive-neuro-fuzzy inference system": [],
+    "Anfis": []
+   },
+   "title": "Adaptive neuro fuzzy inference system",
+   "wikidata": [
+    "ANFIS"
+   ]
+  },
+  "Adaptive resonance theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adaptive resonance theory</b> (<b>ART</b>) is a theory developed by Stephen Grossberg and Gail Carpenter on aspects of how the brain processes information. It describes a number of artificial neural network models which use supervised and unsupervised learning methods, and address problems such as pattern recognition and prediction.",
+   "missing": false,
+   "qid": "Q352487",
+   "redirects": {
+    "Adaptive Resonance Theory": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Adaptive resonance theory",
+   "wikidata": [
+    "ART"
+   ]
+  },
+  "AlexNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AlexNet</b> is a convolutional neural network architecture developed for image classification tasks, notably achieving prominence through its performance in the ImageNet Large Scale Visual Recognition Challenge (ILSVRC). It classifies images into 1,000 distinct object categories and is regarded as the first widely recognized application of deep convolutional networks in large-scale visual recognition.",
+   "missing": false,
+   "qid": "Q28325009",
+   "redirects": {
+    "Alex net": [],
+    "Alexnet": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "AlexNet",
+   "wikidata": []
+  },
+  "BCPNN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Bayesian Confidence Propagation Neural Network (BCPNN)</b> is an artificial neural network inspired by Bayes' theorem, which regards neural computation and processing as probabilistic inference. Neural unit activations represent probability (\"confidence\") in the presence of input features or categories, synaptic weights are based on estimated correlations and the spread of activation corresponds to calculating posterior probabilities. It was originally proposed by Anders Lansner and Örjan Ekeberg at KTH Royal Institute of Technology. This probabilistic neural network model can also be run in generative mode to produce spontaneous activations and temporal sequences.",
+   "missing": false,
+   "qid": "Q4875410",
+   "redirects": {
+    "Bcpnn": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "BCPNN",
+   "wikidata": [
+    "BCPNN"
+   ]
+  },
+  "Bidirectional associative memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bidirectional associative memory</b> (<b>BAM</b>) is a type of recurrent neural network. BAM was introduced by Bart Kosko in 1988. There are two types of associative memory, auto-associative and hetero-associative. BAM is hetero-associative, meaning given a pattern it can return another pattern which is potentially of a different size.  It is similar to the Hopfield network in that they are both forms of associative memory. However, Hopfield nets return patterns of the same size.",
+   "missing": false,
+   "qid": "Q506355",
+   "redirects": {
+    "Bidirectional Associative Memory": [
+     "Redirects from other capitalisations"
+    ],
+    "Resonance Network": []
+   },
+   "title": "Bidirectional associative memory",
+   "wikidata": [
+    "DAP",
+    "BAM"
+   ]
+  },
+  "Bidirectional recurrent neural networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bidirectional recurrent neural networks</b> (<b>BRNN</b>) connect two hidden layers of opposite directions to the same output. With this form of generative deep learning, the output layer can get information from past (backwards) and future (forward) states simultaneously. Invented in 1997 by Schuster and Paliwal, BRNNs were introduced to increase the amount of input information available to the network. For example, multilayer perceptron (MLPs) and time delay neural network (TDNNs) have limitations on the input data flexibility, as they require their input data to be fixed. Standard recurrent neural network (RNNs) also have restrictions as the future input information cannot be reached from the current state. On the contrary, BRNNs do not require their input data to be fixed. Moreover, their future input information is reachable from the current state.",
+   "missing": false,
+   "qid": "Q25112138",
+   "redirects": {
+    "Bidirectional RNNs": [],
+    "Bidirectional recurrent neural network": [
+     "Redirects to plurals"
+    ],
+    "Training algorithms for bidirectional recurrent neural networks": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Bidirectional recurrent neural networks",
+   "wikidata": [
+    "BRNN"
+   ]
+  },
+  "Capsule neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>capsule neural network</b> (<b>CapsNet</b>) is a machine learning system that is a type of artificial neural network (ANN) that can be used to better model hierarchical relationships. The approach is an attempt to more closely mimic biological neural organization.",
+   "missing": false,
+   "qid": "Q55080127",
+   "redirects": {
+    "Training capsule neural networks": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Capsule neural network",
+   "wikidata": [
+    "CapsNet"
+   ]
+  },
+  "Cellular neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and machine learning, <b>Cellular Neural Networks</b> (<b>CNN</b>) or <b>Cellular Nonlinear Networks</b> (<b>CNN</b>) are a parallel computing paradigm similar to neural networks, with the difference that communication is allowed between neighbouring units only. Typical applications include image processing, analyzing 3D surfaces, solving partial differential equations, reducing non-visual problems to geometric maps, modelling biological vision and other sensory-motor organs.",
+   "missing": false,
+   "qid": "Q5058375",
+   "redirects": {
+    "Applications of cellular neural networks": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Cellular neural network",
+   "wikidata": [
+    "CNN",
+    "cellular nonlinear networks",
+    "computer cellular neural networks",
+    "cellular nonlinear network"
+   ]
+  },
+  "Cerebellar model articulation controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>cerebellar model articulation controller</b> (<b>CMAC</b>) is a type of neural network based on a model of the mammalian cerebellum. It is also known as the cerebellar model articulation controller. It is a type of associative memory.",
+   "missing": false,
+   "qid": "Q5064071",
+   "redirects": {
+    "Cerebellar Model Arithmetic Computer": [],
+    "Cerebellar Model Articulation Controller": [
+     "Redirects from moves"
+    ],
+    "Convergent recursive learning algorithm": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Cerebellar model articulation controller",
+   "wikidata": [
+    "CMAC",
+    "cerebellar model arithmetic computer"
+   ]
+  },
+  "CoDi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CoDi</b> is a cellular automaton (CA) model for spiking neural networks (SNNs). CoDi is an acronym for Collect and Distribute, referring to the signals and spikes in a neural network.",
+   "missing": false,
+   "qid": "Q5137531",
+   "redirects": {
+    "CoDi Cellular Automata": []
+   },
+   "title": "CoDi",
+   "wikidata": []
+  },
+  "Committee machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>committee machine</b> is a type of artificial neural network using a divide and conquer strategy in which the responses of multiple neural networks (experts) are combined into a single response.  The combined response of the committee machine is supposed to be superior to those of its constituent experts.  Compare with ensembles of classifiers.",
+   "missing": false,
+   "qid": "Q5152991",
+   "redirects": {},
+   "title": "Committee machine",
+   "wikidata": []
+  },
+  "Convolutional deep belief network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>convolutional deep belief network</b> (CDBN) is a type of deep artificial neural network composed of multiple layers of convolutional restricted Boltzmann machines stacked together.  Alternatively, it is a hierarchical generative model for deep learning, which is highly effective in image processing and object recognition, though it has been used in other domains too.  The salient features of the model include the fact that it scales well to high-dimensional images and is translation-invariant.",
+   "missing": false,
+   "qid": "Q17009075",
+   "redirects": {
+    "Convolutional Deep Belief Networks": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Convolutional deep belief network",
+   "wikidata": []
+  },
+  "Convolutional neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>convolutional neural network</b> (<b>CNN</b>) is a type of feedforward neural network that learns features via filter (or kernel) optimization. This type of deep learning network has been applied to process and make predictions from many different types of data including text, images and audio. CNNs are the de-facto standard in deep learning-based approaches to computer vision and image processing, and have only recently been replaced—in some cases—by newer architectures such as the transformer.",
+   "missing": false,
+   "qid": "Q17084460",
+   "redirects": {
+    "Applications of convolutional neural networks": [
+     "Redirects to sections"
+    ],
+    "CNN (machine learning model)": [],
+    "CNNs": [],
+    "ConvNet": [],
+    "ConvNets": [],
+    "Convnet": [],
+    "Convnets": [],
+    "Convoluted neural network": [
+     "Redirects from misspellings"
+    ],
+    "Convolutional Neural Network": [],
+    "Convolutional Neural Networks": [],
+    "Convolutional neural model": [],
+    "Convolutional neural net": [
+     "Redirects from short names"
+    ],
+    "Convolutional neural nets": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Convolutional neural networks": [
+     "Redirects from plurals"
+    ],
+    "DCNN": [
+     "Redirects from acronyms"
+    ],
+    "Deconvolutional neural network": [],
+    "Deep convolutional neural network": [],
+    "DropConnect": [],
+    "Max norm constraint": [],
+    "Pooling (neural networks)": [
+     "Redirects to sections"
+    ],
+    "Stochastic pooling": []
+   },
+   "title": "Convolutional neural network",
+   "wikidata": [
+    "Convolutional Net",
+    "convolutional neural-network",
+    "Convolution Neural Network",
+    "CNN",
+    "ConvNet",
+    "Convolutional Network"
+   ]
+  },
+  "Deep belief network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning, a <b>deep belief network</b> (<b>DBN</b>) is a generative graphical model, or alternatively a class of deep neural network, composed of multiple layers of latent variables (\"hidden units\"), with connections between the layers but not between units within each layer.",
+   "missing": false,
+   "qid": "Q16954980",
+   "redirects": {
+    "Deep Belief Network": [],
+    "Deep Belief Networks": [],
+    "Deep belief net": [
+     "Redirects from moves"
+    ],
+    "Deep belief networks": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Deep belief network",
+   "wikidata": [
+    "DBN"
+   ]
+  },
+  "Dehaene–Changeux model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Dehaene–Changeux model</b> (<b>DCM</b>), also known as the <b>global neuronal workspace</b>, or <b>global cognitive workspace model</b>, is a part of Bernard Baars's global workspace model for consciousness.",
+   "missing": false,
+   "qid": "Q5252204",
+   "redirects": {
+    "Dehaene-Changeux Model": [],
+    "Dehaene-Changeux model": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Dehaene–Changeux model",
+   "wikidata": [
+    "global cognitive workspace model",
+    "global neuronal workspace"
+   ]
+  },
+  "Differentiable neural computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In artificial intelligence, a <b>differentiable neural computer</b> (<b>DNC</b>) is a memory augmented neural network architecture (MANN), which is typically (but not by definition) recurrent in its implementation. The model was published in 2016 by Alex Graves et al. of DeepMind.",
+   "missing": false,
+   "qid": "Q28324912",
+   "redirects": {},
+   "title": "Differentiable neural computer",
+   "wikidata": [
+    "DNC"
+   ]
+  },
+  "Early-exit network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Early-exit networks</b> are a class of dynamic neural networks designed for efficient inference by allowing models to make confident predictions at intermediate layers, rather than processing the full network.",
+   "missing": false,
+   "qid": "Q138544428",
+   "redirects": {},
+   "title": "Early-exit network",
+   "wikidata": []
+  },
+  "Echo state network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>echo state network</b> (<b>ESN</b>) is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer (with typically 1% connectivity). The connectivity and weights of hidden neurons are fixed and randomly assigned. The weights of output neurons can be learned so that the network can produce or reproduce specific temporal patterns. The main interest of this network is that although its behavior is non-linear, the only weights that are modified during training are for the synapses that connect the hidden neurons to output neurons. Thus, the error function is quadratic with respect to the parameter vector and can be differentiated easily to a linear system.",
+   "missing": false,
+   "qid": "Q5332763",
+   "redirects": {
+    "Echo State Network": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Echo state network",
+   "wikidata": [
+    "ESN"
+   ]
+  },
+  "EfficientNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EfficientNet</b> is a family of convolutional neural networks (CNNs) for computer vision published by researchers at Google AI in 2019. Its key innovation is <b>compound scaling</b>, which uniformly scales all dimensions of depth, width, and resolution using a single parameter.",
+   "missing": false,
+   "qid": "Q116493015",
+   "redirects": {},
+   "title": "EfficientNet",
+   "wikidata": []
+  },
+  "Efficiently updatable neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NNUE</b>, which stands for <b>efficiently updatable neural network</b> (often stylized as <b>ƎUИИ</b>) is a neural network made to replace the evaluation of Shogi, chess and other board games using alpha-beta searchers running on a CPU.",
+   "missing": false,
+   "qid": "Q98078848",
+   "redirects": {
+    "Efficiently Updatable Neural Network": [
+     "Redirects from moves"
+    ],
+    "Efficiently Updatable Neural Networks": [
+     "Redirects from moves"
+    ],
+    "Efficiently updateable neural network": [],
+    "Efficiently-Updating Neural Network": [],
+    "NNUE": [],
+    "Neural Network Updated Efficiently": []
+   },
+   "title": "Efficiently updatable neural network",
+   "wikidata": [
+    "NNUE",
+    "ƎUИИ"
+   ]
+  },
+  "Extension neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Extension neural network</b> is a pattern recognition method found by M. H. Wang and C. P. Hung in 2003 to classify instances of data sets. Extension neural network is composed of artificial neural network and extension theory concepts. It uses the fast and adaptive learning capability of neural network and correlation estimation property of extension theory by calculating extension distance. <br/>\nENN was used in:",
+   "missing": false,
+   "qid": "Q5421945",
+   "redirects": {},
+   "title": "Extension neural network",
+   "wikidata": [
+    "ENN"
+   ]
+  },
+  "Extreme learning machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Extreme learning machines</b> are feedforward neural networks for classification, regression, clustering, sparse approximation, compression and feature learning with a single layer or multiple layers of hidden nodes, where the parameters of hidden nodes (not just the weights connecting inputs to hidden nodes) need to be tuned. These hidden nodes can be randomly assigned and never updated (i.e. they are random projection but with nonlinear transforms), or can be inherited from their ancestors without being changed. In most cases, the output weights of hidden nodes are usually learned in a single step, which essentially amounts to learning a linear model.",
+   "missing": false,
+   "qid": "Q21948731",
+   "redirects": {
+    "Extreme Learning Machines": []
+   },
+   "title": "Extreme learning machine",
+   "wikidata": [
+    "ELM"
+   ]
+  },
+  "Feedforward neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>feedforward neural network</b> is an artificial neural network in which information flows in a single direction – inputs are multiplied by weights to obtain outputs (inputs-to-output). It contrasts with a recurrent neural network, in which loops allow information from later processing stages to feed back to earlier stages. Feedforward multiplication is essential for backpropagation, because feedback, where the outputs feed back to the very same inputs and modify them, forms an infinite loop which is not possible to differentiate through backpropagation. This nomenclature appears to be a point of confusion between some computer scientists and scientists in other fields studying brain networks.",
+   "missing": false,
+   "qid": "Q5441227",
+   "redirects": {
+    "Applications of multilayer perceptrons": [
+     "Redirects to sections"
+    ],
+    "Deep feed forward network": [],
+    "Feed-forward network": [],
+    "Feed-forward neural network": [],
+    "Feed-forward neural networks": [],
+    "Feedforward network": [
+     "Redirects from short names"
+    ],
+    "Feedforward neural networks": [],
+    "Multi layer perceptron": [],
+    "Multi-layer perceptrons": [],
+    "Multilayer perceptrons": [],
+    "Vanilla neural network": []
+   },
+   "title": "Feedforward neural network",
+   "wikidata": [
+    "feed-forward neural network",
+    "feed forward neural network",
+    "FFN"
+   ]
+  },
+  "Gated recurrent unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In artificial neural networks, the <b>gated recurrent unit</b> (<b>GRU</b>) is a gating mechanism used in recurrent neural networks, introduced in 2014 by Kyunghyun Cho et al. The GRU is like a long short-term memory (LSTM) with a gating mechanism to input or forget certain features, but lacks a context vector or output gate, resulting in fewer parameters than LSTM. \nGRU's performance on certain tasks of polyphonic music modeling, speech signal modeling and natural language processing was found to be similar to that of LSTM. GRUs showed that gating is indeed helpful in general, and Bengio's team came to no concrete conclusion on which of the two gating units was better.",
+   "missing": false,
+   "qid": "Q25325415",
+   "redirects": {
+    "GRU NN": [],
+    "GRU neural net": [],
+    "GRU unit": [],
+    "Gated recurrent units": []
+   },
+   "title": "Gated recurrent unit",
+   "wikidata": [
+    "GRU"
+   ]
+  },
+  "General regression neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Generalized regression neural network (GRNN)</b> is a variation to radial basis neural networks. GRNN was suggested by D.F. Specht in 1991.",
+   "missing": false,
+   "qid": "Q30594428",
+   "redirects": {
+    "GRNN": []
+   },
+   "title": "General regression neural network",
+   "wikidata": []
+  },
+  "Generative adversarial network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>generative adversarial network</b> (<b>GAN</b>) is a class of machine learning frameworks and a prominent framework for approaching generative AI. The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014. In a GAN, two neural networks compete with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.",
+   "missing": false,
+   "qid": "Q25104379",
+   "redirects": {
+    "Adversarial networks": [],
+    "Applications of generative adversarial networks": [
+     "Redirects to sections"
+    ],
+    "Generative Adversarial Network": [],
+    "Generative Adversarial Networks": [
+     "Redirects from miscapitalisations",
+     "Redirects from moves"
+    ],
+    "Generative adversarial networks": [
+     "Redirects from moves",
+     "Redirects from plurals"
+    ],
+    "Generative adversarial neural network": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Generative adversarial network",
+   "wikidata": [
+    "GAB",
+    "GAN"
+   ]
+  },
+  "Generative topographic map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Generative topographic map</b> (<b>GTM</b>) is a machine learning method that is a probabilistic counterpart of the self-organizing map (SOM), is probably convergent and does not require a shrinking neighborhood or a decreasing step size. It is a generative model: the data is assumed to arise by first probabilistically picking a point in a low-dimensional space, mapping the point to the observed high-dimensional input space (via a smooth function), then adding noise in that space. The parameters of the low-dimensional probability distribution, the smooth map and the noise are all learned from the training data using the expectation–maximization (EM) algorithm.  GTM was introduced in 1996 in a paper by Christopher Bishop, Markus Svensen, and Christopher K. I. Williams.",
+   "missing": false,
+   "qid": "Q5532636",
+   "redirects": {
+    "Generative Topographic Map": [
+     "Redirects from other capitalisations"
+    ],
+    "Generative Topographic Mapping": [],
+    "Generative topographic mapping": []
+   },
+   "title": "Generative topographic map",
+   "wikidata": []
+  },
+  "Grossberg network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Grossberg network</b> is an artificial neural network introduced by Stephen Grossberg. It is a self organizing, competitive network based on continuous time. Grossberg, a neuroscientist and a biomedical engineer, designed this network based on the human visual system.",
+   "missing": false,
+   "qid": "Q5610536",
+   "redirects": {
+    "Cohen-Grossberg neural network": []
+   },
+   "title": "Grossberg network",
+   "wikidata": []
+  },
+  "Group method of data handling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Group method of data handling</b> (<b>GMDH</b>) is a family of inductive, self-organizing algorithms for mathematical modelling that automatically determines the structure and parameters of models based on empirical data. GMDH iteratively generates and evaluates candidate models, often using polynomial functions, and selects the best-performing ones based on an <i>external criterion</i>. This process builds feedforward networks of optimal complexity, adapting to the noise level in the data and minimising overfitting, ensuring that the resulting model is accurate and generalizable.",
+   "missing": false,
+   "qid": "Q3507155",
+   "redirects": {
+    "GMDH": [],
+    "Group Method of Data Handling": [
+     "Redirects from other capitalisations"
+    ],
+    "Polynomial neural network": []
+   },
+   "title": "Group method of data handling",
+   "wikidata": []
+  },
+  "Growing self-organizing map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>growing self-organizing map (GSOM)</b> is a growing variant of a self-organizing map (SOM). The GSOM was developed to address the issue of identifying a suitable map size in the SOM. It starts with a minimal number of nodes (usually 4) and grows new nodes on the boundary based on a heuristic. By using the value called Spread Factor (SF), the data analyst has the ability to control the growth of the GSOM.",
+   "missing": false,
+   "qid": "Q5611677",
+   "redirects": {
+    "GSOM": []
+   },
+   "title": "Growing self-organizing map",
+   "wikidata": []
+  },
+  "Helmholtz machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Helmholtz machine</b> (named after Hermann von Helmholtz and his concept of Helmholtz free energy) is a type of artificial neural network that can account for the hidden structure of a set of data by being trained to create a generative model of the original data. The hope is that by learning economical representations of the data, the underlying structure of the generative model should reasonably approximate the hidden structure of the data set.",
+   "missing": false,
+   "qid": "Q5709357",
+   "redirects": {
+    "Helmholtz machines": []
+   },
+   "title": "Helmholtz machine",
+   "wikidata": []
+  },
+  "Hierarchical temporal memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hierarchical temporal memory</b> (<b>HTM</b>) is a biologically constrained machine intelligence technology developed by Numenta. Originally described in the 2004 book <i>On Intelligence</i> by Jeff Hawkins with Sandra Blakeslee, HTM is primarily used today for anomaly detection in streaming data. The technology is based on neuroscience and the physiology and interaction of pyramidal neurons in the neocortex of the mammalian (in particular, human) brain.",
+   "missing": false,
+   "qid": "Q652594",
+   "redirects": {
+    "Cortical Learning Algorithm": [],
+    "Hierarchical Temporal Memory": [
+     "Redirects from other capitalisations"
+    ],
+    "Sparse distributed representation": [],
+    "Thousand Brains Theory": []
+   },
+   "title": "Hierarchical temporal memory",
+   "wikidata": [
+    "Hierarchical temporal memory",
+    "HTM"
+   ]
+  },
+  "Highway network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning, the <b>Highway Network</b> was a feedforward neural network that uses <i>skip connections</i> modulated by learned gating mechanisms to regulate information flow, inspired by long short-term memory (LSTM) recurrent neural networks. It uses gating mechanisms to facilitate information flow across the many layers (\"information highways\").",
+   "missing": false,
+   "qid": "Q42417573",
+   "redirects": {
+    "HighwayNet": []
+   },
+   "title": "Highway network",
+   "wikidata": []
+  },
+  "Hopfield network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Hopfield network</b> (or <b>associative memory</b>) is a form of recurrent neural network, or a spin glass system, that can serve as a content-addressable memory. The Hopfield network, named for John Hopfield, consists of a single layer of neurons, where each neuron is connected to every other neuron except itself. These connections are bidirectional and symmetric, meaning the weight of the connection from neuron <i>i</i> to neuron <i>j</i> is the same as the weight from neuron <i>j</i> to neuron <i>i</i>. Patterns are associatively recalled by fixing certain inputs, and dynamically evolve the network to minimize an energy function, towards local energy minimum states that correspond to stored patterns. Patterns are associatively learned (or \"stored\") by a Hebbian learning algorithm.",
+   "missing": false,
+   "qid": "Q1407668",
+   "redirects": {
+    "Hopfield Network": [],
+    "Hopfield model": [],
+    "Hopfield net": [],
+    "Hopfield nets": [],
+    "Hopfield networks": [],
+    "Hopfield neural network": [],
+    "Training Hopfield networks": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Hopfield network",
+   "wikidata": [
+    "Hopfield neural network"
+   ]
+  },
+  "Hybrid Kohonen self-organizing map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In artificial neural networks, a <b>hybrid Kohonen self-organizing map</b> is a type of self-organizing map (SOM) named for the Finnish professor Teuvo Kohonen, where the network architecture consists of an input layer fully connected to a 2–D SOM or Kohonen layer.",
+   "missing": false,
+   "qid": "Q5953103",
+   "redirects": {
+    "Hybrid Kohonen SOM": []
+   },
+   "title": "Hybrid Kohonen self-organizing map",
+   "wikidata": []
+  },
+  "Hyper basis function network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning, a <b>Hyper basis function network</b>, or <b>HyperBF network</b>, is a generalization of radial basis function (RBF) networks concept, where the Mahalanobis-like distance is used instead of the Euclidean distance measure. Hyper basis function networks were first introduced by Poggio and Girosi in the 1990 paper “Networks for Approximation and Learning”.",
+   "missing": false,
+   "qid": "Q25048841",
+   "redirects": {},
+   "title": "Hyper basis function network",
+   "wikidata": [
+    "HyperBF network"
+   ]
+  },
+  "Inception (deep learning architecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Inception</b> is a family of convolutional neural network (CNN) for computer vision, introduced by researchers at Google in 2014 as GoogLeNet (later renamed Inception v1). The series was historically important as an early CNN that separates the stem (data ingest), body (data processing), and head (prediction), an architectural design that persists in all modern CNN.",
+   "missing": false,
+   "qid": "Q85769205",
+   "redirects": {
+    "GoogLeNet": [],
+    "Inceptionv3": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Inception (deep learning architecture)",
+   "wikidata": []
+  },
   "Instantaneously trained neural networks": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,15 +668,1698 @@
    "redirects": {},
    "title": "Instantaneously trained neural networks",
    "wikidata": []
+  },
+  "Interactive activation and competition networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Interactive activation and competition (IAC) networks</b> are artificial neural networks used to model memory and intuitive generalizations. They are made up of nodes or artificial neurons which are arrayed and activated in ways that emulate the behaviors of human memory.",
+   "missing": false,
+   "qid": "Q6045355",
+   "redirects": {
+    "Interactive Activation and Competition": [],
+    "Interactive activation model": []
+   },
+   "title": "Interactive activation and competition networks",
+   "wikidata": [
+    "Interactive activation and competition (IAC) networks"
+   ]
+  },
+  "Kolmogorov–Arnold Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kolmogorov–Arnold Networks</b> (KANs) are a type of artificial neural network architecture inspired by the Kolmogorov–Arnold representation theorem, also known as the superposition theorem. Unlike traditional multilayer perceptrons (MLPs), which rely on fixed activation functions and linear weights, KANs replace each weight with a learnable univariate function, often represented using splines.",
+   "missing": false,
+   "qid": "Q136697096",
+   "redirects": {
+    "Kolmogorov-Arnold Networks": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Kolmogorov–Arnold Networks",
+   "wikidata": []
+  },
+  "LeNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LeNet</b> is a series of convolutional neural network architectures created by a research group at AT&amp;T Bell Laboratories between 1988 and 1998, centered around Yann LeCun. They were designed for reading small grayscale images of handwritten digits and letters, and were used in ATMs for reading cheques.",
+   "missing": false,
+   "qid": "Q94694243",
+   "redirects": {
+    "LeNet-5": [],
+    "Lenet": []
+   },
+   "title": "LeNet",
+   "wikidata": [
+    "LeNet"
+   ]
+  },
+  "Leabra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Leabra</b> stands for <b>local, error-driven and associative, biologically realistic algorithm</b>. It is a model of learning which is a balance between Hebbian and error-driven learning with other network-derived characteristics.  This model is used to mathematically predict outcomes based on inputs and previous learning influences. Leabra is heavily influenced by and contributes to neural network designs and models, including emergent.",
+   "missing": false,
+   "qid": "Q6508265",
+   "redirects": {},
+   "title": "Leabra",
+   "wikidata": []
+  },
+  "Learning vector quantization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>learning vector quantization</b> (<b>LVQ</b>) is a prototype-based supervised classification algorithm. LVQ is the supervised counterpart of vector quantization systems. LVQ can be understood as a special case of an artificial neural network, more precisely, it applies a winner-take-all Hebbian learning-based approach. It is a precursor to self-organizing maps (SOM) and related to neural gas and the k-nearest neighbor algorithm (k-NN). LVQ was invented by Teuvo Kohonen.",
+   "missing": false,
+   "qid": "Q1820283",
+   "redirects": {
+    "LVQ": [
+     "Redirects from initialisms"
+    ],
+    "LVQ1": [],
+    "LVQ2": [],
+    "LVQ3": [],
+    "Learning Vector Quantization": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Learning vector quantization",
+   "wikidata": []
+  },
+  "Lernmatrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lernmatrix</b> (German for \"learning matrix\") is a special type of artificial neural network (ANN) architecture, similar to associative memory, invented around 1960 by Karl Steinbuch, a pioneer in computer science and ANNs.",
+   "missing": false,
+   "qid": "Q1232618",
+   "redirects": {},
+   "title": "Lernmatrix",
+   "wikidata": []
+  },
+  "Liquid state machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>liquid state machine</b> (<b>LSM</b>) is a type of reservoir computer that uses a spiking neural network. An LSM consists of a large collection of units (called <i>nodes</i>, or <i>neurons</i>). Each node receives time varying input from external sources (the <i>inputs</i>) as well as from other nodes. Nodes are randomly connected to each other. The recurrent nature of the connections turns the time varying input into a spatio-temporal pattern of activations in the network nodes. The spatio-temporal patterns of activation are read out by linear discriminant units.",
+   "missing": false,
+   "qid": "Q6557482",
+   "redirects": {
+    "Liquid State Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Liquid State Machines": [],
+    "Liquid state machines": [],
+    "Liquid-state machine": [],
+    "Liquid-state machines": []
+   },
+   "title": "Liquid state machine",
+   "wikidata": [
+    "LSM"
+   ]
+  },
+  "Long short-term memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Long short-term memory</b> (<b>LSTM</b>) is a type of recurrent neural network (RNN) aimed at mitigating the vanishing gradient problem commonly encountered by traditional RNNs. Its relative insensitivity to gap length is its advantage over other RNNs, hidden Markov models, and other sequence learning methods. It aims to provide a short-term memory for RNN that can last thousands of timesteps (thus \"<i>long</i> short-term memory\"). The name is made in analogy with long-term memory and short-term memory and their relationship, studied by cognitive psychologists since the early 20th century.",
+   "missing": false,
+   "qid": "Q6673524",
+   "redirects": {
+    "LSTM": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "LSTMs": [],
+    "Long Short-Term Memory": [],
+    "Long short term memory": [
+     "Redirects from modifications",
+     "Redirects from moves"
+    ]
+   },
+   "title": "Long short-term memory",
+   "wikidata": [
+    "LSTM"
+   ]
+  },
+  "Modern Hopfield network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modern Hopfield networks</b> (also known as <b>Dense Associative Memories</b>) are generalizations of the classical Hopfield networks that break the linear scaling relationship between the number of input features and the number of stored memories. This is achieved by introducing stronger non-linearities (either in the energy function or neurons’ activation functions) leading to super-linear (even an exponential) memory storage capacity as a function of the number of feature neurons. The network still requires a sufficient number of hidden neurons.",
+   "missing": false,
+   "qid": "Q108241993",
+   "redirects": {
+    "Dense Associative Memories": [],
+    "Dense Associative Memory": [],
+    "Modern Hopfield Network": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Modern Hopfield network",
+   "wikidata": []
+  },
+  "Modular neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>modular neural network</b> is an artificial neural network characterized by a series of independent neural networks moderated by some intermediary, such as a cohomological structure of Cohomology Theory. Each independent neural network serves as a module and operates on separate inputs to accomplish some subtask of the task the network hopes to perform. The intermediary takes the outputs of each module and processes them to produce the output of the network as a whole. The intermediary only accepts the modules' outputs—it does not respond to, nor otherwise signal, the modules. As well, the modules do not interact with each other.",
+   "missing": false,
+   "qid": "Q3504403",
+   "redirects": {
+    "Modular neural networks": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Modular neural network",
+   "wikidata": []
+  },
+  "Multilayer perceptron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In deep learning, a <b>multilayer perceptron</b> (<b>MLP</b>) is a kind of modern feedforward neural network consisting of fully connected neurons with nonlinear activation functions, organized in layers, notable for being able to distinguish data that is not linearly separable.",
+   "missing": false,
+   "qid": "Q2991667",
+   "redirects": {
+    "Multi-layer perceptron": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Multilayer perceptron",
+   "wikidata": [
+    "MLP",
+    "multi-layer perceptron"
+   ]
+  },
+  "Neocognitron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>neocognitron</b> is a hierarchical, multilayered artificial neural network proposed by Kunihiko Fukushima in 1979. It has been used for Japanese handwritten character recognition and other pattern recognition tasks, and served as the inspiration for convolutional neural networks.",
+   "missing": false,
+   "qid": "Q669754",
+   "redirects": {
+    "Fukushima Kunihiko": []
+   },
+   "title": "Neocognitron",
+   "wikidata": []
+  },
+  "Neural Turing machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>neural Turing machine</b> (<b>NTM</b>) is a recurrent neural network model of a Turing machine. The approach was published by Alex Graves et al. in 2014. NTMs combine the fuzzy pattern matching capabilities of neural networks with the algorithmic power of programmable computers.",
+   "missing": false,
+   "qid": "Q25325414",
+   "redirects": {
+    "Neural Turing Machine": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Neural turing machines": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Neural Turing machine",
+   "wikidata": []
+  },
+  "Neural field": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning, a <b>neural field</b> (also known as <b>implicit neural representation</b>, <b>neural implicit</b>, or <b>coordinate-based neural network</b>), is a mathematical field that is fully or partially parametrized by a neural network. Initially developed to tackle visual computing tasks, such as rendering or reconstruction (e.g., neural radiance fields), neural fields emerged as a promising strategy to deal with a wider range of problems, including surrogate modelling of partial differential equations, such as in physics-informed neural networks.",
+   "missing": false,
+   "qid": "Q135271240",
+   "redirects": {
+    "Implicit neural representation": []
+   },
+   "title": "Neural field",
+   "wikidata": [
+    "implicit neural representation",
+    "neural implicit",
+    "coordinate-based neural network",
+    "NF",
+    "INR"
+   ]
+  },
+  "Neural gas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Neural gas</b> is an artificial neural network, inspired by the self-organizing map and introduced in 1991 by Thomas Martinetz and Klaus Schulten. The neural gas is a simple algorithm for finding optimal data representations based on feature vectors. The algorithm was coined \"neural gas\" because of the dynamics of the feature vectors during the adaptation process, which distribute themselves like a gas within the data space. It is applied where data compression or vector quantization is an issue, for example speech recognition, image processing or pattern recognition. As a robustly converging alternative to the k-means clustering it is also used for cluster analysis.",
+   "missing": false,
+   "qid": "Q1981169",
+   "redirects": {
+    "Neural Gas": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Neural gas",
+   "wikidata": []
+  },
+  "Neuro-fuzzy systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the field of artificial intelligence, the designation <b>neuro-fuzzy</b> refers to combinations of artificial neural networks and fuzzy logic.",
+   "missing": false,
+   "qid": "Q4165150",
+   "redirects": {
+    "Fuzzy neural network": [],
+    "Neuro-fuzzy": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Neuro-fuzzy systems",
+   "wikidata": []
+  },
+  "Optical neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>optical neural network</b> is a physical implementation of an artificial neural network  with optical components.  Early optical neural networks used a photorefractive Volume hologram to interconnect arrays of input neurons to arrays of output with synaptic weights in proportion to the multiplexed hologram's strength.  Volume holograms were further multiplexed using spectral hole burning to add one dimension of wavelength to space to achieve four dimensional interconnects of two dimensional arrays of neural inputs and outputs.  This research led to extensive research on alternative methods using the strength of the optical interconnect for implementing neuronal communications.",
+   "missing": false,
+   "qid": "Q4335516",
+   "redirects": {
+    "Diffractive neural network": [
+     "Redirects from subtopics"
+    ],
+    "Diffractive optical neural network": [
+     "Redirects from subtopics"
+    ],
+    "Photonic neural network": []
+   },
+   "title": "Optical neural network",
+   "wikidata": []
+  },
+  "Oscillatory neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>oscillatory neural network</b> (ONN) is an artificial neural network that uses coupled oscillators as neurons. Oscillatory neural networks are closely linked to the Kuramoto model, and are inspired by the phenomenon of neural oscillations in the brain. Oscillatory neural networks have been trained to recognize images. Complex-Valued Oscillatory network has also been shown to store and retrieve multidimensional aperiodic signals. An oscillatory autoencoder has also been demonstrated, which uses a combination of oscillators and rate-coded neurons.",
+   "missing": false,
+   "qid": "Q1724974",
+   "redirects": {},
+   "title": "Oscillatory neural network",
+   "wikidata": []
+  },
+  "Outstar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Outstar</b> is an output from the neurodes of the hidden layer of the neural network architecture which works as an input for output layer. Neurode of hidden layer provides input to neurode of the output layer.",
+   "missing": false,
+   "qid": "Q25098906",
+   "redirects": {},
+   "title": "Outstar",
+   "wikidata": []
+  },
+  "Perceptron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning, the <b>perceptron</b> is an algorithm for supervised learning of binary classifiers.  A binary classifier is a function that can decide whether or not an input, represented by a vector of numbers, belongs to some specific class.  It is a type of linear classifier, i.e. a classification algorithm that makes its predictions based on a linear predictor function combining a set of weights with the feature vector.",
+   "missing": false,
+   "qid": "Q690207",
+   "redirects": {
+    "Linear perceptron": [],
+    "McCulloch Pitts neurons": [],
+    "Multiclass perceptron": [],
+    "Perceptron Algorithm": [],
+    "Perceptron algorithm": [
+     "Redirects from alternative names"
+    ],
+    "Perceptron learning algorithm": [],
+    "Perceptrons": [
+     "Redirects from plurals"
+    ],
+    "Pocket algorithm": [],
+    "Threshold neuron": []
+   },
+   "title": "Perceptron",
+   "wikidata": []
+  },
+  "Probabilistic neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>probabilistic neural network</b> (<b>PNN</b>) is a feedforward neural network, which is widely used in classification and pattern recognition problems. In the PNN algorithm, the parent probability distribution function (PDF) of each class is approximated by a Parzen window and a  non-parametric function. Then, using PDF of each class, the class probability of a new input data is estimated and Bayes’ rule is then employed to allocate the class with highest posterior probability to new input data. By this method, the probability of mis-classification is minimized. This type of artificial neural network (ANN) was derived from the Bayesian network and a statistical algorithm called kernel Fisher discriminant analysis. It was introduced by D.F. Specht in 1966. In a PNN, the operations are organized into a multilayered feedforward network with four layers:",
+   "missing": false,
+   "qid": "Q7246859",
+   "redirects": {
+    "Applications of probablistic neural networks": [],
+    "Probabilistic Neural Network": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Probabilistic neural network",
+   "wikidata": [
+    "PNN"
+   ]
+  },
+  "Pulse-coupled networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pulse-coupled networks</b> or <b>pulse-coupled neural networks</b> (<b>PCNN</b>s) are neural models proposed by modeling a cat's visual cortex, and developed for high-performance biomimetic image processing.",
+   "missing": false,
+   "qid": "Q7259628",
+   "redirects": {
+    "Pcnn": [],
+    "Pulse-coupled neural networks": []
+   },
+   "title": "Pulse-coupled networks",
+   "wikidata": [
+    "pulse coupled network",
+    "pulse-coupled neural network",
+    "PCNN",
+    "pulse coupled neural network"
+   ]
+  },
+  "Quantum neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quantum neural networks</b> (<b>QNN</b>) are computational neural network models which are based on the principles of quantum mechanics. The first ideas on quantum neural computation were published independently in 1995 by Subhash Kak and Ron Chrisley, engaging with the theory of quantum mind, which posits that quantum effects play a role in cognitive function. However, typical research in quantum neural networks involves combining classical artificial neural network models (which are widely used in machine learning for the important task of pattern recognition) with the advantages of quantum information in order to develop more efficient algorithms. One important motivation for these investigations is the difficulty to train classical neural networks, especially in big data applications. The hope is that features of quantum computing such as quantum parallelism or the effects of interference and entanglement can be used as resources. Since the technological implementation of a quantum computer is still in a premature stage, such quantum neural network models are mostly theoretical proposals that await their full implementation in physical experiments.",
+   "missing": false,
+   "qid": "Q1981341",
+   "redirects": {
+    "Quantum Neural Network": [
+     "Redirects from other capitalisations"
+    ],
+    "Quantum associative memory": [
+     "Redirects to sections"
+    ],
+    "Quantum neural networks": []
+   },
+   "title": "Quantum neural network",
+   "wikidata": []
+  },
+  "Radial basis function network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the field of mathematical modeling, a <b>radial basis function network</b> is an artificial neural network that uses radial basis functions as activation functions. The output of the network is a linear combination of radial basis functions of the inputs and neuron parameters. Radial basis function networks have many uses, including function approximation, time series prediction, classification, and system control. They were first formulated in a 1988 paper by Broomhead and Lowe, both researchers at the Royal Signals and Radar Establishment.",
+   "missing": false,
+   "qid": "Q2679684",
+   "redirects": {
+    "RBF net": [],
+    "RBF network": [],
+    "Radial Basis Function Network": [],
+    "Radial basis network": [],
+    "Radial basis networks": []
+   },
+   "title": "Radial basis function network",
+   "wikidata": []
+  },
+  "Random neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>random neural network</b> (<b>RNN</b>) is a mathematical representation of an interconnected network of neurons or cells which exchange spiking signals. It was invented by Erol Gelenbe and is linked to the G-network model of queueing networks which Erol Gelenbe also invented, and with his Gene Regulatory Network models. In this model, each neuronal cell state is represented by an integer whose value rises when the cell receives an excitatory spike and drops when it receives an inhibitory spike. The spikes can originate outside the network itself, or they can come from other cells in the networks. Cells whose internal excitatory state has a positive value are allowed to send out spikes of either kind to other cells in the network according to specific cell-dependent spiking rates. The model has a mathematical solution in steady-state which provides the joint probability distribution of the network in terms of the individual probabilities that each cell is excited and able to send out spikes. Computing this solution is based on solving a set of non-linear algebraic equations whose parameters are related to the spiking rates of individual cells and their connectivity to other cells, as well as the arrival rates of spikes from outside the network. The RNN is a recurrent model, i.e. a neural network that is allowed to have complex feedback loops.",
+   "missing": false,
+   "qid": "Q7291980",
+   "redirects": {},
+   "title": "Random neural network",
+   "wikidata": []
+  },
+  "Receptron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>receptron</b> (short for \"reservoir perceptron\") is a neuromorphic data processing model — specifically neuromorphic computing — that generalizes the traditional  perceptron, by incorporating non-linear interactions between inputs. Unlike classical perceptron, which rely on linearly independent weights, the receptron leverages complexity in physical substrates, such as the electric conduction properties of nanostructured materials or optical speckle fields, to perform classification tasks. The receptron bridges unconventional computing and neural network principles, enabling solutions that do not require the training approaches typical of artificial neural networks based on the perceptron model.",
+   "missing": false,
+   "qid": "Q136746035",
+   "redirects": {},
+   "title": "Receptron",
+   "wikidata": []
+  },
+  "Recursive neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>recursive neural network</b> is a kind of deep neural network created by applying the same set of weights recursively over a structured input, to produce a structured prediction over variable-size input structures, or a scalar prediction on it, by traversing a given structure in topological order. These networks were first introduced to learn distributed representations of structure (such as logical terms), but have been successful in multiple applications, for instance in learning sequence and tree structures in natural language processing (mainly continuous representations of phrases and sentences based on word embeddings).",
+   "missing": false,
+   "qid": "Q18393747",
+   "redirects": {
+    "Training recursive neural networks": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Recursive neural network",
+   "wikidata": [
+    "RvNN",
+    "RecNN"
+   ]
+  },
+  "Relation network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>relation network</b> (<b>RN</b>) is an artificial neural network component with a structure that can reason about relations among objects. An example category of such relations is spatial relations (above, below, left, right, in front of, behind).",
+   "missing": false,
+   "qid": "Q48997782",
+   "redirects": {},
+   "title": "Relation network",
+   "wikidata": []
+  },
+  "Reservoir computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Reservoir computing</b> is a framework for computation derived from recurrent neural network theory that maps input signals into higher-dimensional computational spaces through the dynamics of a fixed, non-linear system called a reservoir. After the input signal is fed into the reservoir, which is treated as a \"black box\", a simple readout mechanism is trained to read the state of the reservoir and map it to the desired output. The first key benefit of this framework is that training is performed only at the readout stage, as the reservoir dynamics are fixed. The second is that the computational power of naturally available systems, both classical and quantum mechanical, can be used to reduce the effective computational cost.",
+   "missing": false,
+   "qid": "Q7315328",
+   "redirects": {
+    "Physical reservoir computing": [
+     "Redirects from subtopics"
+    ],
+    "Quantum reservoir computing": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Reservoir computing",
+   "wikidata": []
+  },
+  "Restricted Boltzmann machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>restricted Boltzmann machine</b> (<b>RBM</b>) (also called a <b>restricted Sherrington–Kirkpatrick model with external field</b> or <b>restricted stochastic Ising–Lenz–Little model</b>) is a generative stochastic artificial neural network that can learn a probability distribution over its set of inputs.",
+   "missing": false,
+   "qid": "Q7316287",
+   "redirects": {
+    "Conditional Restricted Boltzmann Machine": [],
+    "Contrastive Divergence": [],
+    "Contrastive divergence": [],
+    "Restricted Boltzmann Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Restricted Boltzmann machines": [],
+    "Stacked Restricted Boltzmann Machine": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Restricted Boltzmann machine",
+   "wikidata": [
+    "RBM",
+    "Harmonium"
+   ]
+  },
+  "Self-organizing map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>self-organizing map</b> (<b>SOM</b>) or <b>self-organizing feature map</b> (<b>SOFM</b>) is an unsupervised machine learning technique used to produce a low-dimensional (typically two-dimensional) representation of a higher-dimensional data set while preserving the topological structure of the data. For example, a data set with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> variables measured in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> observations could be represented as clusters of observations with similar values for the variables. These clusters then could be visualized as a two-dimensional \"map\" such that observations in proximal clusters have more similar values than observations in distal clusters. This can make high-dimensional data easier to visualize and analyze.",
+   "missing": false,
+   "qid": "Q1136838",
+   "redirects": {
+    "Kohonen": [],
+    "Kohonen map": [],
+    "Kohonen maps": [],
+    "Kohonen network": [],
+    "SOFM": [],
+    "Self Organising Map": [],
+    "Self Organizing Map": [],
+    "Self organising map": [],
+    "Self organizing map": [],
+    "Self organizing maps": [],
+    "Self-Organizing Map": [
+     "Redirects from other capitalisations"
+    ],
+    "Self-organising map": [
+     "Redirects from British spelling"
+    ],
+    "Self-organising maps": [],
+    "Self-organizing feature map": [],
+    "Self-organizing nets": [],
+    "Time adaptive self-organizing map": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Self-organizing map",
+   "wikidata": [
+    "SOM",
+    "self-organizing feature map",
+    "SOFM",
+    "Kohonen map",
+    "Kohonen network"
+   ]
+  },
+  "Seq2seq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning and natural language processing, <b>seq2seq</b> is a family of approaches that uses sequence transformation, i.e., it turns an input sequence into an output sequence. Originally developed by Lê Viết Quốc, a Vietnamese computer scientist and a machine learning pioneer at Google Brain, this framework has become foundational in many modern AI systems. Applications include language translation, image captioning, conversational models, speech recognition, and text summarization.",
+   "missing": false,
+   "qid": "Q41589189",
+   "redirects": {
+    "Seq-2-seq": [],
+    "Sequence-to-sequence": [],
+    "Sequence-to-sequence learning": []
+   },
+   "title": "Seq2seq",
+   "wikidata": [
+    "seq2seq",
+    "Seq2seq"
+   ]
+  },
+  "Siamese neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Siamese neural network</b> (sometimes called a <b>twin neural network</b>) is an artificial neural network that uses the same weights while working in tandem on two different input vectors to compute comparable output vectors. Often one of the output vectors is precomputed, thus forming a baseline against which the other output vector is compared. This is similar to comparing fingerprints but can be described more technically as a distance function for locality-sensitive hashing.",
+   "missing": false,
+   "qid": "Q16831193",
+   "redirects": {
+    "Half-twin network": [],
+    "Siamese network": [
+     "Redirects from moves"
+    ],
+    "Siamese networks": [],
+    "Siamese neural networks": []
+   },
+   "title": "Siamese neural network",
+   "wikidata": [
+    "Siamese network",
+    "twin neural network"
+   ]
+  },
+  "Sparse distributed memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sparse distributed memory</b> (<b>SDM</b>) is a mathematical model of human long-term memory introduced by Pentti Kanerva in 1988 while he was at NASA Ames Research Center.",
+   "missing": false,
+   "qid": "Q7573790",
+   "redirects": {
+    "Sparse Distributed Memory": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Sparse distributed memory",
+   "wikidata": []
+  },
+  "Spatial neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spatial neural networks</b> (<b>SNNs</b>) constitute a supercategory of tailored neural networks (NNs) for representing and predicting geographic phenomena. They generally improve both the statistical accuracy and reliability of the a-spatial/classic NNs whenever they handle  geo-spatial datasets, and also of the other spatial (statistical) models (e.g. spatial regression models) whenever the geo-spatial datasets' variables depict non-linear relations.",
+   "missing": false,
+   "qid": "Q117377259",
+   "redirects": {
+    "Geographically weighted artificial neural network": [
+     "Redirects to related topics"
+    ],
+    "Geographically weighted neural network": [
+     "Redirects to related topics"
+    ],
+    "Spatial variability aware deep neural network": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Spatial neural network",
+   "wikidata": []
+  },
+  "Spiking neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spiking neural networks</b> (<b>SNNs</b>) are artificial neural networks (ANN) that mimic natural neural networks. These models leverage timing of discrete spikes as the main information carrier.",
+   "missing": false,
+   "qid": "Q9067355",
+   "redirects": {
+    "Spiking neural networks": [],
+    "Spiking neuron": []
+   },
+   "title": "Spiking neural network",
+   "wikidata": [
+    "SNN",
+    "neural spike sequences",
+    "spiking neuralnetwork"
+   ]
+  },
+  "SqueezeNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SqueezeNet</b> is a deep neural network for image classification released in 2016. SqueezeNet was developed by researchers at DeepScale, University of California, Berkeley, and Stanford University. In designing SqueezeNet, the authors' goal was to create a smaller neural network with fewer parameters while achieving competitive accuracy. Their best-performing model achieved the same accuracy as AlexNet on ImageNet classification, but has a size 510x less than it.",
+   "missing": false,
+   "qid": "Q55080279",
+   "redirects": {},
+   "title": "SqueezeNet",
+   "wikidata": []
+  },
+  "Stochastic Neural Analog Reinforcement Calculator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b> Stochastic Neural Analog Reinforcement Calculator</b> (<b>SNARC</b>) is a neural network machine designed by Marvin Minsky. Prompted by a letter from Minsky, George Armitage Miller gathered the funding (a few thousand dollars) for the project from the Office of Naval Research of the U.S. Department of Defense in the summer of 1951 with the work to be carried out by Minsky, who was then a graduate student in mathematics at Princeton University. At the time, a physics graduate student at Princeton, Dean S. Edmonds, volunteered that he was good with electronics and therefore Minsky brought him onto the project.",
+   "missing": false,
+   "qid": "Q7617823",
+   "redirects": {
+    "Stochastic neural analog reinforcement calculator": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Stochastic Neural Analog Reinforcement Calculator",
+   "wikidata": [
+    "SNARC"
+   ]
+  },
+  "Tensor product network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>tensor product network</b>, in artificial neural networks, is a network that exploits the properties of tensors to model associative concepts such as variable assignment. Orthonormal vectors are chosen to model the ideas (such as variable names and target assignments), and the tensor product of these vectors construct a network whose mathematical properties allow the user to easily extract the association from it.",
+   "missing": false,
+   "qid": "Q7700712",
+   "redirects": {},
+   "title": "Tensor product network",
+   "wikidata": []
+  },
+  "Time delay neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Time delay neural network</b> (<b>TDNN</b>) is a multilayer artificial neural network architecture whose purpose is to 1) classify patterns with shift-invariance, and 2) model context at each layer of the network. It is essentially a 1-d convolutional neural network (CNN).",
+   "missing": false,
+   "qid": "Q2434543",
+   "redirects": {
+    "TDNN": []
+   },
+   "title": "Time delay neural network",
+   "wikidata": [
+    "TDNN"
+   ]
+  },
+  "Time-aware long short-term memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Time-aware LSTM</b> (<b>T-LSTM</b>) is a long short-term memory (LSTM) unit capable of handling irregular time intervals in longitudinal patient records. T-LSTM was developed by researchers from Michigan State University, IBM Research, and Cornell University and was first presented in the Knowledge Discovery and Data Mining (KDD) conference.\nExperiments using real and synthetic data proved that T-LSTM auto-encoder outperformed widely used frameworks including LSTM and MF1-LSTM auto-encoders.",
+   "missing": false,
+   "qid": "Q55080174",
+   "redirects": {
+    "T-LSTM": [
+     "Redirects from initialisms"
+    ],
+    "Time aware long short-term memory": [
+     "Redirects from moves"
+    ],
+    "Time-aware LSTM": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Time-aware long short-term memory",
+   "wikidata": [
+    "time-aware LSTM",
+    "T-LSTM"
+   ]
+  },
+  "Transformer (deep learning)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In deep learning, the <b>transformer</b> is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is  converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. Because self-attention is permutation-equivariant, transformers typically add static or learned positional encodings to capture token order. Causal masking also provides an implicit positional signal.",
+   "missing": false,
+   "qid": "Q85810444",
+   "redirects": {
+    "Decoder-only transformer": [
+     "Redirects to sections"
+    ],
+    "Encoder-decoder model": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Encoder–decoder model": [],
+    "FlashAttention": [],
+    "Grouped-query attention": [],
+    "KV cache": [],
+    "KV caching": [],
+    "PagedAttention": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Transformer (artificial intelligence)": [
+     "Redirects from moves"
+    ],
+    "Transformer (deep learning architecture)": [
+     "Redirects from moves"
+    ],
+    "Transformer (machine learning model)": [
+     "Redirects from moves"
+    ],
+    "Transformer (machine learning)": [],
+    "Transformer (machine-learning model)": [
+     "Redirects from alternative hyphenations",
+     "Redirects from moves"
+    ],
+    "Transformer (neural network)": [],
+    "Transformer architecture": [
+     "Redirects from alternative names"
+    ],
+    "Transformer model": [],
+    "Transformer models": [],
+    "Transformer network": [],
+    "Transformer++": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Transformers (deep learning)": [],
+    "VLLM": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to an article without mention",
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Transformer (deep learning)",
+   "wikidata": [
+    "transformer model",
+    "transformer architecture",
+    "transformers"
+   ]
+  },
+  "U-Net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>U-Net</b> is a convolutional neural network that was developed for image segmentation. The network is based on a fully convolutional neural network whose architecture was modified and extended to work with fewer training images and to yield more precise segmentation. Segmentation of a 512 × 512 image takes less than a second on a modern (2015) GPU using the U-Net architecture.",
+   "missing": false,
+   "qid": "Q55636383",
+   "redirects": {
+    "U-net": [],
+    "Unet": []
+   },
+   "title": "U-Net",
+   "wikidata": []
+  },
+  "VGGNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>VGGNets</b> are a series of convolutional neural networks (CNNs) developed by the Visual Geometry Group (VGG) at the University of Oxford.",
+   "missing": false,
+   "qid": "Q111680799",
+   "redirects": {
+    "VGG-16": [],
+    "VGG-19": []
+   },
+   "title": "VGGNet",
+   "wikidata": []
+  },
+  "Variational autoencoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning, a <b>variational autoencoder</b> (<b>VAE</b>) is an artificial neural network architecture introduced by Diederik P. Kingma and Max Welling in 2013. It is part of the families of probabilistic graphical models and variational Bayesian methods.",
+   "missing": false,
+   "qid": "Q97311562",
+   "redirects": {
+    "Variational Autoencoder": [
+     "Redirects from other capitalisations"
+    ],
+    "Variational autoencoders": [],
+    "Variational autoencoding": [],
+    "Vector-quantized variational autoencoder": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Variational autoencoder",
+   "wikidata": [
+    "VAE",
+    "Variational Auto-Encoder",
+    "variational autoencoder"
+   ]
+  },
+  "Vision transformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>vision transformer</b> (<b>ViT</b>) is a transformer designed for computer vision. A ViT decomposes an input image into a series of patches (rather than text into tokens), serializes each patch into a vector, and maps it to a smaller dimension with a single matrix multiplication. These vector embeddings are then processed by a transformer encoder as if they were token embeddings.",
+   "missing": false,
+   "qid": "Q107675654",
+   "redirects": {
+    "Masked Autoencoder": [
+     "Redirects to sections"
+    ],
+    "Masked autoencoder": [
+     "Redirects to sections"
+    ],
+    "ViT": [],
+    "Vision transformers": []
+   },
+   "title": "Vision transformer",
+   "wikidata": [
+    "vision transformers"
+   ]
+  },
+  "Wasserstein GAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Wasserstein Generative Adversarial Network (WGAN)</b> is a variant of generative adversarial network (GAN) proposed in 2017 that aims to \"improve the stability of learning, get rid of problems like mode collapse, and provide meaningful learning curves useful for debugging and hyperparameter searches\".",
+   "missing": false,
+   "qid": "Q113331561",
+   "redirects": {
+    "Wasserstein Generative Adversarial Network": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Wasserstein GAN",
+   "wikidata": []
+  },
+  "WaveNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WaveNet</b> is a deep neural network for generating raw audio. It was created by researchers at London-based AI firm DeepMind. The technique, outlined in a paper in September 2016, is able to generate relatively realistic-sounding human-like voices by directly modelling waveforms using a neural network method trained with recordings of real speech. Tests with US English and Mandarin reportedly showed that the system outperforms Google's best existing text-to-speech (TTS) systems, although as of 2016 its text-to-speech synthesis still was less convincing than actual human speech. WaveNet's ability to generate raw waveforms means that it can model any kind of audio, including music.",
+   "missing": false,
+   "qid": "Q30315025",
+   "redirects": {
+    "DeepMind WaveNet": [
+     "Redirects from moves"
+    ],
+    "Google Wavenet": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "WaveNet",
+   "wikidata": [
+    "WaveNet",
+    "Google WaveNet",
+    "Wavenet"
+   ]
+  },
+  "Word2Vec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In natural language processing, <b>Word2Vec</b> is a technique for obtaining vector representations of words as word embeddings. These vectors capture information about the meaning of a word based on its surrounding words in a piece of text, following the principles of distributional semantics. Once trained, the model can be used to find words with similar meanings or usage, while its embeddings can serve as inputs to systems for search and classification.",
+   "missing": false,
+   "qid": "Q22673982",
+   "redirects": {
+    "CBOW": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Continuous bag-of-words": [
+     "Redirects to initialisms",
+     "Redirects to sections"
+    ],
+    "Doc2Vec": [],
+    "Skip-gram": [
+     "Redirects to sections"
+    ],
+    "Skipgram": [
+     "Redirects to sections"
+    ],
+    "Top2vec": [],
+    "Word2vec": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Word2Vec",
+   "wikidata": [
+    "word2vec"
+   ]
   }
  },
  "names": {
+  "Adaptive Linear Element": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ADALINE"
+  },
+  "Adversarial networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generative adversarial network"
+  },
+  "Applications of probablistic neural networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Probabilistic neural network"
+  },
+  "Cellular Nonlinear Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CoDi Cellular Automata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CoDi"
+  },
+  "Cohen-Grossberg neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grossberg network"
+  },
+  "Conditional Restricted Boltzmann Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Restricted Boltzmann machine"
+  },
+  "Contrastive divergence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Restricted Boltzmann machine"
+  },
+  "Convolution Neural Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Convolutional Net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Convolutional neural model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "Convolutional neural net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "Cortical Learning Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical temporal memory"
+  },
+  "DAE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DAE"
+  },
+  "DAP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Dap"
+  },
+  "DCM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DCM"
+  },
+  "DCNN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms"
+   ],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "Deconvolutional neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "Deep belief net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Deep belief network"
+  },
+  "Deep convolutional neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "Deep feed forward network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Feedforward neural network"
+  },
+  "DeepMind WaveNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "WaveNet"
+  },
+  "Dense Associative Memories": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modern Hopfield network"
+  },
+  "Dense Associative Memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modern Hopfield network"
+  },
+  "Doc2Vec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Word2Vec"
+  },
+  "DropConnect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "ENN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ENN"
+  },
+  "Efficiently updateable neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Efficiently updatable neural network"
+  },
+  "Efficiently-Updating Neural Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Efficiently updatable neural network"
+  },
+  "Encoder–decoder model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transformer (deep learning)"
+  },
+  "FFN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "FFN"
+  },
+  "FlashAttention": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transformer (deep learning)"
+  },
+  "Fukushima Kunihiko": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Neocognitron"
+  },
+  "Fuzzy neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Neuro-fuzzy systems"
+  },
+  "GAB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Gab"
+  },
+  "GIN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "Gin (disambiguation)"
+  },
+  "GRU NN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gated recurrent unit"
+  },
+  "GRU neural net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gated recurrent unit"
+  },
+  "GRU unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gated recurrent unit"
+  },
+  "Generalized regression neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generative Topographic Mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generative topographic map"
+  },
+  "Generative adversarial neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Generative adversarial network"
+  },
+  "Google WaveNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grouped-query attention": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transformer (deep learning)"
+  },
+  "Half-twin network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Siamese neural network"
+  },
+  "Harmonium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Pump organ"
+  },
+  "HighwayNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Highway network"
+  },
+  "Hopfield model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hopfield network"
+  },
+  "Hybrid Kohonen SOM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hybrid Kohonen self-organizing map"
+  },
+  "INR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "INR"
+  },
   "Instantaneously trained neural networks": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Instantaneously trained neural networks"
+  },
+  "Interactive Activation and Competition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Interactive activation and competition networks"
+  },
+  "Interactive activation and competition (IAC) networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Interactive activation model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Interactive activation and competition networks"
+  },
+  "Jordan RNN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jordan recurrent network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "KV cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transformer (deep learning)"
+  },
+  "KV caching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transformer (deep learning)"
+  },
+  "Kohonen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "LDM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LDM"
+  },
+  "LTC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LTC"
+  },
+  "LTC network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Linear perceptron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perceptron"
+  },
+  "Max norm constraint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "MoE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mixture of experts"
+  },
+  "Multiclass perceptron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perceptron"
+  },
+  "Neural Network Updated Efficiently": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Efficiently updatable neural network"
+  },
+  "PagedAttention": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Transformer (deep learning)"
+  },
+  "Perceptron learning algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perceptron"
+  },
+  "Photonic neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optical neural network"
+  },
+  "Pocket algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perceptron"
+  },
+  "Polynomial neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Group method of data handling"
+  },
+  "RBF net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radial basis function network"
+  },
+  "Radial basis network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radial basis function network"
+  },
+  "Radial basis networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radial basis function network"
+  },
+  "Resonance Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bidirectional associative memory"
+  },
+  "RvNN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SOFM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "SSM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSM"
+  },
+  "Self-organising map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "Self-organising maps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "Self-organizing nets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "Sequence-to-sequence learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Seq2seq"
+  },
+  "Sparse distributed representation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical temporal memory"
+  },
+  "Spatial variability aware deep neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Spatial neural network"
+  },
+  "Spiking neuron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spiking neural network"
+  },
+  "Stochastic pooling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional neural network"
+  },
+  "T-LSTM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Time-aware long short-term memory"
+  },
+  "Thousand Brains Theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical temporal memory"
+  },
+  "Threshold neuron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perceptron"
+  },
+  "Top2vec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Word2Vec"
+  },
+  "Vanilla neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Feedforward neural network"
+  },
+  "Variational autoencoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Variational autoencoder"
+  },
+  "Wasserstein Generative Adversarial Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Wasserstein GAN"
+  },
+  "adaptive network-based fuzzy inference system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adaptive neuro fuzzy inference system"
+  },
+  "associative memory": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Associative memory"
+  },
+  "cellular nonlinear network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cerebellar model arithmetic computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compound scaling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "computer cellular neural networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "coordinate-based neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "global cognitive workspace model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "global neuronal workspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "implicit neural representation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Neural field"
+  },
+  "liquid time-constant network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "local, error-driven and associative, biologically realistic algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "neural implicit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "neural spike sequences": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "restricted Sherrington–Kirkpatrick model with external field": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "restricted stochastic Ising–Lenz–Little model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "self-organizing feature map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "twin neural network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ƎUИИ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

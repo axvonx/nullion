@@ -4,16 +4,16 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 
 ## Off-by-one
 - Kademlia | Kad | Kademlia DHT (auto)
-- Chord | Chord DHT | Chord protocol (auto)
+- Chord | Chord DHT | Chord protocol | Chord peer-to-peer lookup service (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- consistent hashing (auto)
+- consistent hashing | Consistent hash (auto)
 - Dynamo | Amazon Dynamo | Dynamo paper (auto)
 - BitTorrent Mainline DHT | Mainline DHT | BitTorrent DHT (auto)
 - IPFS Kademlia DHT | IPFS DHT | IPFS (auto)
-- Riak (auto)
+- Riak | Riak KV | Basho Riak (auto)
 - S/Kademlia (auto)
 
 ## Memory leak
@@ -24,8 +24,8 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 ## Race condition
 - OpenDHT (auto)
 - Hyperswarm (auto)
-- rendezvous hashing | highest random weight hashing | HRW hashing (auto)
-- ScyllaDB (auto)
+- rendezvous hashing | highest random weight hashing | HRW hashing | HRW | Rendezvous | highest random weight (HRW) hashing | Highest random weight (auto)
+- ScyllaDB | Scylla (auto)
 - BATON | BATON Overlay (auto)
 - TomP2P (auto)
 - Prefix hash tree (auto)
@@ -38,7 +38,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Bamboo DHT (auto)
 - Cycloid (auto)
 - Scalaris (auto)
-- Ketama hashing | Ketama (auto)
+- Ketama hashing | Ketama | libketama (auto)
 - Pastry's locality variant (auto)
 - DKS | Distributed k-ary Search (auto)
 - D2B | Distributed De Bruijn (auto)
@@ -54,7 +54,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Viceroy (auto)
 - Tapestry | Tapestry DHT | OceanStore Tapestry (auto)
 - skip graphs | Skip Graph (auto)
-- bounded-load consistent hashing (auto)
+- bounded-load consistent hashing | consistent hashing with bounded loads (auto)
 - Pastry routing table (auto)
 - PAST (auto)
 - OceanStore (auto)
@@ -79,7 +79,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Cassandra token ring | Apache Cassandra (auto)
 - Maglev hashing | Maglev (auto)
 - Kelips (auto)
-- OpenStack Swift ring (auto)
+- OpenStack Swift ring | Swift ring (auto)
 - Simple Sloppy Semantic Database (auto)
 - Vuze DHT | Azureus DHT (auto)
 

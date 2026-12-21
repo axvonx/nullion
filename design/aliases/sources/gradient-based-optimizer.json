@@ -1,0 +1,701 @@
+{
+ "articles": {
+  "Barzilai–Borwein method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Barzilai–Borwein method</b> is an iterative gradient descent method for unconstrained optimization using either of two step sizes derived from the linear trend of the most recent two iterates.  This method, and modifications, are globally convergent under mild conditions, and perform competitively with conjugate gradient methods for many problems.  Not depending on the objective itself, it can also solve some systems of linear and non-linear equations.",
+   "missing": false,
+   "qid": "Q118904453",
+   "redirects": {
+    "Barzilai-Borwein method": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Barzilai–Borwein method",
+   "wikidata": []
+  },
+  "Broyden–Fletcher–Goldfarb–Shanno algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical optimization, the <b>Broyden–Fletcher–Goldfarb–Shanno</b> (<b>BFGS</b>) <b>algorithm</b> is an iterative method for solving unconstrained nonlinear optimization problems. Like the related Davidon–Fletcher–Powell method, BFGS determines the descent direction by preconditioning the gradient with curvature information. It does so by gradually improving an approximation to the Hessian matrix of the loss function, obtained only from gradient evaluations (or approximate gradient evaluations) via a generalized secant method.",
+   "missing": false,
+   "qid": "Q2877013",
+   "redirects": {
+    "BFGS": [],
+    "BFGS algorithm": [],
+    "BFGS method": [],
+    "Broyden-Fletcher-Goldfarb-Shanno algorithm": [],
+    "Broydon-Fletcher-Goldfarb-Shanno": []
+   },
+   "title": "Broyden–Fletcher–Goldfarb–Shanno algorithm",
+   "wikidata": [
+    "BFGS algorithm"
+   ]
+  },
+  "Conjugate gradient method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>conjugate gradient method</b> is an algorithm for the numerical solution of particular systems of linear equations, namely those whose matrix is positive-semidefinite. The conjugate gradient method is often implemented as an iterative algorithm, applicable to sparse systems that are too large to be handled by a direct implementation or other direct methods such as the Cholesky decomposition. Large sparse systems often arise when numerically solving partial differential equations or optimization problems.",
+   "missing": false,
+   "qid": "Q1191895",
+   "redirects": {
+    "CG method": [],
+    "Conjugate Gradient Squared": [],
+    "Conjugate Gradient method": [
+     "Redirects from other capitalisations"
+    ],
+    "Conjugate gradient": [],
+    "Conjugate gradient algorithm": [],
+    "Conjugate gradient descent": [],
+    "Conjugate gradients": [],
+    "Method of conjugate gradient": [],
+    "Method of conjugate gradients": [],
+    "Polak-Ribier": [],
+    "Polak-Ribièr": [],
+    "Polak–Ribièr": [],
+    "Preconditioned conjugate gradient method": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Conjugate gradient method",
+   "wikidata": []
+  },
+  "Coordinate descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coordinate descent</b> is an optimization algorithm that successively minimizes along coordinate directions to find the minimum of a function. At each iteration, the algorithm determines a coordinate or coordinate block via a coordinate selection rule, then exactly or inexactly minimizes over the corresponding coordinate hyperplane while fixing all other coordinates or coordinate blocks. A line search along the coordinate direction can be performed at the current iterate to determine the appropriate step size. Coordinate descent is applicable in both differentiable and derivative-free contexts.",
+   "missing": false,
+   "qid": "Q5168004",
+   "redirects": {
+    "Coordinate ascent": [],
+    "Coordinate descent method": [],
+    "Coordinate-ascent": []
+   },
+   "title": "Coordinate descent",
+   "wikidata": []
+  },
+  "Frank–Wolfe algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Frank–Wolfe algorithm</b> is an iterative first-order optimization algorithm for constrained convex optimization. Also known as the <b>conditional gradient method</b>, <b>reduced gradient algorithm</b> and the <b>convex combination algorithm</b>, the method was originally proposed by Marguerite Frank and Philip Wolfe in 1956. In each iteration, the Frank–Wolfe algorithm considers a linear approximation of the objective function, and moves towards a minimizer of this linear function (taken over the same domain).",
+   "missing": false,
+   "qid": "Q2020318",
+   "redirects": {
+    "Conditional gradient method": [
+     "Redirects from alternative names"
+    ],
+    "Frank-Wolfe": [],
+    "Frank-Wolfe algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Frank–Wolfe algorithm",
+   "wikidata": []
+  },
+  "Gauss–Newton algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical methods, the <b>Gauss–Newton algorithm</b> is an iterative algorithm to solve non-linear least squares problems. It is an extension of Newton's method for finding a minimum of a sum of squared functions. Since a sum of squares must be nonnegative, the algorithm can be viewed as using Newton's method to iteratively approximate zeroes of the components of the sum, and thus minimizing the sum. In this sense, the algorithm is also an effective method for solving overdetermined systems of equations. It has the advantage that second derivatives, which can be challenging to compute, are not required.",
+   "missing": false,
+   "qid": "Q1496373",
+   "redirects": {
+    "Gauss-Newton": [],
+    "Gauss-Newton algorithm": [
+     "Redirects from modifications"
+    ],
+    "Gauss-Newton method": [],
+    "Gauss-newton algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Gauss–Newton": [],
+    "Gauss–Newton method": [],
+    "Newton-Gauss": []
+   },
+   "title": "Gauss–Newton algorithm",
+   "wikidata": [
+    "Gauss-Newton method"
+   ]
+  },
+  "Landweber iteration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Landweber iteration</b> or <b>Landweber algorithm</b> is an algorithm to solve ill-posed linear inverse problems, and it has been extended to solve non-linear problems that involve constraints. The method was first proposed in the 1950s by Louis Landweber, and it can be now viewed as a special case of many other more general methods.",
+   "missing": false,
+   "qid": "Q6485285",
+   "redirects": {},
+   "title": "Landweber iteration",
+   "wikidata": []
+  },
+  "Levenberg–Marquardt algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and computing, the <b>Levenberg–Marquardt algorithm</b> (<b>LMA</b> or just <b>LM</b>), also known as the  <b>damped least-squares</b> (<b>DLS</b>) method, is used to solve non-linear least squares problems.  These minimization problems arise especially in least squares curve fitting.  The LMA interpolates between the Gauss–Newton algorithm (GNA) and the method of gradient descent. The LMA is more robust than the GNA, which means that in many cases it finds a solution even if it starts very far off the final minimum. For well-behaved functions and reasonable starting parameters, the LMA tends to be slower than the GNA. LMA can also be viewed as GNA using a trust region approach.",
+   "missing": false,
+   "qid": "Q1426494",
+   "redirects": {
+    "Damped least squares": [],
+    "Levenberg Marquardt": [],
+    "Levenberg-Marquardt": [],
+    "Levenberg-Marquardt Method": [],
+    "Levenberg-Marquardt algorithm": [
+     "Redirects from modifications"
+    ],
+    "Levenberg-Marquardt nonlinear least squares fitting algorithm": [],
+    "Levenberg–Marquardt": [],
+    "Levenberg–Marquardt nonlinear least squares fitting algorithm": [],
+    "Levenburg-Marquardt": [],
+    "Levmar": [],
+    "Marquardt-Levenberg algorithm": []
+   },
+   "title": "Levenberg–Marquardt algorithm",
+   "wikidata": [
+    "damped least-squares"
+   ]
+  },
+  "Limited-memory BFGS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Limited-memory BFGS</b> (<b>L-BFGS</b> or <b>LM-BFGS</b>) is an optimization algorithm in the collection of quasi-Newton methods that approximates the Broyden–Fletcher–Goldfarb–Shanno algorithm (BFGS) using a limited amount of computer memory. It is a popular algorithm for parameter estimation in machine learning. The algorithm's target problem is to minimize <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mrow data-mjx-texclass=\"ORD\"><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> over unconstrained values of the real-vector <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mi>𝐱</mi></mrow></mstyle></mrow></math> where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is a differentiable scalar function.",
+   "missing": false,
+   "qid": "Q6549489",
+   "redirects": {
+    "L-BFGS": [],
+    "L-BFGS-B: Optimization subject to simple bounds": [],
+    "LBFGS": [],
+    "LM-BFGS": [],
+    "OWL-QN": [],
+    "Orthant-wise limited-memory quasi-Newton": []
+   },
+   "title": "Limited-memory BFGS",
+   "wikidata": [
+    "LBFGS",
+    "L-BFGS",
+    "LM-BFGS",
+    "LMVM",
+    "Limited-memory variable metric method"
+   ]
+  },
+  "Mirror descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, <b>mirror descent</b> is an iterative optimization algorithm for finding a local minimum of a differentiable function.",
+   "missing": false,
+   "qid": "Q111939494",
+   "redirects": {
+    "Online mirror descent": []
+   },
+   "title": "Mirror descent",
+   "wikidata": []
+  },
+  "Natural gradient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Information geometry</b> is an interdisciplinary field that applies the techniques of differential geometry to study probability theory and statistics.  It studies statistical manifolds, which are Riemannian manifolds whose points correspond to probability distributions.",
+   "missing": false,
+   "qid": "Q3798604",
+   "redirects": {
+    "Canonical divergence": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Computational information geometry": [],
+    "Fisher-Rao distance": [],
+    "Information Geometry": [
+     "Redirects from other capitalisations"
+    ],
+    "Natural gradient": []
+   },
+   "title": "Information geometry",
+   "wikidata": []
+  },
+  "Newton's method in optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In calculus, <b>Newton's method</b> (also called <b>Newton–Raphson</b>) is an iterative method for finding the roots of a differentiable function <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>, which are solutions to the equation <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>. However, to optimize a twice-differentiable <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>, our goal is to find the roots of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>f</mi><mo>′</mo></msup></mstyle></mrow></math>. We can therefore use Newton's method on its derivative <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>f</mi><mo>′</mo></msup></mstyle></mrow></math> to find solutions to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>f</mi><mo>′</mo></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, also known as the critical points of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>. These solutions may be minima, maxima, or saddle points; see section \"Several variables\" in Critical point (mathematics) and also section \"Geometric interpretation\" in this article. This is relevant in optimization, which aims to find (global) minima of the function <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q17086396",
+   "redirects": {
+    "Damped Newton method": [],
+    "Iterative Newton's Method": [],
+    "Newton method for optimization": [],
+    "Newton method in optimization": [],
+    "Newton's method in optimisation": [
+     "Redirects from British spelling"
+    ]
+   },
+   "title": "Newton's method in optimization",
+   "wikidata": []
+  },
+  "Nonlinear conjugate gradient method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical optimization, the <b>nonlinear conjugate gradient method</b> generalizes the conjugate gradient method to nonlinear optimization. For a quadratic function <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mstyle></mrow></math>",
+   "missing": false,
+   "qid": "Q17086453",
+   "redirects": {
+    "Fletcher-Reeves": [],
+    "Fletcher-Reeves method": [],
+    "Fletcher–Reeves": [],
+    "Nonlinear conjugate gradient": []
+   },
+   "title": "Nonlinear conjugate gradient method",
+   "wikidata": []
+  },
+  "Proximal gradient method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Proximal gradient methods</b> are a generalized form of projection used to solve non-differentiable convex optimization problems.",
+   "missing": false,
+   "qid": "Q17086765",
+   "redirects": {
+    "Proximal Gradient Methods": [
+     "Redirects from moves"
+    ],
+    "Proximal gradient methods": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Proximal gradient method",
+   "wikidata": []
+  },
+  "Rprop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rprop</b>, short for resilient backpropagation, is a learning heuristic for supervised learning in feedforward artificial neural networks. This is a first-order optimization algorithm. This algorithm was created by Martin Riedmiller and Heinrich Braun in 1992.",
+   "missing": false,
+   "qid": "Q1320470",
+   "redirects": {
+    "Resilient backpropagation": [],
+    "Resilient propagation": []
+   },
+   "title": "Rprop",
+   "wikidata": []
+  },
+  "Stochastic gradient Langevin dynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stochastic gradient Langevin dynamics</b> (<b>SGLD</b>) is an optimization and sampling technique composed of characteristics from Stochastic gradient descent, a Robbins–Monro optimization algorithm, and Langevin dynamics, a mathematical extension of molecular dynamics models. Like stochastic gradient descent, SGLD is an iterative optimization algorithm which uses minibatching to create a stochastic gradient estimator, as used in SGD to optimize a differentiable objective function. Unlike traditional SGD, SGLD can be used for Bayesian learning as a sampling method. SGLD may be viewed as Langevin dynamics applied to posterior distributions, but the key difference is that the likelihood gradient terms are minibatched, like in SGD. SGLD, like Langevin dynamics, produces samples from a posterior distribution of parameters based on available data. First described by Welling and Teh in 2011, the method has applications in many contexts which require optimization, and is most notably applied in machine learning problems.",
+   "missing": false,
+   "qid": "Q60750312",
+   "redirects": {
+    "Stochastic Gradient Langevin Dynamics": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Stochastic gradient Langevin dynamics",
+   "wikidata": []
+  },
+  "Stochastic gradient descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stochastic gradient descent</b> (often abbreviated <b>SGD</b>) is an iterative method for optimizing an objective function with suitable smoothness properties (e.g. differentiable or subdifferentiable). It can be regarded as a stochastic approximation of gradient descent optimization, since it replaces the actual gradient (calculated from the entire data set) by an estimate thereof, calculated from a randomly selected subset of the data. Especially in high-dimensional optimization problems this reduces the computational burden, achieving faster iterations in exchange for a lower convergence rate.",
+   "missing": false,
+   "qid": "Q7617819",
+   "redirects": {
+    "AdaGrad": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Adagrad": [
+     "Redirects to sections"
+    ],
+    "Adam (optimization algorithm)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Adam (optimizer)": [],
+    "Adam optimizer": [
+     "Redirects with possibilities"
+    ],
+    "AdamW": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Adaptive Moment Estimation": [],
+    "Applications of stochastic gradient descent": [
+     "Redirects to sections"
+    ],
+    "Gradient descent in machine learning": [],
+    "Gradient with momentum": [],
+    "Incremental gradient descent": [],
+    "Momentum (machine learning)": [],
+    "Momentum gradient descent": [
+     "Redirects to sections"
+    ],
+    "Muon optimizer": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Nesterov accelerated gradient": [
+     "Redirects to sections"
+    ],
+    "Nesterov's accelerated gradient": [
+     "Redirects to sections"
+    ],
+    "RMSProp": [],
+    "RMSprop": [
+     "Redirects to sections"
+    ],
+    "SGD optimizer": [],
+    "Sign descent": [],
+    "Stochastic Gradient Descent": [
+     "Redirects from other capitalisations"
+    ],
+    "Stochastic sign descent": []
+   },
+   "title": "Stochastic gradient descent",
+   "wikidata": [
+    "SGD",
+    "SGD optimizer"
+   ]
+  }
+ },
+ "names": {
+  "Adapting stepsizes by the belief in observed gradients": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adaptive Nesterov Momentum Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adaptive Nesterov momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adaptive parameter-wise diagonal quasi-Newton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Broydon-Fletcher-Goldfarb-Shanno": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Broyden–Fletcher–Goldfarb–Shanno algorithm"
+  },
+  "Conjugate Gradient Squared": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conjugate gradient method"
+  },
+  "Conjugate gradient descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conjugate gradient method"
+  },
+  "Coordinate ascent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coordinate descent"
+  },
+  "DLS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DLS"
+  },
+  "Damped Newton method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method in optimization"
+  },
+  "Differentially private SGD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fletcher-Reeves": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nonlinear conjugate gradient method"
+  },
+  "Fletcher-Reeves method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nonlinear conjugate gradient method"
+  },
+  "Frobenius matched gradient descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gradient descent in machine learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stochastic gradient descent"
+  },
+  "Gradient with momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stochastic gradient descent"
+  },
+  "Incremental gradient descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stochastic gradient descent"
+  },
+  "Iterative Newton's Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method in optimization"
+  },
+  "L-BFGS-B: Optimization subject to simple bounds": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Limited-memory BFGS"
+  },
+  "LM-BFGS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Limited-memory BFGS"
+  },
+  "LMA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LMA"
+  },
+  "LMVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Levenberg-Marquardt nonlinear least squares fitting algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Levenberg–Marquardt algorithm"
+  },
+  "Levenburg-Marquardt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Levenberg–Marquardt algorithm"
+  },
+  "Levmar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Levenberg–Marquardt algorithm"
+  },
+  "Limited-memory variable metric method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Marquardt-Levenberg algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Levenberg–Marquardt algorithm"
+  },
+  "Method of conjugate gradient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conjugate gradient method"
+  },
+  "Method of conjugate gradients": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conjugate gradient method"
+  },
+  "MomentUm Orthogonalized by Newton-Schulz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Momentumized, adaptive, dual averaged gradient": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Newton method for optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method in optimization"
+  },
+  "Newton method in optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton's method in optimization"
+  },
+  "Newton's method in optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Newton's method in optimization"
+  },
+  "Newton-Gauss": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gauss–Newton algorithm"
+  },
+  "OGD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "OGD"
+  },
+  "OWL-QN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Limited-memory BFGS"
+  },
+  "Online mirror descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mirror descent"
+  },
+  "Orthant-wise limited-memory quasi-Newton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Limited-memory BFGS"
+  },
+  "Polak–Ribièr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conjugate gradient method"
+  },
+  "Polyak momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quasi-Hyperbolic Adam": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Resilient propagation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rprop"
+  },
+  "Shampoo with Adam in the Preconditioner's eigenbasis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sign descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stochastic gradient descent"
+  },
+  "Stochastic sign descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stochastic gradient descent"
+  },
+  "convex combination algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "reduced gradient algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "vanilla SGD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

@@ -3,25 +3,25 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 > Any named non-cryptographic function mapping arbitrary byte input to a fixed-size digest or checksum, such as a hash-table hash, checksum or CRC; cryptographic hashes are out.
 
 ## Off-by-one
-- CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check (auto)
+- CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check | cyclical redundancy check | Cyclic redundancy code | Cyclical redundancy checking | CRC check (auto)
 - MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 | MurmurHash2_160 | PMurHash32 (auto)
   note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
 
 ## Null pointer exception
 - CRC64 (auto)
-- Rabin-Karp rolling hash | rolling hash | polynomial rolling hash (auto)
+- Rabin-Karp rolling hash | rolling hash | polynomial rolling hash | Rabin-Karp hash | Rolling hashing (auto)
 - xxHash | xxh3 | XXH64 | XXH32 | xxHash3 (auto)
-- FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function | FNV1a_YT | FNV-64 (auto)
+- FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function | FNV1a_YT | FNV-64 | Fowler-Noll-Vo hashing function | Fnv hash (auto)
 - djb2 | Bernstein hash | djb2 hash (auto)
-- Adler-32 (auto)
-- cksum (auto)
+- Adler-32 | Adler checksum (auto)
+- cksum | POSIX cksum (auto)
 - CRC-8 (auto)
 - CRC-16 (auto)
 - CRC-24 (auto)
-- Internet checksum | RFC 1071 (auto)
+- Internet checksum | RFC 1071 | One's complement checksum | IP checksum (auto)
 
 ## Memory leak
-- Jenkins One-at-a-Time | JenkinsOOAT | JenkinsOOAT_perl (auto)
+- Jenkins One-at-a-Time | JenkinsOOAT | JenkinsOOAT_perl | OAT hash (auto)
 - MurmurHash2A | Murmur2A (auto)
 - MurmurHash3_x86_32 | Murmur3A (auto)
 - MurmurHash3_x86_128 | Murmur3C (auto)
@@ -71,9 +71,9 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - beamsplitter (auto)
 - tabulation hashing | tabulation (auto)
 - sdbm (auto)
-- Pearson hashing | Pearson hash (auto)
+- Pearson hashing | Pearson hash | Pearson's hash (auto)
 - Buzhash (auto)
-- Zobrist hashing | Zobrist hash | Zobrist (auto)
+- Zobrist hashing | Zobrist hash | Zobrist | Zobrist keys | Zobrist signatures (auto)
 - Fletcher's checksum | Fletcher-16 | Fletcher-32 | Fletcher checksum (auto)
 - PJW hash | ELF hash | PJW hash function (auto)
 - FxHash | FxHasher (auto)
@@ -95,7 +95,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - FNV-1 (auto)
 - Longitudinal redundancy check (auto)
 - BSD checksum | BSD sum (auto)
-- SYSV checksum | SYSV sum (auto)
+- SYSV checksum | SYSV sum | System V checksum | Unix System V checksum (auto)
 - Toeplitz Hash Algorithm (auto)
 - Rabin fingerprint (auto)
 - Fletcher-4 (auto)

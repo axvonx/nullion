@@ -3,7 +3,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 > a named elliptic curve used in cryptography, defined in a standard or paper.
 
 ## Off-by-one
-- Curve25519 | x25519 | 0x00,0x1C-1D (auto)
+- Curve25519 | x25519 | 0x00,0x1C-1D | 25519 | Cv25519 (auto)
 - P-256 | secp256r1 | prime256v1 | NIST P256 (auto)
 
 ## Null pointer exception
@@ -47,7 +47,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - sect193r2 (auto)
 - brainpoolP384t1 (auto)
 - BLS12-381 (auto)
-- Curve448 | x448 | 0x00,0x1E | Ed448-Goldilocks (auto)
+- Curve448 | x448 | 0x00,0x1E | Ed448-Goldilocks | Goldilocks | Curve448-Goldilocks (auto)
 - brainpoolP256r1 | brainpoolP256r1tls13 | 0x00,0x1A (auto)
 - Jubjub (auto)
 - BN254 | alt_bn128 | bn128 (auto)

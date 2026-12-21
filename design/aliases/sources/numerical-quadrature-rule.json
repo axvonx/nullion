@@ -1,0 +1,482 @@
+{
+ "articles": {
+  "Clenshaw–Curtis quadrature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Clenshaw–Curtis quadrature</b> and <b>Fejér quadrature</b> are methods for numerical integration, or \"quadrature\", that are based on an expansion of the integrand in terms of Chebyshev polynomials. Equivalently, they employ a change of variables <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">=</mo><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow></math> and use a discrete cosine transform (DCT) approximation for the cosine series.  Besides having fast-converging accuracy comparable to Gaussian quadrature rules, Clenshaw–Curtis quadrature naturally leads to nested quadrature rules (where different accuracy orders share points), which is important for both adaptive quadrature and multidimensional quadrature (cubature).",
+   "missing": false,
+   "qid": "Q5131618",
+   "redirects": {
+    "Clenshaw-Curtis integration": [],
+    "Clenshaw-Curtis quadrature": [
+     "Redirects from modifications"
+    ],
+    "Fejer quadrature": [],
+    "Fejér quadrature": []
+   },
+   "title": "Clenshaw–Curtis quadrature",
+   "wikidata": []
+  },
+  "Gaussian quadrature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, an <span>n</span>-point <b>Gaussian quadrature rule</b>, named after Carl Friedrich Gauss, is a quadrature rule constructed to yield an exact result for polynomials of degree <span>2<i>n</i> − 1</span> or less by a suitable choice of the nodes <span>x<sub>i</sub></span> and weights <span>w<sub>i</sub></span> for <span><i>i</i> = 1, ..., <i>n</i></span>.",
+   "missing": false,
+   "qid": "Q767680",
+   "redirects": {
+    "Gauss legendre quadrature": [],
+    "Gauss quadrature": [],
+    "Gauss-Lobatto quadrature": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Gaussian Quadrature": [
+     "Redirects from other capitalisations"
+    ],
+    "Gaussian integration": [],
+    "Gaussian numerical integration": [],
+    "Gauss–Lobatto quadrature": [],
+    "Lobatto quadrature": []
+   },
+   "title": "Gaussian quadrature",
+   "wikidata": []
+  },
+  "Gauss–Hermite quadrature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Gauss–Hermite quadrature</b> is a form of Gaussian quadrature for approximating the value of integrals of the following kind:",
+   "missing": false,
+   "qid": "Q5527850",
+   "redirects": {
+    "Gauss-Hermite Quadrature": [],
+    "Gauss-Hermite quadrature": [
+     "Redirects from modifications"
+    ],
+    "Hermite Quadrature": [],
+    "Hermite quadrature": [],
+    "Hermite-Gauss Quadrature": [],
+    "Hermite-Gauss quadrature": [],
+    "Hermite-gauss quadrature": []
+   },
+   "title": "Gauss–Hermite quadrature",
+   "wikidata": []
+  },
+  "Gauss–Kronrod quadrature formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Gauss–Kronrod quadrature formula</b> is an adaptive method for numerical integration. It is a variant of Gaussian quadrature, in which the evaluation points are chosen so that an accurate approximation can be computed by re-using the information produced by the computation of a less accurate approximation. It is an example of what is called a nested quadrature rule: for the same set of function evaluation points, it has two quadrature rules, one higher order and one lower order (the latter called an <i>embedded</i> rule). The difference between these two approximations is used to estimate the calculational error of the integration.  Like the Gaussian quadrature method it is based on, Gauss-Kronrod curvature assumes the integrand is a polynomial and will not converge rapidly over intervals where the integrand is not infinitely smooth.",
+   "missing": false,
+   "qid": "Q5527852",
+   "redirects": {
+    "Gauss-Konrad quadrature formula": [],
+    "Gauss-Konrad quadrature formulas": [],
+    "Gauss-Kronrod quadrature": [],
+    "Gauss-Kronrod quadrature formula": [
+     "Redirects from modifications"
+    ],
+    "Gauss-kronrod": [],
+    "Gauss–Konrad quadrature formula": [],
+    "Gauss–Konrad quadrature formulas": [],
+    "Gauss–Kronrod quadrature": []
+   },
+   "title": "Gauss–Kronrod quadrature formula",
+   "wikidata": []
+  },
+  "Halton sequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In statistics, <b>Halton sequences</b> are  sequences used to generate points in space for numerical methods such as Monte Carlo simulations.  Although these sequences are deterministic, they are of low discrepancy, that is, appear to be random for many purposes. They were first introduced in 1960 and are an example of a quasi-random number sequence.  They generalize the one-dimensional van der Corput sequences.",
+   "missing": false,
+   "qid": "Q5643679",
+   "redirects": {
+    "Halton Sequences": [],
+    "Halton sequences": []
+   },
+   "title": "Halton sequence",
+   "wikidata": []
+  },
+  "Low-discrepancy sequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, a <b>low-discrepancy sequence</b> is a sequence with the property that for all values of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math>, its subsequence <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mi>N</mi></mrow></msub></mstyle></mrow></math> has a low discrepancy.",
+   "missing": false,
+   "qid": "Q6692743",
+   "redirects": {
+    "Construction of low-discrepancy sequences": [],
+    "Constructions of low discrepancy sequences": [],
+    "Constructions of low-discrepancy sequences": [],
+    "Hammersley set": [],
+    "Illustration of a low-discrepancy sequence": [],
+    "Koksma-Hlawka inequality": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Koksma–Hlawka inequality": [
+     "Redirects to sections"
+    ],
+    "Low Discrepancy Constructions": [],
+    "Low discrepancy sequence": [],
+    "Low discrepancy sequences": [],
+    "Low-discrepancy": [],
+    "Low-discrepancy sequences": [
+     "Redirects from plurals"
+    ],
+    "Quasi random number": [],
+    "Quasi random sequence": [],
+    "Quasi-random": [],
+    "Quasi-random number": [],
+    "Quasi-random sequence": [],
+    "Quasi-random sequences": [],
+    "Quasi-randomness": [],
+    "Quasirandom": [],
+    "Quasirandom Number": [],
+    "Quasirandom Sequence": [],
+    "Quasirandom number": [],
+    "Quasirandom numbers": [],
+    "Quasirandom sequence": [],
+    "Quasirandomness": [],
+    "Sub-random": [],
+    "Subrandom": [],
+    "Subrandom numbers": []
+   },
+   "title": "Low-discrepancy sequence",
+   "wikidata": []
+  },
+  "Newton–Cotes formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>Newton–Cotes formulas</b>, also called the <b>Newton–Cotes quadrature rules</b> or simply <b>Newton–Cotes rules</b>, are a group of formulas  for numerical integration (also called <i>quadrature</i>) based on evaluating the integrand at  equally spaced points. They are named after Isaac Newton, who originated the formulas, and Roger Cotes, who expanded upon Newton's work.",
+   "missing": false,
+   "qid": "Q944241",
+   "redirects": {
+    "Cotes formulas": [],
+    "Newton and Cotes formulas": [],
+    "Newton cotes formulas": [],
+    "Newton cotes rules": [],
+    "Newton-Cotes": [],
+    "Newton-Cotes formula": [],
+    "Newton-Cotes formulae": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Newton-Cotes formulas": [
+     "Redirects from modifications"
+    ],
+    "Newton-Cotes quadrature": [],
+    "Newton-Cotes quadrature rule": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Newton-cotes formulas": [
+     "Redirects from other capitalisations"
+    ],
+    "Newtonian cotes": [],
+    "Newtonian-cotes": [],
+    "Newton–Cotes formula": [],
+    "Newton–Cotes formulae": [],
+    "Newton–Cotes quadrature": [],
+    "Newton–Cotes quadrature rule": [],
+    "Quadrature formula": [],
+    "Quadrature formulas": []
+   },
+   "title": "Newton–Cotes formulas",
+   "wikidata": [
+    "Newton–Cotes quadrature rules",
+    "Newton–Cotes, Quadrature rules",
+    "Newton–Cotes rules",
+    "Newton–Cotes formulas"
+   ]
+  },
+  "Richardson extrapolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Richardson extrapolation</b> is a  method used to estimate some value <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>A</mi><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\">∗</mo></mrow></msup><mo stretchy=\"false\">=</mo><munder><mo data-mjx-texclass=\"OP\">lim</mo><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>h</mi><mo stretchy=\"false\">→</mo><mn>0</mn></mrow></mrow></munder><mi>A</mi><mo stretchy=\"false\">(</mo><mi>h</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> if the truncation error is known to have a (possibly 1-sided) power-series expansion at <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>. \nThe method is most often applied as a sequence acceleration method to improve the rate of convergence of iterative methods.\nIt is named after Lewis Fry Richardson, who introduced the technique in the early 20th century, though a form of the idea was already known to Christiaan Huygens in the 17th century and used  his calculation of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi></mstyle></mrow></math>.\nPractical applications of Richardson extrapolation include Romberg integration, which applies Richardson extrapolation to the trapezoid rule, and the Bulirsch–Stoer algorithm for solving ordinary differential equations.\nIn the words of Birkhoff and Rota, \"its usefulness for practical computations can hardly be overestimated.\"",
+   "missing": false,
+   "qid": "Q1063089",
+   "redirects": {},
+   "title": "Richardson extrapolation",
+   "wikidata": []
+  },
+  "Romberg's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, <b>Romberg's method</b> is used to estimate the definite integral <math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mo stretchy=\"false\">∫</mo><mrow data-mjx-texclass=\"ORD\"><mi>a</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>b</mi></mrow></msubsup><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>x</mi></mstyle></mrow></math> by applying Richardson extrapolation repeatedly on the trapezium rule or the rectangle rule (midpoint rule). The estimates generate a triangular array.  Romberg's method is a Newton–Cotes formula – it evaluates the integrand at equally spaced points. The integrand must have continuous derivatives, though fairly good results may be obtained if only a few derivatives exist. If it is possible to evaluate the integrand at unequally spaced points, then other methods such as Gaussian quadrature and Clenshaw–Curtis quadrature are generally more accurate.",
+   "missing": false,
+   "qid": "Q1078449",
+   "redirects": {
+    "Romberg algorithm": [],
+    "Romberg integration": [],
+    "Romberg method": []
+   },
+   "title": "Romberg's method",
+   "wikidata": []
+  },
+  "Simpson's rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical integration, <b>Simpson's rules</b> are several approximations for definite integrals, named after Thomas Simpson (1710–1761).",
+   "missing": false,
+   "qid": "Q722507",
+   "redirects": {
+    "Composite Simpson's Method": [],
+    "Composite Simpson's method": [],
+    "Composite simpson's rule": [],
+    "Simpson Rule": [],
+    "Simpson formula": [],
+    "Simpson formulas": [],
+    "Simpson method": [],
+    "Simpson rule": [],
+    "Simpson's Rule": [
+     "Redirects from other capitalisations"
+    ],
+    "Simpson's formula": [],
+    "Simpson's formulas": [],
+    "Simpson's method": [],
+    "Simpsons Rule": [],
+    "Simpsons rule": [
+     "Redirects from modifications"
+    ],
+    "Simpsons' Rule": []
+   },
+   "title": "Simpson's rule",
+   "wikidata": [
+    "Simpson's 1/3 rule",
+    "Simpson's 3/8 rule",
+    "composite Simpson's rule"
+   ]
+  },
+  "Sobol sequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sobol' sequences</b> (also called LP<sub>τ</sub> sequences or (<i>t</i>, <i>s</i>) sequences in base 2) are a type of quasi-random low-discrepancy sequence. They were first introduced by the Russian mathematician Ilya M. Sobol' (Илья Меерович Соболь) in 1967.",
+   "missing": false,
+   "qid": "Q7550116",
+   "redirects": {
+    "Sobol' sequence": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "Sobol sequence",
+   "wikidata": []
+  },
+  "Sparse grid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sparse grids</b> are numerical techniques to represent, integrate or interpolate high dimensional functions. They were originally developed by the Russian mathematician Sergey A. Smolyak, a student of Lazar Lyusternik, and are based on a sparse tensor product construction. Computer algorithms for efficient implementations of such grids were later developed by Michael Griebel, Christoph Zenger, and Dirk Pflüger.",
+   "missing": false,
+   "qid": "Q7573793",
+   "redirects": {
+    "Sparse Grids": []
+   },
+   "title": "Sparse grid",
+   "wikidata": []
+  },
+  "Trapezoidal rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In calculus, the <b>trapezoidal rule</b> (informally <b>trapezoid rule</b>; or in British English <b>trapezium rule</b>) is a technique for numerical integration, i.e. approximating the definite integral:\n<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mo stretchy=\"false\">∫</mo><mrow data-mjx-texclass=\"ORD\"><mi>a</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mi>b</mi></mrow></msubsup><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>x</mi><mo stretchy=\"false\">.</mo></mstyle></mrow></math>",
+   "missing": false,
+   "qid": "Q833293",
+   "redirects": {
+    "Composite Trapezoid Method": [],
+    "Composite Trapezoid Rule": [],
+    "Composite trapezioidal rule": [],
+    "Composite trapezium rule": [],
+    "Composite trapezoid method": [],
+    "Composite trapezoidal rule": [],
+    "Trapezium Rule": [],
+    "Trapezium rule": [],
+    "Trapezoid method": [],
+    "Trapezoid rule": [],
+    "Trapezoidal Rule": [
+     "Redirects from other capitalisations"
+    ],
+    "Trapezoidal approximation": [],
+    "Trapezoidal method": []
+   },
+   "title": "Trapezoidal rule",
+   "wikidata": [
+    "trapezium rule",
+    "trapezium quadrature rule",
+    "Trapezoidal rule"
+   ]
+  }
+ },
+ "names": {
+  "Adaptive Simpson quadrature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Clenshaw-Curtis integration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clenshaw–Curtis quadrature"
+  },
+  "Composite Trapezoid Rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trapezoidal rule"
+  },
+  "Composite trapezioidal rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trapezoidal rule"
+  },
+  "Composite trapezium rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trapezoidal rule"
+  },
+  "Composite trapezoid method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trapezoidal rule"
+  },
+  "Cotes formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton–Cotes formulas"
+  },
+  "DE quadrature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gaussian integration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gaussian quadrature"
+  },
+  "Gaussian numerical integration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gaussian quadrature"
+  },
+  "Gauss–Konrad quadrature formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gauss–Kronrod quadrature formula"
+  },
+  "Gauss–Konrad quadrature formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gauss–Kronrod quadrature formula"
+  },
+  "Hermite-Gauss Quadrature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gauss–Hermite quadrature"
+  },
+  "Newton and Cotes formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton–Cotes formulas"
+  },
+  "Newtonian-cotes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton–Cotes formulas"
+  },
+  "Newton–Cotes formulae": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton–Cotes formulas"
+  },
+  "Quadrature formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton–Cotes formulas"
+  },
+  "Quadrature formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Newton–Cotes formulas"
+  },
+  "Simpson formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simpson's rule"
+  },
+  "Simpson formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simpson's rule"
+  },
+  "Simpson's formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simpson's rule"
+  },
+  "Simpson's formulas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simpson's rule"
+  },
+  "Simpson's three-eighths rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Takahasi–Mori quadrature": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Trapezoidal approximation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trapezoidal rule"
+  }
+ }
+}

@@ -1,5 +1,248 @@
 {
  "articles": {
+  "A* search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>A*</b> (pronounced \"A-star\") is a graph traversal and pathfinding algorithm that is used in many fields of computer science due to its completeness, optimality, and optimal efficiency. Given a weighted graph, a source node and a goal node, the algorithm finds the shortest path (with respect to the given weights) from source to goal.",
+   "missing": false,
+   "qid": "Q277680",
+   "redirects": {
+    "A Star": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "A Star Search Algorithm": [],
+    "A star search": [],
+    "A star search algorithm": [],
+    "A* algorithm": [],
+    "A* search": [],
+    "A-star": [],
+    "A-star algorithm": [],
+    "A-star search algorithm": [],
+    "New Bidirectional A*": [
+     "Redirects to sections"
+    ],
+    "TBA*": []
+   },
+   "title": "A* search algorithm",
+   "wikidata": [
+    "A star search algorithm",
+    "A-star algorithm",
+    "A star",
+    "A*",
+    "A-star search algorithm",
+    "A* algorithm",
+    "A* search",
+    "A-star"
+   ]
+  },
+  "Alpha–beta pruning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Alpha–beta pruning</b> is a tree search algorithm that seeks to decrease the number of nodes that are evaluated by the minimax algorithm in its search tree. It is an adversarial search algorithm used commonly for machine playing of two-player combinatorial games (Tic-tac-toe, Chess, <i>Connect 4</i>, etc.). It stops evaluating a move when at least one possibility has been found that proves the move to be worse than a previously examined move. Such moves need not be evaluated further. When applied to a standard minimax tree, it returns the same move as minimax would, but prunes away branches that cannot possibly influence the final decision.",
+   "missing": false,
+   "qid": "Q570496",
+   "redirects": {
+    "A-b pruning": [],
+    "Alpha beta pruning": [],
+    "Alpha-beta pruning": [
+     "Redirects from ASCII-only titles",
+     "Redirects from moves"
+    ],
+    "Alpha-beta search": [],
+    "Alphabeta pruning": [],
+    "Alpha–beta search": [],
+    "Game tree pruning": [],
+    "Α-β pruning": []
+   },
+   "title": "Alpha–beta pruning",
+   "wikidata": [
+    "alpha-beta pruning"
+   ]
+  },
+  "Any-angle path planning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Any-angle path planning</b> algorithms are pathfinding algorithms that search for a Euclidean shortest path between two points on a grid map while allowing the turns in the path to have any angle. The result is a path that cuts directly through open areas and has relatively few turns. More traditional pathfinding algorithms such as A* either lack in performance or produce jagged, indirect paths.",
+   "missing": false,
+   "qid": "Q4778119",
+   "redirects": {
+    "Any angle path planning": [],
+    "Any angle planning": [],
+    "Any-angle planning": [],
+    "Any-angle search": [],
+    "Anyangle path planning": [
+     "Redirects from modifications"
+    ],
+    "Anyangle planning": [],
+    "Anyangle search": [],
+    "Block A*": [],
+    "Field D*": []
+   },
+   "title": "Any-angle path planning",
+   "wikidata": []
+  },
+  "Aspiration window": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>aspiration window</b> is a heuristic used in pair with alpha-beta pruning in order  to reduce search time for combinatorial games by supplying a window (or range) around an estimated score guess. Use of an aspiration window allows alpha-beta search to compete in the terms of efficiency against other pruning algorithms.",
+   "missing": false,
+   "qid": "Q122212188",
+   "redirects": {},
+   "title": "Aspiration window",
+   "wikidata": []
+  },
+  "B*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>B*</b> (pronounced \"B star\") is a best-first graph search algorithm that finds the least-cost path from a given initial node to any goal node (out of one or more possible goals). First published by Hans Berliner in 1979, it is related to the A* search algorithm.",
+   "missing": false,
+   "qid": "Q4833637",
+   "redirects": {
+    "B star search": [],
+    "B* algorithm": [],
+    "B* search": [],
+    "B* search algorithm": [],
+    "B-star search algorithm": []
+   },
+   "title": "B*",
+   "wikidata": []
+  },
+  "Behavior selection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In artificial intelligence (AI), a <b>behavior selection algorithm</b>, or <b>action selection algorithm</b>, is an algorithm that selects appropriate behaviors or actions for one or more intelligent agents. In video game AI, it selects behaviors or actions for one or more non-player characters (NPCs). Common behavior selection algorithms include:",
+   "missing": false,
+   "qid": "Q22905832",
+   "redirects": {
+    "Action selection algorithm": [],
+    "Behavior model": [
+     "Redirects from moves"
+    ],
+    "Behavior modeling": [],
+    "Behavior modelling": [],
+    "Behavior selection": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Behavior selection algorithm",
+   "wikidata": [
+    "behavior selection algorithm"
+   ]
+  },
+  "Behavior tree (artificial intelligence, robotics and control)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>behavior tree</b> is a mathematical model of plan execution used in computer science, robotics, control systems and video games. They describe switchings between a finite set of tasks in a modular fashion. Their strength comes from their ability to create very complex tasks composed of simple tasks, without worrying how the simple tasks are implemented. Behavior trees present some similarities to hierarchical state machines with the key difference that the main building block of a behavior is a task rather than a state. Its ease of human understanding make behavior trees less error prone and very popular in the game developer community. Behavior trees have been shown to generalize to several other control architectures.",
+   "missing": false,
+   "qid": "Q18205497",
+   "redirects": {
+    "Behavior Trees (Artificial Intelligence, Robotics and Control)": [
+     "Redirects from moves"
+    ],
+    "Behavior Trees (artificial intelligence, robotics and control)": [
+     "Redirects from moves"
+    ],
+    "Behavior tree (AI)": [],
+    "Behavior tree (artificial intelligence)": [],
+    "Behavior trees (artificial intelligence, robotics and control)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Behavior tree (artificial intelligence, robotics and control)",
+   "wikidata": []
+  },
+  "Bitboard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>bitboard</b> is a specialized bit array data structure commonly used in computer systems that play board games, where each bit corresponds to a game board space or piece.",
+   "missing": false,
+   "qid": "Q746674",
+   "redirects": {
+    "Chess bitboard": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Bitboard",
+   "wikidata": []
+  },
+  "Blackboard system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>blackboard system</b> is an artificial intelligence approach based on the blackboard architectural model, where a common knowledge base, the \"blackboard\", is iteratively updated by a diverse group of specialist knowledge sources, starting with a problem specification and ending with a solution.  Each knowledge source updates the blackboard with a partial solution when its internal constraints match the blackboard state.  In this way, the specialists work together to solve the problem.  The blackboard model was originally designed as a way to handle complex, ill-defined problems, where the solution is the sum of its parts.",
+   "missing": false,
+   "qid": "Q1753023",
+   "redirects": {
+    "Blackboard (computing)": [],
+    "Blackboard Metaphor": [],
+    "Blackboard metaphor": [],
+    "Blackboard model": []
+   },
+   "title": "Blackboard system",
+   "wikidata": []
+  },
+  "CMA-ES": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Covariance matrix adaptation evolution strategy (CMA-ES)</b> is a particular kind of strategy for numerical optimization. Evolution strategies (ES) are stochastic, derivative-free methods for numerical optimization  of non-linear or non-convex continuous optimization problems. They belong to the class of evolutionary algorithms and evolutionary computation.  An evolutionary algorithm is broadly based on the principle of biological evolution, namely the repeated interplay of variation (via recombination and mutation) and selection: in each generation (iteration) new individuals (candidate solutions, denoted as <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>) are generated by variation of the current parental individuals, usually in a stochastic way. Then, some individuals are selected to become the parents in the next generation based on their fitness or objective function value <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Like this, individuals with better and better <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>-values are generated over the generation sequence.",
+   "missing": false,
+   "qid": "Q505588",
+   "redirects": {
+    "Covariance Matrix Adaptation Evolution Strategy": [],
+    "Covariance matrix adaptation": []
+   },
+   "title": "CMA-ES",
+   "wikidata": []
+  },
+  "Contraction hierarchies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the method of <b>contraction hierarchies</b> is a speed-up technique for finding the shortest path in a graph. The most intuitive applications are car-navigation systems: a user wants to drive from <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> using the quickest possible route. The metric optimized here is the travel time. Intersections are represented by vertices, the road sections connecting them by edges. The edge weights represent the time it takes to drive along this segment of the road. A path from <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> is a sequence of edges (road sections); the shortest path is the one with the minimal sum of edge weights among all possible paths. The shortest path in a graph can be computed using Dijkstra's algorithm but, given that road networks consist of tens of millions of vertices, this is impractical. Contraction hierarchies is a speed-up method optimized to exploit properties of graphs representing road networks. The speed-up is achieved by creating shortcuts in a preprocessing phase which are then used during a shortest-path query to skip over \"unimportant\" vertices. This is based on the observation that road networks are highly hierarchical. Some intersections, for example highway junctions, are \"more important\" and higher up in the hierarchy than for example a junction leading into a dead end. Shortcuts can be used to save the precomputed distance between two important junctions such that the algorithm doesn't have to consider the full path between these junctions at query time. Contraction hierarchies do not know about which roads humans consider \"important\" (e.g. highways), but they are provided with the graph as input and are able to assign importance to vertices using heuristics.",
+   "missing": false,
+   "qid": "Q5165688",
+   "redirects": {
+    "Contraction Hierarchies": [
+     "Redirects from other capitalisations"
+    ],
+    "Contraction hierarchy": [],
+    "Highway hierarchy": []
+   },
+   "title": "Contraction hierarchies",
+   "wikidata": []
+  },
+  "Decision tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>decision tree</b>  is a decision support recursive partitioning structure that uses a tree-like model of decisions and their possible consequences, including chance event outcomes, resource costs, and utility. It is one way to display an algorithm that only contains conditional control statements.",
+   "missing": false,
+   "qid": "Q831366",
+   "redirects": {
+    "Choice tree": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Classification Tree": [],
+    "Classification trees": [],
+    "Decision Tree": [
+     "Redirects from other capitalisations"
+    ],
+    "Decision Trees": [],
+    "Decision graph": [],
+    "Decision rules": [],
+    "Decision tree problem": [],
+    "Decision trees": [
+     "Redirects from plurals"
+    ],
+    "Decision-tree": [],
+    "DecisionTree": [],
+    "Decisional tree": [],
+    "Probability tree": [],
+    "Regression Tree": [],
+    "Regression trees": []
+   },
+   "title": "Decision tree",
+   "wikidata": []
+  },
   "Dijkstra's algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -56,9 +299,1051 @@
    "wikidata": [
     "Dijkstra algorithm"
    ]
+  },
+  "Dynamic game difficulty balancing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dynamic game difficulty balancing</b> (<b>DGDB</b>), also known as <b>dynamic difficulty adjustment</b> (<b>DDA</b>), <b>adaptive difficulty</b>, or <b>dynamic game balancing</b> (<b>DGB</b>), is the process of automatically adjusting parameters, scenarios, and behaviors in a video game in real-time based on the player's ability. Its purpose is to prevent the player from becoming bored if the game is too easy or frustrated if it is too difficult. The aim of dynamic difficulty balancing is to maintain the player's interest throughout the game by providing an appropriate level of challenge.",
+   "missing": false,
+   "qid": "Q606374",
+   "redirects": {
+    "Adaptive difficulty": [
+     "Redirects from related words"
+    ],
+    "Adaptive difficulty system": [],
+    "Damage adjustment": [],
+    "Difficulty adjustment": [],
+    "Dynamic Difficulty Adjustment": [],
+    "Dynamic difficulty": [],
+    "Dynamic difficulty adjustment": [],
+    "Dynamic game balancing": [],
+    "Leveled gameplay": [],
+    "Rubber band AI": [],
+    "Rubber band effect": [],
+    "Rubber banding (games)": [],
+    "Rubber-band effect": [],
+    "Rubberband AI": [],
+    "Rubberband effect": []
+   },
+   "title": "Dynamic game difficulty balancing",
+   "wikidata": []
+  },
+  "Endgame tablebase": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In chess, an <b>endgame tablebase</b>, or simply <b>tablebase</b>, is a computerised database containing precalculated evaluations of endgame positions. Tablebases are used by players and chess engines to analyze games and positions. Tablebases are typically exhaustive, covering every legal arrangement of a specific selection of pieces on the board, with both White and Black to move. For each position, the tablebase records the ultimate result of the game assuming perfect play from both sides (i.e., a win for White, a win for Black, or a draw) as well as the number of moves required to achieve that result. Because every move from a covered position results in another covered position, the tablebase acts as an oracle that always provides the optimal move.",
+   "missing": false,
+   "qid": "Q1340994",
+   "redirects": {
+    "6-piece tablebase": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "7-piece tablebase": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "8-piece tablebase": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Chess endgame database": [],
+    "Chess endgame tablebase": [
+     "Redirects from more specific names"
+    ],
+    "Depth to conversion": [
+     "Redirects to sections"
+    ],
+    "Depth to mate": [
+     "Redirects to sections"
+    ],
+    "Depth to zeroing": [
+     "Redirects to sections"
+    ],
+    "Distance to conversion": [
+     "Redirects to sections"
+    ],
+    "Distance to mate": [
+     "Redirects to sections"
+    ],
+    "Distance to zeroing": [
+     "Redirects to sections"
+    ],
+    "End game table base": [],
+    "Endgame database": [],
+    "Endgame table": [],
+    "Endgame tablebases": [
+     "Redirects from plurals"
+    ],
+    "Lomonosov tablebases": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Nalimov tablebase": [],
+    "Nalimov tablebases": [],
+    "Seven-piece tablebase": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Six-piece tablebase": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Syzygy (tablebase)": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Syzygy tablebase": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Table base": [],
+    "Tablebase": [],
+    "Tablebases": []
+   },
+   "title": "Endgame tablebase",
+   "wikidata": []
+  },
+  "Evaluation function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>evaluation function</b>, also known as a <b>heuristic evaluation function</b> or <b>static evaluation function</b>, is a function used by game-playing computer programs to estimate the value or goodness of a position (usually at a leaf or terminal node) in a game tree. Most of the time, the value is either a real number or a quantized integer, often in <i>n</i>ths of the value of a playing piece such as a stone in go or a pawn in chess, where <i>n</i> may be tenths, hundredths or other convenient fraction, but sometimes, the value is an array of three values in the unit interval, representing the win, draw, and loss percentages of the position.",
+   "missing": false,
+   "qid": "Q852705",
+   "redirects": {
+    "Heuristic evaluation function": [],
+    "Piece-square table": [],
+    "Static evaluation function": []
+   },
+   "title": "Evaluation function",
+   "wikidata": [
+    "heuristic evaluation function",
+    "static evaluation function"
+   ]
+  },
+  "Evolution strategy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>evolution strategy (ES)</b> is a subclass of evolutionary algorithms, which serves as an optimization technique. It uses the major genetic operators mutation, recombination and selection of parents.",
+   "missing": false,
+   "qid": "Q2912857",
+   "redirects": {
+    "Derandomized Evolution Strategy": [],
+    "Evolution Strategies": [],
+    "Evolution strategies": []
+   },
+   "title": "Evolution strategy",
+   "wikidata": [
+    "Evolution Strategy, ES",
+    "evolution strategy (ES)"
+   ]
+  },
+  "Finite-state machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In theoretical computer science, a <b>finite-state machine</b> (<b>FSM</b>) or <b>finite-state automaton</b> (<b>FSA</b>, plural: <i>automata</i>), <b>finite automaton</b>, or simply a <b>state machine</b>, is a mathematical model of computation. It is an abstract machine that can be in exactly one of a finite number of <i>states</i> at any given time. The FSM can change from one state to another in response to some inputs; the change from one state to another is called a <i>transition</i>.  An FSM is defined by a list of its states, its initial state, and the inputs that trigger each transition. Finite-state machines are of two types—deterministic finite-state machines and non-deterministic finite-state machines. For any non-deterministic finite-state machine, an equivalent deterministic one can be constructed.",
+   "missing": false,
+   "qid": "Q176452",
+   "redirects": {
+    "Accept state": [
+     "Redirects to related topics"
+    ],
+    "Accepting state": [],
+    "Acceptor (finite-state machine)": [],
+    "Deterministic automata": [],
+    "Finate state automata": [],
+    "Finite Automata": [
+     "Redirects from alternative names"
+    ],
+    "Finite State Automaton": [],
+    "Finite State Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Finite State Machines": [],
+    "Finite automata": [],
+    "Finite automaton": [],
+    "Finite state": [],
+    "Finite state acceptor": [
+     "Redirects to sections"
+    ],
+    "Finite state automata": [],
+    "Finite state automaton": [],
+    "Finite state grammar": [
+     "Redirects from related words"
+    ],
+    "Finite state language": [],
+    "Finite state machine": [],
+    "Finite state machines": [],
+    "Finite state recognizer": [],
+    "Finite state-machine": [],
+    "Finite-state automata": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Finite-state automaton": [
+     "Redirects from alternative names"
+    ],
+    "Finite-state machine (electronic)": [],
+    "Finite-state machines": [
+     "Redirects from plurals"
+    ],
+    "Finite-state recognizer": [],
+    "Optimization of finite state machines": [],
+    "Recogniser": [
+     "Redirects from British spelling",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Recognizer": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Recognizers": [],
+    "SFSM": [],
+    "Sequence detector": [],
+    "Sequence detectors": [],
+    "Start state": [],
+    "State Machine": [],
+    "State machine": [
+     "Redirects from short names"
+    ],
+    "State machines": [],
+    "State transition function": [],
+    "State-machine": []
+   },
+   "title": "Finite-state machine",
+   "wikidata": [
+    "FSM",
+    "finite-state automaton",
+    "finite automaton",
+    "FA",
+    "finite automata",
+    "state machine"
+   ]
+  },
+  "Flocking (behavior)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flocking</b> is the behavior exhibited when a group of birds, called a flock, are foraging or in flight. Sheep and goats also exhibit flocking behavior. Flocking by birds and mammals is similar to schooling in fish and these are often studied together.",
+   "missing": false,
+   "qid": "Q3851846",
+   "redirects": {
+    "Flock (behavior)": [],
+    "Flocking (behavior)": [],
+    "Flocking (behaviour)": [],
+    "Flocking behavior": [
+     "Redirects from modifications"
+    ],
+    "Flocking behaviour": [],
+    "Flocking simulation": [
+     "Redirects to sections"
+    ],
+    "Separation (behavior)": []
+   },
+   "title": "Flocking",
+   "wikidata": [
+    "swarm behaviour in birds",
+    "murmuration"
+   ]
+  },
+  "Floyd–Warshall algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Floyd–Warshall algorithm</b> (also known as <b>Floyd's algorithm</b>, the <b>Roy–Warshall algorithm</b>, the <b>Roy–Floyd algorithm</b>, or the <b>WFI algorithm</b>) is an algorithm for finding shortest paths in a directed weighted graph with positive or negative edge weights (but with no negative cycles). A single execution of the algorithm will find the lengths (summed weights) of shortest paths between all pairs of vertices. Although it does not return details of the paths themselves, it is possible to reconstruct the paths with simple modifications to the algorithm. Versions of the algorithm can also be used for finding the transitive closure of a relation, or (in connection with the Schulze voting system) widest paths between all pairs of vertices in a weighted graph.",
+   "missing": false,
+   "qid": "Q1047576",
+   "redirects": {
+    "All pairs shortest path algorithm": [],
+    "Applications of the Floyd-Warshall algorithm": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Applications of the Floyd–Warshall algorithm": [
+     "Redirects to sections"
+    ],
+    "Floyd Warshall": [],
+    "Floyd algorithm": [],
+    "Floyd's Algorithm": [],
+    "Floyd's algorithm": [],
+    "Floyd-Warshall": [],
+    "Floyd-Warshall Algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Floyd-Warshall algorithm": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Roy-Floyd algorithm": [],
+    "Roy-Warshall algorithm": [],
+    "Roy–Floyd algorithm": [],
+    "Warshall Algorithm": [],
+    "Warshall algorithm": [],
+    "Warshall's algorithm": [],
+    "Warshall-Floyd": [],
+    "Warshall-Floyd algorithm": []
+   },
+   "title": "Floyd–Warshall algorithm",
+   "wikidata": [
+    "Warshall–Floyd Algorithm"
+   ]
+  },
+  "GADDAG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>GADDAG</b> is a data structure presented by Steven Gordon in 1994, for use in generating moves for <i>Scrabble</i> and other word-generation games where such moves require words that \"hook into\" existing words.  It is often in contrast to move-generation algorithms using a directed acyclic word graph (DAWG) such as the one used by Maven.  It is generally twice as fast as the traditional DAWG algorithms, but take about 5 times as much space for regulation <i>Scrabble</i> dictionaries.",
+   "missing": false,
+   "qid": "Q5512804",
+   "redirects": {},
+   "title": "GADDAG",
+   "wikidata": []
+  },
+  "General game playing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>General game playing</b> (<b>GGP</b>) is the design of artificial intelligence programs to be able to play more than one game successfully. For many games like chess, computers are programmed to play these games using a specially designed algorithm, which cannot be transferred to another context. For instance, a chess-playing computer program cannot play checkers. General game playing is considered as a necessary milestone on the way to artificial general intelligence.",
+   "missing": false,
+   "qid": "Q4475737",
+   "redirects": {
+    "Game-playing artificial intelligence": [
+     "Redirects from alternative names"
+    ],
+    "General Game Playing": [
+     "Redirects from other capitalisations"
+    ],
+    "General gameplaying": [],
+    "General video game playing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Ludii": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Video Game Description Language": []
+   },
+   "title": "General game playing",
+   "wikidata": [
+    "GGP",
+    "General video game playing",
+    "GVGP"
+   ]
+  },
+  "Hierarchical task network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In artificial intelligence, <b>hierarchical task network (HTN) planning</b> is an approach to automated planning in which the dependency among actions can be given in the form of hierarchically structured networks.",
+   "missing": false,
+   "qid": "Q5753136",
+   "redirects": {
+    "HTN planner": [],
+    "HTN planning": []
+   },
+   "title": "Hierarchical task network",
+   "wikidata": []
+  },
+  "Imitation learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Imitation learning</b> is a paradigm in reinforcement learning, where an agent learns to perform a task by supervised learning from expert demonstrations. It is also called <b>learning from demonstration</b> and <b>apprenticeship learning</b>. Imitation learning has been widely applied into robotics and training large language models (for example, the supervised fine-tuning phase).",
+   "missing": false,
+   "qid": "Q124742024",
+   "redirects": {
+    "Behavioral cloning": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Imitation learning",
+   "wikidata": [
+    "behavior cloning",
+    "behaviour cloning",
+    "learning from demonstration"
+   ]
+  },
+  "Iterative deepening A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Iterative deepening A*</b> (<b>IDA*</b>) is a graph traversal and path search algorithm that can find the shortest path between a designated start node and any member of a set of goal nodes in a weighted graph. It is a variant of iterative deepening depth-first search that borrows the idea to use a heuristic function to conservatively estimate the remaining cost to get to the goal from the A* search algorithm. Since it is a depth-first search algorithm, its memory usage is lower than in A*, but unlike ordinary iterative deepening search, it concentrates on exploring the most promising nodes and thus does not go to the same depth everywhere in the search tree. Unlike A*, IDA* does not utilize dynamic programming and therefore often ends up exploring the same nodes many times.",
+   "missing": false,
+   "qid": "Q5477480",
+   "redirects": {
+    "IDA*": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Iterative deepening A*",
+   "wikidata": [
+    "IDA*"
+   ]
+  },
+  "Jump point search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>jump point search</b> (JPS) is an optimization to the A* search algorithm for uniform-cost grids. It reduces symmetries in the search procedure by means of graph pruning, eliminating certain nodes in the grid based on assumptions that can be made about the current node's neighbors, as long as certain conditions relating to the grid are satisfied. As a result, the algorithm can consider long \"jumps\" along straight (horizontal, vertical and diagonal) lines in the grid, rather than the small steps from one grid position to the next that ordinary A* considers.",
+   "missing": false,
+   "qid": "Q17037441",
+   "redirects": {},
+   "title": "Jump point search",
+   "wikidata": [
+    "JPS"
+   ]
+  },
+  "Killer heuristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In competitive two-player games, the <b>killer heuristic</b> is a move-ordering method based on the observation that a strong move or small set of such moves in a particular position may be equally strong in similar positions at the same move (ply) in the game tree.\nRetaining such moves obviates the effort of rediscovering them in sibling nodes.",
+   "missing": false,
+   "qid": "Q6407553",
+   "redirects": {
+    "Killer move": [],
+    "Killer move heuristic": []
+   },
+   "title": "Killer heuristic",
+   "wikidata": []
+  },
+  "Minimax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Minimax</b> (sometimes <b>Minmax</b>, <b>MM</b> or <b>saddle point</b>) is a decision rule used in artificial intelligence, decision theory, combinatorial game theory, statistics, and philosophy for <i>minimizing</i> the possible loss for a worst case (<i>max</i>imum loss) scenario. When dealing with gains, it is referred to as \"maximin\" – to maximize the minimum gain. Originally formulated for several-player zero-sum game theory, covering both the cases where players take alternate moves and those where they make simultaneous moves, it has also been extended to more complex games and to general decision-making in the presence of uncertainty.",
+   "missing": false,
+   "qid": "Q751319",
+   "redirects": {
+    "Bottleneck programming": [],
+    "Game value": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Maximin (decision theory)": [
+     "Redirects to sections"
+    ],
+    "Maximin (philosophy)": [
+     "Redirects to sections"
+    ],
+    "Maximin Principle": [
+     "Redirects to sections"
+    ],
+    "Maximin criterion": [],
+    "Maximin principle": [
+     "Redirects to sections"
+    ],
+    "Maxmin": [],
+    "MiniMax": [
+     "Redirects from other capitalisations"
+    ],
+    "Minimax Strategy": [],
+    "Minimax algorithm": [],
+    "Minimax principle": [],
+    "Minimax solution": [],
+    "Minimax strategy": [],
+    "Minimax test": [],
+    "Minmax": [],
+    "Minmax algorithm": []
+   },
+   "title": "Minimax",
+   "wikidata": [
+    "minmax",
+    "MM"
+   ]
+  },
+  "Monte Carlo tree search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Monte Carlo tree search</b> (<b>MCTS</b>) is a heuristic tree search algorithm for some kinds of decision processes, most notably those employed in software that plays board games. In that context MCTS is used to solve the game tree.",
+   "missing": false,
+   "qid": "Q11785332",
+   "redirects": {
+    "Monte Carlo tree": [],
+    "Monte-Carlo Tree Search": [],
+    "Monte-Carlo tree search": [
+     "Redirects from moves"
+    ],
+    "UCT algorithm": [
+     "Redirects from more specific names",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Upper Confidence bounds Applied to Trees": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Monte Carlo tree search",
+   "wikidata": [
+    "Monte-Carlo tree search",
+    "MCTS"
+   ]
+  },
+  "Navigation mesh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>navigation mesh</b>, or <b>navmesh</b>, is an abstract data structure used in artificial intelligence applications to aid agents in pathfinding through complicated spaces. This approach has been known since at least the mid-1980s in robotics, where it has been called a <b>meadow map</b>, and was popularized in video game AI in 2000.",
+   "missing": false,
+   "qid": "Q3306837",
+   "redirects": {
+    "Meadow map": [],
+    "Nav mesh": [
+     "Redirects from alternative names"
+    ],
+    "NavMesh": [
+     "Redirects from short names"
+    ],
+    "Navmesh": []
+   },
+   "title": "Navigation mesh",
+   "wikidata": [
+    "navmesh",
+    "meadow map",
+    "meadow mapping",
+    "Nav Mesh"
+   ]
+  },
+  "Negamax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Negamax</b> search is a variant form of minimax search that relies on the zero-sum property of a two-player game.",
+   "missing": false,
+   "qid": "Q3874238",
+   "redirects": {
+    "Nega-max": []
+   },
+   "title": "Negamax",
+   "wikidata": []
+  },
+  "Neuroevolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Neuroevolution</b>, or <b>neuro-evolution</b>, is a form of  artificial intelligence that uses evolutionary algorithms to generate artificial neural networks (ANNs), parameters, and rules. It is most commonly applied in artificial life, general game playing and evolutionary robotics. The main benefit is that neuroevolution can be applied more widely than supervised learning algorithms, which require a syllabus of correct input-output pairs. In contrast, neuroevolution requires only a measure of a network's performance at a task. For example, the outcome of a game (i.e., whether one player won or lost) can be easily measured without providing labeled examples of desired strategies. Neuroevolution is commonly used as part of the reinforcement learning paradigm, and it can be contrasted with conventional deep learning techniques that use backpropagation (gradient descent on a neural network) with a fixed topology.",
+   "missing": false,
+   "qid": "Q2060528",
+   "redirects": {
+    "Evolutionary neural network": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Neuroevolution",
+   "wikidata": []
+  },
+  "Principal variation search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Principal variation search</b> (sometimes equated with the practically identical <b>NegaScout</b>) is a negamax algorithm that can be faster than alpha–beta pruning. Like alpha–beta pruning, NegaScout is a directional search algorithm for computing the minimax value of a node in a tree. It dominates alpha–beta pruning in the sense that it will never examine a node that can be pruned by alpha–beta; however, it relies on accurate node ordering to capitalize on this advantage.",
+   "missing": false,
+   "qid": "Q2269304",
+   "redirects": {
+    "NegaScout": [],
+    "Negascout": [
+     "Redirects from moves"
+    ],
+    "Principal Variation Search": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Principal variation search",
+   "wikidata": [
+    "Principal variation search"
+   ]
+  },
+  "Probabilistic roadmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>probabilistic roadmap</b> planner is a motion planning algorithm in robotics, which solves the problem of determining a path between a starting configuration of the robot and a goal configuration while avoiding collisions.",
+   "missing": false,
+   "qid": "Q7246866",
+   "redirects": {
+    "Probabilistic Roadmap Method": [
+     "Redirects from other capitalisations"
+    ],
+    "Probabilistic road-map": [],
+    "Probabilistic roadmap method": []
+   },
+   "title": "Probabilistic roadmap",
+   "wikidata": []
+  },
+  "Proximal policy optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Proximal policy optimization</b> (<b>PPO</b>) is a reinforcement learning (RL) algorithm for training an intelligent agent. Specifically, it is a policy gradient method, often used for deep RL when the policy network is very large.",
+   "missing": false,
+   "qid": "Q112150238",
+   "redirects": {
+    "Proximal Policy Optimization": [
+     "Redirects from moves"
+    ],
+    "Trust region policy optimization": []
+   },
+   "title": "Proximal policy optimization",
+   "wikidata": [
+    "PPO"
+   ]
+  },
+  "Q-learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><i>Q</i>-learning</b> is a reinforcement learning algorithm that trains an agent to assign values to its possible actions based on its current state, without requiring a model of the environment (model-free). It can handle problems with stochastic transitions and rewards without requiring adaptations.",
+   "missing": false,
+   "qid": "Q2664563",
+   "redirects": {
+    "Deep Q-learning": [],
+    "Q learning": [],
+    "Q-Learning": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Q-learning",
+   "wikidata": []
+  },
+  "Quiescence search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quiescence search</b> is an algorithm typically used to extend search at unstable nodes in minimax game trees in game-playing computer programs. It is an extension of the evaluation function to defer evaluation until the position is stable enough to be evaluated statically, that is, without considering the history of the position or future moves from the position.  It mitigates the effect of the horizon problem faced by AI engines for various games like chess and Go.",
+   "missing": false,
+   "qid": "Q7271842",
+   "redirects": {
+    "Singular extension search": []
+   },
+   "title": "Quiescence search",
+   "wikidata": []
+  },
+  "Radiant AI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Radiant AI</b> is a technology developed by Bethesda Softworks for <i>The Elder Scrolls</i> video games. It allows non-player characters (NPCs) to make choices and engage in behaviors more complex than in past titles. The technology was developed for <i>The Elder Scrolls IV: Oblivion</i> and expanded in <i>The Elder Scrolls V: Skyrim</i>; it is also used in <i>Fallout 3</i>, <i>Fallout: New Vegas</i> and <i>Fallout 4</i>, also published by Bethesda, with <i>3</i> and <i>4</i> being developed by them as well. Radiant AI was not present in Bethesda's most recent title, <i>Starfield</i>.",
+   "missing": false,
+   "qid": "Q5030165",
+   "redirects": {
+    "Radiant A.I.": [],
+    "Radiant Story": [],
+    "Radiant a.i.": [],
+    "Radiant quests": []
+   },
+   "title": "Radiant AI",
+   "wikidata": [
+    "Radiant A.I.",
+    "Radiant Story"
+   ]
+  },
+  "Rapidly-exploring random tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>rapidly exploring random tree</b> (RRT) is an algorithm designed to efficiently search nonconvex, high-dimensional spaces by randomly building a space-filling tree. The tree is constructed incrementally from samples drawn randomly from the search space and is inherently biased to grow towards large unsearched areas of the problem. RRTs were developed by Steven M. LaValle and James J. Kuffner Jr.\nThey easily handle problems with obstacles and differential constraints (nonholonomic and kinodynamic) and have been widely used in autonomous robotic motion planning.",
+   "missing": false,
+   "qid": "Q2131556",
+   "redirects": {
+    "Informed RRT*": [],
+    "RRT*": [],
+    "Rapidly-exploring Random Tree": [
+     "Redirects from other capitalisations"
+    ],
+    "Rapidly-exploring random graph": [],
+    "Rapidly-exploring random tree": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Rapidly exploring random tree",
+   "wikidata": []
+  },
+  "Reinforcement learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In machine learning and optimal control, <b>reinforcement learning</b> (<b>RL</b>) (<i>also known as approximate dynamic programming</i>) is concerned with how an intelligent agent should take actions in a dynamic environment in order to maximize a reward signal. Reinforcement learning is one of the three basic machine learning paradigms, alongside supervised learning and unsupervised learning.",
+   "missing": false,
+   "qid": "Q830687",
+   "redirects": {
+    "Actor critic architecture": [],
+    "Actor-critic method": [
+     "Redirects from alternative hyphenations",
+     "Redirects to sections"
+    ],
+    "Actor–critic method": [],
+    "Algorithms for control learning": [
+     "Redirects to sections"
+    ],
+    "Associative reinforcement learning": [
+     "Redirects to sections"
+    ],
+    "Credit assignment problem": [],
+    "DDPG": [],
+    "Deep deterministic policy gradient": [
+     "Redirects with possibilities"
+    ],
+    "Direct policy search": [
+     "Redirects to sections"
+    ],
+    "Exploration (reinforcement learning)": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Inverse reinforcement learning": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "Learning from demonstration": [],
+    "List of reinforcement learning algorithms": [
+     "Redirects to sections"
+    ],
+    "Multi-objective reinforcement learning": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Partially supervised reinforcement learning": [
+     "Redirects to sections"
+    ],
+    "Policy gradients": [],
+    "RL agent": [],
+    "Reinforced learning": [],
+    "Reinforcement Learning": [
+     "Redirects from other capitalisations"
+    ],
+    "Reinforcement Learning a form of Artificial Intelligence": [],
+    "Reward function": [],
+    "Safe reinforcement learning": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Reinforcement learning",
+   "wikidata": [
+    "RL"
+   ]
+  },
+  "Rete algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Rete algorithm</b> (<span></span> <i title=\"English pronunciation respelling\"><span>REE</span>-tee</i>, <span></span> <i title=\"English pronunciation respelling\"><span>RAY</span>-tee</i>, rarely <span></span> <i title=\"English pronunciation respelling\"><span>REET</span></i>, <span></span> <i title=\"English pronunciation respelling\">reh-<span>TAY</span></i>) is a pattern matching algorithm for implementing rule-based systems. The algorithm was developed to efficiently apply many rules or patterns to many objects, or facts, in a knowledge base. It is used to determine which of the system's rules should fire based on its data store, its facts. The Rete algorithm was designed by Charles L. Forgy of Carnegie Mellon University, first published in a working paper in 1974, and later elaborated in his 1979 Ph.D. thesis and a 1982 paper.",
+   "missing": false,
+   "qid": "Q2002217",
+   "redirects": {
+    "Rete II": [],
+    "Rete network": [],
+    "Rete resolution algorithm": [],
+    "Rete2": [],
+    "ReteOO": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Rete algorithm",
+   "wikidata": []
+  },
+  "SMA*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SMA*</b> or <b>Simplified Memory Bounded A*</b> is a shortest path algorithm based on the A* algorithm. The main advantage of SMA* is that it uses a bounded memory, while the A* algorithm might need exponential memory. All other characteristics of SMA* are inherited from A*.",
+   "missing": false,
+   "qid": "Q493743",
+   "redirects": {
+    "Simplified Memory-Bounded A*": [],
+    "Simplified memory-bounded A*": []
+   },
+   "title": "SMA*",
+   "wikidata": [
+    "SMA*"
+   ]
+  },
+  "State–action–reward–state–action": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>State–action–reward–state–action</b> (<b>SARSA</b>) is an algorithm for learning a Markov decision process policy, used in the reinforcement learning area of machine learning. It was proposed by Rummery and Niranjan in a technical note with the name \"Modified Connectionist Q-Learning\" (MCQ-L). The alternative name SARSA, proposed by Rich Sutton, was only mentioned as a footnote.",
+   "missing": false,
+   "qid": "Q7388768",
+   "redirects": {
+    "State-Action-Reward-State-Action": [
+     "Redirects from moves"
+    ],
+    "State-action-reward-state-action": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "State–action–reward–state–action",
+   "wikidata": []
+  },
+  "Subsumption architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Subsumption architecture</b> is a reactive robotic architecture heavily associated with behavior-based robotics which was very popular in the 1980s and 90s.  The term was introduced by Rodney Brooks and colleagues in 1986.  Subsumption has been widely influential in autonomous robotics and elsewhere in real-time AI.",
+   "missing": false,
+   "qid": "Q3487828",
+   "redirects": {
+    "Anita M. Flynn": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Subsumption architecture",
+   "wikidata": []
+  },
+  "Theta*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Theta*</b> is an any-angle path planning algorithm that is based on the A* search algorithm. It can find near-optimal paths with run times comparable to those of A*.",
+   "missing": false,
+   "qid": "Q28455134",
+   "redirects": {
+    "Theta Star": []
+   },
+   "title": "Theta*",
+   "wikidata": []
+  },
+  "Transposition table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>transposition table</b> is a cache of previously seen positions, and associated evaluations, in a game tree generated by a computer game playing program. If a position reoccurs via a different sequence of moves, the value of the position is retrieved from the table, avoiding re-searching the game tree below that position. Transposition tables are primarily useful in perfect-information games (where the entire state of the game is known to all players at all times). The usage of transposition tables is essentially memoization applied to the tree search and is a form of dynamic programming.",
+   "missing": false,
+   "qid": "Q7835333",
+   "redirects": {
+    "Refutation table": []
+   },
+   "title": "Transposition table",
+   "wikidata": []
+  },
+  "Utility system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In video game AI, a <b>utility system</b>, or <b>utility AI</b>, is a simple but effective way to model behaviors for non-player characters. Using numbers, formulas, and scores to rate the relative benefit of possible actions, one can assign utilities to each action. A behavior can then be selected based on which one scores the highest \"utility\" or by using those scores to seed the probability distribution for a weighted random selection. The result is that the character is selecting the \"best\" behavior for the given situation at the moment based on how those behaviors are defined mathematically.",
+   "missing": false,
+   "qid": "Q22909591",
+   "redirects": {
+    "Utility AI": [],
+    "Utility artificial intelligence": [],
+    "Utility system (artificial intelligence)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Utility system",
+   "wikidata": []
+  },
+  "Zobrist hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zobrist hashing</b> (also referred to as <b>Zobrist keys</b> or <b>Zobrist signatures</b> ) is a hash function construction used in computer programs that play abstract board games, such as chess and Go, to implement transposition tables, a special kind of hash table that is indexed by a board position and used to avoid analyzing the same position more than once. Zobrist hashing is named for its inventor, Albert Lindsey Zobrist.  It has also been applied as a method for recognizing substitutional alloy configurations in simulations of crystalline materials.  Zobrist hashing is the first known instance of the generally useful underlying technique called tabulation hashing.",
+   "missing": false,
+   "qid": "Q8073201",
+   "redirects": {
+    "Zobris hashing": []
+   },
+   "title": "Zobrist hashing",
+   "wikidata": []
   }
  },
  "names": {
+  "ANN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ANN"
+  },
+  "Accepting state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Acceptor": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Acceptor"
+  },
+  "Actor critic architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "Adaptive difficulty system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "All pairs shortest path algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Alpha-beta search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alpha–beta pruning"
+  },
+  "Any-angle planning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Any-angle path planning"
+  },
+  "Any-angle search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Any-angle path planning"
+  },
+  "Behavior model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Behavior selection algorithm"
+  },
+  "Behavior modeling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Behavior selection algorithm"
+  },
+  "Behavior modelling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Behavior selection algorithm"
+  },
+  "Blackboard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Blackboard"
+  },
+  "Blackboard metaphor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackboard system"
+  },
+  "Blackboard model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackboard system"
+  },
+  "Block A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Any-angle path planning"
+  },
+  "Bottleneck programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minimax"
+  },
+  "Chess endgame database": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Endgame tablebase"
+  },
+  "Chess endgame tablebase": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from more specific names"
+   ],
+   "redirect": true,
+   "to": "Endgame tablebase"
+  },
+  "Choice tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Classification Tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Classification trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Covariance matrix adaptation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CMA-ES"
+  },
+  "Credit assignment problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "DGB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DGB"
+  },
+  "DGDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Damage adjustment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "Decision graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Decision rules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Decisional tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Deterministic automata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
   "Dial's algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -67,6 +1352,13 @@
    ],
    "redirect": true,
    "to": "Dijkstra's algorithm"
+  },
+  "Difficulty adjustment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
   },
   "Dijkstra shortest path": {
    "disambiguation": false,
@@ -124,12 +1416,496 @@
    "redirect": true,
    "to": "Dijkstra's algorithm"
   },
+  "Dynamic difficulty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "EGTB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from airport codes"
+   ],
+   "redirect": true,
+   "to": "Wycombe Air Park"
+  },
+  "Endgame database": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Endgame tablebase"
+  },
+  "Endgame table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Endgame tablebase"
+  },
+  "FSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "FSA"
+  },
+  "Field D*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Any-angle path planning"
+  },
+  "Finate state automata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Finite state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Finite state automata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Finite state language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Finite state recognizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Flock": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Flock"
+  },
+  "Flocking behaviour": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flocking"
+  },
+  "Floyd algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Floyd's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "GVGP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Game tree pruning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alpha–beta pruning"
+  },
+  "Game-playing artificial intelligence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "General game playing"
+  },
+  "General video game playing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "General game playing"
+  },
+  "Gym": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Gym"
+  },
+  "HTN planner": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical task network"
+  },
+  "Highway hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Contraction hierarchies"
+  },
+  "Informed RRT*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rapidly exploring random tree"
+  },
+  "Inverse reinforcement learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "Killer move heuristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Killer heuristic"
+  },
+  "Leveled gameplay": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "Ludii": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "General game playing"
+  },
+  "Maximin criterion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minimax"
+  },
+  "Maxmin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minimax"
+  },
+  "Minimax principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minimax"
+  },
+  "Minimax solution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minimax"
+  },
+  "Minimax strategy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minimax"
+  },
+  "Monte Carlo tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Monte Carlo tree search"
+  },
+  "Multi-objective reinforcement learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "NMP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NMP"
+  },
+  "Nalimov tablebase": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Endgame tablebase"
+  },
+  "Nalimov tablebases": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Endgame tablebase"
+  },
+  "Opsive Behavior Designer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Optimal Reciprocal Collision Avoidance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Optimization of finite state machines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "PDA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PDA"
+  },
+  "Piece-square table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Evaluation function"
+  },
+  "Policy gradients": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "Probability tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "RL agent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "RRT*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rapidly exploring random tree"
+  },
+  "Radiant Story": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radiant AI"
+  },
+  "Radiant quests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radiant AI"
+  },
+  "Rapidly-exploring random graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rapidly exploring random tree"
+  },
+  "Recognizers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Refutation table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transposition table"
+  },
+  "Regression Tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Regression trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision tree"
+  },
+  "Reinforced learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "Reinforcement Learning a form of Artificial Intelligence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "Rete network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rete algorithm"
+  },
+  "Rete resolution algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rete algorithm"
+  },
+  "Reward function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinforcement learning"
+  },
+  "Roy–Floyd algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Roy–Warshall algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rubberband AI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "Rubberband effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "SAC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SAC"
+  },
+  "SFSM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
   "SPF Algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "Dijkstra's algorithm"
+  },
+  "Separation": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Separation"
+  },
+  "Sequence detector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "Sequence detectors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
   },
   "Shortest Path First": {
    "disambiguation": false,
@@ -138,12 +1914,240 @@
    "redirect": true,
    "to": "Dijkstra's algorithm"
   },
+  "Simplified memory-bounded A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SMA*"
+  },
+  "Singular extension search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quiescence search"
+  },
+  "Start state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "State machines": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "State transition function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "TBA*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A* search algorithm"
+  },
+  "Target Tracks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Trust region policy optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proximal policy optimization"
+  },
   "Uniform Cost Search": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "Dijkstra's algorithm"
+  },
+  "Utility artificial intelligence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Utility system"
+  },
+  "Video Game Description Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "General game playing"
+  },
+  "WFI algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Warshall algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Warshall's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Warshall-Floyd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Warshall–Floyd Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Zobris hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zobrist hashing"
+  },
+  "Zobrist signatures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "action selection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Behavior selection algorithm"
+  },
+  "adaptive difficulty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "apprenticeship learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Apprenticeship learning"
+  },
+  "dynamic game balancing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic game difficulty balancing"
+  },
+  "finite automata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "finite automaton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "heuristic evaluation function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Evaluation function"
+  },
+  "hierarchical task network (HTN) planning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "league training": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "meadow map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Navigation mesh"
+  },
+  "meadow mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "saddle point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Saddle point"
+  },
+  "state machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Finite-state machine"
+  },
+  "static evaluation function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Evaluation function"
+  },
+  "swarm behaviour in birds": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

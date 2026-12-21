@@ -1,0 +1,3467 @@
+{
+ "articles": {
+  "Actor model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>actor model</b> in computer science is a mathematical model of concurrent computation that treats an <i>actor</i> as the basic building block of concurrent computation. In response to a message it receives, an actor can: make local decisions, create more actors, send more messages, and determine how to respond to the next message received. Actors may modify their own private state, but can only affect each other indirectly through messaging (removing the need for lock-based synchronization).",
+   "missing": false,
+   "qid": "Q344524",
+   "redirects": {
+    "Actor (computer science)": [],
+    "Actor (programming)": [],
+    "Actor model (computer science)": [],
+    "Actor modeling": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Actor paradigm": [
+     "Redirects from alternative names"
+    ],
+    "Actor system": [],
+    "ActorFoundry": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Actors (concurrency)": [],
+    "List of actor programming languages": [
+     "Redirects with possibilities"
+    ],
+    "Unbounded nondeterminism controversy": []
+   },
+   "title": "Actor model",
+   "wikidata": []
+  },
+  "Answer set programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Answer set programming</b> (<b>ASP</b>) is a form of declarative programming oriented towards difficult (primarily NP-hard) search problems.  It is based on the stable model (answer set) semantics of logic programming.  In ASP, search problems are reduced to computing stable models, and <i>answer set solvers</i>—programs for generating stable models—are used to perform search.  The computational process employed in the design of many answer set solvers is an enhancement of the DPLL algorithm and, in principle, it always terminates (unlike Prolog query evaluation, which may lead to an infinite loop).",
+   "missing": false,
+   "qid": "Q2852531",
+   "redirects": {
+    "AnsProlog": [],
+    "Answer Set Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Answer set program": [],
+    "Answer-set programming": [],
+    "Disjunctive logic programming": [],
+    "Lparse": []
+   },
+   "title": "Answer set programming",
+   "wikidata": [
+    "Answer Set Programming",
+    "ASP"
+   ]
+  },
+  "Array programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>array programming</b> refers to solutions that allow the application of operations to an entire set of values at once. Such solutions are commonly used in scientific and engineering settings.",
+   "missing": false,
+   "qid": "Q4307787",
+   "redirects": {
+    "Array (programming)": [],
+    "Array language": [],
+    "Array programming language": [],
+    "Array programming languages": [],
+    "Array-based programming": [],
+    "Array-oriented programming": [],
+    "Mata (programming language)": [
+     "Redirects with possibilities"
+    ],
+    "Scalar programming": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Array programming",
+   "wikidata": [
+    "vectorization",
+    "vectorisation"
+   ]
+  },
+  "Aspect-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>aspect-oriented programming</b> (<b>AOP</b>) is a programming paradigm that aims to increase modularity by allowing the separation of <i>cross-cutting concerns</i>. It does so by adding behavior to existing code (an advice) <i>without</i> modifying the code, instead separately specifying which code is modified via a \"pointcut\" specification, such as \"log all function calls when the function's name begins with 'set<span>'</span>\". This allows behaviors that are not central to the business logic (such as logging) to be added to a program without cluttering the code of core functions.",
+   "missing": false,
+   "qid": "Q30267",
+   "redirects": {
+    "Aspect Oriented Programming": [],
+    "Aspect Oriented Software Development": [],
+    "Aspect oriented": [],
+    "Aspect oriented development": [],
+    "Aspect oriented programming": [],
+    "Aspect oriented software development": [],
+    "Aspect programming": [],
+    "Aspect-Orientation": [],
+    "Aspect-Oriented Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Aspect-Oriented Software Development": [
+     "Redirects from other capitalisations"
+    ],
+    "Aspect-oriented": [],
+    "Aspect-oriented Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Aspect-oriented development": [],
+    "Aspect-oriented language": [],
+    "Aspect-oriented software": [],
+    "Aspect-oriented software development": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Post-object programming": []
+   },
+   "title": "Aspect-oriented programming",
+   "wikidata": [
+    "AOP",
+    "aspect-oriented software developmenta"
+   ]
+  },
+  "Attribute-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Attribute-oriented programming</b> (<b>@OP</b>) is a technique for embedding metadata, namely attributes, within program code.",
+   "missing": false,
+   "qid": "Q4818707",
+   "redirects": {
+    "@OP": [],
+    "Annotation processing tool": [],
+    "Attribute-Oriented Programming": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Attribute-oriented programming",
+   "wikidata": []
+  },
+  "Automata-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Automata-based programming</b> is a programming paradigm in which the program or part of it is thought of as a model of a finite-state machine (FSM) or any other (often more complicated) formal automaton (see automata theory). Sometimes a potentially infinite set of possible states is introduced, and such a set can have a complicated structure, not just an enumeration.",
+   "missing": false,
+   "qid": "Q4056322",
+   "redirects": {
+    "Automata-Based Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "FSM-based programming": []
+   },
+   "title": "Automata-based programming",
+   "wikidata": []
+  },
+  "Automatic mutual exclusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Automatic mutual exclusion</b> is a parallel computing programming paradigm in which threads are divided into atomic chunks, and the atomic execution of the chunks automatically parallelized using transactional memory.",
+   "missing": false,
+   "qid": "Q4826582",
+   "redirects": {
+    "Automatic Mutual Exclusion": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Automatic mutual exclusion",
+   "wikidata": []
+  },
+  "Bigraph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>bigraph</b> can be modelled as the superposition of a graph (the <i>link graph</i>) and a set of trees (the <i>place graph</i>).",
+   "missing": false,
+   "qid": "Q4907018",
+   "redirects": {
+    "Bigraphs": [
+     "Redirects from plurals"
+    ],
+    "Link graph": [],
+    "Place graph": []
+   },
+   "title": "Bigraph",
+   "wikidata": []
+  },
+  "Calculus of communicating systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>calculus of communicating systems</b> (<b>CCS</b>) is a process calculus introduced by Robin Milner around 1980 and the title of a book describing the calculus. Its actions model indivisible communications between exactly two participants. The formal language includes primitives for describing parallel composition, summation between actions and scope restriction. CCS is useful for evaluating the qualitative correctness of properties of a system such as deadlock or livelock.",
+   "missing": false,
+   "qid": "Q2563079",
+   "redirects": {
+    "Calculus of Communicating Systems": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Calculus of communicating systems",
+   "wikidata": [
+    "CCS"
+   ]
+  },
+  "Combinatory logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Combinatory logic</b> is a notation to eliminate the need for quantified variables in mathematical logic. It was introduced by Moses Schönfinkel and Haskell Curry, and has more recently been used in computer science as a theoretical model of computation and also as a basis for the design of functional programming languages. It is based on <b>combinators</b>, which were introduced by Schönfinkel in 1920 with the idea of providing an analogous way to build up functions — and to remove any mention of variables — particularly in predicate logic. A combinator is a higher-order function that uses only function application and earlier defined combinators to define a result from its arguments.",
+   "missing": false,
+   "qid": "Q1481571",
+   "redirects": {
+    "Abstraction elimination": [
+     "Redirects with possibilities"
+    ],
+    "Combinator": [],
+    "Combinator calculus": [],
+    "Combinatorial logic (mathematics)": [],
+    "Combinators": [],
+    "Combinatory Logic": [
+     "Redirects from other capitalisations"
+    ],
+    "Combinatory algebra": [],
+    "K combinator": [
+     "Redirects to sections"
+    ],
+    "Lambda elimination": [],
+    "S combinator": [
+     "Redirects to sections"
+    ],
+    "S-combinator": []
+   },
+   "title": "Combinatory logic",
+   "wikidata": []
+  },
+  "Communicating sequential processes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>communicating sequential processes</b> (<b>CSP</b>) is a formal language for describing patterns of interaction in concurrent systems. It is a member of the family of mathematical theories of concurrency known as process algebras, or process calculi, based on message passing via channels. CSP was highly influential in the design of the occam programming language and also influenced the design of programming languages such as Limbo, RaftLib, Erlang, Go, Crystal, and Clojure's core.async.",
+   "missing": false,
+   "qid": "Q1120460",
+   "redirects": {
+    "Communicating Sequential Processes": [
+     "Redirects from other capitalisations"
+    ],
+    "Communicating Sequential Processes (book)": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Communicating sequential processes",
+   "wikidata": [
+    "CSP"
+   ]
+  },
+  "Concatenative programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>concatenative programming language</b> is a point-free computer programming language in which all expressions denote functions, and the juxtaposition of expressions denotes function composition. Concatenative programming replaces function application, which is common in other programming paradigms, with function composition as the default way to build subroutines.",
+   "missing": false,
+   "qid": "Q4230857",
+   "redirects": {
+    "Concatenative language": [],
+    "Concatenative languages": [],
+    "Concatenative programming": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Concatenative programming language",
+   "wikidata": []
+  },
+  "Concurrent constraint logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Concurrent constraint logic programming</b> is a version of constraint logic programming aimed primarily at programming concurrent processes rather than (or in addition to) solving constraint satisfaction problems. Goals in constraint logic programming are evaluated concurrently; a concurrent process is therefore programmed as the evaluation of a goal by the interpreter.",
+   "missing": false,
+   "qid": "Q5159106",
+   "redirects": {},
+   "title": "Concurrent constraint logic programming",
+   "wikidata": [
+    "concurrent constraint programming"
+   ]
+  },
+  "Concurrent object-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Concurrent object-oriented programming</b> is a programming paradigm which combines object-oriented programming (OOP) together with concurrency. While numerous programming languages, such as Java, combine OOP with concurrency mechanisms like threads, the phrase \"concurrent object-oriented programming\" primarily refers to systems where objects themselves are a concurrency primitive, such as when objects are combined with the actor model.",
+   "missing": false,
+   "qid": "Q5159109",
+   "redirects": {},
+   "title": "Concurrent object-oriented programming",
+   "wikidata": []
+  },
+  "Constraint logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Constraint logic programming</b> is a form of constraint programming, in which logic programming is extended to include concepts from constraint satisfaction. A constraint logic program is a logic program that contains constraints in the body of clauses. An example of a clause including a constraint is <code class=\"mw-highlight mw-highlight-lang-prolog mw-content-ltr\" style=\"\" dir=\"ltr\"><span>A</span><span>(</span><span>X</span><span>,</span><span>Y</span><span>)</span> <span>:-</span> <span>X</span><span>+</span><span>Y</span><span>></span><span>0</span><span>,</span> <span>B</span><span>(</span><span>X</span><span>),</span> <span>C</span><span>(</span><span>Y</span><span>)</span></code>. In this clause, <code class=\"mw-highlight mw-highlight-lang-prolog mw-content-ltr\" style=\"\" dir=\"ltr\"><span>X</span><span>+</span><span>Y</span><span>></span><span>0</span></code> is a constraint; <code>A(X,Y)</code>, <code>B(X)</code>, and <code>C(Y)</code> are literals as in regular logic programming. This clause states one condition under which the statement <code>A(X,Y)</code> holds: <code>X+Y</code> is greater than zero and both <code>B(X)</code> and <code>C(Y)</code> are true.",
+   "missing": false,
+   "qid": "Q5164378",
+   "redirects": {
+    "CLP(FD)": [],
+    "Constraint Logic Programmimg": [],
+    "Constraint Logic Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Constraint logic programming over finite domains": [
+     "Redirects to sections"
+    ],
+    "Constraint store": [],
+    "Constraint-logic programming": [],
+    "Finite constraint": [],
+    "Finite domain constraint": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Constraint logic programming",
+   "wikidata": []
+  },
+  "Constraint programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Constraint programming (CP)</b> is a paradigm for solving combinatorial problems that draws on a wide range of techniques from artificial intelligence, computer science, and operations research. In constraint programming, users declaratively state the constraints on the feasible solutions for a set of decision variables. Constraints differ from the common primitives of imperative programming languages in that they do not specify a step or sequence of steps to execute, but rather the properties of a solution to be found. In addition to constraints, users also need to specify a method to solve these constraints. This typically draws upon standard methods like chronological backtracking and constraint propagation, but may use customized code like a problem-specific branching heuristic.",
+   "missing": false,
+   "qid": "Q528588",
+   "redirects": {
+    "Babelsberg (programming language)": [
+     "Redirects with possibilities"
+    ],
+    "Constraint modeling language": [
+     "Redirects from alternative names"
+    ],
+    "Constraint programming language": [
+     "Redirects with possibilities"
+    ],
+    "Constraint solver": [],
+    "Constraint solving toolkit": [],
+    "List of constraint programming libraries": [],
+    "List of logic programming based constraint logic languages": []
+   },
+   "title": "Constraint programming",
+   "wikidata": []
+  },
+  "Data parallelism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Data parallelism</b> is parallelization across multiple processors in parallel computing environments. It focuses on distributing the data across different nodes, which operate on the data in parallel. It can be applied on regular data structures like arrays and matrices by working on each element in parallel. It contrasts to task parallelism as another form of parallelism.",
+   "missing": false,
+   "qid": "Q3124522",
+   "redirects": {
+    "Data Parallelism": [
+     "Redirects from other capitalisations"
+    ],
+    "Data level parallelism": [],
+    "Data parallel": [],
+    "Data parallel computation": [],
+    "Data-level parallelism": [],
+    "Data-parallelism": [],
+    "History of data parallelism": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Data parallelism",
+   "wikidata": []
+  },
+  "Data-driven programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>data-driven programming</b> is a programming paradigm in which the program statements describe the data to be matched and the processing required rather than defining a sequence of steps to be taken. Standard examples of data-driven languages are the text-processing languages sed and AWK, and the document transformation language XSLT, where the data is a sequence of lines in an input stream – these are thus also known as line-oriented languages – and pattern matching is primarily done via regular expressions or line numbers.",
+   "missing": false,
+   "qid": "Q287472",
+   "redirects": {
+    "Applications of data-driven programming": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Data-driven programming",
+   "wikidata": []
+  },
+  "Dataflow programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>dataflow programming</b> is a programming paradigm that models a program as a directed graph of the data flowing between operations, thus implementing dataflow principles and architecture. Dataflow programming languages share some features of functional languages, and were generally developed in order to bring some functional concepts to a language more suitable for numeric processing. Some authors use the term <i>datastream</i> instead of <i>dataflow</i> to avoid confusion with dataflow computing or dataflow architecture, based on an indeterministic machine paradigm. Dataflow programming was pioneered by Jack Dennis and his graduate students at MIT in the 1960s.",
+   "missing": false,
+   "qid": "Q1172543",
+   "redirects": {
+    "Data flow programming": [
+     "Redirects from modifications"
+    ],
+    "Data-flow programming": [
+     "Redirects from modifications"
+    ],
+    "Dataflow language": [],
+    "Dataflow languages": [],
+    "Dataflow programming language": [],
+    "Datastream programming": [],
+    "History of dataflow programming": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Dataflow programming",
+   "wikidata": []
+  },
+  "Declarative programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>declarative programming</b> is a programming paradigm that expresses the logic of a computation without fully describing its control flow.",
+   "missing": false,
+   "qid": "Q531152",
+   "redirects": {
+    "Declarative (programming)": [],
+    "Declarative Language": [],
+    "Declarative Programming Language": [],
+    "Declarative language": [],
+    "Declarative languages": [],
+    "Declarative program": [],
+    "Declarative programming language": [],
+    "Nonprocedural language": []
+   },
+   "title": "Declarative programming",
+   "wikidata": []
+  },
+  "Differentiable programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Differentiable programming</b> is a programming paradigm in which a numeric computer program can be differentiated throughout via automatic differentiation. This allows for gradient-based optimization of parameters in the program, often via gradient descent, as well as other learning approaches that are based on higher-order derivative information. Differentiable programming has found use in a wide variety of areas, particularly scientific computing and machine learning. One of the early proposals to adopt such a framework in a systematic fashion to improve upon learning algorithms was made by the Advanced Concepts Team at the European Space Agency in early 2016.",
+   "missing": false,
+   "qid": "Q63100473",
+   "redirects": {
+    "Differentiable computing": [
+     "Redirects to related topics"
+    ],
+    "∂P": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Differentiable programming",
+   "wikidata": []
+  },
+  "Event-driven programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>event-driven programming</b> is a programming paradigm in which the flow of the program is determined by external events. User interface (UI) events from keyboards and mice, touchpads and touchscreens, and external sensor inputs are common cases. Events may also be programmatically generated, such as from messages from other programs, notifications from other threads, or other network events.",
+   "missing": false,
+   "qid": "Q1135914",
+   "redirects": {
+    "Event dispatcher": [],
+    "Event driven application": [],
+    "Event driven development": [],
+    "Event driven programming": [],
+    "Event driven programming language": [
+     "Redirects from duplicated articles"
+    ],
+    "Event wiring": [],
+    "Event-based programming": [],
+    "Event-driven application": [],
+    "OnKey": [],
+    "Onkey": [
+     "Redirects from related words"
+    ],
+    "X event": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Event-driven programming",
+   "wikidata": [
+    "EDP"
+   ]
+  },
+  "Extensible programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>extensible programming</b> is a style of computer programming that focuses on mechanisms to extend the programming language, compiler, and runtime system (environment). Extensible programming languages, supporting this style of programming, were an active area of work in the 1960s, but the movement was marginalized in the 1970s. Extensible programming has become a topic of renewed interest in the 21st century.",
+   "missing": false,
+   "qid": "Q5421926",
+   "redirects": {
+    "Extensible language": [],
+    "Extensible languages": [],
+    "Extensible programming language": [],
+    "List of extensible programming languages": []
+   },
+   "title": "Extensible programming",
+   "wikidata": []
+  },
+  "Feature-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>feature-oriented programming</b> (<b>FOP</b>) or <b>feature-oriented software development</b> (<b>FOSD</b>) is a programming paradigm for program generation in software product lines (SPLs) and for incremental development of programs.",
+   "missing": false,
+   "qid": "Q1399326",
+   "redirects": {
+    "FOSD": [],
+    "FOSD metamodels": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Feature Oriented Programming": [],
+    "Feature oriented programming": [
+     "Redirects from misspellings"
+    ],
+    "Feature-oriented software development": [
+     "Redirects from alternative names"
+    ],
+    "GenVoca": []
+   },
+   "title": "Feature-oriented programming",
+   "wikidata": [
+    "Feature Oriented Software Development",
+    "FOSD",
+    "FOP"
+   ]
+  },
+  "Flow-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>flow-based programming</b> (<b>FBP</b>) is a programming paradigm that defines applications as networks of black box processes, which exchange data across predefined connections by message passing, where the connections are specified <i>externally</i> to the processes. These black box processes can be reconnected endlessly to form different applications without having to be changed internally. FBP is thus naturally component-oriented.",
+   "missing": false,
+   "qid": "Q5462045",
+   "redirects": {
+    "Advanced Modular Processing System": [
+     "Redirects from former names"
+    ],
+    "Flow-Based Programming": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Flow-based programming",
+   "wikidata": []
+  },
+  "Function-level programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>function-level</b> programming is one of the two contrasting programming paradigms identified by John Backus in his work on programs as mathematical objects, the other being value-level programming.",
+   "missing": false,
+   "qid": "Q2496566",
+   "redirects": {
+    "Function-level": [],
+    "Function-level (programming)": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Function-level programming",
+   "wikidata": []
+  },
+  "Functional logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Functional logic programming</b> is the combination, in a single programming language, of the paradigms of functional programming and logic programming. This style of programming is embodied by various programming languages, including Curry and Mercury. A more recent example is Verse.\nA journal devoted to the integration of functional and logic programming was published by MIT Press and the European Association for Programming Languages and Systems between 1995 and 2008.",
+   "missing": false,
+   "qid": "Q5508829",
+   "redirects": {},
+   "title": "Functional logic programming",
+   "wikidata": []
+  },
+  "Functional programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>functional programming</b> is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program.",
+   "missing": false,
+   "qid": "Q193076",
+   "redirects": {
+    "Comparison of imperative programming and functional programming": [],
+    "Enigmatic programming": [],
+    "Functional (programming)": [],
+    "Functional Language": [],
+    "Functional Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Functional computing language": [],
+    "Functional language": [],
+    "Functional languages": [],
+    "Functional paradigm": [],
+    "Functional program": [],
+    "Functional programming language": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Functional programming languages": [],
+    "Functionalprogramming": [],
+    "History of functional programming": [
+     "Redirects to sections"
+    ],
+    "Type systems in functional programming languages": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Functional programming",
+   "wikidata": [
+    "FP"
+   ]
+  },
+  "Functional reactive programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Functional reactive programming</b> (<b>FRP</b>) is a programming paradigm for reactive programming (asynchronous dataflow programming) using the building blocks of functional programming (e.g., map, reduce, filter). FRP has been used for programming graphical user interfaces (GUIs), robotics, games, and music, aiming to simplify these problems by explicitly modeling time.",
+   "missing": false,
+   "qid": "Q5508843",
+   "redirects": {
+    "Functional Reactive Programming": []
+   },
+   "title": "Functional reactive programming",
+   "wikidata": [
+    "FRP"
+   ]
+  },
+  "Generative programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>automatic programming</b> is the automated generation of executable software from a higher-level specification, model, or problem description, reducing the amount of low-level code a developer must write manually.",
+   "missing": false,
+   "qid": "Q762268",
+   "redirects": {
+    "Automatic code generation": [],
+    "Generative computer programming": [],
+    "Generative programming": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Source code generation": [
+     "Redirects to sections"
+    ],
+    "Source-code generation": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Automatic programming",
+   "wikidata": [
+    "automatic program construction"
+   ]
+  },
+  "Generic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Generic programming</b> is a style of computer programming in which algorithms are written in terms of data types <i>to-be-specified-later</i> that are then <i>instantiated</i> when needed for specific types provided as parameters. This approach, pioneered in the programming language ML in 1973, permits writing common functions or data types that differ only in the set of types on which they operate when used, thus reducing duplicate code.",
+   "missing": false,
+   "qid": "Q1051282",
+   "redirects": {
+    "Comparison of programming languages (generics)": [
+     "Redirects to sections"
+    ],
+    "Generic algorithm": [],
+    "Generic class": [
+     "Redirects to related topics"
+    ],
+    "Generic datatype": [
+     "Redirects to related topics"
+    ],
+    "Generic type": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Generic types": [
+     "Redirects to sections"
+    ],
+    "Genericity": [],
+    "Generics in Ada": [
+     "Redirects to sections"
+    ],
+    "Instantiation of template": [],
+    "Parameterized class": [],
+    "Parameterized type": [],
+    "Template class": [],
+    "Template specialisation": [],
+    "Template specialization": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Generic programming",
+   "wikidata": []
+  },
+  "Graph rewriting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>graph transformation</b>, or <b>graph rewriting</b>, concerns the technique of creating a new graph out of an original graph algorithmically. It has numerous applications, ranging from software engineering (software construction and also software verification) to layout algorithms and picture generation.",
+   "missing": false,
+   "qid": "Q1508564",
+   "redirects": {
+    "Determinate graph rewriting": [
+     "Redirects to sections"
+    ],
+    "Graph grammar": [],
+    "Graph rewriting system": [],
+    "Graph transformation": [],
+    "Hypergraph grammar": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Term graph rewriting": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Graph rewriting",
+   "wikidata": [
+    "graph transformation"
+   ]
+  },
+  "Higher-order programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Higher-order programming</b> is a style of computer programming that uses software components, like functions, modules or objects, as values. It is usually instantiated with, or borrowed from, models of computation such as lambda calculus which make heavy use of higher-order functions. A programming language can be considered higher-order if components, such as procedures or labels, can be used just like data. For example, these elements could be used in the same way as arguments or values.",
+   "missing": false,
+   "qid": "Q5757971",
+   "redirects": {
+    "Higher order programming": []
+   },
+   "title": "Higher-order programming",
+   "wikidata": []
+  },
+  "Imperative programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>imperative programming</b> is a software programming paradigm that provides specific instructions for how computations should take place. This paradigm may use statements that may change a process’s state. In much the same way that the imperative mood in natural languages expresses commands, an imperative program consists of commands for the computer to perform. Imperative programming focuses on describing <i>how</i> a program operates step by step (the order of the steps being generally determined in source code by the placement of statements one below the other), rather than on high-level descriptions of its expected results.",
+   "missing": false,
+   "qid": "Q275596",
+   "redirects": {
+    "Imperative (programming)": [],
+    "Imperative language": [],
+    "Imperative languages": [],
+    "Imperative paradigm": [],
+    "Imperative program": [],
+    "Imperative programming language": []
+   },
+   "title": "Imperative programming",
+   "wikidata": [
+    "IP"
+   ]
+  },
+  "Inductive logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Inductive logic programming</b> (<b>ILP</b>) is a subfield of symbolic artificial intelligence which uses logic programming as a uniform representation for examples, background knowledge and hypotheses. The term \"<i>inductive</i>\" here refers to philosophical (i.e. suggesting a theory to explain observed facts) rather than mathematical (i.e. proving a property for all members of a well-ordered set) induction. Given an encoding of the known background knowledge and a set of examples represented as a logical database of facts, an ILP system will derive a hypothesised logic program which entails all the positive and none of the negative examples.",
+   "missing": false,
+   "qid": "Q1464197",
+   "redirects": {
+    "Inductive Logic Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Inverse entailment": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Inverse resolution": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Probabilistic inductive logic programming": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Inductive logic programming",
+   "wikidata": [
+    "ILP",
+    "ILP-based"
+   ]
+  },
+  "Inductive programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Inductive programming</b> (<b>IP</b>) is a special area of automatic programming, covering research from artificial intelligence and programming, which addresses learning of typically declarative (logic or functional) and often recursive programs from incomplete specifications, such as input/output examples or constraints.",
+   "missing": false,
+   "qid": "Q15712089",
+   "redirects": {
+    "Inductive functional programming": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Inductive programming",
+   "wikidata": [
+    "IP"
+   ]
+  },
+  "Invariant-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Invariant-based programming</b> is a programming methodology where specifications and invariants are written before the actual program statements. Writing down the invariants during the programming process has a number of advantages: it requires the programmer to make their intentions about the program behavior explicit before actually implementing it, and invariants can be evaluated dynamically during execution to catch common programming errors. Furthermore, if strong enough, invariants can be used to prove the correctness of the program based on the formal semantics of program statements. A combined programming and specification language, connected to a powerful formal proof system, will generally be required for full verification of non-trivial programs. In this case a high degree of automation of proofs is also possible.",
+   "missing": false,
+   "qid": "Q6059500",
+   "redirects": {
+    "Invariant Based Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Invariant based programming": []
+   },
+   "title": "Invariant-based programming",
+   "wikidata": []
+  },
+  "Kahn process networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Kahn process network</b> (<b>KPN</b>, or <b>process network</b>) is a distributed <i>model of computation</i> in which a group of deterministic sequential processes communicate through unbounded first in, first out channels. The model requires that reading from a channel is blocking while writing is non-blocking. Due to these key restrictions, the resulting process network exhibits deterministic behavior that does not depend on the timing of computation nor on communication delays.",
+   "missing": false,
+   "qid": "Q2687608",
+   "redirects": {
+    "Kahn Process Network": [],
+    "Kahn network": [],
+    "Kahn process network": [],
+    "Process networks": []
+   },
+   "title": "Kahn process networks",
+   "wikidata": [
+    "process network"
+   ]
+  },
+  "Lambda calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical logic, the <b>lambda calculus</b> (also written as <b><i>λ</i>-calculus</b>) is a formal system for expressing computation based on function abstraction and application using variable binding and substitution. Untyped lambda calculus, the topic of this article, is a universal machine, i.e. a model of computation that can be used to simulate any Turing machine (and vice versa). It was introduced by the mathematician Alonzo Church in the 1930s as part of his research into the foundations of mathematics. In 1936, Church found a formulation which was logically consistent, and documented it in 1940.",
+   "missing": false,
+   "qid": "Q242028",
+   "redirects": {
+    "A conversion": [
+     "Redirects from ASCII-only titles"
+    ],
+    "Abstraction operator": [],
+    "Alpha conversion": [],
+    "Alpha equivalence": [
+     "Redirects to sections"
+    ],
+    "Alpha equivalent": [
+     "Redirects to sections"
+    ],
+    "Alpha reduction": [],
+    "Alpha renaming": [
+     "Redirects to sections"
+    ],
+    "Alpha-conversion": [],
+    "Alpha-renaming": [],
+    "AlphaRenaming": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Anonymous function abstraction": [],
+    "B-reduction": [
+     "Redirects from ASCII-only titles",
+     "Redirects to sections"
+    ],
+    "Beta conversion": [],
+    "Beta reduction": [
+     "Redirects to sections"
+    ],
+    "Beta substitution": [
+     "Redirects from related words"
+    ],
+    "Beta-reduction": [],
+    "Capture-avoiding substitution": [
+     "Redirects with possibilities"
+    ],
+    "Deductive lambda calculus": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Eta conversion": [
+     "Redirects to sections"
+    ],
+    "Eta expansion": [
+     "Redirects to sections"
+    ],
+    "Eta-conversion": [],
+    "Functional abstraction": [],
+    "L calculus": [
+     "Redirects from ASCII-only titles"
+    ],
+    "L-calculus": [
+     "Redirects from ASCII-only titles"
+    ],
+    "Lambda Calculus": [
+     "Redirects from other capitalisations"
+    ],
+    "Lambda abstraction": [],
+    "Lambda calculas": [],
+    "Lambda calculi": [
+     "Redirects from plurals"
+    ],
+    "Lambda kalkül": [],
+    "Lambda language": [],
+    "Lambda programming": [],
+    "Lambda term": [],
+    "Lambda terms": [
+     "Redirects to sections"
+    ],
+    "Lambda-calculi": [],
+    "Lambda-calculus": [],
+    "Lambda-definable function": [],
+    "Lambda-definable functions": [],
+    "Lambda-recursive function": [],
+    "Lambda-term bound variables": [
+     "Redirects from alternative names"
+    ],
+    "Lamda calculus": [],
+    "Lamda expression": [
+     "Redirects from misspellings"
+    ],
+    "Lanbda-calculus": [],
+    "Substitution (lambda calculus)": [],
+    "Type free lambda calculus": [],
+    "Type-free lambda calculus": [],
+    "Typefree lambda calculus": [],
+    "Untyped lambda calculus": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Α conversion": [],
+    "Α-conversion": [],
+    "Β Reduction": [],
+    "Β reduction": [],
+    "Β-reduction": [
+     "Redirects to sections"
+    ],
+    "Η conversion": [
+     "Redirects to sections"
+    ],
+    "Η-conversion": [
+     "Redirects to sections"
+    ],
+    "Λ calculus": [
+     "Redirects from modifications"
+    ],
+    "Λ-abstraction": [],
+    "Λ-calculus": [],
+    "Λ-term": [],
+    "Λa-calculus": [],
+    "Λx": [],
+    "Λy": [],
+    "Λz": []
+   },
+   "title": "Lambda calculus",
+   "wikidata": [
+    "λ-calculus",
+    "lambda calculi",
+    "λ-calculi",
+    "untyped lambda calculus",
+    "type-free lambda calculus"
+   ]
+  },
+  "Language-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Language-oriented programming</b> (<b>LOP</b>) is a software-development paradigm where \"language\" is a software building block with the same status as objects, modules and components, and rather than solving problems in general-purpose programming languages, the programmer creates one or more domain-specific languages (DSLs) for the problem first, and solves the problem in those languages. Language-oriented programming was first described in detail in Martin Ward's 1994 paper <i>Language Oriented Programming</i>.",
+   "missing": false,
+   "qid": "Q6486619",
+   "redirects": {
+    "Language Oriented Programming": [],
+    "Language oriented programming": []
+   },
+   "title": "Language-oriented programming",
+   "wikidata": [
+    "LOP"
+   ]
+  },
+  "Linda (coordination language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Linda</b> is a coordination model that aids communication in parallel computing environments. Developed by David Gelernter, it is meant to be used alongside a full-fledged computation language like Fortran or C where Linda's role is to \"<i>create</i> computational activities and to support communication among them\".",
+   "missing": false,
+   "qid": "Q1461865",
+   "redirects": {
+    "Linda Programming System": [
+     "Redirects from alternative names"
+    ],
+    "PyLinda": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Linda (coordination language)",
+   "wikidata": []
+  },
+  "Logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Logic programming</b> is a programming, database, and knowledge representation paradigm based on formal logic. A logic program is a set of sentences in logical form, representing knowledge about some problem domain. Computation is performed by applying logical reasoning to that knowledge, to solve problems in the domain.  Major logic programming language families include Prolog, Answer Set Programming (ASP), and Datalog.",
+   "missing": false,
+   "qid": "Q275603",
+   "redirects": {
+    "And-parallel": [
+     "Redirects from adjectives",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "And-parallelism": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Higher order logic programming": [],
+    "Higher-order logic programming": [],
+    "History of logic programming": [
+     "Redirects to sections"
+    ],
+    "Linear logic programming": [],
+    "Logic Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Logic language": [],
+    "Logic program": [],
+    "Logic programming language": [],
+    "Logical (programming)": [],
+    "Logical programming": [],
+    "Metalogic programming": [],
+    "Object-oriented logic programming": [],
+    "Or-parallel": [
+     "Redirects from adjectives",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Or-parallelism": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Relational programming": [],
+    "Rule-Based": [],
+    "Rule-based (programming)": [],
+    "Transaction logic programming": []
+   },
+   "title": "Logic programming",
+   "wikidata": [
+    "use logic programming"
+   ]
+  },
+  "Macroprogramming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>macroprogramming</b> is a programming paradigm \naimed at expressing the macroscopic, global behaviour of an entire system of agents or computing devices.\nIn macroprogramming, the local programs for the individual components of a distributed system are compiled or interpreted from a <i>macro-program</i> typically expressed by a system-level perspective or in terms of the intended global goal.\nThe aim of macroprogramming approaches is to support expressing the macroscopic interactive behaviour of a whole distributed system of computing devices or agents in a single program, or, similarly, to promote their collective intelligence.\nIt is not to be confused with macros, the mechanism often found in programming languages (like C or Scala) to express substitution rules for program pieces.",
+   "missing": false,
+   "qid": "Q116967008",
+   "redirects": {},
+   "title": "Macroprogramming",
+   "wikidata": []
+  },
+  "Membrane computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Membrane computing</b> (or <b>MC</b>) is an area within computer science that seeks to discover new computational models from the study of biological cells, particularly of the cellular membranes. It is a sub-task of creating a cellular model.",
+   "missing": false,
+   "qid": "Q6815122",
+   "redirects": {},
+   "title": "Membrane computing",
+   "wikidata": [
+    "MC"
+   ]
+  },
+  "Message passing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>message passing</b> is a technique for invoking behavior (i.e., running a program) on a computer. The invoking program sends a message to a process (which may be an actor or object) and relies on that process and its supporting infrastructure to then select and run some appropriate code. Message passing differs from conventional programming where a process, subroutine, or function is directly invoked by name. Message passing is key to some models of concurrency and object-oriented programming.",
+   "missing": false,
+   "qid": "Q1859284",
+   "redirects": {
+    "Asynchronous message passing": [
+     "Redirects to sections"
+    ],
+    "Message (object-oriented programming)": [
+     "Redirects with possibilities"
+    ],
+    "Message Passing": [
+     "Redirects from other capitalisations"
+    ],
+    "Message passing programming": [],
+    "Message-based": [],
+    "Message-based protocol": [],
+    "Message-passing": [],
+    "Synchronous message passing": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Message passing",
+   "wikidata": [
+    "message"
+   ]
+  },
+  "Metaprogramming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Metaprogramming</b> is a computer programming technique in which computer programs have the ability to treat other programs as their data. It means that a program can be designed to read, generate, analyse, or transform other programs, and even modify itself, while running. In some cases, this allows programmers to minimize the number of lines of code to express a solution, in turn reducing development time. It also allows programs more flexibility to efficiently handle new situations with no recompiling.",
+   "missing": false,
+   "qid": "Q661075",
+   "redirects": {
+    "Meta Programming": [],
+    "Meta programming": [],
+    "Meta-programming": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Metaprogramming (programming)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Metaprogramming",
+   "wikidata": []
+  },
+  "Modular programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modular programming</b> is a programming paradigm that emphasizes organizing the functions of a codebase into independent <i>modules</i>, each providing an aspect of a computer program in its entirety without providing other aspects.",
+   "missing": false,
+   "qid": "Q6453666",
+   "redirects": {
+    "Code Factoring": [],
+    "Code factoring": [],
+    "Hierarchy of modules": [
+     "Redirects to sections"
+    ],
+    "Language support for modular programming": [
+     "Redirects to sections"
+    ],
+    "Modular (programming)": [
+     "Redirects from modifications"
+    ],
+    "Modular Programming": [],
+    "Modular program": [],
+    "Modular software": [],
+    "Modularity (programming)": [
+     "Redirects to related topics"
+    ],
+    "Module (programming)": [],
+    "Module system": [],
+    "Service Package Interpreter": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Software package (programming)": [],
+    "Unit (Software Development)": []
+   },
+   "title": "Modular programming",
+   "wikidata": []
+  },
+  "Multi-stage programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multi-stage programming</b> (<b>MSP</b>) is a variety of metaprogramming in which compilation is divided into a series of intermediate phases, allowing typesafe run-time code generation.\nStatically defined types are used to verify that dynamically constructed types are valid and do not violate the type system.",
+   "missing": false,
+   "qid": "Q18378106",
+   "redirects": {
+    "Multistaged programming": []
+   },
+   "title": "Multi-stage programming",
+   "wikidata": []
+  },
+  "Multitier programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multitier programming</b> (or <b>tierless programming</b>) is a programming paradigm for distributed software, which typically follows a multitier architecture, physically separating different functional aspects of the software into different <i>tiers</i> (e.g., the client, the server and the database in a Web application). Multitier programming allows functionalities that span multiple of such tiers to be developed in a single compilation unit using a single programming language. Without multitier programming, tiers are developed using different languages, e.g., JavaScript for the Web client, PHP for the Web server and SQL for the database. Multitier programming is often integrated into general-purpose languages by extending them with support for distribution.",
+   "missing": false,
+   "qid": "Q110208418",
+   "redirects": {
+    "List of multitier programming languages": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Multitier programming",
+   "wikidata": [
+    "tierless programming",
+    "multi-tier programming"
+   ]
+  },
+  "Non-structured programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-structured programming</b> (a.k.a. unstructured programming) is the programming paradigm that describes the state-of-the-art of programming before the structured programming paradigm was envisioned and involves the use of the goto statement for control flow such as selection (i.e. <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">'\"`UNIQ--syntaxhighlightinner-00000005-QINU`\"'</code>) and iteration (i.e. <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">'\"`UNIQ--syntaxhighlightinner-00000007-QINU`\"'</code> and <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">'\"`UNIQ--syntaxhighlightinner-00000009-QINU`\"'</code>).",
+   "missing": false,
+   "qid": "Q905156",
+   "redirects": {
+    "Unstructured programming": []
+   },
+   "title": "Non-structured programming",
+   "wikidata": []
+  },
+  "Nondeterministic algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and computer programming, a <b>nondeterministic algorithm</b> is an algorithm that, even for the same input, can exhibit different behaviors on different runs, as opposed to a deterministic algorithm.",
+   "missing": false,
+   "qid": "Q3490301",
+   "redirects": {
+    "Non-deterministic algorithm": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Nondeterministic computation": []
+   },
+   "title": "Nondeterministic algorithm",
+   "wikidata": [
+    "non-deterministic algorithm",
+    "Nondeterminism"
+   ]
+  },
+  "Object-based language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>object-based language</b> is a imperative programming language that provides a construct to encapsulate state and behavior as an object. A language that also supports inheritance or subtyping is classified as object-oriented. Even though object-oriented programming is a superset of object-based programming, some authors distinguish them by name only when it is useful to point out that a given programming language lacks inheritance. Examples of strictly object-based languages – supporting an object feature but not inheritance or subtyping – are early versions of Ada, CLU, Visual Basic 6 (VB6), and Fortran 90.",
+   "missing": false,
+   "qid": "Q899523",
+   "redirects": {
+    "Object based": [],
+    "Object-Based Languages": [],
+    "Object-based": [
+     "Redirects from merges"
+    ],
+    "Object-based (programming)": [],
+    "Object-based languages": [],
+    "Object-based programming": []
+   },
+   "title": "Object-based language",
+   "wikidata": [
+    "OOP programming language",
+    "OOP",
+    "object-oriented programming language",
+    "object-oriented language"
+   ]
+  },
+  "Object-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Object-oriented programming</b> (<b>OOP</b>) is a programming paradigm based on objects – software entities that encapsulate data and function(s). An OOP computer program consists of objects that interact with one another. An <i>OOP language</i> is one that provides object-oriented programming features, but as the set of features that contribute to OOP is contested, classifying a language as OOP – and the degree to which it supports OOP – is debatable. As paradigms are not mutually exclusive, a language can be multi-paradigm (i.e. categorized as more than only OOP).",
+   "missing": false,
+   "qid": "Q79872",
+   "redirects": {
+    "Checking type instead of membership": [],
+    "Criticism of object-oriented programming": [],
+    "Dot notation (object-oriented programming)": [],
+    "Formal semantics of object-oriented languages": [
+     "Redirects to sections"
+    ],
+    "History of object oriented programming": [
+     "Redirects with possibilities"
+    ],
+    "OOPL": [],
+    "OOSE": [],
+    "Obect-oriented programming": [
+     "Redirects from misspellings"
+    ],
+    "Object Orientated": [],
+    "Object Oriented": [],
+    "Object Oriented Programming": [],
+    "Object decoupling": [
+     "Redirects to sections"
+    ],
+    "Object orentation": [],
+    "Object orientated": [],
+    "Object orientated programming": [],
+    "Object oriented language": [],
+    "Object oriented programing": [],
+    "Object oriented programming": [
+     "Redirects from alternative spacings"
+    ],
+    "Object oriented programming language": [
+     "Redirects to related topics"
+    ],
+    "Object system": [],
+    "Object technology": [],
+    "Object-Oriented Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Object-Oriented Software Engineering": [
+     "Redirects from other capitalisations"
+    ],
+    "Object-Oriented programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Object-orientated programming": [],
+    "Object-oriented (programming)": [
+     "Redirects from modifications"
+    ],
+    "Object-oriented Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Object-oriented SQL": [
+     "Redirects to sections"
+    ],
+    "Object-oriented Web application development": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "Object-oriented code": [],
+    "Object-oriented computer programming": [],
+    "Object-oriented computing": [],
+    "Object-oriented design patterns": [
+     "Redirects to sections"
+    ],
+    "Object-oriented language": [
+     "Redirects to related topics"
+    ],
+    "Object-oriented languages": [],
+    "Object-oriented programming language": [],
+    "Object-oriented programming languages": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Object-oriented programming system": [],
+    "Object-oriented software engineering": [
+     "Redirects to related topics"
+    ],
+    "Object-oriented technology": [],
+    "Objected-oriented programming language": [],
+    "Principles of OOP": []
+   },
+   "title": "Object-oriented programming",
+   "wikidata": [
+    "OOP",
+    "Object-oriented programming",
+    "Object-Oriented Programming"
+   ]
+  },
+  "Parallel programming model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>parallel programming model</b> is an abstraction of parallel computer architecture, with which it is convenient to express algorithms and their composition in programs. The value of a programming model can be judged on its <i>generality</i>: how well a range of different problems can be expressed for a variety of different architectures, and its <i>performance</i>: how efficiently the compiled programs can execute. The implementation of a parallel programming model can take the form of a library invoked from a programming language, as an extension to an existing languages.",
+   "missing": false,
+   "qid": "Q27929394",
+   "redirects": {
+    "Concurrency (programming)": []
+   },
+   "title": "Parallel programming model",
+   "wikidata": []
+  },
+  "Partitioned global address space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>partitioned global address space</b> (<b>PGAS</b>) is a parallel programming model paradigm. PGAS is typified by communication operations involving a global memory address space abstraction that is logically partitioned, where a portion is local to each process, thread, or processing element. The novelty of PGAS is that the portions of the shared memory space may have an affinity for a particular process, thereby exploiting locality of reference in order to improve performance. A PGAS memory model is featured in various parallel programming languages and libraries, including: Coarray Fortran, Unified Parallel C, Split-C, Fortress, Chapel, X10, UPC++, Coarray C++, Global Arrays, DASH and SHMEM. The PGAS paradigm is now an integrated part of the Fortran language, as of Fortran 2008 which standardized coarrays.",
+   "missing": false,
+   "qid": "Q945818",
+   "redirects": {
+    "Global address space": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Partitioned global address space",
+   "wikidata": [
+    "PGAS"
+   ]
+  },
+  "Point-free style": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tacit programming</b>, also called <b>point-free style</b>, is a programming paradigm in which function definitions do not identify the arguments (or \"points\") on which they operate. Instead the definitions merely compose other functions, among which are combinators that manipulate the arguments. Tacit programming is of theoretical interest, because the strict use of composition results in programs that are well adapted for equational reasoning. It is also the natural style of some programming languages, including APL and its derivatives, and concatenative languages such as Forth. The lack of argument naming gives point-free style a reputation of being needlessly obscure, hence the epithet \"pointless style\".",
+   "missing": false,
+   "qid": "Q3305965",
+   "redirects": {
+    "Point-free programming": [
+     "Redirects from alternative names"
+    ],
+    "Point-free style": [],
+    "Pointfree programming": [],
+    "Pointless programming": []
+   },
+   "title": "Tacit programming",
+   "wikidata": [
+    "point-free style programming"
+   ]
+  },
+  "Probabilistic logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Probabilistic logic programming</b> is a programming paradigm that combines logic programming with probabilities.",
+   "missing": false,
+   "qid": "Q120970730",
+   "redirects": {
+    "Probabilistic logic program": []
+   },
+   "title": "Probabilistic logic programming",
+   "wikidata": []
+  },
+  "Probabilistic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Probabilistic programming</b> (<b>PP</b>) is a programming paradigm based on the declarative specification of probabilistic models, for which inference is performed automatically. Probabilistic programming attempts to unify probabilistic modeling and traditional general purpose programming in order to make the former easier and more widely applicable. It can be used to create systems that help make decisions in the face of uncertainty. Programming languages following the probabilistic programming paradigm are referred to as \"probabilistic programming languages\" (PPLs).",
+   "missing": false,
+   "qid": "Q7246865",
+   "redirects": {
+    "Applications of probabilistic programming": [
+     "Redirects to sections"
+    ],
+    "List of probabilistic programming languages": [],
+    "Probabilistic programming language": [
+     "Redirects from moves"
+    ],
+    "Probabilistic relational programming language": [
+     "Redirects from moves"
+    ],
+    "Turing (probabilistic programming)": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Turing.jl": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Probabilistic programming",
+   "wikidata": [
+    "probabilistic relational programming language",
+    "PPL",
+    "probabilistic programming",
+    "probabilistic programming language"
+   ]
+  },
+  "Procedural programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Procedural programming</b> is a programming paradigm, classified as imperative programming, that involves implementing the behavior of a computer program as procedures (a.k.a. functions, subroutines) that call each other. The resulting program is a series of steps that forms a hierarchy of calls to its constituent procedures.",
+   "missing": false,
+   "qid": "Q1418502",
+   "redirects": {
+    "Procedual language": [],
+    "Procedural (programming)": [],
+    "Procedural code": [],
+    "Procedural language": [],
+    "Procedural programming language": [],
+    "Procedural programming languages": [],
+    "Procedure orientation": [],
+    "Procedure-oriented language": []
+   },
+   "title": "Procedural programming",
+   "wikidata": []
+  },
+  "Process calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>process calculi</b> (or <b>process algebras</b>) are a diverse family of related approaches for formally modelling concurrent systems. Process calculi provide tools for high-level descriptions of interactions, communications, and synchronizations between a collection of independent processes. They provide algebraic laws that allow process descriptions to be manipulated and analyzed, and they also permit formal reasoning about equivalences between processes (e.g., using bisimulation). Leading examples of process calculi include  CSP, CCS, ACP, and LOTOS. More recent additions to the family include the π-calculus, the ambient calculus, PEPA, the fusion calculus and the join-calculus.",
+   "missing": false,
+   "qid": "Q1970286",
+   "redirects": {
+    "Basic Process Algebra": [],
+    "Hybrid Process Algebra": [],
+    "Hybrid process algebra": [],
+    "Process Algebra": [],
+    "Process algebra": [],
+    "Process algebras": [],
+    "Process calculi": [
+     "Redirects from plurals"
+    ],
+    "Sequential composition": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Process calculus",
+   "wikidata": [
+    "process algebras"
+   ]
+  },
+  "Process-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Process-oriented programming</b> is a programming paradigm that separates the concerns of data structures and the concurrent processes that act upon them. The data structures in this case are typically persistent, complex, and large scale - the subject of general purpose applications, as opposed to specialized processing of specialized data sets seen in high productivity applications (HPC). The model allows the creation of large scale applications that partially share common data sets. Programs are functionally decomposed into parallel processes that create and act upon logically shared data.",
+   "missing": false,
+   "qid": "Q7247229",
+   "redirects": {
+    "Process oriented programming": []
+   },
+   "title": "Process-oriented programming",
+   "wikidata": []
+  },
+  "Programming by demonstration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>programming by demonstration</b> (<b>PbD</b>) is an end-user development technique for teaching a computer or a robot new behaviors by demonstrating the task to transfer directly instead of programming it through machine commands.",
+   "missing": false,
+   "qid": "Q7248497",
+   "redirects": {
+    "Programming by Demonstration": [
+     "Redirects from other capitalisations"
+    ],
+    "Robot programming by demonstration": []
+   },
+   "title": "Programming by demonstration",
+   "wikidata": []
+  },
+  "Programming by example": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>programming by example</b> (<b>PbE</b>), also termed <b>programming by demonstration</b> or more generally as <b>demonstrational programming</b>, is an end-user development technique for teaching a computer new behavior by demonstrating actions on concrete examples. The system records user actions and infers a generalized program that can be used on new examples.",
+   "missing": false,
+   "qid": "Q7248496",
+   "redirects": {},
+   "title": "Programming by example",
+   "wikidata": []
+  },
+  "Prototype-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Prototype-based programming</b> is a style of object-oriented programming in which behavior reuse (known as inheritance) is performed via a process of reusing existing objects that serve as prototypes. This model can also be known as <i>prototypal</i>, <i>prototype-oriented,</i> <i>classless</i>, or <i>instance-based</i> programming.",
+   "missing": false,
+   "qid": "Q180868",
+   "redirects": {
+    "Instance-based (programming)": [],
+    "Instance-based programming": [],
+    "List of prototype-based programming languages": [],
+    "Prototypal inheritance": [
+     "Redirects to related topics"
+    ],
+    "Prototype Based Language": [],
+    "Prototype OO": [],
+    "Prototype OOP": [],
+    "Prototype based": [],
+    "Prototype based OO": [],
+    "Prototype based OOP": [],
+    "Prototype based programming": [],
+    "Prototype oriented": [],
+    "Prototype-based": [],
+    "Prototype-based (programming)": [],
+    "Prototype-based OO": [],
+    "Prototype-based OOP": [],
+    "Prototype-based language": [],
+    "Prototype-based languages": [],
+    "Prototype-based object-oriented programming language": [],
+    "Prototype-based programming language": [],
+    "Prototype-oriented": [],
+    "Prototype-oriented programming": [],
+    "Prototypical inheritance": []
+   },
+   "title": "Prototype-based programming",
+   "wikidata": [
+    "prototype-based",
+    "prototype-oriented programming",
+    "prototype-based OOP",
+    "prototypal OOP",
+    "prototype-oriented OOP"
+   ]
+  },
+  "Quantum programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Quantum programming</b> refers to the process of designing and implementing algorithms that operate on quantum systems, typically using quantum circuits composed of quantum gates, measurements, and classical control logic. These circuits are developed to manipulate quantum states for specific computational tasks or experimental outcomes. Quantum programs may be executed on quantum processors, simulated on classical hardware, or implemented through laboratory instrumentation for research purposes.",
+   "missing": false,
+   "qid": "Q4218497",
+   "redirects": {
+    "Functional quantum programming language": [],
+    "Imperative quantum programming languages": [],
+    "Quantum Programming Language": [],
+    "Quantum coding": [
+     "Redirects from incorrect names"
+    ],
+    "Quantum language": [],
+    "Quantum program": [],
+    "Quantum programming language": [
+     "Redirects from merges"
+    ],
+    "Quipper (programming language)": []
+   },
+   "title": "Quantum programming",
+   "wikidata": [
+    "Quantum programming language"
+   ]
+  },
+  "Reactive programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>reactive programming</b> is a declarative programming paradigm concerned with data streams and the propagation of change. With this paradigm, it is possible to express static (e.g., arrays) or dynamic (e.g., event emitters) data streams with ease, and also communicate that an inferred dependency within the associated execution model exists, which facilitates the automatic propagation of the changed data flow.",
+   "missing": false,
+   "qid": "Q4354073",
+   "redirects": {},
+   "title": "Reactive programming",
+   "wikidata": []
+  },
+  "Reversible computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Reversible computing</b> is any model of computation where every step of the process is time-reversible. This means that, given the output of a computation, it is possible to perfectly reconstruct the input. In systems that progress deterministically from one state to another, a key requirement for reversibility is a one-to-one correspondence between each state and its successor. Reversible computing is considered an unconventional approach to computation and is closely linked to quantum computing, where the principles of quantum mechanics inherently ensure reversibility (as long as quantum states are not measured or \"collapsed\").",
+   "missing": false,
+   "qid": "Q185410",
+   "redirects": {
+    "Adiabatic computing": [
+     "Redirects to related topics"
+    ],
+    "Charge recovery logic": [
+     "Redirects to related topics"
+    ],
+    "Logical reversibility": [
+     "Redirects to related topics"
+    ],
+    "Non-destructive computing": [],
+    "Reversible Circuit": [],
+    "Reversible Turing machines": [
+     "Redirects to sections"
+    ],
+    "Reversible computation": [],
+    "Reversible logic": [],
+    "Reversible universal computing": []
+   },
+   "title": "Reversible computing",
+   "wikidata": []
+  },
+  "Role-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Role-oriented programming</b> as a form of computer programming aims at expressing things in terms that are analogous to human conceptual understanding of the world. This should make programs easier to understand and maintain.",
+   "missing": false,
+   "qid": "Q7360622",
+   "redirects": {
+    "Role (computer science)": [],
+    "Role-Oriented Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Role-oriented language": []
+   },
+   "title": "Role-oriented programming",
+   "wikidata": []
+  },
+  "Service-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Service-oriented programming</b> (SOP) is a programming paradigm that uses \"services\" as the unit of computer work, to design and implement integrated business applications and mission critical software programs. Services can represent steps of business processes and thus one of the main applications of this paradigm is the cost-effective delivery of standalone or composite business applications that can \"integrate from the inside-out\". It inherently promotes service-oriented architecture (SOA), however, it is not the same as SOA. While SOA focuses on communication between systems using \"services\", SOP provides a new technique to build agile application modules using in-memory services as the unit of work.",
+   "missing": false,
+   "qid": "Q7455648",
+   "redirects": {
+    "Service Oriented Programming": [],
+    "Service-rriented programming": []
+   },
+   "title": "Service-oriented programming",
+   "wikidata": []
+  },
+  "Set theoretic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Set theoretic</b> programming is a programming paradigm based on mathematical set theory. One example of a programming language based on this paradigm is SETL.  The goal of set theoretic programming is to improve programmer speed and productivity significantly, and also enhance program clarity and readability.",
+   "missing": false,
+   "qid": "Q7456315",
+   "redirects": {
+    "Set theoretic programming languages": []
+   },
+   "title": "Set theoretic programming",
+   "wikidata": []
+  },
+  "Stack-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stack-oriented programming</b> is a programming paradigm that relies on one or more stacks to manipulate data and/or pass parameters. Programming constructs in other programming languages need to be modified for use in a stack-oriented system. Most stack-oriented languages operate in <i>postfix</i> or Reverse Polish notation: arguments or parameters for a command are listed before that command. For example, postfix notation would be written <span><code>2 3 multiply</code></span> instead of <span><code>multiply 2 3</code></span> (<i>prefix</i> or Polish notation), or <span><code>2 multiply 3</code></span> (<i>infix</i> notation). The programming languages Forth, Factor, RPL, PostScript, BibTeX style design language and many assembly languages fit this paradigm.",
+   "missing": false,
+   "qid": "Q52845127",
+   "redirects": {
+    "Stack language": [],
+    "Stack-based": [
+     "Redirects from merges"
+    ],
+    "Stack-based algorithm example": [
+     "Redirects to sections"
+    ],
+    "Stack-based language": [],
+    "Stack-oriented language": [],
+    "Stack-oriented programming language": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects from related words"
+    ],
+    "Stack-oriented programming languages": [],
+    "Stacked based programming": []
+   },
+   "title": "Stack-oriented programming",
+   "wikidata": [
+    "stack-based programming",
+    "stack-based"
+   ]
+  },
+  "Stream processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>stream processing</b> (also known as <b>event stream processing</b>, <b>data stream processing</b>, or <b>distributed stream processing</b>) is a programming paradigm that views streams, or sequences of events in time, as the central input and output objects of computation. Stream processing encompasses dataflow programming, reactive programming, and distributed data processing. Stream processing systems use streaming algorithms to trace parallel processing for data streams. The software stack for these systems includes components such as programming models and query languages, for expressing computation; stream management systems for distribution and scheduling; and hardware components for acceleration, including floating-point units, graphics processing units, and field-programmable gate arrays.",
+   "missing": false,
+   "qid": "Q2006448",
+   "redirects": {
+    "Event Stream Processing": [
+     "Redirects from other capitalisations"
+    ],
+    "Event Stream Processing (ESP)": [],
+    "Event stream processing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "List of stream programming languages": [
+     "Redirects to sections"
+    ],
+    "Stream Computing": [
+     "Redirects with possibilities"
+    ],
+    "Stream Processing": [
+     "Redirects from other capitalisations"
+    ],
+    "Stream computing": [
+     "Redirects with possibilities"
+    ],
+    "Stream processing system": [],
+    "Stream programming": []
+   },
+   "title": "Stream processing",
+   "wikidata": []
+  },
+  "Structured concurrency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Structured concurrency</b> is a programming paradigm aimed at improving the clarity, quality, and development time of a computer program by using a structured approach to concurrent programming.",
+   "missing": false,
+   "qid": "Q85803803",
+   "redirects": {},
+   "title": "Structured concurrency",
+   "wikidata": []
+  },
+  "Structured programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Structured programming</b> is a programming paradigm characterized by source code that uses block-based source code structure to encode control flow such as sequence, selection (i.e. if-then-else and switch) and iteration (i.e. for and while).",
+   "missing": false,
+   "qid": "Q223335",
+   "redirects": {
+    "Early exit": [
+     "Redirects to sections"
+    ],
+    "Goto-less programming": [],
+    "Program structure": [],
+    "Structured (programming)": [],
+    "Structured Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Structured Programming (book)": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Structured programmimg": [
+     "Redirects from misspellings"
+    ],
+    "Unstructed programming": []
+   },
+   "title": "Structured programming",
+   "wikidata": []
+  },
+  "Subject-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>subject-oriented programming</b> is an object-oriented software paradigm in which the state (fields) and behavior (methods) of objects are not seen as intrinsic to the objects themselves, but are provided by various subjective perceptions (\"subjects\") of the objects. The term and concepts were first published in September 1993 in a conference paper which was later recognized as being one of the three most influential papers to be presented at the conference between 1986 and 1996. As illustrated in that paper, an analogy is made with the contrast between the philosophical views of Plato and Kant with respect to the characteristics of \"real\" objects, but applied to software ones. For example, while we may all perceive a tree as having a measurable height, weight, leaf-mass, etc., from the point of view of a bird, a tree may also have measures of relative value for food or nesting purposes, or from the point of view of a tax-assessor, it may have a certain taxable value in a given year. Neither the bird's nor the tax-assessor's additional state information need be seen as intrinsic to the tree, but are added by the perceptions of the bird and tax-assessor, and from Kant's analysis, the same may be true even of characteristics we think of as intrinsic.",
+   "missing": false,
+   "qid": "Q4445096",
+   "redirects": {
+    "Concern Manipulation Environment": [],
+    "Hyper/J": [],
+    "Hyperj": [
+     "Redirects to sections"
+    ],
+    "Subject (programming)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Subject oriented programming": [],
+    "Subjects (programming)": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Subject-oriented programming",
+   "wikidata": []
+  },
+  "Symbolic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>symbolic programming</b> is a programming paradigm in which the program can manipulate its own formulas and program components as if they were plain data.",
+   "missing": false,
+   "qid": "Q7661185",
+   "redirects": {},
+   "title": "Symbolic programming",
+   "wikidata": []
+  },
+  "Term rewriting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, linguistics, computer science, and logic, <b>rewriting</b> covers a wide range of methods of replacing subterms of a formula with other terms. Such methods may be achieved by <b>rewriting systems</b> (also known as <b>rewrite systems</b>, <b>rewrite engines</b>, or <b>reduction systems</b>). In their most basic form, they consist of a set of objects, plus relations on how to transform those objects.",
+   "missing": false,
+   "qid": "Q1668499",
+   "redirects": {
+    "Phase-structure rule": [],
+    "Redex": [
+     "Redirects to embedded anchors"
+    ],
+    "Reducible expression": [
+     "Redirects to embedded anchors"
+    ],
+    "Reduction system": [],
+    "Reduction systems": [],
+    "Rewrite rule": [],
+    "Rewrite rules": [],
+    "Rewrite system": [
+     "Redirects from common nouns"
+    ],
+    "Rewriter": [
+     "Redirects to related topics"
+    ],
+    "Rewriting logic": [],
+    "Rewriting rule": [],
+    "Rewriting system": [],
+    "Substitution system": [],
+    "Term Rewriting System": [],
+    "Term rewrite system": [],
+    "Term rewriting": [
+     "Redirects to sections"
+    ],
+    "Term rewriting system": [],
+    "Term-rewriting": [],
+    "Termination (rewriting)": [
+     "Redirects from moves"
+    ],
+    "Termination (term rewriting)": [
+     "Redirects to sections"
+    ],
+    "Trace rewriting system": [],
+    "Transformational rule": [],
+    "Tree rewriting": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Rewriting",
+   "wikidata": [
+    "rewrite systems",
+    "rewriting systems",
+    "reduction systems",
+    "rewrite rule",
+    "term rewriting",
+    "algebraic manipulation"
+   ]
+  },
+  "Total functional programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Total functional programming</b> (also known as <b>strong functional programming</b>, to be contrasted with ordinary, or <i>weak</i> functional programming) is a programming paradigm that restricts the range of programs to those that are provably terminating.",
+   "missing": false,
+   "qid": "Q17146827",
+   "redirects": {
+    "Elementary strong functional programming": [],
+    "Strong functional programming": [],
+    "Substructural recursion": [
+     "Redirects to related topics"
+    ],
+    "Total FP": [],
+    "Total language": []
+   },
+   "title": "Total functional programming",
+   "wikidata": [
+    "strong functional programming"
+   ]
+  },
+  "Value-level programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Value-level programming</b> is one of the two contrasting programming paradigms identified by John Backus in his work on programs as mathematical objects, the other being function-level programming. Backus originally used the term <b>object-level programming</b> but that term is now prone to confusion with object-oriented programming.",
+   "missing": false,
+   "qid": "Q3393796",
+   "redirects": {
+    "Object-level programming": [],
+    "Value-level": [],
+    "Value-level (programming)": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Value-level programming",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "ALP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ALP"
+  },
+  "ASP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ASP"
+  },
+  "Abstraction elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Combinatory logic"
+  },
+  "Abstraction operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Actor modeling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Actor system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Advanced Modular Processing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Flow-based programming"
+  },
+  "Alpha conversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Alpha reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Alpha-renaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Annotation processing tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Attribute-oriented programming"
+  },
+  "Anonymous function abstraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "AnsProlog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Answer set programming"
+  },
+  "Answer set program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Answer set programming"
+  },
+  "Array-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Array programming"
+  },
+  "Array-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Array programming"
+  },
+  "Aspect oriented development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aspect-oriented programming"
+  },
+  "Aspect oriented software development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aspect-oriented programming"
+  },
+  "Aspect programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aspect-oriented programming"
+  },
+  "Aspect-Orientation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aspect-oriented programming"
+  },
+  "Aspect-oriented software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aspect-oriented programming"
+  },
+  "Babelsberg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Babelsberg"
+  },
+  "Basic Process Algebra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Process calculus"
+  },
+  "Beta conversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Beta-reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "CCLP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Capture-avoiding substitution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Checking type instead of membership": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Code Factoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modular programming"
+  },
+  "Combinator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Combinatory logic"
+  },
+  "Combinator calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Combinatory logic"
+  },
+  "Combinatorial logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Combinational logic"
+  },
+  "Combinatory algebra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Combinatory logic"
+  },
+  "Comparison of imperative programming and functional programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Functional programming"
+  },
+  "Concern Manipulation Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Subject-oriented programming"
+  },
+  "Concurrency": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Concurrency"
+  },
+  "Constraint Logic Programmimg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Constraint logic programming"
+  },
+  "Constraint modeling language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Constraint programming"
+  },
+  "Constraint solver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Constraint programming"
+  },
+  "Constraint solving toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Constraint programming"
+  },
+  "Constraint store": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Constraint logic programming"
+  },
+  "Criticism of object-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Datastream programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dataflow programming"
+  },
+  "Declarative program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Declarative programming"
+  },
+  "Deductive lambda calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Disjunctive logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Answer set programming"
+  },
+  "Dot notation": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dot notation"
+  },
+  "EDP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EDP"
+  },
+  "Elementary strong functional programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Total functional programming"
+  },
+  "Enigmatic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Functional programming"
+  },
+  "Eta-conversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Event dispatcher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Event-driven programming"
+  },
+  "Event driven application": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Event-driven programming"
+  },
+  "Event driven development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Event-driven programming"
+  },
+  "Event wiring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Event-driven programming"
+  },
+  "Event-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Event-driven programming"
+  },
+  "Extensible language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extensible programming"
+  },
+  "Extensible languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extensible programming"
+  },
+  "FLP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "FLP"
+  },
+  "FOP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "FOP"
+  },
+  "FOSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Feature-oriented programming"
+  },
+  "FSM-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automata-based programming"
+  },
+  "Finite constraint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Constraint logic programming"
+  },
+  "Finite domain constraint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Constraint logic programming"
+  },
+  "Functional abstraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Functional computing language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Functional programming"
+  },
+  "Functional program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Functional programming"
+  },
+  "Functional quantum programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quantum programming"
+  },
+  "GenVoca": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Feature-oriented programming"
+  },
+  "Generic algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Generic type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Genericity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Global address space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Partitioned global address space"
+  },
+  "Goto-less programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Structured programming"
+  },
+  "Graph grammar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graph rewriting"
+  },
+  "Graph rewriting system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graph rewriting"
+  },
+  "Higher order logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Logic programming"
+  },
+  "History of object oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Hybrid process algebra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Process calculus"
+  },
+  "Hyper/J": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Subject-oriented programming"
+  },
+  "Hypergraph grammar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Graph rewriting"
+  },
+  "ILP-based": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Imperative program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Imperative programming"
+  },
+  "Imperative quantum programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quantum programming"
+  },
+  "Inductive functional programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Inductive programming"
+  },
+  "Instance-based": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Instance-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Instantiation of template": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Kahn network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kahn process networks"
+  },
+  "LOP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LOP"
+  },
+  "Lambda abstraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda calculas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Combinatory logic"
+  },
+  "Lambda kalkül": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda term": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda-definable function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda-definable functions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda-recursive function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lambda-term bound variables": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lamda calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Lanbda-calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Linear logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Logic programming"
+  },
+  "List of actor programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "List of constraint programming libraries": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Constraint programming"
+  },
+  "List of extensible programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extensible programming"
+  },
+  "List of logic programming based constraint logic languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Constraint programming"
+  },
+  "List of probabilistic programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Probabilistic programming"
+  },
+  "List of prototype-based programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Logic program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Logic programming"
+  },
+  "Logical": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from adjectives",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Logic"
+  },
+  "Lparse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Answer set programming"
+  },
+  "Mata": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Mata"
+  },
+  "Metalogic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Logic programming"
+  },
+  "Modular program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modular programming"
+  },
+  "Modular software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modular programming"
+  },
+  "Module": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Module"
+  },
+  "Module system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modular programming"
+  },
+  "Multistaged programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multi-stage programming"
+  },
+  "Non-destructive computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reversible computing"
+  },
+  "Nonprocedural language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Declarative programming"
+  },
+  "OOP programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OOPL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "OOSE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object Orientated": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object orentation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object orientated programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object oriented programing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object-oriented code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object-oriented computer programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object-oriented computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object-oriented logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Logic programming"
+  },
+  "Object-oriented programming system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Object-oriented technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Objected-oriented programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "OnKey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Event-driven programming"
+  },
+  "P systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "P system"
+  },
+  "PPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PPL"
+  },
+  "Parameterized class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Parameterized type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Pointless programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tacit programming"
+  },
+  "Post-object programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aspect-oriented programming"
+  },
+  "Principles of OOP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Object-oriented programming"
+  },
+  "Probabilistic logic program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Probabilistic logic programming"
+  },
+  "Procedual language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procedural programming"
+  },
+  "Procedural code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procedural programming"
+  },
+  "Procedure orientation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procedural programming"
+  },
+  "Procedure-oriented language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procedural programming"
+  },
+  "Process networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kahn process networks"
+  },
+  "Program structure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Structured programming"
+  },
+  "Prototype OO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Prototype OOP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Prototype based OO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Prototype-based object-oriented programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Prototype-oriented": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Prototypical inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "Quantum language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quantum programming"
+  },
+  "Quantum program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quantum programming"
+  },
+  "Quipper": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Quipper"
+  },
+  "Reversible Circuit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reversible computing"
+  },
+  "Reversible computation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reversible computing"
+  },
+  "Reversible logic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reversible computing"
+  },
+  "Reversible universal computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reversible computing"
+  },
+  "Robot programming by demonstration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Programming by demonstration"
+  },
+  "Role": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Role"
+  },
+  "Role-oriented language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Role-oriented programming"
+  },
+  "Rule-based": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S-combinator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Combinatory logic"
+  },
+  "Service Package Interpreter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Modular programming"
+  },
+  "Service-rriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented programming"
+  },
+  "Set theoretic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Software package": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Software package"
+  },
+  "Stack language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stack-oriented programming"
+  },
+  "Stack-oriented language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stack-oriented programming"
+  },
+  "Stacked based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stack-oriented programming"
+  },
+  "Stream computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Stream processing"
+  },
+  "Stream processing system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stream processing"
+  },
+  "Subject": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Subject"
+  },
+  "Substitution": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Substitution"
+  },
+  "TFP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TFP"
+  },
+  "Template class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Template specialisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Template specialization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Total FP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Total functional programming"
+  },
+  "Total language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Total functional programming"
+  },
+  "Transaction logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Logic programming"
+  },
+  "Unbounded nondeterminism controversy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Unit": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Unit"
+  },
+  "Value-level": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Value-level programming"
+  },
+  "X event": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Event-driven programming"
+  },
+  "aspect-oriented software developmenta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "combinators": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Combinatory logic"
+  },
+  "data stream processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "demonstrational programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "distributed stream processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "event stream processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Stream processing"
+  },
+  "feature-oriented software development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Feature-oriented programming"
+  },
+  "function-level": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Function-level programming"
+  },
+  "lambda calculi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "object-level programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Value-level programming"
+  },
+  "point-free style programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "probabilistic relational programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Probabilistic programming"
+  },
+  "process calculi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Process calculus"
+  },
+  "process network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "prototypal OOP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "prototype-based OOP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "prototype-oriented OOP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "prototype-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prototype-based programming"
+  },
+  "stack-based programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "strong functional programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Total functional programming"
+  },
+  "tierless programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "type-free lambda calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "untyped lambda calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "use logic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "vectorisation": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling",
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "Vectorization"
+  },
+  "vectorization": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Vectorization"
+  },
+  "Α conversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Λ-abstraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Λ-term": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "Λa-calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "λ-calculi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

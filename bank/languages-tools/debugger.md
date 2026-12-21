@@ -11,7 +11,7 @@ id: debugger · domain: languages-tools · status: approved
 
 ## Null pointer exception
 - Firebug | firefox-firebug (auto)
-- WinDbg | Windows Debugger (auto)
+- WinDbg | Windows Debugger | Windows Dbg (auto)
 - OllyDbg | Olly (auto)
 - ipdb | IPython debugger (auto)
 - lldb | LLDB (debugger) | LLVM debugger (auto)
@@ -19,8 +19,8 @@ id: debugger · domain: languages-tools · status: approved
 - Delve | dlv (auto)
 - x64dbg (auto)
 - sdb (auto)
-- DEBUG | DEBUG.EXE (auto)
-- CodeView | Microsoft CodeView (auto)
+- DEBUG | DEBUG.EXE | Dos debug (auto)
+- CodeView | Microsoft CodeView | MS CodeView (auto)
 - ADB (auto)
 - crash (auto)
 
@@ -39,9 +39,9 @@ id: debugger · domain: languages-tools · status: approved
 - KGDB | kernel gdb (auto)
 - gdbgui (auto)
 - Lauterbach TRACE32 | TRACE32 (auto)
-- DDT | Dynamic Debugging Technique (auto)
+- DDT | Dynamic Debugging Technique | DEC Debugging Tape (auto)
 - Debugging Tools for Windows | Windows Debugging Tools (auto)
-- Dr. Watson | drwtsn32 (auto)
+- Dr. Watson | drwtsn32 | Doctor Watson | Dr.watson postmortem debugger | Drwtsn32.exe | Dwwin.exe | Drwatson.exe | Dwwin (auto)
 - Java Platform Debugger Architecture | JPDA (auto)
 
 ## Race condition
@@ -54,10 +54,10 @@ id: debugger · domain: languages-tools · status: approved
 - gdlv (auto)
 - BugStalker (auto)
 - CodeXL | AMD CodeXL (auto)
-- radare2 (auto)
+- radare2 | Radare (auto)
 - Mono Debugger | Mono (auto)
 - Time Travel Debugging (TTD) | time travel debugger (auto)
-- Simics (auto)
+- Simics | Wind River Simics (auto)
 
 ## Heisenbug
 - ugdb (auto)
@@ -66,7 +66,7 @@ id: debugger · domain: languages-tools · status: approved
 - MacsBug (auto)
 - Intel Debugger | IDB (auto)
 - FusionDebug (auto)
-- Jasik Debugger (auto)
+- Jasik Debugger | The Debugger (auto)
 - Jinx Debugger (auto)
 - Remedy Debugger (auto)
 - SIMMON (auto)
@@ -84,7 +84,7 @@ id: debugger · domain: languages-tools · status: approved
 - kadb (auto)
 - SADE (auto)
 - jdb | Java Debugger (auto)
-- DDD | Data Display Debugger (auto)
+- DDD | Data Display Debugger | GNU DDD (auto)
 - GUD | Grand Unified Debugger (auto)
 - Turbo Debugger | Borland Turbo Debugger (auto)
 - Microsoft Script Debugger (auto)
@@ -96,7 +96,7 @@ id: debugger · domain: languages-tools · status: approved
 - gede (auto)
 - PEDA | Python Exploit Development Assistance (auto)
 - Nemiver (auto)
-- Arm DDT | Allinea DDT (auto)
+- Arm DDT | Allinea DDT | Distributed Debugging Tool | Linaro DDT | Allinea Distributed Debugging Tool (auto)
 - mdb | Modular Debugger (auto)
 - Pernosco (auto)
 - UndoDB | Undo LiveRecorder (auto)

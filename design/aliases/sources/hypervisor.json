@@ -1,0 +1,1138 @@
+{
+ "articles": {
+  "CP-67": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CP-67</b> is a hypervisor, or Virtual Machine Monitor, from IBM for its System/360 Model 67 computer.",
+   "missing": false,
+   "qid": "Q5013581",
+   "redirects": {
+    "CP67": []
+   },
+   "title": "CP-67",
+   "wikidata": []
+  },
+  "Hyper-V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hyper-V</b> is a native hypervisor developed by Microsoft; it can create virtual machines on x86-64 systems running Windows. It is included in Pro and Enterprise editions of Windows (since Windows 8) as an optional feature to be manually enabled. A server computer running Hyper-V can be configured to expose individual virtual machines to one or more networks.",
+   "missing": false,
+   "qid": "Q11278",
+   "redirects": {
+    "Hyper V": [
+     "Redirects from titles without diacritics"
+    ],
+    "Hyper-V Server": [
+     "Redirects to sections"
+    ],
+    "Hyper-V server": [],
+    "Hyper-v": [
+     "Redirects from other capitalisations"
+    ],
+    "HyperV": [
+     "Redirects from modifications"
+    ],
+    "Hyperv": [],
+    "Microsoft Hyper-V": [
+     "Redirects from long names"
+    ],
+    "VMBus": [],
+    "Windows Server Virtualization": []
+   },
+   "title": "Hyper-V",
+   "wikidata": [
+    "Microsoft Hyper-V",
+    "Hyper-V Server",
+    "Windows Server Hyper-V",
+    "Windows Server Virtualization",
+    "Hyper-v",
+    "Devil"
+   ]
+  },
+  "Kernel-based Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kernel-based Virtual Machine</b> (<b>KVM</b>) is a free and open-source virtualization module in the Linux kernel that allows the kernel to function as a hypervisor. It was merged into the mainline Linux kernel in version 2.6.20, which was released on February 5, 2007. KVM requires a processor with hardware virtualization extensions, such as Intel VT or AMD-V. KVM has also been ported to other operating systems such as FreeBSD and illumos in the form of loadable kernel modules.",
+   "missing": false,
+   "qid": "Q377539",
+   "redirects": {
+    "Kernel Virtual Machine": [
+     "Redirects from short names"
+    ],
+    "Kernel virtual machine": [
+     "Redirects from short names"
+    ],
+    "Kernel-based virtual machine": [
+     "Redirects from moves"
+    ],
+    "Kvm linux": [],
+    "Linux KVM": [
+     "Redirects from subtopics"
+    ],
+    "Linux kvm": [
+     "Redirects from subtopics"
+    ],
+    "Linux-KVM": [
+     "Redirects from subtopics"
+    ],
+    "Linux-kvm": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Kernel-based Virtual Machine",
+   "wikidata": []
+  },
+  "Lguest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lguest</b> is a Linux kernel x86 virtualization hypervisor introduced in kernel version 2.6.23 (released 9 October 2007) and removed in kernel version 4.14 (November 2017). The hypervisor is an operating system-level virtualization system capable of running unmodified 32-bit x86 Linux kernels as guest machines. Installation is as easy as running <i>modprobe lg</i> followed by <i>tools/lguest/lguest</i> to create a new guest.",
+   "missing": false,
+   "qid": "Q4042841",
+   "redirects": {},
+   "title": "Lguest",
+   "wikidata": []
+  },
+  "Microsoft Virtual Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft Virtual Server</b> is a discontinued virtualization solution that facilitated the creation of virtual machines on the Windows XP, Windows Vista and Windows Server 2003 operating systems. Originally developed by Connectix, it was acquired by Microsoft prior to release. Virtual PC is Microsoft's related desktop virtualization software package.",
+   "missing": false,
+   "qid": "Q1315909",
+   "redirects": {
+    "Microsoft Virtual server": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual Server": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual server": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual Server 2005": [],
+    "Virtual Server 2005 R2": []
+   },
+   "title": "Microsoft Virtual Server",
+   "wikidata": []
+  },
+  "OKL4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>L4</b> is a family of second-generation microkernels, used to implement a variety of types of operating systems (OS), though mostly for Unix-like, <i>Portable Operating System Interface</i> (POSIX) compliant types.",
+   "missing": false,
+   "qid": "Q1797819",
+   "redirects": {
+    "Fiasco (L4 clone)": [],
+    "L3 (operating system)": [
+     "Redirects to related topics"
+    ],
+    "L3 microkernel": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "L4 (microkernel)": [],
+    "L4 kernel": [],
+    "L4 microkernel": [],
+    "L4/Fiasco": [],
+    "L4sec": [],
+    "Liedtke 3": [
+     "Redirects to related topics"
+    ],
+    "OKL4": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "L4 microkernel family",
+   "wikidata": [
+    "L4"
+   ]
+  },
+  "Oracle VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oracle VM Server for x86</b> is a server virtualization offering from Oracle Corporation. Oracle VM Server for x86 incorporates the free and open-source Xen hypervisor technology, supports Windows, Linux, and Solaris guests and includes an integrated Web based management console. Oracle VM Server for x86 features fully tested and certified Oracle Applications stack in an enterprise virtualization environment.",
+   "missing": false,
+   "qid": "Q10852040",
+   "redirects": {
+    "Oracle VM": [
+     "Redirects from moves"
+    ],
+    "Oracle virtual machine": []
+   },
+   "title": "Oracle VM Server for x86",
+   "wikidata": [
+    "Virtualization and Management",
+    "Oracle VM Server for x86"
+   ]
+  },
+  "Oracle VM Server for SPARC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Logical Domains</b> (<b>LDoms</b> or <b>LDOM</b>) is the server virtualization and partitioning technology for sun4v processors. It was first released by Sun Microsystems in April 2007.  After the Oracle acquisition of Sun in January 2010, the product has been re-branded as <b>Oracle VM Server for SPARC</b> from version 2.0 onwards.",
+   "missing": false,
+   "qid": "Q4043126",
+   "redirects": {
+    "LDOM": [],
+    "LDom": [],
+    "Ldom": [],
+    "Logical Domain": [],
+    "Logical Domains": [
+     "Redirects from moves"
+    ],
+    "Oracle VM Server": []
+   },
+   "title": "Oracle VM Server for SPARC",
+   "wikidata": [
+    "Logical Domains"
+   ]
+  },
+  "Parallels Desktop for Mac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parallels Desktop for Mac</b> is a hypervisor providing hardware virtualization for Mac computers. It is developed by Parallels, a subsidiary of Corel.",
+   "missing": false,
+   "qid": "Q1349704",
+   "redirects": {
+    "Coherence (software)": [],
+    "Parallels (software)": [],
+    "Parallels 3.0": [],
+    "Parallels Desktop": [
+     "Redirects from short names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Parallels Server for Mac": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Parallels desktop": [
+     "Redirects from short names"
+    ],
+    "Parallels desktop for mac": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Parallels Desktop for Mac",
+   "wikidata": []
+  },
+  "PikeOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PikeOS</b> is a commercial hard real-time operating system (RTOS) which has a separation kernel-based hypervisor that supports multiple logical partition types for various operating systems (OS) and applications, each referred to as a GuestOS. PikeOS is engineered to support the creation of certifiable smart devices for the Internet of Things (IoT). In instances where memory management units (MMU) are not present but memory protection units (MPU) are available on controller-based systems, PikeOS for MPU is designed for critical real-time applications and provides up-to-standard safety and security.",
+   "missing": false,
+   "qid": "Q1570329",
+   "redirects": {
+    "Pikeos": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PikeOS",
+   "wikidata": []
+  },
+  "QEMU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Quick Emulator</b> (<b>QEMU</b>) is a free and open-source machine emulator and virtualizer. As a Virtual Machine Monitor (VMM) it supports a number of hypervisors, including the Linux-based Kernel-based Virtual Machine (KVM), Xen, MacOS's HVF, Windows' Hyper-V and a number of others. It is also capable of emulating a number of instruction set architectures on any supported host through its JIT binary translator known as the Tiny Code Generator (TCG). This allows it to emulate full systems or run individual programs compiled for one processor architecture on any other. QEMU supports the emulation of x86, ARM, PowerPC, RISC-V, and many others.",
+   "missing": false,
+   "qid": "Q624699",
+   "redirects": {
+    "KQEMU": [],
+    "Kqemu": [],
+    "QVM86": [],
+    "Qemu": [
+     "Redirects from other capitalisations"
+    ],
+    "Qemu-Launcher": [],
+    "Quemu": [],
+    "Qvm86": [],
+    "Tiny Code Generator": [
+     "Redirects to sections"
+    ],
+    "VirtIO": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "QEMU",
+   "wikidata": [
+    "Quick Emulator"
+   ]
+  },
+  "VM (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VM</b>, often written <b>VM/CMS</b>, is a family of virtual machine operating systems used on IBM mainframes including the System/370, System/390, IBM Z and compatible systems. It replaced the older CP-67 that formed the basis of the CP/CMS operating system. It was first released as the free Virtual Machine Facility/370 for the S/370 in 1972, followed by chargeable upgrades and versions that added support for new hardware.",
+   "missing": false,
+   "qid": "Q5013572",
+   "redirects": {
+    "CP-370": [],
+    "MUMPS/VM": [],
+    "Minidisk (VM)": [
+     "Redirects to sections"
+    ],
+    "Minidisk (VM/CMS)": [
+     "Redirects to embedded anchors"
+    ],
+    "OpenEdition Shell and Utilities Feature for VM/ESA": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VM (Operating system)": [
+     "Redirects from other capitalisations"
+    ],
+    "VM minidisk": [],
+    "VM operating system": [],
+    "VM-CP": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "VM/370": [
+     "Redirects from alternative names"
+    ],
+    "VM/390": [
+     "Redirects from alternative names"
+    ],
+    "VM/CMS": [
+     "Redirects from alternative names"
+    ],
+    "VM/CMS minidisk": [
+     "Redirects to embedded anchors"
+    ],
+    "VM/ESA": [
+     "Redirects from alternative names"
+    ],
+    "VM/SP": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "VM/XA": [
+     "Redirects to sections"
+    ],
+    "VM370": [
+     "Redirects from alternative names"
+    ],
+    "VM390": [
+     "Redirects from alternative names"
+    ],
+    "Virtual Machine Facility/370": [
+     "Redirects from long names",
+     "Redirects to sections"
+    ],
+    "Virtual Machine/System Product": [
+     "Redirects to sections"
+    ],
+    "Vm/cms": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "VM (operating system)",
+   "wikidata": [
+    "VM/370",
+    "CP-370"
+   ]
+  },
+  "VMware ESX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VMWare Vsphere (formerly named VMware ESX)</b> (formerly named <b>ESXi</b>) and a different historic <b>VMware ESX</b> are enterprise-class, type-1 hypervisors developed by VMware, now a subsidiary of Broadcom, for deploying and serving virtual computers. As type-1 hypervisors, ESX is not a software application that is installed on an operating system (OS); instead, they include and integrate vital OS components, such as a kernel.",
+   "missing": false,
+   "qid": "Q179116",
+   "redirects": {
+    "ESX Server": [],
+    "ESX Server 3i": [],
+    "ESXI": [
+     "Redirects from miscapitalisations"
+    ],
+    "ESXi": [],
+    "PSOD": [
+     "Redirects from abbreviations"
+    ],
+    "Purple Screen of Death": [
+     "Redirects from alternative names",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VMWare ESX": [
+     "Redirects from miscapitalisations"
+    ],
+    "VMWare ESX Server": [
+     "Redirects from other capitalisations"
+    ],
+    "VMWare ESXi": [],
+    "VMkernel": [],
+    "VMware ESX Server": [],
+    "VMware ESX Server 2.0": [
+     "Redirects to related topics"
+    ],
+    "VMware ESX Server 3.0": [
+     "Redirects to related topics"
+    ],
+    "VMware ESXi": [
+     "Redirects from moves"
+    ],
+    "VMware ESXi (software)": [
+     "Redirects from unnecessary disambiguation",
+     "Redirects with history"
+    ],
+    "VMware ESXi Server": [],
+    "VMware ESXi compatible hardware": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "VMware Infrastructure Client": [],
+    "Vmkernel": []
+   },
+   "title": "VMware ESX",
+   "wikidata": [
+    "ESXi"
+   ]
+  },
+  "VMware ESXi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VMWare Vsphere (formerly named VMware ESX)</b> (formerly named <b>ESXi</b>) and a different historic <b>VMware ESX</b> are enterprise-class, type-1 hypervisors developed by VMware, now a subsidiary of Broadcom, for deploying and serving virtual computers. As type-1 hypervisors, ESX is not a software application that is installed on an operating system (OS); instead, they include and integrate vital OS components, such as a kernel.",
+   "missing": false,
+   "qid": "Q179116",
+   "redirects": {
+    "ESX Server": [],
+    "ESX Server 3i": [],
+    "ESXI": [
+     "Redirects from miscapitalisations"
+    ],
+    "ESXi": [],
+    "PSOD": [
+     "Redirects from abbreviations"
+    ],
+    "Purple Screen of Death": [
+     "Redirects from alternative names",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VMWare ESX": [
+     "Redirects from miscapitalisations"
+    ],
+    "VMWare ESX Server": [
+     "Redirects from other capitalisations"
+    ],
+    "VMWare ESXi": [],
+    "VMkernel": [],
+    "VMware ESX Server": [],
+    "VMware ESX Server 2.0": [
+     "Redirects to related topics"
+    ],
+    "VMware ESX Server 3.0": [
+     "Redirects to related topics"
+    ],
+    "VMware ESXi": [
+     "Redirects from moves"
+    ],
+    "VMware ESXi (software)": [
+     "Redirects from unnecessary disambiguation",
+     "Redirects with history"
+    ],
+    "VMware ESXi Server": [],
+    "VMware ESXi compatible hardware": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "VMware Infrastructure Client": [],
+    "Vmkernel": []
+   },
+   "title": "VMware ESX",
+   "wikidata": [
+    "ESXi"
+   ]
+  },
+  "VMware Fusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VMware Fusion</b> is a freeware software hypervisor developed by VMware for macOS systems. It allows Macs with Intel or Apple M series CPUs to run virtual machines with guest operating systems, such as Microsoft Windows, Linux, or macOS, within the host macOS operating system.",
+   "missing": false,
+   "qid": "Q935100",
+   "redirects": {
+    "VM fusion": [],
+    "VMWare Fusion": [
+     "Redirects from other capitalisations"
+    ],
+    "Vmware Fusion": [
+     "Redirects from other capitalisations"
+    ],
+    "Vmware fusion": [
+     "Redirects from other capitalisations"
+    ],
+    "Vmware fusion 3": []
+   },
+   "title": "VMware Fusion",
+   "wikidata": []
+  },
+  "VMware Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VMware Server</b> (formerly <b>VMware GSX Server</b>) is a discontinued free-of-charge virtualization-software server suite developed and supplied by VMware, Inc.",
+   "missing": false,
+   "qid": "Q4007037",
+   "redirects": {
+    "GSX Server": [
+     "Redirects from alternative names"
+    ],
+    "VMWare Server": [
+     "Redirects from other capitalisations"
+    ],
+    "VMware GSX Server": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "VMware Server",
+   "wikidata": []
+  },
+  "VMware Workstation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VMware Workstation Pro</b> (known as <b>VMware Workstation</b> until release of VMware Workstation 12 in 2015) is a hosted (Type 2) hypervisor that runs on x64 versions of Windows and Linux operating systems. It enables users to set up virtual machines (VMs) on a single physical machine and use them simultaneously along with the host machine. Each virtual machine can execute its own operating system, including versions of Microsoft Windows, Linux, BSD, and MS-DOS. VMware Workstation is developed and sold by VMware, which has been owned by Broadcom since November 2023. In May 2024, Workstation Pro became free of charge for personal use, with paid subscriptions available for commercial use, while the free restricted VMware Workstation Player (formerly known as <i>VMware Player</i>), included in Workstation, was dropped as a separate product.  In November 2024, VMware Workstation was made free for commercial use, with paid subscriptions and support no longer available.",
+   "missing": false,
+   "qid": "Q200789",
+   "redirects": {
+    ".vmx": [],
+    "ACE Master": [],
+    "Host Guest File System": [
+     "Redirects to sections"
+    ],
+    "Host-Guest File System": [
+     "Redirects to sections"
+    ],
+    "Open-vm-tools": [
+     "Redirects to sections"
+    ],
+    "Portable ACE": [],
+    "VMWare ACE": [],
+    "VMWare Tools": [
+     "Redirects to sections"
+    ],
+    "VMWare Workstation": [
+     "Redirects from other capitalisations"
+    ],
+    "VMware ACE": [],
+    "VMware Tools": [
+     "Redirects to sections"
+    ],
+    "VMware Worksation": [
+     "Redirects from misspellings"
+    ],
+    "VMware Workstation ACE": [],
+    "VMware Workstation ACE Edition": [],
+    "VMware Workstation Pro": [],
+    "VMware workstation": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "VMware Workstation",
+   "wikidata": [
+    "VMware Workstation Pro"
+   ]
+  },
+  "Virtual Iron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Virtual Iron Software</b>, was located in Lowell, Massachusetts, sold proprietary software for virtualization and management of a virtual infrastructure. Co-founded by Alex Vasilevsky, Virtual Iron figured among the first companies to offer virtualization software to fully support Intel VT-x and AMD-V hardware-assisted virtualization.",
+   "missing": false,
+   "qid": "Q4052725",
+   "redirects": {
+    "Virtual iron": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Virtual Iron",
+   "wikidata": []
+  },
+  "VirtualBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oracle VirtualBox</b> (formerly <b>Oracle VM VirtualBox</b>, <b>Sun VirtualBox</b>, <b>Sun xVM VirtualBox</b> and <b>InnoTek VirtualBox</b>) is a hosted hypervisor for x86 and ARM virtualization developed by Oracle Corporation. VirtualBox was originally created by InnoTek Systemberatung GmbH, which was acquired by Sun Microsystems in 2008, which was in turn acquired by Oracle in 2010.",
+   "missing": false,
+   "qid": "Q11393",
+   "redirects": {
+    ".vdi": [
+     "Redirects from file extensions",
+     "Redirects to embedded anchors"
+    ],
+    "Guest Additions": [],
+    "InnoTek": [],
+    "Innotek GmbH": [
+     "Redirects to related topics"
+    ],
+    "Innotek VirtualBox": [
+     "Redirects from former names"
+    ],
+    "Oracle VM VirtualBox": [
+     "Redirects from long names"
+    ],
+    "Oracle VirtualBox": [
+     "Redirects from long names"
+    ],
+    "Portable-VirtualBox": [],
+    "Seamless Desktop Mode": [],
+    "Sun virtualbox": [],
+    "Sun xVM VirtualBox": [],
+    "VBoxManage": [],
+    "VDI (file format)": [
+     "Redirects to sections"
+    ],
+    "VM VirtualBox": [],
+    "Virtual Box": [],
+    "Virtual box": [],
+    "VirtualBox OSE": [],
+    "VirtualBox Virtual Disk Image": [],
+    "Virtualbox": [
+     "Redirects from other capitalisations"
+    ],
+    "XVM VirtualBox": []
+   },
+   "title": "VirtualBox",
+   "wikidata": [
+    "Sun VirtualBox",
+    "Oracle VM VirtualBox",
+    "Innotek VirtualBox",
+    "Oracle VirtualBox",
+    "Virtual Box",
+    "Oracle VM Virtual Box",
+    "vbox"
+   ]
+  },
+  "Windows Virtual PC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Virtual PC</b> is a discontinued x86 emulator software for Microsoft Windows hosts and PowerPC-based Mac hosts. It was created by Connectix in 1997 and acquired by Microsoft in 2003, after which the program was renamed <b>Microsoft Virtual PC</b>. In July 2006, Microsoft released the Windows version free of charge. The Mac version was discontinued when Macs switched from PowerPC to Intel processors.",
+   "missing": false,
+   "qid": "Q748417",
+   "redirects": {
+    "Connectix Virtual PC": [],
+    "Kidaro": [],
+    "Microsoft Virtual PC": [
+     "Redirects to sections"
+    ],
+    "Microsoft Virtual PC 2007": [
+     "Redirects to sections"
+    ],
+    "Microsoft virtual PC": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual Pc": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual pC": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft virtual pc": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual PC 2004": [],
+    "Virtual PC 2007": [],
+    "Virtual PC by Connectix": [
+     "Redirects to sections"
+    ],
+    "Virtual PC for Mac": [],
+    "Virtual Pc": [],
+    "Virtual XP": [],
+    "Virtual pC": [],
+    "Virtual pc": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual pc for mac": [],
+    "VirtualPC": [],
+    "Virtualpc": [],
+    "WVPC": [],
+    "Windows Virtual PC": [
+     "Redirects from moves"
+    ],
+    "Windows XP Mode": [
+     "Redirects to sections"
+    ],
+    "Windows xp mode": [],
+    "XP Mode": [],
+    "XP mode": []
+   },
+   "title": "Virtual PC",
+   "wikidata": []
+  },
+  "XCP-ng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XCP-ng</b> is a Linux distribution of the Xen Project, with pre-configured Xen Hypervisor and the Xen API project (XAPI) working out-of-the-box. The project was born in 2018, following the fork of Citrix XenServer (which became \"Citrix Hypervisor\" and now \"XenServer\" again). Since January 2020, it is also part of the Linux Foundation, via the Xen Project.",
+   "missing": false,
+   "qid": "Q110944501",
+   "redirects": {},
+   "title": "XCP-ng",
+   "wikidata": []
+  },
+  "Xen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xen</b> (pronounced <span></span>) is a free and open-source type-1 (bare-metal) hypervisor, providing services that allow multiple computer operating systems to execute on the same computer hardware concurrently. It was\noriginally developed by the University of Cambridge Computer Laboratory and is now being developed by the Linux Foundation with support from Intel, Citrix, Arm Ltd, Huawei, AWS, Alibaba Cloud, AMD, Bitdefender and EPAM Systems.",
+   "missing": false,
+   "qid": "Q863957",
+   "redirects": {
+    "Dom0": [],
+    "DomU": [],
+    "Grant table": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to subtopics",
+     "Redirects with history"
+    ],
+    "PVHVM": [],
+    "XAPI (virtualization)": [],
+    "Xen (software)": [
+     "Redirects from long names"
+    ],
+    "Xen (virtual machine monitor)": [],
+    "Xen Cloud Platform": [],
+    "Xen Hypervisor": [],
+    "Xen Project": [],
+    "Xen hypervisor": [],
+    "XenServer": [
+     "Redirects to sections"
+    ],
+    "XenSource": [],
+    "Xenserver": [],
+    "Xensource": []
+   },
+   "title": "Xen",
+   "wikidata": [
+    "Xen Project"
+   ]
+  },
+  "XenServer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xen</b> (pronounced <span></span>) is a free and open-source type-1 (bare-metal) hypervisor, providing services that allow multiple computer operating systems to execute on the same computer hardware concurrently. It was\noriginally developed by the University of Cambridge Computer Laboratory and is now being developed by the Linux Foundation with support from Intel, Citrix, Arm Ltd, Huawei, AWS, Alibaba Cloud, AMD, Bitdefender and EPAM Systems.",
+   "missing": false,
+   "qid": "Q863957",
+   "redirects": {
+    "Dom0": [],
+    "DomU": [],
+    "Grant table": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to subtopics",
+     "Redirects with history"
+    ],
+    "PVHVM": [],
+    "XAPI (virtualization)": [],
+    "Xen (software)": [
+     "Redirects from long names"
+    ],
+    "Xen (virtual machine monitor)": [],
+    "Xen Cloud Platform": [],
+    "Xen Hypervisor": [],
+    "Xen Project": [],
+    "Xen hypervisor": [],
+    "XenServer": [
+     "Redirects to sections"
+    ],
+    "XenSource": [],
+    "Xenserver": [],
+    "Xensource": []
+   },
+   "title": "Xen",
+   "wikidata": [
+    "Xen Project"
+   ]
+  },
+  "Z/VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>z/VM</b> is the current version in IBM's VM family of virtual machine operating systems. First released in October 2000, z/VM remains in active use and development as of 2024. It is directly based on technology and concepts dating back to the 1960s, particularly IBM's CP/CMS on the IBM System/360-67 (see article History of CP/CMS for historical details). z/VM runs on IBM's IBM Z family of computers and can support large numbers (thousands) of Linux virtual machines. (See Linux on IBM Z.)",
+   "missing": false,
+   "qid": "Q1399696",
+   "redirects": {},
+   "title": "Z/VM",
+   "wikidata": []
+  }
+ },
+ "names": {
+  ".vmx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware Workstation"
+  },
+  "ACE Master": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware Workstation"
+  },
+  "CP-370": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VM (operating system)"
+  },
+  "Citrix XenExpress": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Coherence": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Coherence"
+  },
+  "Devil": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Devil"
+  },
+  "Dom0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xen"
+  },
+  "DomU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xen"
+  },
+  "ESX Server 3i": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware ESX"
+  },
+  "Guest Additions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "InnoTek": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "InnoTek VirtualBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kidaro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "Kvm linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kernel-based Virtual Machine"
+  },
+  "MUMPS/VM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VM (operating system)"
+  },
+  "Oracle virtual machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle VM Server for x86"
+  },
+  "PSOD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "VMware ESX"
+  },
+  "PVHVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xen"
+  },
+  "Parallels Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Portable ACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware Workstation"
+  },
+  "Portable-VirtualBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "Protected KVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qemu-Launcher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QEMU"
+  },
+  "Quemu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QEMU"
+  },
+  "Qvm86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QEMU"
+  },
+  "Seamless Desktop Mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "Sun xVM VirtualBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "VBoxManage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "VLX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VM VirtualBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "VM fusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware Fusion"
+  },
+  "VM minidisk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VM (operating system)"
+  },
+  "VM-CP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "VM (operating system)"
+  },
+  "VM/390": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "VM (operating system)"
+  },
+  "VMBus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hyper-V"
+  },
+  "VMware ACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware Workstation"
+  },
+  "VMware GSX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VMware Infrastructure Client": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware ESX"
+  },
+  "VMware Workstation ACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware Workstation"
+  },
+  "VMware Workstation ACE Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMware Workstation"
+  },
+  "Virtual Iron Software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Virtual PC for Mac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "Virtual XP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "VirtualBox OSE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "VirtualBox Virtual Disk Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "Virtualization and Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WVPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "Windows Server Hyper-V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Server Virtualization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hyper-V"
+  },
+  "Windows xp mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "XAPI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "XAPI"
+  },
+  "XP Mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual PC"
+  },
+  "XVM VirtualBox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VirtualBox"
+  },
+  "XenSource": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xen"
+  }
+ }
+}

@@ -24,7 +24,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - bucket sort | bin sort | postman sort | Histogram sort
 - shell sort | shellsort
 - timsort | tim sort
-- Sorting network (auto)
+- Sorting network | Sort network | Sorting net (auto)
 
 ## Race condition
 - introsort | introspective sort
@@ -32,7 +32,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - comb sort
 - cycle sort (auto)
 - Powersort (auto)
-- pancake sorting | Pancake sort (auto)
+- pancake sorting | Pancake sort | Pancake problem (auto)
 
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
@@ -40,37 +40,37 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - bitonic sort | bitonic sorter | Bitonic mergesort
 - library sort | gapped insertion sort
 - slowsort (auto)
-- Batcher odd–even mergesort (auto)
+- Batcher odd–even mergesort | Batcher's odd–even mergesort | Odd-even merge sort | Batcher's odd-even merge (auto)
 - Burstsort (auto)
-- merge-insertion sort | Ford–Johnson algorithm | merge insertion (auto)
+- merge-insertion sort | Ford–Johnson algorithm | merge insertion | Ford–Johnson sort | Merge-insert sort (auto)
 - tournament sort (auto)
 - oscillating merge sort | oscillating sort (auto)
 - samplesort (auto)
 - Proxmap sort (auto)
-- multi-key quicksort | three-way radix quicksort (auto)
+- multi-key quicksort | three-way radix quicksort | 3-way radix quicksort (auto)
 - cubesort (auto)
-- Kirkpatrick–Reisch sort (auto)
+- Kirkpatrick–Reisch sort | Kirkpatrick–Reisch sorting | Kirkpatrick-Reisch algorithm (auto)
 - hybridsort (auto)
 - swapsort (auto)
 - pairwise sorting network (auto)
 - Stalin sort (auto)
-- Block sort | block merge sort (auto)
+- Block sort | block merge sort | Wikisort (auto)
 - gnome sort (auto)
 - odd–even sort | brick sort | odd–even transposition sort | parity sort (auto)
 - stooge sort (auto)
-- pigeonhole sort (auto)
-- bead sort | gravity sort (auto)
+- pigeonhole sort | Pigeonhole sorting (auto)
+- bead sort | gravity sort | Abacus sort (auto)
 - tree sort | binary tree sort (auto)
 - patience sorting | patience sort (auto)
 - strand sort (auto)
 - Funnelsort | Cache-oblivious distribution sort (auto)
 - Quantum sort (auto)
-- X + Y sorting (auto)
+- X + Y sorting | X+Y problem (auto)
 - Splaysort (auto)
 - Polyphase merge sort (auto)
 - Interpolation sort (auto)
-- Proportion extend sort (auto)
-- Cascade merge sort (auto)
+- Proportion extend sort | PESort (auto)
+- Cascade merge sort | Cascade merge (auto)
 - American flag sort (auto)
 - Flashsort (auto)
 - Spreadsort (auto)

@@ -1,0 +1,998 @@
+{
+ "articles": {
+  "3DNow!": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>3DNow!</b> is a deprecated extension to the x86 instruction set developed by Advanced Micro Devices (AMD). It adds single instruction multiple data  (SIMD) instructions to the base x86 instruction set, enabling it to perform vector processing of floating-point vector operations using vector registers. This improvement enhances the performance of many graphics-intensive applications. The first microprocessor to implement 3DNow! was the AMD K6-2, introduced in 1998. In appropriate applications, this enhancement raised the speed by about 2–4 times.",
+   "missing": false,
+   "qid": "Q229427",
+   "redirects": {
+    "3D Now": [],
+    "3DNow": [
+     "Redirects from modifications"
+    ],
+    "3dnow": [],
+    "3dnow!": [
+     "Redirects from other capitalisations"
+    ],
+    "PREFETCHW": []
+   },
+   "title": "3DNow!",
+   "wikidata": []
+  },
+  "AArch64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AArch64</b>, also known as <b>ARM64</b>, is a 64-bit version of the ARM architecture family, a widely used set of computer processor designs. It was introduced in 2011 with the ARMv8 architecture and later became part of the ARMv9 series. AArch64 allows processors to handle more memory and perform faster calculations than earlier 32-bit versions. It is designed to work alongside the older 32-bit mode, known as AArch32, allowing compatibility with a wide range of software. Devices that use AArch64 include smartphones, tablets, personal computers, and servers. The AArch64 architecture has continued to evolve through updates that improve performance, security, and support for advanced computing tasks.",
+   "missing": false,
+   "qid": "Q18384745",
+   "redirects": {
+    "ARM SVE": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "ARM-R": [
+     "Redirects to sections"
+    ],
+    "ARM64": [
+     "Redirects from alternative names"
+    ],
+    "ARMv8-A SVE": [],
+    "ARMv8.1": [
+     "Redirects from moves"
+    ],
+    "ARMv8.1-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.2": [
+     "Redirects to sections"
+    ],
+    "ARMv8.2-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.3-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.4-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.5-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.6-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.7-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.8-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.9-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9-A": [],
+    "ARMv9.0-A": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "ARMv9.1-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.2-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.3-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.4-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.5-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.6-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.7-A": [
+     "Redirects to sections"
+    ],
+    "Aarch64": [
+     "Redirects from moves"
+    ],
+    "Arm64": [],
+    "Arm64e": [],
+    "SVE2": [
+     "Redirects to sections"
+    ],
+    "Scalable Matrix Extension": [],
+    "Scalable Memory Extension": [],
+    "Scalable Vector Extension": [
+     "Redirects from proper nouns",
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Scalable vector extension": [
+     "Redirects from miscapitalisations",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "AArch64",
+   "wikidata": [
+    "ARMv8"
+   ]
+  },
+  "ARM architecture family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ARM</b> (stylised in lowercase as <b>arm</b>) is a family of RISC instruction set architectures for computer processors. Arm Holdings develops the instruction set architecture and licenses it to other companies, who build the physical devices that use the instruction set. It also designs and licenses cores that implement these instruction set architectures.",
+   "missing": false,
+   "qid": "Q16980",
+   "redirects": {
+    "A32 (instruction set)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "A64 (instruction set)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "AArch32": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM (architecture)": [
+     "Redirects from moves"
+    ],
+    "ARM (processor)": [],
+    "ARM 610": [],
+    "ARM Advanced SIMD": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM Architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "ARM CPU": [],
+    "ARM CoreSight": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-A32": [
+     "Redirects with possibilities"
+    ],
+    "ARM Cortex-A35": [
+     "Redirects with possibilities"
+    ],
+    "ARM Cortex-A53 MPCore": [],
+    "ARM NEON": [],
+    "ARM Thumb": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "ARM TrustZone": [
+     "Redirects to sections"
+    ],
+    "ARM architecture": [
+     "Redirects from moves",
+     "Redirects from short names"
+    ],
+    "ARM architectures": [],
+    "ARM chip": [],
+    "ARM chips": [],
+    "ARM family": [],
+    "ARM hardfloat": [],
+    "ARM hardfp": [],
+    "ARM instruction set": [],
+    "ARM instruction sets": [],
+    "ARM microprocessor": [
+     "Redirects from synonyms"
+    ],
+    "ARM port": [],
+    "ARM processor": [],
+    "ARM processors": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "ARM-64": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM32": [
+     "Redirects to sections"
+    ],
+    "ARM610": [],
+    "ARM8-A": [
+     "Redirects to sections"
+    ],
+    "ARMel": [],
+    "ARMhf": [],
+    "ARMv4T": [
+     "Redirects to related topics"
+    ],
+    "ARMv4T architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv5": [
+     "Redirects to related topics"
+    ],
+    "ARMv5 architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv6": [
+     "Redirects to sections"
+    ],
+    "ARMv7": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "ARMv7 architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv7-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8": [
+     "Redirects from moves"
+    ],
+    "ARMv8-A": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "ARMv8-R": [],
+    "ARMv8.0": [
+     "Redirects to sections"
+    ],
+    "ARMv9": [
+     "Redirects to sections"
+    ],
+    "ASIMD": [
+     "Redirects to sections"
+    ],
+    "Acorn RISC Machine": [],
+    "Acorn Risc Machine": [
+     "Redirects to initialisms"
+    ],
+    "Advanced RISC Machine": [],
+    "Arm architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "Arm architecture family": [
+     "Redirects from moves"
+    ],
+    "Arm instruction set": [],
+    "Arm port": [],
+    "Armhf": [
+     "Redirects to embedded anchors"
+    ],
+    "Armv6l": [],
+    "Armv7": [
+     "Redirects from moves",
+     "Redirects to sections"
+    ],
+    "Armv8": [
+     "Redirects to sections"
+    ],
+    "Armv8-A": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Armv8-A SVE": [
+     "Redirects from moves"
+    ],
+    "CPSR register": [],
+    "CoreSight": [
+     "Redirects to sections"
+    ],
+    "Cortex-A32": [
+     "Redirects to related topics"
+    ],
+    "Cortex-A35": [
+     "Redirects with possibilities"
+    ],
+    "Generic Interrupt Controller": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "Hard float": [],
+    "Hardfloat": [],
+    "Hardfp": [],
+    "History of the ARM architecture": [
+     "Redirects to sections"
+    ],
+    "Jazelle RCT": [],
+    "LPAE": [
+     "Redirects with possibilities"
+    ],
+    "Large Physical Address Extension": [
+     "Redirects with possibilities"
+    ],
+    "Large Physical Address Extensions": [
+     "Redirects from moves",
+     "Redirects from plurals",
+     "Redirects to embedded anchors"
+    ],
+    "NEON (instruction set)": [
+     "Redirects to embedded anchors"
+    ],
+    "Neon (instruction set)": [
+     "Redirects to sections"
+    ],
+    "Neon instructions": [],
+    "Non-secure world": [
+     "Redirects to sections"
+    ],
+    "Secure world": [
+     "Redirects to sections"
+    ],
+    "Thumb code": [],
+    "Thumb-2": [],
+    "TrustZone": [
+     "Redirects to sections"
+    ],
+    "Unified Assembly Language": [
+     "Redirects to sections"
+    ],
+    "VFP (instruction set)": [
+     "Redirects to embedded anchors"
+    ],
+    "VFP3-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv1": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv2": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-D32": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-F16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4-D32": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv5-D16-M": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Vector Floating Point": [],
+    "X86-ARM": []
+   },
+   "title": "ARM architecture family",
+   "wikidata": [
+    "Advanced RISC Machine"
+   ]
+  },
+  "AVX-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AVX-512</b> are 512-bit extensions to the 256-bit Advanced Vector Extensions SIMD instructions for x86 instruction set architecture (ISA) proposed by Intel in July 2013, and first implemented in the 2016 Intel Xeon Phi x200 (Knights Landing), and then later in a number of AMD and other Intel CPUs (see list below). AVX-512 consists of multiple extensions that may be implemented independently. This policy is a departure from the historical requirement of implementing the entire instruction block. Only the core extension AVX-512F (AVX-512 Foundation) is required by all AVX-512 implementations.",
+   "missing": false,
+   "qid": "Q16987723",
+   "redirects": {
+    "AVX3": [],
+    "AVX512": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Advanced Vector Extensions 512": [],
+    "GFNI": [],
+    "GFNI instruction set": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Intel AVX512": [],
+    "VNNI": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Vector Neural Network Instructions": []
+   },
+   "title": "AVX-512",
+   "wikidata": []
+  },
+  "Advanced Vector Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Advanced Vector Extensions</b> (<b>AVX</b>, also known as <b>Gesher New Instructions</b> and then <b>Sandy Bridge New Instructions</b>) are SIMD extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).  They were proposed by Intel in March 2008 and first supported by Intel with the Sandy Bridge microarchitecture shipping in Q1 2011 and later by AMD with the Bulldozer microarchitecture shipping in Q4 2011. AVX provides new features, new instructions, and a new coding scheme.",
+   "missing": false,
+   "qid": "Q17600",
+   "redirects": {
+    "AVX-10": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "AVX-128": [
+     "Redirects to sections"
+    ],
+    "AVX-IFMA": [],
+    "AVX-VNNI": [],
+    "AVX1": [
+     "Redirects to sections"
+    ],
+    "AVX10": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "AVX10.1": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "AVX10.2": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "AVX2": [
+     "Redirects from initialisms"
+    ],
+    "Advanced Vector Extensions 2": [],
+    "Haswell New Instructions": [
+     "Redirects to sections"
+    ],
+    "YMM0 register": [
+     "Redirects to related topics"
+    ],
+    "YMM1 register": [
+     "Redirects to related topics"
+    ],
+    "YMM10 register": [
+     "Redirects to related topics"
+    ],
+    "YMM11 register": [
+     "Redirects to related topics"
+    ],
+    "YMM12 register": [
+     "Redirects to related topics"
+    ],
+    "YMM13 register": [
+     "Redirects to related topics"
+    ],
+    "YMM14 register": [
+     "Redirects to related topics"
+    ],
+    "YMM15 register": [
+     "Redirects to related topics"
+    ],
+    "YMM2 register": [
+     "Redirects to related topics"
+    ],
+    "YMM3 register": [
+     "Redirects to related topics"
+    ],
+    "YMM4 register": [
+     "Redirects to related topics"
+    ],
+    "YMM5 register": [
+     "Redirects to related topics"
+    ],
+    "YMM6 register": [
+     "Redirects to related topics"
+    ],
+    "YMM7 register": [
+     "Redirects to related topics"
+    ],
+    "YMM8 register": [
+     "Redirects to related topics"
+    ],
+    "YMM9 register": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Advanced Vector Extensions",
+   "wikidata": []
+  },
+  "AltiVec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AltiVec</b> is a single-precision floating-point and integer SIMD instruction set designed and owned by Apple, IBM, and Freescale Semiconductor (formerly Motorola's Semiconductor Products Sector) — the AIM alliance.  It is implemented on versions of the PowerPC processor architecture, including Motorola's G4, IBM's G5 and POWER6 processors, and P.A. Semi's PWRficient PA6T.  AltiVec is a trademark owned solely by Freescale, so the system is also referred to as <b>Velocity Engine</b> by Apple and <b>VMX</b> (<b>Vector Multimedia Extension</b>) by IBM and P.A. Semi.",
+   "missing": false,
+   "qid": "Q441145",
+   "redirects": {
+    "Altivec": [
+     "Redirects from other capitalisations"
+    ],
+    "POWER VSX": [
+     "Redirects to sections"
+    ],
+    "Power VSX": [
+     "Redirects to sections"
+    ],
+    "VMX128": [],
+    "VSX-3": [
+     "Redirects to sections"
+    ],
+    "Vector Multimedia Extension": [],
+    "Velocity Engine": []
+   },
+   "title": "AltiVec",
+   "wikidata": [
+    "Velocity Engine",
+    "VMX",
+    "Multimedia Extension"
+   ]
+  },
+  "Loongson": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Loongson</b> (simplified Chinese: <span lang=\"zh-Hans\">龙芯</span>; traditional Chinese: <span lang=\"zh-Hant\">龍芯</span>; pinyin: <i><span lang=\"zh-Latn-pinyin\">Lóngxīn</span></i>; <abbr title=\"Literal translation\"><small>lit.</small></abbr> 'Dragon Core') is the name of a family of general-purpose, MIPS architecture-compatible, later in-house LoongArch architecture microprocessors, as well as the name of the Chinese fabless company (<b>Loongson Technology</b>) that develops them. The processors are alternately called <b>Godson</b> processors, which is described as its academic name.",
+   "missing": false,
+   "qid": "Q615955",
+   "redirects": {
+    "Dragon chip": [],
+    "Godson 3": [],
+    "Godson 3B": [],
+    "Godson II": [],
+    "Godson-1": [],
+    "Godson-2": [],
+    "Godson-3": [],
+    "LA64": [],
+    "Longxin": [],
+    "Longxin Zhongke": [],
+    "LoongArch": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "LoongArch64": [],
+    "LoongISA": [],
+    "Loongarch": [],
+    "Loongson 3B": [],
+    "Loongson Technology": [],
+    "龙芯": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms"
+    ]
+   },
+   "title": "Loongson",
+   "wikidata": []
+  },
+  "MIPS architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MIPS</b> (<b>Microprocessor without Interlocked Pipelined Stages</b>) is a family of reduced instruction set computer (RISC) instruction set architectures (ISA) developed by MIPS Computer Systems, now MIPS Technologies, based in the United States.",
+   "missing": false,
+   "qid": "Q527464",
+   "redirects": {
+    "Application-specific extensions": [
+     "Redirects to sections"
+    ],
+    "MIPS I": [],
+    "MIPS II": [],
+    "MIPS III": [],
+    "MIPS ISA": [],
+    "MIPS IV": [],
+    "MIPS V": [],
+    "MIPS assembly": [],
+    "MIPS instruction set": [
+     "Redirects from moves",
+     "Redirects from subtopics"
+    ],
+    "MIPS-32": [],
+    "MIPS-3D": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "MIPS16e ASE": [],
+    "MIPS32": [],
+    "MIPS64": [],
+    "Mips4": [
+     "Redirects from incorrect names"
+    ],
+    "Mips64el": []
+   },
+   "title": "MIPS architecture",
+   "wikidata": [
+    "Microprocessor without Interlocked Pipeline Stages",
+    "MIPS16",
+    "MIPS"
+   ]
+  },
+  "MMX (instruction set)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MMX</b> is a <i>single instruction, multiple data</i> (SIMD) instruction set architecture extension* designed by Intel, introduced on January 8, 1997 with its Pentium P5 (microarchitecture) based line of microprocessors, named \"Pentium with MMX Technology\". It developed out of a similar unit introduced on the Intel i860, and earlier the Intel i750 video pixel processor. MMX is a processor supplementary capability  that is supported on IA-32 processors by Intel and other vendors as of 1997. AMD also added MMX instruction set in its K6 processor.",
+   "missing": false,
+   "qid": "Q904336",
+   "redirects": {
+    "IwMMXt": [],
+    "MM0": [
+     "Redirects to sections"
+    ],
+    "MM0 register": [
+     "Redirects to sections"
+    ],
+    "MM1 register": [
+     "Redirects to sections"
+    ],
+    "MM2 register": [
+     "Redirects to sections"
+    ],
+    "MM3 register": [
+     "Redirects to sections"
+    ],
+    "MM4 register": [
+     "Redirects to sections"
+    ],
+    "MM5 register": [
+     "Redirects to sections"
+    ],
+    "MM6 register": [
+     "Redirects to sections"
+    ],
+    "MM7 register": [
+     "Redirects to sections"
+    ],
+    "Matrix Maths Extensions": [],
+    "Wireless MMX": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "MMX (instruction set)",
+   "wikidata": []
+  },
+  "PowerPC e500": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PowerPC e500</b> is a 32-bit microprocessor core from Freescale Semiconductor. The core is compatible with the older PowerPC Book E specification as well as the Power ISA v.2.03. It has a dual issue, seven-stage pipeline with FPUs (from version 2 onwards), 32/32 KiB data and instruction L1 caches and 256, 512 or 1024 KiB L2 frontside cache. Speeds range from 533 MHz up to 1.5 GHz, and the core is designed to be highly configurable and meet the specific needs of embedded applications with features like multi-core operation interface for auxiliary application processing units (APU).",
+   "missing": false,
+   "qid": "Q7236216",
+   "redirects": {},
+   "title": "PowerPC e500",
+   "wikidata": []
+  },
+  "SPARC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SPARC</b> (<b>Scalable Processor ARChitecture</b>) is a reduced instruction set computer (RISC) instruction set architecture originally developed by Sun Microsystems. Its design was strongly influenced by the experimental Berkeley RISC system developed in the early 1980s. First developed in 1986 and released in 1987, SPARC was one of the most successful early commercial RISC systems, and its success led to the introduction of similar RISC designs from many vendors through the 1980s and 1990s. After acquiring Sun, Oracle Corporation ended its SPARC development in 2017, though Fujitsu continued shipping SPARC-based servers into the 2020s.",
+   "missing": false,
+   "qid": "Q273190",
+   "redirects": {
+    "SPARC International": [],
+    "SPARC V7": [],
+    "SPARC V8": [],
+    "SPARC V8E": [],
+    "SPARC V9": [],
+    "SPARC processor architecture": [],
+    "SPARCv9": [],
+    "Scalable Processor ARChitecture": [
+     "Redirects to acronyms"
+    ],
+    "Scalable Processor Architecture": [],
+    "Silicon secured memory": [],
+    "Sparc": [
+     "Redirects from other capitalisations"
+    ],
+    "Sparc 32": [],
+    "Sun SPARC": [],
+    "Sun Sparc": []
+   },
+   "title": "SPARC",
+   "wikidata": []
+  },
+  "SSE5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SSE5</b> (short for <b>Streaming SIMD Extensions version 5</b>) was a SIMD instruction set extension proposed by AMD on August 30, 2007 as a supplement to the 128-bit SSE core instructions in the AMD64 architecture.",
+   "missing": false,
+   "qid": "Q933989",
+   "redirects": {
+    "Streaming SIMD Extensions version 5": []
+   },
+   "title": "SSE5",
+   "wikidata": [
+    "Streaming SIMD Extensions version 5"
+   ]
+  },
+  "Streaming SIMD Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Streaming SIMD Extensions</b> (<b>SSE</b>) is a single instruction, multiple data (SIMD) instruction set extension to the x86 architecture, designed by Intel and introduced in 1999 in its Pentium III series of central processing units (CPUs) shortly after the appearance of Advanced Micro Devices (AMD's) 3DNow!. SSE contains 70 new instructions (65 unique mnemonics using 70 encodings), most of which work on single precision floating-point data. SIMD instructions can greatly increase performance when exactly the same operations are to be performed on multiple data objects. Typical applications are digital signal processing and graphics processing.",
+   "missing": false,
+   "qid": "Q741291",
+   "redirects": {
+    "Cat my new instructions": [],
+    "Internet Streaming SIMD Extensions": [
+     "Redirects from alternative names"
+    ],
+    "Katmai New Instructions": [],
+    "MXCSR register": [
+     "Redirects to sections"
+    ],
+    "SSE 1": [
+     "Redirects from initialisms",
+     "Redirects from modifications"
+    ],
+    "SSE instructions": [],
+    "SSE1": [],
+    "Screaming SIMD": [],
+    "Streaming SIMD extensions": [],
+    "XMM register": [],
+    "XMM0 register": [
+     "Redirects to sections"
+    ],
+    "XMM1 register": [
+     "Redirects to sections"
+    ],
+    "XMM10 register": [
+     "Redirects to sections"
+    ],
+    "XMM11 register": [
+     "Redirects to sections"
+    ],
+    "XMM12 register": [
+     "Redirects to sections"
+    ],
+    "XMM13 register": [
+     "Redirects to sections"
+    ],
+    "XMM14 register": [
+     "Redirects to sections"
+    ],
+    "XMM15 register": [
+     "Redirects to sections"
+    ],
+    "XMM2 register": [
+     "Redirects to sections"
+    ],
+    "XMM3 register": [
+     "Redirects to sections"
+    ],
+    "XMM4 register": [
+     "Redirects to sections"
+    ],
+    "XMM5 register": [
+     "Redirects to sections"
+    ],
+    "XMM6 register": [
+     "Redirects to sections"
+    ],
+    "XMM7 register": [
+     "Redirects to sections"
+    ],
+    "XMM8 register": [
+     "Redirects to sections"
+    ],
+    "XMM9 register": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Streaming SIMD Extensions",
+   "wikidata": [
+    "Internet Streaming SIMD Extensions",
+    "SSE",
+    "ISSE",
+    "Streaming_SIMD_Extensions"
+   ]
+  },
+  "XOP instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>XOP</b> (<i>eXtended Operations</i>) instruction set, announced by AMD on May 1, 2009, is an extension to the 128-bit SSE core instructions in the x86 and AMD64 instruction set for the Bulldozer processor core, which was released on October 12, 2011. However AMD removed support for XOP from Zen (microarchitecture) onward.",
+   "missing": false,
+   "qid": "Q8042372",
+   "redirects": {},
+   "title": "XOP instruction set",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "AVX-512 Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AVX3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "Cat my new instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "GFNI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "Gesher New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "SSE4"
+  },
+  "HP MAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISSE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ISSE"
+  },
+  "Intel AVX512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "Internet Streaming SIMD Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "Loongson Advanced SIMD Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MIPS eXtension/U": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MIPS-3D ASE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Matrix Maths Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MMX (instruction set)"
+  },
+  "MultiMedia Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Nehalem New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Penryn New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSE instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "Sandy Bridge New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scalable Vector Extension 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Screaming SIMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  },
+  "Streaming SIMD Extensions version 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SSE5"
+  },
+  "Vector Multimedia Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AltiVec"
+  },
+  "Vector Neural Network Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVX-512"
+  },
+  "WMMX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "WMMX"
+  },
+  "Willamette New Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Wireless MMX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "MMX (instruction set)"
+  },
+  "XMM register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Streaming SIMD Extensions"
+  }
+ }
+}

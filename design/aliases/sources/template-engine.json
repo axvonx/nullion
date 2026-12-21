@@ -1,12 +1,529 @@
 {
- "articles": {},
+ "articles": {
+  "Apache Velocity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache Velocity</b> first released in April 2001, is a Java-based template engine that provides a template language to reference objects defined in Java code. It aims to ensure clean separation between the presentation tier and business tiers in a Web application (the model–view–controller design pattern).",
+   "missing": false,
+   "qid": "Q617156",
+   "redirects": {
+    "Jakarta Velocity": [],
+    "Velocity (software)": [],
+    "Velocity apache": []
+   },
+   "title": "Apache Velocity",
+   "wikidata": []
+  },
+  "CheetahTemplate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cheetah</b> (or <b>CheetahTemplate</b>) is a template engine that uses the Python programming language.  It can be used standalone or combined with other tools and frameworks.  It is often used for server-side scripting and dynamic web content by generating HTML, but can also be used to generate source code.  Cheetah is free open-source software licensed under the MIT License.",
+   "missing": false,
+   "qid": "Q5089449",
+   "redirects": {},
+   "title": "CheetahTemplate",
+   "wikidata": []
+  },
+  "ERuby": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Embedded Ruby</b> (abbreviated as <b>ERB</b> or <b>eRuby</b>) is a template engine that embeds Ruby code into text documents. It is commonly used to generate dynamic content in HTML documents, which is a role similar to Active Server Pages, JavaServer Pages, PHP, and other server-side scripting languages. eRuby combines Ruby code and plain text to provide flow control and variable substitution, thus making the combined code easier to maintain.",
+   "missing": false,
+   "qid": "Q1275850",
+   "redirects": {
+    ".erb": [],
+    ".rhtml": [],
+    "ERB-Templating": [],
+    "Embedded Ruby": [],
+    "Eruby": [
+     "Redirects from merges"
+    ],
+    "RHTML": []
+   },
+   "title": "ERuby",
+   "wikidata": [
+    "Embedded Ruby"
+   ]
+  },
+  "Embedded JavaScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Embedded JavaScript</b> (<b>EJS</b>) is a web templating system or templating language that allows developers to code HTML markup with simple JavaScript. It largely mirrors JavaScript syntax, allowing developers already familiar with JavaScript to easily adopt it. Because EJS is frequently used in Node.js, any platform that supports the JavaScript language also supports EJS.",
+   "missing": false,
+   "qid": "Q131298877",
+   "redirects": {
+    "EJS (Embedded Javascript)": [
+     "Redirects from moves"
+    ],
+    "Embedded Javascript": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Embedded JavaScript",
+   "wikidata": []
+  },
+  "FreeMarker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache FreeMarker</b> is a free Java-based web template engine, originally focusing on dynamic web page generation with MVC software architecture. It can generate text based on templates and changing data. It has no dependency on servlets, HTTP, or HTML.",
+   "missing": false,
+   "qid": "Q1138215",
+   "redirects": {
+    "Apache FreeMarker": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "FreeMarker",
+   "wikidata": [
+    "Apache FreeMarker"
+   ]
+  },
+  "Haml": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Haml</b> (<b>HTML Abstraction Markup Language</b>) is a templating system that is designed to avoid writing inline code in a web document and make the HTML cleaner. Similar to other template systems like eRuby, Haml also embeds some code that gets executed during runtime and generates HTML code in order to provide some dynamic content. In order to run Haml code, files need to have a <span>.haml</span> extension. These files are similar to .erb or .eRuby files, which also help embed Ruby code while developing a web application.",
+   "missing": false,
+   "qid": "Q1573599",
+   "redirects": {
+    "HAML": [
+     "Redirects from other capitalisations"
+    ],
+    "PhpHaml": []
+   },
+   "title": "Haml",
+   "wikidata": [
+    "HTML Abstraction Markup Language"
+   ]
+  },
+  "Handlebars.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mustache</b> is a web template system. It is described as a <i>logic-less</i> system because it lacks any explicit control flow statements, like <code>if</code> and <code>else</code> conditionals or for loops; however, both looping and conditional evaluation can be achieved using section tags processing lists and anonymous functions (lambdas). It is named \"Mustache\" because of heavy use of braces, <code>{ }</code>, that resemble a sideways moustache. Mustache is used mainly for mobile and web applications.",
+   "missing": false,
+   "qid": "Q17070290",
+   "redirects": {
+    ".hbs": [],
+    "Handlebars (library)": [
+     "Redirects to sections"
+    ],
+    "Handlebars (template system)": [
+     "Redirects to sections"
+    ],
+    "Handlebars.js": [],
+    "Mustache.js": []
+   },
+   "title": "Mustache (template system)",
+   "wikidata": []
+  },
+  "Jakarta Server Pages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jakarta Server Pages</b> (<b>JSP</b>; formerly <b>JavaServer Pages</b>) is a collection of technologies that helps software developers create dynamically generated web pages based on HTML, XML, SOAP, or other document types. Released in 1999 by Sun Microsystems, JSP is similar to PHP and ASP, but uses the Java programming language.",
+   "missing": false,
+   "qid": "Q183169",
+   "redirects": {
+    ".jsp": [],
+    "JSP compiler": [],
+    "JSP container": [],
+    "JSP engine": [],
+    "JSP files": [],
+    "JSPF": [],
+    "JSR 152": [],
+    "JSR 245": [],
+    "Jakarta Pages": [],
+    "Jakarta Server Pages compiler": [
+     "Redirects to sections"
+    ],
+    "Java Server Page": [],
+    "Java Server Pages": [],
+    "Java server pages": [],
+    "JavaServer Page": [],
+    "JavaServer Pages": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "JavaServer Pages compiler": [
+     "Redirects to sections"
+    ],
+    "JavaServer page example input": [
+     "Redirects from merges"
+    ],
+    "JavaServer page example output": [
+     "Redirects from merges"
+    ],
+    "Javaserver pages": [
+     "Redirects from other capitalisations"
+    ],
+    "Jave Page": [],
+    "Jave Server": [],
+    "Jsp2": [],
+    "Jspx": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from technical names"
+    ],
+    "Tag library": []
+   },
+   "title": "Jakarta Server Pages",
+   "wikidata": [
+    "JSP",
+    "JavaServer Page",
+    ".JSP",
+    "JavaServer Pages",
+    "Jakarta Pages"
+   ]
+  },
+  "Jinja (template engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jinja</b> is a web template engine for the Python programming language. It was created by Armin Ronacher and is licensed under a BSD License. Jinja is similar to the Django template engine, but provides Python-like expressions while ensuring that the templates are evaluated in a sandbox. It is a text-based template language and thus can be used to generate any markup as well as source code.",
+   "missing": false,
+   "qid": "Q4041851",
+   "redirects": {
+    ".j2": [],
+    "Jinja (Template engine)": [
+     "Redirects from other capitalisations"
+    ],
+    "Jinja2": [],
+    "Jinja2 (template engine)": []
+   },
+   "title": "Jinja (template engine)",
+   "wikidata": [
+    "Jinja2",
+    "jinja2"
+   ]
+  },
+  "Mako (template engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mako</b> is a template library written in Python. Mako is an embedded Python (i.e. Python Server Page) language, which refines the familiar ideas of componentized layout and inheritance. The Mako template is used by Reddit.  It is the default template language included with the Pylons and Pyramid web frameworks.",
+   "missing": false,
+   "qid": "Q6739828",
+   "redirects": {},
+   "title": "Mako (template engine)",
+   "wikidata": [
+    "Mako (template engine)"
+   ]
+  },
+  "Mustache (template system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mustache</b> is a web template system. It is described as a <i>logic-less</i> system because it lacks any explicit control flow statements, like <code>if</code> and <code>else</code> conditionals or for loops; however, both looping and conditional evaluation can be achieved using section tags processing lists and anonymous functions (lambdas). It is named \"Mustache\" because of heavy use of braces, <code>{ }</code>, that resemble a sideways moustache. Mustache is used mainly for mobile and web applications.",
+   "missing": false,
+   "qid": "Q17070290",
+   "redirects": {
+    ".hbs": [],
+    "Handlebars (library)": [
+     "Redirects to sections"
+    ],
+    "Handlebars (template system)": [
+     "Redirects to sections"
+    ],
+    "Handlebars.js": [],
+    "Mustache.js": []
+   },
+   "title": "Mustache (template system)",
+   "wikidata": []
+  },
+  "Open Power Template": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Open Power Template</b> is a web template engine written in PHP 5. A common strategy in designing web application is separation of the application logic (i.e. data processing) from the presentation (displaying the data). OPT is a tool for implementing such separation. The presentation layer is represented by templates, text files with HTML code and extra instructions controlling the data substitution.",
+   "missing": false,
+   "qid": "Q7096166",
+   "redirects": {},
+   "title": "Open Power Template",
+   "wikidata": []
+  },
+  "Smarty (template engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Smarty</b> is a web template system written in PHP. Smarty is primarily promoted as a tool for separation of concerns, and is intended to simplify compartmentalization, allowing the front-end of a web page to change separately from its back-end. Ideally, this lowers costs and minimizes the efforts associated with software maintenance.",
+   "missing": false,
+   "qid": "Q726196",
+   "redirects": {},
+   "title": "Smarty (template engine)",
+   "wikidata": []
+  },
+  "Template Attribute Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Template Attribute Language</b> (TAL) is a templating language used to generate dynamic HTML and XML documents.\nIt is designed to facilitate a clear separation between presentation and application logic, thereby supporting collaboration between designers and programmers.\nThis is achieved by expressing template logic through attributes defined in an XML namespace, which are added to otherwise valid HTML or XML elements.\nBy using structured attributes rather than arbitrary embedded code, templates remain well-formed documents that can be viewed and edited with standard XML or HTML authoring systems.",
+   "missing": false,
+   "qid": "Q1431130",
+   "redirects": {
+    "METAL": [
+     "Redirects from merges"
+    ],
+    "PHPTAL": [],
+    "TALES": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "Tag Attribute Language": [],
+    "Template Attribute Language Expression Syntax": []
+   },
+   "title": "Template Attribute Language",
+   "wikidata": [
+    "TAL"
+   ]
+  },
+  "Template Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Template Toolkit</b> (TT) is a template engine used primarily for building web sites, but is also suitable for creating any type of digital document, such as a PDF or LaTeX file. Template Toolkit is based on a mini-language and does not allow direct Perl in its templates by default, unlike some competing products (e.g. Mason). This forces developers to separate business logic into Perl libraries, leaving only presentation logic in their templates. It is written in Perl, with some popular accessories in C. It is released under a free software licence (Perl Artistic Licence or GPL).",
+   "missing": false,
+   "qid": "Q458025",
+   "redirects": {},
+   "title": "Template Toolkit",
+   "wikidata": []
+  },
+  "Thymeleaf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Thymeleaf</b> is a Java XML/XHTML/HTML5 template engine that can work both in web (servlet-based) and non-web environments. It is better suited for serving XHTML/HTML5 at the view layer of MVC-based web applications, but it can process any XML file even in offline environments. It provides full Spring Framework integration.",
+   "missing": false,
+   "qid": "Q3526177",
+   "redirects": {},
+   "title": "Thymeleaf",
+   "wikidata": []
+  },
+  "Twig (template engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Twig</b> is a free and open-source template engine for PHP. Its syntax originates from Jinja and Django templates. It is licensed under the BSD License and maintained by Fabien Potencier. The initial version was created by Armin Ronacher. Symfony comes with bundled support for Twig as its default template engine since version 2.",
+   "missing": false,
+   "qid": "Q4051886",
+   "redirects": {},
+   "title": "Twig (template engine)",
+   "wikidata": []
+  }
+ },
  "names": {
+  ".rhtml": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ERuby"
+  },
+  "EGL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EGL"
+  },
+  "ERB-Templating": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ERuby"
+  },
+  "Embedded CoffeeScript Templates": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Embedded Perl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perl"
+  },
+  "Emblem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Emblem"
+  },
+  "HTML Abstraction Markup Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JSP compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "JSP container": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "JSP files": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "JSPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "JSR 152": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "JSR 245": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "Jade": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Jade"
+  },
+  "Jakarta Pages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "Jakarta Velocity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Velocity"
+  },
+  "JavaServer page example input": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "JavaServer page example output": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "Jave Page": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "Jave Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "METAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Template Attribute Language"
+  },
+  "PHPTAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Template Attribute Language"
+  },
+  "PhpHaml": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haml"
+  },
   "Razor view engine": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "TAL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TAL"
+  },
+  "TALES": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Template Attribute Language"
+  },
+  "Tag Attribute Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Template Attribute Language"
+  },
+  "Tag library": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jakarta Server Pages"
+  },
+  "Template Attribute Language Expression Syntax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Template Attribute Language"
+  },
+  "Velocity apache": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Velocity"
+  },
+  "Zope Page Templates": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Zope"
   }
  }
 }

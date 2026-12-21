@@ -70,7 +70,7 @@ id: lock · domain: os-systems · status: approved
 - ACCESS EXCLUSIVE lock | AccessExclusiveLock
 - Sleeping lock | Sleeping locks (auto)
 - Funnel (auto)
-- Index locking (auto)
+- Index locking | Index lock (auto)
 - Ricart–Agrawala algorithm (auto)
 - Code locking (auto)
 - Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
@@ -133,8 +133,8 @@ id: lock · domain: os-systems · status: approved
 - Szymański's algorithm (auto)
 - Raymond's algorithm (auto)
 - Lamport's distributed mutual exclusion algorithm (auto)
-- multiple granularity locking (auto)
-- room synchronization (auto)
+- multiple granularity locking | MGL (auto)
+- room synchronization | room sync (auto)
 - fissile lock (auto)
   note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
 - Robust Mutex | Setting the Mutex's Robust Attribute (auto)

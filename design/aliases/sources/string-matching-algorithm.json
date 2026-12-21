@@ -1,0 +1,598 @@
+{
+ "articles": {
+  "Aho–Corasick algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Aho–Corasick algorithm</b> is a string-searching algorithm invented by Alfred V. Aho and Margaret J. Corasick in 1975. It is a kind of dictionary-matching algorithm that locates elements of a finite set of strings (the \"dictionary\") within an input text. It matches all strings simultaneously. The complexity of the algorithm is linear in the length of the strings plus the length of the searched text plus the number of output matches. Because all matches are found, multiple matches will be returned for one string location if multiple strings from the dictionary match at that location (e.g. dictionary = <span>a</span>, <span>aa</span>, <span>aaa</span>, <span>aaaa</span> and input string is <span>aaaa</span>).",
+   "missing": false,
+   "qid": "Q402342",
+   "redirects": {
+    "Aho-Corasick": [],
+    "Aho-Corasick Automaton": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Aho-Corasick algorithm": [
+     "Redirects from alternative punctuations"
+    ],
+    "Aho-Corasick string matching algorithm": [
+     "Redirects from modifications"
+    ],
+    "Aho–Corasick Automaton": [
+     "Redirects from moves"
+    ],
+    "Aho–Corasick string matching algorithm": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ],
+    "Corasick": [
+     "Redirects from surnames",
+     "Redirects with possibilities"
+    ],
+    "Margaret J. Corasick": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from people",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Aho–Corasick algorithm",
+   "wikidata": []
+  },
+  "Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and computer science, an <b>algorithm</b> (<span> <span></span></span>) is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation. Algorithms are used as specifications for performing calculations and data processing. More advanced algorithms can use conditionals to divert the code execution through various routes (referred to as automated decision-making) and deduce valid inferences (referred to as automated reasoning), achieving automation eventually. Using human characteristics as descriptors of machines in metaphorical ways was already practiced by Alan Turing with terms such as \"memory\", \"search\" and \"stimulus\".",
+   "missing": false,
+   "qid": "Q8366",
+   "redirects": {
+    "Algorhthym": [],
+    "Algorhythms": [],
+    "Algorithem": [],
+    "Algorithim": [],
+    "Algorithm classification": [],
+    "Algorithm design": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Algorithm segment": [],
+    "Algorithmic method": [],
+    "Algorithmic problem": [],
+    "Algorithmically": [],
+    "Algorithmics": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Algorithms": [
+     "Redirects from plurals",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Algorithmus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Algoritmi De Numero Indorum": [],
+    "Algoritmi de Numero Indorum": [],
+    "Algoritmi de numero indorum": [],
+    "Algorthim": [
+     "Redirects from misspellings"
+    ],
+    "Algorthym": [],
+    "Algorythm": [],
+    "Computational algorithms": [],
+    "Computer algorithm": [
+     "Redirects to sections"
+    ],
+    "Computer algorithms": [],
+    "Continuous algorithm": [],
+    "Encoding Algorithm": [],
+    "Formalization of algorithms": [
+     "Redirects to sections"
+    ],
+    "History of algorithms": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Mathematical algorithm": [],
+    "Naive algorithm": [],
+    "Naïve algorithm": [],
+    "Optimization algorithms": [
+     "Redirects to sections"
+    ],
+    "Patented algorithms": [
+     "Redirects to sections"
+    ],
+    "Properties of algorithms": [],
+    "Rule set": [],
+    "Software logic": [],
+    "Software-based": [],
+    "Алгоритм": [
+     "Redirects from Russian-language terms",
+     "Redirects from Ukrainian-language terms",
+     "Redirects to English-language terms"
+    ]
+   },
+   "title": "Algorithm",
+   "wikidata": [
+    "mathematical algorithm",
+    "algorithms"
+   ]
+  },
+  "Apostolico–Giancarlo algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Apostolico–Giancarlo algorithm</b> is a variant of the Boyer–Moore string-search algorithm, the basic application of which is searching for occurrences of a pattern <span>P</span> in a text <span>T</span>. As with other comparison-based string searches, this is done by aligning <span>P</span> to a certain index of <span>T</span> and checking whether a match occurs at that index. <span>P</span> is then shifted relative to <span>T</span> according to the rules of the Boyer–Moore algorithm, and the process repeats until the end of <span>T</span> has been reached. Application of the Boyer–Moore shift rules often results in large chunks of the text being skipped entirely.",
+   "missing": false,
+   "qid": "Q4780701",
+   "redirects": {
+    "Apostolico-Giancarlo algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Apostolico–Giancarlo algorithm",
+   "wikidata": []
+  },
+  "Bitap algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>bitap algorithm</b> (also known as the <b>shift-or</b>, <b>shift-and</b> or <b>Baeza-Yates–Gonnet</b> algorithm) is an approximate string matching algorithm. The algorithm tells whether a given text contains a substring which is \"approximately equal\" to a given pattern, where approximate equality is defined in terms of Levenshtein distance –  if the substring and pattern are within a given distance <i>k</i> of each other, then the algorithm considers them equal. The algorithm  begins by precomputing a set of bitmasks containing one bit for each element of the pattern. Then it is able to do most of the work with bitwise operations, which are extremely fast.",
+   "missing": false,
+   "qid": "Q446273",
+   "redirects": {
+    "Baeza-Yates-Gonnet": [],
+    "Baeza-Yates-Gonnet algorithm": [],
+    "Bitap": [],
+    "Shift Or": [],
+    "Shift Or Algorithm": [],
+    "Shift Or algorithm": [],
+    "Shift or": [],
+    "Shift or algorithm": [],
+    "Shift-Or": [],
+    "Shift-and": [],
+    "Shift-or": [],
+    "Shift-or algorithm": [],
+    "Wu-Manber": []
+   },
+   "title": "Bitap algorithm",
+   "wikidata": [
+    "Baeza-Yates–Gonnet algorithm",
+    "shift-or algorithm",
+    "shift-and algorithm"
+   ]
+  },
+  "Boyer–Moore string-search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Boyer–Moore string-search algorithm</b> is an efficient string-searching algorithm that is the standard benchmark for practical string-search literature. It was developed by Robert S. Boyer and J Strother Moore in 1977. The original paper contained static tables for computing the pattern shifts without an explanation of how to produce them. The algorithm for producing the tables was published in a follow-on paper; this paper contained errors which were later corrected by Wojciech Rytter in 1980.",
+   "missing": false,
+   "qid": "Q895984",
+   "redirects": {
+    "Boyer - Moore string search algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Boyer Moore string search algorithm": [],
+    "Boyer moore": [],
+    "Boyer moore algorithm": [],
+    "Boyer moore string search algorithm": [],
+    "Boyer – Moore string search algorithm": [],
+    "Boyer-Moore string search algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Boyer-Moore string searching algorithm": [],
+    "Boyer-Moore string-search algorithm": [
+     "Redirects from modifications"
+    ],
+    "Boyer–Moore string search algorithm": [
+     "Redirects from misspellings",
+     "Redirects from moves"
+    ],
+    "Galil rule": [
+     "Redirects to sections"
+    ],
+    "Quick search": [],
+    "Turbo Boyer-Moore algorithm": [],
+    "Turbo Boyer–Moore algorithm": []
+   },
+   "title": "Boyer–Moore string-search algorithm",
+   "wikidata": [
+    "Boyer-Moore algorithm"
+   ]
+  },
+  "Boyer–Moore–Horspool algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Boyer–Moore–Horspool algorithm</b> or <b>Horspool's algorithm</b> is an algorithm for finding substrings in strings. It was published by Nigel Horspool in 1980 as Simplified Boyer–Moore (SBM).",
+   "missing": false,
+   "qid": "Q4060665",
+   "redirects": {
+    "BMH algorithm": [],
+    "Boyer-Moore-Horspool": [],
+    "Boyer-Moore-Horspool algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Boyer-moore-horspool string matching algorthm": [],
+    "Boyer–Moore–Horspool": [],
+    "Horspool's algorithm for string matching": [],
+    "Horspool's algoritm for string matching": []
+   },
+   "title": "Boyer–Moore–Horspool algorithm",
+   "wikidata": [
+    "Boyer-Moore-Horspool algorithm",
+    "Horspool's algorithm"
+   ]
+  },
+  "Commentz-Walter algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Commentz-Walter algorithm</b> is a string searching algorithm invented by Beate Commentz-Walter. Like the Aho–Corasick string matching algorithm, it can search for multiple patterns at once. It combines ideas from Aho–Corasick with the fast matching of the Boyer–Moore string-search algorithm.  For a text of length <i>n</i> and maximum pattern length of <i>m</i>, its worst-case running time is O(<i>mn</i>), though the average case is often much better.",
+   "missing": false,
+   "qid": "Q5152399",
+   "redirects": {
+    "Commentz–Walter algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Commentz-Walter algorithm",
+   "wikidata": []
+  },
+  "FM-index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, an <b>FM-index</b> is a compressed full-text substring index based on the Burrows–Wheeler transform, with some similarities to the suffix array. It was created by Paolo Ferragina and Giovanni Manzini, who describe it as an opportunistic data structure as it allows compression of the input text while still permitting fast substring queries. The name stands for Full-text index in Minute space.",
+   "missing": false,
+   "qid": "Q5426601",
+   "redirects": {
+    "Feragina-Manzini index": [],
+    "Ferragina-Manzini index": [],
+    "Fm index": []
+   },
+   "title": "FM-index",
+   "wikidata": [
+    "FM index"
+   ]
+  },
+  "Knuth–Morris–Pratt algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Knuth–Morris–Pratt algorithm</b> (or <b>KMP algorithm</b>) is a string-searching algorithm that searches for occurrences of a \"word\" <code>W</code> within a main \"text string\" <code>S</code> by employing the observation that when a mismatch occurs, the word itself embodies sufficient information to determine where the next match could begin, thus bypassing re-examination of previously matched characters.",
+   "missing": false,
+   "qid": "Q45285",
+   "redirects": {
+    "Failure function": [],
+    "KMP algorithm": [],
+    "KMP search": [],
+    "Kmp search": [],
+    "Knuth Morris Pratt": [],
+    "Knuth Morris Pratt algorithm": [],
+    "Knuth morris pratt algorithm": [],
+    "Knuth-Morris-Pratt": [],
+    "Knuth-Morris-Pratt Algorithm": [],
+    "Knuth-Morris-Pratt algorithm": [
+     "Redirects from modifications",
+     "Redirects from moves"
+    ],
+    "Knuth-Morris-Pratt string matching algorithm": [],
+    "Knuth-Pratt-Morris": [],
+    "Knuth-Pratt-Morris algorithm": [],
+    "Knuth-morris-pratt": [],
+    "Knuth-morris-pratt algorithm": [],
+    "Knuth-pratt-morris algorithm": [],
+    "Knuth–Morris–Pratt": [],
+    "Nuth-Morris-Pratt string matching algorithm": []
+   },
+   "title": "Knuth–Morris–Pratt algorithm",
+   "wikidata": [
+    "Knuth–Morris–Pratt string searching algorithm",
+    "KMP algorithm",
+    "Knuth-Morris-Pratt algorithm"
+   ]
+  },
+  "Levenshtein automaton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>Levenshtein automaton</b> for a string <i>w</i> and a number <i>n</i> is a finite-state automaton that can recognize the set of all strings whose Levenshtein distance from <i>w</i> is at most <i>n</i>. That is, a string <i>x</i> is in the formal language recognized by the Levenshtein automaton if and only if <i>x</i> can be transformed into <i>w</i> by at most <i>n</i> single-character insertions, deletions, and substitutions.",
+   "missing": false,
+   "qid": "Q6535190",
+   "redirects": {
+    "Levenshtein automata": [],
+    "Levenshtein transducer": []
+   },
+   "title": "Levenshtein automaton",
+   "wikidata": []
+  },
+  "Rabin–Karp algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Rabin–Karp algorithm</b> or <b>Karp–Rabin algorithm</b> is a string-searching algorithm created by Richard M. Karp and Michael O. Rabin (1987) that uses hashing to find an exact match of a pattern string in a text. It uses a rolling hash to quickly filter out positions of the text that cannot match the pattern, and then checks for a match at the remaining positions. Generalizations of the same idea can be used to find more than one match of a single pattern, or to find matches for more than one pattern.",
+   "missing": false,
+   "qid": "Q1384131",
+   "redirects": {
+    "Karp rabin": [],
+    "Karp-Rabin": [],
+    "Karp-Rabin algorithm": [],
+    "Karp-Rabin string matching": [],
+    "Karp–Rabin algorithm": [
+     "Redirects from alternative names"
+    ],
+    "Rabin Karp": [],
+    "Rabin-Karp": [],
+    "Rabin-Karp algorithm": [
+     "Redirects from modifications"
+    ],
+    "Rabin-Karp string matching": [],
+    "Rabin-Karp string search algorithm": [
+     "Redirects from alternative punctuations"
+    ],
+    "Rabin-Karp string-search algorithm": [
+     "Redirects from modifications"
+    ],
+    "Rabin-karp": [],
+    "Rabin–Karp": [],
+    "Rabin–Karp string matching": [],
+    "Rabin–Karp string search algorithm": [
+     "Redirects from moves"
+    ],
+    "Rabin–Karp string-search algorithm": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ]
+   },
+   "title": "Rabin–Karp algorithm",
+   "wikidata": [
+    "Karp–Rabin algorithm"
+   ]
+  },
+  "Raita algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Raita algorithm</b> is a string searching algorithm which improves the performance of Boyer–Moore–Horspool algorithm. This algorithm preprocesses the string being searched for the pattern, which is similar to Boyer–Moore string-search algorithm. The searching pattern of particular sub-string in a given string is different from Boyer–Moore–Horspool algorithm. This algorithm was published by Timo Raita in 1991.",
+   "missing": false,
+   "qid": "Q16082374",
+   "redirects": {
+    "Raita Algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Raita algorithm",
+   "wikidata": []
+  },
+  "Suffix array": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>suffix array</b> is a sorted array of all suffixes of a string. It is a data structure used in, among others, full-text indices, data-compression algorithms, and the field of bibliometrics.",
+   "missing": false,
+   "qid": "Q281472",
+   "redirects": {
+    "Applications of suffix arrays": [
+     "Redirects to sections"
+    ],
+    "Enhanced suffix array": [
+     "Redirects to sections"
+    ],
+    "Suffix Array": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Suffix array",
+   "wikidata": []
+  },
+  "Suffix tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>suffix tree</b> (also called <b>PAT tree</b> or, in an earlier form, <b>position tree</b>) is a compressed trie containing all the suffixes of the given text as their keys and positions in the text as their values. Suffix trees allow particularly fast implementations of many important string operations.",
+   "missing": false,
+   "qid": "Q1426863",
+   "redirects": {
+    "Applications of suffix trees": [
+     "Redirects to sections"
+    ],
+    "Position tree": [],
+    "Suffix trie": [
+     "Redirects from merges"
+    ],
+    "Suffixtree": []
+   },
+   "title": "Suffix tree",
+   "wikidata": [
+    "PAT tree",
+    "position tree"
+   ]
+  },
+  "Two-way string-matching algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>two-way string-matching algorithm</b> (or <b>Crochemore-Perrin string-matching algorithm</b>) is a string-searching algorithm, discovered by Maxime Crochemore and Dominique Perrin in 1991.  It searches for copies of a \"needle\" of length <i>m</i> in a \"haystack\" of length <i>n</i>.  After preprocessing the needle in time O(<i>m</i>), the actual search takes time O(<i>n</i>) linear in the length of the haystack.",
+   "missing": false,
+   "qid": "Q85811262",
+   "redirects": {},
+   "title": "Two-way string-matching algorithm",
+   "wikidata": []
+  },
+  "Ukkonen's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Ukkonen's algorithm</b> is a linear-time, online algorithm for constructing suffix trees, proposed by Esko Ukkonen in 1995. The algorithm begins with an implicit suffix tree containing the first character of the string. Then it steps through the string, adding successive characters until the tree is complete. This order addition of characters gives Ukkonen's algorithm its \"on-line\" property. The original algorithm presented by Peter Weiner in 1973 proceeded backward from the last character to the first one from the shortest to the longest suffix. A simpler algorithm was found by Edward M. McCreight in 1976, going from the longest to the shortest suffix.",
+   "missing": false,
+   "qid": "Q7878334",
+   "redirects": {
+    "Ukkonen algorithm": [],
+    "Ukkonen's Algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Ukkonen's algorithm",
+   "wikidata": []
+  },
+  "Zhu–Takaoka string matching algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Zhu–Takaoka string matching algorithm</b> is a variant of the Boyer–Moore string-search algorithm. It uses two consecutive text characters to compute the bad-character shift. It is faster when the alphabet or pattern is small, but the skip table grows quickly, slowing the pre-processing phase.",
+   "missing": false,
+   "qid": "Q8071262",
+   "redirects": {
+    "Zhu-Takaoka": [
+     "Redirects from incorrect names"
+    ],
+    "Zhu-Takaoka string matching algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Zhu–Takaoka string matching algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Aho–Corasick Automaton": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Aho–Corasick algorithm"
+  },
+  "BWT search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Boyer-Moore string searching algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore string-search algorithm"
+  },
+  "Boyer-moore-horspool string matching algorthm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore–Horspool algorithm"
+  },
+  "Crochemore-Perrin string-matching algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Feragina-Manzini index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FM-index"
+  },
+  "Horspool's algorithm for string matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore–Horspool algorithm"
+  },
+  "Horspool's algoritm for string matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore–Horspool algorithm"
+  },
+  "Karp-Rabin string matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rabin–Karp algorithm"
+  },
+  "Kärkkäinen-Sanders": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Landau-Vishkin k-differences": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Levenshtein automata": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Levenshtein automaton"
+  },
+  "Levenshtein transducer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Levenshtein automaton"
+  },
+  "Myers algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NSN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NSN"
+  },
+  "Rabin–Karp string matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rabin–Karp algorithm"
+  },
+  "Rabin–Karp string-search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Rabin–Karp algorithm"
+  },
+  "SMOA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Simplified Backward Nondeterministic DAWG Matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TRF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TRF"
+  },
+  "Turbo Boyer–Moore algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boyer–Moore string-search algorithm"
+  }
+ }
+}

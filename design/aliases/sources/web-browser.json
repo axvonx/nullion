@@ -1,5 +1,136 @@
 {
  "articles": {
+  "360 Secure Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>360 Secure Browser</b> (<b>360 Security Browser</b>) or <b>360 Safe Browser</b> (Chinese: <span lang=\"zh-Hans\">360安全浏览器</span>) is a freeware web browser developed by the Qihoo company of Beijing, China. Version 1.0 was released in July 2008 (first non-beta release; first beta in changelog is from April).",
+   "missing": false,
+   "qid": "Q4635647",
+   "redirects": {
+    "360 Browser": [
+     "Redirects from short names"
+    ],
+    "360 Extreme Browser": [
+     "Redirects to sections"
+    ],
+    "360 Extreme Explorer": [
+     "Redirects to sections"
+    ],
+    "360 Safe Browser": [],
+    "360 Security Browser": [],
+    "360安全浏览器": []
+   },
+   "title": "360 Secure Browser",
+   "wikidata": [
+    "360 Browser",
+    "Qihoo 360 Secure Browser",
+    "360 Safe Browser"
+   ]
+  },
+  "360 Web Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>360 Web Browser</b> is a web browser created by Digital Poke for the iOS operating system. It was launched in October 2010.",
+   "missing": false,
+   "qid": "Q16971114",
+   "redirects": {},
+   "title": "360 Web Browser",
+   "wikidata": []
+  },
+  "AMSD Ariadna": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AMSD Ariadna</b> is the first Russian web browser ever developed. It was developed by <i>Advanced Multimedia System Design</i> (AMSD) in early 1994.",
+   "missing": false,
+   "qid": "Q4652719",
+   "redirects": {},
+   "title": "AMSD Ariadna",
+   "wikidata": []
+  },
+  "AMosaic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AMosaic</b> was a port to the Amiga of the Mosaic web browser, developed beginning in 1993, and was the first graphical web browser for the Amiga. AMosaic was based on NCSA's Mosaic, but was not distributed by the University of Illinois or NCSA. It was developed by Michael Fischer at Stony Brook University, Michael Meyer at the University of California, Berkeley, and Michael Witbrock at Carnegie Mellon University.",
+   "missing": false,
+   "qid": "Q2430200",
+   "redirects": {
+    "AMosaic (web browser)": []
+   },
+   "title": "AMosaic",
+   "wikidata": []
+  },
+  "AOL Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AOL Explorer</b>, previously known as <b>AOL Browser</b>, was a graphical web browser developed by AOL. It was released in July 2005 as a free, standalone download, or as an optional software bundled while installing AOL Instant Messenger. AOL Explorer supported tabbed browsing and used Microsoft's Trident browser engine. The browser was briefly succeeded by AOL OpenRide in 2006, followed by AOL Desktop in 2007.",
+   "missing": false,
+   "qid": "Q2819312",
+   "redirects": {
+    "AOL Browser": [],
+    "AOL browser": [],
+    "Aol Browser": [],
+    "Aol Explorer": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "AOL Explorer",
+   "wikidata": []
+  },
+  "AT&T Pogo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AT&amp;T Pogo</b> was a Mozilla Firefox based web browser developed by AT&amp;T and Vizible. A private beta was released to a limited number of users,  but the project was terminated when Vizible sold its intellectual property to Open Text.",
+   "missing": false,
+   "qid": "Q4654547",
+   "redirects": {
+    "Pogo browser": []
+   },
+   "title": "AT&T Pogo",
+   "wikidata": []
+  },
+  "AWeb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AWeb</b> is a web browser for the Amiga range of computers. Originally developed by Yvon Rozijn, AWeb was shipped with version 3.9 of AmigaOS, and is now open source.",
+   "missing": false,
+   "qid": "Q300249",
+   "redirects": {
+    "AWeb (web browser)": [],
+    "AWeb web browser": []
+   },
+   "title": "AWeb",
+   "wikidata": [
+    "AWeb web browser",
+    "AWeb (web browser)"
+   ]
+  },
+  "Abaco (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Abaco</b> is a discontinued web browser for the Plan 9 operating system. It is a graphical web browser with support for inline images, tables and frames. It has a true multiple document interface inspired by acme's interface. It is a multi-threaded and modest-sized program.",
+   "missing": false,
+   "qid": "Q4663164",
+   "redirects": {},
+   "title": "Abaco (web browser)",
+   "wikidata": []
+  },
+  "Agora (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Agora</b> was a World Wide Web email browser that served as a proof of concept to help people use the full internet. Agora was an email-based web browser designed for non-graphic terminals and to help people without full access to the internet such as in developing countries or without a permanent internet connection. Similar to W3Gate, Agora was a server application designed to fetch HTML documents through e-mail rather than http.",
+   "missing": false,
+   "qid": "Q4693569",
+   "redirects": {
+    "Agora Internet browser": [],
+    "Agora browser": [],
+    "Agora internet browser": [],
+    "Agora web browser": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Agora (web browser)",
+   "wikidata": []
+  },
   "AirMosaic": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -17,15 +148,5584 @@
    },
    "title": "AirMosaic",
    "wikidata": []
+  },
+  "Amaya (web editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Amaya</b> (formerly <b>Amaya World</b>) is a discontinued free and open source WYSIWYG web authoring tool with browsing abilities.",
+   "missing": false,
+   "qid": "Q455973",
+   "redirects": {
+    "Amaya (browser)": [],
+    "Amaya (web browser)": [],
+    "Amaya World": [],
+    "Amaya browser": [],
+    "Amaya web browser": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Amaya (web editor)",
+   "wikidata": [
+    "Amaya World"
+   ]
+  },
+  "Amazon Silk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Amazon Silk</b> is a web browser developed by Amazon. It was launched in November 2011 for Amazon Fire and Fire Phone, and a Fire TV version was launched in November 2017. Amazon Silk was announced for the Echo Show in September 2018, and subsequently added the same month.",
+   "missing": false,
+   "qid": "Q431171",
+   "redirects": {
+    "Silk (browser)": [],
+    "Silk (web browser)": [],
+    "Silk browser": []
+   },
+   "title": "Amazon Silk",
+   "wikidata": [
+    "Silk Browser"
+   ]
+  },
+  "Arachne (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Arachne</b> is an Internet suite containing a graphical web browser, email client, and dialer. Originally, Arachne was developed by Michal Polák under his xChaos label, a name he later changed into Arachne Labs. It was written in C and compiled using Borland C++ 3.1. Arachne has since been released under the GPL as <b>Arachne GPL</b>.",
+   "missing": false,
+   "qid": "Q624553",
+   "redirects": {
+    "Arachne (Internet suite)": [
+     "Redirects from moves"
+    ],
+    "Arachne (software)": [],
+    "Arachne Browser": [],
+    "Arachne DGI": [
+     "Redirects to related topics"
+    ],
+    "Arachne DOS Gateway Interface": [
+     "Redirects to related topics"
+    ],
+    "Arachne GPL": [
+     "Redirects to related topics"
+    ],
+    "Arachne Labs": [
+     "Redirects to related topics"
+    ],
+    "Arachne Web Browser": [],
+    "DGI (Arachne)": [
+     "Redirects to related topics"
+    ],
+    "DGI (web browsing)": [
+     "Redirects to related topics"
+    ],
+    "DOS Gateway Interface": [
+     "Redirects to related topics"
+    ],
+    "DPMI Arachne": [
+     "Redirects to embedded anchors"
+    ],
+    "Michael Polák (programmer)": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Michal Polák (programmer)": [
+     "Redirects to related topics"
+    ],
+    "XChaos": [
+     "Redirects to related topics"
+    ],
+    "XChaos software": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Arachne (web browser)",
+   "wikidata": []
+  },
+  "Arc (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Arc</b> was a freeware web browser that was developed by The Browser Company, an American startup company founded by Josh Miller and Harsh Agrawal and owned by Atlassian since 2025. It was first released in 2023 for macOS and is also available for Windows, iOS and Android. In 2025, a blog post announced that Arc would enter maintenance mode and no longer be actively developed, as the company shifted all focus to developing its new AI browser, Dia. Arc is still maintained through Chromium's security updates, but will be sunset 22 December 2026.",
+   "missing": false,
+   "qid": "Q120176610",
+   "redirects": {
+    "Arc (browser)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Arc Browser": [],
+    "Arc browser": [
+     "Redirects from long names",
+     "Redirects from other disambiguation"
+    ],
+    "The Browser Company": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Arc (web browser)",
+   "wikidata": [
+    "Arc Browser",
+    "Arc (web browser)",
+    "Arc (browser)"
+   ]
+  },
+  "Arena (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Arena</b> browser (also known as the <b>Arena WWW Browser</b>) was one of the first web browsers for Unix. Originally begun by Dave Raggett in 1993, development continued at CERN and the World Wide Web Consortium (W3C) and subsequently by Yggdrasil Computing. Arena was used in testing the implementations for HTML version 3.0, Cascading Style Sheets (CSS), Portable Network Graphics (PNG), and libwww. Arena was widely used and popular at the beginning of the World Wide Web.",
+   "missing": false,
+   "qid": "Q4788871",
+   "redirects": {
+    "Arena (browser)": [],
+    "Arena browser": [],
+    "Arena web browser": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Arena (web browser)",
+   "wikidata": [
+    "Arena WWW Browser"
+   ]
+  },
+  "Argo (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Argo</b> was part of a project to make the Internet accessible to scholars in the Humanities at the University of Groningen. The Argo web browser was created in August 1994 by Bert Bos.",
+   "missing": false,
+   "qid": "Q4789621",
+   "redirects": {},
+   "title": "Argo (web browser)",
+   "wikidata": []
+  },
+  "Arora (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Arora</b> is a discontinued free and open-source web browser developed by Benjamin C. Meyer. It was available for Linux, Mac OS X, Windows, FreeBSD, OS/2, Haiku, Genode, and any other operating system supported by the Qt toolkit. The browser's features included tabbed browsing, bookmarks, browsing history, smart location bar, OpenSearch, session management, privacy mode, a download manager, WebInspector, and AdBlock.",
+   "missing": false,
+   "qid": "Q1061800",
+   "redirects": {
+    "Arora (Browser)": [
+     "Redirects from other capitalisations"
+    ],
+    "Arora (browser)": []
+   },
+   "title": "Arora (web browser)",
+   "wikidata": []
+  },
+  "Avast Secure Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Avast Secure Browser</b> (formerly <b>Avast! SafeZone</b>) is an Avast Software web browser included for optional installation in the Avast Antivirus installer since 2016, but it is also available on its website. It is based on the open source Chromium project. It is available for Microsoft Windows, macOS, iOS, and Android.",
+   "missing": false,
+   "qid": "Q25408530",
+   "redirects": {
+    "Avast SafeZone": [],
+    "Avast SafeZone Browser": [],
+    "Avast browser": [],
+    "SafeZone": [
+     "Redirects from moves"
+    ],
+    "SafeZone Browser": []
+   },
+   "title": "Avast Secure Browser",
+   "wikidata": [
+    "Avast SafeZone Browser"
+   ]
+  },
+  "Baidu Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Baidu Browser</b> (Chinese: <span lang=\"zh\">百度浏览器</span>) is a WebKit and Trident web browser developed by the Chinese software company Baidu for personal computers and mobile phones. The Windows version of Baidu Browser contains a feature for proxy requests to certain websites, which permits access to some websites that are normally blocked in China. It also leaks search terms, hard drive serial number, network MAC address, as well as the title of all visited webpages. GPU model number is also transmitted. It had a built in ad-blocker, and also a torrent and video downloader. The PC edition was discontinued in May 2019, and on 29 September 2019 the basic functions, e.g. webpage browsing were terminated.",
+   "missing": false,
+   "qid": "Q22773828",
+   "redirects": {},
+   "title": "Baidu Browser",
+   "wikidata": []
+  },
+  "Basilisk (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Basilisk</b> is a free and open-source web browser available for Windows, Linux, and with experimental support for FreeBSD and macOS. Basilisk is an updated fork of Firefox designed to look and feel similar to versions before the underlying backend was changed in version 57.",
+   "missing": false,
+   "qid": "Q45130783",
+   "redirects": {
+    "Basilisk Browser": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Basilisk (web browser)",
+   "wikidata": []
+  },
+  "Beaker (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Beaker</b> is a discontinued free and open-source web browser developed by Blue Link Labs. Beaker Browser peer-to-peer technology allows users to self-publish websites and web apps directly from the browser, without the need to set up and administrate a separate web server or host their content on a third-party server. All files and websites are transferred using Dat, a hypermedia peer-to-peer protocol, which allows files to be shared and hosted by several users. The browser also supports the HTTP protocol to connect to traditional servers.",
+   "missing": false,
+   "qid": "Q54392719",
+   "redirects": {},
+   "title": "Beaker (web browser)",
+   "wikidata": []
+  },
+  "Beonex Communicator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Beonex Communicator</b> is a discontinued open-source Internet suite based on the Mozilla Application Suite (MAS) by Ben Bucksch, a German Mozilla developer. It was intended to have a higher security and privacy level than other commercial products. The Internet suite contains a Web browser, an email and news client, an HTML editor (based on Mozilla Composer) and an IRC client (based on ChatZilla).",
+   "missing": false,
+   "qid": "Q2896838",
+   "redirects": {
+    "Beonex": []
+   },
+   "title": "Beonex Communicator",
+   "wikidata": []
+  },
+  "Blazer (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Blazer</b> was a web browser available for Palm handhelds running Palm OS 3.1 or higher.",
+   "missing": false,
+   "qid": "Q883206",
+   "redirects": {
+    "Blazer (Web Browser)": [
+     "Redirects from other capitalisations"
+    ],
+    "Palm Blazer": []
+   },
+   "title": "Blazer (web browser)",
+   "wikidata": []
+  },
+  "Bolt (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>BOLT Browser</b> was a web browsing system for mobile phones including feature phones and smartphones able to run Java ME applications. The BOLT browser was installed on the phone, and BOLT servers accessed web pages, processed and compressed them, and delivered them to phones running the browser. The BOLT Browser was offered free of charge to consumers, and by license to mobile network operators and handset manufacturers. BOLT was produced by Bitstream Inc., the company which previously produced ThunderHawk for mobile network operators and handset manufacturers.\nBOLT was originally introduced into private beta on January 15, 2009 and was made available to the public on February 16, 2009 when the public beta was announced at Mobile World Congress in Barcelona. BOLT supported Java-based handsets with Java MIDP 2 and CLDC 1.0 or higher. BOLT also has specially optimized version for BlackBerry smartphones and worked with Windows Mobile and Palm OS devices that employ a MIDlet manager or Java emulator. BOLT was built using the WebKit rendering engine to display a full Web page layout as found on desktop web browsers.",
+   "missing": false,
+   "qid": "Q2558647",
+   "redirects": {
+    "BOLT": [
+     "Redirects from other capitalisations",
+     "Redirects mentioned in hatnotes"
+    ],
+    "BOLT Browser": [
+     "Redirects from other capitalisations"
+    ],
+    "BOLT browser": [
+     "Redirects from other capitalisations"
+    ],
+    "Bolt (browser)": [],
+    "Bolt Browser": [],
+    "Bolt browser": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Bolt (web browser)",
+   "wikidata": []
+  },
+  "Brave (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Brave</b> is a free and open-source web browser which was first released in 2016. It is developed by US-based <b>Brave Software, Inc.</b> and based on the Chromium web browser. Brave is marketed as a privacy-focused web browser and includes features such as built-in advertisement blocking, protections against browser fingerprinting and a private browsing mode that integrates the Tor anonymity network. Brave also incorporates its own advertising through a rewards system based on cryptocurrency, which allows users to earn Basic Attention Tokens (BAT) by opting-in to view ads served through its ad network. While Brave has been praised for its privacy protections and features, it has faced criticism over early plans to replace publisher's ads with its own and missteps surrounding its handling of affiliate links and privacy vulnerabilities in its private browsing mode.",
+   "missing": false,
+   "qid": "Q22906900",
+   "redirects": {
+    "BAT (cryptocurrency)": [],
+    "Basic Attention Token": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Brave (Internet browser)": [],
+    "Brave (browser)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Brave (software)": [],
+    "Brave Browser": [
+     "Redirects from alternative names"
+    ],
+    "Brave Software": [
+     "Redirects from company names"
+    ],
+    "Brave Software Inc": [
+     "Redirects to related topics"
+    ],
+    "Brave Software Inc.": [
+     "Redirects to related topics"
+    ],
+    "Brave Software, Inc.": [
+     "Redirects from company names",
+     "Redirects from long names"
+    ],
+    "Brave Talk": [
+     "Redirects from subtopics"
+    ],
+    "Brave browser": [
+     "Redirects from long names",
+     "Redirects from other disambiguation"
+    ],
+    "Brave web browser": [
+     "Redirects from long names"
+    ],
+    "Brave.com": [
+     "Redirects from .com domain names"
+    ],
+    "Brave.exe": [
+     "Redirects from filenames"
+    ],
+    "Farbling": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Forget the Fox": [
+     "Redirects from slogans"
+    ]
+   },
+   "title": "Brave (web browser)",
+   "wikidata": [
+    "Brave (web browser)"
+   ]
+  },
+  "Browsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Browsh</b> is a web browser that can be run from terminal client environments such as ssh and Mosh or from a web browser client. It represents web pages as text.",
+   "missing": false,
+   "qid": "Q55449289",
+   "redirects": {
+    "Brow.sh": [
+     "Redirects from synonyms"
+    ]
+   },
+   "title": "Browsh",
+   "wikidata": []
+  },
+  "BumperCar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BumperCar</b> is a Mac OS X web browser by Freeverse Software that is aimed at kids. BumperCar contains extensive parental controls including filtering, personal information blocking, whitelists, blacklists, time limits and full support for ICRA tags. Version 2 is based on WebKit as well as some technologies from The Omni Group.",
+   "missing": false,
+   "qid": "Q4997325",
+   "redirects": {},
+   "title": "BumperCar",
+   "wikidata": []
+  },
+  "CM Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CM Browser</b> (Chinese: <span lang=\"zh-Hans\">猎豹安全浏览器</span>) is a web browser developed by Cheetah Mobile. The browser is based on Chromium and supports both the WebKit and Trident browser engines. Jinshan Network claims that CM Browser is the first secure dual-engine browser with a \"browser intrusion prevention system\".",
+   "missing": false,
+   "qid": "Q15904677",
+   "redirects": {
+    "Cheetah Security Browser": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "CM Browser",
+   "wikidata": [
+    "CM Browser"
+   ]
+  },
+  "Cake Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cake Browser</b> was a swipe-based mobile web browser developed by Cake Technologies, Inc., a tech startup founded in 2016 in Provo, Utah. Cake Browser displayed search results as preloaded web pages instead of a list of clickable links. Results were swipeable across standard search verticals, including web search, image search, video search, news, and shopping.",
+   "missing": false,
+   "qid": "Q65081425",
+   "redirects": {},
+   "title": "Cake Browser",
+   "wikidata": []
+  },
+  "Camino (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Camino</b> (from the Spanish word <i><i lang=\"es\">camino</i></i> meaning \"path\") is a discontinued free, open source, GUI-based Web browser based on Mozilla's Gecko layout engine and specifically designed for the OS X operating system. In place of an XUL-based user interface used by most Mozilla-based applications, Camino used Mac-native Cocoa APIs.  On May 30, 2013, the Camino Project announced that the browser is no longer being developed.",
+   "missing": false,
+   "qid": "Q727089",
+   "redirects": {
+    "Camino (browser)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Camino Browser": [],
+    "Camino browser": [],
+    "Chimera web browser": [],
+    "Mozilla Camino": [],
+    "Path (web browser)": [
+     "Redirects from English-language terms",
+     "Redirects to Spanish-language terms"
+    ]
+   },
+   "title": "Camino (web browser)",
+   "wikidata": [
+    "Mozilla Camino"
+   ]
+  },
+  "Cello (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cello</b> is an early, discontinued graphical web browser for Windows 3.1; it was developed by Thomas R. Bruce of the Legal Information Institute at Cornell Law School. It was released as shareware in 1993. While other browsers ran on various Unix machines, Cello was the first web browser for Microsoft Windows, using the winsock system to access the Internet. In addition to the basic Windows, Cello worked on Windows NT 3.5 and with small modifications on OS/2.",
+   "missing": false,
+   "qid": "Q1053074",
+   "redirects": {
+    "Cello (browser)": [
+     "Redirects from duplicated articles",
+     "Redirects from other disambiguation"
+    ],
+    "Cello web browser": [
+     "Redirects from modifications"
+    ],
+    "InterAp": []
+   },
+   "title": "Cello (web browser)",
+   "wikidata": []
+  },
+  "ChatGPT Atlas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ChatGPT Atlas</b> was an AI browser developed by OpenAI. It was based on Chromium and was only available on macOS. The browser integrated ChatGPT into the browsing interface via a sidebar assistant that could answer questions about the current page, summarize content, and rewrite selected text. It used a freemium model, with some capabilities (including an optional \"agent mode\" that could carry out tasks on websites) reserved for paid plans, and has drawn criticism over its effect on links to the open web and over reported security vulnerabilities involving its memory features. ChatGPT Atlas, the ChatGPT app, and OpenAI Codex were combined into one desktop application.",
+   "missing": false,
+   "qid": "Q136549314",
+   "redirects": {
+    "Atlas (browser)": [],
+    "Atlas (web browser)": [],
+    "Atlas browser": []
+   },
+   "title": "ChatGPT Atlas",
+   "wikidata": []
+  },
+  "Chromium (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Chromium</b> is a free and open-source web browser project, primarily developed and maintained by Google. It is a widely used codebase, providing the vast majority of code for Google Chrome and many other browsers, including Microsoft Edge, Samsung Browser, and Opera. The code is also used by several app frameworks.",
+   "missing": false,
+   "qid": "Q48524",
+   "redirects": {
+    "Carbonyl (web browser)": [
+     "Redirects to embedded anchors"
+    ],
+    "Chromeium (web browser)": [
+     "Redirects from misspellings"
+    ],
+    "Chromium (browser)": [
+     "Redirects from other disambiguation"
+    ],
+    "Chromium (engine)": [
+     "Redirects from other disambiguation"
+    ],
+    "Chromium (software)": [],
+    "Chromium Browser": [
+     "Redirects from alternative names"
+    ],
+    "Chromium Web Browser": [
+     "Redirects from natural disambiguation",
+     "Redirects from other capitalisations"
+    ],
+    "Chromium based browsers": [
+     "Redirects to sections"
+    ],
+    "Chromium browser": [],
+    "Chromium project": [],
+    "Chromium version history": [
+     "Redirects to sections"
+    ],
+    "Chromium web browser": [
+     "Redirects from natural disambiguation"
+    ],
+    "Chromium-based browsers": [
+     "Redirects to sections"
+    ],
+    "Chromium.org": [
+     "Redirects from .org domain names"
+    ],
+    "Dartium": [],
+    "Google Chromium": [],
+    "Google chromium": [],
+    "Msedgewebview2.exe": [
+     "Redirects from filenames"
+    ],
+    "NW.js": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Qt WebEngine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "QtWebEngine": [
+     "Redirects to sections"
+    ],
+    "WebView 2": [],
+    "WebView2": []
+   },
+   "title": "Chromium (web browser)",
+   "wikidata": []
+  },
+  "Citrio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Citrio</b> is a name used for two types of software: the <b>Citrio</b> web browser and <b>CITR.IO</b>, a provider of software used for cheating in online games. Both are described below.",
+   "missing": false,
+   "qid": "Q19864769",
+   "redirects": {},
+   "title": "Citrio",
+   "wikidata": []
+  },
+  "Classilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Classilla</b> was a Gecko-based Internet suite for PowerPC-based classic Macintosh operating systems, essentially an updated descendant of the defunct Mozilla Application Suite by way of the Mac OS port maintained in the aborted WaMCom project. The name is a portmanteau of <i>Classic</i> (the classic Mac OS, as defined by the Classic Environment), and <i>Mozilla</i>.",
+   "missing": false,
+   "qid": "Q2284803",
+   "redirects": {},
+   "title": "Classilla",
+   "wikidata": []
+  },
+  "Cliqz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cliqz</b> was a privacy-oriented web browser and search engine developed by Cliqz GmbH and majority-owned by Hubert Burda Media. It was available as a desktop and mobile web browser, as well as an extension for Firefox.",
+   "missing": false,
+   "qid": "Q26819127",
+   "redirects": {
+    "Cliqz GmbH": [
+     "Redirects from company names",
+     "Redirects to product names"
+    ]
+   },
+   "title": "Cliqz",
+   "wikidata": []
+  },
+  "Comet (browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Comet</b> is an AI browser based on Chromium. It was released by Perplexity AI for Microsoft Windows and macOS on July 9, 2025, for Android on November 20, 2025, and for iOS on March 18, 2026.",
+   "missing": false,
+   "qid": "Q135264718",
+   "redirects": {
+    "Comet (web browser)": [],
+    "Comet Browser": [
+     "Redirects from subtopics"
+    ],
+    "Perplexity Comet": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Comet (browser)",
+   "wikidata": []
+  },
+  "Comodo Dragon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Comodo Dragon</b> is a discontinued freeware web browser based on Chromium and produced by Comodo Group. Sporting a similar interface to Google Chrome, Dragon does not implement Chrome's user tracking and some other potentially privacy-compromising features, replacing them with its own user tracking implementations, and provides additional security measures, such as indicating the authenticity and relative strength of a website's Secure Sockets Layer (SSL) certificate.",
+   "missing": false,
+   "qid": "Q2312793",
+   "redirects": {
+    "Chromodo": [],
+    "Comodo Dragon (web browser)": [
+     "Redirects from moves"
+    ],
+    "Comodo dragon": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Comodo Dragon",
+   "wikidata": [
+    "Comodo Dragon Internet Browser"
+   ]
+  },
+  "Comodo IceDragon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Comodo IceDragon</b> is a discontinued Firefox-based open source web browser from the Comodo Group, written for Microsoft Windows.",
+   "missing": false,
+   "qid": "Q16959020",
+   "redirects": {},
+   "title": "Comodo IceDragon",
+   "wikidata": []
+  },
+  "Conkeror": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Conkeror</b> is a Mozilla-based web browser designed to be navigated primarily by a computer keyboard. Its design is mainly patterned after the text editor GNU Emacs, with some influence from other programs, including vi.",
+   "missing": false,
+   "qid": "Q2364900",
+   "redirects": {},
+   "title": "Conkeror",
+   "wikidata": []
+  },
+  "Cyberdog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cyberdog</b> is a discontinued OpenDoc-based Internet suite of applications, developed by Apple Computer for the Mac OS line of operating systems. It was introduced as a beta in February 1996 and abandoned in March 1997. The last version, Cyberdog 2.0, was released on April 28, 1997. It worked with later versions of System 7 as well as the Mac OS 8 and Mac OS 9 operating systems.",
+   "missing": false,
+   "qid": "Q1147130",
+   "redirects": {
+    "CyberDog": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Cyberdog",
+   "wikidata": []
+  },
+  "Cốc Cốc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cốc Cốc browser</b> (<span>Vietnamese:</span> <span lang=\"vi-Latn-fonipa\">[kəwk˧˥<span> </span>kəwk˧˥]</span>; meaning \"knock knock\" and previously <b>Cờ Rôm+</b> <span>Vietnamese:</span> <span lang=\"vi-Latn-fonipa\">[kə̀ː<span> </span>rōm<span> </span>kəwŋ˨˩˨]</span>; <abbr style=\"font-size:85%\" title=\"literal translation\">lit.</abbr><span> </span><span>'</span><span><i>Chrome+</i></span><span>'</span>) is a freeware web browser focused on the Vietnamese market, developed by Vietnamese company Coc Coc Company Ltd and based on Chromium. Cốc Cốc is available for Windows, Windows Phone, Android, and macOS operating systems and supports both English and Vietnamese. Cốc Cốc also has its own search engine.",
+   "missing": false,
+   "qid": "Q14822068",
+   "redirects": {
+    "Co Rom+": [],
+    "Coc Coc": [
+     "Redirects from titles without diacritics"
+    ],
+    "CocCoc": [],
+    "Coccoc.com": [],
+    "Cốc Cốc (browser)": [
+     "Redirects from moves"
+    ],
+    "CốcCốc": [],
+    "Cờ Rôm+": [
+     "Redirects from moves"
+    ],
+    "Cờ Rôm+ (browser)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Cốc Cốc",
+   "wikidata": [
+    "Coc Coc",
+    "Cốc Cốc browser",
+    "Cờ Rôm"
+   ]
+  },
+  "DR-WebSpyder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DR-WebSpyder</b> is a DOS web browser, mail client and operating system runtime environment that was developed by Caldera UK in 1997. It was based on the DR-DOS operating system and networking components from Novell as well as the Arachne web browser by Michal Polák of xChaos software. The system was designed to run on low-end desktop systems, but being able to boot and execute from disk as well as from ROM or network, it was also tailored for x86-based thin clients and embedded systems with or without disk drives. Using the web browser as its principal user interface, it could be also used for kiosk systems and set-top boxes. It was ported to Linux in 1999 under the name <b>Embrowser</b> and was renamed <b>Embedix Browser</b> in 2000.",
+   "missing": false,
+   "qid": "Q11196260",
+   "redirects": {
+    "Browser (Embedix)": [
+     "Redirects to related topics"
+    ],
+    "Browser (Lineo)": [
+     "Redirects to related topics"
+    ],
+    "Caldera DR-WebSpyder": [
+     "Redirects to related topics"
+    ],
+    "Caldera DR-WebSpyder 2.0": [
+     "Redirects to related topics"
+    ],
+    "Caldera DR-WebSpyder 2.1": [
+     "Redirects to related topics"
+    ],
+    "Caldera DR-WebSpyder 2.1 Beta 1": [
+     "Redirects to related topics"
+    ],
+    "Caldera DR-WebSpyder 2.1 Beta 2": [
+     "Redirects to related topics"
+    ],
+    "Caldera DR-WebSpyder 2.1 Lite": [
+     "Redirects to related topics"
+    ],
+    "Caldera SoftKeyboards": [
+     "Redirects from trademarks",
+     "Redirects to sections"
+    ],
+    "Caldera WebSpyder": [
+     "Redirects from trademarks",
+     "Redirects to related topics"
+    ],
+    "Caldera WebSpyder 1.0": [
+     "Redirects to related topics"
+    ],
+    "Caldera WebSpyder 32": [
+     "Redirects to related topics"
+    ],
+    "Caldera WebSpyder 32 Beta 1": [
+     "Redirects to related topics"
+    ],
+    "Caldera Webspyder": [
+     "Redirects from miscapitalisations",
+     "Redirects from misspellings"
+    ],
+    "D14WEB.EXE": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "D14web.exe": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "DR-WebSpyder (web browser OS)": [],
+    "DR-WebSpyder 2.0": [
+     "Redirects to related topics"
+    ],
+    "DR-WebSpyder 2.1": [
+     "Redirects to related topics"
+    ],
+    "DR-WebSpyder 2.1 Beta 1": [
+     "Redirects to related topics"
+    ],
+    "DR-WebSpyder 2.1 Beta 2": [
+     "Redirects to related topics"
+    ],
+    "DR-WebSpyder 2.1 Lite": [
+     "Redirects to related topics"
+    ],
+    "DR-WebSpyder 2.5": [
+     "Redirects to related topics"
+    ],
+    "DR-WebSpyder Browser OS": [
+     "Redirects to related topics"
+    ],
+    "DR-Webspyder": [
+     "Redirects from miscapitalisations",
+     "Redirects from misspellings"
+    ],
+    "DRWEBDEM.144": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "DRWEBDEM.EXE": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "DRWEBDEM.IMG": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "DRWEBSPY": [
+     "Redirects to related topics"
+    ],
+    "EMB25A.ZIP": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Emb25a.zip": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Embedix Browser": [
+     "Redirects to sections"
+    ],
+    "Embrowser": [
+     "Redirects to related topics"
+    ],
+    "Embrowser (Lineo)": [
+     "Redirects to sections"
+    ],
+    "Embrowser 2.5": [
+     "Redirects to related topics"
+    ],
+    "Lineo DR-WebSpyder 2.5": [
+     "Redirects to related topics"
+    ],
+    "Lineo Embedix Browser": [
+     "Redirects to sections"
+    ],
+    "Lineo Embrowser": [
+     "Redirects to sections"
+    ],
+    "Lineo Embrowser 2.5": [
+     "Redirects to related topics"
+    ],
+    "Lineo embedix Browser": [
+     "Redirects to sections"
+    ],
+    "SoftKeyboards (Caldera)": [
+     "Redirects from trademarks",
+     "Redirects to sections"
+    ],
+    "WEB21B2.EXE": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "WEB32": [
+     "Redirects to related topics"
+    ],
+    "WEB32.CFG": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "WEB32.EXE": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "WEBSPYB1.EXE": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "WEBSPYDR.BAT": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Web21b2.exe": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Web32.cfg": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Web32.exe": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "WebSpider": [
+     "Redirects from misspellings"
+    ],
+    "WebSpyder": [
+     "Redirects to related topics"
+    ],
+    "WebSpyder 1.0": [
+     "Redirects to related topics"
+    ],
+    "WebSpyder 32": [
+     "Redirects to related topics"
+    ],
+    "WebSpyder 32 Beta 1": [
+     "Redirects to related topics"
+    ],
+    "Webspyb1.exe": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Webspyder": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "DR-WebSpyder",
+   "wikidata": []
+  },
+  "Debian–Mozilla trademark dispute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In 2006, a branding issue developed when Mike Connor, representing the Mozilla Corporation, requested that the Debian Project comply with Mozilla standards for use of the Thunderbird trademark when redistributing the Thunderbird software. At issue were modifications not approved by the Mozilla Foundation, when the name for the software remained the same.",
+   "missing": false,
+   "qid": "Q30242799",
+   "redirects": {
+    "Debian Iceweasel": [
+     "Redirects to sections"
+    ],
+    "Debian-Mozilla trademark dispute": [
+     "Redirects from modifications"
+    ],
+    "IceApe": [
+     "Redirects to sections"
+    ],
+    "IceDove": [
+     "Redirects to sections"
+    ],
+    "IceOwl": [
+     "Redirects to sections"
+    ],
+    "Iceape": [],
+    "Icedove": [],
+    "Iceowl": [
+     "Redirects to sections"
+    ],
+    "Iceweasel": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from members",
+     "Redirects mentioned in hatnotes",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Mozilla Corporation software rebranded by the Debian Project": [
+     "Redirects from moves"
+    ],
+    "Mozilla Corporation software rebranded by the Debian project": [
+     "Redirects from moves"
+    ],
+    "Mozilla Corporation software rebranded in Debian": [],
+    "Mozilla software rebranded by Debian": [
+     "Redirects from moves"
+    ],
+    "Mozilla software rebranding": [],
+    "Naming conflict between Debian and Mozilla": []
+   },
+   "title": "Debian–Mozilla trademark dispute",
+   "wikidata": [
+    "Iceweasel",
+    "Debian Iceweasel",
+    "IceOwl",
+    "IceApe"
+   ]
+  },
+  "Deepnet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Deepnet Explorer</b> was a web browser created by Deepnet Security for the Microsoft Windows platform, first released in 2005. The most recent version is 1.5.3 (BETA 3) which was released October 19, 2006.",
+   "missing": false,
+   "qid": "Q2406681",
+   "redirects": {},
+   "title": "Deepnet Explorer",
+   "wikidata": []
+  },
+  "Dillo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dillo</b> is a minimalistic web browser particularly intended for old or slow computers and embedded systems. It supports only plain HTML/XHTML (with CSS rendering) and images over HTTP and HTTPS; scripting is ignored entirely. Current versions of Dillo can run on Linux, BSD, macOS, IRIX and Cygwin. Due to its small size, it is a popular choice for lightweight Linux distributions. Dillo is free software, released under the GNU GPL-3.0-or-later.",
+   "missing": false,
+   "qid": "Q754064",
+   "redirects": {},
+   "title": "Dillo",
+   "wikidata": []
+  },
+  "DoD Secure Kiosk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DoD Secure Kiosk (DSK)</b> is a secure, low-cost, thin client-derived, custom-built, web browsing appliance that uses a run-time environment (RTE) instead of an operating system,  to execute only the code it boots from read-only memory (ROM).  It was designed by the Air Force Research Laboratory (AFRL) for low-cost and security, and to need no maintenance or updating.",
+   "missing": false,
+   "qid": "Q21041231",
+   "redirects": {
+    "DoD Secure Kiosk (DSK)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "DoD Secure Kiosk",
+   "wikidata": []
+  },
+  "Dolphin Anty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dolphin</b> (also known as <b>Dolphin Anty</b> or <b>Dolphin{anty}</b>) is a Chromium‑based antidetection web browser that allows creating isolated browser environments with configurable fingerprints.",
+   "missing": false,
+   "qid": "Q136085415",
+   "redirects": {},
+   "title": "Dolphin Anty",
+   "wikidata": []
+  },
+  "Dolphin Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Dolphin Browser</b> is a web browser for the Android and iOS operating systems developed by MoboTap. It was one of the first alternative browsers for the Android platform that introduced support for multi-touch gestures. Dolphin Browser uses its native platform's default browser engine.",
+   "missing": false,
+   "qid": "Q1236423",
+   "redirects": {
+    "Dolphin (browser)": [
+     "Redirects from other capitalisations",
+     "Redirects from other disambiguation"
+    ],
+    "Dolphin (web browser)": [],
+    "Dolphin Browser HD": [],
+    "Dolphin browser": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Dolphin Browser",
+   "wikidata": []
+  },
+  "Dooble": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dooble</b> is a free and open-source web browser that was created to offer improved privacy for users. Currently, Dooble is available for FreeBSD, Haiku, Linux,  macOS, OS/2, and Windows. Dooble uses Qt for its user interface and abstraction from the operating system and processor architecture. As a result, Dooble should be portable to any system that supports OpenSSL, POSIX threads, Qt, SQLite, and other libraries.",
+   "missing": false,
+   "qid": "Q2440124",
+   "redirects": {
+    "Dooble (web browser)": [],
+    "Dooble Web Browser": []
+   },
+   "title": "Dooble",
+   "wikidata": []
+  },
+  "ELinks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ELinks</b> is a text-based web browser for the operating systems DOS, Linux, and Windows. It is free and open-source software with a GNU General Public License (GPL) 2.0 only.",
+   "missing": false,
+   "qid": "Q1151159",
+   "redirects": {
+    "Elinks": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ELinks",
+   "wikidata": []
+  },
+  "Ecosia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ecosia</b> is a search engine and web browser whose profits are used to pursue environmental goals. Ecosia's search results are provided by its own search index, Staan, developed by the co-founded European Search Perspective (EUSP), as well as Google and Microsoft Bing; thus, Ecosia is partly a proxy search engine. In 2025, Ecosia had a global market share of 0.10-0.15%.",
+   "missing": false,
+   "qid": "Q1282139",
+   "redirects": {
+    "Eco Browser": [
+     "Redirects from merges"
+    ],
+    "Ecosa Institute": [
+     "Redirects from moves"
+    ],
+    "Ecosia Browser": [],
+    "Ecosia GmbH": [
+     "Redirects from company names",
+     "Redirects from long names"
+    ],
+    "Ecosia.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Ecosia",
+   "wikidata": [
+    "Ecosia search engine",
+    "ecosia.org"
+   ]
+  },
+  "Epic (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Epic</b> is an Indian proprietary privacy-centric web browser developed by Hidden Reflex using Chromium source code. Epic is always in private browsing mode, and exiting the browser deletes all browser data. The browser's developers claim that Google's tracking code has been removed, and that blocks other companies from tracking the user.",
+   "missing": false,
+   "qid": "Q3519958",
+   "redirects": {
+    "Epic (Web Browser)": [
+     "Redirects from other capitalisations"
+    ],
+    "Epic Browser": [],
+    "Epic Privacy Browser": [],
+    "Epic browser": [],
+    "Hidden Reflex": []
+   },
+   "title": "Epic (web browser)",
+   "wikidata": []
+  },
+  "Eww (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Emacs Web Wowser</b> (a backronym of \"<b>eww</b>\") is a lightweight web browser within the GNU Emacs text editor. Eww can only do basic rendering of HTML; there is no capability for executing JavaScript or handling the intricacies of CSS. It was developed by Lars Magne Ingebrigtsen, who also created the underlying HTML rendering library.",
+   "missing": false,
+   "qid": "Q18508820",
+   "redirects": {
+    "Emacs Web Wowser": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Eww (web browser)",
+   "wikidata": [
+    "EWW",
+    "eww",
+    "GNU Emacs Web Wowser"
+   ]
+  },
+  "Falkon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Falkon</b> (formerly <b>QupZilla</b>) is a free and open-source web browser developed by KDE. It is built on the QtWebEngine, which is a wrapper for the Chromium browser core.",
+   "missing": false,
+   "qid": "Q404293",
+   "redirects": {
+    "QupZilla": [
+     "Redirects from moves"
+    ],
+    "Qupzilla": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Falkon",
+   "wikidata": []
+  },
+  "Firefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mozilla Firefox</b>, or simply <b>Firefox</b>, is a free and open-source web browser developed by the Mozilla Foundation and its subsidiary, the Mozilla Corporation. It uses the Gecko rendering engine to display web pages, which implements current and anticipated web standards. The software is available for Windows, macOS, and Linux systems, as well as a mobile version for Android (see Firefox for Android) and iOS, with unofficial ports for other platforms such as Oracle Solaris and OpenIndiana.",
+   "missing": false,
+   "qid": "Q698",
+   "redirects": {
+    "@firefox": [
+     "Redirects from X usernames"
+    ],
+    "Come back to Firefox": [],
+    "Common Criticisms of Mozilla Firefox": [],
+    "Common criticisms of Mozilla Firefox": [],
+    "Criticisms of Firefox": [
+     "Redirects from short names"
+    ],
+    "Criticisms of Mozilla Firefox": [
+     "Redirects from merges",
+     "Redirects from related words"
+    ],
+    "FireBird (browser)": [],
+    "FireBird (web browser)": [],
+    "FireFox (browser)": [
+     "Redirects from miscapitalisations",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "FireFox (web browser)": [
+     "Redirects from miscapitalisations",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Firebird (browser)": [],
+    "Firebird (web browser)": [],
+    "Firebird Web Browser": [],
+    "Firebird browser": [],
+    "Firebird web browser": [],
+    "Firefo": [
+     "Redirects from misspellings"
+    ],
+    "Firefox (browser)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Firefox (software)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Firefox (web browser)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Firefox Aurora": [],
+    "Firefox Browser": [],
+    "Firefox Day 2006": [],
+    "Firefox Developer Edition": [
+     "Redirects to sections"
+    ],
+    "Firefox ESR": [
+     "Redirects to sections"
+    ],
+    "Firefox Home": [],
+    "Firefox Roadmap": [],
+    "Firefox Sync": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Firefox browser": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Firefox esr": [
+     "Redirects to sections"
+    ],
+    "Firefox for iOS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Firefox for iPhone": [
+     "Redirects from alternative names"
+    ],
+    "Firefox roadmap": [],
+    "Firefox web browser": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Firefox.com": [
+     "Redirects from .com domain names"
+    ],
+    "Firefox.exe": [
+     "Redirects from filenames"
+    ],
+    "Forefox": [
+     "Redirects from misspellings"
+    ],
+    "Frefox": [
+     "Redirects from misspellings"
+    ],
+    "Getfirefox": [],
+    "Getfirefox.com": [],
+    "History of Firefox (Release history)": [],
+    "Kit (mascot)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Market adoption of Mozilla Firefox": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Moz firefox": [],
+    "Mozff": [],
+    "Mozila Firefox": [
+     "Redirects from misspellings"
+    ],
+    "Mozilla FX": [],
+    "Mozilla Fire Fox": [
+     "Redirects from misspellings"
+    ],
+    "Mozilla FireBird": [],
+    "Mozilla FireFox": [
+     "Redirects from other capitalisations"
+    ],
+    "Mozilla Firebird": [
+     "Redirects from alternative names"
+    ],
+    "Mozilla Firefox": [
+     "Redirects from long names"
+    ],
+    "Mozilla Firefox (software)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Mozilla Firefox ESR": [
+     "Redirects to sections"
+    ],
+    "Mozilla Firerfox": [
+     "Redirects from misspellings"
+    ],
+    "Mozilla Phoenix": [
+     "Redirects to sections"
+    ],
+    "Mozilla Weave": [],
+    "Mozilla ff": [
+     "Redirects from short names"
+    ],
+    "Mozilla firebird": [],
+    "Mozilla firefox": [
+     "Redirects from long names",
+     "Redirects from miscapitalisations"
+    ],
+    "Mozilla firefox esr": [
+     "Redirects to sections"
+    ],
+    "Mozilla phoenix": [
+     "Redirects to sections"
+    ],
+    "Mozilla's Firefox": [
+     "Redirects from modifications"
+    ],
+    "Mozilla/browser": [],
+    "Mozillafirefox": [
+     "Redirects from misspellings"
+    ],
+    "Mozzila Firefox": [
+     "Redirects from misspellings"
+    ],
+    "Phoenix (browser)": [],
+    "Phoenix (web browser)": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "Phoenix web browser": [],
+    "Security vulnerabilities in Firefox": [
+     "Redirects to sections"
+    ],
+    "Smart Window": [],
+    "Spread Firefox": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "SpreadFireFox": [],
+    "SpreadFirefox": [
+     "Redirects to sections"
+    ],
+    "Spreadfirefox.com": [],
+    "TenFourFox": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "World Firefox Day 2006": [],
+    "Www.firefox.com": [
+     "Redirects from .com domain names"
+    ]
+   },
+   "title": "Firefox",
+   "wikidata": []
+  },
+  "Firefox Focus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Firefox Focus</b> is a free and open-source privacy-focused mobile browser by Mozilla, based on Firefox. It is available for Android and iOS smartphones and tablets. Its predecessor, <b>Focus by Firefox</b>, was released in December 2015 as a tracker-blocking application which worked only in conjunction with the Safari mobile browser on iOS. It was developed into a minimalist web browser in 2016 but retained this background blocking functionality.\nThe Android version of the browser was first released in June 2017 and was downloaded over one million times in the first month. As of January 2017, it was available in 27 languages. The version released for German-speaking countries has telemetry disabled and is named <b>Firefox Klar</b>  to avoid ambiguity with the German news magazine <i>FOCUS</i>.",
+   "missing": false,
+   "qid": "Q31020870",
+   "redirects": {
+    "Firefox Klar": []
+   },
+   "title": "Firefox Focus",
+   "wikidata": []
+  },
+  "Firefox for Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Firefox for Android</b> is a web browser developed by Mozilla for Android smartphones and tablet computers. As with its desktop version, it uses the Gecko layout engine, and supports features such as synchronization with Firefox Sync, and add-ons.",
+   "missing": false,
+   "qid": "Q550315",
+   "redirects": {
+    "Fennec (browser)": [],
+    "Fennec (web browser)": [],
+    "Fennec Browser": [],
+    "Fennix": [],
+    "Firefox Daylight": [],
+    "Firefox Lite": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Firefox Mobile": [],
+    "Firefox Rocket": [],
+    "Firefox for Mobile": [
+     "Redirects from other capitalisations"
+    ],
+    "Firefox for mobile": [
+     "Redirects from moves"
+    ],
+    "Firefox mobile": [],
+    "IronFox": [
+     "Redirects to sections"
+    ],
+    "Mobile Firefox": [],
+    "Mozilla Fennec": []
+   },
+   "title": "Firefox for Android",
+   "wikidata": [
+    "Fennec",
+    "Mozilla Fennec",
+    "Firefox for mobile",
+    "Firefox mobile",
+    "Firefox for Mobile",
+    "Firefox Daylight",
+    "Fenix"
+   ]
+  },
+  "Flock (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flock</b> is a discontinued web browser that specialized in providing social networking and Web 2.0 facilities built into its user interface.\nEarlier versions of Flock used the Gecko HTML rendering engine by Mozilla.\nVersion 2.6.2, released on January 27, 2011, was the last version based on Mozilla Firefox.\nStarting with version 3, Flock was based on Chromium and so used the WebKit rendering engine.\nFlock was available as a free download, and supported Microsoft Windows, Mac OS X and, at one time, Linux as well.",
+   "missing": false,
+   "qid": "Q488886",
+   "redirects": {
+    "Flock (Web browser)": [
+     "Redirects from other capitalisations"
+    ],
+    "Flock (browser)": [],
+    "Flock (engine browser)": [],
+    "Flock (software)": [],
+    "Flock Browser": [],
+    "Flock Gloss Edition": [],
+    "Flock browser": [],
+    "Flock web": [],
+    "Flock, Inc.": [
+     "Redirects from alternative names"
+    ],
+    "Flock.com": [],
+    "Sulfur Grackle": []
+   },
+   "title": "Flock (web browser)",
+   "wikidata": []
+  },
+  "Floorp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Floorp</b> is a free and open-source Japanese web browser based on Firefox, with an emphasis on UI customization and impute options. Its first version was released on 22 August 2021. There are official releases for Linux, macOS, and Windows. As of 28 August 2026 there is a mobile version for iOS and iPadOS called Floorp for iOS based on Firefox for iOS currently in beta.",
+   "missing": false,
+   "qid": "Q111893936",
+   "redirects": {
+    "Floorp version history": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Floorp",
+   "wikidata": [
+    "Floorp Web Browser"
+   ]
+  },
+  "Flow (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flow</b> is a web browser with a proprietary browser engine intended for low-power devices or embedded systems, such as the Raspberry Pi.",
+   "missing": false,
+   "qid": "Q106362772",
+   "redirects": {
+    "Ekioh": [
+     "Redirects from company names",
+     "Redirects to subtopics"
+    ],
+    "Flow (browser engine)": [
+     "Redirects from other disambiguation"
+    ],
+    "Flow (browser)": [
+     "Redirects from other disambiguation"
+    ],
+    "Flow browser": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Flow (web browser)",
+   "wikidata": [
+    "Flow Browser"
+   ]
+  },
+  "Fresco (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "ANT <b>Fresco</b> was a proprietary, embedded web browser produced by ANT Software Limited, a software development firm headquartered in Cambridge, United Kingdom. Fresco was superseded by Galio in 2004.",
+   "missing": false,
+   "qid": "Q5502903",
+   "redirects": {},
+   "title": "Fresco (web browser)",
+   "wikidata": []
+  },
+  "GNOME Web": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNOME Web</b>, called <b>Epiphany</b> until 2012 and still known by that code name, is a free and open-source web browser based on the GTK port of Apple's WebKit rendering engine, called WebKitGTK. It is developed by the GNOME project for GNOME on Linux. It is the default and official web browser of GNOME, and part of the GNOME Core Applications. It also runs on BSD and has been ported to Haiku.",
+   "missing": false,
+   "qid": "Q167784",
+   "redirects": {
+    "Epiphany (GNOME)": [
+     "Redirects from moves"
+    ],
+    "Epiphany (browser)": [],
+    "Epiphany (software)": [
+     "Redirects from moves"
+    ],
+    "Epiphany (web browser)": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Epiphany Browser": [],
+    "Epiphany browser": [],
+    "Epiphany-extensions": [
+     "Redirects from alternative spellings",
+     "Redirects from subtopics"
+    ],
+    "GNOME Epiphany": [],
+    "GNOME Epiphany (browser)": [],
+    "GNOME Web (browser)": [],
+    "GNOME Web (web browser)": [],
+    "Gnome Web": [
+     "Redirects from moves"
+    ],
+    "Web (web browser)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "GNOME Web",
+   "wikidata": []
+  },
+  "GNU IceCat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNU IceCat</b>, formerly known as <b>GNU IceWeasel</b>, is a version of the Mozilla Firefox web browser distributed by the GNU Project that exclusively comprises free software. Its official releases were compatible with Linux, Windows, Android and macOS. Currently, official releases of IceCat are being distributed only through GNU Guix.",
+   "missing": false,
+   "qid": "Q2009630",
+   "redirects": {
+    "GNU IceWeasel": [
+     "Redirects from former names"
+    ],
+    "GNUzilla": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnu icecat": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnuzilla": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Ice Weasel": [],
+    "IceWeasle": [],
+    "Iceweasle": [],
+    "Weaselgate": []
+   },
+   "title": "GNU IceCat",
+   "wikidata": [
+    "GNU IceWeasel",
+    "IceCat",
+    "Icecat",
+    "GNUzilla",
+    "IceWeasel"
+   ]
+  },
+  "Galeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Galeon</b> is a discontinued Gecko-based web browser that was created by Marco Pesenti Gritti with the goal of delivering a consistent browsing experience to GNOME desktop environment. It gained some popularity in the early 2000s due to its speed, flexibility in configuration and features.",
+   "missing": false,
+   "qid": "Q174613",
+   "redirects": {
+    "Galeon (web browser)": [],
+    "Galeon Browser": []
+   },
+   "title": "Galeon",
+   "wikidata": []
+  },
+  "Gazelle (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gazelle</b> was a research web browser project by Microsoft Research, first announced in early 2009. The central notion of the project was to apply operating system (OS) principles to browser construction. In particular, the browser had a secure kernel, modeled after an OS kernel, and various web sources run as separate \"principals\" above that, similar to user space processes in an OS. The goal of doing this was to prevent bad code from one web source to affect the rendering or processing of code from other web sources. Browser plugins are also managed as principals.",
+   "missing": false,
+   "qid": "Q1496637",
+   "redirects": {
+    "Gazelle (browser)": []
+   },
+   "title": "Gazelle (web browser)",
+   "wikidata": []
+  },
+  "Ghostzilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ghostzilla</b> is a discontinued open source web browser for Microsoft Windows based on Mozilla Application Suite 1.0.1. It ran the browser inside the window space of another application (e.g. in Microsoft Outlook), where the page was then made to look like the content in an email. When moving the cursor out of the window, the browser subsequently disappeared.",
+   "missing": false,
+   "qid": "Q1977468",
+   "redirects": {
+    "Ghostfox": [],
+    "InstaBrowser": [],
+    "Ninja Browser": []
+   },
+   "title": "Ghostzilla",
+   "wikidata": []
+  },
+  "Google Chrome": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Google Chrome</b> is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Linux, macOS, iOS, iPadOS, and Android were later released, and Chrome became the default browser on Android devices. It is also the main component of ChromeOS, on which it serves as the platform for web applications.",
+   "missing": false,
+   "qid": "Q777",
+   "redirects": {
+    ".crx": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    "@googlechrome": [
+     "Redirects from X usernames"
+    ],
+    "Chrome (Google)": [
+     "Redirects from predictable disambiguation"
+    ],
+    "Chrome (browser)": [
+     "Redirects from predictable disambiguation"
+    ],
+    "Chrome (web browser)": [
+     "Redirects from predictable disambiguation"
+    ],
+    "Chrome By Google": [
+     "Redirects from alternative names"
+    ],
+    "Chrome Canary": [
+     "Redirects to sections"
+    ],
+    "Chrome Extensions": [
+     "Redirects to sections"
+    ],
+    "Chrome browser": [
+     "Redirects from alternative names"
+    ],
+    "Chrome extension": [
+     "Redirects to sections"
+    ],
+    "Chrome for Android": [
+     "Redirects to sections"
+    ],
+    "Chrome google": [
+     "Redirects from modifications"
+    ],
+    "Chrome software": [],
+    "Chrome web browser": [],
+    "Chrome.com": [
+     "Redirects from .com domain names"
+    ],
+    "Chrome.exe": [
+     "Redirects from filenames"
+    ],
+    "Chrome.google.com": [
+     "Redirects from .com domain names"
+    ],
+    "Extension (Google Chrome)": [
+     "Redirects to sections"
+    ],
+    "GChrome": [],
+    "Google Browser": [],
+    "Google Chrome 4": [],
+    "Google Chrome Beta": [],
+    "Google Chrome Canary": [
+     "Redirects to sections"
+    ],
+    "Google Chrome Extension": [
+     "Redirects to sections"
+    ],
+    "Google Chrome Extensions": [
+     "Redirects from moves"
+    ],
+    "Google Chrome Extensions Gallery": [
+     "Redirects to sections"
+    ],
+    "Google Chrome browser": [
+     "Redirects from alternative names"
+    ],
+    "Google Chrome extension": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Google Chrome extensions": [
+     "Redirects from moves"
+    ],
+    "Google Chrome for Android": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Google Chrome for IOS": [
+     "Redirects to sections"
+    ],
+    "Google Chrome for iOS": [
+     "Redirects to sections"
+    ],
+    "Google Tone": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Google chrome": [
+     "Redirects from miscapitalisations"
+    ],
+    "Google chrome 5": [],
+    "Googlechrome": [
+     "Redirects from misspellings"
+    ],
+    "Incognito mode": [
+     "Redirects connected to a Wikidata item",
+     "Redirects mentioned in hatnotes",
+     "Redirects to sections"
+    ],
+    "Manifest V2": [
+     "Redirects to sections"
+    ],
+    "Manifest V3": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Manifest v3": [],
+    "Offline Dinosaur Game": [
+     "Redirects to related topics"
+    ],
+    "Omnibox": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "PDFium": [
+     "Redirects from products",
+     "Redirects to sections"
+    ],
+    "Password management in Google Chrome": [
+     "Redirects to sections"
+    ],
+    "Privacy concerns regarding Google Chrome": [
+     "Redirects to sections"
+    ],
+    "Privacy concerns with Google Chrome": [
+     "Redirects to sections"
+    ],
+    "RLZ": [
+     "Redirects to sections"
+    ],
+    "Sad Tab": [
+     "Redirects to sections"
+    ],
+    "Security features of Google Chrome": [
+     "Redirects to sections"
+    ],
+    "Security vulnerabilities in Google Chrome": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Google Chrome",
+   "wikidata": [
+    "Chrome"
+   ]
+  },
+  "Grail (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Grail</b> was a free extensible multi-platform web browser written in the Python programming language. The project was started in August 1995, with its first public release in November of that year. The last official release was version 0.6 in 1999.",
+   "missing": false,
+   "qid": "Q5593484",
+   "redirects": {
+    "Grail (Web Browser)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Grail (web browser)",
+   "wikidata": []
+  },
+  "GrapheneOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GrapheneOS</b> (<span></span>) is an open-source mobile operating system focused on security and privacy, available for Google Pixel and some Motorola devices, including smartphones, tablets, and foldables. It is built on the Android Open Source Project (AOSP) and was first released in 2016.",
+   "missing": false,
+   "qid": "Q85764357",
+   "redirects": {
+    "Android Hardening": [
+     "Redirects from former names"
+    ],
+    "Android Hardening project": [
+     "Redirects from former names"
+    ],
+    "AndroidHardening": [
+     "Redirects from former names"
+    ],
+    "Attestation.app": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Daniel Micay": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from people"
+    ],
+    "GmsCompat": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "Graphene OS": [
+     "Redirects from misspellings"
+    ],
+    "GrapheneOS Auditor": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "GrapheneOS Foundation": [],
+    "GrapheneOS GmsCompat": [],
+    "GrapheneOS Sandboxed Google Play": [],
+    "GrapheneOS Sandboxed Google Play services": [],
+    "GrapheneOS Vanadium": [
+     "Redirects to embedded anchors"
+    ],
+    "Hardened malloc": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Sandboxed Google Play": [
+     "Redirects to sections"
+    ],
+    "Sandboxed Google Play services": [
+     "Redirects to sections"
+    ],
+    "Vanadium (browser)": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium (software)": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium (web browser)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "Vanadium Browser": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium browser": [
+     "Redirects to embedded anchors"
+    ],
+    "Vanadium.app": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "GrapheneOS",
+   "wikidata": [
+    "Android Hardening project",
+    "AndroidHardening project"
+   ]
+  },
+  "GreenBrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GreenBrowser</b> is a discontinued freeware web browser based on Internet Explorer's core. GreenBrowser is based upon the Trident rendering engine used in Internet Explorer.",
+   "missing": false,
+   "qid": "Q1187751",
+   "redirects": {
+    "Green Browser": []
+   },
+   "title": "GreenBrowser",
+   "wikidata": []
+  },
+  "HotJava": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HotJava</b> (later called <b>HotJava Browser</b> to distinguish it from HotJava Views) was a modular, extensible web browser from Sun Microsystems implemented in Java. It was the first browser to support Java applets, and was Sun's demonstration platform for the then-new technology. It has since been discontinued and is no longer supported. Furthermore, the Sun Download Center was taken down on July 31, 2011, and the download link on the official site points to a placeholder page saying so.",
+   "missing": false,
+   "qid": "Q1358512",
+   "redirects": {
+    "Hot JAVA": [],
+    "HotJava Browser": [],
+    "Hotjava": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "HotJava",
+   "wikidata": []
+  },
+  "IBM Home Page Reader": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Home Page Reader</b> (<b>HPR</b>) was a computer program, a self-voicing web browser designed for people who are blind. It was developed by IBM from the work of Chieko Asakawa at IBM Japan.",
+   "missing": false,
+   "qid": "Q5968853",
+   "redirects": {
+    "Home Page Reader": [],
+    "IBM HPR": [],
+    "IBM Homepage Reader": []
+   },
+   "title": "IBM Home Page Reader",
+   "wikidata": []
+  },
+  "IBM WebExplorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IBM WebExplorer</b> was an early web browser designed at IBM facilities in the Research Triangle Park for OS/2.",
+   "missing": false,
+   "qid": "Q867016",
+   "redirects": {
+    "IBM Web Explorer": [],
+    "Web Explorer": [],
+    "WebExplorer": []
+   },
+   "title": "IBM WebExplorer",
+   "wikidata": []
+  },
+  "IBrowse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IBrowse</b> is a MUI-based web browser for the Amiga range of computers and was a rewritten follow-on to Amiga Mosaic, one of the first web browsers for the Amiga Computer. IBrowse was originally developed for the now-defunct company Omnipresence. The original author has since continued development of IBrowse.",
+   "missing": false,
+   "qid": "Q1047428",
+   "redirects": {
+    "IBrowse (web browser)": [],
+    "IBrowse web browser": []
+   },
+   "title": "IBrowse",
+   "wikidata": []
+  },
+  "ICab": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>iCab</b> is a web browser for MacOS and Classic Mac OS by Alexander Clauss, derived from Crystal Atari Browser (CAB) for Atari TOS compatible computers. It was one of the few browsers still updated for the classic Mac OS prior to that version being discontinued after version 3.0.5 in 2008; Classilla was the last browser that was maintained for that OS but it was discontinued in 2021.",
+   "missing": false,
+   "qid": "Q284497",
+   "redirects": {},
+   "title": "ICab",
+   "wikidata": []
+  },
+  "Internet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internet Explorer</b> (formerly <b>Microsoft Internet Explorer</b> and <b>Windows Internet Explorer</b>, commonly abbreviated as <b>IE</b> or <b>MSIE</b>) is  a retired series of graphical web browsers developed by Microsoft that were used in the Windows line of operating systems. While IE has been discontinued on most Windows editions, it remains supported on certain editions of Windows, such as Windows 10 LTSB/LTSC. Starting in 1995, it was first released as part of the add-on package Plus! for Windows 95 that year. Later versions were available as free downloads or in-service packs and included in the original equipment manufacturer (OEM) service releases of Windows 95 and later versions of Windows. Microsoft spent over <span>US$100 million</span> per year on Internet Explorer in the late 1990s, with over 1,000 people involved in the project by 1999. In 2015, Microsoft Edge was released to succeed Internet Explorer 11 as Microsoft's primary web browser. New feature development for Internet Explorer was discontinued the following year, and support for the browser officially ended on June 15, 2022, for Windows 10 Semi-Annual Channel (SAC) editions.",
+   "missing": false,
+   "qid": "Q1575",
+   "redirects": {
+    "Common criticisms of Internet Explorer": [
+     "Redirects to sections"
+    ],
+    "Criticism of Internet Explorer": [
+     "Redirects to sections"
+    ],
+    "Criticisms of Internet Explorer": [
+     "Redirects to sections"
+    ],
+    "Criticisms of internet explorer": [
+     "Redirects to sections"
+    ],
+    "Features of Internet Explorer": [],
+    "Features of internet explorer": [
+     "Redirects from other capitalisations"
+    ],
+    "IE browser": [
+     "Redirects from abbreviations"
+    ],
+    "Iexplore": [
+     "Redirects from filenames"
+    ],
+    "Iexplore.exe": [
+     "Redirects from filenames"
+    ],
+    "Iexplorer": [],
+    "Iexplorer.exe": [
+     "Redirects from incorrect names"
+    ],
+    "InnerHTML": [
+     "Redirects to sections"
+    ],
+    "Innerhtml": [
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Internet explorer": [
+     "Redirects from miscapitalisations"
+    ],
+    "InternetExplorer": [],
+    "Internetexplorer": [],
+    "Internex": [],
+    "Intranet Explorer": [],
+    "M.S.I.E.": [],
+    "MS IE": [],
+    "MS Internet Explorer": [],
+    "MSIE": [
+     "Redirects from abbreviations"
+    ],
+    "MSIE (web browser)": [],
+    "MicroSoft Internet Explorer": [
+     "Redirects from modifications"
+    ],
+    "Microsoft IE": [],
+    "Microsoft Internet Explorer": [
+     "Redirects from former names"
+    ],
+    "Security vulnerabilities in Internet Explorer": [
+     "Redirects to sections"
+    ],
+    "StopIE": [
+     "Redirects to sections"
+    ],
+    "Stopie": [
+     "Redirects to sections"
+    ],
+    "WinINET": [
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "WinInet": [
+     "Redirects to sections"
+    ],
+    "Windows Internet Explorer": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Wininet": [
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Internet Explorer",
+   "wikidata": [
+    "Internet Jumpstart Kit",
+    "Windows IE",
+    "MS IE"
+   ]
+  },
+  "Internet Explorer Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internet Explorer Mobile</b> (formerly named <b>Pocket Internet Explorer</b>; later called <b>IE Mobile</b>) was a mobile version of Internet Explorer developed by Microsoft, based on versions of the MSHTML (Trident) layout engine. IE Mobile comes loaded by default with Windows Phone, Windows Mobile, and Windows CE. Later versions of Internet Explorer Mobile (since Windows Phone 8) are based on the desktop version of Internet Explorer. Older versions, however, called Pocket Internet Explorer (found on Windows Phone 7 and Windows Mobile), are not based on the same layout engine.",
+   "missing": false,
+   "qid": "Q1140503",
+   "redirects": {
+    "IE CE": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "IE Mobile": [
+     "Redirects from initialisms"
+    ],
+    "IEMobile": [
+     "Redirects from initialisms",
+     "Redirects from misspellings"
+    ],
+    "Microsoft Pocket Internet Explorer": [
+     "Redirects from alternative names"
+    ],
+    "Mobile ie": [
+     "Redirects from alternative names",
+     "Redirects from miscapitalisations"
+    ],
+    "Pocket IE": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Pocket Internet Explorer": [
+     "Redirects from alternative names"
+    ],
+    "PocketIE": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Internet Explorer Mobile",
+   "wikidata": []
+  },
+  "Internet Explorer for Mac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internet Explorer for Mac</b> (also referred to as <b>Internet Explorer for Macintosh</b>, <b>Internet Explorer Macintosh Edition</b>, <b>Internet Explorer:mac</b> or <b>IE:mac</b>) is a discontinued proprietary web browser developed by Microsoft for the Macintosh platform to browse web pages. Initial versions were developed from the same code base as Internet Explorer for Windows. Later versions diverged, particularly with the release of version 5, which included the fault-tolerant and highly standards-compliant Tasman layout engine.",
+   "missing": false,
+   "qid": "Q1373946",
+   "redirects": {
+    "Explorer for Mac": [],
+    "IE for Mac": [
+     "Redirects from short names"
+    ],
+    "IE for mac": [],
+    "IE/Mac": [],
+    "Internet Explorer for MAC": [
+     "Redirects from other capitalisations"
+    ],
+    "Internet Explorer for Mac OS": [],
+    "Internet Explorer for Mac OS X": [
+     "Redirects from moves"
+    ],
+    "Internet Explorer for MacOS": [
+     "Redirects from moves"
+    ],
+    "Internet Explorer for Macintosh": [
+     "Redirects from alternative names"
+    ],
+    "Internet Explorer for mac": [
+     "Redirects from other capitalisations"
+    ],
+    "Internet Explorer for macOS": [
+     "Redirects from moves"
+    ],
+    "Internet Explorer:mac": [
+     "Redirects from alternative names"
+    ],
+    "Mac IE5": [
+     "Redirects from abbreviations",
+     "Redirects to sections"
+    ],
+    "Mac ie": [],
+    "MacIE 5": [
+     "Redirects from abbreviations",
+     "Redirects to sections"
+    ],
+    "Macintosh Internet Explorer": [],
+    "Microsoft Internet Explorer for Macintosh": []
+   },
+   "title": "Internet Explorer for Mac",
+   "wikidata": [
+    "Internet Explorer for Macintosh",
+    "Internet Explorer Macintosh Edition",
+    "Internet Explorer:mac",
+    "IE:mac"
+   ]
+  },
+  "Iris Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Iris Browser</b> is a discontinued web browser for Windows Mobile smartphones and personal digital assistants (PDAs) developed by the Torch Mobile company. The first version was released in 2008. It was one of the first mobile browsers to score a perfect 100 on the Acid3 test.",
+   "missing": false,
+   "qid": "Q3511904",
+   "redirects": {
+    "Torch Mobile Iris": [],
+    "Torch Mobile Iris Browser": []
+   },
+   "title": "Iris Browser",
+   "wikidata": []
+  },
+  "JioSphere": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JioSphere Browser</b> (formerly <b>JioPages</b>) is a web browser developed by Jio Platforms, a subsidiary of Reliance Industries Limited, an Indian multinational conglomerate. The browser is designed to provide a localized and integrated internet browsing experience for users, particularly within the Jio digital ecosystem. It is available for multiple platforms, including mobile devices and smart TVs.",
+   "missing": false,
+   "qid": "Q137942223",
+   "redirects": {
+    "Jio Sphere": []
+   },
+   "title": "JioSphere",
+   "wikidata": []
+  },
+  "K-Meleon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>K-Meleon</b> is a free and open-source, lightweight web browser for Microsoft Windows XP. It uses the native Windows API to create its user interface. Early versions of K-Meleon rendered web pages with Gecko, Mozilla's browser layout engine, which Mozilla's browser Firefox and its email client Thunderbird also use. Current versions of K-Meleon use the Goanna layout engine, a fork of Gecko created for the browser Pale Moon. K-Meleon became a popular Windows browser and was available as an optional default browser in Europe via BrowserChoice.eu.",
+   "missing": false,
+   "qid": "Q734038",
+   "redirects": {
+    "K Meleon": [],
+    "K-Meleon Browser": [],
+    "K-MeleonCCF": [],
+    "K-Ninja": [],
+    "K-meleon": [
+     "Redirects from other capitalisations"
+    ],
+    "K-ninja": [],
+    "Kmeleon": []
+   },
+   "title": "K-Meleon",
+   "wikidata": []
+  },
+  "Kazehakase": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kazehakase</b> (Japanese: Dr. Wind<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">風博士</span></span>, <span title=\"Hepburn transliteration\"><i lang=\"ja-Latn\">kaze hakase</i></span>)</span>) is a discontinued web browser for Unix-like operating systems that uses the GTK+ libraries. Kazehakase embeds the Gecko layout engine as well as GTK+ WebKit.",
+   "missing": false,
+   "qid": "Q1326035",
+   "redirects": {
+    "Kazehakase Browser": []
+   },
+   "title": "Kazehakase",
+   "wikidata": []
+  },
+  "KidZui": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KidZui</b> was a web browser designed for children developed by KidZui, Inc. The KidZui browser used a Zooming User Interface paradigm to make browsing easier for children. Search results appeared as scaled-down images of websites, videos, and pictures that children click on to zoom in and see the content. Children can also browse by category without typing search terms. The KidZui browser did not access the open Internet. KidZui uses teachers and parents to screen content and maintains a database of approved URLs. The KidZui browser could only access URLs in the approved database.  Children built avatars called Zuis to represent themselves online. They earned points for web browsing and used points to gain levels and buy clothes and accessories for their Zuis. Children could share KidZui content with friends online. To add a friend online, children needed to know the friends Zui name.  There was no online directory of Zui names, so children needed to get their friends Zui names offline in order to add them.  Friends also needed to be approved by parents before they become available in the browser. KidZui also tracked children's Internet usage and sends reports to their parents on what their children looked at online.",
+   "missing": false,
+   "qid": "Q6404413",
+   "redirects": {
+    "Kidzui": [
+     "Redirects from other capitalisations"
+    ],
+    "ZuiTube": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "KidZui",
+   "wikidata": []
+  },
+  "Konqueror": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Konqueror</b> is a free and open-source web browser and file manager that provides web access and file-viewer functionality for file systems (such as local files, files on a remote FTP server and files in a disk image). It forms a core part of the KDE Software Compilation. Developed by volunteers, Konqueror can run on most Unix-like operating systems. The KDE community licenses and distributes Konqueror under GNU GPL-2.0-or-later.",
+   "missing": false,
+   "qid": "Q178565",
+   "redirects": {
+    "Embedded Konqueror": [],
+    "Froglogic": [],
+    "Harri Porten": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "KDE's JavaScript engine": [],
+    "KGet": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to embedded anchors",
+     "Redirects to related topics",
+     "Redirects with short description"
+    ],
+    "KJS (JavaScript engine)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to related topics"
+    ],
+    "KJS (KDE)": [
+     "Redirects from moves",
+     "Redirects to related topics"
+    ],
+    "KJS (software)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "KWget": [],
+    "Kget": [
+     "Redirects from other capitalisations"
+    ],
+    "Konqeror": [
+     "Redirects from misspellings"
+    ],
+    "Konquerer": [
+     "Redirects from misspellings"
+    ],
+    "Konqueror Embedded": [
+     "Redirects to sections"
+    ],
+    "Kwget": []
+   },
+   "title": "Konqueror",
+   "wikidata": []
+  },
+  "Kuniao Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kuniao Browser</b> (Chinese: <span lang=\"zh\">酷鸟浏览器</span>) is a web browser developed by Beijing Jutianneng Culture Media Co, Ltd. It allowed users within mainland China to view filtered versions of certain websites normally blocked by the Great Firewall.",
+   "missing": false,
+   "qid": "Q123291501",
+   "redirects": {},
+   "title": "Kuniao Browser",
+   "wikidata": []
+  },
+  "Kylo (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kylo</b> is a discontinued open-source web browser developed by Hillcrest Labs for Microsoft Windows and Mac OS X. Initially released in 2010, the browser features a 10-foot user interface, with large fonts and buttons that make it easy to see from across the room, making it especially suitable for use with a home theater PC connected directly to a high-definition television.",
+   "missing": false,
+   "qid": "Q1593658",
+   "redirects": {},
+   "title": "Kylo (web browser)",
+   "wikidata": []
+  },
+  "Ladybird (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ladybird</b> is an open-source web browser licensed under the BSD 2-Clause License. It is developed by the <b>Ladybird Browser Initiative</b>, a nonprofit organization focused solely on development of the browser. The initiative is funded entirely through donations, with Cloudflare, FUTO, Shopify, Proton and 37signals among its sponsors.",
+   "missing": false,
+   "qid": "Q114127561",
+   "redirects": {
+    "Ladybird (browser)": [
+     "Redirects from other disambiguation"
+    ],
+    "Ladybird Browser Initiative": [],
+    "Ladybird browser": []
+   },
+   "title": "Ladybird (web browser)",
+   "wikidata": []
+  },
+  "LibreWolf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LibreWolf</b> is a free and open-source fork of Firefox, with an emphasis on privacy and security. It is licensed under the MPL 2.0.",
+   "missing": false,
+   "qid": "Q105623664",
+   "redirects": {
+    "Librewolf": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "LibreWolf",
+   "wikidata": []
+  },
+  "Line Mode Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Line Mode Browser</b> (also known as <b>LMB</b>, <b>WWWLib</b>, or just <b>www</b>) is the second web browser ever created.\nThe browser was the first demonstrated to be portable to several different operating systems.\nOperated from a simple command-line interface, it could be widely used on many computers and computer terminals throughout the Internet.\nThe browser was developed starting in 1990, and then supported by the World Wide Web Consortium (W3C) as an example and test application for the libwww library.",
+   "missing": false,
+   "qid": "Q1826369",
+   "redirects": {
+    "CERN Line Mode Browser": [],
+    "Cern Line": [],
+    "Line Mode browser": [
+     "Redirects from other capitalisations"
+    ],
+    "Line mode browser": [
+     "Redirects from other capitalisations"
+    ],
+    "Line-Mode Browser": [
+     "Redirects from other capitalisations"
+    ],
+    "Line-mode browser": [],
+    "Nexus (browser)": [],
+    "WWW - The Libwww Line Mode Browser": []
+   },
+   "title": "Line Mode Browser",
+   "wikidata": [
+    "LMB",
+    "WWWLib",
+    "www"
+   ]
+  },
+  "Links (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Links</b> is a free software text and graphical web browser with a pull-down menu system. It renders complex pages, has partial HTML 4.0 support (including tables, frames, and support for UTF-8), supports color and monochrome terminals, and allows horizontal scrolling.",
+   "missing": false,
+   "qid": "Q608910",
+   "redirects": {
+    "Links (browser)": [],
+    "Links 2": [],
+    "Links2": []
+   },
+   "title": "Links (web browser)",
+   "wikidata": []
+  },
+  "List of Plan 9 applications": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "This is a <b>list of Plan 9 programs</b>. Many of these programs are very similar to the UNIX programs with the same name, others are to be found only on Plan 9. Others again share only the name, but have a different behaviour.",
+   "missing": false,
+   "qid": "Q6917630",
+   "redirects": {
+    "List of Plan 9 programs": [
+     "Redirects from moves"
+    ],
+    "Mothra (web browser)": [
+     "Redirects to sections",
+     "Redirects with history"
+    ]
+   },
+   "title": "List of Plan 9 applications",
+   "wikidata": []
+  },
+  "Lunascape": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lunascape</b> is a web browser developed by Lunascape Corporation in Tokyo, Japan. It is unusual in that it contains three rendering engines: Gecko (used in Mozilla Firefox), WebKit (used in Apple's Safari), and Trident (used in Microsoft Internet Explorer). The user can switch between layout engines seamlessly.",
+   "missing": false,
+   "qid": "Q1049180",
+   "redirects": {
+    "Lunascape (browser)": [],
+    "Lunascape (web browser)": []
+   },
+   "title": "Lunascape",
+   "wikidata": []
+  },
+  "MacWWW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MacWWW</b>, also known as <b>Samba</b>, is an early minimalist web browser from 1992 meant to run on Macintosh computers. It was the first web browser for the classic Mac OS platform, the first for any non-Unix operating system, and the only browser ever released that supported System 6. MacWWW tried to emulate the design of WorldWideWeb. Unlike modern browsers it opened each link in a new window only after a double-click. It was a commercial product from CERN and cost 50 European Currency Units.",
+   "missing": false,
+   "qid": "Q838371",
+   "redirects": {
+    "Macwww": [
+     "Redirects from other capitalisations"
+    ],
+    "Samba (web browser)": []
+   },
+   "title": "MacWWW",
+   "wikidata": [
+    "Samba"
+   ]
+  },
+  "MacWeb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MacWeb</b> is an early, now discontinued classic Mac OS-only web browser for 68k and PowerPC Apple Macintosh computers, developed by TradeWave (formerly EINet) between 1994 and 1996.",
+   "missing": false,
+   "qid": "Q17042513",
+   "redirects": {},
+   "title": "MacWeb",
+   "wikidata": []
+  },
+  "Maxthon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Maxthon</b> (Chinese: <span lang=\"zh-Hans\">傲游浏览器</span>, formerly named <i>MyIE2</i>) is a freeware web browser, created by Jeff Chen in Singapore. It is available for Windows, macOS, Linux, and as <i>Maxthon Mobile</i> for Android, iOS, and Windows Phone 8. Since version 6, Maxthon is based on Chromium.",
+   "missing": false,
+   "qid": "Q491674",
+   "redirects": {
+    "Maxthon (browser)": [],
+    "Maxthon Browser": [],
+    "Maxthon Cloud": [],
+    "Maxthon Cloud Browser": [],
+    "Maxthon International Ltd": [],
+    "Maxthon2": [],
+    "MyIE2": []
+   },
+   "title": "Maxthon",
+   "wikidata": []
+  },
+  "Mercury Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mercury Browser</b> is a discontinued freeware mobile browser for Android, developed by iLegendSoft. It was formerly available for iOS, but in 2017, it was removed from the App Store.",
+   "missing": false,
+   "qid": "Q20714547",
+   "redirects": {},
+   "title": "Mercury Browser",
+   "wikidata": []
+  },
+  "Meta Quest Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Meta Quest Browser</b>, known until 2024 as <b>Oculus Browser</b>, is a web browser developed by Meta Platforms for use on the Oculus Quest and its successor devices (Quest 2, Quest Pro, Quest 3), all of which use the Android operating system. It is based on Chromium, which uses Blink, a derivative of WebKit.",
+   "missing": false,
+   "qid": "Q124759106",
+   "redirects": {
+    "Oculus Browser": [
+     "Redirects from moves"
+    ],
+    "Quest Browser": []
+   },
+   "title": "Meta Quest Browser",
+   "wikidata": [
+    "Oculus Browser"
+   ]
+  },
+  "MicroB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MicroB</b> <span></span> was a mobile web browser developed by Nokia for use in smartphones and mobile devices that run the Maemo operating system. The browser is Mozilla-based and uses the Gecko layout engine.",
+   "missing": false,
+   "qid": "Q6839093",
+   "redirects": {},
+   "title": "MicroB",
+   "wikidata": []
+  },
+  "Microsoft Edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft Edge</b> is a proprietary cross-platform web browser created by Microsoft and based on the Chromium open-source project, superseding Edge Legacy. In Windows 11, Edge is the only browser available from Microsoft. However, a bypass is available to open Internet Explorer.",
+   "missing": false,
+   "qid": "Q133247080",
+   "redirects": {
+    "@MicrosoftEdge": [
+     "Redirects from X usernames"
+    ],
+    "Anaheim (web browser)": [
+     "Redirects from alternative names",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Chredge": [
+     "Redirects from alternative names"
+    ],
+    "Edge (browser)": [
+     "Redirects from predictable disambiguation"
+    ],
+    "Edge (web browser)": [
+     "Redirects from predictable disambiguation"
+    ],
+    "Edge Add-ons Store": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Edge Chromium": [
+     "Redirects from alternative names"
+    ],
+    "Edge browser": [
+     "Redirects from alternative names"
+    ],
+    "Edgium": [
+     "Redirects from alternative names"
+    ],
+    "MS Edge": [
+     "Redirects from initialisms"
+    ],
+    "MSEdge": [
+     "Redirects from initialisms"
+    ],
+    "Microsoft Edge (Chromium)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Microsoft Edge Secure Network": [
+     "Redirects to related topics"
+    ],
+    "Microsoft Edge extensions": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Microsoft Edge for Business": [
+     "Redirects to sections"
+    ],
+    "Microsoft edge": [
+     "Redirects from miscapitalisations"
+    ],
+    "Msedge": [],
+    "Msedge.exe": [
+     "Redirects from filenames"
+    ],
+    "New Edge": [
+     "Redirects from alternative names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Ntp.msn.com": [],
+    "The New Microsoft Edge": [
+     "Redirects from alternative names"
+    ],
+    "Windows Edge": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Microsoft Edge",
+   "wikidata": [
+    "The New Microsoft Edge",
+    "New Edge"
+   ]
+  },
+  "Microsoft Live Labs Deepfish": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Deepfish</b> was an experimental browsing software system for Windows Mobile devices that used a zooming user interface, being developed at Microsoft Live Labs. It aimed to provide a consistent browsing experience on desktops and mobile devices, to display content on the small mobile displays in the same layout as larger displays, and to avoid the need to recode the web-page for small displays.",
+   "missing": false,
+   "qid": "Q6840159",
+   "redirects": {
+    "Deepfish": []
+   },
+   "title": "Microsoft Live Labs Deepfish",
+   "wikidata": []
+  },
+  "MidasWWW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MidasWWW</b> is one of the earliest (now discontinued) web browsers, developed at the Stanford Linear Accelerator Center (SLAC). It ran under Unix and OpenVMS. The last release was version 2.2. The 16 Nov 1992 sources were made available in June 2015 at GitHub.",
+   "missing": false,
+   "qid": "Q3312610",
+   "redirects": {
+    "MidasWWW (web browser)": [],
+    "MidasWWW web browser": [],
+    "Midaswww": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MidasWWW",
+   "wikidata": []
+  },
+  "Midori (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Midori</b> (Japanese: <span lang=\"ja\">緑</span>, <small>lit. </small><span>'</span><span>green</span><span>'</span>) is a free and open-source web browser. In 2019, the Midori project was acquired by the Astian Foundation. After the acquisition, the project became a derivative of the Firefox browser.",
+   "missing": false,
+   "qid": "Q285512",
+   "redirects": {
+    "Astian Foundation": [],
+    "Midori (browser)": [],
+    "Midori browser": [],
+    "Midori web browser": [
+     "Redirects from modifications"
+    ],
+    "Midori-browser.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Midori (web browser)",
+   "wikidata": []
+  },
+  "Minimo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Minimo</b> (from \"Mini Mozilla\") was a project to create a version of the Mozilla web browser for small devices like personal digital assistants and mobile phones.",
+   "missing": false,
+   "qid": "Q1063062",
+   "redirects": {},
+   "title": "Minimo",
+   "wikidata": [
+    "Mozilla Minimo"
+   ]
+  },
+  "Mozilla Application Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Mozilla Application Suite</b> (originally known as <b>Mozilla</b>, marketed as the <b>Mozilla Suite</b>) is a discontinued cross-platform integrated Internet suite. Its development was initiated by Netscape Communications Corporation, before their acquisition by AOL. It was based on the source code of Netscape Communicator. The development was led by the Mozilla Organization from 1998 to 2003, and by the Mozilla Foundation from 2003 to 2006.",
+   "missing": false,
+   "qid": "Q538588",
+   "redirects": {
+    "Mozilla App Suite": [],
+    "Mozilla Navigator": [],
+    "Mozilla Suite": [],
+    "Mozilla Suite browser": [],
+    "Mozilla application suite": [
+     "Redirects from other capitalisations"
+    ],
+    "Mozilla suite": [],
+    "Warpzilla": []
+   },
+   "title": "Mozilla Application Suite",
+   "wikidata": [
+    "Mozilla Suite",
+    "Mozilla"
+   ]
+  },
+  "MultiWeb Internet Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MultiWeb Internet Browser</b> was an early freeware Windows web browser for those with disabilities.",
+   "missing": false,
+   "qid": "Q6934539",
+   "redirects": {},
+   "title": "MultiWeb Internet Browser",
+   "wikidata": []
+  },
+  "NCSA Mosaic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NCSA Mosaic</b>, colloquially <b>Mosaic</b>, is a discontinued web browser that was instrumental in popularizing the World Wide Web and the general Internet during the 1990s. Although not the first web browser (preceded by WorldWideWeb, Erwise, and ViolaWWW), it was the first browser to display images inline with text instead of a separate window.",
+   "missing": false,
+   "qid": "Q381047",
+   "redirects": {
+    "MOSAIC (web browser)": [],
+    "Mosaic (browser)": [],
+    "Mosaic (web browser)": [
+     "Redirects from moves"
+    ],
+    "Mosaic browser": [],
+    "Mosaic web browser": [
+     "Redirects from modifications"
+    ],
+    "Mosaic-CK": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Quarterdeck Mosaic": [],
+    "Spyglass Mosaic": [],
+    "VMS Mosaic": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "X Mosaic": [],
+    "XMosaic": [],
+    "Xmosaic": []
+   },
+   "title": "NCSA Mosaic",
+   "wikidata": [
+    "NCSA Mosaic",
+    "xmosaic"
+   ]
+  },
+  "Naenara (browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Naenara</b> is a North Korean intranet web browser software developed by the Korea Computer Center for use of the national Kwangmyong intranet.",
+   "missing": false,
+   "qid": "Q22907158",
+   "redirects": {
+    "Naenara (browser)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Naenara (web browser)",
+   "wikidata": []
+  },
+  "Naver Whale": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Naver Whale</b> (Korean: <span title=\"Korean-language text\"><span lang=\"ko-Hang\">네이버 웨일</span></span>) is a freeware web browser developed by South Korean technology company Naver Corporation, which is available in English and Korean. It became available on Android on April 13, 2018.",
+   "missing": false,
+   "qid": "Q28699041",
+   "redirects": {
+    "Whale (browser)": [
+     "Redirects from alternative names"
+    ],
+    "Whale (web browser)": [
+     "Redirects from alternative names"
+    ],
+    "Whale browser": [
+     "Redirects from alternative names"
+    ],
+    "Whale web browser": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Naver Whale",
+   "wikidata": [
+    "Whale Browser"
+   ]
+  },
+  "NeoPlanet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NeoPlanet</b> was a Trident-shell graphical web browser initially released in 1997 by New York–based Bigfoot International, Inc. and later maintained and developed by its subsidiary NeoPlanet, Inc.  It was one of the first browsers to be fully skinnable.",
+   "missing": false,
+   "qid": "Q6991832",
+   "redirects": {
+    "Neoplanet": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NeoPlanet",
+   "wikidata": []
+  },
+  "NetCaptor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetCaptor</b> was an Internet Explorer shell that was in development from 1997 to 2005.  It used the Trident layout engine of Internet Explorer in conjunction with additional programmed features to create an alternate browsing experience with a tab-based interface and an expanded feature set.  It was an adware/shareware program, but its developer released a registration key for free public use once development ceased.",
+   "missing": false,
+   "qid": "Q3874949",
+   "redirects": {
+    "Netcaptor": [
+     "Redirects from other capitalisations"
+    ],
+    "SimulBrowse": []
+   },
+   "title": "NetCaptor",
+   "wikidata": []
+  },
+  "NetFront": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetFront Browser</b> is a mobile browser developed by Access Company of Japan. The first version shipped in 1995. They currently have several browser variants, both Chromium-based and WebKit-based.",
+   "missing": false,
+   "qid": "Q595374",
+   "redirects": {
+    "Access NetFront": [],
+    "NF Browser": [],
+    "NF-Browser": [],
+    "NetFront Browser": [
+     "Redirects from long names"
+    ],
+    "Netfront": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NetFront",
+   "wikidata": []
+  },
+  "NetSurf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetSurf</b> is an open-source web browser which uses its own layout engine. Its design goal is to be lightweight and portable. NetSurf provides features including tabbed browsing, bookmarks, and page thumbnailing.",
+   "missing": false,
+   "qid": "Q1185648",
+   "redirects": {
+    "John-Mark Bell": [],
+    "Netsurf": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NetSurf",
+   "wikidata": []
+  },
+  "Netscape Communicator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Netscape Communicator</b> (or <i>Netscape 4</i>) is a discontinued Internet suite produced by Netscape Communications Corporation, and was the fourth major release in the Netscape line of browsers. It was first in beta in 1996 and was released in June 1997. Netscape Communicator addressed the problem of Netscape Navigator 3.x being used as both the name of the suite and the browser contained within it by renaming the suite to Netscape <i>Communicator</i>. It included more groupware features intended to appeal to enterprises.",
+   "missing": false,
+   "qid": "Q1410913",
+   "redirects": {
+    "Netcaster": [],
+    "Netscape 4": [],
+    "Netscape Conference": [],
+    "Netscape Navigator 4": [
+     "Redirects from subtopics"
+    ],
+    "Netscape Netcaster": [],
+    "Netscape communicator": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Netscape Communicator",
+   "wikidata": []
+  },
+  "Netscape Navigator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Netscape Navigator</b> was a brand of web browsers first developed and sold by Netscape Communications Corporation in 1994 that was progressively developed until its discontinuation in the late 1990s before the brand was briefly revived for the release of Netscape Navigator 9 under AOL in 2007. It was the flagship product of the Netscape Communications Corporation and was the dominant web browser in terms of usage share in the 1990s, but by around 2003 its user base had all but disappeared. This was partly because Microsoft bundled Internet Explorer with the Windows operating system.",
+   "missing": false,
+   "qid": "Q235419",
+   "redirects": {
+    "Fortify (Netscape)": [],
+    "Mosaic NetScape": [],
+    "Mosaic Netscape": [
+     "Redirects from former names"
+    ],
+    "Netscape Constellation": [],
+    "Netscape Navigator 4.0": [],
+    "Netscape Navigator Gold": [],
+    "Netscape Navigator4.0": [],
+    "Netscape navigator": [
+     "Redirects from other capitalisations"
+    ],
+    "Netscpae Navigator": [],
+    "Nutscrape Nukevator": [],
+    "Tech-Sense": [],
+    "Tech-Sense Pty. Ltd.": []
+   },
+   "title": "Netscape Navigator",
+   "wikidata": [
+    "Netscape"
+   ]
+  },
+  "Nintendo DS Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Nintendo DS Browser</b> is a port of the Opera 8.5 web browser for use on the Nintendo DS, developed by Opera Software and Nintendo, and sold as a standalone game cartridge. Two versions were sold, one for the original Nintendo DS and one for the Nintendo DS Lite, each with a different Slot-2 memory expansion pack to fit the respective system.",
+   "missing": false,
+   "qid": "Q1071410",
+   "redirects": {
+    "DS Browser": [],
+    "Nintendo DS & DSi Browser": [],
+    "Nintendo DS Memory Expansion Pak": [
+     "Redirects from merges"
+    ],
+    "Nintendo ds browser": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "Nintendo DS Browser",
+   "wikidata": []
+  },
+  "Nokia Browser for Symbian": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nokia Browser for Symbian</b> (formerly known as <b>Web Browser for S60</b>) was the default web browser for the S60 and Symbian mobile phone platform. The browser is based on a port of Apple Inc.'s open-source WebCore and JavaScriptCore frameworks which form the WebKit rendering engine that Apple uses in its Safari Web browser.",
+   "missing": false,
+   "qid": "Q1046944",
+   "redirects": {
+    "Mini Map Browser": [],
+    "Nokia Mini Map": [],
+    "Nokia Mini Map Browser": [],
+    "Nokia Series 60 browser": [],
+    "Nokia browser": [],
+    "Nokia web browser": [],
+    "OSS Browser": [],
+    "S60 OSS Browser": [],
+    "S60 browser": [],
+    "S60 web browser": [],
+    "Series 60 browser": [],
+    "Web Browser for S60": [
+     "Redirects from former names"
+    ]
+   },
+   "title": "Nokia Browser for Symbian",
+   "wikidata": []
+  },
+  "Nokia Xpress": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Nokia Xpress</b> (also called <b>Xpress Browser</b>) is a discontinued mobile browser developed by Nokia and supported by Microsoft until the end of 2015. It came loaded by default with Series 40, Asha Platform and Nokia X Software Platform. It uses the Gecko rendering engine. On Nokia feature phones it was replaced by Opera browser in early 2015.",
+   "missing": false,
+   "qid": "Q14623421",
+   "redirects": {
+    "Nokia Xpress Browser": [],
+    "Xpress Browser": [],
+    "XpressBrowser": []
+   },
+   "title": "Nokia Xpress",
+   "wikidata": []
+  },
+  "OmniWeb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OmniWeb</b> is a web browser developed and marketed by The Omni Group exclusively for Apple's macOS operating system. Though a stable version is no longer maintained, it is still available as a free download, and unstable versions are still being released.",
+   "missing": false,
+   "qid": "Q1061519",
+   "redirects": {
+    "Omniweb": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OmniWeb",
+   "wikidata": []
+  },
+  "Opera (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Opera</b> is a multi-platform web browser developed by its namesake company Opera. The current edition of the browser is based on Chromium. Opera is available on Windows, macOS, Linux, Android, and iOS (Safari WebKit engine). Opera offers two mobile versions, called Opera Mobile and Opera Mini.",
+   "missing": false,
+   "qid": "Q41242",
+   "redirects": {
+    "@opera": [
+     "Redirects from X usernames"
+    ],
+    "Criticisms of Opera": [
+     "Redirects from merges"
+    ],
+    "GOGI": [],
+    "LinGogi": [],
+    "MultiTorg Opera": [],
+    "Multitorg Opera": [],
+    "Opera (Internet Suite)": [],
+    "Opera (Internet suite)": [
+     "Redirects from alternative names"
+    ],
+    "Opera (Network Suite)": [],
+    "Opera (Web Browser)": [
+     "Redirects from other capitalisations"
+    ],
+    "Opera (Web browser)": [
+     "Redirects from other capitalisations"
+    ],
+    "Opera (browser)": [
+     "Redirects from other disambiguation"
+    ],
+    "Opera (internet suite)": [],
+    "Opera (software)": [],
+    "Opera (web suite)": [],
+    "Opera Air": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Opera Browser": [],
+    "Opera Developer": [
+     "Redirects to sections"
+    ],
+    "Opera GX": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Opera Gx": [],
+    "Opera IE": [],
+    "Opera IS": [],
+    "Opera Internet Browser": [],
+    "Opera Internet Suite": [],
+    "Opera Internet suite": [],
+    "Opera Neon": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Opera Next": [
+     "Redirects to sections"
+    ],
+    "Opera Suite": [],
+    "Opera TV": [],
+    "Opera Web Browser": [],
+    "Opera browser": [],
+    "Opera gx": [],
+    "Opera internet suite": [],
+    "Opera web browser": [
+     "Redirects from modifications"
+    ],
+    "Opera.com": [
+     "Redirects from .com domain names"
+    ],
+    "Opera.exe": [
+     "Redirects from filenames"
+    ],
+    "OperaGX": [],
+    "Operah browser": [],
+    "WinGogi": []
+   },
+   "title": "Opera (web browser)",
+   "wikidata": [
+    "Opera web browser"
+   ]
+  },
+  "Opera Coast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Opera Coast</b> is a discontinued web browser developed for iOS devices by Opera Software. The browser was not based on any former product of Opera and was written from scratch. It was also designed for touch while traditional browser buttons and components such as tabs, history, and bookmarks are eliminated and replaced by gestures.",
+   "missing": false,
+   "qid": "Q17051048",
+   "redirects": {
+    "Coast (web browser)": [
+     "Redirects from moves"
+    ],
+    "Opera Coast (web browser)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Opera Coast",
+   "wikidata": []
+  },
+  "Opera Mini": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Opera Mini</b> is a mobile web browser made by Opera. It was primarily designed for the Java ME platform, as a low-end sibling for Opera Mobile, but as of February 2026 only the Android port is still under active development. A 2021 build of Opera Mini 4.4 for the MAUI Runtime Environment is included with current feature phones manufactured by HMD Global. It had previously been developed for iOS, Windows 10 Mobile, Windows Phone 8.1, BlackBerry, Symbian, and Bada.",
+   "missing": false,
+   "qid": "Q819079",
+   "redirects": {
+    "OBML": [],
+    "Opera Binary Markup Language": [],
+    "Opera Mini Proxy": [],
+    "Opera Mini proxy": [],
+    "Opera mini": [
+     "Redirects from other capitalisations"
+    ],
+    "Opera mini proxy": [],
+    "OperaMini": [],
+    "Small Screen Rendering": []
+   },
+   "title": "Opera Mini",
+   "wikidata": []
+  },
+  "Opera Mobile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Opera Mobile</b> is a mobile web browser for smartphones, tablets and PDAs developed by Opera.",
+   "missing": false,
+   "qid": "Q868865",
+   "redirects": {
+    "Opera Touch": [],
+    "Opera Webpass": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Opera Mobile",
+   "wikidata": []
+  },
+  "Oracle PowerBrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oracle PowerBrowser</b> was a web browser created by Oracle Corporation in 1996. It was discontinued mainly because of speed issues.",
+   "missing": false,
+   "qid": "Q4047293",
+   "redirects": {
+    "Oracle Power Browser": []
+   },
+   "title": "Oracle PowerBrowser",
+   "wikidata": []
+  },
+  "Oregano (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oregano</b> is a commercial web browser for RISC OS computers. Oregano is a derivative of a browser developed by Oregan Networks Ltd under the name <i>Oregan Media Browser</i> for consumer electronics devices, games consoles and IP (Internet Protocol) Set Top Boxes.",
+   "missing": false,
+   "qid": "Q2376040",
+   "redirects": {},
+   "title": "Oregano (web browser)",
+   "wikidata": []
+  },
+  "Otter Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Otter Browser</b> is a cross-platform web browser that aims to recreate aspects of Opera 12.x using the Qt framework. It is free and open-source software licensed under the GNU General Public License (GPL) 3.0 or later. It works on Linux-based operating systems, FreeBSD, OpenBSD, macOS, Haiku, RISC OS, OS/2, and Windows platforms.",
+   "missing": false,
+   "qid": "Q24589743",
+   "redirects": {
+    "OBrowser": [
+     "Redirects from alternative names"
+    ],
+    "Otter browser": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Otter Browser",
+   "wikidata": []
+  },
+  "Pale Moon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pale Moon</b> is a free and open-source web browser licensed under the MPL-2.0 with a stated emphasis on customization. There are official releases for Microsoft Windows, FreeBSD, macOS, and Linux.",
+   "missing": false,
+   "qid": "Q4046338",
+   "redirects": {
+    "Mypal": [
+     "Redirects to related topics"
+    ],
+    "Mypal Browser": [
+     "Redirects from unnecessary disambiguation",
+     "Redirects to related topics"
+    ],
+    "New Moon (web browser)": [],
+    "Pale Moon (browser)": [
+     "Redirects from other disambiguation"
+    ],
+    "Pale Moon (web browser)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Pale Moon Browser": [],
+    "Pale Moon browser": [
+     "Redirects from alternative names"
+    ],
+    "Palemoon": [],
+    "UXP": [],
+    "Unified XUL Platform": []
+   },
+   "title": "Pale Moon",
+   "wikidata": []
+  },
+  "PirateBrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PirateBrowser</b> is a web browser by The Pirate Bay used to circumvent Internet censorship.",
+   "missing": false,
+   "qid": "Q14567275",
+   "redirects": {
+    "Piratebrowser": []
+   },
+   "title": "PirateBrowser",
+   "wikidata": []
+  },
+  "Puffin Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Puffin Browser</b> is a remote browser using cloud servers for content processing. Developed by CloudMosa, an American mobile technology company founded in 2009 by Shioupyn Shen, Puffin Browser was initially released in 2010.",
+   "missing": false,
+   "qid": "Q29096941",
+   "redirects": {
+    "CloudMosa": [],
+    "CloudMosa, Inc.": [],
+    "Puffin browser": [],
+    "Puffin web browser": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Puffin Browser",
+   "wikidata": []
+  },
+  "QQ Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QQ Browser</b> is a web browser based on the Chromium engine developed by Mainland Chinese technology company Tencent. It utilizes two browser engines: WebKit and Trident. Previously, Tencent had developed <b>Tencent Explorer</b> (<b>Tencent TE</b>) and <b>Tencent TT</b>, two browsers based on the Trident engine, as well as QQ Browser versions 5 and 6, which integrated the WebKit engine.",
+   "missing": false,
+   "qid": "Q6862273",
+   "redirects": {
+    "QQ browser": [
+     "Redirects from moves"
+    ],
+    "QQ浏览器": [],
+    "Qq browser": [
+     "Redirects from moves"
+    ],
+    "Tencent Explorer": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "QQ Browser",
+   "wikidata": [
+    "Tencent Explorer",
+    "Tencent Traveler",
+    "X5 blink",
+    "Tencent Browsing Service",
+    "TBS",
+    "tbs",
+    "WeChatWeb.exe",
+    "wechatweb.exe"
+   ]
+  },
+  "QtWeb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QtWeb</b> is a discontinued free and open-source web browser developed by LogicWare &amp; LSoft Technologies. QtWeb used the WebKit browser engine that was embedded in the Qt framework.",
+   "missing": false,
+   "qid": "Q3926521",
+   "redirects": {},
+   "title": "QtWeb",
+   "wikidata": []
+  },
+  "Qutebrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>qutebrowser</b> (pronounced \"cute browser\") is a web browser for the operating systems Linux, Windows, and macOS, with vim-style key bindings and a minimal graphical user interface (GUI). It is keyboard-driven and is inspired by similar software such as Vimperator and dwb. It is developed by Freya Bruhin.",
+   "missing": false,
+   "qid": "Q28405851",
+   "redirects": {},
+   "title": "Qutebrowser",
+   "wikidata": []
+  },
+  "Redcore": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Redcore</b> (Chinese: <span lang=\"zh-Hans\">红芯浏览器</span>; <abbr title=\"Literal translation\"><small>lit.</small></abbr> 'red core browser') is a web browser developed by Chinese company Redcore Times (Beijing) Technology Ltd. based on Chromium and uses the Blink browser engine.",
+   "missing": false,
+   "qid": "Q56121075",
+   "redirects": {
+    "Redcore Browser": []
+   },
+   "title": "Redcore",
+   "wikidata": []
+  },
+  "Rockmelt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rockmelt</b> is a discontinued proprietary social media web browser developed by Tim Howes and Eric Vishria based on the Google Chromium project, incorporating social media features such as Facebook chat, Twitter notifications and widgetised areas for other content providers such as YouTube and local newspapers. The Rockmelt web browser project was backed by Netscape founder Marc Andreessen. In April 2013, Rockmelt discontinued its desktop web browser, replacing it with a collaborative project bringing together social elements from various sources.",
+   "missing": false,
+   "qid": "Q2002768",
+   "redirects": {
+    "RockMelt": [
+     "Redirects from other capitalisations"
+    ],
+    "Rockmelt browser": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Rockmelt",
+   "wikidata": []
+  },
+  "SRWare Iron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SRWare Iron</b> is a Chromium-based web browser developed by the German company SRWare. It primarily aims to eliminate usage tracking and other privacy-compromising functionality that the Google Chrome browser includes. Iron ships with certain Chromium privacy options switched on by default, it provides some additional features that distinguish it from Google Chrome.",
+   "missing": false,
+   "qid": "Q1050182",
+   "redirects": {
+    "Iron (browser)": [],
+    "Iron (web browser)": [],
+    "Iron browser": [],
+    "SRWare iron": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SRWare Iron",
+   "wikidata": []
+  },
+  "Safari (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Safari</b> is a web browser developed by Apple. It is built into several of Apple's operating systems, including macOS, iOS, iPadOS, and visionOS, and uses Apple's open-source browser engine WebKit, which was derived from KHTML. It is the second most-used browser in the world, after Google Chrome.",
+   "missing": false,
+   "qid": "Q35773",
+   "redirects": {
+    "Apple Safari": [],
+    "Apple Safari (browser)": [],
+    "Apple Safari (web browser)": [],
+    "Apple Safari Browser": [],
+    "Apple Safari browser": [],
+    "Apple Safari web browser": [],
+    "Apple's Safari": [],
+    "Intelligent Tracking Prevention": [
+     "Redirects to sections"
+    ],
+    "MobileSafari": [
+     "Redirects with possibilities"
+    ],
+    "Safari (Apple)": [],
+    "Safari (Browser)": [],
+    "Safari (Web browser)": [
+     "Redirects from other capitalisations"
+    ],
+    "Safari (application)": [],
+    "Safari (browser)": [
+     "Redirects from other disambiguation"
+    ],
+    "Safari (internet)": [],
+    "Safari (program)": [],
+    "Safari (software)": [
+     "Redirects from moves"
+    ],
+    "Safari 10": [
+     "Redirects to sections"
+    ],
+    "Safari 14": [],
+    "Safari 2.0": [],
+    "Safari 26": [],
+    "Safari 3": [
+     "Redirects to sections"
+    ],
+    "Safari 4": [],
+    "Safari 5": [],
+    "Safari 8": [
+     "Redirects to sections"
+    ],
+    "Safari 9": [
+     "Redirects to sections"
+    ],
+    "Safari Developer Program": [],
+    "Safari Mobile": [],
+    "Safari RSS": [],
+    "Safari Technology Preview": [
+     "Redirects to sections"
+    ],
+    "Safari apple": [],
+    "Safari browser": [],
+    "Safari for Windows": [],
+    "Safari release compatibility": [
+     "Redirects from merges"
+    ],
+    "Safari release history": [
+     "Redirects from alternative names"
+    ],
+    "Safari software": [],
+    "Safari version history": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects with history"
+    ],
+    "Safari versions": [
+     "Redirects from modifications"
+    ],
+    "Safari web broser": [],
+    "Safari web browser": [
+     "Redirects from modifications"
+    ],
+    "Safari.app": [
+     "Redirects from filenames"
+    ],
+    "Web Inspector": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Safari (web browser)",
+   "wikidata": [
+    "Safari browser",
+    "Safari web browser"
+   ]
+  },
+  "SalamWeb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SalamWeb</b> (from Arabic <i>salām</i>, سلام, meaning “peace”) is a discontinued Chromium-based browser developed by the now-defunct Malaysian startup Salam Web Technologies MY Sdn. Designed to deliver a Muslim-friendly Web experience, and targeted towards the Muslim audience, it observed the Islamic law and tradition and was certified as an Islamically compliant web browser.",
+   "missing": false,
+   "qid": "Q61194756",
+   "redirects": {},
+   "title": "SalamWeb",
+   "wikidata": []
+  },
+  "Samsung Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Samsung Browser</b> (formerly known as <b>Samsung Internet</b>) is a web browser developed by Samsung Electronics. It was made by the company as a basic mobile browser for the Samsung Galaxy series of Android-based smartphones, has been included on smart TVs, and in March 2026 was also released for Windows 10 and later. The browser is based on Chromium.",
+   "missing": false,
+   "qid": "Q30589050",
+   "redirects": {
+    "S Browser": [],
+    "Samsung Internet": [
+     "Redirects from moves"
+    ],
+    "Samsung Internet Browser": [],
+    "Samsung Internet for Android": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Samsung Browser",
+   "wikidata": [
+    "Samsung Internet Browser",
+    "S Browser",
+    "Samsung Internet"
+   ]
+  },
+  "SeaMonkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SeaMonkey</b> is a free and open-source Internet suite. It is the continuation of the former Mozilla Application Suite, based on the same source code, which itself grew out of Netscape Communicator and formed the base of Netscape 6 and Netscape 7.",
+   "missing": false,
+   "qid": "Q156197",
+   "redirects": {
+    "History of SeaMonkey": [
+     "Redirects from merges"
+    ],
+    "Mozilla SeaMonkey": [],
+    "Mozilla Seamonkey": [
+     "Redirects from other capitalisations"
+    ],
+    "Mozilla seaMonkey": [
+     "Redirects from other capitalisations"
+    ],
+    "Mozilla seamonkey": [
+     "Redirects from other capitalisations"
+    ],
+    "SeaMonkey Composer": [],
+    "SeaMonkey Council": [],
+    "SeaMonkey Internet Suite": [],
+    "SeaMonkey Suite": [],
+    "SeaMonkey project": [],
+    "SeaMonkey release history": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Seamonkey (software)": [],
+    "Seamonkey browser": [
+     "Redirects from miscapitalisations"
+    ],
+    "Seamonkey web browser": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "SeaMonkey",
+   "wikidata": [
+    "The SeaMonkey Internet Application Suite",
+    "SeaMonkey Project",
+    "SeaMonkey Suite"
+   ]
+  },
+  "Shiira": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Shiira</b> (シイラ, Japanese for the common dolphin-fish) is a discontinued open source web browser for the Mac OS X operating system.  According to its lead developer Makoto Kinoshita, the goal of Shiira was \"to create a browser that is better and more useful than Safari\". Shiira used WebKit for rendering and scripting. The project reached version 2.3 before it was discontinued, and by December 2011 the developer's website had been removed.",
+   "missing": false,
+   "qid": "Q1149857",
+   "redirects": {
+    "Shiira (browser)": []
+   },
+   "title": "Shiira",
+   "wikidata": []
+  },
+  "Skweezer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Skweezer</b> was a mobile browser. It reformatted and compressed web content in order to reduce a web page's file size and make the downloaded content easier to view on a small screen. It was developed by Skweezer, Inc. and initially released in 2003. Skweezer's technology is used to mobilize Web content service by search engines, Web portals, and wireless carriers such as IAC/InterActiveCorp, Bloglines, and Orange SA. Skweezer was available in English, French, German, Italian, Portuguese, Spanish, and Japanese languages and serves customers in over 175 countries worldwide.",
+   "missing": false,
+   "qid": "Q17081171",
+   "redirects": {},
+   "title": "Skweezer",
+   "wikidata": []
+  },
+  "Skyfire (company)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Skyfire</b> is a software company founded in 2007, and acquired by Opera Software ASA, now Otello Corporation, in 2013. In 2015, the company became the Network Solutions division of Opera, and ceased using the Skyfire brand name. They offer network optimization technologies including video optimization and monetization tools for carriers. Skyfire discontinued its Skyfire Web Browser in 2014 in order to consolidate its focus on its mobile operator technology.  Skyfire was funded by venture capital, and was acquired by Opera Software ASA in March 2013.",
+   "missing": false,
+   "qid": "Q7537710",
+   "redirects": {
+    "SkyFire (Browser)": [],
+    "Skyfire (browser)": [],
+    "Skyfire (web browser)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Skyfire browser": []
+   },
+   "title": "Skyfire (company)",
+   "wikidata": []
+  },
+  "Sleipnir (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sleipnir</b> is a tabbed web browser developed by Fenrir Inc. The browser's main features are customization and tab functions. It supports HTML5 and multiple layout engines.",
+   "missing": false,
+   "qid": "Q1196833",
+   "redirects": {
+    "Sleipnir (browser)": [],
+    "Sleipnir (software)": [],
+    "Sleipnir browser": []
+   },
+   "title": "Sleipnir (web browser)",
+   "wikidata": []
+  },
+  "SlimBrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SlimBrowser</b> is a tabbed multiple-site web browser from FlashPeak, Inc., an Austin, Texas-based company.",
+   "missing": false,
+   "qid": "Q1156978",
+   "redirects": {
+    "FlashPeak SlimJet": [],
+    "Slim (browser)": [],
+    "Slim Browser": [],
+    "Slim browser": [],
+    "SlimBoat": [],
+    "SlimJet Browser": [],
+    "Slimjet": []
+   },
+   "title": "SlimBrowser",
+   "wikidata": [
+    "Slimjet"
+   ]
+  },
+  "SlipKnot (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SlipKnot</b> was one of the earliest World Wide Web browsers, available to Microsoft Windows users between November 1994 and January 1998.  It was created by Peter Brooks of MicroMind, Inc. to provide a fully graphical view of the web for users without a SLIP or other TCP/IP connection to the net, hence the name – SLIP...not. SlipKnot provided a graphical web experience through what would otherwise be a text-only however you had the option of not download images if on a very slow dial-up Unix shell account. SlipKnot version 1.0 was released on November 22, 1994, approximately 3 weeks before Netscape's Netscape Navigator version 1.0 came out.  It was designed to serve a significant fraction of PC/Windows-based Internet users who could not use Mosaic or Netscape at that time. (Internet Explorer was released in the following year after SlipKnot, in August 1995.)",
+   "missing": false,
+   "qid": "Q2497674",
+   "redirects": {
+    "SlipKnot (browser)": []
+   },
+   "title": "SlipKnot (web browser)",
+   "wikidata": []
+  },
+  "Supermium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Supermium</b> is a free and open-source web browser developed by Shane Fournier, with its first version being released in May 2023. It is a fork of Chromium with its main feature being support for older versions of Microsoft Windows that are no longer supported by Chromium-based browsers like Google Chrome; this includes all versions prior to Windows 10, starting with Windows XP.",
+   "missing": false,
+   "qid": "Q124960427",
+   "redirects": {
+    "Supernium": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Supermium",
+   "wikidata": []
+  },
+  "Surf (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>surf</b> is a minimalist web browser developed by suckless.org. The user interface does not include any graphical control elements; it is controlled via keyboard shortcuts or external tools, which may manipulate its behavior by setting its window's properties.",
+   "missing": false,
+   "qid": "Q18156733",
+   "redirects": {},
+   "title": "Surf (web browser)",
+   "wikidata": [
+    "surf (web browser)",
+    "surf browser"
+   ]
+  },
+  "Swiftfox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Swiftfox</b> was a web browser based on Mozilla Firefox. It was available for Linux platforms and distributed by Jason Halme. Swiftfox was a set of builds of Firefox  optimized for different  Intel and AMD microprocessors. Swiftfox was freely downloadable with open source code and proprietary binaries. Firefox extensions and plugins were compatible with Swiftfox, with notable exceptions. The name Swiftfox comes from the animal swift fox. Swiftfox differs from Firefox by a limited number of changes, and builds for different processors. Swiftfox was discontinued at some point prior to April 2017, and the project homepage now redirects to the creator's private Twitter account.",
+   "missing": false,
+   "qid": "Q2563748",
+   "redirects": {
+    "SwiftFox": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Swiftfox",
+   "wikidata": []
+  },
+  "ThunderHawk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ThunderHawk</b> is a discontinued web browser from Bitstream available for a full range of operating systems in high end (Windows mobile and Symbian browsers) and mass-market (Java browser) mobile phones and personal digital assistants. It is basically meant for mobile operators and original equipment manufacturers and not meant to download for  normal users.",
+   "missing": false,
+   "qid": "Q7798894",
+   "redirects": {
+    "ThunderHawk (web browser)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "ThunderHawk",
+   "wikidata": []
+  },
+  "Timberwolf (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Timberwolf</b> was a port of the Firefox web browser to the AmigaOS 4 platform.",
+   "missing": false,
+   "qid": "Q2394363",
+   "redirects": {
+    "TimberWolf Browser": [],
+    "Timberwolf web browser": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Timberwolf (web browser)",
+   "wikidata": []
+  },
+  "TkWWW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>tkWWW</b> is an early, now discontinued web browser and WYSIWYG HTML editor written by Joseph Wang at MIT as part of Project Athena and the Globewide Network Academy project. The browser was based on the Tcl language and the Tk (toolkit) extension but did not achieve broad user-acceptance or market share, although it was included in many Linux distributions by default. Joseph Wang wanted tkWWW to become a replacement for r r n and to become a \"swiss army knife\" of networked computing.",
+   "missing": false,
+   "qid": "Q4540119",
+   "redirects": {
+    "Phoenix (tkWWW-based browser)": [
+     "Redirects to sections"
+    ],
+    "TkWWW Robot": [],
+    "TkWWW robot": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "TkWWW",
+   "wikidata": []
+  },
+  "Torch (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Torch</b> was a Chromium-based web browser and Internet suite developed by the North Carolina–based Torch Media. As of November 2022, downloads for Torch are no longer available, and upon clicking the download button, users are redirected to the (now defunct) Torch Search extension on the Chrome Web Store.",
+   "missing": false,
+   "qid": "Q7825557",
+   "redirects": {
+    "Torch (browser)": [
+     "Redirects from moves"
+    ],
+    "Torch Browser": [],
+    "Torch browser": [],
+    "Torchbrowser.com": [
+     "Redirects from .com domain names"
+    ]
+   },
+   "title": "Torch (web browser)",
+   "wikidata": [
+    "Torch"
+   ]
+  },
+  "UC Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UC Browser</b> is a  web browser developed by mobile internet company UCWeb, a subsidiary of the Alibaba Group. It was the most popular mobile browser in India, Indonesia, and Mali, as well as the second-most popular one in China as of 2017. Its world-wide browser share as of November 2025 is 0.59% (and 1.07% on smartphones) according to StatCounter.",
+   "missing": false,
+   "qid": "Q2474765",
+   "redirects": {
+    "UC browser": []
+   },
+   "title": "UC Browser",
+   "wikidata": [
+    "UCWEB",
+    "you see web"
+   ]
+  },
+  "UdiWWW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UdiWWW</b> is an early, now discontinued freeware graphical HTML 3.2 web browser for 16-bit and 32-bit Microsoft Windows. It was written and developed by Bernd Richter in C/C++ from 1995 to 1996. Following the release of version 1.2 in April 1996, Richter ceased development, stating \"let Microsoft with the ActiveX Development Kit do the rest.\"",
+   "missing": false,
+   "qid": "Q7877217",
+   "redirects": {
+    "Ctl3d": [],
+    "UdiWWW 1.1.000": [],
+    "UdiWWW 1.2.000": [],
+    "UdiWWW HTML3 Browser": [],
+    "UdiWWW Web Browser": [],
+    "Udiw1e08.exe": [],
+    "Udiw3e08": [],
+    "Udiwww": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "UdiWWW",
+   "wikidata": []
+  },
+  "Ungoogled Chromium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ungoogled Chromium</b> (stylized as <b>ungoogled-chromium</b><i>)</i> is a free and open-source fork of the Chromium web browser that removes all Google-specific web services. It achieves this with a series of patches applied to the Chromium codebase during the compilation process. The result is functionally similar to regular Chromium.",
+   "missing": false,
+   "qid": "Q91530829",
+   "redirects": {
+    "Chromium ungoogled": [],
+    "Ungoogled chromium": [],
+    "Ungoogled-Chromium": [
+     "Redirects from other capitalisations"
+    ],
+    "Ungoogled-chromium": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Ungoogled Chromium",
+   "wikidata": [
+    "ungoogled-chromium",
+    "Ungoogled-chromium"
+   ]
+  },
+  "Uzbl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Uzbl</b> is a discontinued free and open-source minimalist web browser designed for simplicity and adherence to the Unix philosophy. Development began in early 2009 and is still considered to be in an alpha state by the developers. The core component of Uzbl is written in C, but other languages are also used, most notably Python. All parts of the Uzbl project are released as free software under GNU GPL-3.0-only.",
+   "missing": false,
+   "qid": "Q1185067",
+   "redirects": {},
+   "title": "Uzbl",
+   "wikidata": []
+  },
+  "ViolaWWW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ViolaWWW</b> is a discontinued web browser, the first to support scripting and stylesheets for the World Wide Web (WWW). It was first released in 1991/1992 for Unix and acted as the recommended browser at CERN, where the WWW was invented, but eventually lost its position as most frequently used browser to Mosaic.",
+   "missing": false,
+   "qid": "Q3267753",
+   "redirects": {
+    "Viola (web browser)": []
+   },
+   "title": "ViolaWWW",
+   "wikidata": [
+    "Viola Web Browser",
+    "Viola",
+    "Viola World Wide Web"
+   ]
+  },
+  "Vision Mobile Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vision</b> (formerly <b>nWeb</b>) was a mobile browser developed by Novarra Inc. that ran on Java Platform, Micro Edition. It was first released in 2002, and the final release was in 2009.",
+   "missing": false,
+   "qid": "Q7936165",
+   "redirects": {
+    "Vision (web browser)": [],
+    "Vision Mobile Browser (web browser)": []
+   },
+   "title": "Vision Mobile Browser",
+   "wikidata": [
+    "Vision",
+    "nWeb"
+   ]
+  },
+  "Vivaldi (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vivaldi</b> (<span></span>) is a Norwegian-Icelandic freeware, cross-platform web browser with a built-in email client developed by Vivaldi Technologies. The company is employee-owned. Vivaldi was founded by Tatsuki Tomita and Jon Stephenson von Tetzchner, who was the co-founder and CEO of Opera Software. Vivaldi was initially released on 27 January 2015.",
+   "missing": false,
+   "qid": "Q18913176",
+   "redirects": {
+    "Vivaldi (browser)": [
+     "Redirects from other disambiguation"
+    ],
+    "Vivaldi (software)": [
+     "Redirects from other disambiguation"
+    ],
+    "Vivaldi Browser": [
+     "Redirects from alternative names"
+    ],
+    "Vivaldi Mail": [
+     "Redirects to related topics"
+    ],
+    "Vivaldi browser": [
+     "Redirects from long names",
+     "Redirects from other disambiguation"
+    ],
+    "Vivaldi web browser": [
+     "Redirects from long names"
+    ],
+    "Vivaldi.exe": [
+     "Redirects from filenames"
+    ]
+   },
+   "title": "Vivaldi (web browser)",
+   "wikidata": [
+    "Vivaldi Browser",
+    "Vivaldi (web browser)",
+    "Vivaldi (browser)"
+   ]
+  },
+  "Voyager (web browser)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Voyager</b> is a discontinued web browser for the Amiga range of computers, developed by VaporWare.",
+   "missing": false,
+   "qid": "Q631921",
+   "redirects": {
+    "Voyager (browser)": [],
+    "Voyager web browser": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Voyager (web browser)",
+   "wikidata": []
+  },
+  "W3m": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>w3m</b> is a free and open source text-based web browser licensed under the MIT license. It differs from other early text-based browsers by supporting elements such as tables, frames, and, in some distributions, images.",
+   "missing": false,
+   "qid": "Q306669",
+   "redirects": {
+    "W3m.el": []
+   },
+   "title": "W3m",
+   "wikidata": []
+  },
+  "Waterfox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Waterfox</b> is a free and open-source web browser and fork of Firefox. It claims to be ethical and user-centric, emphasizing performance and privacy. There are official Waterfox releases for Windows, macOS, Linux and Android. It was created in 2012 to provide official 64-bit support when Firefox was only available for 32-bit systems.",
+   "missing": false,
+   "qid": "Q10834367",
+   "redirects": {
+    "Mozilla Waterfox": [],
+    "Waterfox (browser)": [],
+    "Waterfox (web browser)": [],
+    "Waterfox Classic": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Waterfox",
+   "wikidata": []
+  },
+  "WinWAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WinWAP</b> was a web browser for Windows CE mobile devices. It was developed by the Finnish company Winwap Technologies. WinWAP was first released in 1999. It allowed users to access the internet via Wireless Application Protocol (WAP).",
+   "missing": false,
+   "qid": "Q4053159",
+   "redirects": {},
+   "title": "WinWAP",
+   "wikidata": []
+  },
+  "WorldWideWeb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WorldWideWeb</b> (later renamed <b>Nexus</b> to avoid confusion between the software and the World Wide Web) is the first web browser and web page editor. It was discontinued in 1994. It was the first WYSIWYG HTML editor.",
+   "missing": false,
+   "qid": "Q590890",
+   "redirects": {
+    "Nexus (web browser)": [
+     "Redirects from alternative names"
+    ],
+    "WorldWideWeb.app": []
+   },
+   "title": "WorldWideWeb",
+   "wikidata": [
+    "Nexus"
+   ]
+  },
+  "XB Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>xB Browser</b> (formerly known as <b>TorPark</b> and <b>Xerobank browser</b> ) is a web browser designed to run on both the Tor and XeroBank anonymity networks, and is available as component of the xB Machine and the xB Installer.",
+   "missing": false,
+   "qid": "Q576382",
+   "redirects": {
+    "TorPark": [
+     "Redirects from alternative names"
+    ],
+    "Torpark": [],
+    "XB Machine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Xbbrowser": [],
+    "XeroBank Browser": [],
+    "Xerobank": []
+   },
+   "title": "XB Browser",
+   "wikidata": [
+    "TorPark",
+    "Xerobank browser"
+   ]
+  },
+  "Xombrero": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>xombrero</b> (until 2012 known as <b>xxxterm</b>) is a discontinued open-source web browser developed with a goal to be a lightweight and secure replacement for full featured browsers like Firefox. The browser has found a niche among minimalist browsers for heavy keyboard users by balancing minimalism with usability.",
+   "missing": false,
+   "qid": "Q8044913",
+   "redirects": {
+    "Xxxterm": []
+   },
+   "title": "Xombrero",
+   "wikidata": []
+  },
+  "Yahoo Axis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yahoo Axis</b> was a desktop web browser extension and mobile browser for iOS devices created and developed by Yahoo.",
+   "missing": false,
+   "qid": "Q8046838",
+   "redirects": {
+    "Axis (browser)": [],
+    "Yahoo axis": [
+     "Redirects from miscapitalisations"
+    ],
+    "Yahoo browser": [],
+    "Yahoo! Axis": [
+     "Redirects from moves",
+     "Redirects from stylizations"
+    ]
+   },
+   "title": "Yahoo Axis",
+   "wikidata": []
+  },
+  "Yandex Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yandex Browser</b> (Russian: Яндекс Браузер) is a freeware web browser developed by the Russian technology corporation Yandex, that uses the Blink web browser engine and is based on the Chromium open source project. The browser checks webpage security with the Yandex security system and checks downloaded files with Kaspersky Anti-Virus. The browser also uses Opera Software's Turbo technology to speed web browsing on slow connections.",
+   "missing": false,
+   "qid": "Q1662015",
+   "redirects": {
+    "YaBrowser": [],
+    "Yandex browser": [
+     "Redirects from other capitalisations"
+    ],
+    "Yandex.Browser": [],
+    "Яндекс.Браузер": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Yandex Browser",
+   "wikidata": [
+    "Yandex.Browser",
+    "Yandex"
+   ]
+  },
+  "YapBrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>YapBrowser</b>, also known as <b>YapSearch</b> or <b>YapCash</b>, is a rogue web browser that first appeared in 2006. Upon its release, security researchers found that YapBrowser redirected all traffic to a pornographic website which contained images of child pornography. In June 2006, YapBrowser was acquired by SearchWebMe, and it disappeared shortly thereafter. It reappeared in 2011, looking similar to its 2006 form.",
+   "missing": false,
+   "qid": "Q8049087",
+   "redirects": {
+    "Yapbrowser": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "YapBrowser",
+   "wikidata": []
+  },
+  "ZAC Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ZAC Browser</b> (Zone for Autistic Children) was a web browser designed specifically for children with autism spectrum disorder.",
+   "missing": false,
+   "qid": "Q17048774",
+   "redirects": {
+    "Zac Browser": [
+     "Redirects from other capitalisations"
+    ],
+    "Zacbrowser": []
+   },
+   "title": "ZAC Browser",
+   "wikidata": []
+  },
+  "Zen Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zen Browser</b> is a free and open-source fork of Firefox introduced in 2024, with a focus on privacy, customizability, and design.",
+   "missing": false,
+   "qid": "Q130541359",
+   "redirects": {
+    "Zen (browser)": [],
+    "Zen (web browser)": []
+   },
+   "title": "Zen Browser",
+   "wikidata": []
   }
  },
  "names": {
+  "360 Security Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "360 Secure Browser"
+  },
+  "360安全浏览器": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "360 Secure Browser"
+  },
+  "AOL Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AOL Explorer"
+  },
+  "Agora Internet browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Agora (web browser)"
+  },
+  "Amaya World": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Amaya (web editor)"
+  },
+  "Apple's Safari": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Arachne GPL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Arachne (web browser)"
+  },
+  "Arena WWW Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Astian Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Midori (web browser)"
+  },
+  "Avast SafeZone Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Avast Secure Browser"
+  },
+  "Avast! SafeZone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Axis": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Axis"
+  },
+  "BAT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BAT"
+  },
+  "Brave Software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from company names"
+   ],
+   "redirect": true,
+   "to": "Brave (web browser)"
+  },
+  "CERN Line Mode Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Mode Browser"
+  },
+  "Cern Line": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Mode Browser"
+  },
+  "Cheetah Security Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "CM Browser"
+  },
+  "Chimera web browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camino (web browser)"
+  },
+  "Chredge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Microsoft Edge"
+  },
+  "Chrome By Google": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Google Chrome"
+  },
+  "Chrome software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Google Chrome"
+  },
+  "Chromium project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chromium (web browser)"
+  },
+  "Chromium ungoogled": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ungoogled Chromium"
+  },
+  "Chromodo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Comodo Dragon"
+  },
+  "CloudMosa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Puffin Browser"
+  },
+  "Coast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Coast"
+  },
+  "Come back to Firefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Common Criticisms of Mozilla Firefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Comodo Dragon Internet Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Criticisms of Firefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Criticisms of Opera": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Ctl3d": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UdiWWW"
+  },
+  "Cờ Rôm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cờ Rôm+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Cốc Cốc"
+  },
+  "Dartium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chromium (web browser)"
+  },
+  "Dolphin Browser HD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dolphin Browser"
+  },
+  "Eco Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Ecosia"
+  },
+  "Ecosa Institute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Ecosia"
+  },
+  "Ecosia search engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Edge Chromium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Microsoft Edge"
+  },
+  "Edgium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Microsoft Edge"
+  },
+  "Embedded Konqueror": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Konqueror"
+  },
+  "Embedix Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "DR-WebSpyder"
+  },
+  "Epic Privacy Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Epic (web browser)"
+  },
+  "Explorer for Mac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Features of Internet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer"
+  },
+  "Firefox Aurora": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Firefox Day 2006": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Firefox Home": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Firefox Klar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox Focus"
+  },
+  "Firefox Roadmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Firefox for iPhone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "FlashPeak SlimJet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SlimBrowser"
+  },
+  "Flock Gloss Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flock (web browser)"
+  },
+  "Flock web": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flock (web browser)"
+  },
+  "Focus by Firefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Forget the Fox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from slogans"
+   ],
+   "redirect": true,
+   "to": "Brave (web browser)"
+  },
+  "Fortify": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Fortify"
+  },
+  "Froglogic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Konqueror"
+  },
+  "GChrome": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Google Chrome"
+  },
+  "GNOME Epiphany": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNOME Web"
+  },
+  "GNU Emacs Web Wowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU IceWeasel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "GNU IceCat"
+  },
+  "GOGI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Getfirefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Ghostfox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ghostzilla"
+  },
+  "Google Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Google Chrome"
+  },
+  "Google Chrome Beta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Google Chrome"
+  },
+  "Google Chromium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chromium (web browser)"
+  },
+  "HPR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "HPR"
+  },
+  "Hidden Reflex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Epic (web browser)"
+  },
+  "History of Firefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Firefox version history"
+  },
+  "History of SeaMonkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "SeaMonkey"
+  },
+  "IBM HPR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM Home Page Reader"
+  },
+  "IE CE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer Mobile"
+  },
+  "IE for Mac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Iexplorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer"
+  },
+  "InstaBrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ghostzilla"
+  },
+  "InterAp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cello (web browser)"
+  },
+  "Internet Explorer Macintosh Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Internet Explorer for Mac OS X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Internet Explorer for Macintosh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Internet Explorer:mac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Internet Jumpstart Kit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Internex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer"
+  },
+  "Intranet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer"
+  },
+  "Iron": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Iron"
+  },
+  "John-Mark Bell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetSurf"
+  },
+  "K-MeleonCCF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "K-Meleon"
+  },
+  "KDE's JavaScript engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Konqueror"
+  },
+  "Kwget": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Konqueror"
+  },
+  "LMB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LMB"
+  },
+  "Ladybird Browser Initiative": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ladybird (web browser)"
+  },
+  "LinGogi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "MS Internet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer"
+  },
+  "Mac ie": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Macintosh Internet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Manifest v3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Google Chrome"
+  },
+  "Maxthon Cloud": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maxthon"
+  },
+  "Maxthon Cloud Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maxthon"
+  },
+  "Microsoft IE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer"
+  },
+  "Microsoft Internet Explorer for Macintosh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Explorer for Mac"
+  },
+  "Microsoft Pocket Internet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer Mobile"
+  },
+  "Mini Map Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "Mosaic NetScape": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Navigator"
+  },
+  "Moz firefox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Mozff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Mozilla App Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mozilla Application Suite"
+  },
+  "Mozilla Camino": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camino (web browser)"
+  },
+  "Mozilla FX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Mozilla Firebird": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Mozilla Minimo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mozilla Navigator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mozilla Application Suite"
+  },
+  "Mozilla Waterfox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Waterfox"
+  },
+  "Mozilla Weave": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Mozilla ff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "Mozilla/browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "MultiTorg Opera": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "NF-Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetFront"
+  },
+  "Netscape 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Communicator"
+  },
+  "Netscape Conference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Communicator"
+  },
+  "Netscape Constellation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Navigator"
+  },
+  "Netscape Navigator Gold": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Navigator"
+  },
+  "Netscape Netcaster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Communicator"
+  },
+  "Netscpae Navigator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Navigator"
+  },
+  "New Edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Microsoft Edge"
+  },
+  "New Moon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "New moon"
+  },
+  "Ninja Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ghostzilla"
+  },
+  "Nintendo DS & DSi Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nintendo DS Browser"
+  },
+  "Nintendo DS Memory Expansion Pak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Nintendo DS Browser"
+  },
+  "Nokia Mini Map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "Nokia Mini Map Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "Nokia Series 60 browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "Nutscrape Nukevator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Navigator"
+  },
+  "OBML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera Mini"
+  },
+  "OBrowser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Otter Browser"
+  },
+  "OSS Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "Opera Air": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Opera Binary Markup Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera Mini"
+  },
+  "Opera Internet Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Opera Internet suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Opera Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Opera TV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Opera Touch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera Mobile"
+  },
+  "Opera mini proxy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera Mini"
+  },
+  "Operah browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Palm Blazer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blazer (web browser)"
+  },
+  "Path": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Path"
+  },
+  "Pocket IE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer Mobile"
+  },
+  "Pocket Internet Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Internet Explorer Mobile"
+  },
+  "Pogo browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AT&T Pogo"
+  },
+  "Qihoo 360 Secure Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quarterdeck Mosaic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NCSA Mosaic"
+  },
+  "Quest Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meta Quest Browser"
+  },
+  "S Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Samsung Browser"
+  },
+  "S60 OSS Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "S60 browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "S60 web browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "Safari Developer Program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Safari RSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Safari apple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Safari for Windows": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Safari release compatibility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Safari release history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Safari software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "Safari web broser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "SafeZone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Avast Secure Browser"
+  },
+  "SafeZone Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Avast Secure Browser"
+  },
+  "Samba": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Samba"
+  },
+  "Samsung Internet for Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Samsung Browser"
+  },
+  "SeaMonkey Composer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SeaMonkey"
+  },
+  "SeaMonkey Council": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SeaMonkey"
+  },
+  "SeaMonkey Internet Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SeaMonkey"
+  },
+  "SeaMonkey Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SeaMonkey Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SeaMonkey"
+  },
+  "SeaMonkey release history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "SeaMonkey"
+  },
+  "Series 60 browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "SimulBrowse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetCaptor"
+  },
+  "Slim": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Slim"
+  },
+  "SlimBoat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SlimBrowser"
+  },
+  "SlimJet Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SlimBrowser"
+  },
+  "Slimjet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SlimBrowser"
+  },
+  "Small Screen Rendering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera Mini"
+  },
+  "Smart Window": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "SpreadFireFox": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
   "Spry Mosaic": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "AirMosaic"
+  },
+  "Sulfur Grackle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flock (web browser)"
+  },
+  "TBS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TBS"
+  },
+  "Tech-Sense": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Navigator"
+  },
+  "Tencent Browsing Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tencent Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "QQ Browser"
+  },
+  "Tencent TE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tencent TT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tencent Traveler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tencent"
+  },
+  "The New Microsoft Edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Microsoft Edge"
+  },
+  "The SeaMonkey Internet Application Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TkWWW Robot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TkWWW"
+  },
+  "TorPark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "XB Browser"
+  },
+  "Torch Mobile Iris": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iris Browser"
+  },
+  "Torch Mobile Iris Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iris Browser"
+  },
+  "UXP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pale Moon"
+  },
+  "UdiWWW HTML3 Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UdiWWW"
+  },
+  "Udiw1e08.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UdiWWW"
+  },
+  "Udiw3e08": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "UdiWWW"
+  },
+  "Unified XUL Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pale Moon"
+  },
+  "Viola": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Viola"
+  },
+  "Viola Web Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Viola World Wide Web": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vision": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Vision"
+  },
+  "W3m.el": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "W3m"
+  },
+  "WWW - The Libwww Line Mode Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Line Mode Browser"
+  },
+  "WWWLib": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Warpzilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mozilla Application Suite"
+  },
+  "WeChatWeb.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Weaselgate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU IceCat"
+  },
+  "Web": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Web"
+  },
+  "Web Browser for S60": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Nokia Browser for Symbian"
+  },
+  "Web Inspector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Safari (web browser)"
+  },
+  "WebView2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chromium (web browser)"
+  },
+  "WinGogi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Opera (web browser)"
+  },
+  "Windows Edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Microsoft Edge"
+  },
+  "Windows IE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "World Firefox Day 2006": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firefox"
+  },
+  "X5 blink": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Xerobank": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XB Browser"
+  },
+  "Xerobank browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Xpress Browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nokia Xpress"
+  },
+  "Yahoo browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yahoo Axis"
+  },
+  "YapCash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "YapSearch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nWeb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "www": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "World Wide Web"
+  },
+  "xmosaic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NCSA Mosaic"
+  },
+  "you see web": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Яндекс.Браузер": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Yandex Browser"
   }
  }
 }

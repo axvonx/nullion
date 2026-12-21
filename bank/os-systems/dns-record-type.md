@@ -4,21 +4,21 @@ id: dns-record-type · domain: os-systems · status: approved
 
 ## Off-by-one
 - A | address | IPv4 address | IPv4 address record | address record | A record (auto)
-- CNAME | canonical name | alias | alias record | CNAME record | Canonical name record (auto)
+- CNAME | canonical name | alias | alias record | CNAME record | Canonical name record | Canonical domain name (auto)
 
 ## Works on my machine
 - LOC | location | geo location | LOC record
   note: RFC 1876's record for a host's latitude, longitude and altitude.
 
 ## Null pointer exception
-- SOA | start of authority | start of authority record | SOA record (auto)
-- SRV | service | service locator | service record | SRV record (auto)
+- SOA | start of authority | start of authority record | SOA record | SOA Resource Record (auto)
+- SRV | service | service locator | service record | SRV record | service locator record | SRV resource record (auto)
 - AAAA | IPv6 address | quad A | IPv6 address record | AAAA record (auto)
-- MX | mail exchange | mail exchanger | mail exchange record | MX record (auto)
+- MX | mail exchange | mail exchanger | mail exchange record | MX record | mail exchanger record (auto)
 - NS | name server | name server record | NS record (auto)
 - PTR | pointer | reverse | reverse pointer | PTR record (auto)
 - TXT | text | text record | TXT record (auto)
-- SPF | sender policy framework | SPF record (auto)
+- SPF | sender policy framework | SPF record | Sender Policy Framework record (auto)
 
 ## Memory leak
 - HTTPS | HTTPS binding | HTTPS RR | HTTPS record (auto)
@@ -27,9 +27,9 @@ id: dns-record-type · domain: os-systems · status: approved
 - URI | uniform resource identifier | URI record (auto)
 
 ## Race condition
-- CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization (auto)
+- CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization | Certificate Authority Authorization | DNS CAA (auto)
 - SVCB | service binding | generic service binding (auto)
-- SSHFP | SSH fingerprint | SSH host key fingerprint | SSHFP record (auto)
+- SSHFP | SSH fingerprint | SSH host key fingerprint | SSHFP record | Secure Shell fingerprint record | SSH Public Key Fingerprint record | SSHFP Resource Record (auto)
 - DS | delegation signer | delegation signer record | DS record (auto)
 
 ## Heisenbug
@@ -38,7 +38,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - BRID (auto)
 - DSYNC (auto)
 - EUI64 (auto)
-- GPOS (auto)
+- GPOS | geographical position (auto)
 - HHIT (auto)
 - ISDN | Integrated Services Digital Network (auto)
 - L32 (auto)
@@ -46,9 +46,9 @@ id: dns-record-type · domain: os-systems · status: approved
 - NID | Node Identifier (auto)
 - NINFO (auto)
 - RESINFO (auto)
-- KX (auto)
-- NSAP (auto)
-- NSAP-PTR (auto)
+- KX | key exchanger (auto)
+- NSAP | network service access point (auto)
+- NSAP-PTR | NSAP pointer | Network Service Access Point pointer (auto)
 - PX (auto)
 - WKS | well known services (auto)
 - AFSDB | AFS database (auto)
@@ -59,7 +59,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - CDNSKEY (auto)
 - NSEC3PARAM | NSEC3 parameters | NSEC3 params (auto)
 - OPENPGPKEY | OpenPGP public key (auto)
-- SMIMEA (auto)
+- SMIMEA | S/MIME certificate association (auto)
 - IPSECKEY (auto)
 - DHCID | DHCP identifier (auto)
 - ZONEMD | zone message digest (auto)
@@ -74,7 +74,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - DNAME | delegation name | DNAME record (auto)
 - HIP | host identity protocol (auto)
 - NIMLOC (auto)
-- ATMA (auto)
+- ATMA | ATM address (auto)
 - SINK (auto)
 - RKEY (auto)
 - TALINK | Trust Anchor Link (auto)
@@ -85,7 +85,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - NBSTAT (auto)
 - HINFO | host info | host information (auto)
   note: Names a host's CPU and OS; nearly unused until RFC 8482 recycled it for minimal ANY answers.
-- NAPTR | naming authority pointer | NAPTR record (auto)
+- NAPTR | naming authority pointer | NAPTR record | Name Authority Pointer (auto)
   note: Rewrites names with regular expressions; ENUM uses it to turn phone numbers into SIP addresses.
 - MF | Mail Forwarder (auto)
 - MINFO | mailbox information (auto)
@@ -96,9 +96,9 @@ id: dns-record-type · domain: os-systems · status: approved
 - UNSPEC (auto)
 - NB (auto)
 - CDS | child DS | child delegation signer (auto)
-- APL (auto)
+- APL | address prefix list (auto)
 - RT | route through (auto)
-- LP (auto)
+- LP | locator pointer (auto)
 - MD | Mail Destination (auto)
 - NXT (auto)
 - UID | User Identifier (auto)

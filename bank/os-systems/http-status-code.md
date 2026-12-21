@@ -8,10 +8,10 @@ id: http-status-code · domain: os-systems · status: approved
 - 302 Found | 302 | Found | Moved Temporarily (auto)
 - 400 Bad Request | 400 | Bad Request (auto)
 - 401 Unauthorized | 401 | Unauthorized (auto)
-- 403 Forbidden | 403 | Forbidden (auto)
+- 403 Forbidden | 403 | Forbidden | 403 Error (auto)
 - 429 Too Many Requests | 429 | Too Many Requests (auto)
 - 500 Internal Server Error | 500 | Internal Server Error (auto)
-- 404 Not Found | 404 | Not Found (auto)
+- 404 Not Found | 404 | Not Found | Page Not Found | 404 response code | error 404 | HTTP 404 Not Found | 404 error | 404 response | 404 File Not Found | HTTP/1.0 404 Object Not Found | 404 Page Not Found | HTTP 404 page not found | 404 errors | 404 Object Not Found (auto)
 
 ## Works on my machine
 - 418 I'm a teapot | 418 | I'm a teapot
@@ -34,7 +34,7 @@ id: http-status-code · domain: os-systems · status: approved
 - 410 Gone | 410 | Gone (auto)
 
 ## Race condition
-- 451 Unavailable For Legal Reasons | 451 | Unavailable For Legal Reasons (auto)
+- 451 Unavailable For Legal Reasons | 451 | Unavailable For Legal Reasons | HTTP 451 Unavailable For Legal Reasons | HTTP error 451 | error 451 | 451 error (auto)
 
 ## Heisenbug
 - 303 See Other | 303 | See Other (auto)

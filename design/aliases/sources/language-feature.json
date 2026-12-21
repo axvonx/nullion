@@ -1,0 +1,4018 @@
+{
+ "articles": {
+  "Abstract type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In programming languages, an <b>abstract type</b> (also known as <b>existential types</b>) is a type in a nominative type system that cannot be instantiated directly; by contrast, a <b>concrete type</b> <em>can</em> be instantiated directly. Instantiation of an abstract type can occur only indirectly, via a concrete <i>subtype</i>.",
+   "missing": false,
+   "qid": "Q1781552",
+   "redirects": {
+    "Concrete type": [],
+    "Pure virtual class": []
+   },
+   "title": "Abstract type",
+   "wikidata": []
+  },
+  "Anonymous function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, an <b>anonymous function</b> (<b>function literal</b>, <b>lambda function</b>, or <b>block</b>) is a function definition that is not bound to an identifier. Anonymous functions are often arguments being passed to higher-order functions or used for constructing the result of a higher-order function that needs to return a function.\nIf the function is only used once, or a limited number of times, an anonymous function may be syntactically lighter than using a named function. Anonymous functions are ubiquitous in functional programming languages and other languages with first-class functions, where they fulfil the same role for the function type as literals do for other data types.",
+   "missing": false,
+   "qid": "Q567612",
+   "redirects": {
+    "Anonymous closure": [],
+    "Anonymous functions": [
+     "Redirects from plurals"
+    ],
+    "Anonymous method": [],
+    "Anonymous procedure": [],
+    "Anonymous routine": [],
+    "Anonymous subroutine": [],
+    "Arrow function": [],
+    "Comparison of programming languages (anonymous functions)": [
+     "Redirects to sections"
+    ],
+    "Function constant": [],
+    "Function literal": [],
+    "Function literals": [],
+    "Functional interface": [],
+    "Lambda (Python)": [
+     "Redirects to sections"
+    ],
+    "Lambda (programming)": [],
+    "Lambda expression (programming)": [],
+    "Lambda function (computer programming)": [
+     "Redirects from alternative names"
+    ],
+    "List of programming languages that support anonymous functions": [
+     "Redirects to sections"
+    ],
+    "Procedure constant": [],
+    "Single Abstract Method": []
+   },
+   "title": "Anonymous function",
+   "wikidata": [
+    "function literal",
+    "function constant",
+    "lambda abstraction",
+    "λ-abstraction",
+    "nameless function",
+    "lambda expression",
+    "lambda function"
+   ]
+  },
+  "Assertion (software development)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, specifically when using the imperative programming paradigm, an <b>assertion</b> is a predicate (a Boolean-valued function over the state space, usually expressed as a logical proposition using the variables of a program) connected to a point in the program, that always should evaluate to true at that point in code execution. Assertions can help a programmer read the code, help a compiler compile it, or help the program detect its own defects.",
+   "missing": false,
+   "qid": "Q741248",
+   "redirects": {
+    "Assertion (computing)": [],
+    "Assertion (programming)": [],
+    "Assertion Code": [],
+    "Assertion failure": [],
+    "Static assertion": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Assertion (software development)",
+   "wikidata": [
+    "assertion statement"
+   ]
+  },
+  "Async/await": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>async/await pattern</b> is a syntactic feature of many programming languages that allows an asynchronous, non-blocking function to be structured in a way similar to an ordinary synchronous function.",
+   "missing": false,
+   "qid": "Q16245951",
+   "redirects": {
+    "Async / await": [],
+    "Async functions": [
+     "Redirects to related topics"
+    ],
+    "Async methods": [
+     "Redirects to related topics"
+    ],
+    "Async/Await (computer programming)": [
+     "Redirects from moves"
+    ],
+    "Async/await (computer programming)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Await": [
+     "Redirects from moves"
+    ],
+    "Function coloring": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Function colouring": []
+   },
+   "title": "Async/await",
+   "wikidata": []
+  },
+  "Closure (computer programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In programming languages, a <b>closure</b>, also <b>lexical closure</b> or <b>function closure</b>, is a technique for implementing lexically scoped name binding in a language with first-class functions. Operationally, a closure is a record storing a function together with an environment. The environment is a mapping associating each free variable of the function (variables that are used locally, but defined in an enclosing scope) with the value or reference to which the name was bound when the closure was created. Unlike a plain function, a closure allows the function to access those <i>captured variables</i> through the closure's copies of their values or references, even when the function is invoked outside their scope.",
+   "missing": false,
+   "qid": "Q535335",
+   "redirects": {
+    "Closure (Computer Science)": [
+     "Redirects from other capitalisations"
+    ],
+    "Closure (computer science)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Closure (computing)": [],
+    "Closure (programming)": [],
+    "Closures (computer science)": [],
+    "Function closure": [
+     "Redirects from alternative names",
+     "Redirects from long names"
+    ],
+    "Function closures": [
+     "Redirects from alternative names",
+     "Redirects from long names"
+    ],
+    "Lexical closure": [
+     "Redirects from alternative names",
+     "Redirects from long names"
+    ],
+    "Lexical closures": [
+     "Redirects from alternative names",
+     "Redirects from long names"
+    ],
+    "Local classes in Java": [
+     "Redirects to sections"
+    ],
+    "Upvalue": []
+   },
+   "title": "Closure (computer programming)",
+   "wikidata": [
+    "lexical closure",
+    "function closure"
+   ]
+  },
+  "Concepts (C++)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Concepts</b> in the C++ programming language are type constraints on templates (or generics). Concepts are named Boolean predicates on template parameters, evaluated at compile time. A concept may be associated with a template (class template, function template, member function of a class template, variable template, or alias template), in which case it serves as a <i>constraint</i>: it limits the set of arguments that are accepted as template parameters.",
+   "missing": false,
+   "qid": "Q5158429",
+   "redirects": {
+    "C++ concepts": [],
+    "Concepts (C++)": [
+     "Redirects from moves"
+    ],
+    "Concepts (C++0x)": []
+   },
+   "title": "Concept (C++)",
+   "wikidata": [
+    "C++ Concepts",
+    "concepts in C++",
+    "C++20 concept",
+    "Concepts (C++)"
+   ]
+  },
+  "Const (computer programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In some programming languages, <b><span>const</span></b> is a type qualifier (a keyword applied to a data type) that indicates that the data is read-only. While this can be used to declare constants, <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">const</code> in the C family of languages differs from similar constructs in other languages in that it is part of the <i>type</i>, and thus has complicated behavior when combined with pointers, references, composite data types, and type-checking. In other languages, the data is not in a single memory location, but copied at compile time for each use. Languages which use it include C, C++, D, JavaScript, Julia, and Rust.",
+   "missing": false,
+   "qid": "Q5163464",
+   "redirects": {
+    "\"Cray\" pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "CONST": [],
+    "Const (computer programming)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Const correctness": [],
+    "Const-correctness": [
+     "Redirects from moves"
+    ],
+    "Cray Fortran character pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cray Fortran integer pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cray Fortran pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cray character pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cray integer pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cray pointee": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cray pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cray-style pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Fortran Cray character pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Fortran Cray pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Fortran character pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Fortran integer pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Integer pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Pointee": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Pointee array": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Const",
+   "wikidata": [
+    "const-correctness"
+   ]
+  },
+  "Coroutine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coroutines</b> are computer program components that can be suspended and resumed — generalizing subroutines — for cooperative multitasking. Coroutines are well-suited for implementing familiar program components such as cooperative tasks, exceptions, event loops, iterators, infinite lists and pipes.",
+   "missing": false,
+   "qid": "Q1339231",
+   "redirects": {
+    "Co-routine": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Co-routines": [],
+    "Comparison of programming languages (coroutines)": [
+     "Redirects to sections"
+    ],
+    "Coroutines": [
+     "Redirects from plurals"
+    ],
+    "Cothread": [
+     "Redirects from alternative names"
+    ],
+    "Deterministic concurrency": [],
+    "Suspended computation": [],
+    "Yield statement": []
+   },
+   "title": "Coroutine",
+   "wikidata": [
+    "Coroutines"
+   ]
+  },
+  "Default argument": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, a <b>default argument</b> is an argument to a function that a programmer is not required to specify.\nIn most programming languages, functions may take one or more arguments. Usually, each argument must be specified in full (this is the case in the C programming language). Later languages (for example, in C++) allow the programmer to specify default arguments that always have a value, even if one is not specified when calling the function.",
+   "missing": false,
+   "qid": "Q5251085",
+   "redirects": {
+    "Default Argument": [
+     "Redirects from other capitalisations"
+    ],
+    "Default arguments": [],
+    "Default parameter": [],
+    "Optional argument": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Default argument",
+   "wikidata": []
+  },
+  "Destructor (computer programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, a <b>destructor</b> (sometimes abbreviated <b>dtor</b>) is a method which is invoked mechanically just before the memory of the object is released. It can happen either when its lifetime is bound to scope and the execution leaves the scope, when it is embedded in another object whose lifetime ends, or when it was allocated dynamically and is released explicitly. Its main purpose is to free the resources (memory allocations, open files or sockets, database connections, resource locks, etc.) which were acquired by the object during its life and/or deregister from other entities which may keep references to it. Destructors are necessary in resource acquisition is initialization (RAII).",
+   "missing": false,
+   "qid": "Q735151",
+   "redirects": {
+    "Destructor (computer science)": [],
+    "Destructor (computing)": [],
+    "Dtor": [],
+    "Pseudo destructor": [
+     "Redirects to embedded anchors"
+    ],
+    "Pseudo-destructor": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Destructor (computer programming)",
+   "wikidata": [
+    "dtor"
+   ]
+  },
+  "Dynamic dispatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>dynamic dispatch</b> is the process of selecting which implementation of a polymorphic operation (method or function) to call at run time. It is commonly employed in, and considered a prime characteristic of, object-oriented programming (OOP) languages and systems.",
+   "missing": false,
+   "qid": "Q1268939",
+   "redirects": {
+    "Dynamic method binding": [],
+    "Dynamic method dispatch": [],
+    "Fat pointer": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Interface (Go)": [
+     "Redirects to related topics"
+    ],
+    "Method dispatch": [],
+    "Runtime dispatch": [],
+    "Runtime polymorphism": [],
+    "Single dispatch": [],
+    "Single-dispatch": [],
+    "Trait object (Rust)": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Dynamic dispatch",
+   "wikidata": []
+  },
+  "Enumerated type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, an <b>enumerated type</b> is a data type consisting of a set of named values called <i>elements</i>, <i>members</i>, <i>enumeral</i>, or <i>enumerators</i> of the type. The enumerator names are usually identifiers that behave as constants in the language. An enumerated type can be seen as a degenerate tagged union of unit type. A variable that has been declared as having an enumerated type can be assigned any of the enumerators as a value. In other words, an enumerated type defines a set of discrete, mutually exclusive constants that are not generally written to a concrete representation in the computer's memory; compilers and interpreters can represent them arbitrarily without specification from the programmer.",
+   "missing": false,
+   "qid": "Q760170",
+   "redirects": {
+    "Comparison of programming languages (enumerated types)": [
+     "Redirects to sections"
+    ],
+    "Enum": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from abbreviations"
+    ],
+    "Enum (Computer Science)": [],
+    "Enum (computer science)": [],
+    "Enum class": [
+     "Redirects to subtopics"
+    ],
+    "Enum struct": [
+     "Redirects to subtopics"
+    ],
+    "Enumerated data type": [],
+    "Enumerated types": [],
+    "Enumeration (programming)": [],
+    "Enums": []
+   },
+   "title": "Enumerated type",
+   "wikidata": [
+    "enumeration",
+    "enum",
+    "enumerated type (computer programming)",
+    "factor",
+    "enum type"
+   ]
+  },
+  "Exception handling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing and computer programming, <b>exception handling</b> is the process of responding to the occurrence of <i>exceptions</i> – anomalous or exceptional conditions requiring special processing – during the execution of a program. In general, an exception breaks the normal flow of execution and executes a pre-registered <i>exception handler</i>; the details of how this is done depend on whether it is a hardware or software exception and how the software exception is implemented.",
+   "missing": false,
+   "qid": "Q471748",
+   "redirects": {
+    "Error handler": [],
+    "Error handling": [],
+    "Error handling testing": [],
+    "Error reporting": [],
+    "Error trapping": [],
+    "Exception (computer science)": [],
+    "Exception (computing)": [],
+    "Exception condition": [],
+    "Exception handler": [
+     "Redirects from related words"
+    ],
+    "Exception mechanism": [],
+    "Exceptions handling": [],
+    "Hardware exception": [],
+    "Run time exception": [],
+    "Runtime exception": [],
+    "Unchecked exception": [],
+    "Unhandled Exception": [],
+    "Unhandled Exceptions": [],
+    "Unhandled exception": [],
+    "Unhandled exceptions": []
+   },
+   "title": "Exception handling",
+   "wikidata": [
+    "error handling"
+   ]
+  },
+  "First-class function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a programming language is said to have <b>first-class functions</b> if it treats functions as first-class citizens. This means the language supports passing functions as arguments to other functions, returning them as the values from other functions, and assigning them to variables or storing them in data structures. Some programming language theorists require support for anonymous functions (function literals) as well. In languages with first-class functions, the names of functions do not have any special status; they are treated like ordinary variables with a function type. The term was coined by Christopher Strachey in the context of \"functions as first-class citizens\" in the mid-1960s.",
+   "missing": false,
+   "qid": "Q1344046",
+   "redirects": {
+    "First Class Functions": [],
+    "First class function": [],
+    "First class functions": [],
+    "First class procedure": [],
+    "First class procedures": [],
+    "First-class Function": [
+     "Redirects from other capitalisations"
+    ],
+    "First-class functions": [
+     "Redirects from plurals"
+    ],
+    "First-class procedure": [],
+    "Function reference": []
+   },
+   "title": "First-class function",
+   "wikidata": [
+    "first-class function"
+   ]
+  },
+  "Function overloading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In some programming languages, <b>function overloading</b> or <b>method overloading</b> is the ability to create multiple functions of the same name with different implementations. Calls to an overloaded function will run a specific implementation of that function appropriate to the context of the call, allowing one function call to perform different tasks depending on context.",
+   "missing": false,
+   "qid": "Q1091461",
+   "redirects": {
+    "Constructor overloading": [
+     "Redirects to sections"
+    ],
+    "Method overload": [],
+    "Method overloading": [],
+    "Overload (programming)": [
+     "Redirects from merges"
+    ],
+    "Overload resolution": [],
+    "Overloaded function": []
+   },
+   "title": "Function overloading",
+   "wikidata": [
+    "overloading",
+    "method overloading"
+   ]
+  },
+  "Garbage collection (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>garbage collection</b> (<b>GC</b>) is a form of automatic memory management. The <i>garbage collector</i> attempts to reclaim memory that was allocated by the program, but is no longer referenced; such memory is called <i>garbage</i>. Garbage collection was invented by American computer scientist John McCarthy around 1959 to simplify manual memory management in Lisp.",
+   "missing": false,
+   "qid": "Q322202",
+   "redirects": {
+    "Automatic garbage collection": [],
+    "Automatic memory management": [
+     "Redirects with possibilities"
+    ],
+    "Compacting garbage collection": [
+     "Redirects to related topics"
+    ],
+    "Compile-time garbage collection": [],
+    "Computer memory garbage collection": [],
+    "Deterministic garbage collector": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Garbage collected": [],
+    "Garbage collected language": [
+     "Redirects to sections"
+    ],
+    "Garbage collection (computing)": [],
+    "Garbage collector (computer science)": [],
+    "Garbage collector (computing)": [],
+    "Generational GC": [],
+    "Moving garbage collector": [],
+    "Object pinning": [
+     "Redirects to sections"
+    ],
+    "Parallel scavenge garbage collector": [
+     "Redirects to sections"
+    ],
+    "Root set": [
+     "Redirects from related words"
+    ],
+    "Stop-the-world gc": []
+   },
+   "title": "Garbage collection (computer science)",
+   "wikidata": [
+    "GC"
+   ]
+  },
+  "Generator (computer programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>generator</b> is a routine that can be used to control the iteration behaviour of a loop. All generators are also iterators. A generator is very similar to a function that returns an array, in that a generator has parameters, can be called, and generates a sequence of values. However, instead of building an array containing all the values and returning them all at once, a generator <i>yields</i> the values one at a time, which requires less memory and allows the caller to get started processing the first few values immediately. In short, a generator <i>looks like</i> a function but <i>behaves like</i> an iterator.",
+   "missing": false,
+   "qid": "Q2565187",
+   "redirects": {
+    "Comparison of programming languages (generators)": [
+     "Redirects to sections"
+    ],
+    "Generator (JavaScript)": [],
+    "Generator (computer science)": [],
+    "Semicoroutine": []
+   },
+   "title": "Generator (computer programming)",
+   "wikidata": []
+  },
+  "Generic programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Generic programming</b> is a style of computer programming in which algorithms are written in terms of data types <i>to-be-specified-later</i> that are then <i>instantiated</i> when needed for specific types provided as parameters. This approach, pioneered in the programming language ML in 1973, permits writing common functions or data types that differ only in the set of types on which they operate when used, thus reducing duplicate code.",
+   "missing": false,
+   "qid": "Q1051282",
+   "redirects": {
+    "Comparison of programming languages (generics)": [
+     "Redirects to sections"
+    ],
+    "Generic algorithm": [],
+    "Generic class": [
+     "Redirects to related topics"
+    ],
+    "Generic datatype": [
+     "Redirects to related topics"
+    ],
+    "Generic type": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Generic types": [
+     "Redirects to sections"
+    ],
+    "Genericity": [],
+    "Generics in Ada": [
+     "Redirects to sections"
+    ],
+    "Instantiation of template": [],
+    "Parameterized class": [],
+    "Parameterized type": [],
+    "Template class": [],
+    "Template specialisation": [],
+    "Template specialization": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Generic programming",
+   "wikidata": []
+  },
+  "Goto": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>goto</b> is a control flow  statement that transfers control to another line of source code. Unlike a function call that supports returning to the point of call, goto does not. The statement is denoted differently by programming language; some use lowercase (<code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">goto</code>), some use uppercase (<code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">GOTO</code>), and others are case-insensitive. A few languages make the statement two words (i.e. <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">GO TO</code>).",
+   "missing": false,
+   "qid": "Q750997",
+   "redirects": {
+    "A Case against the GO TO Statement": [],
+    "Computed GOTO": [
+     "Redirects to sections"
+    ],
+    "Computed GOTO and Assigned GOTO": [],
+    "Computed goto": [
+     "Redirects to sections"
+    ],
+    "Considered Harmful": [
+     "Redirects from other capitalisations"
+    ],
+    "GO TO": [],
+    "GOTO": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "GOTO (DOS command)": [],
+    "GOTO Considered Harmful": [],
+    "Go To": [],
+    "Go To Statement Considered Harmful": [
+     "Redirects to sections"
+    ],
+    "Go to": [],
+    "Go-to statement considered harmful": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Goto (command)": [],
+    "Goto Statement Considered Harmful": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Goto considered harmful": [
+     "Redirects to sections"
+    ],
+    "Goto statement": [],
+    "JUMP TO": [],
+    "Jump to": [],
+    "Label Value Operator": [],
+    "Label referece operator": [],
+    "Label reference operator": [],
+    "Label value operator": [],
+    "Language support for GOTO statements": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Goto",
+   "wikidata": [
+    "GOTO",
+    "GO TO",
+    "go to",
+    "Goto statement",
+    "unconditional jump",
+    "goto"
+   ]
+  },
+  "Inheritance (object-oriented programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, <b>inheritance</b> is the mechanism of basing an object or class upon another object (prototype-based inheritance) or class (class-based inheritance), retaining similar implementation. It is also defined as deriving new classes (sub classes) from existing ones such as super class or base class and then forming them into a hierarchy of classes. In most class-based object-oriented languages like C++, an object created through inheritance, a \"child object\", acquires all the properties and behaviors of the \"parent object\", with the exception of: constructors, destructors, overloaded operators and friend functions of the base class. Inheritance allows programmers to create classes that are built upon existing classes, to specify a new implementation while maintaining the same behaviors (realizing an interface), to reuse code and to independently extend original software via public classes and interfaces. The relationships of objects or classes through inheritance give rise to a directed acyclic graph.",
+   "missing": false,
+   "qid": "Q212542",
+   "redirects": {
+    "Base class": [
+     "Redirects to sections"
+    ],
+    "Class inheritance": [],
+    "Classical inheritance": [],
+    "Concrete superclass": [
+     "Redirects to sections"
+    ],
+    "Derived class": [],
+    "Differential inheritance": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Hierarchy (object-oriented programming)": [],
+    "Implementation inheritance": [],
+    "Inheritance (computer science)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Inheritance (computer science)/object-oriented programming": [],
+    "Inheritance (programming)": [],
+    "Inheritance hierarchy": [],
+    "Inheritance in object-oriented programming": [],
+    "Inheritance-oop": [],
+    "Inherited class": [],
+    "Is-a relation": [],
+    "Object inheritance": [],
+    "Parent class": [],
+    "Static inheritance": [],
+    "Subclass (computer science)": [
+     "Redirects from merges"
+    ],
+    "Subclass (database theory)": [],
+    "Subclassing (OOP)": [],
+    "Super (computer science)": [],
+    "Superclass (computer science)": [
+     "Redirects from merges"
+    ],
+    "Superclass (database theory)": [],
+    "Type inheritance": []
+   },
+   "title": "Inheritance (object-oriented programming)",
+   "wikidata": [
+    "subclassing",
+    "subclass relationship",
+    "superclass and subclass",
+    "base and derived classes"
+   ]
+  },
+  "Interface (object-oriented programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In object-oriented programming, an <b>interface</b> or <b>protocol type</b>  is a data type that acts as an abstraction of a class. It describes a set of method signatures, the implementations of which may be provided by multiple classes that are otherwise not necessarily related to each other. A class which provides the methods listed in an interface is said to <i>implement</i> the interface, or to <i>adopt</i> the protocol.",
+   "missing": false,
+   "qid": "Q7251920",
+   "redirects": {
+    "Interface (computer programming)": [],
+    "Interface (object oriented programming)": [],
+    "Protocol (object-oriented programming)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Interface (object-oriented programming)",
+   "wikidata": [
+    "protocol",
+    "trait"
+   ]
+  },
+  "Iterator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, an <b>iterator</b> is an object that progressively provides access to each item of a collection, in order.",
+   "missing": false,
+   "qid": "Q1326388",
+   "redirects": {
+    "Comparison of programming languages (iterators)": [
+     "Redirects to sections"
+    ],
+    "External iterator": [],
+    "IEnumerable": [],
+    "Internal iterators": [],
+    "IteratorAggregate": [],
+    "Iterators": []
+   },
+   "title": "Iterator",
+   "wikidata": []
+  },
+  "Lazy evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In programming language theory, <b>lazy evaluation</b> is an evaluation strategy that delays the evaluation of an expression until its value is needed (non-strict evaluation). In some contexts, the term refers specifically to <b>call-by-need</b>, which additionally avoids repeated evaluations (by the use of sharing).",
+   "missing": false,
+   "qid": "Q573952",
+   "redirects": {
+    "Call by need": [],
+    "Infinite list": [],
+    "Infinite lists": [],
+    "Lazily evaluated language": [],
+    "Lazy Evaluation": [
+     "Redirects from other capitalisations"
+    ],
+    "Lazy allocation": [],
+    "Lazy eval": [],
+    "Lazy evalution": [],
+    "Sequential evaluation": [
+     "Redirects with possibilities"
+    ],
+    "Short circuit (programming)": []
+   },
+   "title": "Lazy evaluation",
+   "wikidata": [
+    "call-by-need",
+    "non-strict evaluation",
+    "lazy"
+   ]
+  },
+  "List comprehension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>list comprehension</b> is a syntactic construct available in some programming languages for creating a list based on existing lists. It follows the form of the mathematical <i>set-builder notation</i> (<i>set comprehension</i>) as distinct from the use of map and filter functions.",
+   "missing": false,
+   "qid": "Q795065",
+   "redirects": {
+    "Array comprehension": [],
+    "Dictionary comprehension": [
+     "Redirects to sections"
+    ],
+    "Generator expression": [],
+    "List Comprehension": [
+     "Redirects from miscapitalisations"
+    ],
+    "List comprehensions": [
+     "Redirects from plurals"
+    ],
+    "Monad comprehension": [
+     "Redirects to sections"
+    ],
+    "Parallel comprehension": [],
+    "Parallel list comprehension": [
+     "Redirects to sections"
+    ],
+    "Python comprehension": [],
+    "Sequence comprehension": [],
+    "ZF expression": []
+   },
+   "title": "List comprehension",
+   "wikidata": [
+    "data structure comprehension",
+    "comprehension",
+    "monad comprehension"
+   ]
+  },
+  "Macro (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, a <b>macro</b> (short for \"<b>macro instruction</b>\"; from Greek <span lang=\"el\"><i> </i>μακρο<i>-</i></span> <span>'</span><span>long, large</span><span>'</span>) is a rule or pattern that specifies how a certain input should be mapped to a replacement output. Applying a macro to an input is known as <b>macro expansion</b>.",
+   "missing": false,
+   "qid": "Q629579",
+   "redirects": {
+    "Hard macro": [],
+    "Keyboard macro": [
+     "Redirects to sections"
+    ],
+    "Lisp macro": [
+     "Redirects to sections"
+    ],
+    "Lisp macros": [
+     "Redirects to sections"
+    ],
+    "Macro (programming)": [],
+    "Macro and Security": [],
+    "Macro and security": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Macro expansion": [],
+    "Macro instruction": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Macro language": [],
+    "Macro programming": [
+     "Redirects from alternative names"
+    ],
+    "Macro programming language": [],
+    "Macro programming languages": [],
+    "Macro security": [
+     "Redirects to related topics"
+    ],
+    "Macro substitution": [],
+    "Macro-instruction": [],
+    "Macroing": [],
+    "Macroinstruction": [],
+    "Mouse macro": [
+     "Redirects to sections"
+    ],
+    "Mouse recorder": [
+     "Redirects to sections"
+    ],
+    "Open sub-routine": [
+     "Redirects to related topics"
+    ],
+    "Open subroutine": [
+     "Redirects to related topics"
+    ],
+    "Parameterized macro": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Parameterless macro": [],
+    "Procedural macros": [
+     "Redirects to sections"
+    ],
+    "Soft macro": [],
+    "Software macro": [],
+    "Syntactic macro": [
+     "Redirects to sections"
+    ],
+    "Text substitution macros": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Macro (computer science)",
+   "wikidata": [
+    "macro expansion",
+    "macro definition"
+   ]
+  },
+  "Map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>map</b> is a representation or abstraction of geographic reality. Maps are used for a wide range of purposes, including navigation, scientific research, governance, and warfare. A common use is route planning, which enables users to find their way to their destination. Specialized maps called charts are used for nautical navigation (nautical charts) and aviation (aeronautical charts). Scientists use maps to organize spatial data in fields such as geology, meteorology, seismology and demographics. Governments use maps for administrative functions such as census, electoral districts, property taxation, dispatching police, and coordinating disaster relief. Military and security organizations use maps for mission planning, surveillance, border management, logistics, and intelligence analysis.",
+   "missing": false,
+   "qid": "Q4006",
+   "redirects": {
+    "Anachronous map": [],
+    "Climatic map": [],
+    "Electronic map": [
+     "Redirects from more specific names",
+     "Redirects to sections"
+    ],
+    "Geographic map": [
+     "Redirects to sections"
+    ],
+    "Interactive Map": [
+     "Redirects to sections"
+    ],
+    "Map (cartography)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Map extent": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Map generator": [],
+    "Map reading": [],
+    "Maps": [
+     "Redirects from plurals"
+    ],
+    "Maps and directions": [],
+    "Physical map": [],
+    "Physical map (cartography)": [],
+    "Political Map": [],
+    "Political map": [
+     "Redirects to sections"
+    ],
+    "Village mapping": []
+   },
+   "title": "Map",
+   "wikidata": [
+    "chart",
+    "maps",
+    "charts"
+   ]
+  },
+  "Modular programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modular programming</b> is a programming paradigm that emphasizes organizing the functions of a codebase into independent <i>modules</i>, each providing an aspect of a computer program in its entirety without providing other aspects.",
+   "missing": false,
+   "qid": "Q6453666",
+   "redirects": {
+    "Code Factoring": [],
+    "Code factoring": [],
+    "Hierarchy of modules": [
+     "Redirects to sections"
+    ],
+    "Language support for modular programming": [
+     "Redirects to sections"
+    ],
+    "Modular (programming)": [
+     "Redirects from modifications"
+    ],
+    "Modular Programming": [],
+    "Modular program": [],
+    "Modular software": [],
+    "Modularity (programming)": [
+     "Redirects to related topics"
+    ],
+    "Module (programming)": [],
+    "Module system": [],
+    "Service Package Interpreter": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Software package (programming)": [],
+    "Unit (Software Development)": []
+   },
+   "title": "Modular programming",
+   "wikidata": []
+  },
+  "Multiple inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multiple inheritance</b> is a feature of some object-oriented computer programming languages in which an object or class can inherit features from more than one parent object or parent class. It is distinct from single inheritance, where an object or class may only inherit from one particular object or class.",
+   "missing": false,
+   "qid": "Q1070739",
+   "redirects": {
+    "Deadly Diamond of Death": [
+     "Redirects to sections"
+    ],
+    "Diamond dependency": [],
+    "Diamond inheritance": [
+     "Redirects to sections"
+    ],
+    "Diamond of Death": [
+     "Redirects to sections"
+    ],
+    "Diamond of doom": [
+     "Redirects to sections"
+    ],
+    "Diamond problem": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Inheritance diamond": [
+     "Redirects to sections"
+    ],
+    "Inheritance diamonds": [
+     "Redirects to sections"
+    ],
+    "Multi-inheritance": [],
+    "Multiple-implementation inheritance": [],
+    "Single inheritance": [
+     "Redirects to sections"
+    ],
+    "Troublesome diamond": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Multiple inheritance",
+   "wikidata": []
+  },
+  "Namespace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>namespace</b> is a set of signs (<i>names</i>) that are used to identify and refer to objects of various kinds. A namespace ensures that all of a given set of objects have unique names so that they can be easily identified.",
+   "missing": false,
+   "qid": "Q873636",
+   "redirects": {
+    "Anonymous namespace": [
+     "Redirects to sections"
+    ],
+    "Comparison of programming languages (namespaces)": [
+     "Redirects to sections"
+    ],
+    "Global Namespace": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Global namespace": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Hierarchical name space": [
+     "Redirects to sections"
+    ],
+    "Hierarchical namespace": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Name space": [
+     "Redirects from alternative spacings"
+    ],
+    "Name space violation": [
+     "Redirects to related topics"
+    ],
+    "Name spaces": [
+     "Redirects from alternative spacings",
+     "Redirects from plurals"
+    ],
+    "Name-space": [],
+    "Name-space violation": [
+     "Redirects to related topics"
+    ],
+    "Namescope": [],
+    "Namescopes": [],
+    "Namespace (C++)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Namespace (computer science)": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Namespace (programming)": [
+     "Redirects to sections"
+    ],
+    "Namespace identifier": [
+     "Redirects to sections"
+    ],
+    "Namespace violation": [
+     "Redirects to related topics"
+    ],
+    "Namespaces": [
+     "Redirects from plurals"
+    ],
+    "Ns (computing)": [
+     "Redirects from initialisms"
+    ],
+    "Unnamed namespace": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Unnamed package": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Namespace",
+   "wikidata": [
+    "ns"
+   ]
+  },
+  "Operator overloading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>operator overloading</b>, sometimes termed <i>operator ad hoc polymorphism</i>, is a specific case of polymorphism, where different operators have different implementations depending on their arguments. Operator overloading is generally defined by a programming language, a programmer, or both.",
+   "missing": false,
+   "qid": "Q332629",
+   "redirects": {
+    "Operator Overloading": [
+     "Redirects from other capitalisations"
+    ],
+    "Operator overload": [],
+    "Overloaded operator": []
+   },
+   "title": "Operator overloading",
+   "wikidata": [
+    "user-defined operator",
+    "ad hoc polymorphism"
+   ]
+  },
+  "Pattern matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>pattern matching</b> is the act of checking a given sequence of tokens for the presence of the constituents of some pattern. In contrast to pattern recognition, the match usually must be exact: \"either it will or will not be a  match.\" The patterns generally have the form of either sequences or tree structures. Uses of pattern matching include outputting the locations (if any) of a pattern within a token sequence, to output some component of the matched pattern, and to substitute the matching pattern with some other token sequence (i.e., search and replace).",
+   "missing": false,
+   "qid": "Q1503724",
+   "redirects": {
+    "Pattern Matching": [
+     "Redirects from other capitalisations"
+    ],
+    "Pattern match": [],
+    "Pattern matches": [],
+    "Pattern matching (functional programming)": [],
+    "Pattern-matching": [],
+    "Structural pattern matching": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Pattern matching",
+   "wikidata": [
+    "match operator"
+   ]
+  },
+  "Pointer (computer programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>pointer</b> is an object in many programming languages that stores a memory address. This can be that of another value located in computer memory, or in some cases, that of memory-mapped computer hardware. A pointer <i>references</i> a location in memory, and obtaining the value stored at that location is known as <i>dereferencing</i> the pointer. As an analogy, a page number in a book's index could be considered a pointer to the corresponding page; dereferencing such a pointer would be done by flipping to the page with the given page number and reading the text found on that page. The actual format and content of a pointer variable is dependent on the underlying computer architecture.",
+   "missing": false,
+   "qid": "Q118155",
+   "redirects": {
+    "Back-pointer": [],
+    "C++ Pointers": [
+     "Redirects with possibilities"
+    ],
+    "Data pointer": [],
+    "Dereference": [],
+    "Dereference operator": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Dereferencing": [],
+    "Double pointer": [],
+    "Indirection lookup": [],
+    "Indirection operator": [],
+    "Pointer (computer science)": [],
+    "Pointer (computing)": [
+     "Redirects from incomplete disambiguation"
+    ],
+    "Pointer (programming)": [],
+    "Pointer arithmetic": [
+     "Redirects from merges"
+    ],
+    "Pointer error": [],
+    "Pointer structure": [],
+    "Pointer to void": [
+     "Redirects from alternative names"
+    ],
+    "Pointer to void type": [
+     "Redirects to sections"
+    ],
+    "Pointer type": [],
+    "Pointer variable": [],
+    "Pointer-to-member": [
+     "Redirects to sections"
+    ],
+    "Pointers to void": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Raw pointer": [
+     "Redirects to embedded anchors"
+    ],
+    "Software pointer": [],
+    "Void *": [
+     "Redirects from related words"
+    ],
+    "Void pointer": [],
+    "Void pointers": [
+     "Redirects from plurals"
+    ],
+    "Void*": [
+     "Redirects from related words"
+    ],
+    "Voidptr": [
+     "Redirects from abbreviations"
+    ],
+    "→*": [
+     "Redirects due to technical restrictions",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Pointer (computer programming)",
+   "wikidata": [
+    "ptr",
+    "pointer data type",
+    "C++ pointer",
+    "C pointer",
+    "pointer type"
+   ]
+  },
+  "Polymorphism (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In programming language theory and type theory, <b>polymorphism</b> allows a value or variable to have more than one type and allows a given operation to be performed on values of more than one type.",
+   "missing": false,
+   "qid": "Q3240252",
+   "redirects": {
+    "Higher-rank polymorphism": [],
+    "Monomorphism (computer science)": [],
+    "Overloading (programming)": [],
+    "Overloading in programming languages": [
+     "Redirects from long names"
+    ],
+    "Parametric overloading": [],
+    "Polymorphic (computing)": [],
+    "Polymorphic function": [],
+    "Polymorphic typing": [],
+    "Polymorphism (Programming language theory)": [
+     "Redirects from moves"
+    ],
+    "Polymorphism (computer language)": [
+     "Redirects from moves"
+    ],
+    "Polymorphism (object-oriented programming)": [],
+    "Polymorphism (programming language theory)": [
+     "Redirects from moves"
+    ],
+    "Polymorphism in object-oriented programming": [
+     "Redirects with history"
+    ],
+    "Polytypic function": [],
+    "Pure polymorphism": [
+     "Redirects from ambiguous terms"
+    ],
+    "Reverse polymorphism": [
+     "Redirects from ambiguous terms"
+    ],
+    "Run-time polymorphism": [
+     "Redirects to sections"
+    ],
+    "Type polymorphism": []
+   },
+   "title": "Polymorphism (computer science)",
+   "wikidata": [
+    "polymorphism (computer science)",
+    "Polymorfism"
+   ]
+  },
+  "Reflective programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>reflective programming</b> or <b>reflection</b> is the ability of a process to examine, introspect, and modify its own structure and behavior.",
+   "missing": false,
+   "qid": "Q1056451",
+   "redirects": {
+    "Code reflection": [],
+    "Comparison of programming languages (reflection)": [
+     "Redirects to sections"
+    ],
+    "Compile time reflection": [],
+    "Compile-time reflection": [],
+    "Computational Reflection": [],
+    "Computational reflection": [],
+    "Inspection (computer programming)": [],
+    "Reflection (computation)": [],
+    "Reflection (computer programming)": [
+     "Redirects from moves"
+    ],
+    "Reflection (computer science)": [],
+    "Reflection (computing)": [],
+    "Reflection (programming)": [],
+    "Reflection API": [],
+    "Reflection oriented programming": [],
+    "Reflection-oriented programming": [],
+    "Reflective Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Reflective language": [],
+    "Reflective languages": [],
+    "Reflexive Programming": []
+   },
+   "title": "Reflective programming",
+   "wikidata": [
+    "reflect",
+    "reflective",
+    "reflection"
+   ]
+  },
+  "String interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, <b>string interpolation</b> (or <b>variable interpolation</b>, <b>variable substitution</b>, or <b>variable expansion</b>) is the process of evaluating a string literal containing one or more placeholders, yielding a result in which the placeholders are replaced with their corresponding values. It is a form of simple template processing or, in formal terms, a form of quasi-quotation (or logic substitution interpretation). The placeholder may be a variable name, or in some languages an arbitrary expression, in either case evaluated in the current context.",
+   "missing": false,
+   "qid": "Q7623982",
+   "redirects": {
+    "Comparison of programming languages (string interpolation)": [
+     "Redirects to sections"
+    ],
+    "Interpolation (computer programming)": [],
+    "String Interpolation": [
+     "Redirects from other capitalisations"
+    ],
+    "Template literals": [],
+    "Template strings": [],
+    "Variable interpolation": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "String interpolation",
+   "wikidata": []
+  },
+  "Struct (C programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the C programming language, <b><span>struct</span></b> (referring to a <b>structure</b>) is the keyword used to define a composite, a.k.a. record, data type – a named set of values that occupy a block of memory. It allows for the different values to be accessed via a single identifier, often a pointer. A struct can contain other data types, so it is used for mixed-data-type records. For example, a bank customer struct might contain fields for the customer's name, address, telephone number, and balance.",
+   "missing": false,
+   "qid": "Q1164699",
+   "redirects": {},
+   "title": "Struct (C programming language)",
+   "wikidata": [
+    "struct",
+    "C struct",
+    "C structure",
+    "structure"
+   ]
+  },
+  "Switch statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, a <b>switch statement</b> is a selection control flow mechanism that changes execution control based on the value of an expression (i.e. evaluation of a variable). A switch statement is similar to an if statement but instead of branching only on true or false, it branches on any number of values. Although the syntax varies by programming language, most imperative languages provide a statement with the semantics described here as the switch statement. Often denoted with the keyword <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">switch</code>, some languages use variations such as <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">case</code>, <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">select</code>, or <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">inspect</code>.",
+   "missing": false,
+   "qid": "Q838092",
+   "redirects": {
+    "Case statement": [],
+    "Decode (Oracle)": [],
+    "Fallthrough": [],
+    "Fallthrough switch": [
+     "Redirects to sections"
+    ],
+    "Inspect statement": [],
+    "Select case": [],
+    "Select statement": [],
+    "Switch (programming)": [],
+    "Switch case": [],
+    "Switch-case": []
+   },
+   "title": "Switch statement",
+   "wikidata": [
+    "switch",
+    "case",
+    "select",
+    "inspect",
+    "switch case"
+   ]
+  },
+  "Tail call": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>tail call</b> is a subroutine call performed as the final action of a procedure.\nIf the target of a tail is the same subroutine, the subroutine is said to be <b>tail recursive</b>, which is a special case of direct recursion. <b>Tail recursion</b> (or <b>tail-end recursion</b>) is particularly useful, and is often easy to optimize in implementations.",
+   "missing": false,
+   "qid": "Q1340959",
+   "redirects": {
+    "Proper tail recursion": [],
+    "Tail Recursion": [
+     "Redirects from other capitalisations"
+    ],
+    "Tail call elimination": [
+     "Redirects from related words"
+    ],
+    "Tail call optimization": [],
+    "Tail function": [],
+    "Tail recursion": [
+     "Redirects from merges"
+    ],
+    "Tail recursion elimination": [],
+    "Tail recursion modulo cons": [],
+    "Tail recursion optimization": [],
+    "Tail recursive": [],
+    "Tail recursive function": [],
+    "Tail-call elimination": [],
+    "Tail-call optimisation": [],
+    "Tail-call optimization": [
+     "Redirects from more specific names"
+    ],
+    "Tail-end recursion": [
+     "Redirects from alternative names"
+    ],
+    "Tail-recursion": [],
+    "Tail-recursion optimization": [],
+    "Tail-recursive": [],
+    "Tail-recursive function": [],
+    "Tailcall": []
+   },
+   "title": "Tail call",
+   "wikidata": [
+    "tail-recursive",
+    "tail-end recursion",
+    "tail call elimination",
+    "sibling calls",
+    "tail call"
+   ]
+  },
+  "Ternary conditional operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, the <b>ternary conditional operator</b> is a conditional expression with three parts: the Boolean condition, the <i>then</i>-expression, and the <i>else</i>-expression. If the condition is true, the <i>then</i>-expression is evaluated; otherwise, the <i>else</i>-expression is evaluated; and the value is returned. Thus it is a non-strict operator, like other conditional expressions. It is also called a <b>conditional operator</b>, <b>ternary if</b>, <b>immediate if</b>, or <b>inline if</b> (<b>iif</b>).",
+   "missing": false,
+   "qid": "Q2984985",
+   "redirects": {
+    "? :": [],
+    "?:": [
+     "Redirects from alternative names",
+     "Redirects from moves",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Conditional Operator": [],
+    "Conditional operator": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Hook operator": [],
+    "Inline if": [],
+    "Operator?:": [
+     "Redirects from alternative names"
+    ],
+    "Shorthand conditional": [],
+    "Ternary condition operator": [],
+    "Ternary conditional": [],
+    "Ternary conditional operation": [],
+    "Ternary if": [],
+    "Ternary selection operator": []
+   },
+   "title": "Ternary conditional operator",
+   "wikidata": [
+    "ternary conditional operator",
+    "?:",
+    "inline if",
+    "shorthand conditional",
+    "ternary operator",
+    "?: operator"
+   ]
+  },
+  "Thread (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>thread</b> of execution is the smallest sequence of programmed instructions that can be managed independently by a scheduler, which is typically a part of the operating system. In many cases, a thread is a component of a process.",
+   "missing": false,
+   "qid": "Q213092",
+   "redirects": {
+    "Execution thread": [],
+    "Kernel thread": [
+     "Redirects to sections"
+    ],
+    "Multi-threaded programming": [
+     "Redirects to related topics"
+    ],
+    "Multithreaded programming": [],
+    "Multithreading (software)": [],
+    "Program thread": [],
+    "Single thread": [],
+    "Single threaded": [],
+    "Single threading": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Single threads": [],
+    "Single-thread": [],
+    "Single-threaded": [],
+    "Single-threading": [],
+    "Single-threads": [],
+    "Software thread": [],
+    "Thread (Computing)": [],
+    "Thread (OS)": [],
+    "Thread (computer programming)": [],
+    "Thread (computer science)": [],
+    "Thread (software engineering)": [],
+    "Thread join": [],
+    "Thread management": [],
+    "Thread of execution": [],
+    "Threads (computer science)": [],
+    "User thread": []
+   },
+   "title": "Thread (computing)",
+   "wikidata": [
+    "daemon thread",
+    "execution thread",
+    "computer thread",
+    "computing thread",
+    "software thread",
+    "thread of execution"
+   ]
+  },
+  "Tuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, a <b>tuple</b> is a finite sequence (or ordered list) of numbers. More generally, it is a sequence of mathematical objects, called the <i>elements</i> of the tuple. An <b><span>n</span>-tuple</b> is a tuple of <span>n</span> elements, where <span>n</span> is a non-negative integer. There is only one 0-tuple, called the <i>empty tuple</i>. A 1-tuple, a 2-tuple, and a 3-tuple are commonly called respectively a <i>singleton</i>, an <i>ordered pair</i>, and a <i>triple</i> (or <i>triplet</i>). The term \"infinite tuple\" is occasionally used for infinite sequences.",
+   "missing": false,
+   "qid": "Q600590",
+   "redirects": {
+    "-tuple": [],
+    "0-tuple": [
+     "Redirects to related topics"
+    ],
+    "1-tuple": [
+     "Redirects to related topics"
+    ],
+    "10-tuple": [
+     "Redirects to related topics"
+    ],
+    "100-tuple": [
+     "Redirects to related topics"
+    ],
+    "11-tuple": [
+     "Redirects to related topics"
+    ],
+    "12-tuple": [
+     "Redirects to related topics"
+    ],
+    "2-tuple": [
+     "Redirects to related topics"
+    ],
+    "3-tuple": [
+     "Redirects to related topics"
+    ],
+    "4-tuple": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "5-tuple": [
+     "Redirects to related topics"
+    ],
+    "6-tuple": [
+     "Redirects to related topics"
+    ],
+    "7-tuple": [
+     "Redirects to related topics"
+    ],
+    "8-tuple": [
+     "Redirects to related topics"
+    ],
+    "9-tuple": [
+     "Redirects to related topics"
+    ],
+    "Centuple": [
+     "Redirects to related topics"
+    ],
+    "Couple (mathematics)": [],
+    "Decuple": [
+     "Redirects to related topics"
+    ],
+    "Double (mathematics)": [
+     "Redirects to related topics"
+    ],
+    "Duodecuple": [
+     "Redirects to related topics"
+    ],
+    "Elementary relation": [],
+    "Empty tuple": [],
+    "Hendecuple": [
+     "Redirects to related topics"
+    ],
+    "Hextuple": [
+     "Redirects to related topics"
+    ],
+    "K-tuple": [],
+    "N-tuple": [],
+    "N-tuples": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Nested tuples": [],
+    "Nonuple": [
+     "Redirects to related topics"
+    ],
+    "Ntuple": [],
+    "Octuple": [
+     "Redirects to related topics"
+    ],
+    "Ordered n-tuple": [],
+    "Ordered triple": [],
+    "Ordered tuple": [],
+    "Pentuple": [],
+    "Quadruple (mathematics)": [
+     "Redirects to related topics"
+    ],
+    "Quintuple": [],
+    "Septuple": [
+     "Redirects to related topics"
+    ],
+    "Sextuple": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Single (mathematics)": [
+     "Redirects to related topics"
+    ],
+    "Triple (mathematics)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Triplet (mathematics)": [],
+    "Tupel": [],
+    "Tuple (mathematics)": [],
+    "Tuple notation": [],
+    "Tuples": [
+     "Redirects from plurals"
+    ],
+    "Tupple": [
+     "Redirects from misspellings"
+    ],
+    "Undecuple": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Tuple",
+   "wikidata": [
+    "tuple",
+    "ordered tuplet",
+    "ordered list",
+    "ordered n-tuple",
+    "n-tuple"
+   ]
+  },
+  "Type conversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>type conversion</b>, <b>type casting</b>, <b>type coercion</b>, and <b>type juggling</b> are different ways of changing an expression from one data type to another. An example would be the conversion of an integer value into a floating point value or its textual representation as a string, and vice versa. Type conversions can take advantage of certain features of type hierarchies or data representations. Two important aspects of a type conversion are whether it happens <i>implicitly</i> (automatically) or <i>explicitly</i>, and whether the underlying data representation is converted from one representation into another, or a given representation is merely <i>reinterpreted</i> as the representation of another data type. In general, both primitive and compound data types can be converted.",
+   "missing": false,
+   "qid": "Q1333515",
+   "redirects": {
+    "Cast (computer programming)": [],
+    "Cast (computer science)": [],
+    "Cast (computing)": [],
+    "Casting (computer programming)": [],
+    "Casting (computer science)": [],
+    "Casting (computing)": [],
+    "Const cast": [
+     "Redirects to an article without mention"
+    ],
+    "Explicit type casting": [
+     "Redirects from subtopics"
+    ],
+    "Explicit type conversion": [],
+    "Implicit coercion": [],
+    "Implicit conversion": [],
+    "Implicit type casting": [
+     "Redirects from subtopics"
+    ],
+    "Implicit type conversion": [],
+    "Integer promotion": [],
+    "Type Conversion": [],
+    "Type casting (computer programming)": [
+     "Redirects from synonyms"
+    ],
+    "Type casting (computer science)": [],
+    "Type casting (computing)": [],
+    "Type coercion": [
+     "Redirects from synonyms"
+    ],
+    "Type conversions": [],
+    "Type juggling": [
+     "Redirects from alternative names"
+    ],
+    "Type promotion": [],
+    "Typecast (programming)": [],
+    "Typecasting (computer programming)": [
+     "Redirects from synonyms"
+    ],
+    "Typecasting (computer science)": [],
+    "Typecasting (computing)": [],
+    "Typecasting (hacking)": [],
+    "Typecasting (programming)": [
+     "Redirects from merges"
+    ],
+    "Upcasting": []
+   },
+   "title": "Type conversion",
+   "wikidata": [
+    "type casting",
+    "type coercion",
+    "type juggling",
+    "cast",
+    "typecast",
+    "type cast",
+    "coercion"
+   ]
+  },
+  "Type inference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In type theory, <b>type inference</b> (sometimes called <b>type reconstruction</b>) is the automatic detection of the type of an expression.  These include programming languages and mathematical type systems, but also natural languages in some branches of computer science and linguistics.",
+   "missing": false,
+   "qid": "Q586459",
+   "redirects": {
+    "Inferred typing": [],
+    "Typability": [],
+    "Typability problem": [],
+    "Type deduction": [
+     "Redirects from alternative names"
+    ],
+    "Type reconstruction": [],
+    "Type recontruction": []
+   },
+   "title": "Type inference",
+   "wikidata": [
+    "type inference type",
+    "type inference type system",
+    "type inference typing system",
+    "type inference",
+    "inferred typing",
+    "type-inferred",
+    "type reconstruction"
+   ]
+  },
+  "Variadic function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and in computer programming, a <b>variadic function</b> is a function of indefinite arity, i.e., one which accepts a variable number of arguments. Support for variadic functions differs widely among programming languages.",
+   "missing": false,
+   "qid": "Q1505415",
+   "redirects": {
+    "**kwargs": [
+     "Redirects from related words"
+    ],
+    "Comparison of programming languages (variadic functions)": [
+     "Redirects to sections"
+    ],
+    "ParamArray": [],
+    "Vararg": [],
+    "Varargs": [],
+    "Variable argument list": [],
+    "Variadic functions": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Variadic function",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "2D pattern matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "4-tuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "A Case against the GO TO Statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goto"
+  },
+  "Anachronous map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Anonymous closure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Anonymous procedure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Anonymous routine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Anonymous subroutine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Array comprehension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List comprehension"
+  },
+  "Arrow function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Assertion Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Assertion (software development)"
+  },
+  "Assertion failure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Assertion (software development)"
+  },
+  "Automatic garbage collection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Automatic memory management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Back-pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "C pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "C struct": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "C structure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "C++ Pointers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "C++ component extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "C++ pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CAF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CAF"
+  },
+  "CV qualifier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Classical inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Climatic map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Code reflection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Compile-time garbage collection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Compile-time reflection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Computational Reflection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Computed GOTO and Assigned GOTO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goto"
+  },
+  "Computer memory garbage collection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Cothread": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Coroutine"
+  },
+  "Couple": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Couple"
+  },
+  "Data pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Decode": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "Decoding"
+  },
+  "Dereference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Dereference operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Dereferencing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Derived class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Deterministic concurrency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coroutine"
+  },
+  "Deterministic garbage collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Diamond dependency": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiple inheritance"
+  },
+  "Differential inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Double pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Dynamic method binding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic dispatch"
+  },
+  "Dynamic method dispatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic dispatch"
+  },
+  "Elementary relation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Empty tuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Enumerated data type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enumerated type"
+  },
+  "Error handler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Error handling testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Error reporting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Error trapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Exception condition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Exception mechanism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Exceptions handling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Explicit type conversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type conversion"
+  },
+  "External iterator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "Fallthrough": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Switch statement"
+  },
+  "First class procedure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "First-class function"
+  },
+  "First class procedures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "First-class function"
+  },
+  "Flow typing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Function closures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Closure (computer programming)"
+  },
+  "Function coloring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Async/await"
+  },
+  "Function colouring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Async/await"
+  },
+  "Function literals": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Function reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "First-class function"
+  },
+  "Functional interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "GOTO Considered Harmful": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goto"
+  },
+  "Generational GC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Generator expression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List comprehension"
+  },
+  "Genericity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Global Namespace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Namespace"
+  },
+  "HOF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Hof"
+  },
+  "Hard macro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Hardware exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hierarchy"
+  },
+  "Higher-rank polymorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polymorphism (computer science)"
+  },
+  "Hollerith literal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hook operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary conditional operator"
+  },
+  "IEnumerable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "Implementation inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Indirection lookup": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Indirection operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Infinite list": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lazy evaluation"
+  },
+  "Infinite lists": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lazy evaluation"
+  },
+  "Inheritance (computer science)/object-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Inheritance hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Inheritance in object-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Inheritance-oop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Inherited class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Inspect statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Switch statement"
+  },
+  "Inspection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Inspection"
+  },
+  "Instantiation of template": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Integer promotion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type conversion"
+  },
+  "Internal iterators": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "Interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Interpolation"
+  },
+  "Is-a relation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "IteratorAggregate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "Java generics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generics in Java"
+  },
+  "Jump to": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goto"
+  },
+  "K-tuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Label Value Operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goto"
+  },
+  "Label referece operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goto"
+  },
+  "Label reference operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Goto"
+  },
+  "Lazily evaluated language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lazy evaluation"
+  },
+  "Lazy allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lazy evaluation"
+  },
+  "Lazy eval": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lazy evaluation"
+  },
+  "Lazy evalution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lazy evaluation"
+  },
+  "Macro and security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Macro programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Macro programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Macro programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Macro substitution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Macroing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Map extent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Map generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Map reading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Maps and directions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Method dispatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic dispatch"
+  },
+  "Method overload": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Function overloading"
+  },
+  "Monomorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Monomorphism"
+  },
+  "Moving garbage collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Multi-inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiple inheritance"
+  },
+  "Multiple-implementation inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiple inheritance"
+  },
+  "Namescope": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Namespace"
+  },
+  "Namescopes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Namespace"
+  },
+  "Nested tuples": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "No-arg constructor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Object inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Option": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Option"
+  },
+  "Ordered triple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Ordered tuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Overload": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Overload"
+  },
+  "Overload resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Function overloading"
+  },
+  "Overloaded function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Function overloading"
+  },
+  "Overloading in programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Polymorphism (computer science)"
+  },
+  "PSM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PSM"
+  },
+  "Parallel comprehension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List comprehension"
+  },
+  "ParamArray": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Variadic function"
+  },
+  "Parameterized class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Parameterized type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Parameterless macro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Parametric overloading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polymorphism (computer science)"
+  },
+  "Parent class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Pattern match": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pattern matching"
+  },
+  "Pattern matches": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pattern matching"
+  },
+  "Pentuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Persistent Stored Modules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Physical map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Pointer arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Pointer error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Pointer structure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Pointer tagging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tagged pointer"
+  },
+  "Pointer to void": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Pointer variable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Political Map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Polymorfism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Polymorphic typing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polymorphism (computer science)"
+  },
+  "Polymorphism in object-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Polymorphism (computer science)"
+  },
+  "Polytypic function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polymorphism (computer science)"
+  },
+  "Procedure constant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Proper tail recursion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "Python comprehension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List comprehension"
+  },
+  "Quintuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Ravenscar": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ravenscar"
+  },
+  "Refined type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Refinement type"
+  },
+  "Reflection API": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Reflection-oriented programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Reflective language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Reflective languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Reflexive Programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflective programming"
+  },
+  "Run time exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Runtime dispatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic dispatch"
+  },
+  "Runtime polymorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic dispatch"
+  },
+  "Select statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Switch statement"
+  },
+  "Semicoroutine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generator (computer programming)"
+  },
+  "Sequence comprehension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List comprehension"
+  },
+  "Sequential evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Lazy evaluation"
+  },
+  "Short circuit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Short circuit"
+  },
+  "Single Abstract Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "Single dispatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic dispatch"
+  },
+  "Soft macro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Software macro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "Software pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Static inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Stop-the-world gc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Garbage collection (computer science)"
+  },
+  "Subclass": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Subclass"
+  },
+  "Super": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Super"
+  },
+  "Superclass": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Superclass"
+  },
+  "Suspended computation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coroutine"
+  },
+  "TCE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TCE"
+  },
+  "Tail function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "Tail recursion elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "Tail recursion modulo cons": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "Tail recursion optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "Tail recursive function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "Tail-call optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "Template class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Template specialisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Template specialization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Generic programming"
+  },
+  "Template strings": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "String interpolation"
+  },
+  "Ternary conditional": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary conditional operator"
+  },
+  "Ternary selection operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary conditional operator"
+  },
+  "Triplet": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Triplet"
+  },
+  "Tupel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Tuple notation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "Typability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type inference"
+  },
+  "Typability problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type inference"
+  },
+  "Type inheritance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inheritance (object-oriented programming)"
+  },
+  "Type polymorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polymorphism (computer science)"
+  },
+  "Type promotion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type conversion"
+  },
+  "Type recontruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type inference"
+  },
+  "Unchecked exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Unhandled exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Unhandled exceptions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "Upcasting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type conversion"
+  },
+  "Upvalue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Closure (computer programming)"
+  },
+  "Variable argument list": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Variadic function"
+  },
+  "Variance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Variance"
+  },
+  "Village mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Map"
+  },
+  "Virtual base class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Virtual inheritance"
+  },
+  "Void pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Voidptr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "Volatile keyword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Yield statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coroutine"
+  },
+  "ZF expression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List comprehension"
+  },
+  "abstract data type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Abstract data type"
+  },
+  "argument passing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "assertion statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "associative array": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Associative array"
+  },
+  "async/await pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "base and derived classes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bounded polymorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bounded quantification"
+  },
+  "call by reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Evaluation strategy"
+  },
+  "catamorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Catamorphism"
+  },
+  "charts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Chart"
+  },
+  "comparison operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Relational operator"
+  },
+  "compile-time polymorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Static dispatch"
+  },
+  "composable continuation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delimited continuation"
+  },
+  "composable continuations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compound assignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Augmented assignment"
+  },
+  "compound data type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Composite data type"
+  },
+  "conditional statement": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Conditional statement"
+  },
+  "const-correctness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Const"
+  },
+  "cpp": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "CPP"
+  },
+  "data structure comprehension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dictcomp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "do until": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dynamic binding": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dynamic binding"
+  },
+  "enum type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "error handling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "escape characters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Escape character"
+  },
+  "fat arrow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fat comma"
+  },
+  "funcptr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "function closure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Closure (computer programming)"
+  },
+  "function constant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "function literal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Anonymous function"
+  },
+  "hygienic macros": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hygienic macro"
+  },
+  "inferred typing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type inference"
+  },
+  "inline if": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary conditional operator"
+  },
+  "inner function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hardy space"
+  },
+  "lambda abstraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  },
+  "listcomp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "macro definition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "macro expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "macro instruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Macro (computer science)"
+  },
+  "match operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "monad comprehension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "List comprehension"
+  },
+  "move assignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "n-tuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "nameless function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "non-strict evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Evaluation strategy"
+  },
+  "nullish coalescing operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Null coalescing operator"
+  },
+  "optional parameter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Named parameter"
+  },
+  "optional parameters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ordered list": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ordered list"
+  },
+  "ordered n-tuple": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tuple"
+  },
+  "ordered tuplet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "parametric polymorphism": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Parametric polymorphism"
+  },
+  "partial function application": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Partial application"
+  },
+  "pointer data type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pointer type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pointer (computer programming)"
+  },
+  "protocol type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "repeat until": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "select case": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Switch statement"
+  },
+  "setcomp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "shift/reset": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delimited continuation"
+  },
+  "shorthand conditional": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary conditional operator"
+  },
+  "sibling calls": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "special variable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "string templates": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "subclass relationship": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "superclass and subclass": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "switch case": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Switch statement"
+  },
+  "tail recursive": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "tail-end recursion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Tail call"
+  },
+  "this pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "This (computer programming)"
+  },
+  "threading": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Threading"
+  },
+  "type inference type": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "type inference type system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "type inference typing system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "type juggling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Type conversion"
+  },
+  "type reconstruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type inference"
+  },
+  "type-inferred": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "unconditional jump": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "user-defined operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Operator (computer programming)"
+  },
+  "variable expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "variable interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "String interpolation"
+  },
+  "variable substitution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Change of variables"
+  },
+  "visibility modifiers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "λ-abstraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambda calculus"
+  }
+ }
+}

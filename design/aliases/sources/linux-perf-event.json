@@ -1,0 +1,670 @@
+{
+ "articles": {
+  "Branch (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>branch</b>, <b>jump</b> or <b>transfer</b>  is an instruction in a computer program that can cause a computer to begin executing a different instruction sequence and thus deviate from its default behavior of executing instructions in order. <i><b>Branch</b></i> (or <i>branching</i>, <i>branched</i>) may also refer to the act of switching execution to a different instruction sequence as a result of executing a branch instruction. Branch instructions are used to implement control flow in program loops and conditionals (i.e., executing a particular sequence of instructions only if certain conditions are satisfied).",
+   "missing": false,
+   "qid": "Q813911",
+   "redirects": {
+    "Branch (instruction)": [],
+    "Branch instruction": [],
+    "Branch on condition": [],
+    "Branch-free code": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects to subtopics",
+     "Redirects with possibilities"
+    ],
+    "Branchless algorithm": [],
+    "Branchless code": [],
+    "Branchless programming": [],
+    "Conditional branch": [],
+    "Conditional jump": [],
+    "Jump (Computer science)": [],
+    "Jump (computer science)": [],
+    "Jump instruction": [
+     "Redirects from related words",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Jump target (computing)": [],
+    "Unconditional branch": [],
+    "Unconditional branch instruction": [],
+    "Unconditional branching": []
+   },
+   "title": "Branch (computer science)",
+   "wikidata": [
+    "branch",
+    "jump",
+    "jump instruction"
+   ]
+  },
+  "CPU cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>CPU cache</b> is a hardware cache used by the central processing unit (CPU) of a computer to reduce the average cost (time or energy) to access data from the main memory. A cache is a smaller, faster memory, located closer to a processor core, which stores copies of the data from frequently used main memory locations, avoiding the need to always refer to main memory which may be tens to hundreds of times slower to access.",
+   "missing": false,
+   "qid": "Q352090",
+   "redirects": {
+    "Branch target cache": [
+     "Redirects to sections"
+    ],
+    "Branch target instruction cache": [
+     "Redirects to sections"
+    ],
+    "CPU Cache": [
+     "Redirects from other capitalisations"
+    ],
+    "CPU cache line": [],
+    "CPU caches": [],
+    "CPU memory cache": [],
+    "Cache block": [],
+    "Cache eviction": [
+     "Redirects to sections"
+    ],
+    "Cache flush": [
+     "Redirects from related words"
+    ],
+    "Cache line": [
+     "Redirects to sections"
+    ],
+    "Cache lines": [],
+    "Cache-line": [
+     "Redirects to sections"
+    ],
+    "Copy-back": [],
+    "Cpu cache": [
+     "Redirects from miscapitalisations"
+    ],
+    "Data Cache": [],
+    "Data cache": [
+     "Redirects to sections"
+    ],
+    "Direct mapped": [],
+    "Discrete L2 cache": [],
+    "Exclusive CPU cache": [
+     "Redirects to sections"
+    ],
+    "Exclusive cache": [
+     "Redirects to sections"
+    ],
+    "First-level cache": [],
+    "I cache": [],
+    "Icache": [
+     "Redirects to sections"
+    ],
+    "Inclusive CPU cache": [
+     "Redirects to sections"
+    ],
+    "Inclusive cache": [
+     "Redirects to sections"
+    ],
+    "Instruction cache": [
+     "Redirects to sections"
+    ],
+    "Internal and external cache": [],
+    "Internal cache": [],
+    "L1 cache": [],
+    "L1-Cache": [],
+    "L1d": [
+     "Redirects from initialisms"
+    ],
+    "L2 Cache": [],
+    "L2 cache": [],
+    "L2-Cache": [],
+    "L3 cache": [],
+    "L4 cache": [],
+    "Last Level Cache": [
+     "Redirects to sections"
+    ],
+    "Last level cache": [
+     "Redirects to sections"
+    ],
+    "Level 1 cache": [],
+    "Level 2 cache": [],
+    "Level 3 cache": [],
+    "Micro-op cache": [
+     "Redirects to sections"
+    ],
+    "Micro-operation cache": [
+     "Redirects to sections"
+    ],
+    "Motherboard cache": [],
+    "Multi-level cache": [
+     "Redirects to sections"
+    ],
+    "Multi-ported Cache": [],
+    "Multilevel cache": [
+     "Redirects to sections"
+    ],
+    "Non-blocking cache": [],
+    "On-chip cache": [],
+    "Processor cache": [],
+    "Second-level cache": [],
+    "Secondary cache": [],
+    "Shared cache": [],
+    "Smart Cache": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Smart cache": [
+     "Redirects to sections"
+    ],
+    "SmartCache": [],
+    "Tag RAM": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Trace Caches": [],
+    "Trace caches": [],
+    "Uop cache": [
+     "Redirects to sections"
+    ],
+    "VIPT": [],
+    "VIVT": [],
+    "Virtual-to-physical address translation": [],
+    "Μop cache": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "CPU cache",
+   "wikidata": [
+    "central processing unit cache",
+    "processor cache"
+   ]
+  },
+  "Clock cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In electronics and especially synchronous digital circuits, a <b>clock signal</b> (historically also known as <b>logic beat</b>) is an electronic logic signal (voltage or current) which oscillates between a high and a low state at a constant frequency and is used like a metronome to synchronize actions of digital circuits.  In a synchronous logic circuit, the most common type of digital circuit, the clock signal is applied to all storage devices, flip-flops and latches, and causes them all to change state simultaneously, preventing race conditions.",
+   "missing": false,
+   "qid": "Q426882",
+   "redirects": {
+    "Central clock": [],
+    "Clock (computing)": [],
+    "Clock (electronics)": [
+     "Redirects to related topics"
+    ],
+    "Clock Distribution Networks": [],
+    "Clock Signal": [
+     "Redirects from other capitalisations"
+    ],
+    "Clock cycle": [],
+    "Clock cycles": [],
+    "Clock distribution netoworks": [],
+    "Clock distribution network": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Clock pulse": [],
+    "Clock tree": [],
+    "Clock tree circuit": [
+     "Redirects from long names"
+    ],
+    "Computer clock": [],
+    "Dynamic frequency change": [
+     "Redirects with possibilities"
+    ],
+    "Leaf clock": [
+     "Redirects to related topics"
+    ],
+    "Logic beat": [
+     "Redirects from former names",
+     "Redirects to related topics"
+    ],
+    "Two-phase clock": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Clock signal",
+   "wikidata": [
+    "clock pulse",
+    "clock input"
+   ]
+  },
+  "Context switch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>context switch</b> is the process of storing the state of a process or thread, so that it can be restored and resume execution at a later point, and then restoring a different, previously saved, state. This allows multiple processes to share a single central processing unit (CPU) and is an essential feature of a multiprogramming or  multitasking operating system. In a traditional CPU, each process –  a program in execution –  uses the various CPU registers to store data and hold the current state of the running process. However, in a multitasking operating system, the operating system switches between processes or threads to allow the execution of multiple processes simultaneously. For every switch, the operating system must save the state of the currently running process, followed by loading the next process state, which will run on the CPU. This sequence of operations that stores the state of the running process and loads the following running process is called a context switch.",
+   "missing": false,
+   "qid": "Q1061424",
+   "redirects": {
+    "Address space switch": [],
+    "Address-space switch": [],
+    "Context Switch": [
+     "Redirects from other capitalisations"
+    ],
+    "Context switching": [
+     "Redirects from gerunds"
+    ],
+    "Mode switch": [
+     "Redirects to related topics"
+    ],
+    "Mode switch (computing)": [
+     "Redirects to related topics"
+    ],
+    "Process switch": [],
+    "Process switching latency": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Thread switch": [],
+    "Thread switching": [
+     "Redirects to related topics"
+    ],
+    "Thread switching latency": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Context switch",
+   "wikidata": [
+    "context switching"
+   ]
+  },
+  "Instruction (computer science)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>instruction set architecture</b> (<b>ISA</b>) is an abstract model that defines the programmable interface of the CPU of a computer, defining how software interacts with hardware. A device (i.e. CPU) that interprets instructions described by an ISA is an implementation of that ISA. Generally, the same ISA is used for a family of related CPU devices.",
+   "missing": false,
+   "qid": "Q272683",
+   "redirects": {
+    "0-operand instruction set": [
+     "Redirects to sections"
+    ],
+    "Arithmetic and logic operation": [],
+    "Arithmetic/logic instruction": [],
+    "CPU instruction set": [],
+    "Classification of instruction set architectures": [
+     "Redirects to sections"
+    ],
+    "Code density": [
+     "Redirects to sections"
+    ],
+    "Electronic action": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Fixed length instruction": [
+     "Redirects to related topics"
+    ],
+    "Fixed length instruction set": [
+     "Redirects to related topics"
+    ],
+    "Fixed width instruction": [
+     "Redirects to related topics"
+    ],
+    "Fixed width instruction set": [
+     "Redirects to related topics"
+    ],
+    "Fixed-length instruction": [
+     "Redirects to related topics"
+    ],
+    "Fixed-length instruction set": [
+     "Redirects to related topics"
+    ],
+    "Fixed-width instruction": [
+     "Redirects to related topics"
+    ],
+    "Fixed-width instruction set": [
+     "Redirects to related topics"
+    ],
+    "Instruction (computer science)": [
+     "Redirects from merges",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Instruction (computing)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Instruction Set": [
+     "Redirects from other capitalisations"
+    ],
+    "Instruction Set Architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "Instruction Sets": [],
+    "Instruction set": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects from subtopics"
+    ],
+    "Instruction set architectures": [],
+    "Instruction width": [],
+    "Instruction(s) (computer science)": [],
+    "Load and store instructions": [],
+    "Load/Store instruction": [],
+    "Load/store instruction": [],
+    "Native instruction": [
+     "Redirects to sections"
+    ],
+    "Register pressure": [
+     "Redirects to sections"
+    ],
+    "SIMD instruction": [],
+    "Variable length instruction": [
+     "Redirects to related topics"
+    ],
+    "Variable length instruction set": [
+     "Redirects to related topics"
+    ],
+    "Variable width instruction": [
+     "Redirects to related topics"
+    ],
+    "Variable width instruction set": [
+     "Redirects to related topics"
+    ],
+    "Variable-length instruction": [
+     "Redirects to related topics"
+    ],
+    "Variable-length instruction set": [
+     "Redirects to related topics"
+    ],
+    "Variable-length instruction word": [
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "Variable-width instruction": [
+     "Redirects to related topics"
+    ],
+    "Variable-width instruction set": [
+     "Redirects to related topics"
+    ],
+    "Zero-address machine": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Instruction set architecture",
+   "wikidata": [
+    "ISA",
+    "CPU architecture",
+    "processor architecture"
+   ]
+  },
+  "Instruction pipelining": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer engineering, <b>instruction pipelining</b> is a technique for implementing instruction-level parallelism within a single processor. Pipelining attempts to keep every part of the processor busy with some instruction by dividing incoming instructions into a series of sequential steps (the eponymous \"pipeline\") performed by different processor units with different parts of instructions processed in parallel.",
+   "missing": false,
+   "qid": "Q2490641",
+   "redirects": {
+    "Deep pipelining": [],
+    "Instruction Prefetch Queue": [],
+    "Instruction pipeline": [
+     "Redirects from moves"
+    ],
+    "Pipelined CPU": [],
+    "Pipelined processor": [
+     "Redirects from moves"
+    ],
+    "Superpipeline": [
+     "Redirects to sections"
+    ],
+    "Superpipelined": []
+   },
+   "title": "Instruction pipelining",
+   "wikidata": []
+  },
+  "Instructions per cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer architecture, <b>instructions per cycle</b> (<b>IPC</b>), commonly called <b>instructions per clock</b>, is one aspect of a processor's performance: the average number of instructions executed for each clock cycle.  It is the multiplicative inverse of cycles per instruction.",
+   "missing": false,
+   "qid": "Q1443434",
+   "redirects": {
+    "Instruction per cycle": [],
+    "Instructions Per Clock": [],
+    "Instructions Per Clock Cycle": [],
+    "Instructions Per Cycle": [
+     "Redirects from other capitalisations"
+    ],
+    "Instructions per clock": [],
+    "Instructions per clock cycle": []
+   },
+   "title": "Instructions per cycle",
+   "wikidata": [
+    "IPC",
+    "number of instructions per cycle",
+    "instructions per clock",
+    "number of instructions per clock",
+    "instructions per clock cycle"
+   ]
+  },
+  "Non-uniform memory access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-uniform memory access</b> (<b>NUMA</b>) is a computer memory design used in multiprocessing, where the memory access time depends on the memory location relative to the processor. Under NUMA, a processor can access its own local memory faster than non-local memory (memory local to another processor or memory shared between processors). NUMA is beneficial for workloads with high memory locality of reference and low lock contention, because a processor may operate on a subset of memory mostly or entirely within its own cache node, reducing traffic on the memory bus.",
+   "missing": false,
+   "qid": "Q868014",
+   "redirects": {
+    "CC-NUMA": [
+     "Redirects from initialisms"
+    ],
+    "Cache coherent NUMA": [
+     "Redirects to sections"
+    ],
+    "Cache-coherent NUMA": [
+     "Redirects to sections"
+    ],
+    "Cc-NUMA": [],
+    "Cc-numa": [
+     "Redirects from initialisms",
+     "Redirects from other capitalisations",
+     "Redirects from related words"
+    ],
+    "CcNUMA": [
+     "Redirects to sections"
+    ],
+    "Ccnuma": [
+     "Redirects to sections"
+    ],
+    "NUMA-Q": [],
+    "Non-Uniform Memory Access": [
+     "Redirects from other capitalisations"
+    ],
+    "Non-Uniform Memory Architecture": []
+   },
+   "title": "Non-uniform memory access",
+   "wikidata": [
+    "NUMA",
+    "NUMA architecture"
+   ]
+  },
+  "Page fault": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>page fault</b> is an exception that the memory management unit (MMU) raises when a process accesses a memory page without proper preparations. Accessing the page requires a mapping to be added to the process's virtual address space. Furthermore, the actual page contents may need to be loaded from a back-up, e.g. a disk. The MMU detects the page fault, but the operating system's kernel handles the exception by making the required page accessible in the physical memory or denying an illegal memory access.",
+   "missing": false,
+   "qid": "Q1928607",
+   "redirects": {
+    "Hard fault": [],
+    "Invalid page fault": [
+     "Redirects to sections"
+    ],
+    "Pagefault": []
+   },
+   "title": "Page fault",
+   "wikidata": [
+    "PF",
+    "#PF",
+    "hard fault"
+   ]
+  },
+  "Processor affinity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>processor affinity</b>, also called <b>CPU pinning</b> or <b>cache affinity</b>, enables the binding and unbinding of a process or a thread to a central processing unit (CPU) or a range of CPUs, so that the process or thread will execute only on the designated CPU or CPUs rather than any CPU. This can be viewed as a modification of the native central queue scheduling algorithm in a symmetric multiprocessing operating system. Each item in the queue has a tag indicating its kin processor. At the time of resource allocation, each task is allocated to its kin processor in preference to others.",
+   "missing": false,
+   "qid": "Q4382169",
+   "redirects": {
+    "Affinity mask": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "CPU affinity": [],
+    "CPUAffinity": []
+   },
+   "title": "Processor affinity",
+   "wikidata": []
+  },
+  "Translation lookaside buffer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing and processor design, a <b>translation lookaside buffer</b> (<b>TLB</b>) is a memory cache that stores the recent translations of virtual memory addresses to physical memory addresses. It is used to reduce the time taken to access a user memory location. It can be called an address-translation cache.  It is a part of the chip's memory-management unit (MMU). A TLB may reside between the CPU and the CPU cache, between CPU cache and the main memory or between the different levels of the multi-level cache. The majority of desktop, laptop, and server processors include one or more TLBs in the memory-management hardware, and it is nearly always present in any processor that uses paged or segmented virtual memory.",
+   "missing": false,
+   "qid": "Q1071403",
+   "redirects": {
+    "Address Translation Registers": [],
+    "Address space number": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Address translation cache": [
+     "Redirects from alternative names"
+    ],
+    "DTLB": [],
+    "ITLB": [],
+    "Process context identifier": [
+     "Redirects to list entries",
+     "Redirects to related topics"
+    ],
+    "Process context identifiers": [
+     "Redirects from plurals",
+     "Redirects to list entries",
+     "Redirects to related topics"
+    ],
+    "Process-context identifier": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Secondary translation lookaside buffer": [
+     "Redirects from subtopics"
+    ],
+    "Speculative translation lookaside buffer": [
+     "Redirects from subtopics"
+    ],
+    "TLB flush": [],
+    "Translation Lookaside Buffer": [
+     "Redirects from other capitalisations"
+    ],
+    "Translation look-aside buffer": [],
+    "Translation-Lookaside Buffer": [],
+    "Translation-lookaside buffer": []
+   },
+   "title": "Translation lookaside buffer",
+   "wikidata": [
+    "TLB"
+   ]
+  }
+ },
+ "names": {
+  "AMD ex_ret_brn_misp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AMD ex_ret_instr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Instruction per cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Instructions per cycle"
+  },
+  "Intel LONGEST_LAT_CACHE.MISS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "branch mispredicts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "idle-cycles-backend": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "insn per cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "instructions per clock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Instructions per cycle"
+  },
+  "instructions per clock cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Instructions per cycle"
+  },
+  "instructions per cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Instructions per cycle"
+  },
+  "major page faults": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "minor page faults": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "number of instructions per clock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "number of instructions per cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "reference cycles": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

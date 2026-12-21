@@ -1,5 +1,245 @@
 {
  "articles": {
+  "A* search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>A*</b> (pronounced \"A-star\") is a graph traversal and pathfinding algorithm that is used in many fields of computer science due to its completeness, optimality, and optimal efficiency. Given a weighted graph, a source node and a goal node, the algorithm finds the shortest path (with respect to the given weights) from source to goal.",
+   "missing": false,
+   "qid": "Q277680",
+   "redirects": {
+    "A Star": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "A Star Search Algorithm": [],
+    "A star search": [],
+    "A star search algorithm": [],
+    "A* algorithm": [],
+    "A* search": [],
+    "A-star": [],
+    "A-star algorithm": [],
+    "A-star search algorithm": [],
+    "New Bidirectional A*": [
+     "Redirects to sections"
+    ],
+    "TBA*": []
+   },
+   "title": "A* search algorithm",
+   "wikidata": [
+    "A star search algorithm",
+    "A-star algorithm",
+    "A star",
+    "A*",
+    "A-star search algorithm",
+    "A* algorithm",
+    "A* search",
+    "A-star"
+   ]
+  },
+  "Amnesiac flooding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In distributed computing <b>amnesic flooding</b> is a stateless distributed flooding algorithm that can be implemented as a broadcast protocol in synchronous distributed networks without the need to store messages or flags between communication rounds. The algorithm is simple:",
+   "missing": false,
+   "qid": "Q125577307",
+   "redirects": {
+    "Amnesiac Flooding": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Amnesiac flooding",
+   "wikidata": []
+  },
+  "Anytime A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>anytime A*</b> is a family of variants of the A* search algorithm. Like other anytime algorithms, it has a flexible time cost, can return a valid solution to a pathfinding or graph traversal problem even if it is interrupted before it ends, by generating a fast, non-optimal solution before progressively optimizing it. This ability to quickly generate solutions has made it attractive to Search-base sites and AI designs.",
+   "missing": false,
+   "qid": "Q28456560",
+   "redirects": {},
+   "title": "Anytime A*",
+   "wikidata": []
+  },
+  "Auction algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The term \"<b>auction algorithm</b>\" applies to several variations of a combinatorial optimization algorithm which solves assignment problems, and network optimization problems with linear and convex/nonlinear cost.  An <i>auction algorithm</i> has been used in a business setting to determine the best prices on a set of products offered to multiple buyers. It is an iterative procedure, so the name \"auction algorithm\" is related to a sales auction, where multiple bids are compared to determine the best offer, with the final sales going to the highest bidders.",
+   "missing": false,
+   "qid": "Q4819604",
+   "redirects": {},
+   "title": "Auction algorithm",
+   "wikidata": []
+  },
+  "B*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>B*</b> (pronounced \"B star\") is a best-first graph search algorithm that finds the least-cost path from a given initial node to any goal node (out of one or more possible goals). First published by Hans Berliner in 1979, it is related to the A* search algorithm.",
+   "missing": false,
+   "qid": "Q4833637",
+   "redirects": {
+    "B star search": [],
+    "B* algorithm": [],
+    "B* search": [],
+    "B* search algorithm": [],
+    "B-star search algorithm": []
+   },
+   "title": "B*",
+   "wikidata": []
+  },
+  "Bellman–Ford algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bellman–Ford algorithm</b> is an algorithm that computes shortest paths from a single source vertex to all of the other vertices in a weighted digraph.\nIt is slower than Dijkstra's algorithm for the same problem, but more versatile, as it is capable of handling graphs with negative edge weights. The algorithm was first proposed by Alfonso Shimbel (1955), but is instead named after Richard Bellman and Lester Ford Jr., who published it in 1958 and 1956, respectively. Edward F. Moore also published a variation of the algorithm in 1959, and for this reason it is also sometimes called the <b>Bellman–Ford–Moore algorithm</b>.",
+   "missing": false,
+   "qid": "Q816022",
+   "redirects": {
+    "Bellman Ford": [],
+    "Bellman Ford Algorithm": [],
+    "Bellman Ford Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman Ford Moore algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman Ford algorithm": [],
+    "Bellman Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Ford": [],
+    "Bellman-Ford (BF) algorithm": [],
+    "Bellman-Ford Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Bellman-Ford algorithm": [
+     "Redirects from alternative punctuations",
+     "Redirects from moves"
+    ],
+    "Bellman-Ford-Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Ford-Moore algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Bellman-Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman-ford": [],
+    "Bellman–Ford": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Ford–Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Ford–Moore algorithm": [],
+    "Bellman–Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Belman-Ford": [],
+    "Belman-Ford algorithm": [],
+    "Distributed Bellman-Ford": [],
+    "Ford-Bellman": [],
+    "SPFA": [],
+    "Shimbel's algorithm": [
+     "Redirects to related topics"
+    ],
+    "Shortest Path Faster Algorithm": [
+     "Redirects from moves"
+    ],
+    "Shortest path faster algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Bellman–Ford algorithm",
+   "wikidata": [
+    "Bellman–Ford–Moore algorithm",
+    "Bellman-Ford equation",
+    "distance-vector routing algorithm"
+   ]
+  },
+  "Best-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>best-first search</b> is a class of search algorithms which explores a graph by expanding the most promising node chosen according to a specified rule.",
+   "missing": false,
+   "qid": "Q830527",
+   "redirects": {
+    "Best first search": [],
+    "Greedy best-first search": [],
+    "Pure heuristic search": []
+   },
+   "title": "Best-first search",
+   "wikidata": []
+  },
+  "Bidirectional search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bidirectional search</b> is a graph search algorithm that finds a shortest path from an initial vertex to a goal vertex in a directed graph. It runs two simultaneous searches: one forward from the initial state, and one backward from the goal, stopping when the two meet. The reason for this approach is that in many cases it is faster: for instance, in a simplified model of search problem complexity in which both searches expand a tree with branching factor <i>b</i>, and the distance from start to goal is <i>d</i>, each of the two searches has complexity <i>O</i>(<i>b</i><sup><i>d</i>/2</sup>) (in Big O notation), and the sum of these two search times is much less than the <i>O</i>(<i>b</i><sup><i>d</i></sup>) complexity that would result from a single search from the beginning to the goal.",
+   "missing": false,
+   "qid": "Q59750",
+   "redirects": {
+    "Bi-directional search": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Bidirectional search",
+   "wikidata": []
+  },
+  "Blossom algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory, the <b>blossom algorithm</b> is an algorithm for constructing maximum matchings on graphs. The algorithm was developed by Jack Edmonds in 1961, and published in 1965. Given a general graph <span><i>G</i> = (<i>V</i>, <i>E</i>)</span>, the algorithm finds a matching <span>M</span> such that each vertex in <span>V</span> is incident with at most one edge in <span>M</span> and <span>|<span><i>M</i></span>|</span> is maximized. The matching is constructed by iteratively improving an initial empty matching along augmenting paths in the graph. Unlike bipartite matching, the key new idea is that an odd-length cycle in the graph (blossom) is contracted to a single vertex, with the search continuing iteratively in the contracted graph.",
+   "missing": false,
+   "qid": "Q1030529",
+   "redirects": {
+    "Edmonds's matching algorithm": []
+   },
+   "title": "Blossom algorithm",
+   "wikidata": [
+    "Edmonds's matching algorithm"
+   ]
+  },
+  "Borůvka's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Borůvka's algorithm</b> is a greedy algorithm for finding a minimum spanning tree in a graph,\nor a minimum spanning forest in the case of a graph that is not connected.",
+   "missing": false,
+   "qid": "Q1468211",
+   "redirects": {
+    "Boruvka algorithm": [],
+    "Boruvka's algorithm": [
+     "Redirects from titles without diacritics"
+    ],
+    "Boruvkas algorithm": [],
+    "Borůvka algorithm": [],
+    "Sollin's algorithm": [],
+    "Sollins": [],
+    "Sollins algorithm": []
+   },
+   "title": "Borůvka's algorithm",
+   "wikidata": [
+    "Sollin's algorithm"
+   ]
+  },
+  "Brandes' algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In network theory, <b>Brandes' algorithm</b> is an algorithm for calculating the betweenness centrality of vertices in a graph. The algorithm was first published in 2001 by Ulrik Brandes. Betweenness centrality, along with other measures of centrality, is an important measure in many real-world networks, such as social networks and computer networks.",
+   "missing": false,
+   "qid": "Q126095064",
+   "redirects": {},
+   "title": "Brandes' algorithm",
+   "wikidata": []
+  },
   "Breadth-first search": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -31,6 +271,913 @@
     "breadth first search"
    ]
   },
+  "Bron–Kerbosch algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Bron–Kerbosch algorithm</b> is an enumeration algorithm for finding all maximal cliques in an undirected graph. That is, it lists all subsets of vertices with the two properties that each pair of vertices in one of the listed subsets is connected by an edge, and no listed subset can have any additional vertices added to it while preserving its complete connectivity. The Bron–Kerbosch algorithm was designed by Dutch scientists Coenraad Bron and Joep Kerbosch, who published its description in 1973.",
+   "missing": false,
+   "qid": "Q2031707",
+   "redirects": {
+    "Bron-Kerbosch algorithm": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Bron–Kerbosch algorithm",
+   "wikidata": []
+  },
+  "Chaitin's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Chaitin's algorithm</b> is a bottom-up, graph coloring register allocation algorithm that uses cost/degree as its spill metric. It is named after its designer, Gregory Chaitin. Chaitin's algorithm was the first register allocation algorithm that made use of coloring of the interference graph for both register allocations and spilling.",
+   "missing": false,
+   "qid": "Q5068133",
+   "redirects": {
+    "Chaitin algorithm": [],
+    "Register coloring": [],
+    "Register colouring": []
+   },
+   "title": "Chaitin's algorithm",
+   "wikidata": []
+  },
+  "Christofides algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Christofides algorithm</b> or <b>Christofides–Serdyukov algorithm</b> is an algorithm for finding approximate solutions to the travelling salesman problem, on instances where the distances form a metric space (they are symmetric and obey the triangle inequality).\nIt is an approximation algorithm that guarantees that its solutions will be within a factor of 3/2 of the optimal solution length, and is named after Nicos Christofides and Anatoliy Serdyukov (Russian: <span lang=\"ru\">Анатолий Иванович Сердюков</span>). Christofides published the algorithm in 1976; Serdyukov discovered it independently in 1976 but published it in 1978.",
+   "missing": false,
+   "qid": "Q498144",
+   "redirects": {
+    "Christofides heuristic": [
+     "Redirects with possibilities"
+    ],
+    "Christofides-Serdyukov algorithm": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Christofides–Serdyukov algorithm": []
+   },
+   "title": "Christofides algorithm",
+   "wikidata": []
+  },
+  "Clique percolation method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>clique percolation method</b> is a popular approach for analyzing the overlapping community structure of networks. The term <i>network community</i> (also called a module, cluster or cohesive group)\nhas no widely accepted unique definition and it is usually defined as a group of nodes that are more densely connected to each other than to other nodes in the network. There are numerous alternative methods for detecting communities in networks, for example, the Girvan–Newman algorithm, hierarchical clustering and modularity maximization.",
+   "missing": false,
+   "qid": "Q5134414",
+   "redirects": {
+    "Clique Percolation Method": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Clique percolation method",
+   "wikidata": []
+  },
+  "Coffman–Graham algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Coffman–Graham algorithm</b> is an algorithm for arranging the elements of a partially ordered set into a sequence of levels. The algorithm chooses an arrangement such that an element that comes after another in the order is assigned to a lower level, and such that each level has a number of elements that does not exceed a fixed width bound <span>W</span>. When <span><i>W</i> = 2</span>, it uses the minimum possible number of distinct levels, and in general it uses at most <span>2 − 2/<i>W</i></span> times as many levels as necessary.",
+   "missing": false,
+   "qid": "Q5141033",
+   "redirects": {
+    "Coffman-Graham algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Coffman–Graham algorithm",
+   "wikidata": [
+    "CG algorithm"
+   ]
+  },
+  "Collaborative diffusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Collaborative Diffusion</b> is a type of pathfinding algorithm which uses the concept of <i>antiobjects</i>, objects within a computer program that function opposite to what would be conventionally expected. Collaborative Diffusion is typically used in video games, when multiple agents must path towards a single target agent. For example, the ghosts in Pac-Man. In this case, the background tiles serve as antiobjects, carrying out the necessary calculations for creating a path and having the foreground objects react accordingly, whereas having foreground objects be responsible for their own pathing would be conventionally expected.",
+   "missing": false,
+   "qid": "Q25099414",
+   "redirects": {
+    "Antiobjects": []
+   },
+   "title": "Collaborative diffusion",
+   "wikidata": []
+  },
+  "Color-coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and graph theory, the term <b>color-coding</b> refers to an algorithmic technique which is useful in the discovery of network motifs. For example, it can be used to detect a simple path of length <span>k</span> in a given graph. The traditional color-coding algorithm is probabilistic, but it can be derandomized without much overhead in the running time.",
+   "missing": false,
+   "qid": "Q5148529",
+   "redirects": {
+    "Colour-coding": [],
+    "The Method of Color-coding": []
+   },
+   "title": "Color-coding",
+   "wikidata": []
+  },
+  "Colour refinement algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory and theoretical computer science, the <b>colour refinement algorithm</b> also known as the <b>naive vertex classification</b>, or the <b>1-dimensional version of the Weisfeiler-Leman algorithm</b>, is a routine used for testing whether two graphs are isomorphic. While  it solves graph isomorphism on almost all graphs, there are graphs such as all regular graphs that cannot be distinguished using colour refinement.",
+   "missing": false,
+   "qid": "Q114243341",
+   "redirects": {
+    "Color refinement": [],
+    "Color refinement algorithm": [
+     "Redirects from alternative spellings"
+    ],
+    "Colour refinement": [],
+    "Weisfeiler-Leman algorithm": [
+     "Redirects from alternative names"
+    ],
+    "Weisfeiler–Leman algorithm": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Colour refinement algorithm",
+   "wikidata": [
+    "color refinement",
+    "colour refinement",
+    "color refinement algorithm"
+   ]
+  },
+  "Contraction hierarchies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the method of <b>contraction hierarchies</b> is a speed-up technique for finding the shortest path in a graph. The most intuitive applications are car-navigation systems: a user wants to drive from <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> using the quickest possible route. The metric optimized here is the travel time. Intersections are represented by vertices, the road sections connecting them by edges. The edge weights represent the time it takes to drive along this segment of the road. A path from <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> is a sequence of edges (road sections); the shortest path is the one with the minimal sum of edge weights among all possible paths. The shortest path in a graph can be computed using Dijkstra's algorithm but, given that road networks consist of tens of millions of vertices, this is impractical. Contraction hierarchies is a speed-up method optimized to exploit properties of graphs representing road networks. The speed-up is achieved by creating shortcuts in a preprocessing phase which are then used during a shortest-path query to skip over \"unimportant\" vertices. This is based on the observation that road networks are highly hierarchical. Some intersections, for example highway junctions, are \"more important\" and higher up in the hierarchy than for example a junction leading into a dead end. Shortcuts can be used to save the precomputed distance between two important junctions such that the algorithm doesn't have to consider the full path between these junctions at query time. Contraction hierarchies do not know about which roads humans consider \"important\" (e.g. highways), but they are provided with the graph as input and are able to assign importance to vertices using heuristics.",
+   "missing": false,
+   "qid": "Q5165688",
+   "redirects": {
+    "Contraction Hierarchies": [
+     "Redirects from other capitalisations"
+    ],
+    "Contraction hierarchy": [],
+    "Highway hierarchy": []
+   },
+   "title": "Contraction hierarchies",
+   "wikidata": []
+  },
+  "Critical path method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>critical path method</b> (<b>CPM</b>), or <b>critical path analysis</b> (<b>CPA</b>), is an algorithm for scheduling a set of project activities. A critical path is determined by identifying the longest stretch of dependent activities and measuring the time required to complete them from start to finish. It is commonly used in conjunction with the program evaluation and review technique (PERT).",
+   "missing": false,
+   "qid": "Q825377",
+   "redirects": {
+    "Crash Duration": [
+     "Redirects from merges"
+    ],
+    "Critical Path Analysis": [],
+    "Critical Path Method": [
+     "Redirects from other capitalisations"
+    ],
+    "Critical Path Method of Scheduling": [],
+    "Critical Path Scheduling": [],
+    "Critical path algorithm": [],
+    "Critical path analysis": [],
+    "Critical path problem": [
+     "Redirects from alternative names"
+    ],
+    "Critical-path method": [],
+    "Path analysis (business)": []
+   },
+   "title": "Critical path method",
+   "wikidata": [
+    "CPM",
+    "critical path analysis"
+   ]
+  },
+  "Cuthill–McKee algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical linear algebra, the <b>Cuthill–McKee algorithm</b> (<b>CM</b>), named after Elizabeth Cuthill and James McKee, is an algorithm to permute a sparse matrix that has a symmetric sparsity pattern into a   band matrix form with a small bandwidth. The <b>reverse Cuthill–McKee algorithm</b>  (<b>RCM</b>)  due to Alan George and Joseph Liu is the same algorithm but with the resulting index numbers reversed. In practice this generally results in less fill-in  than the CM ordering when Gaussian elimination is applied.",
+   "missing": false,
+   "qid": "Q1146458",
+   "redirects": {
+    "Cuthill-McKee algorithm": [
+     "Redirects from modifications"
+    ],
+    "Reverse Cuthill-McKee": [],
+    "Reverse Cuthill-McKee algorithm": [],
+    "Reverse Cuthill–McKee": [],
+    "Reverse Cuthill–McKee algorithm": []
+   },
+   "title": "Cuthill–McKee algorithm",
+   "wikidata": []
+  },
+  "D*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>D*</b> (pronounced \"D star\") is any one of the following three related incremental search algorithms:",
+   "missing": false,
+   "qid": "Q1151231",
+   "redirects": {
+    "D* search algorithm": [],
+    "D* search algorithms": [],
+    "Stentz's Algorithm": []
+   },
+   "title": "D*",
+   "wikidata": []
+  },
+  "DSatur": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DSatur</b> is a graph colouring algorithm put forward by Daniel Brélaz in 1979. Similarly to the greedy colouring algorithm, DSatur colours the vertices of a graph one after another, adding a previously unused colour when needed. Once a new vertex has been coloured, the algorithm determines which of the remaining uncoloured vertices has the highest number of colours in its neighbourhood and colours this vertex next. Brélaz defines this number as the <i>degree of saturation</i> of a given vertex. The contraction of the term \"degree of saturation\" forms the name of the algorithm. DSatur is a heuristic graph colouring algorithm, yet produces exact results for bipartite, cycle, and wheel graphs. DSatur has also been referred to as saturation LF in the literature.",
+   "missing": false,
+   "qid": "Q65117050",
+   "redirects": {},
+   "title": "DSatur",
+   "wikidata": []
+  },
+  "Depth-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>depth-first search</b> (<b>DFS</b>) is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node (selecting some arbitrary node as the root node in the case of a graph) and explores as far as possible along each branch before backtracking. Extra memory, usually a stack, is needed to keep track of the nodes discovered so far along a specified branch which helps in backtracking of the graph.",
+   "missing": false,
+   "qid": "Q816319",
+   "redirects": {
+    "Applications of depth-first search": [
+     "Redirects to sections"
+    ],
+    "Back edge": [],
+    "DFS algorithm": [],
+    "Depth First Search": [],
+    "Depth first search": [],
+    "Depth-First Search": [
+     "Redirects from other capitalisations"
+    ],
+    "Depth-first": [],
+    "Depth-first traversal": [
+     "Redirects from alternative names"
+    ],
+    "Forward edge": []
+   },
+   "title": "Depth-first search",
+   "wikidata": [
+    "DFS",
+    "depth-first traversal",
+    "depth first search",
+    "depth-first search"
+   ]
+  },
+  "Dijkstra's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dijkstra's algorithm</b> (<span></span>, <i title=\"English pronunciation respelling\"><span>DYKE</span>-strəz</i>) is an algorithm for finding the shortest paths between nodes in a weighted graph, which may represent, for example, a road network. It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later.",
+   "missing": false,
+   "qid": "Q8548",
+   "redirects": {
+    "Dial's algorithm": [
+     "Redirects with possibilities"
+    ],
+    "Dijkstra algo": [],
+    "Dijkstra algorithm": [],
+    "Dijkstra' algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Dijkstra's Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Dijkstra's algo": [],
+    "Dijkstra's distance algorithm": [],
+    "Dijkstra's method": [],
+    "Dijkstra's shortest path": [],
+    "Dijkstra's shortest path algorithm": [],
+    "Dijkstras Algorithm": [],
+    "Dijkstras algorithm": [
+     "Redirects from modifications"
+    ],
+    "Dijkstra’s Algorithm": [],
+    "Dikjstra's algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Dikjstras algorithm": [],
+    "Djikstra's Algorithm": [],
+    "Djikstra's algorithm": [],
+    "Dykstra's algorithm": [],
+    "Dĳkstra's algorithm": [],
+    "Generalizations of Dijkstra's algorithm": [
+     "Redirects to sections"
+    ],
+    "SPF Algorithm": [],
+    "Shortest Path First": [],
+    "Shortest path first": [],
+    "Uniform Cost Search": [],
+    "Uniform cost search": [
+     "Redirects to sections"
+    ],
+    "Uniform-cost search": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Dijkstra's algorithm",
+   "wikidata": [
+    "Dijkstra algorithm"
+   ]
+  },
+  "Dinic's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dinic's algorithm</b> or <b>Dinitz's algorithm</b> is a strongly polynomial algorithm for computing the maximum flow in a flow network, conceived in 1970 by Israeli (formerly Soviet) computer scientist Yefim Dinitz. The algorithm runs in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>V</mi><msup><mo stretchy=\"false\">|</mo><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">|</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time and is similar to the Edmonds–Karp algorithm, which runs in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>V</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><mi>E</mi><msup><mo stretchy=\"false\">|</mo><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time, in that it uses shortest augmenting paths. The introduction of the concepts of the <i>level graph</i> and <i>blocking flow</i> enable Dinic's algorithm to achieve its performance.",
+   "missing": false,
+   "qid": "Q730933",
+   "redirects": {
+    "Blocking flow": [],
+    "Dinic algorithm": [],
+    "Dinic's Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Dinitz blocking flow algorithm": []
+   },
+   "title": "Dinic's algorithm",
+   "wikidata": [
+    "Dinitz's algorithm"
+   ]
+  },
+  "Distributed minimum spanning tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>distributed minimum spanning tree (MST)</b> problem involves the construction of a minimum spanning tree by a distributed algorithm, in a network where nodes communicate by message passing. It is radically different from the classical sequential problem, although the most basic approach resembles Borůvka's algorithm. One important application of this problem is to find a tree that can be used for broadcasting. In particular, if the cost for a message to pass through an edge in a graph is significant, an MST can minimize the total cost for a source process to communicate with all the other processes in the network.",
+   "missing": false,
+   "qid": "Q5283163",
+   "redirects": {
+    "Distributed Minimim Spanning Tree": []
+   },
+   "title": "Distributed minimum spanning tree",
+   "wikidata": []
+  },
+  "Dulmage–Mendelsohn decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory, the <b>Dulmage–Mendelsohn decomposition</b> is a partition of the vertices of a bipartite graph into subsets, with the property that two adjacent vertices belong to the same subset if and only if they are paired with each other in a perfect matching of the graph. It is named after A. L. Dulmage and Nathan Mendelsohn, who published it in 1958.  A generalization to any graph is the Edmonds–Gallai decomposition, using the Blossom algorithm.",
+   "missing": false,
+   "qid": "Q5313464",
+   "redirects": {
+    "Dulmage-Mendelsohn Decomposition": [
+     "Redirects from other capitalisations"
+    ],
+    "Dulmage-Mendelsohn decomposition": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Dulmage–Mendelsohn decomposition",
+   "wikidata": []
+  },
+  "Edmonds' algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory, <b>Edmonds' algorithm</b> or <b>Chu–Liu/Edmonds' algorithm</b> is an algorithm for finding a spanning arborescence of minimum weight (sometimes called an <i>optimum branching</i>).\nIt is the directed analog of the minimum spanning tree problem.\nThe algorithm was proposed independently first by Yoeng-Jin Chu and Tseng-Hong Liu (1965) and then by Jack Edmonds (1967).",
+   "missing": false,
+   "qid": "Q1752324",
+   "redirects": {
+    "Chu-Liu/Edmonds algorithm": [],
+    "Chu–Liu/Edmonds algorithm": [],
+    "Edmond's algorithm": [
+     "Redirects from modifications"
+    ],
+    "Edmonds algorithm": [],
+    "Edmonds's algorithm": []
+   },
+   "title": "Edmonds' algorithm",
+   "wikidata": [
+    "Chu–Liu/Edmonds' algorithm"
+   ]
+  },
+  "Edmonds–Karp algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Edmonds–Karp algorithm</b> is an implementation of the Ford–Fulkerson method for computing the maximum flow in a flow network in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>V</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><mi>E</mi><msup><mo stretchy=\"false\">|</mo><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time. The algorithm was first published by Yefim Dinitz in 1970, and independently published by Jack Edmonds and Richard Karp in 1972. Dinitz's algorithm includes additional techniques that reduce the running time to <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>V</mi><msup><mo stretchy=\"false\">|</mo><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">|</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q1302658",
+   "redirects": {
+    "Edmonds Karp": [],
+    "Edmonds karp": [],
+    "Edmonds-Karp": [],
+    "Edmonds-Karp algorithm": [
+     "Redirects from alternative punctuations"
+    ],
+    "Edmonds–Karp": []
+   },
+   "title": "Edmonds–Karp algorithm",
+   "wikidata": []
+  },
+  "Euler tour technique": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Euler tour technique</b> (<b>ETT</b>), named after Leonhard Euler, is a method in graph theory for representing trees.  The tree is viewed as a directed graph that contains two directed edges for each edge in the tree.  The tree can then be represented as a Eulerian circuit of the directed graph, known as the <b>Euler tour representation</b> (<b>ETR</b>) of the tree. The ETT allows for efficient, parallel computation of solutions to common problems in algorithmic graph theory. It was introduced by Tarjan and Vishkin in 1984.",
+   "missing": false,
+   "qid": "Q5408998",
+   "redirects": {
+    "ET tree": [],
+    "Euler tour tree": []
+   },
+   "title": "Euler tour technique",
+   "wikidata": []
+  },
+  "Expected linear time MST algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>expected linear time MST algorithm</b> is a randomized algorithm for computing the minimum spanning forest of a weighted graph with no isolated vertices.  It was developed by David Karger, Philip Klein, and Robert Tarjan.  The algorithm relies on techniques from Borůvka's algorithm along with an algorithm for verifying a minimum spanning tree in linear time.  It combines the design paradigms of divide and conquer algorithms, greedy algorithms, and randomized algorithms to achieve expected linear performance.",
+   "missing": false,
+   "qid": "Q5420845",
+   "redirects": {},
+   "title": "Expected linear time MST algorithm",
+   "wikidata": []
+  },
+  "FKT algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Fisher–Kasteleyn–Temperley</b> (<b>FKT</b>) <b>algorithm</b>, named after Michael Fisher, Pieter Kasteleyn, and Neville Temperley, counts the number of perfect matchings in a planar graph in polynomial time. This same task is #P-complete for general graphs. For matchings that are not required to be perfect, counting them remains #P-complete even for planar graphs. The key idea of the FKT algorithm is to convert the problem into a Pfaffian computation of a skew-symmetric matrix derived from a planar embedding of the graph. The Pfaffian of this matrix is then computed efficiently using standard determinant algorithms.",
+   "missing": false,
+   "qid": "Q5426031",
+   "redirects": {},
+   "title": "FKT algorithm",
+   "wikidata": []
+  },
+  "Flood fill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flood fill</b>, also called <b>seed fill</b>, is a flooding algorithm that determines and alters the area connected to a given node in a multi-dimensional array with some matching attribute. It is used in the \"bucket\" fill tool of paint programs to fill connected, similarly colored areas with a different color, and in games such as Go and Minesweeper for determining which pieces are cleared. A variant called <b>boundary fill</b> uses the same algorithms but is defined as the area connected to a given node that does not have a particular attribute.",
+   "missing": false,
+   "qid": "Q1196156",
+   "redirects": {
+    "Boundary fill": [],
+    "Bucket fill": [],
+    "Color fill": [
+     "Redirects from related words"
+    ],
+    "Color-fill": [
+     "Redirects from related words"
+    ],
+    "Fill pattern": [],
+    "Flood Fill": [
+     "Redirects from other capitalisations"
+    ],
+    "Flood fill algorithm": [],
+    "Flood filling": [],
+    "Flood-fill": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Floodfill": [],
+    "Forest Fire algorithm": [],
+    "Scanline fill": [],
+    "Seed fill": []
+   },
+   "title": "Flood fill",
+   "wikidata": []
+  },
+  "Floyd–Warshall algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Floyd–Warshall algorithm</b> (also known as <b>Floyd's algorithm</b>, the <b>Roy–Warshall algorithm</b>, the <b>Roy–Floyd algorithm</b>, or the <b>WFI algorithm</b>) is an algorithm for finding shortest paths in a directed weighted graph with positive or negative edge weights (but with no negative cycles). A single execution of the algorithm will find the lengths (summed weights) of shortest paths between all pairs of vertices. Although it does not return details of the paths themselves, it is possible to reconstruct the paths with simple modifications to the algorithm. Versions of the algorithm can also be used for finding the transitive closure of a relation, or (in connection with the Schulze voting system) widest paths between all pairs of vertices in a weighted graph.",
+   "missing": false,
+   "qid": "Q1047576",
+   "redirects": {
+    "All pairs shortest path algorithm": [],
+    "Applications of the Floyd-Warshall algorithm": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Applications of the Floyd–Warshall algorithm": [
+     "Redirects to sections"
+    ],
+    "Floyd Warshall": [],
+    "Floyd algorithm": [],
+    "Floyd's Algorithm": [],
+    "Floyd's algorithm": [],
+    "Floyd-Warshall": [],
+    "Floyd-Warshall Algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Floyd-Warshall algorithm": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Roy-Floyd algorithm": [],
+    "Roy-Warshall algorithm": [],
+    "Roy–Floyd algorithm": [],
+    "Warshall Algorithm": [],
+    "Warshall algorithm": [],
+    "Warshall's algorithm": [],
+    "Warshall-Floyd": [],
+    "Warshall-Floyd algorithm": []
+   },
+   "title": "Floyd–Warshall algorithm",
+   "wikidata": [
+    "Warshall–Floyd Algorithm"
+   ]
+  },
+  "Ford–Fulkerson algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Ford–Fulkerson method</b> or <b>Ford–Fulkerson algorithm</b> (<b>FFA</b>) is a greedy algorithm that computes the maximum flow in a flow network. It is sometimes called a \"method\" instead of an \"algorithm\" as the approach to finding augmenting paths in a residual graph is not fully specified or it is specified in several implementations with different running times. It was published in 1956 by L. R. Ford Jr. and D. R. Fulkerson. The name \"Ford–Fulkerson\" is often also used for the Edmonds–Karp algorithm, which is a fully defined implementation of the Ford–Fulkerson method.",
+   "missing": false,
+   "qid": "Q284695",
+   "redirects": {
+    "Augmenting-path method": [],
+    "Ford Fulkerson": [],
+    "Ford Fulkerson method": [],
+    "Ford-Fulkerson": [],
+    "Ford-Fulkerson algorithm": [
+     "Redirects from alternative punctuations"
+    ],
+    "Ford-Fulkerson method": [],
+    "Ford–Fulkerson method": []
+   },
+   "title": "Ford–Fulkerson algorithm",
+   "wikidata": [
+    "Ford-Fulkerson algorithm",
+    "Ford–Fulkerson method",
+    "Ford-Fulkerson method"
+   ]
+  },
+  "Fringe search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>fringe search</b> is a graph search algorithm that finds the least-cost path from a given initial node to one goal node.",
+   "missing": false,
+   "qid": "Q5504599",
+   "redirects": {},
+   "title": "Fringe search",
+   "wikidata": []
+  },
+  "GYO algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>GYO algorithm</b> is an algorithm that applies to hypergraphs. The algorithm takes as input a hypergraph and determines if the hypergraph is α-acyclic. If so, it computes a decomposition of the hypergraph.",
+   "missing": false,
+   "qid": "Q123765661",
+   "redirects": {
+    "GYO": []
+   },
+   "title": "GYO algorithm",
+   "wikidata": [
+    "GYO"
+   ]
+  },
+  "Gale–Shapley algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, economics, and computer science, the <b>Gale–Shapley algorithm</b> (also known as the <b>deferred acceptance algorithm</b>, <b>propose-and-reject algorithm</b>, or <b>Boston Pool algorithm</b>) is an algorithm for finding a solution to the stable matching problem. It is named for David Gale and Lloyd Shapley, who published it in 1962 in <i>The American Mathematical Monthly</i>, although it had been used for the National Resident Matching Program since 1952 despite lacking the theoretical foundation. Shapley and Alvin E. Roth (who pointed out its prior application) won the 2012 Nobel Prize in Economics for work including this algorithm. It had been said that Gale would have been the third co-recipient of the Prize, if he were alive.",
+   "missing": false,
+   "qid": "Q65123731",
+   "redirects": {
+    "Deferred-acceptance algorithm": [],
+    "Gail-shapley algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Gale-Shapeley algorithm": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Gale-Shapely algorithm": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Gale-Shapley algorithm": [],
+    "Gale-Shapley pairing": [],
+    "Gale-shapley": [],
+    "Gale-shapley algorithm": [],
+    "Gale–Shapeley algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Gale–Shapely algorithm": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Gale–Shapley algorithm",
+   "wikidata": [
+    "deferred acceptance algorithm",
+    "propose-and-reject algorithm"
+   ]
+  },
+  "Girvan–Newman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Girvan–Newman algorithm</b> (named after Michelle Girvan and Mark Newman) is a hierarchical method used to detect communities in complex systems.",
+   "missing": false,
+   "qid": "Q5564851",
+   "redirects": {
+    "Girvan-Newman algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Newman-Girvan Algorithm": [],
+    "Newman-Girvan algorithm": []
+   },
+   "title": "Girvan–Newman algorithm",
+   "wikidata": []
+  },
+  "HCS clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Highly Connected Subgraphs (HCS) clustering algorithm</b> (also known as the <b>HCS algorithm</b>, and other names such as <b>Highly Connected Clusters/Components/Kernels</b>) is an algorithm based on graph connectivity for cluster analysis. It works by representing the similarity data in a similarity graph, and then finding all the highly connected subgraphs. It does not make any prior assumptions on the number of the clusters. This algorithm was published by Erez Hartuv and Ron Shamir in 2000.",
+   "missing": false,
+   "qid": "Q17091469",
+   "redirects": {},
+   "title": "HCS clustering algorithm",
+   "wikidata": []
+  },
+  "HITS algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hyperlink-Induced Topic Search</b> (<b>HITS</b>; also known as <b>hubs and authorities</b>) is a link analysis algorithm that rates Web pages, developed by Jon Kleinberg. The idea behind Hubs and Authorities stemmed from a particular insight into the creation of web pages when the Internet was originally forming; that is, certain web pages, known as hubs, served as large directories that were not actually authoritative in the information that they held, but were used as compilations of a broad catalog of information that led users direct to other authoritative pages. In other words, a good hub represents a page that pointed to many other pages, while a good authority represents a page that is linked by many different hubs.",
+   "missing": false,
+   "qid": "Q1031957",
+   "redirects": {
+    "Hubs and Authorities": [],
+    "Hubs and authorities": [],
+    "Hyperlink-Induced Topic Search": [],
+    "Hypertext Induced Topic Selection": []
+   },
+   "title": "HITS algorithm",
+   "wikidata": [
+    "Hyperlink-Induced Topic Search",
+    "hubs and authorities"
+   ]
+  },
+  "Havel–Hakimi algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Havel–Hakimi algorithm</b> is an algorithm in graph theory solving the graph realization problem. That is, it answers the following question: <i>Given a finite list of nonnegative integers in non-increasing order, is there a simple graph such that its degree sequence is exactly this list?</i> A simple graph contains no double edges or loops. The degree sequence is a list of numbers in nonincreasing order indicating the number of edges incident to each vertex in the graph. If a simple graph exists for exactly the given degree sequence, the list of integers is called <i>graphic</i>. The Havel–Hakimi algorithm constructs a special solution if a simple graph for the given degree sequence exists, or proves that one cannot find a positive answer. This construction is based on a recursive algorithm. The algorithm was published by Havel (1955), and later by Hakimi (1962).",
+   "missing": false,
+   "qid": "Q18207665",
+   "redirects": {
+    "Havel-Hakimi Algorithm": [
+     "Redirects from moves"
+    ],
+    "Havel-Hakimi algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Havel–Hakimi algorithm",
+   "wikidata": []
+  },
+  "Held–Karp algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Held–Karp algorithm</b>, also called the <b>Bellman–Held–Karp algorithm</b>, is a dynamic programming algorithm proposed in 1962 independently by Bellman and by Held and Karp to solve the traveling salesman problem (TSP), in which the input is a distance matrix between a set of cities, and the goal is to find a minimum-length tour that visits each city exactly once before returning to the starting point. It finds the exact solution to this problem, and to several related problems including the Hamiltonian cycle problem, in exponential time.",
+   "missing": false,
+   "qid": "Q20203442",
+   "redirects": {
+    "Held-Karp algorithm": []
+   },
+   "title": "Held–Karp algorithm",
+   "wikidata": []
+  },
+  "Hopcroft–Karp algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Hopcroft–Karp algorithm</b> (sometimes more accurately called the <b>Hopcroft–Karp–Karzanov algorithm</b>) is an algorithm that takes a bipartite graph as input and produces a maximum-cardinality matching as output — a set of as many edges as possible with the property that no two edges share an endpoint. It runs in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mrow data-mjx-texclass=\"ORD\"><msqrt><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\">|</mo><mi>V</mi><mo stretchy=\"false\">|</mo></mrow></msqrt></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time in the worst case, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi></mstyle></mrow></math> is set of edges in the graph, <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> is set of vertices of the graph, and it is assumed that <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>V</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. In the case of dense graphs the time bound becomes <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>V</mi><msup><mo stretchy=\"false\">|</mo><mrow data-mjx-texclass=\"ORD\"><mn>2.5</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, and for sparse random graphs it runs in time <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>log</mi><mo>⁡</mo><mo stretchy=\"false\">|</mo><mi>V</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> with high probability.",
+   "missing": false,
+   "qid": "Q1516988",
+   "redirects": {
+    "Hopcroft Karp": [],
+    "Hopcroft-Karp": [],
+    "Hopcroft-Karp algorithm": [
+     "Redirects from modifications"
+    ],
+    "Hopcroft-Karp-Karzanov algorithm": [
+     "Redirects from modifications"
+    ],
+    "Hopcroft–Karp–Karzanov algorithm": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Hopcroft–Karp algorithm",
+   "wikidata": []
+  },
+  "Hoshen–Kopelman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hoshen–Kopelman algorithm</b> is a simple and efficient algorithm for labeling clusters on a grid, where the grid is a regular network of cells, with the cells being either occupied or unoccupied. This algorithm is based on a well-known union-finding algorithm. The algorithm was originally described by Joseph Hoshen and Raoul Kopelman in their 1976 paper \"Percolation and Cluster Distribution. I. Cluster Multiple Labeling Technique and Critical Concentration Algorithm\".",
+   "missing": false,
+   "qid": "Q2835787",
+   "redirects": {
+    "Hoshen-Kopelman Algorithm": [
+     "Redirects from moves"
+    ],
+    "Hoshen-Kopelman algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Hoshen–Kopelman algorithm",
+   "wikidata": []
+  },
+  "Hub labels": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>hub labels</b> or the <b>hub-labelling algorithm</b> is a speedup technique that consumes much fewer resources than the lookup table but is still extremely fast for finding the shortest paths between nodes in a graph, which may represent, for example, road networks.",
+   "missing": false,
+   "qid": "Q39498739",
+   "redirects": {},
+   "title": "Hub labels",
+   "wikidata": [
+    "Hub Labels"
+   ]
+  },
+  "Hungarian algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hungarian algorithm</b> or <b>Hungarian method</b> is a combinatorial optimization algorithm that solves the assignment problem in polynomial time and which anticipated later primal–dual methods. It was developed and published in 1955 by Harold Kuhn, who gave it the name \"Hungarian method\" because the algorithm was largely based on the earlier works of two Hungarian mathematicians, Dénes Kőnig and Jenő Egerváry. However, in 2006 it was discovered that Carl Gustav Jacobi had solved the assignment problem in the 19th century, and the solution had been published posthumously in 1890 in Latin.",
+   "missing": false,
+   "qid": "Q281922",
+   "redirects": {
+    "Hungarian method": [],
+    "KM algorithm": [],
+    "Kuhn's algorithm": [],
+    "Kuhn-Munkres algorithm": [],
+    "Munkres' assignment algorithm": []
+   },
+   "title": "Hungarian algorithm",
+   "wikidata": [
+    "Kuhn–Munkres algorithm",
+    "Munkres assignment algorithm"
+   ]
+  },
+  "Iterative deepening A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Iterative deepening A*</b> (<b>IDA*</b>) is a graph traversal and path search algorithm that can find the shortest path between a designated start node and any member of a set of goal nodes in a weighted graph. It is a variant of iterative deepening depth-first search that borrows the idea to use a heuristic function to conservatively estimate the remaining cost to get to the goal from the A* search algorithm. Since it is a depth-first search algorithm, its memory usage is lower than in A*, but unlike ordinary iterative deepening search, it concentrates on exploring the most promising nodes and thus does not go to the same depth everywhere in the search tree. Unlike A*, IDA* does not utilize dynamic programming and therefore often ends up exploring the same nodes many times.",
+   "missing": false,
+   "qid": "Q5477480",
+   "redirects": {
+    "IDA*": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Iterative deepening A*",
+   "wikidata": [
+    "IDA*"
+   ]
+  },
+  "Iterative deepening depth-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>iterative deepening search</b> or more specifically <b>iterative deepening depth-first search</b> (IDS or IDDFS) is a state space/graph search strategy in which a depth-limited version of depth-first search is run repeatedly with increasing depth limits until the goal is found. IDDFS is optimal, meaning that it finds the shallowest goal. Since it visits all the nodes in the search tree down to depth <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math> before visiting any nodes at depth <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mstyle></mrow></math>, the cumulative order in which nodes are first visited is effectively the same as in breadth-first search. However, IDDFS uses much less memory.",
+   "missing": false,
+   "qid": "Q1675274",
+   "redirects": {
+    "DFSID": [],
+    "Depth-first search with iterative deepening": [],
+    "Depth-limited search": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "IDDFS": [
+     "Redirects from initialisms"
+    ],
+    "ITDFS": [],
+    "Iterative deepening": [],
+    "Iterative deepening search": []
+   },
+   "title": "Iterative deepening depth-first search",
+   "wikidata": [
+    "iterative deepening search"
+   ]
+  },
+  "Johnson's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Johnson's algorithm</b> is a way to find the shortest paths between all pairs of vertices in an edge-weighted directed graph. It allows some of the edge weights to be negative numbers, but no negative-weight cycles may exist. It works by using the Bellman–Ford algorithm to compute a transformation of the input graph that removes all negative weights, allowing Dijkstra's algorithm to be used on the transformed graph. It is named after Donald B. Johnson, who first published the technique in 1977.",
+   "missing": false,
+   "qid": "Q2345824",
+   "redirects": {
+    "Johnson algorithm": []
+   },
+   "title": "Johnson's algorithm",
+   "wikidata": []
+  },
+  "Jump point search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>jump point search</b> (JPS) is an optimization to the A* search algorithm for uniform-cost grids. It reduces symmetries in the search procedure by means of graph pruning, eliminating certain nodes in the grid based on assumptions that can be made about the current node's neighbors, as long as certain conditions relating to the grid are satisfied. As a result, the algorithm can consider long \"jumps\" along straight (horizontal, vertical and diagonal) lines in the grid, rather than the small steps from one grid position to the next that ordinary A* considers.",
+   "missing": false,
+   "qid": "Q17037441",
+   "redirects": {},
+   "title": "Jump point search",
+   "wikidata": [
+    "JPS"
+   ]
+  },
+  "K shortest path routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b><i>k</i> shortest path routing</b> problem is a generalization of the shortest path routing problem in a given network. It asks not only about a shortest path but also about next <i>k−1</i> shortest paths (which may be longer than the shortest path). A variation of the problem is the loopless <i>k</i> shortest paths.",
+   "missing": false,
+   "qid": "Q6343044",
+   "redirects": {
+    "Eppstein's algorithm": [
+     "Redirects to related topics"
+    ],
+    "Kth shortest path": []
+   },
+   "title": "K shortest path routing",
+   "wikidata": []
+  },
+  "Karger's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and graph theory, <b>Karger's algorithm</b> is a randomized algorithm to compute a minimum cut of a connected graph. It was invented by David Karger and first published in 1993.",
+   "missing": false,
+   "qid": "Q4924414",
+   "redirects": {
+    "Karger's Randomize Min-Cut Algorithm": [],
+    "Karger's randomize min-cut algorithm": [],
+    "Karger’s algorithm": [],
+    "Random contraction algorithm": []
+   },
+   "title": "Karger's algorithm",
+   "wikidata": []
+  },
+  "Kleene's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In theoretical computer science, in particular in formal language theory, <b>Kleene's algorithm</b> transforms a given nondeterministic finite automaton (NFA) into a regular expression. \nTogether with other conversion algorithms, it establishes the equivalence of several description formats for regular languages. Alternative presentations of the same method include the \"elimination method\" attributed to Brzozowski and McCluskey, the algorithm of McNaughton and Yamada, and the use of Arden's lemma.",
+   "missing": false,
+   "qid": "Q17102078",
+   "redirects": {
+    "State elimination method": []
+   },
+   "title": "Kleene's algorithm",
+   "wikidata": []
+  },
+  "Kleitman–Wang algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Kleitman–Wang algorithms</b> are two different algorithms in graph theory solving the digraph realization problem, i.e. the question if there exists for a finite list of nonnegative integer pairs a simple directed graph such that its degree sequence is exactly this list. For a positive answer the list of integer pairs is called <i>digraphic</i>. Both algorithms construct a special solution if one exists or prove that one cannot find a positive answer. These constructions are based on recursive algorithms. Kleitman and Wang  gave these algorithms in 1973.",
+   "missing": false,
+   "qid": "Q18343454",
+   "redirects": {
+    "Kleitman-Wang algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Kleitman-Wang algorithms": [
+     "Redirects from moves"
+    ],
+    "Kleitman–Wang algorithm": []
+   },
+   "title": "Kleitman–Wang algorithms",
+   "wikidata": []
+  },
+  "Knuth's Simpath algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Simpath</b> is an algorithm introduced by Donald Knuth that constructs a zero-suppressed decision diagram (ZDD) representing all simple paths between two vertices in a given graph.",
+   "missing": false,
+   "qid": "Q18208270",
+   "redirects": {},
+   "title": "Knuth's Simpath algorithm",
+   "wikidata": [
+    "Simpath"
+   ]
+  },
+  "Kosaraju's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Kosaraju-Sharir's algorithm</b> (also known as <b>Kosaraju's algorithm</b>) is a linear time algorithm to find the strongly connected components of a directed graph.  Aho, Hopcroft and Ullman credit it to S. Rao Kosaraju and Micha Sharir. Kosaraju suggested it in 1978 but did not publish it, while Sharir independently discovered it and published it in 1981. It makes use of the fact that the transpose graph (the same graph with the direction of every edge reversed) has exactly the same strongly connected components as the original graph.",
+   "missing": false,
+   "qid": "Q2655281",
+   "redirects": {
+    "Kosaraju algorithm": [],
+    "S. Rao Kosaraju's algorithm": []
+   },
+   "title": "Kosaraju's algorithm",
+   "wikidata": [
+    "Kosaray-Sharir's algorithm"
+   ]
+  },
+  "Kruskal's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kruskal's algorithm</b> finds a minimum spanning forest of an undirected edge-weighted graph. If the graph is connected, it finds a minimum spanning tree. It is a greedy algorithm that in each step adds to the forest the lowest-weight edge that will not form a cycle. The key steps of the algorithm are sorting and the use of a disjoint-set data structure to detect cycles. Its running time is dominated by the time to sort all of the graph edges by their weight.",
+   "missing": false,
+   "qid": "Q797860",
+   "redirects": {
+    "Kruskal Algorithm": [
+     "Redirects to related topics"
+    ],
+    "Kruskal Method": [
+     "Redirects to related topics"
+    ],
+    "Kruskal algorithm": [],
+    "Kruskal method": [
+     "Redirects to related topics"
+    ],
+    "Kruskal's Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Kruskal's Method": [
+     "Redirects to related topics"
+    ],
+    "Kruskal's method": [
+     "Redirects to related topics"
+    ],
+    "Kruskals algorithm": [
+     "Redirects from modifications"
+    ],
+    "Kruskal’s algorithm": []
+   },
+   "title": "Kruskal's algorithm",
+   "wikidata": []
+  },
   "Label propagation algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -44,9 +1191,651 @@
    },
    "title": "Label propagation algorithm",
    "wikidata": []
+  },
+  "Leiden algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Leiden algorithm</b> is a community detection algorithm developed by Traag <i>et al</i> \n at Leiden University. It was developed as a modification of the \nLouvain method. Like the Louvain method, the Leiden algorithm attempts to optimize modularity in extracting communities from networks; however, it addresses key issues present in the Louvain method, namely poorly connected communities and the resolution limit of modularity.",
+   "missing": false,
+   "qid": "Q124759181",
+   "redirects": {},
+   "title": "Leiden algorithm",
+   "wikidata": []
+  },
+  "Lexicographic breadth-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>lexicographic breadth-first search</b> or Lex-BFS is a linear time algorithm for ordering the vertices of a graph. The algorithm is different from a breadth-first search, but it produces an ordering that is consistent with breadth-first search.",
+   "missing": false,
+   "qid": "Q6504471",
+   "redirects": {
+    "LexBFS": [],
+    "Lexicographic BFS": []
+   },
+   "title": "Lexicographic breadth-first search",
+   "wikidata": [
+    "LexBFS"
+   ]
+  },
+  "Lifelong Planning A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LPA*</b> or <b>Lifelong Planning A*</b> is an incremental heuristic search algorithm based on A*. It was first described by Sven Koenig and Maxim Likhachev in 2001.",
+   "missing": false,
+   "qid": "Q55080259",
+   "redirects": {
+    "LPA*": []
+   },
+   "title": "Lifelong Planning A*",
+   "wikidata": []
+  },
+  "Louvain method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Louvain method for community detection</b> is a greedy optimization method intended to extract non-overlapping communities from large networks created by Blondel <i>et al</i>. from the University of Louvain (the source of this method's name).",
+   "missing": false,
+   "qid": "Q25303721",
+   "redirects": {
+    "Louvain Modularity": [
+     "Redirects from moves"
+    ],
+    "Louvain clustering": [
+     "Redirects from related words"
+    ],
+    "Louvain modularity": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Louvain method",
+   "wikidata": []
+  },
+  "MCS algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "For mathematical optimization, <b>Multilevel Coordinate Search</b> (<b>MCS</b>) is an efficient algorithm for bound constrained global optimization using function values only.",
+   "missing": false,
+   "qid": "Q6714997",
+   "redirects": {},
+   "title": "MCS algorithm",
+   "wikidata": []
+  },
+  "MENTOR routing algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MENTOR routing algorithm</b> is an algorithm for use in routing of mesh networks, specifically pertaining to their initial topology.  It was developed in 1991 by Aaron Kershenbaum, Parviz Kermani, and George A. Grove and was published by the IEEE.",
+   "missing": false,
+   "qid": "Q6715392",
+   "redirects": {},
+   "title": "MENTOR routing algorithm",
+   "wikidata": []
+  },
+  "MaxCliqueDyn algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MaxCliqueDyn algorithm</b> is an algorithm for finding a maximum clique in an undirected graph.",
+   "missing": false,
+   "qid": "Q28446854",
+   "redirects": {
+    "MaxCliqueDyn maximum clique algorithm": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ]
+   },
+   "title": "MaxCliqueDyn algorithm",
+   "wikidata": []
+  },
+  "Mega-Merger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mega-merger</b> is a distributed algorithm aimed at solving the election problem in generic connected undirected graph.",
+   "missing": false,
+   "qid": "Q30715584",
+   "redirects": {},
+   "title": "Mega-Merger",
+   "wikidata": []
+  },
+  "Misra & Gries edge-coloring algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Misra &amp; Gries edge-coloring algorithm</b> is a polynomial-time algorithm in graph theory that finds an edge coloring of any simple graph. The coloring produced uses at most <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Δ</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mstyle></mrow></math> colors, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Δ</mi></mstyle></mrow></math> is the maximum degree of the graph. This is optimal for some graphs, and it uses at most one color more than optimal for all others. The existence of such a coloring is guaranteed by Vizing's theorem.",
+   "missing": false,
+   "qid": "Q18808226",
+   "redirects": {
+    "Misra & Gries edge coloring algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Misra & Gries edge-coloring algorithm",
+   "wikidata": []
+  },
+  "Network simplex algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical optimization, the <b>network simplex algorithm</b> is a graph theoretic specialization of the simplex algorithm. The algorithm is usually formulated in terms of a minimum-cost flow problem. The network simplex method works very well in practice, typically 200 to 300 times faster than the simplex method applied to general linear program of same dimensions.",
+   "missing": false,
+   "qid": "Q1978970",
+   "redirects": {
+    "Network Simplex Algorithm": [
+     "Redirects from moves"
+    ],
+    "Network simplex method": []
+   },
+   "title": "Network simplex algorithm",
+   "wikidata": []
+  },
+  "PageRank": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PageRank</b> (<b>PR</b>) is an algorithm used by Google Search to rank web pages in their search engine results. It is named after both the term \"web page\" and co-founder Larry Page. PageRank is a way of measuring the importance of website pages. According to Google:",
+   "missing": false,
+   "qid": "Q184316",
+   "redirects": {
+    "Google PageRank": [],
+    "Google algorithm": [],
+    "Google economy": [],
+    "Google hell": [],
+    "Google page rank": [],
+    "Google pagerank": [],
+    "Google rank": [],
+    "Google ranking": [],
+    "Google search algorithm": [],
+    "Google's search algorithms": [],
+    "Link reputation": [],
+    "LinkRank": [],
+    "PR0": [],
+    "PR10": [],
+    "PR6": [],
+    "PR7": [],
+    "PR8": [],
+    "PR9": [],
+    "Page Rank": [
+     "Redirects from misspellings"
+    ],
+    "Page rank": [],
+    "Page ranking": [],
+    "PageRank Algorithm": [],
+    "Pagerank": [
+     "Redirects from miscapitalisations"
+    ],
+    "Pageranking": [],
+    "Top google hit": [],
+    "Web rank": []
+   },
+   "title": "PageRank",
+   "wikidata": [
+    "PR",
+    "Page Rank"
+   ]
+  },
+  "Path-based strong component algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory, the strongly connected components of a directed graph may be found using an algorithm that uses depth-first search in combination with two stacks, one to keep track of the vertices in the current component and the second to keep track of the current search path. Versions of this algorithm have been proposed by Purdom (1970), Munro (1971), Dijkstra (1976), Cheriyan &amp; Mehlhorn (1996), and Gabow (2000); of these, Dijkstra's version was the first to achieve linear time.",
+   "missing": false,
+   "qid": "Q7144620",
+   "redirects": {
+    "Cheriyan-Mehlhorn/Gabow algorithm": [
+     "Redirects from modifications"
+    ],
+    "Cheriyan–Mehlhorn/Gabow algorithm": []
+   },
+   "title": "Path-based strong component algorithm",
+   "wikidata": []
+  },
+  "Prim's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Prim's algorithm</b> is a greedy algorithm that finds a minimum spanning tree for a weighted undirected graph. This means it finds a subset of the edges that forms a tree that includes every vertex, where the total weight of all the edges in the tree is minimized. The algorithm operates by building this tree one vertex at a time, from an arbitrary starting vertex, at each step adding the cheapest possible connection from the tree to another vertex.",
+   "missing": false,
+   "qid": "Q470813",
+   "redirects": {
+    "DJP algorithm": [],
+    "Jarnik algorithm": [],
+    "Jarnik's algorithm": [],
+    "Jarniks algorithm": [],
+    "Jarník algorithm": [],
+    "Jarník's algorithm": [],
+    "Jarník-Prim": [],
+    "Jarníks algorithm": [],
+    "Prim algorithm": [],
+    "Prim's Algorithm": [],
+    "Prim-Jarnik": [],
+    "Prim-Jarnik algorithm": [],
+    "Prim-Jarnik's algorithm": [],
+    "Prim-Jarník": [],
+    "Prim-Jarník algorithm": [],
+    "Prims algorithm": [
+     "Redirects from misspellings"
+    ],
+    "Prim’s algorithm": []
+   },
+   "title": "Prim's algorithm",
+   "wikidata": [
+    "DJP algorithm",
+    "Jarník algorithm",
+    "Prim–Jarník algorithm",
+    "Prim–Dijkstra algorithm",
+    "Jarnik algorithm"
+   ]
+  },
+  "Push–relabel maximum flow algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematical optimization, the <b>push–relabel algorithm</b> (alternatively, <b>preflow–push algorithm</b>) is an algorithm for computing maximum flows in a flow network. The name \"push–relabel\" comes from the two basic operations used in the algorithm. Throughout its execution, the algorithm maintains a \"preflow\" and gradually converts it into a maximum flow by moving flow locally between neighboring nodes using <i>push</i> operations under the guidance of an admissible network maintained by <i>relabel</i> operations. In comparison, the Ford–Fulkerson algorithm performs global augmentations that send flow following paths from the source all the way to the sink.",
+   "missing": false,
+   "qid": "Q583889",
+   "redirects": {
+    "Lift to front": [],
+    "Preflow push": [],
+    "Push-relabel algorithm": [],
+    "Push-relabel maximum flow algorithm": [
+     "Redirects from modifications"
+    ],
+    "Push–relabel algorithm": [],
+    "Relabel-to-front algorithm": []
+   },
+   "title": "Push–relabel maximum flow algorithm",
+   "wikidata": []
+  },
+  "Reverse-delete algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>reverse-delete algorithm</b> is an algorithm in graph theory used to obtain a minimum spanning tree from a given connected, edge-weighted graph.  It first appeared in Kruskal (1956), but it should not be confused with Kruskal's algorithm which appears in the same paper. If the graph is disconnected, this algorithm will find a minimum spanning tree for each disconnected part of the graph.  The set of these minimum spanning trees is called a minimum spanning forest, which contains every vertex in the graph.",
+   "missing": false,
+   "qid": "Q4925151",
+   "redirects": {
+    "Reverse-Delete algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Reverse-delete algorithm",
+   "wikidata": []
+  },
+  "Rocha–Thatte cycle detection algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rocha–Thatte algorithm</b> is a distributed algorithm in graph theory for detecting cycles on large-scale directed graphs based on the bulk synchronous message passing abstraction.\nThis algorithm for detecting cycles by message passing is suitable to be implemented in distributed graph\nprocessing systems, and it is also suitable for implementations in systems for disk-based computations, such as the GraphChi, where the computation is mainly based on secondary memory.\nDisk-based computations are necessary when we have a single computer for processing large-scale\ngraphs, and the computation exceeds the primary memory capacity.",
+   "missing": false,
+   "qid": "Q25303922",
+   "redirects": {
+    "Rocha-Thatte algorithm": [],
+    "Rocha-Thatte cycle detection algorithm": [
+     "Redirects from moves"
+    ],
+    "Rocha–Thatte algorithm": []
+   },
+   "title": "Rocha–Thatte cycle detection algorithm",
+   "wikidata": [
+    "Rocha–Thatte algorithm"
+   ]
+  },
+  "SALSA algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stochastic Approach for Link-Structure Analysis (SALSA)</b> is a web page ranking algorithm designed by R. Lempel and S. Moran to assign high scores to hub and authority web pages based on the quantity of hyperlinks among them.",
+   "missing": false,
+   "qid": "Q17079102",
+   "redirects": {},
+   "title": "SALSA algorithm",
+   "wikidata": []
+  },
+  "SMA*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SMA*</b> or <b>Simplified Memory Bounded A*</b> is a shortest path algorithm based on the A* algorithm. The main advantage of SMA* is that it uses a bounded memory, while the A* algorithm might need exponential memory. All other characteristics of SMA* are inherited from A*.",
+   "missing": false,
+   "qid": "Q493743",
+   "redirects": {
+    "Simplified Memory-Bounded A*": [],
+    "Simplified memory-bounded A*": []
+   },
+   "title": "SMA*",
+   "wikidata": [
+    "SMA*"
+   ]
+  },
+  "Seidel's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Seidel's algorithm</b> is an algorithm designed by Raimund Seidel in 1992 for the all-pairs-shortest-path problem for undirected, unweighted, connected graphs. It solves the problem in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>V</mi><mrow data-mjx-texclass=\"ORD\"><mi>ω</mi></mrow></msup><mi>log</mi><mo>⁡</mo><mi>V</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> expected time for a graph with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> vertices, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ω</mi><mo stretchy=\"false\">=</mo><mn>2.25</mn></mstyle></mrow></math> is the exponent in the complexity <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mi>ω</mi></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math> matrix multiplication. If only the distances between each pair of vertices are sought, the same time bound can be achieved in the worst case. Even though the algorithm is designed for connected graphs, it can be applied individually to each connected component of a graph with the same running time overall.",
+   "missing": false,
+   "qid": "Q39486959",
+   "redirects": {},
+   "title": "Seidel's algorithm",
+   "wikidata": []
+  },
+  "Shortest Path Faster Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bellman–Ford algorithm</b> is an algorithm that computes shortest paths from a single source vertex to all of the other vertices in a weighted digraph.\nIt is slower than Dijkstra's algorithm for the same problem, but more versatile, as it is capable of handling graphs with negative edge weights. The algorithm was first proposed by Alfonso Shimbel (1955), but is instead named after Richard Bellman and Lester Ford Jr., who published it in 1958 and 1956, respectively. Edward F. Moore also published a variation of the algorithm in 1959, and for this reason it is also sometimes called the <b>Bellman–Ford–Moore algorithm</b>.",
+   "missing": false,
+   "qid": "Q816022",
+   "redirects": {
+    "Bellman Ford": [],
+    "Bellman Ford Algorithm": [],
+    "Bellman Ford Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman Ford Moore algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman Ford algorithm": [],
+    "Bellman Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Ford": [],
+    "Bellman-Ford (BF) algorithm": [],
+    "Bellman-Ford Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Bellman-Ford algorithm": [
+     "Redirects from alternative punctuations",
+     "Redirects from moves"
+    ],
+    "Bellman-Ford-Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Ford-Moore algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Bellman-Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman-ford": [],
+    "Bellman–Ford": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Ford–Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Ford–Moore algorithm": [],
+    "Bellman–Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Belman-Ford": [],
+    "Belman-Ford algorithm": [],
+    "Distributed Bellman-Ford": [],
+    "Ford-Bellman": [],
+    "SPFA": [],
+    "Shimbel's algorithm": [
+     "Redirects to related topics"
+    ],
+    "Shortest Path Faster Algorithm": [
+     "Redirects from moves"
+    ],
+    "Shortest path faster algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Bellman–Ford algorithm",
+   "wikidata": [
+    "Bellman–Ford–Moore algorithm",
+    "Bellman-Ford equation",
+    "distance-vector routing algorithm"
+   ]
+  },
+  "SimRank": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SimRank</b> is a general similarity measure, based on a simple and intuitive graph-theoretic model.\nSimRank is applicable in any domain with object-to-object relationships, that measures similarity of the structural context in which objects occur, based on their relationships with other objects.\nEffectively, SimRank is a measure that says that two objects are considered to be similar if they are referenced by similar objects. Although SimRank is widely adopted, it may output unreasonable similarity scores which are influenced by different factors, and can be solved in several ways, such as introducing an evidence weight factor, inserting additional terms that are neglected by SimRank or using PageRank-based alternatives.",
+   "missing": false,
+   "qid": "Q7517234",
+   "redirects": {},
+   "title": "SimRank",
+   "wikidata": []
+  },
+  "Stoer–Wagner algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory, the <b>Stoer–Wagner algorithm</b> is a recursive algorithm to solve the minimum cut problem in undirected weighted graphs with non-negative weights. It was proposed by Mechthild Stoer and Frank Wagner in 1995. The essential idea of this algorithm is to shrink the graph by merging the most intensive vertices, until the graph only contains two combined vertex sets. At each phase, the algorithm finds the minimum <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>-<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> cut for two vertices <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> chosen at its will. Then the algorithm shrinks the edge between <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> to search for non <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>-<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> cuts. The minimum cut found in all phases will be the minimum weighted cut of the graph.",
+   "missing": false,
+   "qid": "Q23808439",
+   "redirects": {
+    "Stoer Wagner Algorithm": [
+     "Redirects from moves"
+    ],
+    "Stoer Wagner algorithm": [
+     "Redirects from moves"
+    ],
+    "Stoer-Wagner algorithm": []
+   },
+   "title": "Stoer–Wagner algorithm",
+   "wikidata": []
+  },
+  "Suurballe's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In theoretical computer science and network routing, <b>Suurballe's algorithm</b> is an algorithm for finding two disjoint paths in a nonnegatively-weighted directed graph, so that both paths connect the same pair of vertices and have minimum total length. The algorithm was conceived by John W. Suurballe and published in 1974. The main idea of Suurballe's algorithm is to use Dijkstra's algorithm to find one path, to modify the weights of the graph edges, and then to run Dijkstra's algorithm a second time. The output of the algorithm is formed by combining these two paths, discarding edges that are traversed in opposite directions by the paths, and using the remaining edges to form the two paths to return as the output.\nThe modification to the weights is similar to the weight modification in Johnson's algorithm, and preserves the non-negativity of the weights while allowing the second instance of Dijkstra's algorithm to find the correct second path.",
+   "missing": false,
+   "qid": "Q7650417",
+   "redirects": {
+    "Edge Disjoint Shortest Pair Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Edge disjoint shortest pair algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ]
+   },
+   "title": "Suurballe's algorithm",
+   "wikidata": []
+  },
+  "Tarjan's off-line lowest common ancestors algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Tarjan's off-line lowest common ancestors algorithm</b> is an algorithm for computing lowest common ancestors for pairs of nodes in a tree, based on the union-find data structure. The lowest common ancestor of two nodes <i>d</i> and <i>e</i> in a rooted tree <i>T</i> is the node <i>g</i> that is an ancestor of both <i>d</i> and <i>e</i> and that has the greatest depth in <i>T</i>. It is named after Robert Tarjan, who discovered the technique in 1979. Tarjan's algorithm is an offline algorithm; that is, unlike other lowest common ancestor algorithms, it requires that all pairs of nodes for which the lowest common ancestor is desired must be specified in advance. The simplest version of the algorithm uses the union-find data structure, which unlike other lowest common ancestor data structures can take more than constant time per operation when the number of pairs of nodes is similar in magnitude to the number of nodes. A later refinement by Gabow &amp; Tarjan (1983) speeds the algorithm up to linear time.",
+   "missing": false,
+   "qid": "Q4919359",
+   "redirects": {
+    "Tarjan off-line least common ancestors algorithm": [],
+    "Tarjan's off-line least common ancestor algorithm": [],
+    "Tarjan's off-line least common ancestors algorithm": []
+   },
+   "title": "Tarjan's off-line lowest common ancestors algorithm",
+   "wikidata": []
+  },
+  "Tarjan's strongly connected components algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tarjan's strongly connected components algorithm</b> is an algorithm in graph theory for finding the strongly connected components (SCCs) of a directed graph. It runs in linear time, matching the time bound for alternative methods including Kosaraju's algorithm and the path-based strong component algorithm. The algorithm is named for its inventor, Robert Tarjan.",
+   "missing": false,
+   "qid": "Q1972285",
+   "redirects": {
+    "Tarjan strongly connected components algorithm": [],
+    "Tarjan's SCC algorithm": [],
+    "Tarjan’s strongly connected components algorithm": []
+   },
+   "title": "Tarjan's strongly connected components algorithm",
+   "wikidata": [
+    "Tarjan's Algorithm"
+   ]
+  },
+  "Theta*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Theta*</b> is an any-angle path planning algorithm that is based on the A* search algorithm. It can find near-optimal paths with run times comparable to those of A*.",
+   "missing": false,
+   "qid": "Q28455134",
+   "redirects": {
+    "Theta Star": []
+   },
+   "title": "Theta*",
+   "wikidata": []
+  },
+  "Topological sorting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>topological sort</b> or <b>topological ordering</b> of a directed graph is a linear ordering of its vertices such that for every directed edge <i>(u,v)</i> from vertex <i>u</i> to vertex <i>v</i>, <i>u</i> comes before <i>v</i> in the ordering. For instance, the vertices of the graph may represent tasks to be performed, and the edges may represent constraints that one task must be performed before another; in this application, a topological ordering is just a valid sequence for the tasks.",
+   "missing": false,
+   "qid": "Q753127",
+   "redirects": {
+    "Algorithms for topological sorting": [
+     "Redirects to sections"
+    ],
+    "Dependency resolution": [],
+    "Dependency resolver": [
+     "Redirects from related words"
+    ],
+    "Kahn's algorithm": [],
+    "Parallel algorithms for topological sorting": [
+     "Redirects to sections"
+    ],
+    "Top sort": [],
+    "Topological Sort": [],
+    "Topological labelling": [],
+    "Topological ordering": [],
+    "Topological sort": [],
+    "Toposort": [],
+    "Topsort": []
+   },
+   "title": "Topological sorting",
+   "wikidata": [
+    "topological ordering",
+    "topological sort"
+   ]
+  },
+  "Transit node routing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In applied mathematics, <b>transit node routing</b> can be used to speed up shortest-path routing by pre-computing connections between common access nodes to a sub-network relevant to long-distance travel.",
+   "missing": false,
+   "qid": "Q85810474",
+   "redirects": {
+    "Transit Node Routing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Transit node routing",
+   "wikidata": []
+  },
+  "Transitive reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the mathematical field of graph theory, a <b>transitive reduction</b> of a directed graph <span>D</span> is another directed graph with the same vertices and as few edges as possible, such that for all pairs <span>v</span>, <span>w</span> of vertices, a (directed) path from <span>v</span> to <span>w</span> in <span>D</span> exists if and only if such a path exists in the reduction. Transitive reductions were introduced by Aho, Garey &amp; Ullman (1972), who provided tight bounds on the computational complexity of constructing them.",
+   "missing": false,
+   "qid": "Q3088151",
+   "redirects": {},
+   "title": "Transitive reduction",
+   "wikidata": []
+  },
+  "Weisfeiler Leman graph isomorphism test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory, the <b>Weisfeiler Leman graph isomorphism test</b> is a heuristic test for the existence of an isomorphism between two graphs <i>G</i> and <i>H</i>. It is a generalization of the color refinement algorithm and has been first described by Weisfeiler and Leman in 1968. The original formulation is based on graph canonization, a normal form for graphs, while there is also a combinatorial interpretation in the spirit of fibrations of graphs / color refinement and a connection to logic.",
+   "missing": false,
+   "qid": "Q113844288",
+   "redirects": {},
+   "title": "Weisfeiler Leman graph isomorphism test",
+   "wikidata": [
+    "Colour Refinement",
+    "Color Refinement",
+    "Weisfeiler Leman graph isomorphism test"
+   ]
+  },
+  "Yen's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In graph theory, <b>Yen's algorithm</b> computes single-source <i>K</i>-shortest loopless paths for a graph with non-negative edge cost.  The algorithm was published by Jin Y. Yen in 1971 and employs any shortest path algorithm to find the best path, then proceeds to find <i>K</i> − 1 deviations of the best path.",
+   "missing": false,
+   "qid": "Q8052172",
+   "redirects": {
+    "Yen's Algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Yen's algorithm",
+   "wikidata": []
   }
  },
  "names": {
+  "1-dimensional version of the Weisfeiler-Leman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "All pairs shortest path algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Antiobjects": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Collaborative diffusion"
+  },
+  "Back edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Depth-first search"
+  },
+  "Bellman-Ford (BF) algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Bellman-Ford equation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Belman-Ford": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Belman-Ford algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Bertsekas auction algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Blocking flow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dinic's algorithm"
+  },
+  "Boston Pool algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Breadth first recursion": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -68,6 +1857,538 @@
    "redirect": true,
    "to": "Breadth-first search"
   },
+  "Brélaz's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bucket fill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flood fill"
+  },
+  "CCL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CCL"
+  },
+  "CG algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CPA"
+  },
+  "CPM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CPM"
+  },
+  "Cheriyan–Mehlhorn/Gabow algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Path-based strong component algorithm"
+  },
+  "Christofides heuristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Christofides algorithm"
+  },
+  "Chu-Liu algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Colour-coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Color-coding"
+  },
+  "Crash Duration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Critical path method"
+  },
+  "Critical Path Method of Scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Critical path method"
+  },
+  "Critical Path Scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Critical path method"
+  },
+  "DFSID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterative deepening depth-first search"
+  },
+  "DJP algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prim's algorithm"
+  },
+  "DSW algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Day–Stout–Warren algorithm"
+  },
+  "Degree of saturation algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dependency resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Topological sorting"
+  },
+  "Depth-first": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Depth-first search"
+  },
+  "Depth-first search with iterative deepening": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterative deepening depth-first search"
+  },
+  "Depth-limited search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Iterative deepening depth-first search"
+  },
+  "Dijkstra's distance algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Dijkstra's shortest path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Dijkstra's shortest path algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Dikjstras algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Dinitz blocking flow algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dinic's algorithm"
+  },
+  "Distributed Bellman-Ford": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Distributed Minimim Spanning Tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distributed minimum spanning tree"
+  },
+  "Djikstra's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Dykstra's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Dynamic A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ET tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler tour technique"
+  },
+  "ETR": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ETR"
+  },
+  "ETT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ETT"
+  },
+  "Edge disjoint shortest pair algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Suurballe's algorithm"
+  },
+  "Edmonds's matching algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blossom algorithm"
+  },
+  "Euler tour representation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Euler tour tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler tour technique"
+  },
+  "FFA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "FFA"
+  },
+  "Fill pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flood fill"
+  },
+  "Flood filling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flood fill"
+  },
+  "Floyd algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Floyd's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Ford-Bellman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Forest Fire algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flood fill"
+  },
+  "Forward edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Depth-first search"
+  },
+  "Gale-Shapley pairing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gale–Shapley algorithm"
+  },
+  "Gomory-Hu algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gomory–Hu tree"
+  },
+  "Gomory-Hu tree construction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Google PageRank": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Google algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Google economy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Google hell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Google rank": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Google ranking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Google search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Google's search algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Graham-Yu-Ozsoyoglu algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Greedy best-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Best-first search"
+  },
+  "HCS algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Highly Connected Clusters/Components/Kernels": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Highly Connected Subgraphs (HCS) clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Highly connected subgraphs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Highly connected subgraphs clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Highway hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Contraction hierarchies"
+  },
+  "Hopcroft–Karp–Karzanov algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hopcroft–Karp algorithm"
+  },
+  "Hypertext Induced Topic Selection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HITS algorithm"
+  },
+  "ITDFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterative deepening depth-first search"
+  },
+  "Iterative deepening": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterative deepening depth-first search"
+  },
+  "Jarník-Prim": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prim's algorithm"
+  },
+  "K-core": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Degeneracy (graph theory)"
+  },
+  "KM algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hungarian algorithm"
+  },
+  "Karger's randomize min-cut algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karger's algorithm"
+  },
+  "Kosaray-Sharir's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "LPA": {
    "disambiguation": true,
    "fetched": "2026-12-19",
@@ -75,12 +2396,466 @@
    "redirect": false,
    "to": "LPA"
   },
+  "LR planarity test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lexicographic BFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lexicographic breadth-first search"
+  },
+  "Lift to front": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Push–relabel maximum flow algorithm"
+  },
+  "Link reputation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "LinkRank": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Louvain Modularity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Louvain method"
+  },
+  "Louvain method for community detection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multilevel Coordinate Search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Newman-Girvan Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Girvan–Newman algorithm"
+  },
+  "PR0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "PR10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "PR6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "PR7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "PR8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "PR9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Pageranking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Path analysis": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Path analysis"
+  },
+  "Path-based SCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Preflow-push": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Preflow-push algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Prim-Jarnik's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prim's algorithm"
+  },
+  "Prim-Jarník": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Prim's algorithm"
+  },
+  "Prim–Dijkstra algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Prim–Jarník algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pure heuristic search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Best-first search"
+  },
+  "RCM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RCM"
+  },
+  "Random contraction algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karger's algorithm"
+  },
+  "Register coloring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chaitin's algorithm"
+  },
+  "Register colouring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chaitin's algorithm"
+  },
+  "Relabel-to-front algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Push–relabel maximum flow algorithm"
+  },
+  "Reverse Cuthill–McKee": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cuthill–McKee algorithm"
+  },
+  "Roy–Warshall algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S. Rao Kosaraju's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kosaraju's algorithm"
+  },
+  "SPF Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Scanline fill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flood fill"
+  },
+  "Shortest path first": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dijkstra's algorithm"
+  },
+  "Simplified memory-bounded A*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SMA*"
+  },
+  "State elimination method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kleene's algorithm"
+  },
+  "Stentz's Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "D*"
+  },
+  "TBA*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A* search algorithm"
+  },
+  "Tarjan off-line least common ancestors algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tarjan's off-line lowest common ancestors algorithm"
+  },
+  "Tarjan strongly connected components algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tarjan's strongly connected components algorithm"
+  },
+  "Tarjan's off-line least common ancestor algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tarjan's off-line lowest common ancestors algorithm"
+  },
+  "Tarjan's off-line least common ancestors algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tarjan's off-line lowest common ancestors algorithm"
+  },
+  "The Method of Color-coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Color-coding"
+  },
+  "Top google hit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "Topological labelling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Topological sorting"
+  },
+  "WFI algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WL hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Warshall-Floyd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Floyd–Warshall algorithm"
+  },
+  "Warshall–Floyd Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Web rank": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PageRank"
+  },
+  "amnesic flooding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "boundary fill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flood fill"
+  },
   "breadth-first search": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Breadth-first search"
+  },
+  "color refinement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Colour refinement algorithm"
+  },
+  "color refinement algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Colour refinement algorithm"
+  },
+  "depth-first traversal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Depth-first search"
+  },
+  "distance-vector routing algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distance-vector routing protocol"
+  },
+  "hub-labelling algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "iterative deepening search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterative deepening depth-first search"
+  },
+  "naive vertex classification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "propose-and-reject algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "reverse Cuthill–McKee algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cuthill–McKee algorithm"
+  },
+  "seed fill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flood fill"
   }
  }
 }

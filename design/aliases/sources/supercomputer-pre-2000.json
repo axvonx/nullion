@@ -1,5 +1,452 @@
 {
  "articles": {
+  "APE100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>APE100</b> was a family of SIMD supercomputers developed by the Istituto Nazionale di Fisica Nucleare (INFN, \"National Institute for Nuclear Physics\") in Italy between 1989 and 1994. The systems were developed to study the structure of elementary particles by means of lattice gauge theories, especially quantum chromodynamics.",
+   "missing": false,
+   "qid": "Q3601103",
+   "redirects": {
+    "APE 100": [],
+    "APE 1000": []
+   },
+   "title": "APE100",
+   "wikidata": []
+  },
+  "ASCI Red": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ASCI Red</b> (also known as <b>ASCI Option Red</b> or <b>TFLOPS</b>) was the first computer built under the Accelerated Strategic Computing Initiative (ASCI), the supercomputing initiative of the United States government created to help the maintenance of the United States nuclear arsenal after the 1992 moratorium on nuclear testing.",
+   "missing": false,
+   "qid": "Q297317",
+   "redirects": {
+    "Intel ASCI Red": []
+   },
+   "title": "ASCI Red",
+   "wikidata": [
+    "Intel ASCI Red",
+    "ASCI Option Red",
+    "Intel TFLOPS"
+   ]
+  },
+  "BBN Butterfly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>BBN Butterfly</b> was a massively parallel computer built by Bolt, Beranek and Newman in the 1980s. It was named for the \"butterfly\" multi-stage switching network around which it was built. Each machine had up to 512 CPUs, each with local memory, which could be connected to allow every CPU access to every other CPU's memory, although with a substantially greater latency (roughly 15:1) than for its own. The CPUs were commodity microprocessors. The memory address space was shared.",
+   "missing": false,
+   "qid": "Q3631728",
+   "redirects": {
+    "BBN Butterfly computers": [],
+    "Bbn butterfly computers": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "BBN Butterfly",
+   "wikidata": []
+  },
+  "BESM-6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BESM-6</b> (Russian: <span lang=\"ru\">БЭСМ-6</span>, short for <i>Большая электронно-счётная машина</i>, i.e. 'Large Electronic Calculating Machine') was a Soviet electronic computer of the BESM series.",
+   "missing": false,
+   "qid": "Q4074088",
+   "redirects": {},
+   "title": "BESM-6",
+   "wikidata": []
+  },
+  "Beowulf cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Beowulf cluster</b> is a computer cluster of normally identical, commodity-grade computers networked into a small local area network with libraries and programs installed that allow processing to be shared among them. The result is a high-performance parallel computing cluster from inexpensive personal computer hardware.",
+   "missing": false,
+   "qid": "Q818610",
+   "redirects": {
+    "ABC GNU/Linux": [],
+    "Beowolf cluster": [],
+    "Beowulf (computing)": [],
+    "Beowulf Cluster": [
+     "Redirects from other capitalisations"
+    ],
+    "Commodity cluster": [],
+    "Junk array": []
+   },
+   "title": "Beowulf cluster",
+   "wikidata": []
+  },
+  "Burroughs Scientific Processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Burroughs Scientific Processor</b>, or <b>BSP</b>, was a one-off supercomputer built by Burroughs Corporation that combined features from the early massively parallel computer PEPE with a high-performance gather/scatter system. The system used a single Control Processor that fed instructions to a Parallel Processor with sixteen units. Its peak performance was about 50 million floating point operations per second (50 MFLOPS), and real-world performance was over 20 MFLOPS, almost the same as the real-world performance of a Cray-1.",
+   "missing": false,
+   "qid": "Q132775389",
+   "redirects": {},
+   "title": "Burroughs Scientific Processor",
+   "wikidata": []
+  },
+  "CDC 6600": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>CDC 6600</b> is the flagship of the discontinued 6000 series of mainframe computer systems manufactured by Control Data Corporation. Generally considered to be the first successful supercomputer, it outperformed the industry's prior recordholder, the IBM 7030 Stretch, by a factor of three. With performance of up to three megaFLOPS, the CDC 6600 was the world's fastest computer from 1964 to 1969, when it relinquished that status to its successor, the CDC 7600.",
+   "missing": false,
+   "qid": "Q683851",
+   "redirects": {
+    "60-bit CDC 6600 floating point format": [
+     "Redirects to related topics"
+    ],
+    "CDC-6600": [],
+    "Control Data 6600": []
+   },
+   "title": "CDC 6600",
+   "wikidata": []
+  },
+  "CDC 7600": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>CDC 7600</b> was designed by Seymour Cray to be the successor to the CDC 6600, extending Control Data's dominance of the supercomputer field into the 1970s. The 7600 ran at 36.4 MHz (27.5 ns clock cycle) and had a 65 Kword primary memory (with a 60-bit word size) using magnetic core and variable-size (up to 512 Kword) secondary memory (depending on site). It was generally about ten times as fast as the CDC 6600 and could deliver about 10 MFLOPS on hand-compiled code, with a peak of 36 MFLOPS. In addition, in benchmark tests in early 1970 it was shown to be slightly faster than its IBM rival, the IBM System/360 Model 195. When the system was released in 1967, it sold for around $5 million in base configurations, and considerably more as options and features were added.",
+   "missing": false,
+   "qid": "Q1060028",
+   "redirects": {
+    "Control Data 7600": []
+   },
+   "title": "CDC 7600",
+   "wikidata": []
+  },
+  "CDC Cyber": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>CDC Cyber</b> is a range of mainframe-class supercomputers which were the primary products of Control Data Corporation (CDC) during the 1970s and 1980s. In their day, they were the computer architecture of choice for scientific and mathematically intensive computing. They were used for modeling fluid flow, material science stress analysis, electrochemical machining analysis, probabilistic analysis, energy and academic computing, radiation shielding modeling, and other applications. The lineup also included the Cyber 18 and Cyber 1000 minicomputers. Like their predecessor, the CDC 6600, they were unusual in using the ones' complement binary representation.",
+   "missing": false,
+   "qid": "Q3648625",
+   "redirects": {
+    "Advanced Flexible Processor": [
+     "Redirects to sections"
+    ],
+    "CDC CYBER": [
+     "Redirects from other capitalisations"
+    ],
+    "CDC CYBER 203": [],
+    "CDC CYBER 205": [],
+    "CDC Cyber 170": [],
+    "CDC Cyber 180": [],
+    "CDC Cyber 200": [],
+    "CDC Cyber 203": [],
+    "CDC Cyber 205": [],
+    "CDC Cyber 70": [],
+    "CYBER 203": [],
+    "CYBER 205": [],
+    "CYBER-174": [
+     "Redirects to sections"
+    ],
+    "Cyber 180": [],
+    "Cyber 203": [],
+    "Cyber 205": [],
+    "Cyber 70": []
+   },
+   "title": "CDC Cyber",
+   "wikidata": []
+  },
+  "CDC STAR-100": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>CDC STAR-100</b> is a vector supercomputer that was designed, manufactured, and marketed by Control Data Corporation (CDC). It was one of the first machines to use a vector processor to improve performance on appropriate scientific applications. It was also the first supercomputer to use integrated circuits and the first to be equipped with one million words of computer memory.",
+   "missing": false,
+   "qid": "Q3648629",
+   "redirects": {
+    "CDC Star": [],
+    "CDC Star-100": [
+     "Redirects from other capitalisations"
+    ],
+    "STAR 100": [],
+    "STAR-100": []
+   },
+   "title": "CDC STAR-100",
+   "wikidata": []
+  },
+  "Connection Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Connection Machine</b> (<b>CM</b>) is a member of a series of massively parallel supercomputers sold by Thinking Machines Corporation. The idea for the Connection Machine grew out of doctoral research on alternatives to the traditional von Neumann architecture of computers by Danny Hillis at Massachusetts Institute of Technology (MIT) in the early 1980s. Starting with CM-1, the machines were intended originally for applications in artificial intelligence (AI) and symbolic processing, but later versions found greater success in the field of computational science.",
+   "missing": false,
+   "qid": "Q1126252",
+   "redirects": {
+    "CM-5": [],
+    "Connection machine": [
+     "Redirects from other capitalisations"
+    ],
+    "The Connection Machine": []
+   },
+   "title": "Connection Machine",
+   "wikidata": []
+  },
+  "Cosmic Cube": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Infinity Gems</b> (originally referred to as <b>Soul Gems</b> and later as <b>Infinity Stones</b>) are six fictional gems appearing in American comic books published by Marvel Comics, named after and embodying various aspects of existence. The gems can grant whoever wields them various powers in accordance to the aspect of existence they represent, and have the potential of turning the wielder into a god-like being when the main six (Mind, Power, Reality, Soul, Space, and Time) are held together. Thus, they are among the most powerful and sought-after items in the Marvel Universe; playing important roles in several storylines, in which they were wielded by characters such as Thanos and Adam Warlock. Some of these stories depict additional Infinity Gems or similar objects. Although the Infinity Gems altogether give their user omnipotence, the Gems only function in the universe they belong to and not in alternate realities.",
+   "missing": false,
+   "qid": "Q4405595",
+   "redirects": {
+    "Cosmic Containment Device": [],
+    "Cosmic Containment Unit": [],
+    "Cosmic Cube": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Cosmic Cubes": [],
+    "Cosmic cube": [
+     "Redirects from other capitalisations"
+    ],
+    "Ego Gem": [
+     "Redirects to embedded anchors"
+    ],
+    "Ego gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Infinity Gem": [
+     "Redirects to plurals"
+    ],
+    "Infinity Rings": [],
+    "Infinity gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to plurals"
+    ],
+    "Infinity gems": [
+     "Redirects from miscapitalisations"
+    ],
+    "Mind Gem": [
+     "Redirects to embedded anchors"
+    ],
+    "Mind gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Nemesis (Malibu Comics / Marvel Comics)": [],
+    "Nemesis (Malibu Comics)": [],
+    "Power Gem": [
+     "Redirects to embedded anchors"
+    ],
+    "Power Stone (Infinity Gems)": [],
+    "Power gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Reality Gem": [
+     "Redirects to embedded anchors"
+    ],
+    "Reality gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Soul Gem": [],
+    "Soul Gems": [
+     "Redirects from alternative names"
+    ],
+    "Soul gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Soul gems": [],
+    "Space Gem": [
+     "Redirects to embedded anchors"
+    ],
+    "Space gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Tesseract (Marvel Comics)": [
+     "Redirects from alternative names"
+    ],
+    "Tesseract (comics)": [],
+    "The Cosmic Cube": [],
+    "The Infinity Gauntlet (weapon)": [],
+    "The Tesseract (Marvel Comics)": [
+     "Redirects from alternative names"
+    ],
+    "Time Gem": [
+     "Redirects to embedded anchors"
+    ],
+    "Time gem": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Infinity Gems",
+   "wikidata": [
+    "Infinity Gauntlet",
+    "Soul Gems",
+    "Infinity Stones"
+   ]
+  },
+  "Cray APP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray APP</b> (<i>Attached Parallel Processor</i>) was a parallel computer sold by Cray Research from 1992 onwards. It was based on the Intel i860 microprocessor and could be configured with up to 84 processors. The design was based on \"computational nodes\" of 12 processors interconnected by a shared bus, with multiple nodes connected to each other, memory and I/O nodes via an 8×8 crossbar switch.",
+   "missing": false,
+   "qid": "Q5183015",
+   "redirects": {},
+   "title": "Cray APP",
+   "wikidata": []
+  },
+  "Cray C90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray C90</b> series (initially named the <b>Y-MP C90</b>) was a vector processor supercomputer launched by Cray Research in 1991. The C90 was a development of the Cray Y-MP architecture. Compared to the Y-MP, the C90 processor had a dual vector pipeline and a faster 4.1 ns clock cycle (244 MHz), which together gave three times the performance of the Y-MP processor. The maximum number of processors in a system was also doubled from eight to 16. The C90 series used the same Model E IOS (Input/Output Subsystem) and UNICOS operating system as the earlier Y-MP Model E.",
+   "missing": false,
+   "qid": "Q1089249",
+   "redirects": {
+    "Cray C98": [
+     "Redirects from related words"
+    ],
+    "Cray D90": [],
+    "Cray Y-MP C90": []
+   },
+   "title": "Cray C90",
+   "wikidata": []
+  },
+  "Cray J90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray J90</b> series (code-named <i>Jedi</i> during development) was an air-cooled vector processor supercomputer first announced by Cray Research in 1994.",
+   "missing": false,
+   "qid": "Q3696724",
+   "redirects": {},
+   "title": "Cray J90",
+   "wikidata": [
+    "Cray J916",
+    "Cray J932"
+   ]
+  },
+  "Cray SV1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray SV1</b> is a vector processor supercomputer from the Cray Research division of Silicon Graphics introduced in 1998. The SV1 has since been succeeded by the Cray X1 and X1E vector supercomputers. Like its predecessor, the Cray J90, the SV1 used CMOS processors, which lowered the cost of the system, and allowed the computer to be air-cooled. The SV1 was backwards compatible with J90 and Y-MP software, and ran the same UNIX-derived UNICOS operating system. The SV1 used Cray floating point representation, not the IEEE 754 floating point format used on the Cray T3E and some Cray T90 systems.",
+   "missing": false,
+   "qid": "Q3696728",
+   "redirects": {},
+   "title": "Cray SV1",
+   "wikidata": []
+  },
+  "Cray T3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>T3D</b> (<i>Torus, 3-Dimensional</i>) was Cray Research's first attempt at a massively parallel supercomputer architecture. Launched in 1993, it also marked Cray's first use of another company's microprocessor.  The T3D consisted of between 32 and 2048 <i>Processing Elements</i> (PEs), each comprising  a 150 MHz DEC Alpha 21064 (EV4) microprocessor and either 16 or 64 MB of DRAM. PEs were grouped in pairs, or <i>nodes</i>, which incorporated a 6-way processor interconnect switch. These switches had a peak bandwidth of 300 MB/second in each direction and were connected to form a three-dimensional torus network topology.",
+   "missing": false,
+   "qid": "Q637619",
+   "redirects": {
+    "T3d": []
+   },
+   "title": "Cray T3D",
+   "wikidata": []
+  },
+  "Cray T3E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray T3E</b> was Cray Research's second-generation massively parallel supercomputer architecture, launched in late November 1995. The first T3E was installed at the Pittsburgh Supercomputing Center in 1996. Like the previous Cray T3D, it was a fully distributed memory machine using a 3D torus topology interconnection network. The T3E initially used the DEC Alpha 21164 (EV5) microprocessor and was designed to scale from 8 to 2,176 <i>Processing Elements</i> (PEs).  Each PE had between 64 MB and 2 GB of DRAM and a 6-way interconnect router with a payload bandwidth of 480 MB/s in each direction.  Unlike many other MPP systems, including the T3D, the T3E was fully self-hosted and ran the UNICOS/mk distributed operating system with a <i>GigaRing</i> I/O subsystem integrated into the torus for network, disk and tape I/O.",
+   "missing": false,
+   "qid": "Q1139187",
+   "redirects": {
+    "Super Cray": [],
+    "T3e": []
+   },
+   "title": "Cray T3E",
+   "wikidata": []
+  },
+  "Cray T90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray T90</b> series (code-named <i>Triton</i> during development) was the last of a line of vector processing supercomputers manufactured by Cray Research, Inc, superseding the Cray C90 series. The first machines were shipped in 1995, and featured a 2.2 ns (450 MHz) clock cycle and two-wide vector pipes, for a peak speed of 1.8 gigaflops per processor; the high clock speed arises from the CPUs being built using emitter-coupled logic (ECL). By this point, the future lay with massively parallel processing systems, which Cray introduced with the T3D.",
+   "missing": false,
+   "qid": "Q633962",
+   "redirects": {
+    "Cray T94": []
+   },
+   "title": "Cray T90",
+   "wikidata": []
+  },
+  "Cray X-MP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray X-MP</b> was a supercomputer designed, built and sold by Cray Research. It was announced in 1982 as the \"cleaned up\" successor to the 1975 Cray-1, and was the world's fastest computer from 1983 to 1985 with a quad-processor system performance of 800 MFLOPS. The principal designer was Steve Chen.",
+   "missing": false,
+   "qid": "Q266882",
+   "redirects": {
+    "CRAY X-MP": [],
+    "CRAY XMP": [],
+    "Cray XMP": [],
+    "Cray xmp": []
+   },
+   "title": "Cray X-MP",
+   "wikidata": []
+  },
+  "Cray Y-MP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray Y-MP</b> was a supercomputer sold by Cray Research from 1988, and the successor to the company's X-MP. The Y-MP retained software compatibility with the X-MP, but extended the address registers from 24 to 32 bits. High-density VLSI emitter-coupled logic (ECL) technology was used and a new liquid-cooling system was devised. The Y-MP ran the Cray UNICOS operating system.",
+   "missing": false,
+   "qid": "Q1090982",
+   "redirects": {
+    "Cray M90": [],
+    "Cray Y-MP EL": [],
+    "Cray YMP": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Cray Y-MP",
+   "wikidata": []
+  },
+  "Cray-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray-1</b> was a supercomputer designed, manufactured and marketed by Cray Research. Announced in 1975, the first Cray-1 system was installed at Los Alamos National Laboratory in 1976. Eventually, eighty Cray-1s were sold, making it one of the most successful supercomputers in history. It is perhaps best known for its unique shape, a relatively small C-shaped cabinet with a ring of benches around the outside covering the power supplies and the cooling system.",
+   "missing": false,
+   "qid": "Q1093705",
+   "redirects": {
+    "CRAY-1": [
+     "Redirects from other capitalisations"
+    ],
+    "CRAY-1M": [],
+    "Cray 1": [],
+    "Cray I": [],
+    "Cray-1S": []
+   },
+   "title": "Cray-1",
+   "wikidata": []
+  },
+  "Cray-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray-2</b> is a supercomputer with four vector processors made by Cray Research starting in 1985. At 1.9 GFLOPS peak performance, it was the fastest machine in the world when it was released, a title formerly held by the Cray X-MP. It was, in turn, surpassed by the Cray Y-MP in 1988.",
+   "missing": false,
+   "qid": "Q1139175",
+   "redirects": {
+    "CRAY 2": [],
+    "CRAY-2": [
+     "Redirects from other capitalisations"
+    ],
+    "Cray 2": [],
+    "Cray II": [],
+    "Cray-II": []
+   },
+   "title": "Cray-2",
+   "wikidata": [
+    "Cray 2"
+   ]
+  },
+  "Cray-3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cray-3</b> is a vector supercomputer, which was Seymour Cray's designated successor to the Cray-2. The system was one of the first major applications of gallium arsenide (GaAs) semiconductors in computing, using hundreds of custom built ICs packed into a 1 cubic foot (0.028 m<sup>3</sup>) CPU. The design goal was performance around 16 GFLOPS, about 12 times that of the Cray-2.",
+   "missing": false,
+   "qid": "Q1139171",
+   "redirects": {
+    "CRAY-3": [
+     "Redirects from other capitalisations"
+    ],
+    "Cray 3": [],
+    "Cray III": []
+   },
+   "title": "Cray-3",
+   "wikidata": []
+  },
   "Cydrome": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,7 +456,957 @@
    "redirects": {},
    "title": "Cydrome",
    "wikidata": []
+  },
+  "Distributed Array Processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Distributed Array Processor</b> (<b>DAP</b>) produced by\nInternational Computers Limited (ICL) was the world's first commercial\nmassively parallel computer. The original paper study was\ncomplete in 1972 and building of the prototype began in 1974.\nThe first machine was delivered to\nQueen Mary College in 1979.",
+   "missing": false,
+   "qid": "Q3711766",
+   "redirects": {
+    "Distributed Array Processor": [],
+    "ICL DAP": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "ICL Distributed Array Processor",
+   "wikidata": []
+  },
+  "ETA Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ETA Systems</b> was a supercomputer company spun off from Control Data Corporation (CDC) in the early 1980s in order to regain a footing in the supercomputer business. They successfully delivered the ETA-10, but lost money continually while doing so. CDC management eventually gave up and folded the company.",
+   "missing": false,
+   "qid": "Q5324443",
+   "redirects": {},
+   "title": "ETA Systems",
+   "wikidata": []
+  },
+  "Edinburgh Concurrent Supercomputer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Edinburgh Concurrent Supercomputer</b> (ECS) was a large Meiko Computing Surface supercomputer. This transputer-based, massively parallel system was installed at the University of Edinburgh during the late 1980s and early 1990s.",
+   "missing": false,
+   "qid": "Q5338174",
+   "redirects": {
+    "Edinburgh Concurrent Supercomputer Project": []
+   },
+   "title": "Edinburgh Concurrent Supercomputer",
+   "wikidata": []
+  },
+  "Evans & Sutherland ES-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>ES-1</b> was Evans &amp; Sutherland's abortive attempt to enter the supercomputer market. It was aimed at technical and scientific users who would normally buy a machine like a Cray-1 but did not need that level of power or throughput for graphics-heavy workloads. About to be released just as the market was drying up in the post-Cold War military wind-down, only a handful were built and only two sold.",
+   "missing": false,
+   "qid": "Q5415872",
+   "redirects": {},
+   "title": "Evans & Sutherland ES-1",
+   "wikidata": []
+  },
+  "Floating Point Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Floating Point Systems, Inc.</b> (<b>FPS</b>), was a Beaverton, Oregon vendor of attached array processors and minisupercomputers. The company was founded in 1970 by former Tektronix engineer Norm Winningstad, with partners Tom Prints, Frank Bouton and Robert Carter.  Carter was a salesman for Data General Corp. who persuaded Bouton and Prince to leave Tektronix to start the new company.  Winningstad was the fourth partner.",
+   "missing": false,
+   "qid": "Q4038829",
+   "redirects": {
+    "Cray Business Systems Division": [],
+    "FPS Computing": [],
+    "Floating Point Systems Inc.": [],
+    "Floating Point Systems, Inc.": []
+   },
+   "title": "Floating Point Systems",
+   "wikidata": [
+    "FPS"
+   ]
+  },
+  "Fujitsu VP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The Fujitsu <b>FACOM VP</b> is a series of vector supercomputers designed, manufactured, and marketed by Fujitsu. Announced in July 1982, the FACOM VP were the first of the three initial Japanese commercial supercomputers, followed by the Hitachi HITAC S-810 in August 1982 and the NEC SX-2 in April 1983.",
+   "missing": false,
+   "qid": "Q303308",
+   "redirects": {
+    "Fujitsu VP100": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Fujitsu VP",
+   "wikidata": []
+  },
+  "Goodyear MPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Goodyear Massively Parallel Processor</b> (<b>MPP</b>) was a\nmassively parallel processing supercomputer built by Goodyear Aerospace\nfor the NASA Goddard Space Flight Center. It was designed to deliver enormous computational power at lower cost than other existing supercomputer architectures, by using thousands of simple processing elements, rather than one or a few highly complex CPUs. Development of the MPP began circa 1979; it was delivered in May 1983, and was in general use from 1985 until 1991.",
+   "missing": false,
+   "qid": "Q323999",
+   "redirects": {},
+   "title": "Goodyear MPP",
+   "wikidata": [
+    "Goodyear MMP",
+    "MMP"
+   ]
+  },
+  "Gravity Pipe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gravity Pipe</b> (abbreviated <b>GRAPE</b>) is a project which uses hardware acceleration to perform gravitational computations. Integrated with Beowulf-style commodity computers, the GRAPE system calculates the force of gravity that a given mass, such as a star, exerts on others. The project resides at University of Tokyo.",
+   "missing": false,
+   "qid": "Q5598062",
+   "redirects": {
+    "GRAPE (computer)": [
+     "Redirects to related topics"
+    ],
+    "GRAPE-1": [
+     "Redirects to related topics"
+    ],
+    "GRAPE-2": [
+     "Redirects to related topics"
+    ],
+    "GRAPE-3": [
+     "Redirects to related topics"
+    ],
+    "GRAPE-4": [
+     "Redirects to related topics"
+    ],
+    "GRAPE-5": [
+     "Redirects to related topics"
+    ],
+    "GRAPE-6": [
+     "Redirects to related topics"
+    ],
+    "GRAPE-DR": [
+     "Redirects to related topics"
+    ],
+    "GRAvity PipE": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Gravity Pipe",
+   "wikidata": [
+    "GRAPE",
+    "GRAPE-3",
+    "GRAPE-1",
+    "GRAPE-2",
+    "GRAPE-4",
+    "GRAPE-5",
+    "GRAPE-6"
+   ]
+  },
+  "IBM System/360 Model 91": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>IBM System/360 Model 91</b> was announced in 1964 as a competitor to the CDC 6600.  Functionally, the Model 91 ran like any other large-scale System/360, but the internal organization was the most advanced of the System/360 line, and it was the first IBM computer to support out-of-order instruction execution. It ran OS/360 as its operating system. It was designed to handle high-speed data processing for scientific applications. This included space exploration, theoretical astronomy, sub-atomic physics and global weather forecasting.",
+   "missing": false,
+   "qid": "Q25245679",
+   "redirects": {
+    "360/91": [
+     "Redirects from short names"
+    ],
+    "360/95": [
+     "Redirects from short names",
+     "Redirects to sections"
+    ],
+    "IBM 2091": [],
+    "IBM 2095": [],
+    "IBM 2195": [],
+    "IBM System 360 Model 91": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "IBM System/360 Model 91",
+   "wikidata": []
+  },
+  "IWarp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>iWarp</b> was an experimental parallel supercomputer architecture developed as a joint project by Intel and Carnegie Mellon University. The project started in 1988, as a follow-up to CMU's previous WARP research project, in order to explore building an entire parallel-computing \"node\" in a single microprocessor, complete with memory and communications links. In this respect the iWarp is very similar to the INMOS transputer and nCUBE.",
+   "missing": false,
+   "qid": "Q1051810",
+   "redirects": {
+    "I-warp": []
+   },
+   "title": "IWarp",
+   "wikidata": []
+  },
+  "Intel Paragon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Intel Paragon</b> is a discontinued series of massively parallel supercomputers that was produced by Intel in the 1990s. The <b>Paragon XP/S</b> is a productized version of the experimental <i>Touchstone Delta</i> system that was built at Caltech, launched in 1992. The Paragon superseded Intel's earlier iPSC/860 system, to which it is closely related.",
+   "missing": false,
+   "qid": "Q652367",
+   "redirects": {
+    "Touchstone Delta": []
+   },
+   "title": "Intel Paragon",
+   "wikidata": []
+  },
+  "Intel iPSC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The  Intel Personal SuperComputer (<b>Intel iPSC</b>) was a product line of parallel computers in the 1980s and 1990s.\nThe iPSC/1 was superseded by the <b>Intel iPSC/2</b>, and then the <b>Intel iPSC/860</b>.",
+   "missing": false,
+   "qid": "Q108649754",
+   "redirects": {
+    "IPSC/1": [],
+    "Intel Personal SuperComputer": [
+     "Redirects to initialisms"
+    ],
+    "Intel iPSC/1": [],
+    "Intel iPSC/2": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Intel iPSC/860": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Intel iPSC",
+   "wikidata": []
+  },
+  "J-Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>J–Machine</b> (<b>Jellybean-Machine</b>) was a parallel computer designed by the MIT Concurrent VLSI Architecture group in conjunction with the Intel Corporation. The machine used \"jellybean\" parts—cheap and multitudinous commodity parts, each with a processor, memory, and a fast communication interface—and a novel network interface to implement fine grained parallel programs.",
+   "missing": false,
+   "qid": "Q6322390",
+   "redirects": {
+    "J-Machine": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "J–Machine",
+   "wikidata": []
+  },
+  "Kendall Square Research": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kendall Square Research</b> (<b>KSR</b>) was a supercomputer company headquartered originally in Kendall Square in Cambridge, Massachusetts in 1986, near Massachusetts Institute of Technology (MIT). It was co-founded by Steven Frank and Henry Burkhardt III, who had formerly helped found Data General and Encore Computer and was one of the original team that designed the PDP-8. KSR produced two models of supercomputer, the KSR1 and KSR2. It went bankrupt in 1994.",
+   "missing": false,
+   "qid": "Q6388933",
+   "redirects": {},
+   "title": "Kendall Square Research",
+   "wikidata": []
+  },
+  "MasPar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MasPar Computer Corporation</b> (later <b>NeoVista Software, Inc.</b>) was a minisupercomputer vendor that was founded in 1987 by Jeff Kalb. The company was based in Sunnyvale, California.",
+   "missing": false,
+   "qid": "Q4043774",
+   "redirects": {
+    "MasPar Computer Corporation": [],
+    "Maspar": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MasPar",
+   "wikidata": [
+    "MasPar Computer Corporation",
+    "NeoVista Software, Inc."
+   ]
+  },
+  "Meiko Scientific": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Meiko Scientific Ltd.</b> was a British supercomputer company based in Bristol, founded by members of the design team working on the Inmos transputer microprocessor.",
+   "missing": false,
+   "qid": "Q4043934",
+   "redirects": {
+    "Computing Surface": [],
+    "MeikOS": [],
+    "Meiko CS-2": [
+     "Redirects from merges"
+    ],
+    "Meiko Computing Surface": [
+     "Redirects from merges"
+    ],
+    "Meikos": [
+     "Redirects from merges",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Meiko Scientific",
+   "wikidata": []
+  },
+  "NCUBE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>nCUBE</b> was a series of parallel computing computers from the company of the same name. Early generations of the hardware used a custom microprocessor. With its final generations of servers, nCUBE no longer designed custom microprocessors for machines, but used server-class chips manufactured by a third party in massively parallel hardware deployments, primarily for the purposes of on-demand video.",
+   "missing": false,
+   "qid": "Q1051819",
+   "redirects": {
+    "NCUBE (computers)": [],
+    "NCUBE Corporation": []
+   },
+   "title": "NCUBE",
+   "wikidata": []
+  },
+  "NEC SX architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NEC SX</b> describes a series of vector supercomputers designed, manufactured, and marketed by NEC. This computer series is notable for providing the first computer to exceed 1 gigaflop, as well as the fastest supercomputer in the world between 1992–1993, and 2002–2004. The current model, as of 2018, is the SX-Aurora TSUBASA.",
+   "missing": false,
+   "qid": "Q6953429",
+   "redirects": {
+    "NEC SX architecture": [
+     "Redirects from moves"
+    ],
+    "NEC SX-1": [],
+    "NEC SX-2": [],
+    "NEC SX-3": [],
+    "NEC SX-4": [],
+    "NEC SX-5": [],
+    "NEC SX-7": [],
+    "SX architecture": [],
+    "SX-3 supercomputer": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ]
+   },
+   "title": "NEC SX",
+   "wikidata": []
+  },
+  "Numerical Wind Tunnel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Numerical Wind Tunnel</b> (<b>数値風洞</b>) was an early implementation of the vector parallel architecture developed in a joint project between National Aerospace Laboratory of Japan and Fujitsu. It was the first supercomputer with a sustained performance of close to 100 Gflop/s for a wide range of fluid dynamics application programs. It stood out at the top of the TOP500 during 1993-1996. With 140 cores, the Numerical Wind Tunnel reached a Rmax of 124.0 GFlop/s and a Rpeak of 235.8 GFlop/s in November 1993.",
+   "missing": false,
+   "qid": "Q1985354",
+   "redirects": {
+    "Numerical Wind Tunnel (Japan)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Numerical Wind Tunnel",
+   "wikidata": []
+  },
+  "PARAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PARAM</b> is a series of Indian supercomputers designed and assembled by the Centre for Development of Advanced Computing (C-DAC) in Pune. PARAM means \"supreme\" in the Sanskrit language, whilst also creating an acronym for \"PARAllel Machine\".",
+   "missing": false,
+   "qid": "Q3595173",
+   "redirects": {
+    "PARAM 10000": [],
+    "PARAM Padma": [],
+    "PARAM Siddhi-AI": []
+   },
+   "title": "PARAM",
+   "wikidata": [
+    "param(super computers)"
+   ]
+  },
+  "PS-2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>PS-2000</b> (ПС-2000, Russian: <span lang=\"ru\">перенастраиваемая структура</span>, <i>reconfigurable system</i>) was a Soviet supercomputer built in the 1980s.",
+   "missing": false,
+   "qid": "Q97662686",
+   "redirects": {},
+   "title": "PS-2000",
+   "wikidata": []
+  },
+  "Parallel Element Processing Ensemble": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Parallel Element Processing Ensemble</b> (<b>PEPE</b>) was one of the very early parallel computing systems. Bell began researching the concept in the mid-1960s as a way to provide high-performance computing support for the needs of anti-ballistic missile (ABM) systems. The goal was to build a computer system that could simultaneously track hundreds of incoming ballistic missile warheads. A single PEPE system was built by Burroughs Corporation in the 1970s, by which time the US Army's ABM efforts were winding down. The design later evolved into the Burroughs Scientific Processor for commercial sales, but a lack of sales prospects led to it being withdrawn from the market.",
+   "missing": false,
+   "qid": "Q7134951",
+   "redirects": {
+    "Parallel element processing ensemble": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Parallel Element Processing Ensemble",
+   "wikidata": []
+  },
+  "Parsytec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Isra Vision Parsytec AG</b>, a subsidiary of Isra Vision, was originally founded in 1985 as <b>Parsytec</b> (<i>parallel system technology</i>) in Aachen, Germany.",
+   "missing": false,
+   "qid": "Q1250162",
+   "redirects": {
+    "ISRA VISION": [
+     "Redirects to related topics"
+    ],
+    "ISRA VISION AG": [
+     "Redirects to related topics"
+    ],
+    "ISRA VISION PARSYTEC": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "ISRA VISION PARSYTEC AG": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "ISRA VISION Parsytec": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "Parsytec AG": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Parsytec",
+   "wikidata": []
+  },
+  "QCDPAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>QCDPAX</b> was a processor array designed and built jointly by the University of Tsukuba and Anritsu Corporation for the simulation of the lattice QCD.",
+   "missing": false,
+   "qid": "Q7265386",
+   "redirects": {},
+   "title": "QCDPAX",
+   "wikidata": []
+  },
+  "SUPRENUM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SUPRENUM</b> (German: <i lang=\"de\">SUPerREchner für NUMerische Anwendungen</i>, English: <span lang=\"en\">super-computer for numerical applications</span>) was a German research project to develop a parallel computer from 1985 through 1990. It was a major effort which was aimed at developing a national expertise in massively parallel processing both at hardware and at software level.",
+   "missing": false,
+   "qid": "Q1325684",
+   "redirects": {},
+   "title": "SUPRENUM",
+   "wikidata": []
+  },
+  "Tera Computer Company": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Tera Computer Company</b> was a manufacturer of high-performance computing software and hardware, founded in 1987 in Washington, D.C., and moved 1988 to Seattle, Washington, by James Rottsolk and Burton Smith. The company's first supercomputer product, named MTA, featured interleaved multi-threading, i.e. a barrel processor.  It also had no data cache, relying instead on switching between threads for latency tolerance, and used a deeply pipelined memory system to handle many simultaneous requests, with address randomization to avoid memory hot spots.",
+   "missing": false,
+   "qid": "Q2404279",
+   "redirects": {
+    "Tera Computer": []
+   },
+   "title": "Tera Computer Company",
+   "wikidata": []
+  },
+  "Teramac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Teramac</b> was an experimental massively parallel computer designed by HP in the 1990s. The name reflected the project's vision to provide a field programmable gate array (FPGA) system with capacity for a million gates running at a megahertz. Contrary to traditional systems, which are useless if there is <i>one</i> defect, Teramac used defective processors intentionally, to demonstrate its defect-tolerant architecture. Even though the computer had 220,000 hardware defects, it was able to perform some tasks 100 times faster than a single-processor high-end workstation.",
+   "missing": false,
+   "qid": "Q7701555",
+   "redirects": {},
+   "title": "Teramac",
+   "wikidata": []
+  },
+  "Texas Instruments ASC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Advanced Scientific Computer</b> (<b>ASC</b>) is a supercomputer designed and manufactured by Texas Instruments (TI) between 1966 and 1973. The ASC's central processing unit (CPU) supported vector processing, a performance-enhancing technique which was key to its high-performance. The ASC, along with the Control Data Corporation STAR-100 supercomputer (which was introduced in the same year), were the first computers to feature vector processing. However, this technique's potential was not fully realized by either the ASC or STAR-100 due to an insufficient understanding of the technique; it was the Cray Research Cray-1 supercomputer, announced in 1975 that would fully realize and popularize vector processing. The more successful implementation of vector processing in the Cray-1 would demarcate the ASC (and STAR-100) as first-generation vector processors, with the Cray-1 belonging in the second.",
+   "missing": false,
+   "qid": "Q7670468",
+   "redirects": {
+    "Advanced Scientific Computer": [],
+    "TI ASC": [],
+    "Texas Instruments ASC": []
+   },
+   "title": "TI Advanced Scientific Computer",
+   "wikidata": []
+  },
+  "Touchstone Delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Intel Paragon</b> is a discontinued series of massively parallel supercomputers that was produced by Intel in the 1990s. The <b>Paragon XP/S</b> is a productized version of the experimental <i>Touchstone Delta</i> system that was built at Caltech, launched in 1992. The Paragon superseded Intel's earlier iPSC/860 system, to which it is closely related.",
+   "missing": false,
+   "qid": "Q652367",
+   "redirects": {
+    "Touchstone Delta": []
+   },
+   "title": "Intel Paragon",
+   "wikidata": []
+  },
+  "UNIVAC LARC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The UNIVAC <b>LARC</b>, short for the <i>Livermore Advanced Research Computer</i>, is a mainframe computer designed to a requirement published by Edward Teller in order to run hydrodynamic simulations for nuclear weapon design. It was one of the earliest supercomputers. It used solid-state electronics.",
+   "missing": false,
+   "qid": "Q694960",
+   "redirects": {
+    "Livermore Advanced Research Computer": [],
+    "UNIVAC Livermore Advanced Research Computer": [
+     "Redirects from alternative names"
+    ],
+    "Univac LARC": [],
+    "Universal Automatic Computer Livermore Advanced Research Computer": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "UNIVAC LARC",
+   "wikidata": []
+  },
+  "Ultracomputer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The New York University's <b>Ultracomputer</b> is a significant processor design in the history of parallel computing.  The system has <i>N</i> processors, <i>N</i> memories, and an <i>N log N</i> message-passing switch connecting them. The system supported an innovative fetch-and-add process coordination instruction, and the custom VLSI network switches could combine references (including fetch-and-adds) from several processors into a single reference, to reduce memory contention.",
+   "missing": false,
+   "qid": "Q4052348",
+   "redirects": {},
+   "title": "Ultracomputer",
+   "wikidata": []
   }
  },
- "names": {}
+ "names": {
+  "ABC GNU/Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beowulf cluster"
+  },
+  "Advanced Scientific Computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TI Advanced Scientific Computer"
+  },
+  "BBN Butterfly computers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BBN Butterfly"
+  },
+  "Beowolf cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beowulf cluster"
+  },
+  "Butterfly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Butterfly"
+  },
+  "C90": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "C90"
+  },
+  "CDC Star": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CDC STAR-100"
+  },
+  "CRAY-1M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray-1"
+  },
+  "Commodity cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beowulf cluster"
+  },
+  "Cray D90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray C90"
+  },
+  "Cray I": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray-1"
+  },
+  "Cray II": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray-2"
+  },
+  "Cray III": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray-3"
+  },
+  "Cray IV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cray J916": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cray J932": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cray M90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray Y-MP"
+  },
+  "Cray T94": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray T90"
+  },
+  "Cray Y-MP C90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray C90"
+  },
+  "Cray Y-MP EL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray Y-MP"
+  },
+  "DAP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Dap"
+  },
+  "Edinburgh Concurrent Supercomputer Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Edinburgh Concurrent Supercomputer"
+  },
+  "FACOM VP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Galaxy YH-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Goodyear MMP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Harvest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Harvest"
+  },
+  "IBM 2091": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM System/360 Model 91"
+  },
+  "IBM 2095": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM System/360 Model 91"
+  },
+  "IBM 2195": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM System/360 Model 91"
+  },
+  "IBM 360/195": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IBM 360/91": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IPSC/1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel iPSC"
+  },
+  "Intel Personal SuperComputer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "Intel iPSC"
+  },
+  "Intel TFLOPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel iPSC/1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel iPSC"
+  },
+  "Intel iPSC/2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Intel iPSC"
+  },
+  "Intel iPSC/860": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Intel iPSC"
+  },
+  "J90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jellybean-Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Junk array": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beowulf cluster"
+  },
+  "MMP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MMP"
+  },
+  "MPP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MPP"
+  },
+  "NEC SX architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "NEC SX"
+  },
+  "PARAM Padma": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PARAM"
+  },
+  "PARAM Siddhi-AI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PARAM"
+  },
+  "Paragon": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Paragon"
+  },
+  "S/360 Model 195": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "S/360 Model 91": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SV1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SX architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NEC SX"
+  },
+  "SX-3 supercomputer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "NEC SX"
+  },
+  "Super Cray": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cray T3E"
+  },
+  "T90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "T-90"
+  },
+  "TFLOPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Floating point operations per second"
+  },
+  "UNIVAC Livermore Advanced Research Computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "UNIVAC LARC"
+  },
+  "VPP500": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Y-MP C90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "YH-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Yinhe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yinhe incident"
+  },
+  "Эльбрус": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mount Elbrus"
+  },
+  "数値風洞": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
 }

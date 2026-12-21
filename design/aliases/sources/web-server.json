@@ -1,5 +1,311 @@
 {
  "articles": {
+  "AOLserver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AOLserver</b> is AOL's open source web server. AOLserver is\nmultithreaded, Tcl-enabled, and used for large scale, dynamic web sites.",
+   "missing": false,
+   "qid": "Q295998",
+   "redirects": {
+    "AOLServer": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "AOLserver",
+   "wikidata": [
+    "AOLServer"
+   ]
+  },
+  "Apache HTTP Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Apache HTTP Server</b> is a free and open-source cross-platform web server, released under the Apache License 2.0. It is developed and maintained by a community of developers, sponsored by the Apache Software Foundation.",
+   "missing": false,
+   "qid": "Q11354",
+   "redirects": {
+    "A patchy server": [],
+    "Apache (HTTP server)": [],
+    "Apache (computing)": [],
+    "Apache (server)": [],
+    "Apache (web server)": [
+     "Redirects from colloquial names"
+    ],
+    "Apache (webserver)": [],
+    "Apache 1.3": [],
+    "Apache 2.2": [
+     "Redirects from incomplete names"
+    ],
+    "Apache 2.4": [],
+    "Apache HTTP": [],
+    "Apache HTTP server": [
+     "Redirects from other capitalisations"
+    ],
+    "Apache HTTPD": [],
+    "Apache HTTPd": [
+     "Redirects from short names"
+    ],
+    "Apache Server": [],
+    "Apache WWW Server": [],
+    "Apache Web Server": [
+     "Redirects from moves"
+    ],
+    "Apache Web server": [],
+    "Apache Webserver": [],
+    "Apache http": [],
+    "Apache http server": [
+     "Redirects from other capitalisations"
+    ],
+    "Apache httpd": [
+     "Redirects from short names"
+    ],
+    "Apache server": [],
+    "Apache web server": [],
+    "Apache webserver": [
+     "Redirects with old history"
+    ],
+    "Apache2": [],
+    "Apache2ctl": [],
+    "Apachectl": [],
+    "Httpd.conf": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Stronghold (software)": [
+     "Redirects from merges"
+    ],
+    "Www-data": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Apache HTTP Server",
+   "wikidata": [
+    "Apache webserver",
+    "Apache web server",
+    "Apache",
+    "httpd"
+   ]
+  },
+  "Apache Tomcat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache Tomcat</b> (called \"Tomcat\" for short) is a free and open-source implementation of the Jakarta EE Servlet, Pages, Expression Language, WebSocket, Annotations and Authentication technologies. It provides a \"pure Java\" HTTP web server environment in which Java code can also run. Thus it is a Java web application server, although not a full Jakarta EE application server.",
+   "missing": false,
+   "qid": "Q507430",
+   "redirects": {
+    "Apache tomcat": [
+     "Redirects from other capitalisations"
+    ],
+    "Catalina (Tomcat)": [
+     "Redirects to sections"
+    ],
+    "Coyote (Apache)": [],
+    "Jakarta Tomcat": [],
+    "Org.apache.tomcat": [
+     "Redirects from Java package names"
+    ],
+    "Tomcat (software)": [],
+    "Tomcat 6": [
+     "Redirects to sections"
+    ],
+    "Tomcat Catalina": [
+     "Redirects to sections"
+    ],
+    "Tomcat Coyote": [],
+    "Tomcat Jasper": [],
+    "Tomcat5": [],
+    "Tomcat6": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Apache Tomcat",
+   "wikidata": [
+    "Tomcat Server",
+    "Tomcat",
+    "Jakarta Tomcat"
+   ]
+  },
+  "Boa (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Boa</b> is an unmaintained since 2005 open-source small-footprint web server that is suitable for embedded applications. Originally written by Paul Phillips, it was previously maintained by Larry Doolittle and Jon Nelson.",
+   "missing": false,
+   "qid": "Q887466",
+   "redirects": {
+    "Boa web server": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Boa (web server)",
+   "wikidata": []
+  },
+  "CERN httpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CERN httpd</b> (later also known as <b>W3C httpd</b>) is an early, now discontinued, web server (HTTP) daemon originally developed at CERN from 1990 onwards by Tim Berners-Lee, Ari Luotonen and Henrik Frystyk Nielsen. Implemented in C, it was the first web server software.",
+   "missing": false,
+   "qid": "Q570945",
+   "redirects": {
+    "CERN HTTPd": [
+     "Redirects from other capitalisations"
+    ],
+    "W3C httpd": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "CERN httpd",
+   "wikidata": [
+    "W3C httpd",
+    "Hypertext 91 conference"
+   ]
+  },
+  "CL-HTTP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CL-HTTP</b> is a web server, client and proxy written in Common Lisp. It is based on its own web application framework. It was written by John C. Mallery \"in about 10 days\" starting in 1994 on a Symbolics Lisp Machine. In the same year a port to Macintosh Common Lisp was done. In 1996 CL-HTTP became the first web server to support the HTTP 1.1 protocol. It runs on Unix, Linux, BSD variants, Mac OS X, Solaris, Symbolics Genera and Microsoft Windows.",
+   "missing": false,
+   "qid": "Q5012656",
+   "redirects": {},
+   "title": "CL-HTTP",
+   "wikidata": []
+  },
+  "Caddy (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Caddy</b> is an extensible, cross-platform, open-source web server written in Go.",
+   "missing": false,
+   "qid": "Q24008327",
+   "redirects": {},
+   "title": "Caddy (web server)",
+   "wikidata": []
+  },
+  "Cherokee (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cherokee</b> is an open-source, cross-platform, web server that runs on Linux, BSD variants, Solaris, <span>OS X</span>, and Windows. It is a lightweight, high-performance web server/reverse proxy licensed under the GNU General Public License. Its goal is to be fast and fully functional yet still light. Major features of Cherokee include a graphical administration interface named <i>cherokee-admin</i>, and a modular light-weight design.",
+   "missing": false,
+   "qid": "Q2373",
+   "redirects": {
+    "Cherokee (Webserver)": [
+     "Redirects from other capitalisations"
+    ],
+    "Cherokee (webserver)": [],
+    "Cherokee HTTP Server": [],
+    "Cherokee Web Server": []
+   },
+   "title": "Cherokee (web server)",
+   "wikidata": []
+  },
+  "GlassFish": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GlassFish</b> is an open-source Jakarta EE platform application server project started by Sun Microsystems, then sponsored by Oracle Corporation, and now living at the Eclipse Foundation. While the project maintains a multi-vendor leadership structure, OmniFish has emerged as the primary technical steward, driving the vast majority of development and maintenance, with additional support and project leads from Fujitsu and Payara. The supported version under Oracle was called Oracle GlassFish Server. GlassFish is free software and was initially dual-licensed under two free software licences: the Common Development and Distribution License (CDDL) and the GNU General Public License (GPL) with the Classpath exception. After having been transferred to Eclipse, GlassFish remained dual-licensed, but the CDDL license was replaced by the Eclipse Public License (EPL).",
+   "missing": false,
+   "qid": "Q68847",
+   "redirects": {
+    "Glassfish Application Server": [],
+    "Glassfish server": [],
+    "IPlanet Application Server": [],
+    "Java System Application Server": [],
+    "Oracle GlassFish Server": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Payara Server": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "SJSAS": [],
+    "Sun GlassFish Enterprise Server": [],
+    "Sun Java Application Server": [],
+    "Sun Java System Application Server": [],
+    "Sun ONE Application Server": []
+   },
+   "title": "GlassFish",
+   "wikidata": [
+    "Eclipse GlassFish"
+   ]
+  },
+  "Google Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Google Web Server (GWS)</b> is proprietary web server software that Google uses for its web infrastructure. GWS is used exclusively inside Google's ecosystem for website hosting.",
+   "missing": false,
+   "qid": "Q474685",
+   "redirects": {},
+   "title": "Google Web Server",
+   "wikidata": [
+    "GWS"
+   ]
+  },
+  "Gunicorn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Gunicorn</b> \"Green Unicorn\" (pronounced jee-unicorn or gun-i-corn) is a Python Web Server Gateway Interface (WSGI) HTTP server. It is a pre-fork worker model, ported from Ruby's Unicorn project. The Gunicorn server is broadly compatible with a number of web frameworks, simply implemented, light on server resources and fairly fast. It is often paired with nginx, as the two have complementary features.",
+   "missing": false,
+   "qid": "Q5618801",
+   "redirects": {
+    "Gunicorn (HTTP server)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Gunicorn",
+   "wikidata": [
+    "gunicorn"
+   ]
+  },
+  "Helicon Ape": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Helicon Ape</b> is a piece of software developed by Helicon Tech that brings Apache functionality to IIS web servers. It executes as an ASP.NET module for IIS 7 (and higher versions), integrating the functionalities of over 35 Apache modules.",
+   "missing": false,
+   "qid": "Q5705080",
+   "redirects": {},
+   "title": "Helicon Ape",
+   "wikidata": []
+  },
+  "Hiawatha (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hiawatha</b> is a free and open source cross-platform web server developed by Hugo Leisink.",
+   "missing": false,
+   "qid": "Q1617177",
+   "redirects": {
+    "Hiawatha webserver": []
+   },
+   "title": "Hiawatha (web server)",
+   "wikidata": [
+    "Hiawtha",
+    "Hiawatha Webserver"
+   ]
+  },
+  "IBM WebSphere Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WebSphere Application Server</b> (<b>WAS</b>) is a software product that performs the role of a web application server. More specifically, it is a software framework and middleware that hosts Java-based web applications. It is the flagship product within IBM's WebSphere software suite. It was initially created by Donald F. Ferguson, who later became CTO of Software for Dell. The first version was launched in 1998. This project was an offshoot from IBM HTTP Server team starting with the Domino Go web server.",
+   "missing": false,
+   "qid": "Q81612",
+   "redirects": {
+    "Open Liberty": [],
+    "WAS 6": [
+     "Redirects to sections"
+    ],
+    "WAS Liberty": [],
+    "WebSphere AS": [],
+    "WebSphere Application Server": [],
+    "WebSphere Application Server V3.0": [],
+    "WebSphere Application Server V5.0": [],
+    "WebSphere Liberty": [],
+    "WebSphere Liberty Profile z/OS": [],
+    "Websphere 6": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "IBM WebSphere Application Server",
+   "wikidata": [
+    "WAS",
+    "websphere",
+    "WebSphere Application Server"
+   ]
+  },
   "IBM WebSphere Application Server Community Edition": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -13,15 +319,1097 @@
    "wikidata": [
     "WASCE"
    ]
+  },
+  "IPlanet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>iPlanet</b> was a product brand that was used jointly by Sun Microsystems and Netscape Communications Corporation when delivering software and services as part of a non-exclusive cross marketing deal that was also known as \"<b>A Sun|Netscape Alliance</b>\".",
+   "missing": false,
+   "qid": "Q288567",
+   "redirects": {
+    "IPlanet E-Commerce Solutions": [],
+    "IPlanet Market Maker": [],
+    "IPlanet Portal Server": [],
+    "IPlanet TradingXpert": [],
+    "Sun-Netscape": [
+     "Redirects from related words"
+    ],
+    "Sun-Netscape Alliance": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "IPlanet",
+   "wikidata": []
+  },
+  "Internet Information Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internet Information Services</b> (<b>IIS</b>) is an extensible web server created by Microsoft for use with the Windows NT family. IIS supports HTTP, HTTP/2, HTTP/3, HTTPS, FTP, FTPS, SMTP and NNTP.  It has been an integral part of the Windows NT family since Windows NT 4.0, though it may be absent from some editions (e.g. Windows XP Home edition), and is not active by default. A dedicated suite of software called SEO Toolkit is included in the latest version of the manager. This suite has several tools for SEO with features for metatag / web coding optimization, sitemaps / robots.txt configuration, website analysis, crawler setting, SSL server-side configuration and more.",
+   "missing": false,
+   "qid": "Q11341",
+   "redirects": {
+    "Http.sys": [
+     "Redirects from codes",
+     "Redirects to embedded anchors",
+     "Redirects to sections"
+    ],
+    "IIS 7": [],
+    "IIS Express": [],
+    "IIS Media Pack": [],
+    "IIS Media Services": [],
+    "IIS server": [],
+    "IIS7": [],
+    "Internet Information Server": [],
+    "MS IIS": [],
+    "Microsoft IIS": [
+     "Redirects from initialisms",
+     "Redirects from moves"
+    ],
+    "Microsoft IIS server": [],
+    "Microsoft Internet Information Server": [],
+    "Microsoft Internet Information Services": [],
+    "Microsoft-IIS": [],
+    "Microsoft-iis": []
+   },
+   "title": "Internet Information Services",
+   "wikidata": [
+    "IIS",
+    "Microsoft IIS",
+    "Internet Information Server",
+    "Microsoft Internet Information Services"
+   ]
+  },
+  "JEUS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JEUS</b> (an abbreviation of Java Enterprise User Solution) is a Korean Web application server which is developed by TmaxSoft. JEUS provides the web application server component of TmaxSoft's middleware-tier framework solution. It has been widely adopted in Korea where it holds the largest (42.1%) share of the market.",
+   "missing": false,
+   "qid": "Q3805228",
+   "redirects": {
+    "Jeus": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "JEUS",
+   "wikidata": []
+  },
+  "Jetty (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Eclipse Jetty</b> is a Java web server and Jakarta Servlet container. While web servers are usually associated with serving documents to people, Jetty is now often used for machine to machine communications, usually within larger software frameworks. Jetty is developed as a free and open source project as part of the Eclipse Foundation. The web server is used in products such as Apache ActiveMQ, Alfresco, Scalatra, Apache Geronimo, Apache Maven, Apache Spark, Google App Engine, Eclipse, FUSE, iDempiere, Twitter's Streaming API and Zimbra. Jetty is also the server in open source projects such as Lift, Eucalyptus, OpenNMS, Red5, Hadoop and I2P. Jetty supports the latest Java Servlet API (with JSP support) as well as protocols HTTP/2 and WebSocket.",
+   "missing": false,
+   "qid": "Q1085688",
+   "redirects": {
+    "Eclipse Jetty": [
+     "Redirects with history"
+    ],
+    "Jetty (Web server)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Jetty (web server)",
+   "wikidata": []
+  },
+  "Lighttpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>lighttpd</b> (prescribed pronunciation: \"lighty\") is an open-source web server optimized for speed-critical environments. It was originally written by Jan Kneschke as a proof-of-concept of the c10k problem – how to handle 10,000 connections in parallel on one server,\nbut has gained worldwide popularity. Its name is a portmanteau of \"light\" and \"httpd\".",
+   "missing": false,
+   "qid": "Q217765",
+   "redirects": {
+    "LigHTTPD": [
+     "Redirects from other capitalisations"
+    ],
+    "Light HTTP Server": [],
+    "LightHTTPD": [],
+    "LightTPD": [
+     "Redirects from other capitalisations"
+    ],
+    "Lighthttpd": [],
+    "Lightpd": [],
+    "Lighty": []
+   },
+   "title": "Lighttpd",
+   "wikidata": [
+    "light httpd"
+   ]
+  },
+  "LiteSpeed Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LiteSpeed Web Server</b> (<b>LSWS</b>) is proprietary web server software. It is the 4th most popular web server, estimated to be used by 13.9% of websites as of September 2024. LSWS is developed by privately held LiteSpeed Technologies. The software uses the same configuration format as Apache HTTP Server and is compatible with most Apache features. An open source variant is also available.",
+   "missing": false,
+   "qid": "Q39052155",
+   "redirects": {
+    "LiteSpeed": [],
+    "LiteSpeed Technologies": []
+   },
+   "title": "LiteSpeed Web Server",
+   "wikidata": []
+  },
+  "MacHTTP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MacHTTP</b> is a web server designed to run on the classic Mac OS versions 7.x through 9.x. Written by software developer Chuck Shotton, it was the first ever web server for Mac OS. It was originally released as shareware in 1993 but was commercialized starting in November 1994 with version 2.0 through Biap Systems. It was later commercialized as WebSTAR, sold originally by StarNine and later bought by Quarterdeck Corporation; both companies continued to offer MacHTTP as a freeware version of WebSTAR. Both MacHTTP and WebSTAR were the predominant web server software for Macintosh computers through to the late 1990s. It is now available in source code form from SourceForge and GitHub under the Perl Artistic License. The current version is 2.6.1. It is still used on some older Macintosh hardware.",
+   "missing": false,
+   "qid": "Q17025321",
+   "redirects": {},
+   "title": "MacHTTP",
+   "wikidata": []
+  },
+  "Microsoft Personal Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft Personal Web Server</b> (<b>PWS</b>) is a scaled-down web server software for Windows operating systems. It has fewer features than Microsoft's Internet Information Services (IIS) and its functions have been superseded by IIS and Visual Studio. Microsoft officially supports PWS on Windows 95-98, Windows 98 SE, and Windows NT 4.0. Prior to the release of Windows 2000, PWS was available as a free download as well as included on the Windows distribution CDs. PWS 4 was the last version and it can be found on the Windows 98 CD and the Windows NT 4.0 Option Pack.",
+   "missing": false,
+   "qid": "Q2247378",
+   "redirects": {
+    "Personal Web Server": [
+     "Redirects from other capitalisations"
+    ],
+    "Windows Personal Web Server": []
+   },
+   "title": "Microsoft Personal Web Server",
+   "wikidata": [
+    "PWS"
+   ]
+  },
+  "Mobile Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Mobile Web Server</b> is software designed for modern-day smartphones to host personal web servers through the use of open sourced software.",
+   "missing": false,
+   "qid": "Q16928021",
+   "redirects": {
+    "Apache HTTP Server for S60": [],
+    "Apache for S60": [],
+    "Mobile Web Server (Symbian OS)": []
+   },
+   "title": "Mobile Web Server",
+   "wikidata": []
+  },
+  "Mongrel2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mongrel2</b> is an open-source \"language agnostic\" web server written by Zed Shaw, and is the successor to Shaw's Mongrel server. The server supports HTTP, Flash XMLSockets, WebSockets and long polling connections.",
+   "missing": false,
+   "qid": "Q6899797",
+   "redirects": {},
+   "title": "Mongrel2",
+   "wikidata": []
+  },
+  "NCSA HTTPd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NCSA HTTPd</b> is a discontinued web server originally developed at the NCSA at the University of Illinois at Urbana–Champaign by Robert McCool and others. First released in 1993, it was among the earliest web servers developed, following Tim Berners-Lee's CERN httpd, Tony Sanders' Plexus server, and some others. It was for some time the server counterpart to NCSA Mosaic. It also introduced the Common Gateway Interface, allowing for the creation of dynamic websites.",
+   "missing": false,
+   "qid": "Q970894",
+   "redirects": {
+    "NCSA httpd": [
+     "Redirects from other capitalisations"
+    ],
+    "Ncsa httpd": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NCSA HTTPd",
+   "wikidata": [
+    "National Center for Supercomputing Applications HTTPd",
+    "National Center for Supercomputing Applications Hypertext Transfer Protocol daemon"
+   ]
+  },
+  "NaviServer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NaviServer</b> is a high performance web server written in C and Tcl. It can be easily extended in either language to create web sites and services; there are over 35 modules available (including database integration or protocol support for UDP, SMTP, LDAP, DNS, COAP, etc.)",
+   "missing": false,
+   "qid": "Q1330876",
+   "redirects": {},
+   "title": "NaviServer",
+   "wikidata": []
+  },
+  "NetDynamics Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetDynamics Application Server</b> was an early Java-based integrated software platform. The product was developed by NetDynamics, a Silicon Valley start-up company founded in 1995 by Zack Rinat and Ofer Ben-Shachar. Unlike other early application server competitors, NetDynamics chose Java as the development language for the platform.",
+   "missing": false,
+   "qid": "Q6998216",
+   "redirects": {
+    "NetDynamics": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "NetDynamics Application Server",
+   "wikidata": []
+  },
+  "NetPresenz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetPresenz</b>, written by Peter N. Lewis for Stairways Software Pty Ltd, is a World Wide Web and File Transfer Protocol (FTP) server developed for use on the classic Mac OS. The software was initially called <b>FTPd</b> but was rebranded NetPresenz. In 1994 <i>Network World</i> stated that it was \"by far the most common\" FTP server application and server extension used on the Macintosh. It is considered the most significant FTP daemon available for the Macintosh platform, with added Web and Gopher functionality. The server functioned on Mac OS 7, Mac OS 8, and Mac OS 9.",
+   "missing": false,
+   "qid": "Q6998295",
+   "redirects": {
+    "Ftpd": [],
+    "Netpresenz": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NetPresenz",
+   "wikidata": []
+  },
+  "Netscape Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Netscape Application Server</b> was an integrated software platform for developing and running transaction-oriented business applications on the web. It was developed originally by Kiva Software, which Netscape acquired in 1997.",
+   "missing": false,
+   "qid": "Q7000305",
+   "redirects": {
+    "Kiva Enterprise Server": []
+   },
+   "title": "Netscape Application Server",
+   "wikidata": [
+    "Kiva Enterprise Server"
+   ]
+  },
+  "Netscape Enterprise Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oracle iPlanet Web Server</b> (OiWS) is a web server designed for medium and large business applications. Previous versions were marketed as <b>Netscape Enterprise Server</b>, iPlanet Web Server, Sun ONE Web Server, and Sun Java System Web Server.",
+   "missing": false,
+   "qid": "Q1225115",
+   "redirects": {
+    "IPlanet Web Server": [],
+    "IPlanet Web Server 4.1": [],
+    "Netscape Enterprise Server": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Netscape FastTrack Server": [],
+    "Sun Java Enterprise System Web Server": [],
+    "Sun Java System Web Server": [],
+    "Sun Java Web Server": [],
+    "Sun ONE Web Server": [],
+    "Sun-Java-System-Web-Server": []
+   },
+   "title": "Oracle iPlanet Web Server",
+   "wikidata": [
+    "Netscape Enterprise Server",
+    "iPlanet Web Server",
+    "Sun ONE Web Server",
+    "Sun Java System Web Server"
+   ]
+  },
+  "Nginx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span lang=\"English\" dir=\"ltr\">nginx</span></b> (pronounced \"engine x\" <span><span> </span></span> <i title=\"English pronunciation respelling\"><span>EN</span>-jin-<span>EKS</span></i>, stylized as <b>NGINX</b>) is a web server that can also be used as a reverse proxy, load balancer, mail proxy and HTTP cache.  The software was created by Russian developer Igor Sysoev and publicly released in 2004. nginx is free and open-source software, released under the terms of the 2-clause BSD license. A large fraction of web servers use nginx, often as a load balancer.",
+   "missing": false,
+   "qid": "Q306144",
+   "redirects": {
+    "CVE-2026-113425": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-121810": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-123007": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-123633": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2026-123634": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "Engine X": [],
+    "NGINX": [
+     "Redirects from other capitalisations"
+    ],
+    "NGINX Unit": [],
+    "NGINX, Inc.": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "NGINX2Root": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "NginX": [
+     "Redirects from other capitalisations"
+    ],
+    "Nginx plus": [],
+    "Nginx2root": [
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Nginx",
+   "wikidata": []
+  },
+  "OpenResty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenResty</b> is an nginx distribution which includes the LuaJIT interpreter for Lua scripts. The software was created by Yichun Zhang. It was originally sponsored by Taobao before 2011 and was mainly supported by Cloudflare from 2012 to 2016. Since 2017, it has been mainly supported by OpenResty Software Foundation and OpenResty Inc.",
+   "missing": false,
+   "qid": "Q86762127",
+   "redirects": {
+    "Openresty": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenResty",
+   "wikidata": [
+    "ngx_openresty"
+   ]
+  },
+  "Perlbal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Perlbal</b> is a Perl-based reverse proxy, load balancer, and web server. Developed and maintained by Danga Interactive, Perlbal is widely used by high-traffic websites to distribute requests across multiple servers.",
+   "missing": false,
+   "qid": "Q4046691",
+   "redirects": {},
+   "title": "Perlbal",
+   "wikidata": []
+  },
+  "Phusion Passenger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Phusion Passenger</b> (informally also known as <b>mod_rails</b> and <b>mod_rack</b> among the Ruby community) is a free web server and application server with support for Ruby, Python and Node.js. It is designed to integrate into the Apache HTTP Server or the nginx web server, but also has a mode for running standalone without an external web server. Phusion Passenger supports Unix-like operating systems, and is available as a gem package, as a tarball, or as native Linux packages.",
+   "missing": false,
+   "qid": "Q334824",
+   "redirects": {
+    "Mod rack": [],
+    "Mod rails": []
+   },
+   "title": "Phusion Passenger",
+   "wikidata": [
+    "mod_rails",
+    "mod_rack"
+   ]
+  },
+  "Puma (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Puma</b> is an HTTP web server derived from Mongrel and written by Evan Phoenix. It stresses speed and efficient use of memory.",
+   "missing": false,
+   "qid": "Q51000438",
+   "redirects": {},
+   "title": "Puma (web server)",
+   "wikidata": []
+  },
+  "Resin (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Resin</b> is a web server and Java application server developed by Caucho Technology. Currently, only two versions are available: Resin (GPL), which is free for production use, and Resin Pro, designed for enterprise and production environments with a licensing fee. Resin supports the Java EE standard and features a mod_php/PHP-like engine called Quercus.",
+   "missing": false,
+   "qid": "Q2145742",
+   "redirects": {
+    "Caucho Resin": [],
+    "Quercus (software)": [],
+    "Resin Application Server": [],
+    "Resin Server": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Resin (software)",
+   "wikidata": []
+  },
+  "Roxen (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Roxen</b> is a free software web server produced by Roxen Internet Software, a company based in Linköping, Sweden and named after the nearby lake Roxen. It is released under the GNU General Public License. Roxen originally appeared as <b>Spinner</b> in the mid-1990s and is written in  uLPC or Pike. During its heyday, Roxen was used by large companies such as RealNetworks, Granada Media, Xmission and MCI.",
+   "missing": false,
+   "qid": "Q7372429",
+   "redirects": {},
+   "title": "Roxen (web server)",
+   "wikidata": []
+  },
+  "SAP NetWeaver Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SAP NetWeaver Application Server</b> or <b>SAP Web Application Server</b> is a component of SAP NetWeaver which works as a web application server for SAP products.\nAll ABAP application servers including the message server represent the application layer of the multitier architecture of an ABAP-based SAP system. These application servers execute ABAP applications and communicate with the presentation components, the database, and also with each other, using the message server.",
+   "missing": false,
+   "qid": "Q388612",
+   "redirects": {
+    "SAP Web AS": [],
+    "SAP Web Application Server": []
+   },
+   "title": "SAP NetWeaver Application Server",
+   "wikidata": []
+  },
+  "Sambar Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Sambar Server</b> is or was a combined \"HTTP, HTTPS, XMPP, FTP, SMTP, POP3, DNS, DHCP, Java Servlet, JSP, and proxy server\" developed by Tod Sambar. The proxy server also provided a dial-on-demand service to an Internet service provider. Initially developed for the Microsoft Windows platform, later a version for Linux was also available. Some releases are still downloadable for free from various software distribution sites.",
+   "missing": false,
+   "qid": "Q3470698",
+   "redirects": {},
+   "title": "Sambar Server",
+   "wikidata": []
+  },
+  "ShimmerCat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ShimmerCat</b> was a web server designed from ground-up for HTTP/2 and written in Haskell; it now appears to be an image optimization and distribution service. The purported purpose of the server was to take full advantage of HTTP/2 features, including HTTP/2 Server Push, to enhance the perceived page load speed of served websites. ShimmerCat used machine learning to accelerate asset delivery to the browser.",
+   "missing": false,
+   "qid": "Q24589696",
+   "redirects": {},
+   "title": "ShimmerCat",
+   "wikidata": []
+  },
+  "Thttpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>thttpd</b> (tiny/turbo/throttling HTTP server) is an open source software web server from ACME Laboratories, designed for simplicity, a small execution footprint and speed.",
+   "missing": false,
+   "qid": "Q3266371",
+   "redirects": {
+    "Thttp": []
+   },
+   "title": "Thttpd",
+   "wikidata": []
+  },
+  "Tornado (web server)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tornado</b> is a scalable, non-blocking web server and web application framework written in Python. It was developed for use by FriendFeed; the company was acquired by Facebook in 2009 and Tornado was open-sourced soon after.",
+   "missing": false,
+   "qid": "Q1088546",
+   "redirects": {
+    "Tornado (software)": [],
+    "Tornado HTTP Server": []
+   },
+   "title": "Tornado (web server)",
+   "wikidata": [
+    "tornado"
+   ]
+  },
+  "Traefik": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Traefik</b> (pronounced <i>traffic</i>), or <b>Traefik Proxy</b>, is an open-source HTTP reverse proxy and load balancer. Version 1.0.0 was released in 2016, and was written in Go by Emile Vauge. Traefik and its associated documentation are under the MIT License.",
+   "missing": false,
+   "qid": "Q96332968",
+   "redirects": {
+    "Traefik": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Traefik Proxy",
+   "wikidata": [
+    "Traefik"
+   ]
+  },
+  "UWSGI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>uWSGI</b> is an open source software application that \"aims at developing a full stack for building hosting services\". It is named after the Web Server Gateway Interface (WSGI), which was the first plugin supported by the project. uWSGI is maintained by the Italian-based software company unbit.",
+   "missing": false,
+   "qid": "Q30894456",
+   "redirects": {},
+   "title": "UWSGI",
+   "wikidata": [
+    "uwsgi"
+   ]
+  },
+  "Virtuoso Universal Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Virtuoso Universal Server</b> is a middleware and database engine hybrid that combines the functionality of a traditional relational database management system (RDBMS), object–relational database (ORDBMS), virtual database, RDF, XML, free-text, web application server and file server functionality in a single system. Rather than have dedicated servers for each of the aforementioned functionality realms, Virtuoso is a \"universal server\"; it enables a single multithreaded server process that implements multiple protocols. The free and open source edition of Virtuoso Universal Server is also known as <b>OpenLink Virtuoso</b>. The software has been developed by OpenLink Software with Kingsley Uyi Idehen and Orri Erling as the chief software architects.",
+   "missing": false,
+   "qid": "Q7935239",
+   "redirects": {
+    "OpenLink Virtuoso": [],
+    "OpenLinkVirtuoso": [],
+    "Openlink virtuoso": []
+   },
+   "title": "Virtuoso Universal Server",
+   "wikidata": [
+    "Virtuoso"
+   ]
+  },
+  "WEBrick": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WEBrick</b> is a Ruby library providing simple HTTP web servers. It uses basic access authentication and digest access authentication for different kinds of servers that it can create - HTTP based server, HTTPS server, proxy server and virtual-host server. Construction of several non-HTTP servers such as the Day Time Server which uses the Daytime Protocol rather than the HTTP is also facilitated by WEBrick. It is used by the Ruby on Rails and Padrino frameworks to test applications in a development environment as well as production mode for small loads. It is now a part of Ruby standard library.",
+   "missing": false,
+   "qid": "Q1778267",
+   "redirects": {
+    "WeBRick": [
+     "Redirects from other capitalisations"
+    ],
+    "Webrick": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "WEBrick",
+   "wikidata": []
+  },
+  "WWW Interactive Multipurpose Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>WWW Interactive Multipurpose Server (WIMS)</b> (sometimes referred to as <i>WWW Interactive Mathematics Server</i>) project is designed for supporting intensive mathematical exercises via the Internet or in a computer-equipped classroom with server-side interactivity, accessible at the address http://wims.unice.fr.",
+   "missing": false,
+   "qid": "Q3569246",
+   "redirects": {},
+   "title": "WWW Interactive Multipurpose Server",
+   "wikidata": [
+    "WWW Interactive Multipurpose Server"
+   ]
+  },
+  "WebSTAR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WebSTAR</b> was a web server application for the classic Mac OS. It supported the common gateway interface (CGI) and its own AppleEvents-based W*API for plug-in support, as well as SSL and similar technologies used in most early web servers. Unlike most servers of the era, WebSTAR was very Mac-like in terms of installation and maintenance, using a number of AppleEvents-based MacOS programs for most tasks. WebSTAR was also part of Apple's Internet Server Solution, a package of internet server software and certain models of PowerMac machines. One popular use of WebSTAR was in combination with FileMaker to make simple database-driven online applications.",
+   "missing": false,
+   "qid": "Q28401091",
+   "redirects": {
+    "WebStar": []
+   },
+   "title": "WebSTAR",
+   "wikidata": []
+  },
+  "WildFly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WildFly</b>, formerly <b>JBoss AS</b> or <b>JBoss</b>, is an application server originally developed by JBoss and now developed by Red Hat. WildFly is written in Java and implements the Java Platform, Enterprise Edition (Java EE) specification. It runs on multiple platforms.",
+   "missing": false,
+   "qid": "Q68850",
+   "redirects": {
+    "JBoss": [
+     "Redirects from former names"
+    ],
+    "JBoss AS": [
+     "Redirects from short names"
+    ],
+    "JBoss Application Server": [
+     "Redirects from other capitalisations"
+    ],
+    "JBoss application server": [],
+    "JBossWS": [],
+    "Jboss": [
+     "Redirects from other capitalisations"
+    ],
+    "Jboss as": [],
+    "Jbossas": [],
+    "Wildfly": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "WildFly",
+   "wikidata": [
+    "JBoss",
+    "JBoss Application Server"
+   ]
+  },
+  "Xitami": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xitami</b> is a Web and FTP server, originally developed by iMatix Corporation as a free, open-source product from 1996 to 2000. It ran as a single process with a small footprint. It supported several web application protocols and was very portable. It also had a web interface to configure the web/FTP server.",
+   "missing": false,
+   "qid": "Q1526111",
+   "redirects": {},
+   "title": "Xitami",
+   "wikidata": []
+  },
+  "Zeus Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zeus Web Server</b> is a discontinued proprietary high-performance web server for Unix and Unix-like platforms (including Solaris, FreeBSD, HP-UX and Linux).  It was developed by Zeus Technology, a software company located in Cambridge, England that was founded in 1995 by University of Cambridge graduates Damian Reeves and Adam Twiss.",
+   "missing": false,
+   "qid": "Q3575331",
+   "redirects": {},
+   "title": "Zeus Web Server",
+   "wikidata": []
+  },
+  "Zope": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zope</b> is a family of free and open-source web application servers written in Python, and their associated online community. Zope stands for \"Z Object Publishing Environment\", and was the first system using the now common object publishing methodology for the Web. Zope has been called a Python killer app, an application that helped put Python in the spotlight.",
+   "missing": false,
+   "qid": "Q836650",
+   "redirects": {
+    "BlueBream": [],
+    "Bluebream": [
+     "Redirects from other capitalisations"
+    ],
+    "Grok (Web framework)": [
+     "Redirects from other capitalisations"
+    ],
+    "Grok (software)": [],
+    "Grok (web framework)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Principia (software)": [],
+    "PythonLabs": [],
+    "ZMI": [],
+    "Zope 2": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Zope 3": [],
+    "Zope CMF": [],
+    "Zope CMF (Content Management Framework)": [],
+    "Zope Content Management Framework": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Zope Foundation": [],
+    "Zope Page Templates": [
+     "Redirects to sections"
+    ],
+    "Zope Toolkit": [],
+    "Zope.org": []
+   },
+   "title": "Zope",
+   "wikidata": []
   }
  },
  "names": {
+  "A patchy server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apache HTTP Server for S60": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mobile Web Server"
+  },
+  "Apache WWW Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apache for S60": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mobile Web Server"
+  },
+  "Apache webserver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apache2ctl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Apachectl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "BlueBream": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zope"
+  },
+  "Cherokee HTTP Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cherokee (web server)"
+  },
+  "Coyote": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Coyote"
+  },
+  "FTPd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Glassfish Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GlassFish"
+  },
   "Gluecode": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "IBM WebSphere Application Server Community Edition"
+  },
+  "Grizzly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from short names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Grizzly bear"
+  },
+  "Grok": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Grok"
+  },
+  "Hiawtha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Httpd.conf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "Hypertext 91 conference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IIS Media Pack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Information Services"
+  },
+  "IIS Media Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Information Services"
+  },
+  "IPlanet Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GlassFish"
+  },
+  "IPlanet Web Server 4.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle iPlanet Web Server"
+  },
+  "JBoss": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "WildFly"
+  },
+  "JBossWS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WildFly"
+  },
+  "Jakarta Tomcat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Tomcat"
+  },
+  "Java System Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GlassFish"
+  },
+  "Kiva Enterprise Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netscape Application Server"
+  },
+  "Light HTTP Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lighttpd"
+  },
+  "Lightpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lighttpd"
+  },
+  "LiteSpeed Technologies": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LiteSpeed Web Server"
+  },
+  "MS IIS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Information Services"
+  },
+  "Microsoft Internet Information Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Internet Information Services"
+  },
+  "National Center for Supercomputing Applications HTTPd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "National Center for Supercomputing Applications Hypertext Transfer Protocol daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NetDynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "NetDynamics Application Server"
+  },
+  "Netscape FastTrack Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle iPlanet Web Server"
+  },
+  "Open Liberty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM WebSphere Application Server"
+  },
+  "Org.apache.tomcat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Java package names"
+   ],
+   "redirect": true,
+   "to": "Apache Tomcat"
+  },
+  "Orion": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Orion"
+  },
+  "Principia": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Principia"
+  },
+  "PythonLabs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zope"
+  },
+  "Quercus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from scientific names of plants"
+   ],
+   "redirect": true,
+   "to": "Oak"
+  },
+  "Resin Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Resin (software)"
+  },
+  "SAP Web AS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SAP NetWeaver Application Server"
+  },
+  "SAP Web Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SAP NetWeaver Application Server"
+  },
+  "SJSAS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GlassFish"
+  },
+  "Spinner": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Spinner"
+  },
+  "Sun Java Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GlassFish"
+  },
+  "Sun Java Enterprise System Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle iPlanet Web Server"
+  },
+  "Sun Java System Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GlassFish"
+  },
+  "Sun Java Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle iPlanet Web Server"
+  },
+  "Sun ONE Application Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GlassFish"
+  },
+  "Thttp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Thttpd"
+  },
+  "Tomcat Coyote": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Tomcat"
+  },
+  "Tomcat Jasper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Tomcat"
+  },
+  "Tornado HTTP Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tornado (web server)"
+  },
+  "Unit": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Unit"
+  },
+  "Virtuoso": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Virtuoso"
+  },
+  "WAS Liberty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM WebSphere Application Server"
+  },
+  "WebSphere AS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM WebSphere Application Server"
   },
   "WebSphere Application Server Community Edition": {
    "disambiguation": false,
@@ -33,6 +1421,101 @@
   "WebSphere Community Edition": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WebSphere Liberty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM WebSphere Application Server"
+  },
+  "WebSphere Liberty Profile z/OS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM WebSphere Application Server"
+  },
+  "Windows Personal Web Server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Personal Web Server"
+  },
+  "Www-data": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Apache HTTP Server"
+  },
+  "ZMI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zope"
+  },
+  "Zope CMF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zope"
+  },
+  "Zope Content Management Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Zope"
+  },
+  "Zope Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zope"
+  },
+  "Zope Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zope"
+  },
+  "light httpd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mod_rack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phusion Passenger"
+  },
+  "mod_rails": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phusion Passenger"
+  },
+  "ngx_openresty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

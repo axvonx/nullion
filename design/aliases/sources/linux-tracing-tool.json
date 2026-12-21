@@ -1,5 +1,90 @@
 {
  "articles": {
+  "DTrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DTrace</b> is a comprehensive dynamic tracing framework originally created by Sun Microsystems for troubleshooting kernel and application problems on production systems in real time. \nOriginally developed for Solaris, it has since been released under the free Common Development and Distribution License (CDDL) in OpenSolaris and its descendant illumos, and has been ported to several other Unix-like systems.  Windows Server systems from Windows Server 2025 will have DTrace as part of the system.",
+   "missing": false,
+   "qid": "Q1155967",
+   "redirects": {
+    "D programming language (Sun)": [],
+    "DTRACE": [
+     "Redirects from other capitalisations"
+    ],
+    "Dtrace": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DTrace",
+   "wikidata": [
+    "DTrace"
+   ]
+  },
+  "EBPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>eBPF</b>  is a technology that can run programs in a privileged context such as the operating system kernel. It is the successor to the Berkeley Packet Filter (BPF, with the \"e\" originally meaning \"extended\") filtering mechanism in Linux and is also used in non-networking parts of the Linux kernel.",
+   "missing": false,
+   "qid": "Q116197108",
+   "redirects": {
+    "EBPF Foundation": [],
+    "EBPF on Windows": []
+   },
+   "title": "EBPF",
+   "wikidata": [
+    "extended Berkeley Packet Filter"
+   ]
+  },
+  "Ftrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ftrace</b> (<b>Function Tracer</b>) is a tracing framework for the Linux kernel.  Although its original name, Function Tracer, came from ftrace's ability to record information related to various function calls performed while the kernel is running, ftrace's tracing capabilities cover a much broader range of kernel's internal operations.",
+   "missing": false,
+   "qid": "Q18153228",
+   "redirects": {
+    "Function Tracer": [
+     "Redirects from alternative names"
+    ],
+    "Function tracer": [],
+    "Function tracing": [
+     "Redirects to related topics"
+    ],
+    "KernelShark": [],
+    "Trace-cmd": [],
+    "Tracepoint": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Ftrace",
+   "wikidata": []
+  },
+  "LTTng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LTTng</b> (<b>Linux Trace Toolkit: next generation</b>) is a system software package for correlated tracing of the Linux kernel, applications and libraries. The project was originated by Mathieu Desnoyers with an initial release in 2005. Its predecessor is the Linux Trace Toolkit.",
+   "missing": false,
+   "qid": "Q6460216",
+   "redirects": {
+    "BabelTrace": [],
+    "Babeltrace": [],
+    "Ltt-control": [],
+    "Lttng": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "LTTng",
+   "wikidata": []
+  },
+  "Linux Trace Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Linux Trace Toolkit</b> (<b>LTT</b>) is a set of tools that is designed to log program execution details from a patched Linux kernel and then perform various analyses on them, using console-based and graphical tools. LTT has been mostly superseded by its successor LTTng (Linux Trace Toolkit Next Generation).",
+   "missing": false,
+   "qid": "Q6555087",
+   "redirects": {},
+   "title": "Linux Trace Toolkit",
+   "wikidata": []
+  },
   "Ltrace": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,12 +94,254 @@
    "redirects": {},
    "title": "Ltrace",
    "wikidata": []
+  },
+  "OProfile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>OProfile</b> is a system-wide statistical profiling tool for Linux. John Levon wrote it in 2001 for Linux kernel version 2.4 after his M.Sc. project; it consists of a kernel module, a user-space daemon and several user-space tools.",
+   "missing": false,
+   "qid": "Q3347685",
+   "redirects": {
+    "Oprofile": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OProfile",
+   "wikidata": []
+  },
+  "Perf (Linux)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>perf</b> (sometimes called <b>perf_events</b> or <b>perf tools</b>, originally <b>Performance Counters for Linux</b>, <b>PCL</b>) is a performance analyzing tool in Linux, available from Linux kernel version 2.6.31 in 2009. Userspace controlling utility, named <code>perf</code>, is accessed from the command line and provides a number of subcommands; it is capable of statistical profiling of the entire system (both kernel and userland code).",
+   "missing": false,
+   "qid": "Q7167927",
+   "redirects": {
+    "Performance Counters for Linux": [],
+    "Running average power limit": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Perf (Linux)",
+   "wikidata": []
+  },
+  "Strace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>strace</b> is a diagnostic, debugging and instructional userspace utility for Linux.  It is used to monitor and tamper with interactions between processes and the Linux kernel, which include system calls, signal deliveries, and changes of process state.  The operation of strace is made possible by the kernel feature known as ptrace.",
+   "missing": false,
+   "qid": "Q307141",
+   "redirects": {
+    "Strace (Unix)": [
+     "Redirects from moves"
+    ],
+    "Xtrace": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Strace",
+   "wikidata": []
+  },
+  "SystemTap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>SystemTap</b> (<span><b>stap</b></span>) is a scripting language and tool for dynamically instrumenting running production Linux-based operating systems. System administrators can use SystemTap to extract, filter and summarize data in order to enable diagnosis of complex performance or functional problems.",
+   "missing": false,
+   "qid": "Q4050522",
+   "redirects": {
+    "Systemtap": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SystemTap",
+   "wikidata": []
+  },
+  "Valgrind": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Valgrind</b> (<span></span>) is a programming tool for memory debugging, memory leak detection, and profiling.",
+   "missing": false,
+   "qid": "Q924041",
+   "redirects": {
+    "Callgrind": [
+     "Redirects to sections"
+    ],
+    "KCacheGrind": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "KCachegrind": [
+     "Redirects to related topics"
+    ],
+    "Kcachegrind": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "MemCheck": [],
+    "Memcheck": []
+   },
+   "title": "Valgrind",
+   "wikidata": []
   }
  },
  "names": {
+  "Aqua Tracee": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Babeltrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LTTng"
+  },
+  "D programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from modifications"
+   ],
+   "redirect": true,
+   "to": "D (programming language)"
+  },
+  "EBPF Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EBPF"
+  },
+  "EBPF on Windows": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EBPF"
+  },
+  "Eclipse Trace Compass": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Extended BPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from related words",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Berkeley Packet Filter"
+  },
+  "ITH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from airport codes"
+   ],
+   "redirect": true,
+   "to": "Ithaca Tompkins International Airport"
+  },
+  "Intel Processor Trace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kernel probes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LTTng userspace tracer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ltt-control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LTTng"
+  },
+  "MemCheck": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Valgrind"
+  },
+  "PCL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PCL"
+  },
+  "Perfetto UI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Performance Counters for Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perf (Linux)"
+  },
+  "Real-Time Linux Analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Trace Buffer Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "USB monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "User-space probes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "library tracer": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "wxparaver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

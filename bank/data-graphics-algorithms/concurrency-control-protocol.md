@@ -4,7 +4,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 
 ## Off-by-one
 - two-phase locking | 2PL | 2-phase locking (auto)
-- multiversion concurrency control | MVCC (auto)
+- multiversion concurrency control | MVCC | MCC (auto)
 
 ## Works on my machine
 
@@ -16,7 +16,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - wait-die (auto)
 - Calvin (auto)
 - basic timestamp ordering | BTO (auto)
-- rigorous two-phase locking (auto)
+- rigorous two-phase locking | rigorous 2PL (auto)
 - multiversion timestamp ordering | MVTO (auto)
 - key-range locking (auto)
 - strong snapshot isolation (auto)
@@ -24,19 +24,19 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - TLRW (auto)
 
 ## Race condition
-- Index locking (auto)
+- Index locking | Index lock (auto)
 
 ## Heisenbug
 - TicToc (auto)
 - locks with ordered sharing (auto)
 - ERMIA (auto)
-- strong strict two-phase locking | SS2PL (auto)
+- strong strict two-phase locking | SS2PL | strong strict 2PL (auto)
 - mostly-optimistic concurrency control | MOCC (auto)
 - Bayer-Schkolnick B-tree locking (auto)
 - optimistic lock coupling | OLC (auto)
 - Silberschatz-Kedem tree locking (auto)
 - write snapshot isolation | WSI (auto)
-- two-version two-phase locking | 2V2PL (auto)
+- two-version two-phase locking | 2V2PL | two-version 2PL (auto)
 - Cicada (auto)
 - BOHM (auto)
 - Aria (auto)
@@ -58,21 +58,21 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - Silo (auto)
 - predicate locking (auto)
 - next-key locking (auto)
-- lock coupling | latch coupling (auto)
+- lock coupling | latch coupling | lock crabbing | latch crabbing (auto)
 - TL2 | Transactional Locking II (auto)
 - NOrec | No Ownership Records (auto)
 - multiple granularity locking | MGL (auto)
-- conservative two-phase locking | C2PL (auto)
-- Hekaton (auto)
-- multiversion two-phase locking | MV2PL (auto)
+- conservative two-phase locking | C2PL | conservative 2PL | static 2PL (auto)
+- Hekaton | SQL Server In-Memory OLTP (auto)
+- multiversion two-phase locking | MV2PL | multiversion 2PL (auto)
 - TinySTM (auto)
 - SwissTM (auto)
 - generalized snapshot isolation | GSI (auto)
 - conservative timestamp ordering (auto)
 - DSTM | Dynamic Software Transactional Memory (auto)
-- Thomas write rule (auto)
-- Kung–Robinson optimistic concurrency control (auto)
-- commitment ordering (auto)
+- Thomas write rule | TWR (auto)
+- Kung–Robinson optimistic concurrency control | Kung-Robinson OCC (auto)
+- commitment ordering | Commit ordering (auto)
 
 ## Bit Flip
 - Lehman-Yao B-link protocol

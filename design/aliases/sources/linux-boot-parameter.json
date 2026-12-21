@@ -1,5 +1,840 @@
 {
  "articles": {
+  "Active State Power Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Active-state power management</b> (<b>ASPM</b>) is a power management mechanism for PCI Express devices to garner power savings while otherwise in a fully active state. Predominantly, this is achieved through active-state link power management; i.e., the PCI Express serial link is powered down when there is no traffic across it. It is normally used on laptops and other mobile Internet devices to extend battery life.",
+   "missing": false,
+   "qid": "Q16001680",
+   "redirects": {},
+   "title": "Active State Power Management",
+   "wikidata": [
+    "ASPM"
+   ]
+  },
+  "Advanced Configuration and Power Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Advanced Configuration and Power Interface</b> (<b>ACPI</b>) is an open standard for operating systems, directed configuration and power management. Launched in December 1996 and first available in Windows 98 and Windows 2000, ACPI replaced Advanced Power Management (APM), the MultiProcessor Specification, and the Plug and Play BIOS (PnP) Specification. ACPI brings power management under the control of the operating system, as opposed to the previous BIOS-centric system that relied on platform-specific firmware to determine power management and configuration policies. The specification is central to the <b>Operating System-directed configuration and Power Management</b> (<b>OSPM</b>) system. ACPI defines hardware abstraction interfaces between the device's firmware (e.g. BIOS, UEFI), the computer hardware components, and the operating systems.",
+   "missing": false,
+   "qid": "Q379523",
+   "redirects": {
+    "ACPI 1.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 1.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 1.0b": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0b": [
+     "Redirects to related topics"
+    ],
+    "ACPI 2.0c": [
+     "Redirects to related topics"
+    ],
+    "ACPI 3.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 3.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 3.0b": [
+     "Redirects to related topics"
+    ],
+    "ACPI 4.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 4.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 5.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 5.0a": [
+     "Redirects to related topics"
+    ],
+    "ACPI 5.1": [
+     "Redirects to related topics"
+    ],
+    "ACPI 6.0": [
+     "Redirects to related topics"
+    ],
+    "ACPI 6.5": [
+     "Redirects to related topics"
+    ],
+    "ACPI Away": [
+     "Redirects to related topics"
+    ],
+    "ACPI Away mode": [
+     "Redirects to related topics"
+    ],
+    "ACPI Awaymode": [
+     "Redirects to related topics"
+    ],
+    "ACPI Component Architecture": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPI G1": [
+     "Redirects to related topics"
+    ],
+    "ACPI G2": [
+     "Redirects to related topics"
+    ],
+    "ACPI G3": [
+     "Redirects to related topics"
+    ],
+    "ACPI Machine Language": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPI Mechanical Off": [
+     "Redirects to related topics"
+    ],
+    "ACPI Platform Error Interface": [
+     "Redirects to sections"
+    ],
+    "ACPI S0": [
+     "Redirects to related topics"
+    ],
+    "ACPI S1": [
+     "Redirects to related topics"
+    ],
+    "ACPI S2": [
+     "Redirects to related topics"
+    ],
+    "ACPI S3": [
+     "Redirects to related topics"
+    ],
+    "ACPI S4": [
+     "Redirects to related topics"
+    ],
+    "ACPI S5": [
+     "Redirects to related topics"
+    ],
+    "ACPI Sleeping": [
+     "Redirects to related topics"
+    ],
+    "ACPI Soft Off": [
+     "Redirects to related topics"
+    ],
+    "ACPI Source Language": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPI Working": [
+     "Redirects to related topics"
+    ],
+    "ACPI power states": [
+     "Redirects to embedded anchors"
+    ],
+    "ACPICA": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "APEI": [
+     "Redirects to sections"
+    ],
+    "Acpi": [],
+    "Acpi error": [],
+    "Acpi errors": [],
+    "Advanced Configuration Power Interface": [],
+    "Advanced Configuration and Power Interface": [
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "Advanced configuration and power interface": [
+     "Redirects from other capitalisations"
+    ],
+    "Away (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Away (power state)": [
+     "Redirects to related topics"
+    ],
+    "Away mode (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Away mode (power state)": [
+     "Redirects to related topics"
+    ],
+    "Awaymode (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Awaymode (power state)": [
+     "Redirects to related topics"
+    ],
+    "C state": [],
+    "C states": [
+     "Redirects to sections"
+    ],
+    "C-states": [
+     "Redirects to sections"
+    ],
+    "C. States": [],
+    "C1E": [
+     "Redirects to sections"
+    ],
+    "CPU power state": [
+     "Redirects to sections"
+    ],
+    "CPU power states": [
+     "Redirects to sections"
+    ],
+    "CPU sleep state": [],
+    "CPU state": [
+     "Redirects to sections"
+    ],
+    "Computer system power states": [],
+    "D state": [],
+    "DSDT": [
+     "Redirects to sections"
+    ],
+    "Differentiated System Description Table": [
+     "Redirects to sections"
+    ],
+    "G state": [],
+    "G0 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G0 (power state)": [
+     "Redirects to related topics"
+    ],
+    "G1 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G1 (power state)": [
+     "Redirects to related topics"
+    ],
+    "G2 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G2 (power state)": [
+     "Redirects to related topics"
+    ],
+    "G3 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "G3 (power state)": [
+     "Redirects to related topics"
+    ],
+    "Global System Interrupt": [],
+    "Global states": [],
+    "Legacy state (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical Off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical Off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Mechanical off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Multiple APIC Description Table": [],
+    "Operating System-directed configuration and Power Management": [],
+    "P state": [],
+    "POS (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "POS (power state)": [
+     "Redirects to related topics"
+    ],
+    "Performance state": [
+     "Redirects to sections"
+    ],
+    "Power on Suspend": [
+     "Redirects to related topics"
+    ],
+    "Quick Resume": [],
+    "S state": [],
+    "S0 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S0 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S0i1": [
+     "Redirects to related topics"
+    ],
+    "S0i3": [
+     "Redirects to related topics"
+    ],
+    "S0ix": [
+     "Redirects to related topics"
+    ],
+    "S1 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S1 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S2 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S2 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S3 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S3 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S3-Cold": [
+     "Redirects to related topics"
+    ],
+    "S3-Hot": [
+     "Redirects to related topics"
+    ],
+    "S4 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S4 (power state)": [
+     "Redirects to related topics"
+    ],
+    "S5 (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "S5 (power state)": [
+     "Redirects to related topics"
+    ],
+    "SRAT": [
+     "Redirects to sections"
+    ],
+    "STR (power state)": [
+     "Redirects to related topics"
+    ],
+    "Secondary System Description Table": [
+     "Redirects to sections"
+    ],
+    "Sleeping (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Sleeping (power state)": [
+     "Redirects to related topics"
+    ],
+    "Soft Off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Soft Off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Soft off (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Soft off (power state)": [
+     "Redirects to related topics"
+    ],
+    "Standby (computers)": [],
+    "Static Resource Affinity Table": [
+     "Redirects to sections"
+    ],
+    "Suspend to RAM": [
+     "Redirects to sections"
+    ],
+    "Working (ACPI)": [
+     "Redirects to related topics"
+    ],
+    "Working (power state)": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ACPI",
+   "wikidata": [
+    "ACPI"
+   ]
+  },
+  "Advanced Programmable Interrupt Controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Advanced Programmable Interrupt Controller</b> (<b>APIC</b>) is a family of programmable interrupt controllers developed by Intel. As its name suggests, the APIC is more advanced than Intel's 8259 Programmable Interrupt Controller (PIC), particularly enabling the construction of multiprocessor systems. It is one of several architectural designs intended to solve interrupt routing efficiency issues in multiprocessor computer systems.",
+   "missing": false,
+   "qid": "Q379711",
+   "redirects": {
+    "82489DX": [],
+    "Advanced PIC": [],
+    "I/O APIC": [],
+    "IO-APIC": [],
+    "IOAPIC": [],
+    "Intel APIC Architecture": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Intel APIC architecture": [
+     "Redirects to related topics"
+    ],
+    "LAPIC": [
+     "Redirects from initialisms"
+    ],
+    "Local APIC": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Local Advanced Programmable Interrupt Controller": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "X2APIC": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "XAPIC": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Advanced Programmable Interrupt Controller",
+   "wikidata": [
+    "APIC"
+   ]
+  },
+  "AppArmor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AppArmor</b> (\"Application Armor\") is a Linux kernel security module that allows system administrators to restrict programs' capabilities with per-program profiles. Profiles can allow capabilities like network access, raw socket access, and the permission to read, write, or execute files on matching paths. AppArmor supplements the traditional Unix discretionary access control (DAC) model by providing mandatory access control (MAC). It has been partially included in the mainline Linux kernel since version 2.6.36.  Canonical has supported the development of AppArmor since 2009.",
+   "missing": false,
+   "qid": "Q620616",
+   "redirects": {
+    "App Armor": [],
+    "AppArmour": [],
+    "Apparmor": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "AppArmor",
+   "wikidata": []
+  },
+  "Ftrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ftrace</b> (<b>Function Tracer</b>) is a tracing framework for the Linux kernel.  Although its original name, Function Tracer, came from ftrace's ability to record information related to various function calls performed while the kernel is running, ftrace's tracing capabilities cover a much broader range of kernel's internal operations.",
+   "missing": false,
+   "qid": "Q18153228",
+   "redirects": {
+    "Function Tracer": [
+     "Redirects from alternative names"
+    ],
+    "Function tracer": [],
+    "Function tracing": [
+     "Redirects to related topics"
+    ],
+    "KernelShark": [],
+    "Trace-cmd": [],
+    "Tracepoint": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Ftrace",
+   "wikidata": []
+  },
+  "Hibernation (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hibernation</b> (also known as <b>suspend to disk</b>, or <b>Safe Sleep</b> on Macintosh computers) in computing is powering down a computer while retaining its state. When hibernation begins, the computer saves the contents of its random access memory (RAM) to a hard disk or other non-volatile storage. When the computer is turned on the RAM is restored and the computer is exactly as it was before entering hibernation.  Hibernation was first implemented in 1992 and patented by Compaq Computer Corporation in Houston, Texas.",
+   "missing": false,
+   "qid": "Q681126",
+   "redirects": {
+    "Fast start-up": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Fast startup": [
+     "Redirects from moves"
+    ],
+    "Hiberfil.sys": [
+     "Redirects to sections"
+    ],
+    "Hibernate (OS feature)": [],
+    "Hibernate (computing)": [],
+    "Hibernate (operating systems)": [],
+    "Hibernate mode": [],
+    "Hibernation file": [],
+    "Hibernation mode": [],
+    "Hybrid hibernation": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "Hybrid sleep": [],
+    "OnNow": [],
+    "Suspend 2": [],
+    "Suspend to Disk": [
+     "Redirects to related topics"
+    ],
+    "Suspend to disk": [],
+    "Suspend-To-Disk": [],
+    "Suspend-to-disk": [],
+    "Suspend2": [],
+    "TuxOnIce": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Tuxonice": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Hibernation (computing)",
+   "wikidata": [
+    "hibernate",
+    "computer hibernation",
+    "system hibernation",
+    "suspend to disk",
+    "hibernation mode",
+    "hibernate mode",
+    "ACPI S4"
+   ]
+  },
+  "High Precision Event Timer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>High Precision Event Timer</b> (<b>HPET</b>) is a hardware timer available in modern x86-compatible personal computers. Compared to older types of timers available in the x86 architecture, HPET allows more efficient processing of highly timing-sensitive applications, such as multimedia playback and OS task switching. It was developed jointly by Intel and Microsoft and has been incorporated in PC chipsets since 2005. Formerly referred to by Intel as a <b>Multimedia Timer</b>, the term HPET was selected to avoid confusion with the software multimedia timers introduced in the MultiMedia Extensions to Windows 3.0.",
+   "missing": false,
+   "qid": "Q1617829",
+   "redirects": {
+    "HPET": [
+     "Redirects from initialisms"
+    ],
+    "High Precision Event Timers": [
+     "Redirects from plurals"
+    ],
+    "Multimedia Timers": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Multimedia timers": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "High Precision Event Timer",
+   "wikidata": [
+    "Multimedia Timer"
+   ]
+  },
+  "I/O scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Input/output</b> (<b>I/O</b>) <b>scheduling</b> is the method that computer operating systems use to decide in which order I/O operations will be submitted to storage volumes. I/O scheduling is sometimes called <b>disk scheduling</b>.",
+   "missing": false,
+   "qid": "Q968362",
+   "redirects": {
+    "Budget Fair Queueing": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Disk Scheduling": [],
+    "Disk head scheduling": [],
+    "Disk scheduling": [],
+    "I/O Scheduling": [
+     "Redirects from other capitalisations"
+    ],
+    "I/O scheduler": [],
+    "Kyber (scheduler)": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "I/O scheduling",
+   "wikidata": []
+  },
+  "IPv6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Internet Protocol version 6</b> (<b>IPv6</b>) is the most recent version of the Internet Protocol (IP), the communications protocol that provides an identification and location system for computers on networks and routes traffic across the Internet. IPv6 was developed by the Internet Engineering Task Force (IETF) to deal with the long-anticipated problem of IPv4 address exhaustion, and was intended to replace IPv4. In December 1998, IPv6 became a Draft Standard for the IETF, which subsequently ratified it as an Internet Standard on 14 July 2017.",
+   "missing": false,
+   "qid": "Q2551624",
+   "redirects": {
+    "A6 record": [],
+    "Dual Stack": [],
+    "Dual stack": [],
+    "Dual stacked": [],
+    "Dual-stack": [],
+    "Dual-stacked": [],
+    "IP Next Generation": [],
+    "IP Version Six": [],
+    "IP v6": [],
+    "IP version 6": [],
+    "IPV6": [
+     "Redirects from other capitalisations"
+    ],
+    "IPng": [],
+    "IPv4 mapped address": [],
+    "IPv4-compatible address": [],
+    "IPv4-mapped address": [],
+    "IPv6 Internet": [],
+    "IPv6 Security": [],
+    "IPv6 internet": [],
+    "Internet Protocol Next Generation": [
+     "Redirects from former names"
+    ],
+    "Internet Protocol Version 6": [],
+    "Internet Protocol version 6": [
+     "Redirects to initialisms"
+    ],
+    "Internet Protocol, Version 6": [],
+    "Internet protocol version 6": [],
+    "Internet protocol version six": [],
+    "Ip6-localhost": [],
+    "Ip6-loopback": [],
+    "Ipng": [],
+    "Ipv6": [
+     "Redirects from miscapitalisations"
+    ],
+    "Shadow network": [
+     "Redirects to sections"
+    ],
+    "Simple Internet Protocol Plus": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "IPv6",
+   "wikidata": [
+    "Internet Protocol version 6"
+   ]
+  },
+  "Initial ramdisk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Linux systems, <b><code>initrd</code></b> (<i>initial ramdisk</i>) is a scheme for loading a temporary root file system into memory, to be used as part of the Linux startup process. <code>initrd</code> and <code>initramfs</code> (from <i>initial RAM file system</i>) refer to two different methods of achieving this. Both are commonly used to make preparations before the real root file system can be mounted.",
+   "missing": false,
+   "qid": "Q284687",
+   "redirects": {
+    "/boot/initrd.img": [],
+    "Casper (persistency)": [
+     "Redirects to sections"
+    ],
+    "InitRD": [
+     "Redirects from other capitalisations"
+    ],
+    "Initcpio": [],
+    "Initial RAM disk": [],
+    "Initial RAM disks": [],
+    "Initial RAMDisk": [],
+    "Initial RAMdisk": [],
+    "Initramfs": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Initrd": [
+     "Redirects from moves"
+    ],
+    "Initrd.img": [],
+    "Mkinitcpio": [],
+    "Pivot root": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Initial ramdisk",
+   "wikidata": [
+    "initial ramdisk"
+   ]
+  },
+  "Input–output memory management unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, an <b>input–output memory management unit</b> (<b>IOMMU</b>) is a memory management unit (MMU) connecting a direct-memory-access–capable (DMA-capable) I/O bus to the main memory. Like a traditional MMU, which translates CPU-visible virtual addresses to physical addresses, the IOMMU maps device-visible virtual addresses (also called <i>device addresses</i> or <i>memory mapped</i> <i>I/O addresses</i> in this context) to physical addresses. Some units also provide memory protection from faulty or malicious devices.",
+   "missing": false,
+   "qid": "Q469599",
+   "redirects": {
+    "DMA remapping": [
+     "Redirects from alternative names"
+    ],
+    "I/O Memory Management Unit": [],
+    "I/O memory management unit": [],
+    "I/o memory management unit": [],
+    "IBM Translation Control Entry": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "IO Memory Management Unit": [],
+    "IOMMU": [
+     "Redirects from initialisms",
+     "Redirects from moves"
+    ],
+    "Input-output memory management unit": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Input/Output Memory Management Unit": [],
+    "Input/output memory management unit": [],
+    "Iommu": [
+     "Redirects from other capitalisations"
+    ],
+    "System Memory Management Unit": [
+     "Redirects from related words"
+    ],
+    "Translation Control Entry": []
+   },
+   "title": "Input–output memory management unit",
+   "wikidata": [
+    "IOMMU",
+    "input/output memory management unit",
+    "IO MMU"
+   ]
+  },
+  "Kernel page-table isolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kernel page-table isolation</b> (<b>KPTI</b> or <b>PTI</b>, previously called <b>KAISER</b>) is a Linux kernel feature that mitigates the Meltdown security vulnerability (affecting mainly Intel's x86 CPUs) and improves kernel hardening against attempts to bypass kernel address space layout randomization (KASLR). It works by better isolating user space and kernel space memory. KPTI was merged into Linux kernel version 4.15, and backported to Linux kernels 4.14.11, 4.9.75, and 4.4.110. Windows and macOS released similar updates. KPTI does not address the related Spectre vulnerability.",
+   "missing": false,
+   "qid": "Q47001556",
+   "redirects": {
+    "KAISER": [
+     "Redirects from acronyms",
+     "Redirects from former names"
+    ],
+    "KPTI": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Kernel Address Isolation to have Side-channels Efficiently Removed": [
+     "Redirects from former names"
+    ],
+    "Kernel Page Table Isolation": [
+     "Redirects from miscapitalisations"
+    ],
+    "Kernel address isolation to have side-channels efficiently removed": [
+     "Redirects from former names"
+    ],
+    "Kernel page table isolation": [
+     "Redirects from alternative punctuations"
+    ],
+    "Kpti": [
+     "Redirects from acronyms",
+     "Redirects from miscapitalisations"
+    ],
+    "PTI (Linux)": [
+     "Redirects from initialisms"
+    ],
+    "Page table isolation": [
+     "Redirects from modifications",
+     "Redirects from short names"
+    ],
+    "Page-table isolation": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Kernel page-table isolation",
+   "wikidata": [
+    "KPTI",
+    "KAISER"
+   ]
+  },
+  "L1 Terminal Fault": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Foreshadow</b>, known as <b>L1 Terminal Fault</b> (<b>L1TF</b>) by Intel, is a vulnerability that affects modern microprocessors that was first discovered by two independent teams of researchers in January 2018, but was first disclosed to the public on 14 August 2018. The vulnerability is a speculative execution attack on Intel processors that may result in the disclosure of sensitive information stored in personal computers and third-party clouds. There are two versions: the first version (original/Foreshadow) (CVE-2018-3615) targets data from SGX enclaves; and the second version (next-generation/Foreshadow-NG) (CVE-2018-3620 and CVE-2018-3646) targets virtual machines (VMs), hypervisors (VMM), operating systems (OS) kernel memory, and System Management Mode (SMM) memory. A listing of affected Intel hardware has been posted.",
+   "missing": false,
+   "qid": "Q56150766",
+   "redirects": {
+    "CVE-2018-3615": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3620": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3646": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "Foreshadow (security vulnerability)": [],
+    "Foreshadow-NG": [],
+    "Foreshadow-NG (security vulnerability)": [],
+    "L1 Terminal Fault": [
+     "Redirects to related topics"
+    ],
+    "L1 Terminal Fault - SGX": [
+     "Redirects to related topics"
+    ],
+    "L1 terminal fault": [
+     "Redirects to related topics"
+    ],
+    "L1TF": [
+     "Redirects from initialisms",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Foreshadow",
+   "wikidata": [
+    "Foreshadow (security vulnerability)"
+   ]
+  },
+  "Linux Security Modules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Linux Security Modules</b> (<b>LSM</b>) is a framework allowing the Linux kernel to support, without bias, a variety of computer security models. LSM is licensed under the terms of the GNU General Public License and is a standard part of the Linux kernel since Linux 2.6. As of 2025, AppArmor, LoadPin, SELinux, Smack, TOMOYO, Yama, SafeSetID, Integrity Policy Enforcement (IPE), and Landlock are the currently approved security modules in the official kernel.",
+   "missing": false,
+   "qid": "Q2550704",
+   "redirects": {
+    "Linux Security Module": [],
+    "Linux security modules": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Linux Security Modules",
+   "wikidata": [
+    "LSM"
+   ]
+  },
+  "Microarchitectural Data Sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Microarchitectural Data Sampling</b> (<b>MDS</b>) vulnerabilities are a set of weaknesses in Intel x86 microprocessors that use hyper-threading, and leak data across protection boundaries that are architecturally supposed to be secure. The attacks exploiting the vulnerabilities have been labeled <b>Fallout</b>, <b>RIDL</b> (<i>Rogue In-Flight Data Load</i>), <b>ZombieLoad</b>., and <b>ZombieLoad 2</b>.",
+   "missing": false,
+   "qid": "Q63858759",
+   "redirects": {
+    "CVE-2018-12126": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2018-12127": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2018-12130": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2019-11091": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2019-11135": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CacheOut": [
+     "Redirects from subtopics"
+    ],
+    "Fallout (security vulnerability)": [],
+    "Fallout (vulnerability)": [],
+    "L1D Eviction Sampling": [
+     "Redirects from subtopics"
+    ],
+    "L1DES": [
+     "Redirects from subtopics"
+    ],
+    "ZombieLoad": [],
+    "Zombieload": []
+   },
+   "title": "Microarchitectural Data Sampling",
+   "wikidata": [
+    "zombieloadattack",
+    "RIDL",
+    "Fallout",
+    "ZombieLoad",
+    "Transactional Asynchronous Abort",
+    "Microarchitectural Store Buffer Data Sampling",
+    "Microarchitectural Load Port Data Sampling",
+    "Microarchitectural Fill Buffer Data Sampling",
+    "Microarchitectural Data Sampling Uncacheable Memory",
+    "MDS"
+   ]
+  },
   "NX bit": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -71,9 +906,1019 @@
    },
    "title": "NX bit",
    "wikidata": []
+  },
+  "Non-uniform memory access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-uniform memory access</b> (<b>NUMA</b>) is a computer memory design used in multiprocessing, where the memory access time depends on the memory location relative to the processor. Under NUMA, a processor can access its own local memory faster than non-local memory (memory local to another processor or memory shared between processors). NUMA is beneficial for workloads with high memory locality of reference and low lock contention, because a processor may operate on a subset of memory mostly or entirely within its own cache node, reducing traffic on the memory bus.",
+   "missing": false,
+   "qid": "Q868014",
+   "redirects": {
+    "CC-NUMA": [
+     "Redirects from initialisms"
+    ],
+    "Cache coherent NUMA": [
+     "Redirects to sections"
+    ],
+    "Cache-coherent NUMA": [
+     "Redirects to sections"
+    ],
+    "Cc-NUMA": [],
+    "Cc-numa": [
+     "Redirects from initialisms",
+     "Redirects from other capitalisations",
+     "Redirects from related words"
+    ],
+    "CcNUMA": [
+     "Redirects to sections"
+    ],
+    "Ccnuma": [
+     "Redirects to sections"
+    ],
+    "NUMA-Q": [],
+    "Non-Uniform Memory Access": [
+     "Redirects from other capitalisations"
+    ],
+    "Non-Uniform Memory Architecture": []
+   },
+   "title": "Non-uniform memory access",
+   "wikidata": [
+    "NUMA",
+    "NUMA architecture"
+   ]
+  },
+  "RAM drive": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>RAM drive</b> (also called a <b>RAM disk</b>) is a block of random-access memory (primary storage or volatile memory) that a computer's software treats as if the memory were a hard disk drive or solid-state drive (secondary storage). RAM drives provide high-performance temporary storage for demanding tasks and protect non-volatile storage devices from wearing down, since RAM is not prone to wear from writing, unlike non-volatile flash memory as used in solid-state drives.",
+   "missing": false,
+   "qid": "Q1076974",
+   "redirects": {
+    "Dynamic RAMDisk": [],
+    "Memory drive": [],
+    "RAM Discs": [],
+    "RAM Disk": [
+     "Redirects from other capitalisations"
+    ],
+    "RAM disk": [],
+    "RAM floppy": [
+     "Redirects to related topics"
+    ],
+    "RAMDISK": [],
+    "RAMDRIVE.SYS": [
+     "Redirects to related topics"
+    ],
+    "RAMDisk": [],
+    "RAMdisk": [],
+    "Ram disk": [
+     "Redirects from other capitalisations"
+    ],
+    "Ram drive": [
+     "Redirects from other capitalisations"
+    ],
+    "Ramdisk": [],
+    "Ramdrive": [],
+    "Software RAM drive": [],
+    "VDISK": [
+     "Redirects to related topics"
+    ],
+    "VDISK.SYS": [
+     "Redirects from filenames"
+    ],
+    "Virtual RAM drive": []
+   },
+   "title": "RAM drive",
+   "wikidata": [
+    "RAM disk"
+   ]
+  },
+  "Read-copy-update": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>read-copy-update</b> (<b>RCU</b>) is a synchronization mechanism that avoids the use of lock primitives while multiple threads concurrently read and update elements that are linked through pointers and that belong to shared data structures (e.g., linked lists, trees, hash tables).",
+   "missing": false,
+   "qid": "Q7300340",
+   "redirects": {
+    "RCU lookup": [],
+    "Read copy update": [],
+    "Read-Copy-Update": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Read-copy-update",
+   "wikidata": [
+    "RCU"
+   ]
+  },
+  "Security-Enhanced Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Security-Enhanced Linux</b> (<b>SELinux</b>) is a Linux kernel security module that provides a mechanism for supporting access control security policies, including mandatory access controls (MAC).",
+   "missing": false,
+   "qid": "Q116038",
+   "redirects": {
+    "Access vector cache": [
+     "Redirects to embedded anchors"
+    ],
+    "NSA Linux": [],
+    "NSA linux": [],
+    "SE Linux": [],
+    "SElinux": [],
+    "Security Enhanced Linux": [],
+    "Security-Enhanced Android": [],
+    "Security-Enhanced Linux": [
+     "Redirects from moves"
+    ],
+    "Selinux": []
+   },
+   "title": "SELinux",
+   "wikidata": [
+    "SELinux"
+   ]
+  },
+  "Spectre (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spectre</b> is a class of speculative execution CPU vulnerabilities that involve side-channel attacks, first discovered in 2017. There are multiple variants that affect modern microprocessors capable of performing branch prediction and other forms of speculative execution. On most processors, the speculative execution resulting from a branch misprediction may leave observable side effects that may reveal private data to attackers. For example, if the pattern of memory accesses performed by such speculative execution depends on private data, the resulting state of the data cache constitutes a side-channel through which an attacker may be able to extract information about the private data using a timing attack.",
+   "missing": false,
+   "qid": "Q47037422",
+   "redirects": {
+    "Bounds Check Bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds Check Bypass Store": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass store": [
+     "Redirects to related topics"
+    ],
+    "Branch Target Injection": [
+     "Redirects to related topics"
+    ],
+    "Branch target injection": [
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5715": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5753": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3640": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3693": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "Dynamically Allocated Way Guard": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "GPZ V1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ V2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Retpoline": [
+     "Redirects to related topics"
+    ],
+    "HP PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "Intel SA-00115": [
+     "Redirects to related topics"
+    ],
+    "NetSpectre": [
+     "Redirects to related topics"
+    ],
+    "PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "RSRR": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Read-only Protection Bypass": [
+     "Redirects to related topics"
+    ],
+    "Ret2spec": [
+     "Redirects to related topics"
+    ],
+    "Retpoline": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Retpoline code": [
+     "Redirects to related topics"
+    ],
+    "Retpoline sequence": [
+     "Redirects to related topics"
+    ],
+    "Return trampoline": [
+     "Redirects to related topics"
+    ],
+    "Rogue System Register Read": [
+     "Redirects to related topics"
+    ],
+    "Rogue system register read": [
+     "Redirects to related topics"
+    ],
+    "SA-00115": [
+     "Redirects to related topics"
+    ],
+    "Skyfall (security vulnerability)": [],
+    "Skyfall and Solace": [],
+    "Solace (security vulnerability)": [],
+    "Spectre (security bug)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Spectre (vulnerability)": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 3.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V1.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre attack": [],
+    "Spectre bug": [],
+    "Spectre exploit": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre v5": [
+     "Redirects to related topics"
+    ],
+    "Spectre variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre vulnerability": [],
+    "Spectre-NG": [
+     "Redirects to related topics"
+    ],
+    "Spectre-NG 1": [
+     "Redirects to related topics"
+    ],
+    "Spectre-Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre-V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-class flaw": [
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerabilities": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerability": [
+     "Redirects to related topics"
+    ],
+    "Spectre-ng": [],
+    "Spectre1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre3.1": [
+     "Redirects to related topics"
+    ],
+    "SpectreRSB": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Spectre (security vulnerability)",
+   "wikidata": []
+  },
+  "Tickless kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>tickless kernel</b> is an operating system kernel in which timer interrupts do not occur at regular intervals, but are only delivered as required.",
+   "missing": false,
+   "qid": "Q22043707",
+   "redirects": {
+    "Dynticks": [],
+    "Tick-less kernel": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Tickless kernel",
+   "wikidata": []
+  },
+  "Unified Extensible Firmware Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unified Extensible Firmware Interface</b> or <b>UEFI</b> is a specification for the firmware architecture of a computing platform. When a computer is powered on, the UEFI implementation typically runs first, before the operating system or any other program is loaded. Examples include AMI Aptio, Phoenix SecureCore and InsydeH2O. According to the UEFI Forum, TianoCore EDK II is the preeminent implementation, which other implementations heavily borrow code from.",
+   "missing": false,
+   "qid": "Q859398",
+   "redirects": {
+    "Cache as RAM": [],
+    "Compatibility Support Module": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Compatibility support module": [
+     "Redirects to sections"
+    ],
+    "CompatibilitySmm": [
+     "Redirects to sections"
+    ],
+    "EADK": [
+     "Redirects to sections"
+    ],
+    "EDK2 Application Development Kit": [
+     "Redirects to sections"
+    ],
+    "EFI Byte Code": [
+     "Redirects to sections"
+    ],
+    "EFI Developer Kit": [],
+    "EFI boot stub": [
+     "Redirects to sections"
+    ],
+    "EFI byte code": [
+     "Redirects to sections"
+    ],
+    "EFI handover": [
+     "Redirects to sections"
+    ],
+    "EFI variable": [
+     "Redirects to sections"
+    ],
+    "Extensible Firmware Interface": [
+     "Redirects from former names"
+    ],
+    "Graphics Output Protocol": [
+     "Redirects to sections"
+    ],
+    "Intel Boot Initiative": [],
+    "Intel boot initiative": [],
+    "OVMF": [],
+    "Open Virtual Machine Firmware": [],
+    "Pkek": [
+     "Redirects from alternative names"
+    ],
+    "Restricted Boot": [],
+    "Restricted boot": [],
+    "SHELLX64.EFI": [],
+    "Secure Boot": [],
+    "Secure boot": [],
+    "Secureboot": [],
+    "UEFI BIOS": [],
+    "UEFI CSM": [
+     "Redirects to sections"
+    ],
+    "UEFI Compatibility Support Module": [
+     "Redirects to sections"
+    ],
+    "UEFI CompatibilitySmm": [
+     "Redirects to sections"
+    ],
+    "UEFI GOP": [
+     "Redirects to sections"
+    ],
+    "UEFI Graphics Output Protocol": [
+     "Redirects to sections"
+    ],
+    "UEFI SMM": [
+     "Redirects to sections"
+    ],
+    "UEFI Secure Boot": [
+     "Redirects to sections"
+    ],
+    "UEFI System Management Mode": [
+     "Redirects to sections"
+    ],
+    "UEFI application": [
+     "Redirects to sections"
+    ],
+    "UEFI boot manager": [
+     "Redirects to sections"
+    ],
+    "UEFI boot stub": [
+     "Redirects to sections"
+    ],
+    "UEFI disk device compatibility": [
+     "Redirects to sections"
+    ],
+    "UEFI firmware": [],
+    "UEFI handover": [
+     "Redirects to sections"
+    ],
+    "UEFI secure boot": [
+     "Redirects to sections"
+    ],
+    "UEFI shell": [
+     "Redirects to sections"
+    ],
+    "UEFI variable": [
+     "Redirects to sections"
+    ],
+    "UEFI/BIOS": [
+     "Redirects to sections"
+    ],
+    "Uefi": [
+     "Redirects from other capitalisations"
+    ],
+    "Uefi.org": [
+     "Redirects from .org domain names"
+    ],
+    "Unified Extensible Firmware Interface": [
+     "Redirects from moves",
+     "Redirects to acronyms",
+     "Redirects to initialisms"
+    ],
+    "Windows 8 secure boot": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "UEFI",
+   "wikidata": [
+    "Intel Boot Initiative",
+    "Extensible Firmware Interface",
+    "EFI",
+    "Unified EFI",
+    "UEFI",
+    "uefi-firmware"
+   ]
   }
  },
  "names": {
+  "/boot/initrd.img": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Initial ramdisk"
+  },
+  "Acpi error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "Acpi errors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "Advanced Configuration Power Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "Advanced Configuration and Power Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "AppArmour": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AppArmor"
+  },
+  "C state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "C. States": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "CPU sleep state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "CVE-2018-12126": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "CVE-2018-12127": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "CVE-2018-12130": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "CVE-2019-11091": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "CVE-2019-11135": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "Cc-NUMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-uniform memory access"
+  },
+  "Computer system power states": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "D state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "DMA remapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Input–output memory management unit"
+  },
+  "Fallout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from short names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Nuclear fallout"
+  },
+  "Foreshadow-NG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Foreshadow"
+  },
+  "Function Tracer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Ftrace"
+  },
+  "G state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "Global System Interrupt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "Global states": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "I/O memory management unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Input–output memory management unit"
+  },
+  "IBM Translation Control Entry": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Input–output memory management unit"
+  },
+  "Initcpio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Initial ramdisk"
+  },
+  "Initial RAM disks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Initial ramdisk"
+  },
+  "Initramfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Initial ramdisk"
+  },
+  "Initrd.img": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Initial ramdisk"
+  },
+  "KAISER": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms",
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Kernel page-table isolation"
+  },
+  "Kernel Address Isolation to have Side-channels Efficiently Removed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Kernel page-table isolation"
+  },
+  "KernelShark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ftrace"
+  },
+  "Microarchitectural Data Sampling Uncacheable Memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microarchitectural Fill Buffer Data Sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microarchitectural Load Port Data Sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microarchitectural Store Buffer Data Sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mkinitcpio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Initial ramdisk"
+  },
+  "Multimedia Timer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multimedia Timers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "High Precision Event Timer"
+  },
+  "Multiple APIC Description Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "NSA linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SELinux"
+  },
+  "NUMA architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NUMA-Q": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-uniform memory access"
+  },
+  "Non-Uniform Memory Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-uniform memory access"
+  },
+  "OSPM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "OSPM"
+  },
+  "Operating System-directed configuration and Power Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "P state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "Pivot root": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Initial ramdisk"
+  },
+  "Quick Resume": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "RIDL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Genetically modified insect"
+  },
+  "S state": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ACPI"
+  },
+  "Security-Enhanced Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SELinux"
+  },
+  "Security-Enhanced Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "SELinux"
+  },
+  "Standby": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Standby"
+  },
+  "TAA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Trans Australia Airlines"
+  },
+  "Trace-cmd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ftrace"
+  },
+  "Transactional Asynchronous Abort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Translation Control Entry": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Input–output memory management unit"
+  },
+  "ZombieLoad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microarchitectural Data Sampling"
+  },
+  "ZombieLoad 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "extensible firmware interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ia32_noexec": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -84,6 +1929,13 @@
   "noexec32": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "zombieloadattack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

@@ -1,5 +1,2463 @@
 {
  "articles": {
+  "9P (protocol)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>9P</b> (or the <b>Plan 9 Filesystem Protocol</b> or <b>Styx</b>) is a network protocol developed for the Plan 9 from Bell Labs distributed operating system as the means of connecting the components of a Plan 9 system. Files are key objects in Plan 9. They represent windows, network connections, processes, and almost anything else available in the operating system.",
+   "missing": false,
+   "qid": "Q1207141",
+   "redirects": {
+    "9P2000": [],
+    "9p2000": [],
+    "9pfs": [],
+    "Plan 9 Filesystem Protocol": [
+     "Redirects from long names"
+    ],
+    "Styx (protocol)": [],
+    "Styx protocol": [],
+    "Wikifs": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "9P (protocol)",
+   "wikidata": [
+    "Styx",
+    "Plan 9 File Service"
+   ]
+  },
+  "AXFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AXFS</b> (<b>Advanced XIP Filesystem</b>) is a compressed read-only file system for Linux, initially developed at Intel, and now maintained at Numonyx. It was designed to use execute in place (XIP) alongside compression aiming to reduce boot and program load times, while retaining a small memory footprint for embedded devices. This is achieved by mixing compressed and uncompressed pages in the same executable file. AXFS is free software licensed under the GPL.",
+   "missing": false,
+   "qid": "Q4655170",
+   "redirects": {},
+   "title": "AXFS",
+   "wikidata": [
+    "Advanced XIP Filesystem"
+   ]
+  },
+  "AdvFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AdvFS</b>, also known as <b>Tru64 UNIX Advanced File System</b>, is a file system developed in the late 1980s to mid-1990s by Digital Equipment Corporation for their  OSF/1 version of the Unix operating system (later Digital UNIX/Tru64 UNIX). In June 2008, it was released as free software under the GPL-2.0-only license. AdvFS has been used in high-availability systems where fast recovery from downtime is essential.",
+   "missing": false,
+   "qid": "Q2556329",
+   "redirects": {},
+   "title": "AdvFS",
+   "wikidata": []
+  },
+  "Advanced Disc Filing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Advanced Disc Filing System</b> (<b>ADFS</b>) is a computing file system unique to the Acorn computer range and RISC OS-based successors. Initially based on the rare Acorn Winchester Filing System, it was renamed to the Advanced Disc Filing System when support for floppy discs was added (using a WD1770 floppy disc controller) and on later 32-bit systems a variant of a PC-style floppy controller.",
+   "missing": false,
+   "qid": "Q379528",
+   "redirects": {
+    "Advanced Disk Filing System": []
+   },
+   "title": "Advanced Disc Filing System",
+   "wikidata": [
+    "ADFS"
+   ]
+  },
+  "Amiga Fast File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Amiga Fast File System</b> (abbreviated <b>AFFS</b>, or more commonly historically as <b>FFS</b>) is a file system used on the Amiga personal computer from the computer-manufacturer Commodore Int'l. The previous Amiga filesystem was never given a specific name and known originally simply as \"DOS\" or <i>AmigaDOS</i>. Upon the release of FFS and for purposes of differentiation, the original filesystem became retrospectively known as Amiga's <i>Old File System</i>, shortened OFS. The former file-system OFS, which was primarily designed for use with floppy disks, had been proving slow to keep up with hard drives of the era.",
+   "missing": false,
+   "qid": "Q370047",
+   "redirects": {
+    "Amiga FFS": []
+   },
+   "title": "Amiga Fast File System",
+   "wikidata": [
+    "Amiga FFS",
+    "FFS"
+   ]
+  },
+  "Amiga Old File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "On the Amiga, the <b>Old File System</b>, sometimes also called <i>Amiga File System</i>, was the filesystem for AmigaOS before the Amiga Fast File System. Even though it used 512-byte blocks, it reserved the first small portion of each block for metadata, leaving an actual data block capacity of 488 bytes per block. It wasn't very suitable for anything except floppy disks, and it was soon replaced.",
+   "missing": false,
+   "qid": "Q4746198",
+   "redirects": {},
+   "title": "Amiga Old File System",
+   "wikidata": [
+    "Amiga File System",
+    "Amiga OFS",
+    "OFS"
+   ]
+  },
+  "Andrew File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Andrew File System</b> (<b>AFS</b>) is a distributed file system which uses a set of trusted servers to present a homogeneous, location-transparent file name space to all the client workstations. It was developed by Carnegie Mellon University as part of the Andrew Project. Originally named \"Vice\", \"Andrew\" refers to Andrew Carnegie and Andrew Mellon. Its primary use is in distributed computing. It continues primarily as <b>OpenAFS</b>.",
+   "missing": false,
+   "qid": "Q504669",
+   "redirects": {
+    "Andrew FS": [],
+    "Andrew file system": [
+     "Redirects from other capitalisations"
+    ],
+    "OpenAFS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Openafs": [
+     "Redirects from other capitalisations"
+    ],
+    "Rlidwka": []
+   },
+   "title": "Andrew File System",
+   "wikidata": [
+    "AFS"
+   ]
+  },
+  "Apple File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apple File System</b> (<b>APFS</b>) is a proprietary file system developed and deployed by Apple Inc. for macOS Sierra (10.12.4) and later, iOS 10.3, tvOS 10.2, watchOS 3.2, and all versions of iPadOS. It aims to fix core problems of HFS+ (also called Mac OS Extended), APFS's predecessor, which had been in use since 1998. APFS is optimized for solid-state drive storage and supports encryption, snapshots, and improved handling of metadata integrity.",
+   "missing": false,
+   "qid": "Q24577174",
+   "redirects": {
+    "APFS": [
+     "Redirects from initialisms"
+    ],
+    "Apfs": [
+     "Redirects from initialisms",
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "Apple File System",
+   "wikidata": []
+  },
+  "Bcachefs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bcachefs</b> is a copy-on-write (COW) file system for Linux-based operating systems. It is intended to compete with the modern features of ZFS or Btrfs.",
+   "missing": false,
+   "qid": "Q60754748",
+   "redirects": {},
+   "title": "Bcachefs",
+   "wikidata": [
+    "bcachefs"
+   ]
+  },
+  "Be File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Be File System</b> (<b>BFS</b>) is the native file system for the BeOS. In the Linux kernel, it is referred to as \"BeFS\" to avoid confusion with Boot File System.",
+   "missing": false,
+   "qid": "Q812816",
+   "redirects": {
+    "BEFS": [],
+    "BeFS": [],
+    "BeOS File System": [],
+    "OpenBFS": []
+   },
+   "title": "Be File System",
+   "wikidata": [
+    "BeFS",
+    "Be_BFS",
+    "BFS"
+   ]
+  },
+  "Boot File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Boot File System</b> (named <b>BFS</b> on Linux, but <b>BFS</b> also refers to the Be File System) was used on UnixWare to store files necessary to its boot process.",
+   "missing": false,
+   "qid": "Q4943815",
+   "redirects": {},
+   "title": "Boot File System",
+   "wikidata": [
+    "BFS"
+   ]
+  },
+  "Btrfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Btrfs</b> (pronounced as \"better F S\", \"butter F S\", \"b-tree F S\", or \"B.T.R.F.S.\") is a computer storage format that combines a file system based on the copy-on-write (COW) principle with a logical volume manager (distinct from Linux's LVM), developed together. It was created by Chris Mason in 2007 for use in Linux, and since November 2013 (Linux 3.13), the file system's on-disk format has been declared stable in the Linux kernel.",
+   "missing": false,
+   "qid": "Q283820",
+   "redirects": {
+    "BTRFS": [
+     "Redirects from other capitalisations"
+    ],
+    "BTRfs": [
+     "Redirects from other capitalisations"
+    ],
+    "Better fs": [],
+    "Btfrs file system": [
+     "Redirects from alternative names",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "BtrFS": [
+     "Redirects from other capitalisations"
+    ],
+    "Butter fs": [],
+    "Copy-on-write B-tree": []
+   },
+   "title": "Btrfs",
+   "wikidata": [
+    "B-tree file system"
+   ]
+  },
+  "CHFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CHFS</b> is a file system developed at the Department of Software Engineering, University of Szeged, Hungary. It was the first open source flash memory-specific file system written for the NetBSD operating system.  Intended usage is over raw flash devices on embedded systems like ARM and MIPS, the filesystem is less suitable for use on consumer SSD (because consumer SSDs already make sure to not use the same physical blocks for writing modified data).",
+   "missing": false,
+   "qid": "Q5011127",
+   "redirects": {},
+   "title": "CHFS",
+   "wikidata": []
+  },
+  "CMS file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>CMS file system</b> is the native file system of IBM's Conversational Monitor System (CMS), a component of VM. It was the only file system for CMS until the introduction of the CMS Shared File System (SFS) with VM/SP.",
+   "missing": false,
+   "qid": "Q28057095",
+   "redirects": {
+    "Minidisk (CMS)": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "CMS file system",
+   "wikidata": []
+  },
+  "Ceph (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ceph</b> (pronounced <span></span>) is a free and open-source software-defined storage platform that provides object storage, block storage, and file storage built on a common distributed cluster foundation. Ceph provides distributed operation without a single point of failure and scalability to the exabyte level. Since version 12 (Luminous), Ceph does not rely on any conventional filesystem and directly manages HDDs and SSDs with its own storage backend BlueStore and can expose a POSIX filesystem.",
+   "missing": false,
+   "qid": "Q4035967",
+   "redirects": {
+    "Ceph (Storage)": [
+     "Redirects from other capitalisations"
+    ],
+    "Ceph (file system)": [
+     "Redirects to sections"
+    ],
+    "Ceph (storage platform)": [],
+    "Ceph (storage)": [
+     "Redirects from moves"
+    ],
+    "Ceph FS": [
+     "Redirects to sections"
+    ],
+    "Ceph File System": [
+     "Redirects to sections"
+    ],
+    "Ceph distributed file system": [],
+    "Ceph.io": [],
+    "CephFS": [
+     "Redirects to sections"
+    ],
+    "Cephfs": [
+     "Redirects to sections"
+    ],
+    "RADOS": [
+     "Redirects to sections"
+    ],
+    "RADOS Block Device": [
+     "Redirects to sections"
+    ],
+    "RADOS block device": [
+     "Redirects to sections"
+    ],
+    "RBD (software)": [
+     "Redirects to sections"
+    ],
+    "Rbd (software)": [
+     "Redirects to sections"
+    ],
+    "Reliable Autonomic Distributed Object Store": [
+     "Redirects to sections"
+    ],
+    "Reliable autonomic distributed object store": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Ceph (software)",
+   "wikidata": []
+  },
+  "Coda (file system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coda</b> is a distributed file system developed as a research project at Carnegie Mellon University since 1987 under the direction of Mahadev Satyanarayanan. It descended directly from an older version of Andrew File System (AFS-2) and offers many similar features. The InterMezzo file system was inspired by Coda.",
+   "missing": false,
+   "qid": "Q663456",
+   "redirects": {},
+   "title": "Coda (file system)",
+   "wikidata": []
+  },
+  "Cramfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>compressed ROM/RAM file system</b> (or <b>cramfs</b>) is a free (GPL'ed) read-only Linux file system designed for simplicity and space-efficiency. It is mainly used in embedded and small-footprint systems.",
+   "missing": false,
+   "qid": "Q747406",
+   "redirects": {
+    "CRAMFS": [
+     "Redirects from other capitalisations"
+    ],
+    "CramFS": [
+     "Redirects from other capitalisations"
+    ],
+    "Mkcramfs": []
+   },
+   "title": "Cramfs",
+   "wikidata": [
+    "compressed ROM file system"
+   ]
+  },
+  "CrossDOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CrossDOS</b> is a file system handler for accessing FAT formatted media on Amiga computers. It was bundled with AmigaOS 2.1 and later. Its function was to allow working with disks formatted for PCs and Atari STs (and others). In the 1990s it became a commonly used method of file exchange between Amiga systems and other platforms.",
+   "missing": false,
+   "qid": "Q4036695",
+   "redirects": {},
+   "title": "CrossDOS",
+   "wikidata": []
+  },
+  "Debugfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>debugfs</b> is a special file system available in the Linux kernel since version 2.6.10-rc3. It was written by Greg Kroah-Hartman.",
+   "missing": false,
+   "qid": "Q5248644",
+   "redirects": {
+    "Debugfs (Linux kernel)": []
+   },
+   "title": "Debugfs",
+   "wikidata": []
+  },
+  "Disc Filing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Disc Filing System</b> (DFS) is a computer file system developed by Acorn Computers, initially as an add-on to the Eurocard-based Acorn System 2.",
+   "missing": false,
+   "qid": "Q5281381",
+   "redirects": {
+    "Acorn DFS": [],
+    "Disk Filing System": []
+   },
+   "title": "Disc Filing System",
+   "wikidata": []
+  },
+  "ECryptfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>eCryptfs</b> (<i>enterprise cryptographic filesystem</i>) is a package of disk encryption software for Linux. Its implementation is a POSIX-compliant filesystem-level encryption layer, aiming to offer functionality similar to that of GnuPG at the operating system level, and has been part of the Linux kernel since version 2.6.19.",
+   "missing": false,
+   "qid": "Q1103264",
+   "redirects": {
+    "Ecryptfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ECryptfs",
+   "wikidata": [
+    "Enterprise Cryptographic Filesystem"
+   ]
+  },
+  "EROFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EROFS</b> (<b>Enhanced Read-Only File System</b>) is a modern immutable (read-only) file system for the Linux kernel. It was initially proposed by Huawei to address the performance and memory-use limitations of SquashFS on Android smartphones. It is now maintained by an international open-source file system community.",
+   "missing": false,
+   "qid": "Q59684144",
+   "redirects": {
+    "Enhanced Read-Only File System": []
+   },
+   "title": "EROFS",
+   "wikidata": [
+    "Enhanced Read-Only File System"
+   ]
+  },
+  "EXOFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EXOFS</b> (formerly known as <b>OSDFS</b>) is an object-based file system implemented on top of an external object store.\nIts name stands for \"EXtended Object File System\" referring to its use of ext2-based metadata\nand object storage devices.",
+   "missing": false,
+   "qid": "Q5324701",
+   "redirects": {},
+   "title": "EXOFS",
+   "wikidata": []
+  },
+  "Episode filesystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Episode</b> is a POSIX compliant file system most commonly known for its use in DCE/DFS file servers. It was designed to achieve the goals of portability, scaling, and to make more efficient use of available system bandwidth. It used a variety of methods to achieve these goals, one of which was its use of metadata logging, designed to enhance the file system's performance.",
+   "missing": false,
+   "qid": "Q5383555",
+   "redirects": {},
+   "title": "Episode filesystem",
+   "wikidata": []
+  },
+  "ExFAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>exFAT</b> (<b>Extensible File Allocation Table</b>) is a file system optimized for flash memory such as USB flash drives and SD cards, that was introduced by Microsoft in 2006. exFAT was proprietary until 28 August 2019, when Microsoft published its specification. Microsoft owns patents on several elements of its design.",
+   "missing": false,
+   "qid": "Q306233",
+   "redirects": {
+    "EXFAT": [
+     "Redirects from miscapitalisations"
+    ],
+    "ExFAT BPB": [
+     "Redirects to sections"
+    ],
+    "ExFAT EBPB": [
+     "Redirects to sections"
+    ],
+    "ExFAT file system": [
+     "Redirects from alternative names"
+    ],
+    "ExFAT filesystem": [
+     "Redirects from alternative names"
+    ],
+    "ExFat": [
+     "Redirects from other capitalisations"
+    ],
+    "Exfat": [
+     "Redirects from miscapitalisations"
+    ],
+    "Extended File Allocation Table": [],
+    "Extensible File Allocation Table": [],
+    "FAT 64": [
+     "Redirects from incorrect names",
+     "Redirects from misspellings"
+    ],
+    "FAT-64": [
+     "Redirects from incorrect names",
+     "Redirects from misspellings"
+    ],
+    "FAT64": [
+     "Redirects from incorrect names",
+     "Redirects from misspellings"
+    ],
+    "Fat64": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "ExFAT",
+   "wikidata": [
+    "Extended File Allocation Table",
+    "Extended FAT"
+   ]
+  },
+  "Ext2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ext2</b>, or <b>second extended file system</b>, is a file system for the Linux kernel.  It was initially designed by French software developer Rémy Card as a replacement for the extended file system (ext). Having been designed according to the same principles as the Berkeley Fast File System from BSD, it was the first commercial-grade filesystem for Linux.",
+   "missing": false,
+   "qid": "Q283527",
+   "redirects": {
+    "E2FS": [],
+    "E2compr": [
+     "Redirects from merges",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "E2fs": [],
+    "EXT2FS": [],
+    "Ext2IFS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Ext2fs": [],
+    "Second extended file system": [],
+    "Second extended filesystem": []
+   },
+   "title": "Ext2",
+   "wikidata": [
+    "second extended filesystem"
+   ]
+  },
+  "Ext3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ext3</b>, or <b>third extended filesystem</b>, is a journaled file system that is commonly used with the Linux kernel. It used to be the default file system for many popular Linux distributions but generally has been supplanted by its successor version ext4. The main advantage of ext3 over its predecessor, ext2, is journaling, which improves reliability and eliminates the need to check the file system after an unclean or improper shutdown.",
+   "missing": false,
+   "qid": "Q283390",
+   "redirects": {
+    "E3FS": [],
+    "E3fs": [],
+    "EXT3FS": [],
+    "Ext 3": [],
+    "Ext-3": [],
+    "Ext3 filesystem": [],
+    "Ext3fs": [],
+    "Ext3grep": [],
+    "Third extended filesystem": []
+   },
+   "title": "Ext3",
+   "wikidata": [
+    "third extended filesystem"
+   ]
+  },
+  "Ext4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ext4</b> (<b>fourth extended filesystem</b>) is a journaling file system for Linux, developed as the successor to ext3.",
+   "missing": false,
+   "qid": "Q283827",
+   "redirects": {
+    "EXT4": [
+     "Redirects from other capitalisations"
+    ],
+    "Ext4 filesystem": [],
+    "Ext4fs": [],
+    "Fourth extended filesystem": []
+   },
+   "title": "Ext4",
+   "wikidata": [
+    "fourth extended filesystem"
+   ]
+  },
+  "Extended file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>extended file system</b>, or <b>ext</b>, was implemented in April 1992 as the first file system created specifically for the Linux kernel. Although ext is not a specific file system name, it has been succeeded by ext2, ext3, and ext4. It has metadata structure inspired by traditional Unix File System principles, and was designed by Rémy Card to overcome certain limitations of the MINIX file system. It was the first implementation that used the virtual file system (VFS), for which support was added in the Linux kernel in version 0.96c, and it could handle file systems up to 2 gigabytes (GB) in size.",
+   "missing": false,
+   "qid": "Q1045719",
+   "redirects": {
+    "Ext (file system)": [
+     "Redirects to related topics"
+    ],
+    "Ext (filesystem)": [
+     "Redirects to related topics"
+    ],
+    "Ext partition": [],
+    "ExtFS": [],
+    "Extended filesystem": [],
+    "Extfs": []
+   },
+   "title": "Extended file system",
+   "wikidata": [
+    "ext",
+    "first extended file system",
+    "ext1",
+    "extended filesystem"
+   ]
+  },
+  "Extent File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Extent File System</b> (<b>EFS</b>) is an older extent-based file system used in IRIX releases prior to version 5.3. It has been superseded by XFS.",
+   "missing": false,
+   "qid": "Q4038462",
+   "redirects": {
+    "EFS (IRIX)": []
+   },
+   "title": "Extent File System",
+   "wikidata": [
+    "EFS"
+   ]
+  },
+  "F2FS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>F2FS</b> (<b>Flash-Friendly File System</b>) is a flash file system initially developed by Samsung Electronics for the Linux kernel.",
+   "missing": false,
+   "qid": "Q1442119",
+   "redirects": {
+    "F 2 F S": [],
+    "F 2F S": [],
+    "F 2FS": [],
+    "F.2.F.S.": [],
+    "F2 F S": [],
+    "F2 FS": [],
+    "F2F S": [],
+    "F2fs": [],
+    "F3S": [],
+    "FFFS": [],
+    "Flash Friendly File System": [],
+    "Flash Friendly File-System": [],
+    "Flash Friendly Filesystem": [],
+    "Flash-Friendly File System": [],
+    "Flash-Friendly File-System": [],
+    "Flash-Friendly Filesystem": [],
+    "Flashfriendly File system": [],
+    "Flashfriendly File-system": [],
+    "Flashfriendly Filesystem": []
+   },
+   "title": "F2FS",
+   "wikidata": [
+    "Flash-Friendly File System"
+   ]
+  },
+  "File Allocation Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>File Allocation Table</b> (<b>FAT</b>) is a file system developed for personal computers and was the default file system for the DOS and Windows 9x operating systems. Originally developed in 1977 for use on floppy disks, it was adapted for use on hard disks and other devices. The increase in disk drive capacity over time drove modifications to the design that resulted in new versions: FAT12, FAT16, FAT32, and exFAT.",
+   "missing": false,
+   "qid": "Q190167",
+   "redirects": {
+    "10-bit FAT": [
+     "Redirects to embedded anchors"
+    ],
+    "10-bit FAT cluster": [
+     "Redirects to sections"
+    ],
+    "10-bit File Allocation Table": [
+     "Redirects to embedded anchors"
+    ],
+    "12-bit FAT": [
+     "Redirects to embedded anchors"
+    ],
+    "12-bit FAT cluster": [
+     "Redirects to embedded anchors"
+    ],
+    "12-bit File Allocation Table": [
+     "Redirects to embedded anchors"
+    ],
+    "16-bit FAT": [
+     "Redirects to embedded anchors"
+    ],
+    "16-bit FAT cluster": [
+     "Redirects to embedded anchors"
+    ],
+    "16-bit File Allocation Table": [
+     "Redirects to embedded anchors"
+    ],
+    "28-bit FAT": [
+     "Redirects to embedded anchors"
+    ],
+    "28-bit FAT cluster": [
+     "Redirects to embedded anchors"
+    ],
+    "28-bit File Allocation Table": [
+     "Redirects to embedded anchors"
+    ],
+    "32-bit FAT": [
+     "Redirects to embedded anchors"
+    ],
+    "32-bit FAT cluster": [
+     "Redirects to embedded anchors"
+    ],
+    "32-bit File Allocation Table": [
+     "Redirects to embedded anchors"
+    ],
+    "8-bit FAT": [
+     "Redirects to embedded anchors"
+    ],
+    "8-bit FAT cluster": [
+     "Redirects to sections"
+    ],
+    "8-bit File Allocation Table": [
+     "Redirects to embedded anchors"
+    ],
+    "BIGDOS": [
+     "Redirects from alternative names",
+     "Redirects to embedded anchors"
+    ],
+    "BPB 4.0": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB 4.1": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB 7.1": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB CHS number of heads": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB CHS physical sectors per track": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB CHS sectors per track": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB logical sector size": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB media ID": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB media descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB media descriptor byte": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB number of heads": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB physical sectors per track": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB sector size": [
+     "Redirects to embedded anchors"
+    ],
+    "BPB sectors per track": [
+     "Redirects to embedded anchors"
+    ],
+    "BigFAT": [
+     "Redirects from alternative names",
+     "Redirects to embedded anchors"
+    ],
+    "BigFAT (file system)": [
+     "Redirects from alternative names",
+     "Redirects to embedded anchors"
+    ],
+    "DELWATCH file deletion date": [
+     "Redirects to embedded anchors"
+    ],
+    "DELWATCH file deletion time": [
+     "Redirects to embedded anchors"
+    ],
+    "DELWATCH file last modification date": [
+     "Redirects to embedded anchors"
+    ],
+    "DELWATCH file last modification time": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 2.0 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 2.11 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 3.0 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 3.2 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 3.31 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 3.31 Large File System": [
+     "Redirects from alternative names",
+     "Redirects to embedded anchors"
+    ],
+    "DOS 3.4 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 3.4 EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 4.0 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 4.0 EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 4.1 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 4.1 EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 7.1 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 7.1 BPB file system name": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 7.1 BPB file system type": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 7.1 EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 7.1 EBPB file system name": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS 7.1 EBPB file system type": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "DOS file system": [
+     "Redirects from alternative names"
+    ],
+    "DOS filesystem": [
+     "Redirects from alternative names"
+    ],
+    "Design of the FAT file system": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "EA DATA. SF": [
+     "Redirects to sections"
+    ],
+    "EBPB 3.4": [
+     "Redirects to embedded anchors"
+    ],
+    "EBPB file system name": [
+     "Redirects to embedded anchors"
+    ],
+    "EBPB file system type": [
+     "Redirects to embedded anchors"
+    ],
+    "ECMA 107": [
+     "Redirects to related topics"
+    ],
+    "ECMA-107": [
+     "Redirects to related topics"
+    ],
+    "Ecma-107": [
+     "Redirects to related topics"
+    ],
+    "Extended FDC Descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "Extended FDC descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "FASTFAT": [
+     "Redirects to related topics"
+    ],
+    "FASTFAT.SYS": [
+     "Redirects to related topics"
+    ],
+    "FAT (10 bits)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (10-bit)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (12 bits)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (12-bit)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (16 bits)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (16-bit)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (28 bits)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (28-bit)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (32 bits)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (32-bit)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (8 bits)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (8-bit)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT (File Allocation Table)": [],
+    "FAT (data structure)": [
+     "Redirects to sections"
+    ],
+    "FAT (filesystem)": [
+     "Redirects from acronyms",
+     "Redirects from other disambiguation"
+    ],
+    "FAT (reserved sectors)": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT 12": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "FAT 16": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "FAT 32": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "FAT ACCDATE": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT EOC marker": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT FS info sector": [
+     "Redirects to sections"
+    ],
+    "FAT FS information sector": [
+     "Redirects to sections"
+    ],
+    "FAT ID": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT ID byte": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT IHC OEM label": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT IHC label": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT LFN": [
+     "Redirects to related topics"
+    ],
+    "FAT LFN support": [
+     "Redirects to related topics"
+    ],
+    "FAT OEM label": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT OEM name": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT SAVENAME": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT access rights": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT architecture": [
+     "Redirects from alternative names"
+    ],
+    "FAT area": [
+     "Redirects to sections"
+    ],
+    "FAT attributes": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT boot sector": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT cluster": [
+     "Redirects to sections"
+    ],
+    "FAT cluster 0": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT cluster 0 entry": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT cluster 1": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT cluster 1 entry": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT clusters": [
+     "Redirects from plurals",
+     "Redirects to sections"
+    ],
+    "FAT data cluster": [
+     "Redirects to sections"
+    ],
+    "FAT data clusters": [
+     "Redirects from plurals",
+     "Redirects to sections"
+    ],
+    "FAT data region": [
+     "Redirects to sections"
+    ],
+    "FAT deleted file name first character": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT design": [
+     "Redirects from alternative names"
+    ],
+    "FAT directory entry": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT directory password": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT directory table": [
+     "Redirects to sections"
+    ],
+    "FAT end-of-chain marker": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT extended attributes": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT extended file attributes": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file access date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file access rights": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file attribute": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file attributes": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file creation date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file creation milliseconds": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file creation time": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file deletion date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file deletion time": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file fragmentation": [
+     "Redirects to related topics"
+    ],
+    "FAT file last access date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file last modification date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file last modification time": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file modification date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file modification time": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file password": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file record size": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT file system": [
+     "Redirects from alternative names"
+    ],
+    "FAT file system info sector": [
+     "Redirects to sections"
+    ],
+    "FAT file system information sector": [
+     "Redirects to sections"
+    ],
+    "FAT filesystem": [
+     "Redirects from alternative names"
+    ],
+    "FAT filesystem info sector": [
+     "Redirects to sections"
+    ],
+    "FAT filesystem information sector": [
+     "Redirects to sections"
+    ],
+    "FAT format": [
+     "Redirects to related topics"
+    ],
+    "FAT fragmentation": [
+     "Redirects to related topics"
+    ],
+    "FAT implementation": [
+     "Redirects from alternative names"
+    ],
+    "FAT info sector": [
+     "Redirects to sections"
+    ],
+    "FAT information sector": [
+     "Redirects to sections"
+    ],
+    "FAT internals": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "FAT long file name": [
+     "Redirects to related topics"
+    ],
+    "FAT long file name support": [
+     "Redirects to related topics"
+    ],
+    "FAT long filename": [
+     "Redirects from modifications",
+     "Redirects to related topics"
+    ],
+    "FAT long filename support": [
+     "Redirects from modifications",
+     "Redirects to related topics"
+    ],
+    "FAT media ID": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT media descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT media descriptor byte": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT on-disk format": [
+     "Redirects to related topics"
+    ],
+    "FAT partition": [
+     "Redirects to related topics"
+    ],
+    "FAT partition label": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT password": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT patent": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "FAT pending delete file deletion date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT pending delete file deletion time": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT pending delete file last modification date": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT pending delete file last modification time": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT record size": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT region": [
+     "Redirects to sections"
+    ],
+    "FAT reserved sectors": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT reserved sectors area": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT reserved sectors region": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT root directory": [
+     "Redirects to sections"
+    ],
+    "FAT root directory area": [
+     "Redirects to sections"
+    ],
+    "FAT root directory region": [
+     "Redirects to sections"
+    ],
+    "FAT spec": [
+     "Redirects to related topics"
+    ],
+    "FAT specification": [
+     "Redirects from alternative names"
+    ],
+    "FAT structure": [
+     "Redirects to sections"
+    ],
+    "FAT technical design": [
+     "Redirects from alternative names"
+    ],
+    "FAT technical specifications": [
+     "Redirects to related topics"
+    ],
+    "FAT volume": [
+     "Redirects from alternative names"
+    ],
+    "FAT+": [
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "FAT-12": [
+     "Redirects from misspellings",
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "FAT-16": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "FAT-32": [
+     "Redirects from acronyms",
+     "Redirects from misspellings",
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "FAT12": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "FAT12 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT12 EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT12 architecture": [
+     "Redirects from alternative names"
+    ],
+    "FAT12 design": [
+     "Redirects from alternative names"
+    ],
+    "FAT12 file system": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT12 filesystem": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT12 implementation": [
+     "Redirects from alternative names"
+    ],
+    "FAT12 internals": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "FAT12 partition": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "FAT12 spec": [
+     "Redirects from alternative names"
+    ],
+    "FAT12 specification": [
+     "Redirects from alternative names"
+    ],
+    "FAT12 volume": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "FAT16 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT16 EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT16 architecture": [
+     "Redirects from alternative names"
+    ],
+    "FAT16 design": [
+     "Redirects from alternative names"
+    ],
+    "FAT16 file system": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16 filesystem": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16 implementation": [
+     "Redirects from alternative names"
+    ],
+    "FAT16 internals": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "FAT16 partition": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "FAT16 spec": [
+     "Redirects from alternative names"
+    ],
+    "FAT16 specification": [
+     "Redirects from alternative names"
+    ],
+    "FAT16 volume": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16+": [
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "FAT16B": [
+     "Redirects to sections"
+    ],
+    "FAT16B BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT16B EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT16B file system": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16B filesystem": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16B partition": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "FAT16B volume": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16X": [
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "FAT16X file system": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16X filesystem": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT16X partition": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "FAT16X volume": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT32": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "FAT32 BPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT32 EBPB": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT32 architecture": [
+     "Redirects from alternative names"
+    ],
+    "FAT32 design": [
+     "Redirects from alternative names"
+    ],
+    "FAT32 file system": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT32 filesystem": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT32 implementation": [
+     "Redirects from alternative names"
+    ],
+    "FAT32 internals": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "FAT32 partition": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "FAT32 partition label": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT32 spec": [
+     "Redirects from alternative names"
+    ],
+    "FAT32 specification": [
+     "Redirects from alternative names"
+    ],
+    "FAT32 volume": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT32+": [
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "FAT32B": [
+     "Redirects to embedded anchors"
+    ],
+    "FAT32B+": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "FAT32X": [
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "FAT32X file system": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT32X filesystem": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT32X partition": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "FAT32X volume": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "FAT8": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "FATPLUS": [
+     "Redirects from misspellings",
+     "Redirects to sections"
+    ],
+    "FATX": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "FATX16": [
+     "Redirects to sections"
+    ],
+    "FATX32": [
+     "Redirects to sections"
+    ],
+    "FDC Descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "FDC Extended Descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "FDC descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "FDC extended descriptor": [
+     "Redirects to embedded anchors"
+    ],
+    "FS info sector": [
+     "Redirects to sections"
+    ],
+    "FS information sector": [
+     "Redirects to sections"
+    ],
+    "Fat12": [
+     "Redirects from other capitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Fat16": [
+     "Redirects from other capitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Fat32": [
+     "Redirects from other capitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "File Allocation Table (variants)": [
+     "Redirects to embedded anchors"
+    ],
+    "File Allocation Table historical evolution": [
+     "Redirects to embedded anchors"
+    ],
+    "File Allocation Tables": [
+     "Redirects from plurals"
+    ],
+    "File Allocation table historical evolution": [
+     "Redirects from moves"
+    ],
+    "File allocation table": [
+     "Redirects from other capitalisations"
+    ],
+    "File allocation table (data structure)": [
+     "Redirects to sections"
+    ],
+    "File allocation table (file system)": [
+     "Redirects from alternative names"
+    ],
+    "Final FAT16": [],
+    "ISO 9293": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "ISO/IEC 9293": [
+     "Redirects to related topics"
+    ],
+    "Logical sectored FAT": [
+     "Redirects to sections"
+    ],
+    "Logical sectoring": [
+     "Redirects to sections"
+    ],
+    "Microsoft FAT Patent": [
+     "Redirects to sections"
+    ],
+    "Microsoft FAT Patents": [
+     "Redirects to sections"
+    ],
+    "Microsoft FAT patents": [
+     "Redirects to sections"
+    ],
+    "NOVOLTRK": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "OEM label (boot sector)": [
+     "Redirects to embedded anchors"
+    ],
+    "OEM name (boot sector)": [
+     "Redirects to embedded anchors"
+    ],
+    "OS/2 Super FAT": [
+     "Redirects from modifications",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "OS/2 Super-FAT": [
+     "Redirects from modifications",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "OS/2 SuperFAT": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "PCFS": [],
+    "VFAT": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "VFAT LFN": [
+     "Redirects to related topics"
+    ],
+    "VFAT LFN support": [
+     "Redirects to related topics"
+    ],
+    "VFAT design": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "VFAT directory entries": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "VFAT directory entry": [
+     "Redirects to related topics"
+    ],
+    "VFAT long file name": [
+     "Redirects to related topics"
+    ],
+    "VFAT long file name support": [
+     "Redirects to related topics"
+    ],
+    "VFAT long filename": [
+     "Redirects from modifications",
+     "Redirects to related topics"
+    ],
+    "VFAT long filename support": [
+     "Redirects from modifications",
+     "Redirects to related topics"
+    ],
+    "VFAT patent": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Vfat": [
+     "Redirects from other capitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Virtual FAT": [
+     "Redirects to sections"
+    ],
+    "Virtual File Allocation Table": [
+     "Redirects to embedded anchors",
+     "Redirects to subtopics"
+    ],
+    "XFAT": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "XTAF": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "File Allocation Table",
+   "wikidata": [
+    "FAT",
+    "VFAT"
+   ]
+  },
+  "Files-11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Files-11</b> is the file system used in the RSX-11, IAS, and OpenVMS operating systems from Digital Equipment Corporation. It supports record-oriented I/O, remote network access, and file versioning.  The original ODS-1 layer is a flat file system; the ODS-2 version is a hierarchical file system, with support for access control lists.",
+   "missing": false,
+   "qid": "Q4038737",
+   "redirects": {
+    "Files 11": [],
+    "Logical name": [],
+    "Logical names": [],
+    "ODS-1": [
+     "Redirects to related topics"
+    ],
+    "ODS-1 (file system)": [
+     "Redirects to related topics"
+    ],
+    "ODS-1 (filesystem)": [
+     "Redirects to related topics"
+    ],
+    "ODS-2": [
+     "Redirects to related topics"
+    ],
+    "ODS-2 (file system)": [
+     "Redirects to related topics"
+    ],
+    "ODS-2 (filesystem)": [
+     "Redirects to related topics"
+    ],
+    "ODS-5": [],
+    "ODS-5 (file system)": [
+     "Redirects to related topics"
+    ],
+    "ODS-5 (filesystem)": [
+     "Redirects to related topics"
+    ],
+    "OpenVMS Filesystem": [],
+    "OpenVMS filesystem": []
+   },
+   "title": "Files-11",
+   "wikidata": [
+    "ODS-1",
+    "ODS-5"
+   ]
+  },
+  "Fossil (file system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fossil</b> is the default file system in Plan 9 from Bell Labs.  It serves the network protocol 9P and runs as a user space daemon, like most Plan 9 file servers.  Fossil is different from most other file systems due to its snapshot/archival feature.  It can take snapshots of the entire file system on command or automatically (at a user-set interval).  These snapshots can be kept on the Fossil partition as long as disk space allows; if the partition fills up then old snapshots will be removed to free up disk space.  A snapshot can also be saved permanently to Venti.  Fossil and Venti are typically installed together.",
+   "missing": false,
+   "qid": "Q11681908",
+   "redirects": {
+    "Fossil file system": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Fossil (file system)",
+   "wikidata": []
+  },
+  "Fusion-io NVMFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "SanDisk/Fusion-io's NVMFS file system, formerly known as <i>Direct File System</i> (DFS), accesses flash memory via a virtual flash storage layer instead of using the traditional block layer API. This file system has two main novel features. First, it lays out files directly in a very large virtual storage address space. Second, it leverages the virtual flash storage layer to perform block allocations and atomic updates. As a result, NVMFS performs better and is much simpler than a traditional Unix file system with similar functionalities. Additionally, this approach avoids the log-on-log performance issues triggered by log-structured file systems. Microbenchmark results show that NVMFS can deliver 94,000 I/O operations per second (IOPS) for direct reads and 71,000 IOPS for direct writes with the virtualized flash storage layer on top of a first-generation Fusion-io ioDrive. For direct access performance, NVMFS is consistently better than ext3 on the same platform, sometimes by 20%. For buffered access performance, NVMFS is also consistently better than ext3, and sometimes by over 149%. Application benchmarks show that NVMFS outperforms ext3 by 7% to 250% while requiring less CPU power. Additionally, I/O latency is lower with NVMFS compared to ext3.",
+   "missing": false,
+   "qid": "Q19605494",
+   "redirects": {
+    "NVMFS": []
+   },
+   "title": "Fusion-io NVMFS",
+   "wikidata": []
+  },
+  "GFS2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>Global File System 2</b> (<b>GFS2</b>) is a shared-disk file system for Linux computer clusters. GFS2 allows all members of a cluster to have direct concurrent access to the same shared block storage, in contrast to distributed file systems which distribute data throughout the cluster. GFS2 can also be used as a local file system on a single computer.",
+   "missing": false,
+   "qid": "Q5486715",
+   "redirects": {
+    "Global File System": [],
+    "Global File System (Red Hat)": [],
+    "Global File System 2": [],
+    "Global File System Two": [],
+    "Global File System two": [],
+    "Global Filesystem 2": [],
+    "Global file system 2": [],
+    "Global file system two": [],
+    "Global filesystem 2": []
+   },
+   "title": "GFS2",
+   "wikidata": []
+  },
+  "GPFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GPFS</b> (<b>General Parallel File System</b>, brand name <b>IBM Storage Scale</b> and previously <b>IBM Spectrum Scale</b>) is a high-performance clustered file system software developed by IBM. It can be deployed in shared-disk or shared-nothing distributed parallel modes, or a combination of these. It is used by many of the world's largest commercial companies, as well as some of the supercomputers on the Top 500 List.",
+   "missing": false,
+   "qid": "Q2389927",
+   "redirects": {
+    "General Parallel File System": [],
+    "IBM General Parallel File System": [
+     "Redirects from moves"
+    ],
+    "IBM Spectrum Scale": [
+     "Redirects from moves"
+    ],
+    "IBM Storage Scale": [],
+    "Spectrum Scale": [],
+    "Vesta File System": []
+   },
+   "title": "GPFS",
+   "wikidata": [
+    "GPFS"
+   ]
+  },
+  "Gluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gluster Inc.</b> (formerly known as Z RESEARCH) was a software company that provided an open source platform for scale-out public and private cloud storage. The company was privately funded and headquartered in Sunnyvale, California, with an engineering center in Bangalore, India. Gluster was funded by Nexus Venture Partners and Index Ventures. Gluster was acquired by Red Hat on October 7, 2011.",
+   "missing": false,
+   "qid": "Q12014467",
+   "redirects": {
+    "GlusterFS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Glusterfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Gluster",
+   "wikidata": [
+    "The GNU Cluster Distribution",
+    "Gluster, Inc.",
+    "Z RESEARCH",
+    "Z RESEARCH Inc"
+   ]
+  },
+  "HFS Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HFS Plus</b> or <b>HFS+</b> (also known as <b>Mac OS Extended</b> or <b>HFS Extended</b>) is a journaling file system developed by Apple Inc.  It replaced the Hierarchical File System (HFS) as the primary file system of Apple computers with the 1998 release of Mac OS 8.1.  HFS+ continued as the primary Mac OS X file system until it was itself replaced with the Apple File System (APFS), released with macOS High Sierra in 2017. HFS+ is also one of the formats supported by the iPod digital music player. In 2026, macOS Golden Gate officially deprecated encrypted HFS+ in favor of encrypted APFS.",
+   "missing": false,
+   "qid": "Q1071337",
+   "redirects": {
+    "Apple HFS Plus": [
+     "Redirects from alternative names"
+    ],
+    "Apple HFS+": [
+     "Redirects from alternative names"
+    ],
+    "Apple Hierarchical File System Plus": [
+     "Redirects from alternative names"
+    ],
+    "Apple Macintosh HFS Plus": [
+     "Redirects from alternative names"
+    ],
+    "Apple Macintosh HFS+": [
+     "Redirects from alternative names"
+    ],
+    "Apple Macintosh Hierarchical File System Plus": [
+     "Redirects from alternative names"
+    ],
+    "HFS plus": [
+     "Redirects from other capitalisations"
+    ],
+    "HFS+": [],
+    "HFSJ": [],
+    "HFSPlus": [
+     "Redirects from modifications"
+    ],
+    "HFSX": [],
+    "Hfs+": [],
+    "Hfsplus": [],
+    "Hierarchical File System Plus": [],
+    "Mac OS Extended": [],
+    "Mac OS Extended (journaled)": [],
+    "Mac OS X extended journaled": [],
+    "Macintosh HFS Plus": [
+     "Redirects from alternative names"
+    ],
+    "Macintosh HFS+": [
+     "Redirects from alternative names"
+    ],
+    "Macintosh Hierarchical File System Plus": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "HFS Plus",
+   "wikidata": [
+    "HFS+",
+    "Mac OS Extended",
+    "HFS Extended",
+    "Hierarchical File System Plus"
+   ]
+  },
+  "Hierarchical File System (Apple)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hierarchical File System</b> (<b>HFS</b>) is a proprietary file system developed by Apple Inc. for use in computer systems running Mac OS. Originally designed for use on floppy and hard disks, it can also be found on read-only media such as CD-ROMs. HFS is also referred to as <b>Mac OS Standard</b> (or <b>HFS Standard</b>), while its successor, HFS Plus, is also called Mac OS Extended (or HFS Extended).",
+   "missing": false,
+   "qid": "Q1058465",
+   "redirects": {
+    "Apple HFS": [
+     "Redirects from alternative names"
+    ],
+    "Apple Hierarchical File System": [
+     "Redirects from alternative names"
+    ],
+    "Apple Macintosh HFS": [
+     "Redirects from alternative names"
+    ],
+    "Apple Macintosh Hierarchical File System": [
+     "Redirects from alternative names"
+    ],
+    "HFS (Apple)": [
+     "Redirects from abbreviations"
+    ],
+    "HFS (Macintosh)": [
+     "Redirects from abbreviations"
+    ],
+    "Hierarchical File System (Macintosh)": [
+     "Redirects from alternative names"
+    ],
+    "Hierarchical file system (Apple)": [
+     "Redirects from other capitalisations"
+    ],
+    "Mac OS Standard": [],
+    "Macintosh HFS": [
+     "Redirects from alternative names"
+    ],
+    "Macintosh Hierarchical File System": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Hierarchical File System (Apple)",
+   "wikidata": [
+    "HFS"
+   ]
+  },
+  "Hierarchical File System (IBM MVS)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "IBM's <b>Hierarchical File System</b> (<b>HFS</b>) is a POSIX-style hierarchical file system for the MVS/ESA/SP through z/OS operating systems.",
+   "missing": false,
+   "qid": "Q28451968",
+   "redirects": {
+    "HFS (IBM)": [
+     "Redirects from abbreviations"
+    ],
+    "Hierarchical File System (IBM)": [],
+    "Hierarchical file system (IBM MVS)": [
+     "Redirects from other capitalisations"
+    ],
+    "IBM HFS": [],
+    "Z/OS HFS": [],
+    "Z/OS Hierarchical File System": []
+   },
+   "title": "Hierarchical File System (IBM MVS)",
+   "wikidata": [
+    "HFS"
+   ]
+  },
+  "High Performance File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HPFS</b> (<b>High Performance File System</b>) is a file system created specifically for the OS/2 operating system to improve upon the limitations of the FAT file system. It was written by Gordon Letwin and others at Microsoft and added to OS/2 version 1.2, at that time still a joint undertaking of Microsoft and IBM, and released in 1988.",
+   "missing": false,
+   "qid": "Q127319",
+   "redirects": {
+    "HPFS (IBM)": [
+     "Redirects from alternative names"
+    ],
+    "HPFS (OS/2)": [
+     "Redirects from alternative names"
+    ],
+    "HPFS (file system)": [
+     "Redirects from abbreviations"
+    ],
+    "HPFS (filesystem)": [
+     "Redirects from abbreviations"
+    ],
+    "HPFS 386": [],
+    "HPFS filesystem": [],
+    "HPFS386": [],
+    "IBM HPFS": [],
+    "IBM HPFS 386": [],
+    "IBM HPFS386": [],
+    "IBM OS/2 High Performance File System": [],
+    "OS/2 HPFS": [],
+    "OS/2 HPFS 386": [],
+    "OS/2 HPFS386": [],
+    "OS/2 High Performance File System": [],
+    "PINBALL.SYS": [
+     "Redirects from filenames"
+    ],
+    "Pinball (file system)": [
+     "Redirects from former names"
+    ]
+   },
+   "title": "High Performance File System",
+   "wikidata": [
+    "HPFS"
+   ]
+  },
+  "High Throughput File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>High Throughput File System</b> (HTFS) is a journaling file system that was used by SCO OpenServer. The filesystem format is like that of an older SCO filesystem, the Extended Acer Filesystem (EAFS), but designed to be somewhat more future-proof.",
+   "missing": false,
+   "qid": "Q5757272",
+   "redirects": {
+    "HTFS": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "High Throughput File System",
+   "wikidata": [
+    "HTFS"
+   ]
+  },
+  "ISO 9660": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ISO 9660</b> (also known as <b>ECMA-119</b>, or on Windows as <b>CDFS</b>) is a file system for optical disc media. The file system is an international standard available from the International Organization for Standardization (ISO). Since the specification is publicly available, implementations have been written for many operating systems.",
+   "missing": false,
+   "qid": "Q815645",
+   "redirects": {
+    ".cdfs": [],
+    "Adaptec Romeo": [
+     "Redirects from alternative names"
+    ],
+    "Apple ISO 9660 Extensions": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Apple ISO9660 Extensions": [],
+    "Bootable CD": [],
+    "Bootable CD-ROM": [],
+    "Bootable cd": [],
+    "CD-ROM Ad Hoc Advisory committee": [
+     "Redirects to related topics"
+    ],
+    "CDfs": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from alternative names",
+     "Redirects with history"
+    ],
+    "DIN ISO 9660": [
+     "Redirects from alternative names"
+    ],
+    "ECMA-119": [
+     "Redirects from alternative names"
+    ],
+    "El Torito (CD-ROM standard)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "El Torito Bootable CD Specification": [
+     "Redirects from alternative names"
+    ],
+    "El Torito boot": [
+     "Redirects from alternative names"
+    ],
+    "El Torito bootable CD": [
+     "Redirects to related topics"
+    ],
+    "El Torito booting": [
+     "Redirects from alternative names"
+    ],
+    "El Torito specification": [
+     "Redirects from alternative names"
+    ],
+    "HSGP (file system)": [
+     "Redirects to related topics"
+    ],
+    "HSGP (filesystem)": [
+     "Redirects to related topics"
+    ],
+    "HSGP (standard)": [
+     "Redirects to related topics"
+    ],
+    "High Sierra (computer term)": [],
+    "High Sierra (file system)": [
+     "Redirects from alternative names"
+    ],
+    "High Sierra (filesystem)": [
+     "Redirects from alternative names"
+    ],
+    "High Sierra CD-ROM": [
+     "Redirects from alternative names"
+    ],
+    "High Sierra CD-ROM file format": [
+     "Redirects from incorrect names"
+    ],
+    "High Sierra CD-ROM file system": [
+     "Redirects from alternative names"
+    ],
+    "High Sierra CD-ROM filesystem": [
+     "Redirects from alternative names"
+    ],
+    "High Sierra Format": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "High Sierra Group": [],
+    "High Sierra Group Proposal": [
+     "Redirects to related topics"
+    ],
+    "High Sierra May 28th file format": [
+     "Redirects to related topics"
+    ],
+    "High Sierra May 28th format": [
+     "Redirects to related topics"
+    ],
+    "High Sierra file system": [
+     "Redirects from alternative names"
+    ],
+    "High Sierra filesystem": [
+     "Redirects from alternative names"
+    ],
+    "High Sierra format": [
+     "Redirects from other capitalisations"
+    ],
+    "IBM El Torito": [
+     "Redirects from alternative names"
+    ],
+    "IS 9660": [
+     "Redirects from alternative names"
+    ],
+    "ISO 9660 Level 1": [
+     "Redirects to related topics"
+    ],
+    "ISO 9660 Level 2": [
+     "Redirects to related topics"
+    ],
+    "ISO 9660 Level 3": [
+     "Redirects to related topics"
+    ],
+    "ISO 9660 Level 4": [
+     "Redirects to related topics"
+    ],
+    "ISO 9660 file system": [],
+    "ISO 9660 image": [],
+    "ISO 9660 v2": [
+     "Redirects to related topics"
+    ],
+    "ISO 9660:1988": [
+     "Redirects to related topics"
+    ],
+    "ISO 9660:1999": [
+     "Redirects to related topics"
+    ],
+    "ISO-9660": [
+     "Redirects from alternative hyphenations"
+    ],
+    "ISO9660": [],
+    "Iso9660": [],
+    "JIS X 0606": [
+     "Redirects to related topics"
+    ],
+    "JIS X 0606:1998": [
+     "Redirects to related topics"
+    ],
+    "Joliet (ISO 9660 Extension)": [],
+    "Joliet (file system)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Joliet file system": [
+     "Redirects from modifications"
+    ],
+    "NISO CD-ROM file system": [
+     "Redirects to related topics"
+    ],
+    "NISO CD-ROM filesystem": [
+     "Redirects to related topics"
+    ],
+    "NISO CD-ROM format": [
+     "Redirects to related topics"
+    ],
+    "NISO Z39.60": [
+     "Redirects to related topics"
+    ],
+    "Phoenix El Torito": [
+     "Redirects from alternative names"
+    ],
+    "RRIP": [],
+    "Rock Ridge": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Rock Ridge Interchange Protocol": [],
+    "Rock Ridge file system": [],
+    "Rock Ridge filesystem": [],
+    "Rock ridge": [
+     "Redirects from other capitalisations"
+    ],
+    "RockRidge": [],
+    "Rockridge file system": [],
+    "Rockridge filesystem": [],
+    "Romeo (file system)": [
+     "Redirects from short names"
+    ],
+    "Romeo (filesystem)": [
+     "Redirects from short names"
+    ],
+    "Romeo file system": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SUSP": [],
+    "System Use Sharing Protocol": [],
+    "TRANS.TBL": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Z39.60": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ISO 9660",
+   "wikidata": [
+    "CDFS",
+    "ECMA-119"
+   ]
+  },
+  "JFFS2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Journalling Flash File System version 2</b> or <b>JFFS2</b> is a log-structured file system for use with flash memory devices. It is the successor to JFFS.  JFFS2 has been included into the Linux kernel since September 23, 2001, when it was merged into the Linux kernel mainline as part of the kernel version 2.4.10 release. JFFS2 is also available for a few bootloaders, like Das U-Boot, Open Firmware, the eCos RTOS, the RTEMS RTOS, and the RedBoot. Most prominent usage of the JFFS2 comes from OpenWrt.",
+   "missing": false,
+   "qid": "Q1330453",
+   "redirects": {
+    "Erase Block Summary": [
+     "Redirects to sections"
+    ],
+    "Jffs2": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JFFS2",
+   "wikidata": []
+  },
+  "JFS (file system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Journaled File System</b> (<b>JFS</b>) is a 64-bit journaling file system created by IBM. There are versions for AIX, OS/2, eComStation, ArcaOS and Linux operating systems. The latter is available as free software under the terms of the GNU General Public License (GPL). HP-UX has another, different filesystem named JFS that is actually an OEM version of Veritas Software's VxFS.",
+   "missing": false,
+   "qid": "Q1455872",
+   "redirects": {
+    "IBM Journaled File System": [],
+    "IBM Journaled File System 2 (JFS2)": [],
+    "JFS file system": [
+     "Redirects from modifications"
+    ],
+    "JFS2": [],
+    "Journaled File System": []
+   },
+   "title": "JFS (file system)",
+   "wikidata": [
+    "JFS"
+   ]
+  },
+  "Kernfs (BSD)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the Berkeley Software Distribution (BSD) and its descendants, <b>kernfs</b> is a pseudo file system that provides access to information on the currently running kernel.  The file system itself and its content are dynamically generated when the operating system is booted, and the kernfs is often mounted at the <span>/kern</span> directory.  As a result of its nature, kernfs does not consist of actual files on a storage device, allowing instead processes to retrieve system information by accessing virtual files.",
+   "missing": false,
+   "qid": "Q18393015",
+   "redirects": {},
+   "title": "Kernfs (BSD)",
+   "wikidata": []
+  },
+  "Log-structured File System (BSD)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Log-Structured File System</b> (or <b>LFS</b>) is an implementation of a log-structured file system (a concept originally proposed and implemented by John Ousterhout), originally developed for BSD.  It was removed from FreeBSD and OpenBSD; the NetBSD implementation was nonfunctional until work leading up to the 4.0 release made it viable again as a production file system.",
+   "missing": false,
+   "qid": "Q17146566",
+   "redirects": {
+    "Log-structured File System (NetBSD)": []
+   },
+   "title": "Log-structured File System (BSD)",
+   "wikidata": [
+    "LFS",
+    "BSD-LFS"
+   ]
+  },
+  "LogFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LogFS</b> is a Linux log-structured and scalable flash file system, intended for use on large devices of flash memory. It is written by Jörn Engel and in part sponsored by the CE Linux Forum.",
+   "missing": false,
+   "qid": "Q849005",
+   "redirects": {},
+   "title": "LogFS",
+   "wikidata": []
+  },
+  "Lustre (file system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lustre</b> is a type of parallel distributed file system, generally used for large-scale cluster computing. The name Lustre is a portmanteau word derived from Linux and cluster. Lustre file system software is available under the GNU General Public License (version 2 only) and provides high performance file systems for computer clusters ranging in size from small workgroup clusters to large-scale, multi-site systems. Since June 2005, Lustre has consistently been used by at least half of the top ten, and more than 60 of the top 100 fastest supercomputers in the world,\nincluding the world's No. 1 ranked TOP500 supercomputer in November 2022, Frontier, as well as previous top supercomputers such as Fugaku, \nTitan and Sequoia.",
+   "missing": false,
+   "qid": "Q1877782",
+   "redirects": {
+    "Cluster File Systems": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Cluster File Systems, Inc": [],
+    "Cluster File Systems, Inc.": [],
+    "ClusterFS": []
+   },
+   "title": "Lustre (file system)",
+   "wikidata": []
+  },
+  "MINIX file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Minix file system</b> is the native file system of the Minix operating system. It was written by Andrew S. Tanenbaum in the 1980s and aimed to replicate the structure of the Unix File System while omitting complex features, and was intended to be a teaching aid. It largely fell out of favour among Linux users by 1994 due to the popularity of other filesystems—most notably ext2—and its lack of features, including limited partition sizes and filename length limits.",
+   "missing": false,
+   "qid": "Q685924",
+   "redirects": {
+    "Minix file system": [
+     "Redirects from other capitalisations"
+    ],
+    "Minix fs": [],
+    "Minixfs": []
+   },
+   "title": "MINIX file system",
+   "wikidata": []
+  },
+  "Macintosh File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Macintosh File System</b> (<b>MFS</b>) is a volume format (or disk file system) created by Apple Computer for storing files on 400K floppy disks. MFS was introduced with the original Apple Macintosh computer in January 1984.",
+   "missing": false,
+   "qid": "Q4043554",
+   "redirects": {
+    "MFSLives": []
+   },
+   "title": "Macintosh File System",
+   "wikidata": [
+    "MFS"
+   ]
+  },
+  "NILFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NILFS</b> or <b>NILFS2</b> (<i><b>N</b>ew <b>I</b>mplementation of a <b>L</b>og-structured <b>F</b>ile <b>S</b>ystem</i>) is a log-structured file system implementation for the Linux kernel. It was developed by Nippon Telegraph and Telephone Corporation (NTT) CyberSpace Laboratories and a community from all over the world. NILFS was released under the terms of the GNU General Public License (GPL).",
+   "missing": false,
+   "qid": "Q3334447",
+   "redirects": {
+    "NILFS2": [],
+    "Nilfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NILFS",
+   "wikidata": [
+    "New Implementation of a Log-structured File System"
+   ]
+  },
+  "NOVA (filesystem)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>NOVA</b> (<i>non-volatile memory accelerated</i>) file system is an open-source, log-structured file system for byte-addressable persistent memory (for example non-volatile dual in-line memory module (NVDIMM) and 3D XPoint DIMMs) for Linux.",
+   "missing": false,
+   "qid": "Q45981072",
+   "redirects": {},
+   "title": "NOVA (filesystem)",
+   "wikidata": [
+    "NOVA filesystem"
+   ]
+  },
+  "NTFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NT File System</b> (<b>NTFS</b>) is a proprietary journaling file system developed by Microsoft in the 1990s.",
+   "missing": false,
+   "qid": "Q183205",
+   "redirects": {
+    "$MFT": [
+     "Redirects from technical names"
+    ],
+    "Ahead NTFSREAD": [],
+    "Alternate Data Stream": [
+     "Redirects to sections"
+    ],
+    "Alternate Data Streams": [
+     "Redirects to sections"
+    ],
+    "Alternate Data Streams (ADS)": [
+     "Redirects to sections"
+    ],
+    "Alternate data stream": [
+     "Redirects to sections"
+    ],
+    "Alternate data streams": [
+     "Redirects to sections"
+    ],
+    "Avira NTFS4DOS": [],
+    "Compact (computing)": [
+     "Redirects to sections"
+    ],
+    "Master File Table": [
+     "Redirects to sections"
+    ],
+    "N.T.F.S.": [],
+    "NT File System": [],
+    "NTFS Compression": [
+     "Redirects to sections"
+    ],
+    "NTFS compression": [
+     "Redirects to sections"
+    ],
+    "NTFS file system": [],
+    "NTFS for Linux": [
+     "Redirects to sections"
+    ],
+    "NTFS for Mac": [
+     "Redirects to sections"
+    ],
+    "NTFS4DOS": [],
+    "NTFSREAD": [],
+    "Nero NTFSREAD": [],
+    "New Technology File System": [
+     "Redirects to initialisms"
+    ],
+    "New Technology FileSystem": [],
+    "Ntfs": [
+     "Redirects from other capitalisations"
+    ],
+    "Zone.Identifier": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "NTFS",
+   "wikidata": [
+    "New Technology File System"
+   ]
+  },
+  "Nasan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Nasan</b> Clustered File System is a shared disk file system created by the company DataPlow. Nasan software enables high-speed access to shared files located on shared, storage area network (SAN)-attached storage devices by utilizing the high-performance, scalable data transfers inherent to storage area networks and the manageability of network attached storage (NAS).",
+   "missing": false,
+   "qid": "Q6966597",
+   "redirects": {},
+   "title": "Nasan",
+   "wikidata": []
+  },
+  "NetWare File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, the <b>NetWare File System</b> (<b>NWFS</b>) was a file system based on a heavily optimized, journal-based FAT file system. It was used in the Novell NetWare network operating system. It was the only file system for all volumes in NetWare versions 2.x, 3.x and 4.x, and the default and only file system for the SYS: volume continuing through version 5.x. Novell developed two varieties of NWFS:",
+   "missing": false,
+   "qid": "Q6998349",
+   "redirects": {
+    "NWFS": [],
+    "NWFS 286": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "NWFS 386": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "NWFS format": [
+     "Redirects to related topics"
+    ],
+    "NWFS on-disk format": [
+     "Redirects to related topics"
+    ],
+    "NetWare File System 286": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "NetWare File System 386": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "NetWare Turbo FAT": [
+     "Redirects to related topics"
+    ],
+    "NetWare Turbo File Allocation Table": [
+     "Redirects to related topics"
+    ],
+    "NetWare file system": [
+     "Redirects from other capitalisations"
+    ],
+    "Netware file system": [
+     "Redirects from other capitalisations"
+    ],
+    "Novell NWFS": [
+     "Redirects to related topics"
+    ],
+    "Novell NWFS 286": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Novell NWFS 386": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Novell NetWare File System": [
+     "Redirects to related topics"
+    ],
+    "Novell NetWare File System 286": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Novell NetWare File System 386": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Novell NetWare Turbo FAT": [
+     "Redirects to related topics"
+    ],
+    "Novell NetWare Turbo File Allocation Table": [
+     "Redirects to related topics"
+    ],
+    "Novell TTS": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Novell Transaction Tracking System": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Novell Turbo FAT": [
+     "Redirects to related topics"
+    ],
+    "Novell Turbo File Allocation Table": [
+     "Redirects to related topics"
+    ],
+    "TTS (NetWare)": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "TTS (Novell)": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Transaction Tracking System": [
+     "Redirects to embedded anchors",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Turbo FAT": [
+     "Redirects to related topics"
+    ],
+    "Turbo FAT index": [
+     "Redirects to related topics"
+    ],
+    "Turbo File Allocation Table": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "NetWare File System",
+   "wikidata": [
+    "NWFS"
+   ]
+  },
   "Network File System": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -49,15 +2507,2067 @@
     "NFS",
     "nfs:"
    ]
+  },
+  "Next3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Next3</b> is a journaling file system for Linux based on ext3 which adds snapshots support, yet retains compatibility to the ext3 on-disk format. Next3 is implemented as open-source software, licensed under the GPL license.",
+   "missing": false,
+   "qid": "Q4045318",
+   "redirects": {},
+   "title": "Next3",
+   "wikidata": []
+  },
+  "Non-Volatile File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-Volatile File System</b> (<b>NVFS</b>) is a flash memory file system introduced in the release of Palm's Personal Digital Assistant handheld models Tungsten T5, Tungsten E2, Palm TX, Z22, Treo 650/700/680/755p, and Palm Centro.",
+   "missing": false,
+   "qid": "Q1961646",
+   "redirects": {
+    "NVFS": [
+     "Redirects from initialisms"
+    ],
+    "NVFS File System": []
+   },
+   "title": "Non-Volatile File System",
+   "wikidata": []
+  },
+  "Novell Storage Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Novell Storage Services</b> (<b>NSS</b>) is a file system used by the Novell NetWare network operating system. Support for NSS was introduced in 2004 to SUSE Linux via low-level network NCPFS protocol. It has some unique features that make it especially useful for setting up shared volumes on a file server in a local area network.",
+   "missing": false,
+   "qid": "Q579538",
+   "redirects": {
+    "NSS (NetWare)": [],
+    "NSS (Novell)": [],
+    "Novell NSS": []
+   },
+   "title": "Novell Storage Services",
+   "wikidata": []
+  },
+  "OCFS2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The Oracle Cluster File System (<b>OCFS</b>, in its second version <b>OCFS2</b>) is a shared-disk file system developed by Oracle Corporation and released under the GNU General Public License. The first version of OCFS was developed with the main focus to accommodate Oracle's database management system that used cluster computing. Because of that it was not a POSIX-compliant file system. With version 2 the POSIX features were included.",
+   "missing": false,
+   "qid": "Q1433184",
+   "redirects": {
+    "OCFS": [],
+    "Ocfs2": [
+     "Redirects from other capitalisations"
+    ],
+    "Oracle Cluster File System": [],
+    "Oracle Cluster File System Release 2": []
+   },
+   "title": "OCFS2",
+   "wikidata": []
+  },
+  "OMFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oral and maxillofacial surgery</b> (<b>OMFS</b>) is a surgical speciality focusing on reconstructive surgery of the face, facial trauma surgery, the mouth, head and neck, and jaws, as well as facial plastic surgery including cleft lip and cleft palate surgery and rhinoplasty.",
+   "missing": false,
+   "qid": "Q504033",
+   "redirects": {
+    "Christoph Leitner": [],
+    "Cranio-Maxillofacial surgery": [],
+    "Cranio-maxillofacial surgeon": [],
+    "Cranio-maxillofacial surgery": [],
+    "Craniomax": [],
+    "Craniomaxillofacial": [],
+    "Craniomaxillofacial surgeon": [],
+    "Craniomaxillofacial surgery": [],
+    "Exodontist": [],
+    "Exodontistry": [],
+    "Exodontists": [],
+    "Face doctor": [],
+    "Face surgeon": [],
+    "Face surgery": [],
+    "Facial reconstruction": [],
+    "Facial surgeon": [],
+    "Facial surgery": [],
+    "Facio-maxillary surgery": [],
+    "Faciomaxillary": [],
+    "Faciomaxillary surgeon": [],
+    "Faciomaxillary surgery": [],
+    "Facsmax": [],
+    "Maxfac": [],
+    "Maxfack": [],
+    "Maxfacs": [],
+    "Maxfax": [],
+    "Maxillo-facial": [],
+    "Maxillo-facial surgery": [],
+    "Maxillofacial": [],
+    "Maxillofacial Surgery": [],
+    "Maxillofacial surgeon": [],
+    "Maxillofacial surgery": [],
+    "OMFS": [
+     "Redirects from initialisms"
+    ],
+    "ORAL SURGERY": [
+     "Redirects from other capitalisations"
+    ],
+    "Oral Surgery": [
+     "Redirects from other capitalisations"
+    ],
+    "Oral and Craniomaxillofacial": [],
+    "Oral and Craniomaxillofacial surgery": [],
+    "Oral and Maxillofacial Surgery": [
+     "Redirects from other capitalisations"
+    ],
+    "Oral and maxillofacial surgeon": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from common nouns",
+     "Redirects from merges"
+    ],
+    "Oral and maxillofacial surgeons": [],
+    "Oral surgeon": [],
+    "Oral surgery": [],
+    "Oral surgical procedures": [],
+    "Surgery, oral": [],
+    "Surgical Dentistry": []
+   },
+   "title": "Oral and maxillofacial surgery",
+   "wikidata": [
+    "oral surgery",
+    "surgery, oral",
+    "maxillofacial and oral surgery",
+    "Oral & Maxillofacial Surgery"
+   ]
+  },
+  "OrangeFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OrangeFS</b> is an open-source parallel file system, the next generation of Parallel Virtual File System (PVFS).  A parallel file system is a type of distributed file system that distributes file data across multiple servers and provides for concurrent access by multiple tasks of a parallel application.  OrangeFS was designed for use in large-scale cluster computing and is used by companies, universities, national laboratories and similar sites worldwide.",
+   "missing": false,
+   "qid": "Q17073339",
+   "redirects": {},
+   "title": "OrangeFS",
+   "wikidata": []
+  },
+  "OverlayFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OverlayFS</b> is a union mount filesystem implementation for Linux. It combines multiple different underlying mount points into one, resulting in a single directory structure that contains underlying files and sub-directories from all sources. Common applications overlay a read/write partition over a read-only partition, such as with LiveCDs and IoT devices with limited flash memory write cycles.",
+   "missing": false,
+   "qid": "Q18215953",
+   "redirects": {
+    "Overlayfs": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "OverlayFS",
+   "wikidata": []
+  },
+  "Procfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>proc filesystem</b> (<b>procfs</b>) is a special filesystem in Unix-like operating systems that presents information about processes and other system information in a hierarchical file-like structure, providing a more convenient and standardized method for dynamically accessing process data held in the kernel than traditional tracing methods or direct access to kernel memory. Typically, it is mapped to a mount point named <i>/proc</i> at boot time. The proc file system acts as an interface to internal data structures about running processes in the kernel. In Linux, it can also be used to obtain information about the kernel and to change certain kernel parameters at runtime (sysctl).",
+   "missing": false,
+   "qid": "Q285091",
+   "redirects": {
+    "/proc": [
+     "Redirects from alternative names"
+    ],
+    "/proc/": [
+     "Redirects from alternative names"
+    ],
+    "/proc/cpuinfo": [],
+    "/proc/meminfo": [],
+    "/proc/modules": [],
+    "Cpuinfo": [],
+    "Proc file system": [
+     "Redirects from alternative names"
+    ],
+    "Proc filesystem": [],
+    "Slabinfo": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Procfs",
+   "wikidata": []
+  },
+  "Professional File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Professional File System</b> is a filesystem originally developed commercially for the Amiga, now distributed on Aminet with a 4-clause BSD license. It is a compatible successor of <b>AmiFileSafe</b> (AFS), with an emphasis on added reliability and speed compared to standard Amiga filesystems. It also features multi-user abilities like the older MuFS.",
+   "missing": false,
+   "qid": "Q7247965",
+   "redirects": {
+    "PFS3": []
+   },
+   "title": "Professional File System",
+   "wikidata": [
+    "PFS",
+    "pfs3"
+   ]
+  },
+  "QNX4FS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QNX4FS</b> is an extent-based file system used by the QNX4 and QNX6 operating systems.",
+   "missing": false,
+   "qid": "Q7265501",
+   "redirects": {
+    "QNX 4 File System": [],
+    "QNX 4 Filesystem": [],
+    "QNX 4 file system": [],
+    "QNX 4 filesystem": [],
+    "QNX4 FS": [],
+    "QNX4 File System": [],
+    "QNX4 Filesystem": [],
+    "QNX4 file system": [],
+    "QNX4 filesystem": [],
+    "Qnx4fs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "QNX4FS",
+   "wikidata": []
+  },
+  "ReFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Resilient File System</b> (<b>ReFS</b>), codenamed \"Protogon\", is a Microsoft proprietary file system introduced with Windows Server 2012 with the intent of becoming the \"next generation\" file system after NTFS.",
+   "missing": false,
+   "qid": "Q1445119",
+   "redirects": {
+    "Protagon": [],
+    "Protogon": [],
+    "Protogon (file system)": [],
+    "REFS": [
+     "Redirects from miscapitalisations"
+    ],
+    "ReFSUtil": [],
+    "ReFs": [],
+    "Refs": [],
+    "Refsutil": [],
+    "Refsutil.exe": [],
+    "Resilient File System": []
+   },
+   "title": "ReFS",
+   "wikidata": [
+    "Resilient File System",
+    "Protogon",
+    "Microsoft ReFS"
+   ]
+  },
+  "Reiser4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Reiser4</b> is a computer file system, successor to the ReiserFS file system, developed from scratch by Namesys and sponsored by DARPA as well as Linspire. Reiser4 was named after its former lead developer Hans Reiser. As of 2021, the Reiser4 patch set is still being maintained, but according to Phoronix, it is unlikely to be merged into mainline Linux without corporate backing.",
+   "missing": false,
+   "qid": "Q2293002",
+   "redirects": {
+    "NinaFS": [],
+    "ReiserFS4": [],
+    "ReiserV4": []
+   },
+   "title": "Reiser4",
+   "wikidata": []
+  },
+  "Romfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ROMFS</b> (Read-Only Memory File System) is a minimal, read-only computing file system designed for storing files in read-only memory, particularly in Electrically Erasable Programmable Read-Only Memory (EEPROM) or similar ROM media. Due to its small size and straightforward design, it's commonly used in devices where system resources are limited. It's a part of the Linux Kernel since version 2.1.21 and can be implemented on other Unix-like systems with appropriate support.",
+   "missing": false,
+   "qid": "Q16963448",
+   "redirects": {
+    "ROMFS": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Romfs",
+   "wikidata": [
+    "romfs",
+    "Read Only Memory filesystem"
+   ]
+  },
+  "Server Message Block": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Server Message Block</b> (<b>SMB</b>) is a communication protocol used to share files, printers, serial ports, and miscellaneous communications between nodes on a network. On Windows, the SMB implementation consists of two Windows services: \"Server\" (ID: <code>LanmanServer</code>) and \"Workstation\" (ID: <code>LanmanWorkstation</code>). It uses NTLM or Kerberos protocols for user authentication. It also provides an authenticated inter-process communication (IPC) mechanism.",
+   "missing": false,
+   "qid": "Q857655",
+   "redirects": {
+    "CIFS": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "CIFS protocol": [],
+    "CIFS/SMB": [],
+    "Cifs": [
+     "Redirects from initialisms",
+     "Redirects from miscapitalisations",
+     "Redirects to sections"
+    ],
+    "Common Internet File System": [
+     "Redirects from technical names",
+     "Redirects to initialisms",
+     "Redirects to sections"
+    ],
+    "Microsoft windows network": [],
+    "OpLocks": [],
+    "Oplock": [],
+    "Oplocks": [
+     "Redirects from abbreviations",
+     "Redirects from colloquial names",
+     "Redirects to sections"
+    ],
+    "Opportunistic Locking": [],
+    "Opportunistic locking": [],
+    "Port 445": [],
+    "SMB protocol": [],
+    "SMB/CIFS": [
+     "Redirects from incorrect names",
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "SMBFS": [
+     "Redirects from initialisms",
+     "Redirects from more specific names",
+     "Redirects from technical names",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "SMBv1": [
+     "Redirects from abbreviations",
+     "Redirects from alternative names",
+     "Redirects to sections",
+     "Redirects to systematic names"
+    ],
+    "Server message block": [
+     "Redirects from other capitalisations"
+    ],
+    "Smb://": []
+   },
+   "title": "Server Message Block",
+   "wikidata": [
+    "SMB",
+    "Common Internet File System",
+    "CIFS"
+   ]
+  },
+  "Smart File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Smart File System</b> (<b>SFS</b>) is a journaling filesystem used on Amiga computers and AmigaOS-derived operating systems (though some support also exists for IBM PC compatibles).  It is designed for performance, scalability and integrity, offering improvements over standard Amiga filesystems as well as some special or unique features.",
+   "missing": false,
+   "qid": "Q1054031",
+   "redirects": {},
+   "title": "Smart File System",
+   "wikidata": [
+    "SFS"
+   ]
+  },
+  "SquashFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Squashfs</b> is a compressed read-only file system for Linux. Squashfs compresses files, inodes and directories, and supports block sizes from 4 KiB up to 1 MiB for greater compression. Several compression algorithms are supported. Squashfs is also the name of free software, licensed under the GPL, for accessing Squashfs filesystems.",
+   "missing": false,
+   "qid": "Q389314",
+   "redirects": {
+    ".sfs": [],
+    "Mksquashfs": [],
+    "Squash FS": [],
+    "Squashfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SquashFS",
+   "wikidata": []
+  },
+  "StegFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>StegFS</b> is a free steganographic file system for Linux based on the ext2 filesystem. It is licensed under the GPL. It was principally developed by Andrew D. McDonald and Markus G. Kuhn, who developed versions 1.0.0 to 1.1.4.",
+   "missing": false,
+   "qid": "Q7606654",
+   "redirects": {
+    "Stegfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "StegFS",
+   "wikidata": []
+  },
+  "Sysfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>sysfs</b> is a pseudo file system provided by the Linux kernel that exports information about various kernel subsystems, hardware devices, and associated device drivers from the kernel's device model to user space through virtual files.  In addition to providing information about various devices and kernel subsystems, exported virtual files are also used for their configuration.",
+   "missing": false,
+   "qid": "Q1932562",
+   "redirects": {
+    "/sys": [],
+    "/sys/": [],
+    "Driverfs": []
+   },
+   "title": "Sysfs",
+   "wikidata": []
+  },
+  "TiVo Media File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The MFS or <b>Media File System</b> is a proprietary file system used on TiVo hard drives for fault tolerant real-time recording of live TV.",
+   "missing": false,
+   "qid": "Q18394556",
+   "redirects": {
+    "Tivo Media File System": [
+     "Redirects from moves"
+    ],
+    "Tivo's Media File System": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "TiVo Media File System",
+   "wikidata": [
+    "MFS",
+    "Media File System"
+   ]
+  },
+  "Tmpfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>tmpfs</b> (short for <i>temporary file system</i>) is a temporary file storage paradigm implemented in many Unix-like operating systems.  It is intended to appear as a mounted file system, but data is stored in volatile memory rather than on a persistent storage device.",
+   "missing": false,
+   "qid": "Q285946",
+   "redirects": {
+    "Ramfs": [
+     "Redirects to sections"
+    ],
+    "SHMFS": [],
+    "Shmfs": [],
+    "TMPFS": [
+     "Redirects from other capitalisations"
+    ],
+    "Temporary filesystem": [],
+    "Tmp fs": [
+     "Redirects from other capitalisations"
+    ],
+    "TmpFS": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Tmpfs",
+   "wikidata": []
+  },
+  "Transaction-Safe FAT File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Transaction-Safe FAT File System</b> (<b>TFAT</b>) and <b>Transaction-Safe Extended FAT File System</b> (<b>TexFAT</b>) refer to two file systems used in Microsoft products to provide transaction-safety for data stored on a disk. The goal is to reduce the risk of data loss in cases of power loss or unexpected removal of the drive. The latter problem has become more common with the spread of USB drives.",
+   "missing": false,
+   "qid": "Q3503424",
+   "redirects": {
+    "TFAT": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "TFAT file system": [
+     "Redirects to sections"
+    ],
+    "TFAT filesystem": [
+     "Redirects to sections"
+    ],
+    "TFAT12": [
+     "Redirects to sections"
+    ],
+    "TFAT12 file system": [
+     "Redirects to sections"
+    ],
+    "TFAT12 filesystem": [
+     "Redirects to sections"
+    ],
+    "TFAT16": [
+     "Redirects to sections"
+    ],
+    "TFAT16 file system": [
+     "Redirects to sections"
+    ],
+    "TFAT16 filesystem": [
+     "Redirects to sections"
+    ],
+    "TFAT32": [
+     "Redirects to sections"
+    ],
+    "TFAT32 file system": [
+     "Redirects to sections"
+    ],
+    "TFAT32 filesystem": [
+     "Redirects to sections"
+    ],
+    "TexFAT": [
+     "Redirects to sections"
+    ],
+    "TexFAT file system": [
+     "Redirects to sections"
+    ],
+    "TexFAT filesystem": [
+     "Redirects to sections"
+    ],
+    "Transaction-Safe Extended FAT File System": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Transaction-Safe Extended File Allocation Table": [
+     "Redirects from long names",
+     "Redirects to sections"
+    ],
+    "Transaction-Safe File Allocation Table": [
+     "Redirects from long names",
+     "Redirects to sections"
+    ],
+    "Transaction-safe Extended FAT": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe Extended FAT file system": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe Extended FAT filesystem": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe FAT": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Transaction-safe FAT file system": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Transaction-safe FAT filesystem": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Transaction-safe exFAT": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe exFAT file system": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe exFAT filesystem": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe extended FAT": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe extended FAT file system": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Transaction-safe extended FAT filesystem": [
+     "Redirects from modifications",
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Transaction-Safe FAT File System",
+   "wikidata": [
+    "TFAT"
+   ]
+  },
+  "Tux3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tux3</b> is an open-source versioning filesystem created by Daniel Phillips. He introduced the filesystem as a public replacement for his Tux2 filesystem which had encountered licensing issues due to the filing of several patents. Phillips had previously created the Htree directory indexing system which eventually became an official feature of ext3. The technical details of Tux3 were first publicized in an email on 23 July 2008.",
+   "missing": false,
+   "qid": "Q17087716",
+   "redirects": {},
+   "title": "Tux3",
+   "wikidata": []
+  },
+  "UBIFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UBIFS</b> (<b>UBI File System</b>, more fully <b>Unsorted Block Image File System</b>) is a flash file system for unmanaged flash memory devices.\nUBIFS works on top of an UBI (unsorted block image) layer, which is itself on top of a memory technology device (MTD) layer.\nThe file system is developed by Nokia engineers with help of the University of Szeged, Hungary. Development began in earnest in 2007, with the first stable release made to Linux kernel 2.6.27 in October 2008.",
+   "missing": false,
+   "qid": "Q1018125",
+   "redirects": {
+    "Unsorted Block Images": [
+     "Redirects to sections"
+    ],
+    "Unsorted block images": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "UBIFS",
+   "wikidata": [
+    "Unsorted Block Image File System",
+    "UBI File System"
+   ]
+  },
+  "UnionFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unionfs</b> is a filesystem service for Linux, FreeBSD and NetBSD which implements a union mount for other file systems. It allows files and directories of separate file systems, known as branches, to be transparently overlaid, forming a single coherent file system. Contents of directories which have the same path within the merged branches will be seen together in a single merged directory, within the new, virtual filesystem.",
+   "missing": false,
+   "qid": "Q1886171",
+   "redirects": {
+    "Unionfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "UnionFS",
+   "wikidata": []
+  },
+  "Universal Disk Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Universal Disk Format</b> (<b>UDF</b>) is an open, vendor-neutral file system for computer data storage for a broad range of media. In practice, it has been most widely used for DVDs and newer optical disc formats, supplanting ISO 9660. Due to its design, it is very well suited to incremental updates on both write-once and re-writable optical media. UDF was developed and maintained by the Optical Storage Technology Association (OSTA).",
+   "missing": false,
+   "qid": "Q853645",
+   "redirects": {
+    "ECMA 167": [],
+    "ECMA-167": [],
+    "ECMA167": [],
+    "IEC 13346": [],
+    "IEC13346": [],
+    "ISO 13346": [],
+    "ISO/IEC 13346": [],
+    "ISO/IEC13346": [],
+    "ISO13346": [],
+    "UDF (file system)": [],
+    "UDF File System": [],
+    "UDF Format": [],
+    "UDFS": [
+     "Redirects from incorrect names"
+    ],
+    "Udf 2.50": [],
+    "Udf102": [],
+    "Universal Disc Format": [
+     "Redirects from alternative spellings"
+    ],
+    "Universal Disk Format builds": [],
+    "VAT build": [],
+    "Virtual Allocation Table": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Universal Disk Format",
+   "wikidata": [
+    "UDF"
+   ]
+  },
+  "Unix File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Unix file system</b> (<b>UFS</b>) is a family of file systems supported by many Unix and Unix-like operating systems.  It is a distant descendant of the original filesystem used by Version 7 Unix.",
+   "missing": false,
+   "qid": "Q1046338",
+   "redirects": {
+    "BFFS": [],
+    "Berkeley FFS": [],
+    "Berkeley Fast File System": [],
+    "Berkeley file system": [],
+    "UFS1 (file system)": [
+     "Redirects to related topics"
+    ],
+    "UFS1 (filesystem)": [
+     "Redirects to related topics"
+    ],
+    "UFS2 (file system)": [
+     "Redirects to related topics"
+    ],
+    "UFS2 (filesystem)": [
+     "Redirects to related topics"
+    ],
+    "UFSv2": []
+   },
+   "title": "Unix File System",
+   "wikidata": [
+    "UFS",
+    "FFS",
+    "Berkeley fast file system",
+    "BSD fast file system",
+    "FFS2 (OpenBSD)",
+    "FFSv2 (NetBSD)",
+    "UFS1",
+    "UFS2"
+   ]
+  },
+  "Veritas Cluster File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Veritas Cluster File System</b> (or <b>VxCFS</b>) is a cache coherent POSIX compliant shared file system built based upon VERITAS File System. It is distributed with a built-in Cluster Volume Manager (VxCVM) and components of other VERITAS Storage Foundation products - particularly VERITAS Cluster Server, VERITAS File System, and VERITAS Volume Manager. It uses the underlying mechanisms of VERITAS Cluster Server to manage membership and changes in cluster state.",
+   "missing": false,
+   "qid": "Q7921383",
+   "redirects": {},
+   "title": "Veritas Cluster File System",
+   "wikidata": []
+  },
+  "Veritas File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>VERITAS File System</b> (or <b>VxFS</b>; called <b>JFS</b> and <b>OnlineJFS</b> in HP-UX) is an extent-based file system. It was originally developed by VERITAS Software.  Through an OEM agreement, VxFS is used as the primary filesystem of the HP-UX operating system. With on-line defragmentation and resize support turned on via license, it is known as <i>OnlineJFS</i>.\nIt is also supported on AIX, Linux, Solaris, OpenSolaris, SINIX/Reliant UNIX, UnixWare and SCO OpenServer. VxFS was originally developed for AT&amp;T's Unix System Laboratories.  VxFS is packaged as a part of the Veritas Storage Foundation (which also includes Veritas Volume Manager).",
+   "missing": false,
+   "qid": "Q2064372",
+   "redirects": {
+    "JFS (Veritas)": [],
+    "OJFS": [],
+    "VERITAS File System": [
+     "Redirects from other capitalisations"
+    ],
+    "VERITAS file system": [
+     "Redirects from other capitalisations"
+    ],
+    "VXFS": [],
+    "Veritas file system": [
+     "Redirects from other capitalisations"
+    ],
+    "VxFS": [],
+    "Vxfs": []
+   },
+   "title": "Veritas File System",
+   "wikidata": [
+    "VxFS"
+   ]
+  },
+  "Write Anywhere File Layout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Write Anywhere File Layout</b> (<b>WAFL</b>) is a proprietary file system that supports large, high-performance RAID arrays, quick restarts without lengthy consistency checks in the event of a crash or power failure, and growing the filesystems size quickly.  It was designed by NetApp for use in its storage appliances like NetApp FAS, AFF, Cloud Volumes ONTAP and ONTAP Select.",
+   "missing": false,
+   "qid": "Q963254",
+   "redirects": {},
+   "title": "Write Anywhere File Layout",
+   "wikidata": [
+    "WAFL"
+   ]
+  },
+  "XFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XFS</b> is a high-performance 64-bit journaling file system created by Silicon Graphics, Inc (SGI) in 1993. It was the default file system in SGI's IRIX operating system starting with its version 5.3. XFS was ported to the Linux kernel in 2001; as of June 2014, XFS is supported by most Linux distributions. Red Hat Enterprise Linux uses it as its default file system.",
+   "missing": false,
+   "qid": "Q394011",
+   "redirects": {
+    "Logical Volume Manger XFS": [],
+    "XFS (filesystem)": [],
+    "XFS delayed logging": [
+     "Redirects to sections"
+    ],
+    "Xfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "XFS",
+   "wikidata": []
+  },
+  "Xiafs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xiafs</b> was a file system for the Linux kernel which was conceived and developed by Ge (Frank) Xia and was based on the MINIX file system. Today it is obsolete and not in use, except possibly in some historic installations.",
+   "missing": false,
+   "qid": "Q1106699",
+   "redirects": {},
+   "title": "Xiafs",
+   "wikidata": []
+  },
+  "ZFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ZFS</b> (previously <b>Zettabyte File System,</b> now an orphaned initialism) is a file system with volume management capabilities. It began as part of the Sun Microsystems Solaris operating system in 2001. Large parts of Solaris, including ZFS,  were published under an open source license as OpenSolaris in 2005. During 2005 to 2010, the open source version of ZFS was ported to Linux, macOS, and FreeBSD.",
+   "missing": false,
+   "qid": "Q136113",
+   "redirects": {
+    "History and implementations of ZFS": [
+     "Redirects from moves"
+    ],
+    "L2ARC": [],
+    "L2arc": [],
+    "RAID-Z2": [
+     "Redirects to sections"
+    ],
+    "RAIDZ": [],
+    "ZFS release history": [],
+    "Zettabyte File System": [],
+    "Zfs": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ZFS",
+   "wikidata": [
+    "Zettabyte File System"
+   ]
   }
  },
  "names": {
+  "$MFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names"
+   ],
+   "redirect": true,
+   "to": "NTFS"
+  },
+  "/proc/cpuinfo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procfs"
+  },
+  "/proc/meminfo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procfs"
+  },
+  "/proc/modules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procfs"
+  },
+  "/sys": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sysfs"
+  },
+  "9pfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "9P (protocol)"
+  },
+  "ACFS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ACFS"
+  },
+  "Acorn DFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Disc Filing System"
+  },
+  "Adaptec Romeo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Advanced Disk Filing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Disc Filing System"
+  },
+  "Advanced XIP File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ahead NTFSREAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTFS"
+  },
+  "AmiFileSafe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Amiga File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Apple HFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hierarchical File System (Apple)"
+  },
+  "Apple HFS Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Apple Hierarchical File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hierarchical File System (Apple)"
+  },
+  "Apple Hierarchical File System Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Apple ISO9660 Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Apple Macintosh HFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hierarchical File System (Apple)"
+  },
+  "Apple Macintosh HFS Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Apple Macintosh Hierarchical File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hierarchical File System (Apple)"
+  },
+  "Apple Macintosh Hierarchical File System Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Avira NTFS4DOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTFS"
+  },
+  "BFFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix File System"
+  },
+  "BSD fast file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BSD-LFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BeOS File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Be File System"
+  },
+  "Be_BFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Berkeley FFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix File System"
+  },
+  "Berkeley file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unix File System"
+  },
+  "Better FS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bootable CD-ROM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Bootable cd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Butter FS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CIFS/SMB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Server Message Block"
+  },
+  "Ceph distributed file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ceph (software)"
+  },
+  "Christoph Leitner": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Cluster File Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Lustre (file system)"
+  },
+  "Common Internet File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names",
+    "Redirects to initialisms",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Server Message Block"
+  },
+  "Copy-on-write B-tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Btrfs"
+  },
+  "Cpuinfo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Procfs"
+  },
+  "Cranio-Maxillofacial surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Craniomax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Craniomaxillofacial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Craniomaxillofacial surgeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "DIN ISO 9660": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "DOS filesystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "Datalight Reliance Edge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Device File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Disk Filing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Disc Filing System"
+  },
+  "Driverfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sysfs"
+  },
+  "E2fs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ext2"
+  },
+  "E3fs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ext3"
+  },
+  "ECMA 167": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Universal Disk Format"
+  },
+  "ECMA-119": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "EJFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "El Torito": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "El Torito"
+  },
+  "El Torito Bootable CD Specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "El Torito boot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "El Torito booting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "El Torito specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Enhanced Journaled File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Exodontist": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Exodontistry": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Exodontists": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Ext partition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extended file system"
+  },
+  "Ext3fs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ext3"
+  },
+  "Ext3grep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ext3"
+  },
+  "Ext4fs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ext4"
+  },
+  "Extended FAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Extended File Allocation Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ExFAT"
+  },
+  "Extensible File Allocation Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ExFAT"
+  },
+  "F3S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "F2FS"
+  },
+  "FAT architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT implementation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT technical design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT volume": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT12 architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT12 design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT12 implementation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT12 spec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT12 specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT16 architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT16 design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT16 implementation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT16 spec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT16 specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT32 architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT32 design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT32 implementation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT32 spec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FAT32 specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "FFFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "F2FS"
+  },
+  "Face doctor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Face surgeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Face surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Facial reconstruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Facial surgeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Facial surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Faciomaxillary": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Faciomaxillary surgeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Faciomaxillary surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Facsmax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "File Allocation table historical evolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "Final FAT16": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "File Allocation Table"
+  },
+  "Fourth Extended File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Global file system two": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GFS2"
+  },
+  "HFS Extended": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HFS Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HFSJ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "HFSX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Hierarchical File System Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "High Sierra CD-ROM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "High Sierra CD-ROM file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "High Sierra Group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "History and implementations of ZFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ZFS"
+  },
+  "IBM El Torito": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "IBM HPFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Performance File System"
+  },
+  "IBM HPFS386": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Performance File System"
+  },
+  "IBM Journaled File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JFS (file system)"
+  },
+  "IBM Journaled File System 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IBM OS/2 High Performance File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Performance File System"
+  },
+  "IBM Storage Scale": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GPFS"
+  },
+  "IEC 13346": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Universal Disk Format"
+  },
+  "IS 9660": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "ISO 13346": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Universal Disk Format"
+  },
+  "ISO 9660 image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "ISO/IEC 13346": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Universal Disk Format"
+  },
+  "L2arc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ZFS"
+  },
+  "Log-structured File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Log-structured file system"
+  },
+  "Logical Volume Manger XFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XFS"
+  },
+  "Logical name": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Files-11"
+  },
+  "Logical names": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Files-11"
+  },
+  "Loopback File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MFSLives": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Macintosh File System"
+  },
+  "MVFS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MVFS"
+  },
+  "Mac OS Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical File System (Apple)"
+  },
+  "Mac OS X extended journaled": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Macintosh HFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hierarchical File System (Apple)"
+  },
+  "Macintosh HFS Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Macintosh Hierarchical File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hierarchical File System (Apple)"
+  },
+  "Macintosh Hierarchical File System Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HFS Plus"
+  },
+  "Maxfac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Maxfack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Maxfacs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Maxfax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Maxillofacial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Maxillofacial surgeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Maxillofacial surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Media File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft ReFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft windows network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Server Message Block"
+  },
+  "Mkcramfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cramfs"
+  },
+  "Mksquashfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SquashFS"
+  },
   "NQNFS": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "Network File System"
+  },
+  "NT File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTFS"
+  },
+  "NTFS4DOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTFS"
+  },
+  "NTFSREAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTFS"
+  },
+  "NVFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Non-Volatile File System"
+  },
+  "NVFS File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-Volatile File System"
+  },
+  "NVMFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fusion-io NVMFS"
+  },
+  "Nero NTFSREAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTFS"
   },
   "Nfsd": {
    "disambiguation": false,
@@ -66,12 +4576,589 @@
    "redirect": true,
    "to": "Network File System"
   },
+  "NinaFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reiser4"
+  },
+  "Novell NSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Novell Storage Services"
+  },
+  "ODS-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Files-11"
+  },
+  "ODS-5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Files-11"
+  },
+  "OJFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Veritas File System"
+  },
+  "OS/2 HPFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Performance File System"
+  },
+  "OS/2 HPFS386": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Performance File System"
+  },
+  "OS/2 High Performance File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Performance File System"
+  },
+  "OSDFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Office of Safe and Healthy Students"
+  },
+  "OnlineJFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OpLocks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Server Message Block"
+  },
+  "OpenAFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Andrew File System"
+  },
+  "OpenVMS Filesystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Files-11"
+  },
+  "Oplock": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Server Message Block"
+  },
+  "Opportunistic locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Server Message Block"
+  },
+  "Oracle Cluster File System Release 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OCFS2"
+  },
+  "Oral & Maxillofacial Surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oral and Craniomaxillofacial": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Oral and Craniomaxillofacial surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Oral and maxillofacial surgeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from common nouns",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Oral and maxillofacial surgeons": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Oral surgeon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "Oral surgical procedures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
   "PNFS": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "Network File System"
+  },
+  "Phoenix El Torito": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Pinball": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pinball"
+  },
+  "Plan 9 File Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Plan 9 Filesystem Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "9P (protocol)"
+  },
+  "Port 445": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Server Message Block"
+  },
+  "Protagon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ReFS"
+  },
+  "Protogon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ReFS"
+  },
+  "QNX6FS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quantum File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RAIDZ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ZFS"
+  },
+  "RRIP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "ReFSUtil": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ReFS"
+  },
+  "Read Only Memory filesystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Refsutil.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ReFS"
+  },
+  "ReiserFS4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reiser4"
+  },
+  "ReiserV4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reiser4"
+  },
+  "Rlidwka": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Andrew File System"
+  },
+  "Rock Ridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Rock Ridge Interchange Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Rock Ridge file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Romeo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Romeo"
+  },
+  "Romeo file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "SUSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Second Extended File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Shmfs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tmpfs"
+  },
+  "Slabinfo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Procfs"
+  },
+  "Styx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Styx"
+  },
+  "Styx protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "9P (protocol)"
+  },
+  "Surgical Dentistry": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "System Use Sharing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "TRANS.TBL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "ISO 9660"
+  },
+  "Temporary filesystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tmpfs"
+  },
+  "TexFAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Transaction-Safe FAT File System"
+  },
+  "The GNU Cluster Distribution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Third Extended File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tivo's Media File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "TiVo Media File System"
+  },
+  "Transaction-Safe Extended FAT File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Transaction-Safe FAT File System"
+  },
+  "Tru64 UNIX Advanced File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UBI File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Universal Disc Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Universal Disk Format"
+  },
+  "Universal Disk Format builds": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Universal Disk Format"
+  },
+  "V6FS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VAT build": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Universal Disk Format"
+  },
+  "Vesta File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GPFS"
+  },
+  "Windows Future Storage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WinFS"
+  },
+  "Z RESEARCH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Z/OS HFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical File System (IBM MVS)"
+  },
+  "Z/OS Hierarchical File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical File System (IBM MVS)"
+  },
+  "ZFS release history": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ZFS"
+  },
+  "compressed ROM/RAM file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "first extended file system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "maxillofacial and oral surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "oral surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
+  },
+  "pfs3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "surgery, oral": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oral and maxillofacial surgery"
   }
  }
 }

@@ -4,7 +4,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - InnoDB | innobase | InnoDB engine | MySQL InnoDB (auto)
-- SQLite | SQLite3 (auto)
+- SQLite | SQLite3 | SQLLite (auto)
 
 ## Works on my machine
 - BLACKHOLE
@@ -13,11 +13,11 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - RocksDB | Facebook RocksDB (auto)
 - WiredTiger | WT engine (auto)
-- Berkeley DB | Berkeley Database | BDB | Sleepycat DB (auto)
+- Berkeley DB | Berkeley Database | BDB | Sleepycat DB | Oracle Berkeley DB | BerkleyDB (auto)
 - MyISAM | MyISAM engine (auto)
 - LevelDB | Google LevelDB (auto)
 - Pebble | CockroachDB Pebble (auto)
-- Aria | maria (auto)
+- Aria | maria | Mysql maria (auto)
 - XtraDB | Percona XtraDB (auto)
 - MEMORY (auto)
 - CSV (auto)
@@ -26,12 +26,12 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - TokuDB (auto)
 - Kyoto Cabinet (auto)
-- LMDB | Lightning Memory-Mapped Database | Lightning MDB (auto)
+- LMDB | Lightning Memory-Mapped Database | Lightning MDB | MDB (auto)
 - ColumnStore | MariaDB ColumnStore (auto)
-- Btrieve (auto)
+- Btrieve | Btreive (auto)
 - GDBM | GNU dbm (auto)
 - Titan (auto)
-- ESENT | Extensible Storage Engine | ESE (auto)
+- ESENT | Extensible Storage Engine | ESE | JET Blue | Microsoft JET Blue (auto)
 - BoltDB | bbolt (auto)
 - Tokyo Cabinet (auto)
 - ISAM | Indexed Sequential Access Method (auto)
@@ -76,7 +76,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Sanakirja (auto)
 - Stasis (auto)
 - Fjall (auto)
-- NDB Cluster | ndb (auto)
+- NDB Cluster | ndb | MySQL Cluster (auto)
 - Mroonga (auto)
 - Sophia (auto)
 - MergeTree | ClickHouse MergeTree (auto)
@@ -88,10 +88,10 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Gorilla (auto)
 - TokuFT (auto)
 - QDBM | Quick Database Manager (auto)
-- Berkeley DB Java Edition (auto)
-- Falcon (auto)
+- Berkeley DB Java Edition | Berkeley DB JE (auto)
+- Falcon | Mysql falcon (auto)
 - FASTER | FASTER KV (auto)
-- Jet | Microsoft Jet (auto)
+- Jet | Microsoft Jet | Jet Database Engine (auto)
 - MMAPv1 (auto)
 - Gemini (auto)
 - MapDB (auto)

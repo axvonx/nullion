@@ -1,0 +1,5438 @@
+{
+ "articles": {
+  "APNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Animated Portable Network Graphics</b> (<b>APNG</b>) is a file format which extends the Portable Network Graphics (PNG) specification to permit animated images that work similarly to animated GIF files, while supporting images with a higher color depth and full alpha transparency not available for GIFs. It also retains backward compatibility with non-animated PNG files. It was developed by the Mozilla Foundation in 2004.",
+   "missing": false,
+   "qid": "Q433224",
+   "redirects": {
+    ".APNG": [],
+    ".ang": [
+     "Redirects from file extensions"
+    ],
+    ".apng": [
+     "Redirects from file extensions"
+    ],
+    "AniPNG": [],
+    "Animated Network Graphics": [],
+    "Animated PNG": [],
+    "Animated Portable Network Graphics": [
+     "Redirects from long names"
+    ],
+    "Apng": [
+     "Redirects from other capitalisations"
+    ],
+    "FcTL": [],
+    "FdAT": [],
+    "Image/apng": [
+     "Redirects from media types"
+    ],
+    "Image/vnd.mozilla.apng": [
+     "Redirects from media types"
+    ],
+    "PNG animation": []
+   },
+   "title": "APNG",
+   "wikidata": [
+    "Animated PNG",
+    "Animated Portable Network Graphics"
+   ]
+  },
+  "ART image file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ART</b> is a proprietary image file format used mostly by the America Online (AOL) service and client software.",
+   "missing": false,
+   "qid": "Q296924",
+   "redirects": {
+    ".ART": []
+   },
+   "title": "ART image file format",
+   "wikidata": [
+    ".art",
+    ".Art",
+    ".ART",
+    "AOL compressed image",
+    "ART",
+    "Johnson-Grace compressed file"
+   ]
+  },
+  "AVIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AV1 Image File Format</b> (<b>AVIF</b> extension/container) is an open, royalty-free file format specification for storing images or image sequences compressed with AV1.",
+   "missing": false,
+   "qid": "Q59913607",
+   "redirects": {
+    ".avif": [
+     "Redirects from file extensions"
+    ],
+    "AV1 Image File Format": [],
+    "Avif": [],
+    "Image/avif": [
+     "Redirects from media types"
+    ]
+   },
+   "title": "AVIF",
+   "wikidata": [
+    "AVIF"
+   ]
+  },
+  "Apple Icon Image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Apple Icon Image format</b> (.icns) is an icon format used in Apple Inc.'s macOS. It supports icons of 16 × 16, 32 × 32, 48 × 48, 128 × 128, 256 × 256, 512 × 512 points at 1x and 2x scale, with both 1- and 8-bit alpha channels and multiple image states (example: open and closed folders). The fixed-size icons can be scaled by the operating system and displayed at any intermediate size.",
+   "missing": false,
+   "qid": "Q2858737",
+   "redirects": {
+    ".icns": [
+     "Redirects from file extensions"
+    ],
+    "Apple Icon Image": [],
+    "Xicn": []
+   },
+   "title": "Apple Icon Image format",
+   "wikidata": [
+    "ICNS",
+    ".icns",
+    "Apple Icon",
+    "Macintosh Icon",
+    "Mac OS Icon",
+    "Macintosh OS X Icon",
+    "Mac OS X Icon Resource",
+    "Mac OS icns Resource",
+    "IconFamily Resource"
+   ]
+  },
+  "BMP file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>BMP file format</b> (also known as <b>bitmap image file)</b> the <b>Windows Bitmap</b> file format, or simply <b>bitmap</b>, is a raster graphics image file format used to store bitmap digital images, independently of the display device (such as a graphics adapter). The underlying device-independent bitmap representation is commonly called a <b>DIB</b>: it consists of a DIB header, optional color information, and pixel data, describing the image independently of the display device; a BMP file wraps such a DIB in an additional 14-byte file header. It originated in the closely linked early development of Microsoft Windows and OS/2, whose bitmap formats were at first identical;; used by the GDI subsystem of both platforms, it is sometimes called the <i>Windows and OS/2 bitmap file format</i> and is usually named with the file extension <span>.bmp</span> or <span>.dib</span>.",
+   "missing": false,
+   "qid": "Q192869",
+   "redirects": {
+    ".BMP": [
+     "Redirects from file extensions"
+    ],
+    ".DIB": [],
+    ".bmp": [
+     "Redirects from file extensions"
+    ],
+    ".dib": [
+     "Redirects from file extensions"
+    ],
+    "BMP (file format)": [],
+    "BMP File Format": [
+     "Redirects from other capitalisations"
+    ],
+    "BMP file": [],
+    "BMP format": [],
+    "BMP image": [],
+    "Bitmap file format": [],
+    "Bitmap image file format": [],
+    "Device Independent Bitmap": [],
+    "Device-independent bitmap": [],
+    "Image/bmp": [
+     "Redirects from media types"
+    ],
+    "Microsoft Bitmap": [],
+    "Windows Bitmap": [],
+    "Windows and OS/2 bitmap": [],
+    "Windows bitmap": [],
+    "Windows bmp": [],
+    "X-BMP": []
+   },
+   "title": "BMP file format",
+   "wikidata": [
+    "Device-Independent Bitmap",
+    "DIB",
+    "Windows bitmap",
+    "Bitmap",
+    "bitmap",
+    ".bmp",
+    "BMP format",
+    "BMP",
+    "Bmp",
+    "Microsoft Windows Device Independent Bitmap",
+    "BMP file format",
+    "BMP image",
+    "Windows BMP"
+   ]
+  },
+  "Better Portable Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Better Portable Graphics</b> (<b>BPG</b>) is a file format for coding digital images, which was created by programmer Fabrice Bellard in 2014. He has proposed it as a replacement for the JPEG image format as the more compression-efficient alternative in terms of image quality or file size. It is based on the intra-frame encoding of the High Efficiency Video Coding (HEVC) video compression standard. Tests on photographic images in July 2014 found that BPG produced smaller files for a given quality than JPEG, JPEG XR and WebP.",
+   "missing": false,
+   "qid": "Q18640977",
+   "redirects": {
+    ".bpg": [
+     "Redirects from file extensions"
+    ],
+    "Better Portable Graphics (BPG)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Image/bpg": [
+     "Redirects from media types"
+    ],
+    "Image/x-bpg": [
+     "Redirects from media types"
+    ]
+   },
+   "title": "Better Portable Graphics",
+   "wikidata": [
+    ".bpg",
+    "BPG"
+   ]
+  },
+  "Camera Image File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In digital photography, the <b>Camera Image File Format</b> (<b>CIFF</b>) file format is a raw image format designed by Canon, and also used as a container format to store metadata in APP0 of JPEG images. Its specification was released on February 12, 1997.",
+   "missing": false,
+   "qid": "Q3651247",
+   "redirects": {
+    ".CR2": [
+     "Redirects from file extensions"
+    ],
+    ".CR3": [],
+    ".crw": [
+     "Redirects from file extensions"
+    ],
+    "CIFF 1.0": [],
+    "CIFF Forum": [
+     "Redirects to related topics"
+    ],
+    "CIFF Specification On Image Data File": [],
+    "CIFF Specification on File/Directory organization and File Handling Protocol": [],
+    "CIFF Specification on Image Data File": [],
+    "CIFF Specification on Image Data File 1.0": [],
+    "CIFF version 1.0": [],
+    "CIFF version 1.0 revision 2": [],
+    "CIFF version 1.0 revision 3": [],
+    "CIFF version 1.0 revision 4": [],
+    "Camera Image File Format 1.0": [],
+    "Canon CIFF": [],
+    "Canon CIFF 1.0": [],
+    "Canon Camera Image File Format": [],
+    "Canon Camera Image File Format 1.0": []
+   },
+   "title": "Camera Image File Format",
+   "wikidata": [
+    "CIFF",
+    "Canon Original RAW, version 1",
+    ".crw",
+    "Canon RAW",
+    "Canon Digital Camera Raw Image Format",
+    "CIFF raw image"
+   ]
+  },
+  "Cartesian Perceptual Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cartesian Perceptual Compression</b> (abbreviated <b>CPC</b>, with filename extension .cpc) is a proprietary image file format.  It was designed for high compression of black-and-white raster document imaging for archival scans.",
+   "missing": false,
+   "qid": "Q5047276",
+   "redirects": {
+    ".cpc": [
+     "Redirects from file extensions"
+    ]
+   },
+   "title": "Cartesian Perceptual Compression",
+   "wikidata": [
+    "CPC",
+    ".cpi",
+    ".cpc"
+   ]
+  },
+  "Cineon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cineon System</b> was one of the first computer based digital film systems, created by Kodak in the early 1990s. It was an integrated suite of components consisting a motion picture film scanner, a film recorder and workstation hardware with software (the Cineon Digital Film Workstation) for compositing, visual effects, image restoration and color management.",
+   "missing": false,
+   "qid": "Q2972802",
+   "redirects": {
+    ".cin": [
+     "Redirects from file extensions"
+    ]
+   },
+   "title": "Cineon",
+   "wikidata": []
+  },
+  "Computer Graphics Metafile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Computer Graphics Metafile</b> (<b>CGM</b>) is a free and open international standard file format for 2D vector graphics, raster graphics, and text, and is defined by <b>ISO/IEC 8632</b>.",
+   "missing": false,
+   "qid": "Q1122267",
+   "redirects": {
+    ".cgm": [
+     "Redirects from file extensions"
+    ],
+    "Computer graphics metafile": [],
+    "ISO 8632": [],
+    "ISO/IEC 8632": [],
+    "WebCGM": []
+   },
+   "title": "Computer Graphics Metafile",
+   "wikidata": [
+    "CGM",
+    ".cgm",
+    "cgm"
+   ]
+  },
+  "Digital Negative": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Digital Negative</b> (<b>DNG</b>) is an open source, lossless, well defined camera RAW data container with the goal to replace a range of proprietary, closed source raw image containers.  It has been developed by Adobe and was launched on September 27, 2004. The launch was accompanied by the first version of the DNG specification, plus various products, including a free-of-charge DNG converter utility. All Adobe photo manipulation software (such as Adobe Photoshop and Adobe Lightroom) released since the launch supports DNG.",
+   "missing": false,
+   "qid": "Q1224796",
+   "redirects": {
+    ".dng": [
+     "Redirects from file extensions"
+    ],
+    "Adobe DNG": [],
+    "Adobe DNG Converter": [],
+    "DNG file": [],
+    "Digital Negative (file format)": [],
+    "Digital Negative Specification": [],
+    "Digital negative": [
+     "Redirects from other capitalisations"
+    ],
+    "Dng converter": []
+   },
+   "title": "Digital Negative",
+   "wikidata": [
+    "DNG",
+    ".dng"
+   ]
+  },
+  "Digital Picture Exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Digital Picture Exchange</b> (<b>DPX</b>) is a common file format for digital intermediate and visual effects work and is a SMPTE standard (ST 268-1:2014). The file format is most commonly used to represent the density of each colour channel of a scanned negative film in an uncompressed \"logarithmic\" image where the gamma of the original camera negative is preserved as taken by a film scanner. For this reason, DPX is the worldwide-chosen format for still frames storage in most digital intermediate post-production facilities and film labs. Other common video formats are supported as well (see below), from video to purely digital ones, making DPX a file format suitable for almost any raster digital imaging applications. DPX provides a great deal of flexibility in storing colour information, colour spaces and colour planes for exchange between production facilities. Multiple forms of packing and alignment are possible. The DPX specification allows for a wide variety of metadata to further clarify information stored (and storable) within each file.",
+   "missing": false,
+   "qid": "Q527723",
+   "redirects": {
+    ".dpx": [
+     "Redirects from file extensions"
+    ],
+    "DPX": [
+     "Redirects from abbreviations",
+     "Redirects mentioned in hatnotes"
+    ]
+   },
+   "title": "Digital Picture Exchange",
+   "wikidata": [
+    "DPX",
+    "SMPTE DPX",
+    "Digital Moving-Picture Exchange",
+    ".dpx",
+    "SMPTE Digital Moving Picture Exhttps://www.wikidata.org/wiki/Q527723#change"
+   ]
+  },
+  "DirectDraw Surface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>DirectDraw Surface</b> container file format is a Microsoft format for storing data compressed with the previously proprietary S3 Texture Compression (S3TC) algorithm, which can be decompressed in hardware by GPUs. This makes the format useful for storing graphical textures and cubic environment maps as a data file, both compressed and uncompressed. The file extension for this data format is '.dds'.",
+   "missing": false,
+   "qid": "Q741654",
+   "redirects": {
+    ".dds": [],
+    "Dds file": []
+   },
+   "title": "DirectDraw Surface",
+   "wikidata": [
+    ".dds",
+    "DDS",
+    "Microsoft Direct Draw Surface",
+    "Direct Draw Surface"
+   ]
+  },
+  "DjVu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DjVu</b> is a computer file format designed primarily to store scanned documents, especially those containing a combination of text, line drawings, indexed color images, and photographs. It uses technologies such as image layer separation of text and background/images, progressive loading, arithmetic coding, and lossy compression for bitonal (monochrome) images. This allows high-quality, readable images to be stored in a minimum of space, so that they can be made available on the web.",
+   "missing": false,
+   "qid": "Q334677",
+   "redirects": {
+    ".djv": [
+     "Redirects from file extensions"
+    ],
+    ".djvu": [
+     "Redirects from file extensions"
+    ],
+    "DJVU": [
+     "Redirects from other capitalisations"
+    ],
+    "DJVU file": [],
+    "DJVu": [],
+    "DjView": [],
+    "DjVu file": [],
+    "DjVu format": [],
+    "DjVuLibre": [],
+    "Djvu": [
+     "Redirects from other capitalisations"
+    ],
+    "Image/vnd.djvu": [
+     "Redirects from media types"
+    ]
+   },
+   "title": "DjVu",
+   "wikidata": [
+    ".djvu",
+    "DjVu (gen)"
+   ]
+  },
+  "Encapsulated PostScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Encapsulated PostScript</b> (<b>EPS</b>) is a Document Structuring Convention (DSC)-conforming PostScript document format usable as a graphics file format. The format was developed as early as 1987 by John Warnock and Chuck Geschke, the founders of Adobe, together with Aldus. The basis of early versions of the Adobe Illustrator Artwork file format is formed by EPS together with the DSC Open Structuring Conventions.",
+   "missing": false,
+   "qid": "Q1047541",
+   "redirects": {
+    "*.eps": [],
+    ".eps": [
+     "Redirects from file extensions"
+    ],
+    "Adobe EPS": [
+     "Redirects from short names"
+    ],
+    "Adobe Encapsulated PostScript": [
+     "Redirects from long names"
+    ],
+    "EPS (Adobe)": [
+     "Redirects from short names"
+    ],
+    "EPS (file format)": [
+     "Redirects from short names"
+    ],
+    "Encapsulated Post Script": [],
+    "Encapsulated Postscript": [
+     "Redirects from other capitalisations"
+    ],
+    "Encapsulated post script": [],
+    "Encapsulated postscript": [
+     "Redirects from other capitalisations"
+    ],
+    "Eps file": []
+   },
+   "title": "Encapsulated PostScript",
+   "wikidata": [
+    "EPS",
+    ".eps"
+   ]
+  },
+  "Exif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Exchangeable image file format</b> (officially <b>Exif</b>, according to JEIDA/JEITA/CIPA specifications) is a standard that specifies formats for images, sound, and ancillary tags used by digital cameras (including smartphones), scanners and other systems handling image and sound files recorded by digital cameras. The specification uses the following existing encoding formats with the addition of specific metadata tags: JPEG lossy coding for compressed image files, TIFF Rev. 6.0 (RGB or YCbCr) for uncompressed image files, and RIFF WAV for audio files (linear PCM or ITU-T G.711 μ-law PCM for uncompressed audio data, and IMA-ADPCM for compressed audio data).  It does not support JPEG 2000 or GIF encoded images.\nThis standard consists of the Exif image file specification and the Exif audio file specification.",
+   "missing": false,
+   "qid": "Q196465",
+   "redirects": {
+    ".exif": [
+     "Redirects from file extensions"
+    ],
+    "CIPA DC-008": [],
+    "CIPA DC-008-2009": [],
+    "CIPA DC-008-2009 / JEITA CP-3451A": [],
+    "CIPA DC-008-2010": [],
+    "CIPA DC-008-2010 / JEITA CP-3451B": [],
+    "CIPA DC-008-2012": [],
+    "CIPA DC-008-2012 / JEITA CP-3451C": [],
+    "CIPA Exchangeable image file format": [
+     "Redirects from alternative names"
+    ],
+    "CIPA Exchangeable image file format 2.3": [],
+    "CIPA Exif": [
+     "Redirects from alternative names"
+    ],
+    "CIPA Exif 2.3": [],
+    "CP-3451": [],
+    "CP-3451 / CP-3451-1": [],
+    "CP-3451-1": [],
+    "CP-3451/CP-3451-1": [],
+    "CP-3451A": [],
+    "CP-3451B": [],
+    "CP-3451C": [],
+    "DC-008": [],
+    "DC-008-2009": [],
+    "DC-008-2010": [],
+    "DC-008-2012": [],
+    "EXIF": [
+     "Redirects from acronyms",
+     "Redirects from miscapitalisations"
+    ],
+    "EXIF extractor": [
+     "Redirects from miscapitalisations",
+     "Redirects from misspellings"
+    ],
+    "EXIF reader": [
+     "Redirects from miscapitalisations",
+     "Redirects from misspellings"
+    ],
+    "Exchangeable image file format": [
+     "Redirects from moves",
+     "Redirects to acronyms"
+    ],
+    "Exchangeable image file format 1.0": [],
+    "Exchangeable image file format 1.1": [],
+    "Exchangeable image file format 2.0": [],
+    "Exchangeable image file format 2.1": [],
+    "Exchangeable image file format 2.2": [],
+    "Exchangeable image file format 2.21": [],
+    "Exchangeable image file format 2.3": [],
+    "Exif 1.0": [],
+    "Exif 1.1": [],
+    "Exif 2.0": [],
+    "Exif 2.1": [],
+    "Exif 2.2": [],
+    "Exif 2.21": [],
+    "Exif 2.3": [],
+    "Exif MakerNote": [
+     "Redirects to sections"
+    ],
+    "Exif Print": [
+     "Redirects from alternative names"
+    ],
+    "Exif data": [],
+    "Exif extractor": [
+     "Redirects to related topics"
+    ],
+    "Exif reader": [
+     "Redirects to related topics"
+    ],
+    "Exif version 1.0": [],
+    "Exif version 1.1": [],
+    "Exif version 2.0": [],
+    "Exif version 2.1": [],
+    "Exif version 2.2": [],
+    "Exif version 2.21": [],
+    "Exif version 2.3": [],
+    "ExifR98": [],
+    "ExifR98 1.0": [],
+    "ExifR98 version 1.0": [],
+    "JEIDA Exchangeable image file format": [
+     "Redirects from alternative names",
+     "Redirects from former names"
+    ],
+    "JEIDA Exchangeable image file format 1.0": [],
+    "JEIDA Exchangeable image file format 1.1": [],
+    "JEIDA Exchangeable image file format 2.0": [],
+    "JEIDA Exchangeable image file format 2.1": [],
+    "JEIDA Exif": [
+     "Redirects from alternative names",
+     "Redirects from former names"
+    ],
+    "JEIDA Exif 1.0": [],
+    "JEIDA Exif 1.1": [],
+    "JEIDA Exif 2.0": [],
+    "JEIDA Exif 2.1": [],
+    "JEIDA ExifR98": [],
+    "JEIDA ExifR98 1.0": [],
+    "JEIDA ExifR98 version 1.0": [],
+    "JEIDA Recommended Exif Interoperability Rules": [],
+    "JEIDA Recommended Exif Interoperability Rules 1.0": [],
+    "JEIDA-49": [],
+    "JEIDA-49-1": [],
+    "JEIDA-49-1-1998": [],
+    "JEIDA-49-1998": [],
+    "JEITA CP-3451": [],
+    "JEITA CP-3451 / CP-3451-1": [],
+    "JEITA CP-3451-1": [],
+    "JEITA CP-3451/CP-3451-1": [],
+    "JEITA CP-3451A": [],
+    "JEITA CP-3451B": [],
+    "JEITA CP-3451C": [],
+    "JEITA Exchangeable image file format": [
+     "Redirects from alternative names"
+    ],
+    "JEITA Exchangeable image file format 2.2": [],
+    "JEITA Exchangeable image file format 2.21": [],
+    "JEITA Exchangeable image file format 2.3": [],
+    "JEITA Exif": [
+     "Redirects from alternative names"
+    ],
+    "JEITA Exif 2.2": [],
+    "JEITA Exif 2.21": [],
+    "JEITA Exif 2.3": [],
+    "Makernote": [
+     "Redirects to sections"
+    ],
+    "Recommended Exif Interoperability Rules": [],
+    "Recommended Exif Interoperability Rules 1.0": []
+   },
+   "title": "Exif",
+   "wikidata": [
+    "EXIF",
+    "Exif"
+   ]
+  },
+  "FITS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flexible Image Transport System</b> (<b>FITS</b>) is an open standard defining a digital file format used for storage, transmission and processing of data: formatted as multi-dimensional arrays (for example a  2D image), or tables. FITS is the most commonly used digital file format in astronomy. The FITS standard was designed specifically for astronomical data, and includes provisions such as describing photometric and spatial calibration information, together with image origin metadata.",
+   "missing": false,
+   "qid": "Q1428303",
+   "redirects": {
+    ".fit": [],
+    ".fits": [],
+    ".fts": [],
+    "Fits file": [],
+    "Flexible Image Transport System": [
+     "Redirects to acronyms"
+    ],
+    "Flexible image transport system": []
+   },
+   "title": "FITS",
+   "wikidata": [
+    "FITS",
+    ".fits",
+    ".fit",
+    ".fts"
+   ]
+  },
+  "FXG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flash XML Graphics</b> (<b>FXG</b>) is a specification for an XML-based graphics file format for describing two-dimensional vector graphics developed by Adobe Systems.  FXG was planned as a graphics interchange format for cross-application file support, to be used by Adobe Flash and Adobe Flash Player.",
+   "missing": false,
+   "qid": "Q3091333",
+   "redirects": {},
+   "title": "FXG",
+   "wikidata": [
+    "FXG"
+   ]
+  },
+  "FlashPix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FlashPix</b> is a bitmapped computer graphics file format where the image is saved in more than one resolution. Its design anticipated that when an HTTP request is sent for the file by a browser plugin implementing the format, only the image compatible with the current screen resolution is returned to the browser, saving on bandwidth and download time.",
+   "missing": false,
+   "qid": "Q371784",
+   "redirects": {
+    ".fpx": [
+     "Redirects from file extensions"
+    ],
+    "FPX file": [],
+    "FlashPix 1.0": [],
+    "FlashPix 1.0.0": [],
+    "FlashPix 1.0.1": [],
+    "FlashPix 1.0.2": [],
+    "Flashpix": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "FlashPix",
+   "wikidata": [
+    ".fpx",
+    "Kodak FlashPix",
+    "FlashPix Format",
+    "FlashPix file"
+   ]
+  },
+  "Free Lossless Image Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Free Lossless Image Format</b> (<b>FLIF</b>) is a lossless image format claiming to outperform PNG, lossless WebP, lossless BPG and lossless JPEG 2000 in terms of compression ratio on a variety of inputs.",
+   "missing": false,
+   "qid": "Q21104579",
+   "redirects": {
+    ".flif": [
+     "Redirects from file extensions"
+    ],
+    "FLIF": [],
+    "Flif": [],
+    "Image/flif": [
+     "Redirects from media types"
+    ]
+   },
+   "title": "Free Lossless Image Format",
+   "wikidata": [
+    "FLIF",
+    ".flif"
+   ]
+  },
+  "GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Graphics Interchange Format</b> (<b>GIF</b>; <span></span> <i title=\"English pronunciation respelling\"><span>GHIF</span></i> or <span></span> <i title=\"English pronunciation respelling\"><span>JIF</span></i>, <span role=\"note\">see § Pronunciation</span>) is a bitmap image format that was developed by a team at the online services provider CompuServe led by American computer scientist Steve Wilhite and released on June 15, 1987.",
+   "missing": false,
+   "qid": "Q2192",
+   "redirects": {
+    ".GIF": [
+     "Redirects from file extensions"
+    ],
+    ".gfa": [
+     "Redirects from file extensions"
+    ],
+    ".gif": [
+     "Redirects from file extensions"
+    ],
+    ".gifv": [],
+    "4,558,302": [],
+    "Anigif": [],
+    "Animated GIF": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Animated GIFs": [],
+    "Animated gif": [],
+    "GIF animation": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "GIF animator": [],
+    "GIF file": [
+     "Redirects from related words"
+    ],
+    "GIF.": [],
+    "GIF87a": [],
+    "GIF89": [],
+    "GIF89a": [],
+    "GIFV": [
+     "Redirects from moves"
+    ],
+    "GIFs": [
+     "Redirects from plurals"
+    ],
+    "GiF": [],
+    "Gif": [
+     "Redirects from other capitalisations"
+    ],
+    "Gif animation": [],
+    "Giflib": [],
+    "Gifv": [],
+    "Graphic Interchange Format": [
+     "Redirects from alternative spellings"
+    ],
+    "Graphic interchange format": [
+     "Redirects from alternative spellings"
+    ],
+    "Graphics Interchange Format": [
+     "Redirects from moves",
+     "Redirects to acronyms"
+    ],
+    "Graphics Interchangeable Format": [],
+    "Graphics interchange format": [
+     "Redirects from other capitalisations"
+    ],
+    "Image/gif": [
+     "Redirects from media types"
+    ],
+    "Interlaced GIF": [],
+    "Libgif": [],
+    "Libungif": [],
+    "Progressive GIF": [
+     "Redirects to sections"
+    ],
+    "Scaled GIF": [
+     "Redirects to related topics"
+    ],
+    "Transparent GIF": [],
+    "Transparent gif": [],
+    "Video alternative to GIF": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Video alternative to the GIF": [
+     "Redirects from moves"
+    ],
+    "Video alternative to the Graphics Interchange Format": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "GIF",
+   "wikidata": [
+    ".gif",
+    "CompuServe GIF",
+    "Graphics Interchange Format"
+   ]
+  },
+  "High Efficiency Image File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>High Efficiency Image File Format</b> (<b>HEIF</b>) is a digital container format for storing individual digital images and image sequences. The standard covers multimedia files that can also include other media streams, such as timed text, audio and video.",
+   "missing": false,
+   "qid": "Q24907733",
+   "redirects": {
+    ".HEIC": [
+     "Redirects from file extensions"
+    ],
+    ".HEIF": [
+     "Redirects from file extensions"
+    ],
+    ".avci": [
+     "Redirects from file extensions",
+     "Redirects to embedded anchors"
+    ],
+    ".avcs": [
+     "Redirects from file extensions",
+     "Redirects to embedded anchors"
+    ],
+    ".avifs": [
+     "Redirects from file extensions",
+     "Redirects to embedded anchors"
+    ],
+    ".heic": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from file extensions",
+     "Redirects to embedded anchors"
+    ],
+    ".heics": [
+     "Redirects from file extensions",
+     "Redirects to embedded anchors"
+    ],
+    ".heif": [
+     "Redirects from file extensions"
+    ],
+    ".heifs": [
+     "Redirects from file extensions"
+    ],
+    "HEIF": [
+     "Redirects from initialisms"
+    ],
+    "Heic": [
+     "Redirects from file extensions"
+    ],
+    "Heif": [
+     "Redirects from file extensions"
+    ],
+    "High Efficiency Image File": [],
+    "High Efficiency Image Format": [],
+    "Libheif": [],
+    "Multi-Image Application Format": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "High Efficiency Image File Format",
+   "wikidata": [
+    "High Efficiency Image File Format, HEIF"
+   ]
+  },
+  "ILBM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Interleaved Bitmap</b> (<b>ILBM</b>) is an image file format conforming to the Interchange File Format (IFF) standard. The format originated on the Amiga platform, and on IBM-compatible systems, files in this format or the related PBM (Planar Bitmap) format are typically encountered in games from late 1980s and early 1990s that were either Amiga ports or had their graphical assets designed on Amiga machines.",
+   "missing": false,
+   "qid": "Q2389386",
+   "redirects": {
+    ".iff": [
+     "Redirects from file extensions"
+    ],
+    ".ilbm": [
+     "Redirects from incorrect disambiguation"
+    ],
+    ".lbm": [
+     "Redirects from file extensions"
+    ],
+    "IFF-ILBM": [],
+    "InterLeaved BitMap": [
+     "Redirects to initialisms"
+    ]
+   },
+   "title": "ILBM",
+   "wikidata": [
+    "ILBM",
+    ".iff",
+    ".lbm",
+    "IFF-ILBM",
+    "LBM",
+    "Amiga IFF",
+    "IFF Interleaved Bitmap",
+    "Amiga ILBM"
+   ]
+  },
+  "IVUE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>IVUE</b> file format is an image format used by Live Picture, a discontinued image application. It chunks an image into tiles and stores multiple quarter-downscaled versions of one image. It is supported by Adobe Photoshop 3.0 through 7.0. The image format is extended to FlashPix.",
+   "missing": false,
+   "qid": "Q25101636",
+   "redirects": {},
+   "title": "IVUE",
+   "wikidata": [
+    ".ivue"
+   ]
+  },
+  "Image Cytometry Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Image Cytometry Standard</b> (<b>ICS</b>) is a digital multidimensional image file format used in life sciences microscopy. It can store not just the image data, but also the microscopic parameters and settings used during the image acquisition.",
+   "missing": false,
+   "qid": "Q17029350",
+   "redirects": {},
+   "title": "Image Cytometry Standard",
+   "wikidata": [
+    ".ics",
+    ".ids",
+    "ICS"
+   ]
+  },
+  "JBIG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JBIG</b> is an early lossless image compression standard from the Joint Bi-level Image Experts Group, standardized as ISO/IEC standard 11544 and as ITU-T recommendation T.82 in March 1993. It is widely implemented in fax machines. Now that the newer bi-level image compression standard JBIG2 has been released, JBIG is also known as <b>JBIG1</b>. JBIG was designed for compression of binary images, particularly for faxes, but can also be used on other images. In most situations JBIG offers between a 20% and 50% increase in compression efficiency over Fax Group 4 compression, and in some situations, it offers a 30-fold improvement.",
+   "missing": false,
+   "qid": "Q629039",
+   "redirects": {
+    ".jbg": [
+     "Redirects from file extensions"
+    ],
+    ".jbig": [
+     "Redirects from file extensions"
+    ],
+    "ISO/IEC 11544": [],
+    "ITU T.82": [
+     "Redirects from alternative names"
+    ],
+    "JBIG1": [
+     "Redirects from subtopics"
+    ],
+    "Jbig": [
+     "Redirects from other capitalisations"
+    ],
+    "Jbig1": [],
+    "T.82": [],
+    "T.85": []
+   },
+   "title": "JBIG",
+   "wikidata": [
+    "JBIG1",
+    ".jbg",
+    ".jbig",
+    ".bie",
+    "T.82"
+   ]
+  },
+  "JBIG2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JBIG2</b> is an image compression standard for bi-level images, developed by the Joint Bi-level Image Experts Group. It is suitable for both lossless and lossy compression.  According to a press release from the Group, in its lossless mode JBIG2 typically generates files 3–5 times smaller than Fax Group 4 and 2–4 times smaller than JBIG, the previous bi-level compression standard released by the Group. JBIG2 was published in 2000 as the international standard ITU T.88, and in 2001 as ISO/IEC 14492.",
+   "missing": false,
+   "qid": "Q1143961",
+   "redirects": {
+    "JBIG 2": [],
+    "Jbig 2": [],
+    "Jbig2": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JBIG2",
+   "wikidata": [
+    ".jb2",
+    ".jbig2",
+    "T.88",
+    "JBIG2 bitmap"
+   ]
+  },
+  "JPEG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JPEG</b> (<span></span> <i title=\"English pronunciation respelling\"><span>JAY</span>-peg</i>, short for <b>Joint Photographic Experts Group</b> and sometimes retroactively referred to as <b>JPEG 1</b>) is a commonly used method of lossy compression for digital images, particularly for those images produced by digital photography. The degree of compression can be adjusted, allowing a selectable trade off between storage size and image quality. JPEG typically achieves 10:1 compression with a loss in image quality that, while perceptible, is widely agreed upon to be acceptable. Since its introduction in 1992, JPEG has been the most widely used image compression standard in the world, and the most widely used digital image format, with several billion JPEG images produced every day as of 2015.",
+   "missing": false,
+   "qid": "Q2195",
+   "redirects": {
+    ".JFI": [
+     "Redirects from file extensions"
+    ],
+    ".JIF": [
+     "Redirects from file extensions"
+    ],
+    ".JPE": [
+     "Redirects from file extensions"
+    ],
+    ".JPEG": [
+     "Redirects from file extensions",
+     "Redirects from other capitalisations"
+    ],
+    ".JPG": [
+     "Redirects from file extensions",
+     "Redirects from other capitalisations"
+    ],
+    ".PJP": [
+     "Redirects from file extensions"
+    ],
+    ".PJPEG": [
+     "Redirects from file extensions"
+    ],
+    ".jfi": [
+     "Redirects from file extensions"
+    ],
+    ".jif": [
+     "Redirects from file extensions"
+    ],
+    ".jpe": [
+     "Redirects from file extensions"
+    ],
+    ".jpeg": [
+     "Redirects from file extensions"
+    ],
+    ".jpg": [
+     "Redirects from file extensions"
+    ],
+    ".jps": [
+     "Redirects to sections"
+    ],
+    ".mpo": [
+     "Redirects to sections"
+    ],
+    ".pjp": [
+     "Redirects from file extensions"
+    ],
+    ".pjpeg": [
+     "Redirects from file extensions"
+    ],
+    "Data compression/JPEG": [
+     "Redirects with old history"
+    ],
+    "ISO 10918-1": [],
+    "Image/jpeg": [
+     "Redirects from media types"
+    ],
+    "Interlaced JPEG": [],
+    "JPE file": [],
+    "JPEG 1": [
+     "Redirects from alternative names"
+    ],
+    "JPEG Image": [],
+    "JPEG Interchange Format": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "JPEG Stereo": [],
+    "JPEG Stereoscopic": [],
+    "JPEG compression": [],
+    "JPEG encoding": [],
+    "JPEG file": [
+     "Redirects from related words"
+    ],
+    "JPEG file format": [],
+    "JPEG film": [],
+    "JPEG format": [],
+    "JPEG image": [],
+    "JPEG photo": [],
+    "JPEG photograph": [],
+    "JPEG pic": [],
+    "JPEG picture": [],
+    "JPEG pix": [],
+    "JPEG-1": [
+     "Redirects from alternative names"
+    ],
+    "JPG": [
+     "Redirects from alternative spellings",
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "JPG file": [],
+    "JPIG": [],
+    "Jaypeg": [
+     "Redirects from pronunciation"
+    ],
+    "Jpeg": [
+     "Redirects from miscapitalisations"
+    ],
+    "Jpg": [
+     "Redirects from alternative names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Minimum Coded Unit": [],
+    "Minimum coded unit": [],
+    "Multi-Picture Format": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "P JPG": [
+     "Redirects to sections"
+    ],
+    "PJPEG": [],
+    "PJPG": [
+     "Redirects to sections"
+    ],
+    "Progressive JPEG": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Still Picture Interchange File Format": [
+     "Redirects to sections"
+    ],
+    "T.81 (ITU-T recommendation)": [],
+    "T.83": [],
+    "T.84": [],
+    "T.86": [],
+    "T.872": [],
+    "T.873": []
+   },
+   "title": "JPEG",
+   "wikidata": [
+    "continuous-tone still image encoding",
+    "continuous-tone still image decoding",
+    ".jpeg",
+    "JPEG 1"
+   ]
+  },
+  "JPEG 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JPEG 2000</b> (<b>JP2</b>) is an image compression standard and coding system. It was developed from 1997 to 2000 by a Joint Photographic Experts Group committee chaired by Touradj Ebrahimi (later the JPEG president), with the intention of superseding their original JPEG standard (created in 1992), which is based on a discrete cosine transform (DCT), with a newly designed, wavelet-based method. The standardized filename extension is <b>.jp2</b> for ISO/IEC 15444-1 conforming files and <b>.jpx</b> or .jpf  for the extended part-2 specifications, published as ISO/IEC 15444-2. The MIME types for JPEG 2000 are defined in RFC 3745. The MIME type for JPEG 2000 (ISO/IEC 15444-1) is <b>image/jp2</b>.",
+   "missing": false,
+   "qid": "Q931783",
+   "redirects": {
+    ".jp2": [
+     "Redirects from file extensions"
+    ],
+    ".jpf": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".jpm": [],
+    ".jpx": [
+     "Redirects from file extensions"
+    ],
+    "EBCOT": [
+     "Redirects to sections"
+    ],
+    "ISO/IEC 15444": [],
+    "Image/jp2": [
+     "Redirects from media types"
+    ],
+    "JP2K": [],
+    "JPEG 2K": [],
+    "JPEG 2k": [],
+    "JPEG-2000": [],
+    "JPEG2000": [],
+    "JPEG2K": [],
+    "JPEG2k": [],
+    "JPF (file format)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "JPG 2000": [],
+    "JPG 2K": [],
+    "JPG 2k": [],
+    "JPG2000": [],
+    "JPG2K": [],
+    "JPG2k": [],
+    "Jp2k": [],
+    "Jpeg 2000": [
+     "Redirects from other capitalisations"
+    ],
+    "Jpeg 2K": [],
+    "Jpeg 2k": [],
+    "Jpeg2": [],
+    "Jpeg2000": [],
+    "Jpeg2K": [],
+    "Jpeg2k": [],
+    "Jpg 2000": [],
+    "Jpg 2k": [],
+    "Jpg2000": [],
+    "Jpg2k": [],
+    "Lossless JPEG 2000": [
+     "Redirects with possibilities"
+    ],
+    "T.800": [],
+    "T.801": [],
+    "T.803": [],
+    "T.804": [],
+    "T.805": [],
+    "T.807": [],
+    "T.809": [],
+    "T.810": [],
+    "T.812": [],
+    "T.813": [],
+    "T.814": [],
+    "T.815": []
+   },
+   "title": "JPEG 2000",
+   "wikidata": [
+    "J2K",
+    "J2C",
+    "JPEG 2000 Part 1 Core Coding System",
+    ".j2k",
+    ".j2c",
+    ".jpc",
+    "JP2",
+    ".jpx"
+   ]
+  },
+  "JPEG XL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>JPEG XL</b> <b>Image Coding System</b> (<b>JPEG XL</b>, sometimes shortened to <b>JXL</b>) is an image format that supports both lossy and lossless compression. It was developed by the Joint Photographic Experts Group (JPEG), Google and Cloudinary. It is a technical standard defined by ISO/IEC 18181. The standard consists of four parts that cover the <i>Core coding system</i>, <i>File format</i>, <i>Conformance testing</i>, and <i>Reference software</i> (released as free software), respectively.",
+   "missing": false,
+   "qid": "Q72885392",
+   "redirects": {
+    ".jxl": [
+     "Redirects from file extensions"
+    ],
+    "FUIF": [],
+    "Free Universal Image Format": [],
+    "ISO/IEC 18181": [],
+    "Image/jxl": [
+     "Redirects from media types"
+    ],
+    "JPEG Xl": [],
+    "JPEGXL": [],
+    "JXL format": [],
+    "Jpegxl": [],
+    "Libjxl": []
+   },
+   "title": "JPEG XL",
+   "wikidata": [
+    ".jxl",
+    "JPEGXL",
+    "JPEG XL Image Coding System"
+   ]
+  },
+  "JPEG XR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JPEG XR</b> (<b>JPEG extended range</b>) is an image compression standard for continuous tone photographic images, based on the <b>HD Photo</b> (formerly <b>Windows Media Photo</b>) specifications that Microsoft originally developed and patented. It supports both lossy and lossless compression, and is the preferred image format for Ecma-388 Open XML Paper Specification documents.",
+   "missing": false,
+   "qid": "Q1064039",
+   "redirects": {
+    ".JXR": [
+     "Redirects from file extensions"
+    ],
+    ".hdp": [
+     "Redirects from file extensions"
+    ],
+    ".jxr": [
+     "Redirects from file extensions"
+    ],
+    ".wdp": [
+     "Redirects from file extensions"
+    ],
+    "HD Photo": [
+     "Redirects from former names"
+    ],
+    "HD photo": [
+     "Redirects from other capitalisations"
+    ],
+    "Hd Photo": [
+     "Redirects from other capitalisations"
+    ],
+    "ISO 29199-2": [],
+    "ISO/IEC 29199-2": [],
+    "JPEG extended range": [
+     "Redirects to initialisms"
+    ],
+    "JPEG-XR": [
+     "Redirects from modifications"
+    ],
+    "JXR": [
+     "Redirects from abbreviations"
+    ],
+    "T.832": [],
+    "WMPhoto": [],
+    "Windows Media Photo": [],
+    "Wmphoto": []
+   },
+   "title": "JPEG XR",
+   "wikidata": [
+    ".jxr",
+    "JPEG extended range",
+    "JPEG XR bitmap",
+    "HD Photo"
+   ]
+  },
+  "JPEG XS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JPEG XS</b> (standardized as ISO/IEC 21122) is an image and video codec that offers both visually and mathematically lossless quality. It is a special-purpose codec that is specifically designed to allow for low-complexity and low-latency implementations. Target applications of the standard include streaming high-quality content for professional video over IP (SMPTE ST 2022 and ST 2110) in broadcast and other applications: virtual reality, drones, autonomous vehicles using cameras, gaming. Although there is not an official acronym definition, XS was chosen to highlight the <i>extra small</i> and <i>extra speed</i> characteristics of the codec.",
+   "missing": false,
+   "qid": "Q60776453",
+   "redirects": {
+    ".jxs": [
+     "Redirects from file extensions"
+    ]
+   },
+   "title": "JPEG XS",
+   "wikidata": []
+  },
+  "JPEG XT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JPEG XT</b> (ISO/IEC 18477) is an image compression standard which specifies backward-compatible extensions of the base JPEG standard (ISO/IEC 10918-1 and ITU Rec. T.81).",
+   "missing": false,
+   "qid": "Q17092932",
+   "redirects": {
+    "ISO libjpeg": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "JPEG-HDR": [],
+    "Jpeg hdr": [],
+    "Jpeg xt": []
+   },
+   "title": "JPEG XT",
+   "wikidata": [
+    ".jpeg",
+    ".jpg",
+    "JPEG-HDR"
+   ]
+  },
+  "List of RISC OS filetypes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span>RISC OS</span> filetypes</b> use metadata to distinguish file formats. Some common file formats from other systems are mapped to filetypes by the MimeMap module. Such mapping was previously handled by DosMap.",
+   "missing": false,
+   "qid": "Q6595353",
+   "redirects": {
+    "Drawfile": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "List of RISC OS filetypes",
+   "wikidata": []
+  },
+  "Lossless JPEG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lossless JPEG</b> is a 1993 addition to JPEG standard by the Joint Photographic Experts Group to enable lossless compression. However, the term may also be used to refer to all lossless compression schemes developed by the group, including JPEG 2000, JPEG LS, and JPEG XL.",
+   "missing": false,
+   "qid": "Q2190356",
+   "redirects": {
+    ".jls": [
+     "Redirects from file extensions"
+    ],
+    "JPEG LS": [
+     "Redirects to sections"
+    ],
+    "JPEG Lossless": [],
+    "JPEG Lossless Compression": [],
+    "JPEG-LS": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Jpeg-ls": []
+   },
+   "title": "Lossless JPEG",
+   "wikidata": [
+    "Lossless JPEG",
+    ".jls"
+   ]
+  },
+  "MTV Ray Tracer graphic file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MTV ray tracer bitmap</b> refers to the output format of the MTV ray tracer program by Mark T. VandeWettering. It is a simple uncompressed true-color raster image format, similar to binary PPM format. Its name comes from the author's initials, and has no connection with the television channel MTV or the MTV file format used by portable media players.",
+   "missing": false,
+   "qid": "Q28206638",
+   "redirects": {},
+   "title": "MTV Ray Tracer graphic file",
+   "wikidata": [
+    ".pic",
+    ".mtv",
+    "MTV Raytracing image format"
+   ]
+  },
+  "Magick Image File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Magick Image File Format</b>, abbreviated <b>MIFF</b>, is an image format used by ImageMagick. It may be used to store bitmap images platform-independently.",
+   "missing": false,
+   "qid": "Q6731061",
+   "redirects": {},
+   "title": "Magick Image File Format",
+   "wikidata": [
+    "MIFF",
+    ".miff",
+    ".mif"
+   ]
+  },
+  "MrSID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MrSID</b> (pronounced Mister Sid) is an acronym that stands for <i>multiresolution seamless image database</i>. It is a file format (filename extension <i>.sid</i>) developed and patented by LizardTech (in October 2018 absorbed into Extensis) for encoding of georeferenced raster graphics, such as orthophotos.",
+   "missing": false,
+   "qid": "Q1422885",
+   "redirects": {
+    "MRSID": [],
+    "Mrsid": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MrSID",
+   "wikidata": [
+    "Multi-resolution Seamless Image Database",
+    ".sid"
+   ]
+  },
+  "Multiple-image Network Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multiple-image Network Graphics</b> (<b>MNG</b>) is a graphics file format published in 2001 for animated images. Its specification is publicly documented and there are free software reference implementations available.",
+   "missing": false,
+   "qid": "Q904680",
+   "redirects": {
+    ".mng": [
+     "Redirects from file extensions"
+    ],
+    "Image/x-mng": [
+     "Redirects from media types"
+    ],
+    "MNG-VLC": [],
+    "Multi-image Network Graphics": [],
+    "Multiple Network Graphics": [],
+    "Video/x-mng": [
+     "Redirects from media types"
+    ]
+   },
+   "title": "Multiple-image Network Graphics",
+   "wikidata": [
+    "MNG",
+    ".mng",
+    "MNG animation",
+    "Multiple Network Graphics"
+   ]
+  },
+  "National Imagery Transmission Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>National Imagery Transmission Format</b> Standard (<b>NITFS</b>) is a U.S. Department of Defense (DoD) and Federal Intelligence Community (IC) suite of standards for the exchange, storage, and transmission of <i>digital-imagery</i> products and <i>image-related</i> products.",
+   "missing": false,
+   "qid": "Q1961044",
+   "redirects": {
+    "MIL-STD-2500": [],
+    "NITF (National Imagery Transmission Format)": [],
+    "NITFS": [],
+    "National Imagery Transmission Format Standard": []
+   },
+   "title": "National Imagery Transmission Format",
+   "wikidata": [
+    "NITF",
+    ".nitf",
+    ".ntf"
+   ]
+  },
+  "ORF format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Olympus RAW Format</b> (ORF) is a proprietary raw image format used in Olympus digital cameras. Like all other raw formats, this one contains image information rendered directly by a camera's sensor. ORF files feature so-called headers that present image characteristics, such as saturation, color temperature, contrast, etc. Headers also contain metadata, which includes camera's technical characteristics.",
+   "missing": false,
+   "qid": "Q7072922",
+   "redirects": {
+    ".orf": [
+     "Redirects from file extensions"
+    ],
+    "Olympus Raw Format": [],
+    "Orf format": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ORF format",
+   "wikidata": [
+    "ORF",
+    ".orf",
+    "Olympus RAW",
+    "Olympus ORF",
+    "Olympus Camera Raw"
+   ]
+  },
+  "OpenEXR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenEXR</b> is a high-dynamic range, multi-channel  raster file format, released as an open standard along with a set of software tools created by Industrial Light &amp; Magic (ILM), under a free software license similar to the BSD license.",
+   "missing": false,
+   "qid": "Q1341482",
+   "redirects": {
+    ".exr": [
+     "Redirects from file extensions"
+    ],
+    "EXR file": [],
+    "Exr file": [],
+    "Open EXR": [
+     "Redirects from alternative spacings"
+    ],
+    "Open exr": [],
+    "Openexr": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OpenEXR",
+   "wikidata": [
+    ".exr",
+    "EXR",
+    "IlmImf",
+    "ILM OpenEXR"
+   ]
+  },
+  "OpenRaster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenRaster</b> is a file format proposed for the common exchange of layered images between raster graphics editors. It is meant as a replacement for later versions of the Adobe PSD format. OpenRaster is still in development and so far is supported by a few programs. The default file extension for OpenRaster files is \".ora\".",
+   "missing": false,
+   "qid": "Q747906",
+   "redirects": {
+    ".ora": []
+   },
+   "title": "OpenRaster",
+   "wikidata": [
+    ".ora"
+   ]
+  },
+  "PCX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PCX</b>, standing for <i>PiCture eXchange</i>, is an image file format developed by the now-defunct ZSoft Corporation of Marietta, Georgia, United States. It was the native file format for PC Paintbrush and became one of the first widely accepted DOS imaging standards, although it has since been succeeded by more sophisticated image formats, such as BMP, JPEG, and PNG. PCX files commonly store palette-indexed images ranging from 2 or 4 colors to 16 and 256 colors, although the format has been extended to record true-color (24-bit) images as well.",
+   "missing": false,
+   "qid": "Q535473",
+   "redirects": {
+    ".pcx": [
+     "Redirects from file extensions"
+    ],
+    "PCX file": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Pcx": [
+     "Redirects from other capitalisations"
+    ],
+    "Personal computer exchange": []
+   },
+   "title": "PCX",
+   "wikidata": [
+    ".pcx",
+    ".pcc",
+    "PC Paintbrush bitmap"
+   ]
+  },
+  "PICT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PICT</b> is a graphics file format introduced on the original Apple Macintosh computer as its standard metafile format. It allows the interchange of graphics (both bitmapped and vector), and some limited text support, between Mac applications, and was the native graphics format of QuickDraw.",
+   "missing": false,
+   "qid": "Q2044200",
+   "redirects": {
+    ".pct": [],
+    ".pict": [
+     "Redirects from file extensions"
+    ],
+    "PICT (file format)": []
+   },
+   "title": "PICT",
+   "wikidata": [
+    ".pict",
+    ".pct",
+    "Apple Macintosh QuickDraw/PICT file",
+    "QuickDraw/PICT",
+    "Macintosh PICT Image",
+    "Macintosh PICT Image 1.0"
+   ]
+  },
+  "PNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Portable Network Graphics</b> (<b>PNG</b>, officially pronounced <span></span> <i title=\"English pronunciation respelling\"><span>PING</span></i>, colloquially pronounced <span></span> <i title=\"English pronunciation respelling\"><span>PEE</span>-en-<span>JEE</span></i>) is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for the Graphics Interchange Format (GIF).",
+   "missing": false,
+   "qid": "Q178051",
+   "redirects": {
+    ".PNG": [
+     "Redirects from file extensions"
+    ],
+    ".Png": [],
+    ".png": [
+     "Redirects from file extensions"
+    ],
+    ".pnz": [],
+    "0x89": [],
+    "Image/png": [
+     "Redirects from media types"
+    ],
+    "OptiPNG": [
+     "Redirects from merges",
+     "Redirects to list entries"
+    ],
+    "Optipng": [
+     "Redirects from other capitalisations"
+    ],
+    "PING (PNG)": [],
+    "PING is not GIF": [
+     "Redirects from alternative names"
+    ],
+    "PNG (file format)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "PNG 8": [],
+    "PNG Not GIF": [
+     "Redirects from alternative names"
+    ],
+    "PNG file": [
+     "Redirects from related words"
+    ],
+    "PNG file format": [],
+    "PNG format": [
+     "Redirects from modifications"
+    ],
+    "PNG image": [],
+    "PNG images": [],
+    "PNG's Not GIF": [],
+    "PNGs": [],
+    "PNg": [
+     "Redirects from other capitalisations"
+    ],
+    "Paeth filter": [],
+    "PnG": [
+     "Redirects from other capitalisations"
+    ],
+    "Png": [
+     "Redirects from other capitalisations"
+    ],
+    "Png file": [],
+    "Png image": [],
+    "Portable Network Graphic": [
+     "Redirects from misspellings",
+     "Redirects to acronyms",
+     "Redirects to plurals"
+    ],
+    "Portable Network Graphics": [
+     "Redirects from moves",
+     "Redirects to acronyms"
+    ],
+    "Portable network graphic": [
+     "Redirects from miscapitalisations",
+     "Redirects to plurals"
+    ],
+    "Portable network graphics": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PNG",
+   "wikidata": [
+    ".png",
+    "Png",
+    "PNG is Not GIF",
+    "png format",
+    ".png format",
+    "PNG format",
+    "PNG's Not GIF",
+    "PNG Not GIF",
+    "Portable network graphics",
+    "PNG file format",
+    "image/png"
+   ]
+  },
+  "Precision Graphics Markup Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Precision Graphics Markup Language</b> (<b>PGML</b>) is an XML-based language for representing vector graphics. It was a World Wide Web Consortium (W3C) submission by Adobe Systems, IBM, Netscape, and Sun Microsystems, that was not adopted as a recommendation. PGML is a 2D graphical format, offering precision for graphic artists, guaranteeing that the design created will appear in end user systems with the correct formatting, layout and the precision of color.",
+   "missing": false,
+   "qid": "Q1537885",
+   "redirects": {
+    "PGML": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Precision Graphics Markup Language",
+   "wikidata": [
+    "PGML"
+   ]
+  },
+  "Progressive Graphics File": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PGF</b> (<b>Progressive Graphics File</b>) is a wavelet-based bitmapped image format that employs lossless and lossy data compression. PGF was created to improve upon and replace the JPEG format. It was developed at the same time as JPEG 2000 but with a focus on speed over compression ratio.",
+   "missing": false,
+   "qid": "Q1374976",
+   "redirects": {
+    ".pgf": [
+     "Redirects from file extensions"
+    ],
+    "Progressive Graphics Format": []
+   },
+   "title": "Progressive Graphics File",
+   "wikidata": [
+    "PGF",
+    ".pgf"
+   ]
+  },
+  "RGBE image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RGBE</b> or <b>Radiance HDR</b> is an image format invented by Gregory Ward Larson for the Radiance rendering system. It stores pixels as one byte each for RGB (red, green, and blue) values with a one byte shared exponent. Thus it stores four bytes per pixel.",
+   "missing": false,
+   "qid": "Q3928271",
+   "redirects": {
+    "Radiance HDR": [],
+    "Rgb exponent": []
+   },
+   "title": "RGBE image format",
+   "wikidata": [
+    "Radiance RGBE",
+    ".hdr",
+    "Radiance HDR",
+    "RGBE",
+    "Radiance Picture",
+    ".rgbe",
+    ".xyze",
+    ".pic",
+    ".rad",
+    "Radiance RGBE image format"
+   ]
+  },
+  "Royal Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Royal Air Force</b> (<b>RAF</b>) is the air and space force of the United Kingdom, British Overseas Territories and Crown Dependencies. It was formed towards the end of the First World War on 1 April 1918 through the merger of the Royal Flying Corps (RFC) and the Royal Naval Air Service (RNAS). Following the Allied victory over the Central Powers in 1918, they emerged as the largest air force in the world. Since its formation, they have played a significant role in British military history. In particular, during the Second World War, they defeated the German Luftwaffe's efforts to establish air superiority over Great Britain during the Battle of Britain, and played a key role in the Combined Bomber Offensive alongside the USAAF.",
+   "missing": false,
+   "qid": "Q165862",
+   "redirects": {
+    "Air Force (Constitution) Act 1917": [],
+    "Air Force of Akrotiri and Dhekelia": [],
+    "Air Force of the United Kingdom": [],
+    "British Aerospace Forces": [],
+    "British Air Force": [],
+    "British Royal Air Force": [],
+    "British air force": [],
+    "British airforce": [],
+    "Junior Service": [],
+    "R. A. F.": [],
+    "R.A.F.": [],
+    "RAF": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Raf": [
+     "Redirects from ambiguous terms",
+     "Redirects from other capitalisations"
+    ],
+    "Retired Officer of The Royal Air Force": [],
+    "Retired Officer of the Royal Air Force": [],
+    "Royal Air Force Act, 1917": [
+     "Redirects to technical names"
+    ],
+    "Royal Air Force XI": [],
+    "Royal Air force": [
+     "Redirects from other capitalisations"
+    ],
+    "Royal air Force": [
+     "Redirects from other capitalisations"
+    ],
+    "Royal air force": [
+     "Redirects from other capitalisations"
+    ],
+    "Royal airforce": [],
+    "Serving Officer of The Royal Air Force": [],
+    "Serving Officer of the Royal Air Force": [],
+    "The Royal Air Force": [
+     "Redirects from modifications"
+    ],
+    "U.K. Air Force": [],
+    "UK Air Force": [
+     "Redirects from short names"
+    ],
+    "UK Royal Air Force": [],
+    "United Kingdom Air Force": []
+   },
+   "title": "Royal Air Force",
+   "wikidata": [
+    "RAF"
+   ]
+  },
+  "SVG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scalable Vector Graphics</b> (<b>SVG</b>) is an XML-based vector graphics format for defining two-dimensional graphics, having support for interactivity and animation. The SVG specification is an open standard developed by the World Wide Web Consortium since 1999.",
+   "missing": false,
+   "qid": "Q2078",
+   "redirects": {
+    ".SVG": [
+     "Redirects from file extensions",
+     "Redirects from other capitalisations"
+    ],
+    ".svg": [
+     "Redirects from file extensions"
+    ],
+    ".svgz": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    "ESVG": [],
+    "Filter effect": [],
+    "Image/svg+xml": [
+     "Redirects from media types"
+    ],
+    "Infinite resolution image": [
+     "Redirects from long names"
+    ],
+    "S.V.G.": [
+     "Redirects from initialisms"
+    ],
+    "SVG 1.1": [
+     "Redirects to sections"
+    ],
+    "SVG 1.2": [
+     "Redirects to sections"
+    ],
+    "SVG 2": [],
+    "SVG Basic": [],
+    "SVG Print": [],
+    "SVG Tiny": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SVG Tiny P/S": [],
+    "SVG file": [
+     "Redirects from related words"
+    ],
+    "SVG format": [],
+    "SVGB": [],
+    "SVGT": [],
+    "SVGZ": [],
+    "Scalable Vector Graphic": [],
+    "Scalable Vector Graphics": [
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "Scalable vector graphic": [],
+    "Scalable vector graphics": [
+     "Redirects from other capitalisations"
+    ],
+    "Scalar Vector Graphics": [],
+    "Server-side SVG": [],
+    "Svg": [
+     "Redirects from miscapitalisations"
+    ],
+    "Svg 1.2": [
+     "Redirects from miscapitalisations",
+     "Redirects from moves",
+     "Redirects to sections"
+    ],
+    "Svg editors": [],
+    "Svg file": [],
+    "Svg format": [],
+    "Svgz": []
+   },
+   "title": "SVG",
+   "wikidata": [
+    "svg",
+    ".svg",
+    "scalable vector graphics"
+   ]
+  },
+  "Scitex CT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scitex Continuous Tone</b> or <b>Scitex CT</b> is an image file format. It is designed specifically for use on Scitex graphics processing equipment. Its use is supported by numerous graphics suites and desktop publishing packages, such as Adobe Photoshop, Adobe InDesign, and QuarkXPress.",
+   "missing": false,
+   "qid": "Q7434105",
+   "redirects": {
+    "Scitex Continuous Tone": []
+   },
+   "title": "Scitex CT",
+   "wikidata": [
+    "Scitex CT",
+    ".sct",
+    ".ct",
+    ".ch",
+    "SCT"
+   ]
+  },
+  "Segmented Hyper Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Segmented Hyper Graphics</b> (SHG) file is a computer image file format that contains a bitmap and optionally a number of hotspots. This file format was developed for use in WinHelp files, and allowed the user to click on different parts of an image to jump to different topics in the help file. SHG files can still be imported by some help authoring tools and thus can be used to create help files in formats other than WinHelp.",
+   "missing": false,
+   "qid": "Q16976440",
+   "redirects": {},
+   "title": "Segmented Hyper Graphics",
+   "wikidata": [
+    "SHG",
+    ".shg",
+    "Segmented Hypergraph"
+   ]
+  },
+  "Silicon Graphics Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Silicon Graphics Image</b> (<b>SGI</b>) or the <b>RGB file format</b> is the native raster graphics file format for Silicon Graphics workstations. The format was invented by Paul Haeberli. It can be run-length encoded (RLE). FFmpeg and ImageMagick, among others, support this format.",
+   "missing": false,
+   "qid": "Q7514956",
+   "redirects": {
+    ".sgi": [
+     "Redirects from file extensions"
+    ]
+   },
+   "title": "Silicon Graphics Image",
+   "wikidata": [
+    "SGI",
+    "IRIS",
+    "RGB",
+    "Irix RGB",
+    ".sgi",
+    ".bw",
+    ".rgb",
+    ".rgba",
+    "Silicon Graphics RGB file format",
+    "IRIS Graphics file format",
+    "Irix RGB image"
+   ]
+  },
+  "Sixel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sixel</b>, short for \"six pixels\", is a bitmap graphics format supported by terminals and printers from DEC. It consists of a pattern six pixels high and one wide (in black and white), resulting in 64 possible patterns. Each possible pattern is assigned an ASCII character, making the sixels easy to transmit on 7-bit serial links.",
+   "missing": false,
+   "qid": "Q7532980",
+   "redirects": {
+    "Sixel (semigraphics)": [
+     "Redirects from alternative names"
+    ],
+    "Sixels": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Sixel",
+   "wikidata": []
+  },
+  "Sun Raster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sun Raster</b> was a raster graphics file format used on SunOS by Sun Microsystems. The format has no MIME type, it is specified in <code>@(#)rasterfile.h 1.11 89/08/21 SMI</code>. The format was used for some research papers.",
+   "missing": false,
+   "qid": "Q17138473",
+   "redirects": {
+    ".ras": [
+     "Redirects from file extensions"
+    ]
+   },
+   "title": "Sun Raster",
+   "wikidata": [
+    "Sun Rasterfile",
+    ".sun",
+    ".ras",
+    ".rast",
+    ".rs",
+    ".sr",
+    ".scr",
+    ".im1",
+    ".im8",
+    ".im24",
+    ".im32",
+    "Sun Raster bitmap"
+   ]
+  },
+  "TIFF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tag Image File Format</b> or <b>Tagged Image File Format</b>, commonly known by the abbreviations <b>TIFF</b> or <b>TIF</b>, is an image file format for storing raster graphics images, popular among graphic artists, the publishing industry, and photographers.\nTIFF is widely supported by scanning, faxing, word processing, optical character recognition, image manipulation, desktop publishing, and page-layout applications.",
+   "missing": false,
+   "qid": "Q215106",
+   "redirects": {
+    ".tif": [
+     "Redirects from file extensions"
+    ],
+    ".tiff": [
+     "Redirects from file extensions"
+    ],
+    "ANSI IT8.8": [],
+    "ANSI IT8.8-1993": [],
+    "Adobe TIFF": [
+     "Redirects from alternative names"
+    ],
+    "Adobe TIFF 6.0": [],
+    "Aldus TIFF": [
+     "Redirects from alternative names",
+     "Redirects from former names"
+    ],
+    "Aldus TIFF 1": [],
+    "Aldus TIFF 1.0": [],
+    "Aldus TIFF 2": [],
+    "Aldus TIFF 2.0": [],
+    "Aldus TIFF 3": [],
+    "Aldus TIFF 3.0": [],
+    "Aldus TIFF 4.0": [],
+    "Aldus TIFF 5.0": [],
+    "Aldus Tag Image File Format": [
+     "Redirects from alternative names",
+     "Redirects from former names"
+    ],
+    "Aldus Tagged Image File Format": [
+     "Redirects from alternative names",
+     "Redirects from former names"
+    ],
+    "Baseline TIFF": [],
+    "BigTIFF": [
+     "Redirects to sections"
+    ],
+    "ISO 12639": [
+     "Redirects to sections"
+    ],
+    "ISO 12639:1998": [
+     "Redirects to sections"
+    ],
+    "ISO 12639:2004": [
+     "Redirects to sections"
+    ],
+    "ISO 12639:2004 / Amd. 1:2007": [],
+    "IT8.8": [],
+    "IT8.8-1993": [],
+    "Image/tiff": [
+     "Redirects from media types"
+    ],
+    "RFC 2306": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from RFCs"
+    ],
+    "RFC 3949": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from RFCs"
+    ],
+    "ScanScope Virtual Slide": [],
+    "TIF": [
+     "Redirects from alternative names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "TIF file": [],
+    "TIF format": [],
+    "TIFF 1": [],
+    "TIFF 1.0": [],
+    "TIFF 2": [],
+    "TIFF 2.0": [],
+    "TIFF 3": [],
+    "TIFF 3.0": [],
+    "TIFF 4.0": [],
+    "TIFF 5.0": [],
+    "TIFF 6.0": [],
+    "TIFF Extensions": [],
+    "TIFF-F": [
+     "Redirects from subtopics"
+    ],
+    "TIFF-FX": [
+     "Redirects from subtopics"
+    ],
+    "TIFF/IT": [
+     "Redirects to sections"
+    ],
+    "TIFF/IT Profile 1": [],
+    "TIFF/IT Profile 2": [],
+    "TIFF/IT-P1": [],
+    "TIFF/IT-P2": [],
+    "Tag Image File Format": [],
+    "Tag image file format": [],
+    "Tagged Image File": [],
+    "Tagged Image File Format": [
+     "Redirects from long names",
+     "Redirects from moves",
+     "Redirects to acronyms"
+    ],
+    "Tagged image file format": [
+     "Redirects from long names",
+     "Redirects from other capitalisations"
+    ],
+    "Thousands of Incompatible File Formats": [],
+    "Tif": [
+     "Redirects from alternative names",
+     "Redirects from miscapitalisations"
+    ],
+    "Tif image": [],
+    "Tiff file": [],
+    "Tiff image": []
+   },
+   "title": "TIFF",
+   "wikidata": [
+    "TIF",
+    "Tag Image File Format",
+    "Tagged Image File Format"
+   ]
+  },
+  "TIFF/EP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tag Image File Format/Electronic Photography</b> (<b>TIFF/EP</b>) is a digital image file format  standard – ISO 12234-2, titled \"Electronic still-picture imaging – Removable memory – Part 2: TIFF/EP image data format\". This is different from the Tag Image File Format, which is a standard administered by Adobe currently called \"TIFF, Revision 6.0 Final – June 3, 1992\".",
+   "missing": false,
+   "qid": "Q7670377",
+   "redirects": {
+    "BS ISO 12234-2:2001-11-01": [],
+    "ISO 12234-2": [],
+    "ISO 12234-2:2001": [],
+    "ISO 12234-2:2001-10": [],
+    "TIFF EP": [],
+    "TIFF/EP 2.0": [],
+    "Tag Image File Format / Electronic Photography": [],
+    "Tagged Image File Format / Electronic Photography": []
+   },
+   "title": "TIFF/EP",
+   "wikidata": [
+    "TIFF-EP",
+    "ISO 12234-2",
+    "TIFF/EP",
+    ".tiff",
+    ".tif"
+   ]
+  },
+  "Truevision TGA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Truevision TGA</b>, often referred to as <b>TARGA</b>, is a raster graphics file format created by Truevision (now part of Avid Technology). It was the native format of TARGA and VISTA boards, which were the first graphic cards for IBM PC compatibles to support <i>high color</i> or <i>true color</i> display. This family of graphic cards was intended for  professional computer image synthesis; the usual resolutions of TGA image files match those of the NTSC and PAL video formats.",
+   "missing": false,
+   "qid": "Q1063976",
+   "redirects": {
+    ".TGA": [
+     "Redirects from file extensions"
+    ],
+    ".tga": [
+     "Redirects from file extensions"
+    ],
+    ".tga file": [
+     "Redirects from file extensions"
+    ],
+    "TARGA": [],
+    "TGA (file format)": [],
+    "Tga file": [
+     "Redirects from former names"
+    ],
+    "Truevision Targa": [],
+    "Truevision Targa File Format": [],
+    "Truevision Targa file": [],
+    "Truevision Targa file format": []
+   },
+   "title": "Truevision TGA",
+   "wikidata": [
+    "Targa",
+    ".tga",
+    "TGA",
+    "Truevision Advanced Raster Graphics Adapter",
+    "Truevision Graphics Adapter",
+    ".icb",
+    ".vda",
+    ".vst",
+    "TrueVision Targa format",
+    "TrueVision Targa"
+   ]
+  },
+  "Ultra HDR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ultra HDR</b> is an image format that encodes a gain map into the metadata of a JPEG image. This allows for compatible decoders to decode and display a high dynamic range (HDR) image while maintaining backwards compatibility with incompatible decoders and standard dynamic range (SDR) panels. This format was first deployed on the Android 14 operating system, with display support later being added to Google Chrome, Microsoft Edge, Brave, Opera, Safari, and multiple other macOS and iOS applications.",
+   "missing": false,
+   "qid": "Q131126339",
+   "redirects": {
+    "ISO 21496-1": [],
+    "Ultra HDR Image Format": [
+     "Redirects from moves"
+    ],
+    "Ultra HDR image format": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Ultra HDR",
+   "wikidata": []
+  },
+  "VICAR file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VICAR</b> is an image file format developed by the NASA's Jet Propulsion Laboratory. It is used to transport images from a variety of space missions including Cassini–Huygens and the Viking Orbiter.",
+   "missing": false,
+   "qid": "Q16965621",
+   "redirects": {},
+   "title": "VICAR file format",
+   "wikidata": [
+    "VICAR",
+    ".vic",
+    ".vicar",
+    ".img",
+    "VICAR rasterfile format",
+    "VICAR JPL image bitmap"
+   ]
+  },
+  "Vector Markup Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Vector Markup Language</b> (<b>VML</b>) is an obsolete XML-based file format for two-dimensional vector graphics. It was specified in Part 4 of the Office Open XML standards ISO/IEC 29500 and ECMA-376. According to the specification, VML is a deprecated format included in Office Open XML for legacy reasons only.",
+   "missing": false,
+   "qid": "Q1888930",
+   "redirects": {},
+   "title": "Vector Markup Language",
+   "wikidata": [
+    "VML"
+   ]
+  },
+  "WebP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WebP</b> is a raster graphics file format developed by Google and intended as a replacement for the JPEG, PNG, and GIF file formats on the Web. It supports image compression (both lossy and lossless), as well as animation and alpha compositing. The sister project for video is called WebM.",
+   "missing": false,
+   "qid": "Q62617958",
+   "redirects": {
+    ".webp": [
+     "Redirects from file extensions"
+    ],
+    "Image/webp": [
+     "Redirects from media types"
+    ],
+    "VP8L": [],
+    "WEBP": [
+     "Redirects from other capitalisations"
+    ],
+    "WebP 2": [],
+    "WebP2": [
+     "Redirects to sections"
+    ],
+    "Webp": [
+     "Redirects from other capitalisations"
+    ],
+    "Weppy": []
+   },
+   "title": "WebP",
+   "wikidata": [
+    "webp",
+    "Web Picture",
+    "Google WebP image format",
+    ".webp"
+   ]
+  },
+  "Wireless Application Protocol Bitmap Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wireless Application Protocol Bitmap Format</b> (shortened to <b>Wireless Bitmap</b> and with file extension <b>.wbmp</b>) is a raster image file format optimized for early mobile computing devices.",
+   "missing": false,
+   "qid": "Q2119856",
+   "redirects": {
+    ".wbmp": [
+     "Redirects from file extensions"
+    ],
+    "Image/vnd.wap.wbmp": [
+     "Redirects from media types"
+    ],
+    "Wbmp": [],
+    "Wireless BitMap": [],
+    "Wireless Bitmap": []
+   },
+   "title": "Wireless Application Protocol Bitmap Format",
+   "wikidata": [
+    "Wireless Bitmap",
+    "WAP Bitmap",
+    "WBMP",
+    ".wbmp",
+    "Wireless Bitmap Image File"
+   ]
+  },
+  "X PixMap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>X PixMap</b> (<b>XPM</b>) is an image file format used by the X Window System, created in 1989 by Daniel Dardailler and Colas Nahaboo working at Bull Research Center at Sophia Antipolis, France, and later enhanced by Arnaud Le Hors.",
+   "missing": false,
+   "qid": "Q1887604",
+   "redirects": {
+    ".xpm": [
+     "Redirects from file extensions"
+    ],
+    "X Pixelmap": [],
+    "X Pixmap": [
+     "Redirects from other capitalisations"
+    ],
+    "XPM (image format)": [],
+    "XPM2": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "X PixMap",
+   "wikidata": [
+    "XPM",
+    ".xpm",
+    "X11 Pixel Map"
+   ]
+  },
+  "XCF (file format)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XCF</b>, short for <i>eXperimental Computing Facility</i>, is the native image format of the GIMP image-editing program. It saves all of the data the program handles related to the image, including, among others, each layer, the current selection, channels, transparency, paths and guides.",
+   "missing": false,
+   "qid": "Q261907",
+   "redirects": {
+    ".xcf": [
+     "Redirects from file extensions"
+    ],
+    "Image/x-xcf": [
+     "Redirects from media types"
+    ],
+    "XCF (File Format)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "XCF (file format)",
+   "wikidata": [
+    ".xcf",
+    "XCF",
+    "GNU Image Manipulation Program eXperimental Computing Facility",
+    "GIMP XCF",
+    "GIMP eXperimental Computing Facility",
+    "GIMP image",
+    "GIMP Image Format",
+    "Gimp Bitmap"
+   ]
+  },
+  "Xar (archiver)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XAR</b> (short for <i>e<b>X</b>tensible <b>AR</b>chive format</i>) is an open source file archiver and the default file format of macOS's <i>archiver</i> app.  It was created within the OpenDarwin project and is used in macOS X 10.5 and up for software installation routines, as well as browser extensions in Safari 5.0 and up.  Xar replaced the use of gzipped pax files.",
+   "missing": false,
+   "qid": "Q1093556",
+   "redirects": {
+    ".XIP": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from file extensions",
+     "Redirects with history"
+    ],
+    ".Xip": [
+     "Redirects from other capitalisations"
+    ],
+    ".xip": [
+     "Redirects from file extensions"
+    ],
+    "XAR": [
+     "Redirects from other capitalisations",
+     "Redirects mentioned in hatnotes"
+    ]
+   },
+   "title": "Xar (archiver)",
+   "wikidata": [
+    "Xar",
+    ".xar"
+   ]
+  },
+  "Xwd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\nIn the X Window System, the program <b>xwd</b> (<b>X Window dump</b>) captures the content of a screen or of a window and optionally saves it into a file.",
+   "missing": false,
+   "qid": "Q1949770",
+   "redirects": {
+    ".xwd": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    "XWD": [
+     "Redirects from other capitalisations"
+    ],
+    "Xwud": []
+   },
+   "title": "Xwd",
+   "wikidata": [
+    "X Window Dump"
+   ]
+  }
+ },
+ "names": {
+  "*.eps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Encapsulated PostScript"
+  },
+  ".CR3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  ".bie": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".cpi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".fts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FITS"
+  },
+  ".hdr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".icb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".ids": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".iff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "ILBM"
+  },
+  ".im1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".im24": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".im32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".im8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".jb2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".jbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  ".lbm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "ILBM"
+  },
+  ".mif": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "MIF"
+  },
+  ".ntf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".pcc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".pct": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PICT"
+  },
+  ".pnz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PNG"
+  },
+  ".rad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".rast": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".rgba": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".scr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "Screensaver"
+  },
+  ".sct": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".sid": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "SID"
+  },
+  ".sun": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".vda": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".vic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".vst": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions",
+    "Redirects to embedded anchors",
+    "Redirects to list entries"
+   ],
+   "redirect": true,
+   "to": "List of filename extensions (S–Z)"
+  },
+  ".xyze": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "0x89": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PNG"
+  },
+  "4,558,302": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "ANSI IT8.8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "ANSI IT8.8-1993": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "AOL compressed image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adobe DNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Digital Negative"
+  },
+  "Adobe DNG Converter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Digital Negative"
+  },
+  "Adobe EPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Encapsulated PostScript"
+  },
+  "Adobe Encapsulated PostScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Encapsulated PostScript"
+  },
+  "Adobe TIFF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Adobe TIFF 6.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Affinity Photo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Affinity Photo"
+  },
+  "Air Force (Constitution) Act 1917": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "Air Force of Akrotiri and Dhekelia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "Air Force of the United Kingdom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "Aldus TIFF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 2.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 3.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 4.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus TIFF 5.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus Tag Image File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Aldus Tagged Image File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Amiga IFF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Amiga ILBM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AniPNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "Anigif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Animated GIFs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Animated Network Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "Animated PNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "Animated Portable Network Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "Animated gif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Apple Icon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Apple Macintosh QuickDraw/PICT file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BMP file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BMP file format"
+  },
+  "BMP image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BMP file format"
+  },
+  "BS ISO 12234-2:2001-11-01": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF/EP"
+  },
+  "Baseline TIFF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "British Aerospace Forces": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "British Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "British Royal Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "CALS Type 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CIFF Specification On Image Data File": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "CIFF Specification on File/Directory organization and File Handling Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "CIFF Specification on Image Data File 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "CIFF raw image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CIFF version 1.0 revision 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "CIFF version 1.0 revision 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "CIFF version 1.0 revision 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "CIPA DC-008": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA DC-008-2009": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA DC-008-2009 / JEITA CP-3451A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA DC-008-2010": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA DC-008-2010 / JEITA CP-3451B": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA DC-008-2012": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA DC-008-2012 / JEITA CP-3451C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA Exchangeable image file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA Exchangeable image file format 2.3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA Exif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CIPA Exif 2.3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CP-3451": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CP-3451 / CP-3451-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CP-3451-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CP-3451A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CP-3451B": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CP-3451C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "CPC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CPC"
+  },
+  "Canon CIFF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "Canon CIFF 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "Canon Camera Image File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "Canon Camera Image File Format 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Camera Image File Format"
+  },
+  "Canon Digital Camera Raw Image Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Canon Original RAW, version 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cineon System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CompuServe GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DC-008": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "DC-008-2009": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "DC-008-2010": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "DC-008-2012": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "DJVU file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DjVu"
+  },
+  "DNG file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Digital Negative"
+  },
+  "Data compression/JPEG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "Dds file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DirectDraw Surface"
+  },
+  "Digital Moving-Picture Exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Digital Negative Specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Digital Negative"
+  },
+  "DjView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DjVu"
+  },
+  "DjVuLibre": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DjVu"
+  },
+  "Dng converter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Digital Negative"
+  },
+  "ESVG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "EXR file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "OpenEXR"
+  },
+  "Eps file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Encapsulated PostScript"
+  },
+  "Exif Print": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "Exif data": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "ExifR98": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "ExifR98 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "ExifR98 version 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "FPX file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FlashPix"
+  },
+  "FcTL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "FdAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "Filter effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "Fits file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FITS"
+  },
+  "FlashPix file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GIF animator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "GIMP Image Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GIMP XCF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GIMP eXperimental Computing Facility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GIMP image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU Image Manipulation Program eXperimental Computing Facility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gif animation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Giflib": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Gimp Bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Google WebP image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Graphic interchange format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Graphics Interchangeable Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Haiku Vector Icon Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Haiku (operating system)"
+  },
+  "High Efficiency Image File": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Efficiency Image File Format"
+  },
+  "High Efficiency Image File Format, HEIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "High Efficiency Image Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Efficiency Image File Format"
+  },
+  "High Efficiency JPEG 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "High Throughput JPEG 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IFF Interleaved Bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IFF-ILBM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ILBM"
+  },
+  "ILM OpenEXR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IRIS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Iris"
+  },
+  "IRIS Graphics file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISO 10918-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "ISO 12234-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF/EP"
+  },
+  "ISO 12234-2:2001": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF/EP"
+  },
+  "ISO 12234-2:2001-10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF/EP"
+  },
+  "ISO 12639:2004 / Amd. 1:2007": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "ISO 21496-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ultra HDR"
+  },
+  "ISO 29199-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "ISO 8632": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Computer Graphics Metafile"
+  },
+  "ISO/IEC 11544": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "ISO/IEC 15444": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "ISO/IEC 18181": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XL"
+  },
+  "ISO/IEC 29199-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "ISO/IEC 8632": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Computer Graphics Metafile"
+  },
+  "IT8.8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "IT8.8-1993": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "ITU T.82": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "IconFamily Resource": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IlmImf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Image Coding System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Image Exchange Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Image/apng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "Image/avif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "AVIF"
+  },
+  "Image/bmp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "BMP file format"
+  },
+  "Image/bpg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "Better Portable Graphics"
+  },
+  "Image/flif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "Free Lossless Image Format"
+  },
+  "Image/gif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Image/jpeg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "Image/jxl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "JPEG XL"
+  },
+  "Image/svg+xml": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "Image/tiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Image/vnd.djvu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "DjVu"
+  },
+  "Image/vnd.mozilla.apng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "Image/vnd.wap.wbmp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "Wireless Application Protocol Bitmap Format"
+  },
+  "Image/webp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "WebP"
+  },
+  "Image/x-bpg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "Better Portable Graphics"
+  },
+  "Image/x-mng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "Multiple-image Network Graphics"
+  },
+  "Image/x-xcf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "XCF (file format)"
+  },
+  "Infinite resolution image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "Interlaced GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Interlaced JPEG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "Interleaved Bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Irix RGB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Irix RGB image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JBIG2 bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JEIDA Exchangeable image file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exchangeable image file format 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exchangeable image file format 1.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exchangeable image file format 2.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exchangeable image file format 2.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exif 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exif 1.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exif 2.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Exif 2.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA ExifR98": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA ExifR98 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA ExifR98 version 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Recommended Exif Interoperability Rules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA Recommended Exif Interoperability Rules 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA-49": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA-49-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA-49-1-1998": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEIDA-49-1998": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA CP-3451": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA CP-3451 / CP-3451-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA CP-3451-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA CP-3451A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA CP-3451B": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA CP-3451C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exchangeable image file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exchangeable image file format 2.2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exchangeable image file format 2.21": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exchangeable image file format 2.3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exif 2.2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exif 2.21": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JEITA Exif 2.3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "JP2K": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "JPE file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG 2000 Part 1 Core Coding System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JPEG Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG Network Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "JPEG Network Graphics"
+  },
+  "JPEG Stereoscopic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG XL Image Coding System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JPEG XR bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JPEG compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG extended range": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "JPEG film": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG photo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG photograph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG pic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG picture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPEG pix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPG file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "JPIG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "Jaypeg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from pronunciation"
+   ],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "Johnson-Grace compressed file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jpeg2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "Jpeg2k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "Jpg 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "Jpg2k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "Junior Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "Khronos Texture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kodak Digital Camera": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kodak FlashPix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Large Document Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Libgif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Libheif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "High Efficiency Image File Format"
+  },
+  "Libjxl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XL"
+  },
+  "Libungif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Lossless JPEG 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "MDI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MDI"
+  },
+  "MIL-R-28002": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MIL-STD-1840": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MIL-STD-2500": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "National Imagery Transmission Format"
+  },
+  "MNG animation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MNG-VLC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiple-image Network Graphics"
+  },
+  "MODI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Microsoft Office shared tools"
+  },
+  "MTV Raytracing image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MTV ray tracer bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mac OS Icon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mac OS X Icon Resource": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mac OS icns Resource": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Macintosh Icon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Macintosh OS X Icon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Macintosh PICT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Macintosh PICT Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Macintosh PICT Image 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BMP file format"
+  },
+  "Microsoft Direct Draw Surface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Document Imaging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Office Document Imaging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Microsoft Office shared tools"
+  },
+  "Microsoft Windows Device Independent Bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Minimum Coded Unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "Mixed Raster Content": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multi-PCX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multi-image Network Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiple-image Network Graphics"
+  },
+  "Multiple Network Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiple-image Network Graphics"
+  },
+  "National Imagery Transmission Format Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "National Imagery Transmission Format"
+  },
+  "Olympus Camera Raw": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Olympus ORF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PC Paintbrush bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PING": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations",
+    "Redirects from stylizations"
+   ],
+   "redirect": true,
+   "to": "Ping (golf)"
+  },
+  "PING is not GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "PNG"
+  },
+  "PJPEG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "PNG Not GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "PNG"
+  },
+  "PNG animation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "APNG"
+  },
+  "PNG is Not GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PNG's Not GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PNG"
+  },
+  "Paeth filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PNG"
+  },
+  "Paint Shop Pro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PaintShop Pro"
+  },
+  "Paint.NET": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Paint.NET"
+  },
+  "PaintTool SAI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PaintTool SAI"
+  },
+  "Personal computer exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PCX"
+  },
+  "Photoshop Large Document Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Png file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PNG"
+  },
+  "Progressive Graphics Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Progressive Graphics File"
+  },
+  "QuickDraw/PICT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 2306": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from RFCs"
+   ],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "RFC 3949": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from RFCs"
+   ],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "RGB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "RGB color model"
+  },
+  "RGB file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance Picture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance RGBE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radiance RGBE image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Recommended Exif Interoperability Rules": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "Recommended Exif Interoperability Rules 1.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exif"
+  },
+  "Retired Officer of The Royal Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "Rgb exponent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RGBE image format"
+  },
+  "Royal Air Force Act, 1917": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to technical names"
+   ],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "SMPTE DPX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SMPTE Digital Moving Picture Exhttps://www.wikidata.org/wiki/Q527723#change": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "invalid_title": true,
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SVG Basic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "SVG Print": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "SVG Tiny": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "SVG Tiny P/S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "SVGB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "SVGT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "Scalar Vector Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "ScanScope Virtual Slide": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Segmented Hypergraph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Server-side SVG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "Serving Officer of The Royal Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "Silicon Graphics RGB file format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Still Picture Interchange File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "Sun Raster bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Svg editors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "Svg file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SVG"
+  },
+  "T.800": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.801": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.803": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.804": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.805": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.807": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.809": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.81": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "T81"
+  },
+  "T.810": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.812": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.813": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.814": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.815": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "T.82": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "T.83": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "T.832": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "T.84": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "T.85": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "T.86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "T.872": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "T.873": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG"
+  },
+  "T.88": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TIF file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "TIFF Electronic Photography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TIFF/IT Profile 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "TIFF/IT Profile 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "TIFF/IT-P1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "TIFF/IT-P2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Tag Image File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Tag Image File Format/Electronic Photography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tagged Image File Format / Electronic Photography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF/EP"
+  },
+  "Tagged Image File Format for Electronic Photography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tagged Image File Format for Image Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tga file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Truevision TGA"
+  },
+  "Thousands of Incompatible File Formats": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Tif image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Tiff file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Tiff image": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TIFF"
+  },
+  "Transparent gif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "TrueVision Targa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TrueVision Targa format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Truevision Advanced Raster Graphics Adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Truevision Graphics Adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Truevision Targa File Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Truevision TGA"
+  },
+  "Truevision Targa file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Truevision TGA"
+  },
+  "U.K. Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "UK Royal Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "Ultra HDR image format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Ultra HDR"
+  },
+  "United Kingdom Air Force": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Royal Air Force"
+  },
+  "VICAR JPL image bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VICAR rasterfile format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VP8L": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebP"
+  },
+  "Video alternative to the GIF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Video alternative to the Graphics Interchange Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "GIF"
+  },
+  "Video/x-mng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "Multiple-image Network Graphics"
+  },
+  "WAP Bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WMPhoto": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "Web Picture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WebCGM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Computer Graphics Metafile"
+  },
+  "Weppy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebP"
+  },
+  "Windows BMP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Cursor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows and OS/2 bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BMP file format"
+  },
+  "Wireless Bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wireless Application Protocol Bitmap Format"
+  },
+  "Wireless Bitmap Image File": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "X Pixelmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X PixMap"
+  },
+  "X-BMP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BMP file format"
+  },
+  "X11 Pixel Map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Xicn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apple Icon Image format"
+  },
+  "Xwud": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xwd"
+  },
+  "bitmap image file)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "continuous-tone still image decoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "continuous-tone still image encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "image/jp2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "JPEG 2000"
+  },
+  "image/png": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "PNG"
+  }
+ }
+}

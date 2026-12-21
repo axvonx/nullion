@@ -1,0 +1,1663 @@
+{
+ "articles": {
+  "BCJR algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bahl-Cocke-Jelinek-Raviv (BCJR) algorithm</b> is an algorithm for maximum a posteriori decoding of error correcting codes defined on trellises (principally convolutional codes). The algorithm was introduced in 1974 by Lalit R. Bahl, John Cocke, Frederick Jelinek and Josef Raviv, whose surnames give it its name. It applies to both linear block codes and convolutional codes.",
+   "missing": false,
+   "qid": "Q625117",
+   "redirects": {
+    "BCJR": [],
+    "BCJR Algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "BCJR algorithm",
+   "wikidata": []
+  },
+  "Baum–Welch algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In electrical engineering, statistical computing and bioinformatics, the <b>Baum–Welch algorithm</b> is a special case of the expectation–maximization algorithm used to find the unknown parameters of a hidden Markov model (HMM). It makes use of the forward-backward algorithm to compute the statistics for the expectation step. The Baum–Welch algorithm, the primary method for inference in hidden Markov models, is numerically unstable due to its recursive calculation of joint probabilities. As the number of variables grows, these joint probabilities become increasingly small, leading to the forward recursions rapidly approaching values below machine precision.",
+   "missing": false,
+   "qid": "Q811478",
+   "redirects": {
+    "Baum Welch": [],
+    "Baum Welch algorithm": [],
+    "Baum-Welch": [],
+    "Baum-Welch algorithm": [
+     "Redirects from modifications"
+    ],
+    "Baum-Welch method": [],
+    "Leonard Baum-Lloyd Welch algorithm": []
+   },
+   "title": "Baum–Welch algorithm",
+   "wikidata": []
+  },
+  "Bellman–Ford algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bellman–Ford algorithm</b> is an algorithm that computes shortest paths from a single source vertex to all of the other vertices in a weighted digraph.\nIt is slower than Dijkstra's algorithm for the same problem, but more versatile, as it is capable of handling graphs with negative edge weights. The algorithm was first proposed by Alfonso Shimbel (1955), but is instead named after Richard Bellman and Lester Ford Jr., who published it in 1958 and 1956, respectively. Edward F. Moore also published a variation of the algorithm in 1959, and for this reason it is also sometimes called the <b>Bellman–Ford–Moore algorithm</b>.",
+   "missing": false,
+   "qid": "Q816022",
+   "redirects": {
+    "Bellman Ford": [],
+    "Bellman Ford Algorithm": [],
+    "Bellman Ford Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman Ford Moore algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman Ford algorithm": [],
+    "Bellman Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Ford": [],
+    "Bellman-Ford (BF) algorithm": [],
+    "Bellman-Ford Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Bellman-Ford algorithm": [
+     "Redirects from alternative punctuations",
+     "Redirects from moves"
+    ],
+    "Bellman-Ford-Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Ford-Moore algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Bellman-Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman-Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Bellman-ford": [],
+    "Bellman–Ford": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Ford–Moore": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Ford–Moore algorithm": [],
+    "Bellman–Shimbel": [
+     "Redirects to related topics"
+    ],
+    "Bellman–Shimbel algorithm": [
+     "Redirects to related topics"
+    ],
+    "Belman-Ford": [],
+    "Belman-Ford algorithm": [],
+    "Distributed Bellman-Ford": [],
+    "Ford-Bellman": [],
+    "SPFA": [],
+    "Shimbel's algorithm": [
+     "Redirects to related topics"
+    ],
+    "Shortest Path Faster Algorithm": [
+     "Redirects from moves"
+    ],
+    "Shortest path faster algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Bellman–Ford algorithm",
+   "wikidata": [
+    "Bellman–Ford–Moore algorithm",
+    "Bellman-Ford equation",
+    "distance-vector routing algorithm"
+   ]
+  },
+  "CYK algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Cocke–Younger–Kasami algorithm</b> (alternatively called <b>CYK</b>, or <b>CKY</b>) is a parsing algorithm for context-free grammars published by Itiroo Sakai in 1961. The algorithm is named after some of its rediscoverers: John Cocke, Daniel Younger, Tadao Kasami, and Jacob T. Schwartz. It employs  bottom-up parsing and dynamic programming.",
+   "missing": false,
+   "qid": "Q954821",
+   "redirects": {
+    "CKY algorithm": [],
+    "CYK": [],
+    "CYK (algorithm)": [],
+    "CYK parser": [],
+    "CYK-algorithm": [],
+    "Cocke-Kasami-Younger algorithm": [],
+    "Cocke-Younger-Kasami": [],
+    "Cocke-Younger-Kasami algorithm": [],
+    "Cocke–Younger–Kasami algorithm": [],
+    "Cyk algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Cyk parser": [],
+    "Valiant's algorithm": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "CYK algorithm",
+   "wikidata": [
+    "Cocke–Younger–Kasami algorithm",
+    "CKY algorithm",
+    "CYK parsing",
+    "CKY parsing"
+   ]
+  },
+  "Change-making problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>change-making problem</b> addresses the question of finding the minimum number of coins (of certain denominations) that add up to a given amount of money. It is a special case of the integer knapsack problem, and has applications wider than just currency.",
+   "missing": false,
+   "qid": "Q3406279",
+   "redirects": {
+    "Change making problem": []
+   },
+   "title": "Change-making problem",
+   "wikidata": []
+  },
+  "Damerau–Levenshtein distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory and computer science, the <b>Damerau–Levenshtein distance</b> (named after Frederick J. Damerau and Vladimir I. Levenshtein) is a string metric for measuring the edit distance between two sequences. Informally, the Damerau–Levenshtein distance between two words is the minimum number of operations (consisting of insertions, deletions or substitutions of a single character, or transposition of two adjacent characters) required to change one word into the other.",
+   "missing": false,
+   "qid": "Q2657425",
+   "redirects": {
+    "Damerau edit distance": [],
+    "Damerau-Levenshtein distance": [
+     "Redirects from alternative punctuations"
+    ],
+    "Damerau-Levenshtein metric": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Damerau–Levenshtein metric": []
+   },
+   "title": "Damerau–Levenshtein distance",
+   "wikidata": []
+  },
+  "Dynamic time warping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In time series analysis, <b>dynamic time warping</b> (<b>DTW</b>) is an algorithm for measuring similarity between two temporal sequences, which may vary in speed.  For instance, similarities in walking could be detected using DTW, even if one person was walking faster than the other, or if there were accelerations and decelerations during the course of an observation. DTW has been applied to temporal sequences of video, audio, and graphics data — indeed, any data that can be turned into a one-dimensional sequence can be analyzed with DTW. A well-known application has been automatic speech recognition, to cope with different speaking speeds. Other applications include speaker recognition and online signature recognition. It can also be used in partial shape matching applications.",
+   "missing": false,
+   "qid": "Q1268863",
+   "redirects": {
+    "Dynamic Time Warping": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Dynamic time warping",
+   "wikidata": [
+    "DTW"
+   ]
+  },
+  "Edit distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational linguistics and computer science, <b>edit distance</b> is a string metric, i.e. a way of quantifying how dissimilar two strings (e.g., words) are to one another, that is measured by counting the minimum number of operations required to transform one string into the other. Edit distances find applications in natural language processing, where automatic spelling correction can determine candidate corrections for a misspelled word by selecting words from a dictionary that have a low distance to the word in question. In bioinformatics, it can be used to quantify the similarity of DNA sequences, which can be viewed as strings of the letters A, C, G and T.",
+   "missing": false,
+   "qid": "Q5338467",
+   "redirects": {
+    "Applications of edit distance": [
+     "Redirects to sections"
+    ],
+    "Levehstein distance": [
+     "Redirects from misspellings"
+    ],
+    "Levenshtein algorithm": [],
+    "Levenshtein string distance": [],
+    "Optimal string alignment": [],
+    "String edit distance": []
+   },
+   "title": "Edit distance",
+   "wikidata": []
+  },
+  "Floyd–Warshall algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>Floyd–Warshall algorithm</b> (also known as <b>Floyd's algorithm</b>, the <b>Roy–Warshall algorithm</b>, the <b>Roy–Floyd algorithm</b>, or the <b>WFI algorithm</b>) is an algorithm for finding shortest paths in a directed weighted graph with positive or negative edge weights (but with no negative cycles). A single execution of the algorithm will find the lengths (summed weights) of shortest paths between all pairs of vertices. Although it does not return details of the paths themselves, it is possible to reconstruct the paths with simple modifications to the algorithm. Versions of the algorithm can also be used for finding the transitive closure of a relation, or (in connection with the Schulze voting system) widest paths between all pairs of vertices in a weighted graph.",
+   "missing": false,
+   "qid": "Q1047576",
+   "redirects": {
+    "All pairs shortest path algorithm": [],
+    "Applications of the Floyd-Warshall algorithm": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Applications of the Floyd–Warshall algorithm": [
+     "Redirects to sections"
+    ],
+    "Floyd Warshall": [],
+    "Floyd algorithm": [],
+    "Floyd's Algorithm": [],
+    "Floyd's algorithm": [],
+    "Floyd-Warshall": [],
+    "Floyd-Warshall Algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Floyd-Warshall algorithm": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Roy-Floyd algorithm": [],
+    "Roy-Warshall algorithm": [],
+    "Roy–Floyd algorithm": [],
+    "Warshall Algorithm": [],
+    "Warshall algorithm": [],
+    "Warshall's algorithm": [],
+    "Warshall-Floyd": [],
+    "Warshall-Floyd algorithm": []
+   },
+   "title": "Floyd–Warshall algorithm",
+   "wikidata": [
+    "Warshall–Floyd Algorithm"
+   ]
+  },
+  "Forward algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>forward algorithm</b>, in the context of a hidden Markov model (HMM), is used to calculate a 'belief state': the probability of a state at a certain time, given the history of evidence.  The process is also known as <i>filtering</i>. The forward algorithm is closely related to, but distinct from, the Viterbi algorithm.",
+   "missing": false,
+   "qid": "Q5473264",
+   "redirects": {},
+   "title": "Forward algorithm",
+   "wikidata": []
+  },
+  "Forward–backward algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>forward–backward algorithm</b> is an  inference algorithm for hidden Markov models which computes the posterior marginals of all hidden state variables given a sequence of observations/emissions <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>o</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mn>1</mn><mo stretchy=\"false\">:</mo><mi>T</mi></mrow></mrow></msub><mo stretchy=\"false\">:=</mo><msub><mi>o</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>o</mi><mrow data-mjx-texclass=\"ORD\"><mi>T</mi></mrow></msub></mstyle></mrow></math>, i.e. it computes, for all hidden state variables <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><msub><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mi>T</mi></mrow></msub><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, the distribution <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mi>t</mi></mrow></msub><mtext> </mtext><mo stretchy=\"false\">|</mo><mtext> </mtext><msub><mi>o</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mn>1</mn><mo stretchy=\"false\">:</mo><mi>T</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. This inference task is usually called <b>smoothing</b>. The algorithm makes use of the principle of dynamic programming to efficiently compute the values that are required to obtain the posterior marginal distributions in two passes. The first pass goes forward in time while the second goes backward in time; hence the name <i>forward–backward algorithm</i>.",
+   "missing": false,
+   "qid": "Q4909",
+   "redirects": {
+    "Forward-backward algorithm": [
+     "Redirects from modifications"
+    ],
+    "Forward/backward algorithm": [
+     "Redirects from modifications"
+    ],
+    "Posterior decoding": []
+   },
+   "title": "Forward–backward algorithm",
+   "wikidata": [
+    "Forward/backward algorithm",
+    "Posterior decoding",
+    "Forward-backward algorithm"
+   ]
+  },
+  "Held–Karp algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Held–Karp algorithm</b>, also called the <b>Bellman–Held–Karp algorithm</b>, is a dynamic programming algorithm proposed in 1962 independently by Bellman and by Held and Karp to solve the traveling salesman problem (TSP), in which the input is a distance matrix between a set of cities, and the goal is to find a minimum-length tour that visits each city exactly once before returning to the starting point. It finds the exact solution to this problem, and to several related problems including the Hamiltonian cycle problem, in exponential time.",
+   "missing": false,
+   "qid": "Q20203442",
+   "redirects": {
+    "Held-Karp algorithm": []
+   },
+   "title": "Held–Karp algorithm",
+   "wikidata": []
+  },
+  "Hirschberg's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Hirschberg's algorithm</b>, named after its inventor, Dan Hirschberg, is a dynamic programming algorithm that finds the optimal sequence alignment between two strings. Optimality is measured with the Levenshtein distance, defined to be the sum of the costs of insertions, replacements, deletions, and null actions needed to change one string into the other. Hirschberg's algorithm is simply described as a more space-efficient version of the Needleman–Wunsch algorithm that uses dynamic programming. Hirschberg's algorithm is commonly used in computational biology to find maximal global alignments of DNA and protein sequences.",
+   "missing": false,
+   "qid": "Q1620364",
+   "redirects": {
+    "Hirschberg algorithm": []
+   },
+   "title": "Hirschberg's algorithm",
+   "wikidata": []
+  },
+  "Knapsack problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>knapsack problem</b> is the following problem in combinatorial optimization:",
+   "missing": false,
+   "qid": "Q864457",
+   "redirects": {
+    "0-1 Knapsack problem": [
+     "Redirects to sections"
+    ],
+    "0-1 knapsack problem": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "0/1 knapsack problem": [],
+    "Algorithms for solving knapsack problems": [
+     "Redirects to sections"
+    ],
+    "Approximation algorithms for the knapsack problem": [
+     "Redirects to sections"
+    ],
+    "Backpack problem": [],
+    "Binary knapsack problem": [],
+    "Bounded knapsack problem": [
+     "Redirects to sections"
+    ],
+    "Computational complexity of the knapsack problem": [
+     "Redirects to sections"
+    ],
+    "Integer knapsack problem": [],
+    "Knapsack Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Knapsack constraints": [],
+    "Knapsack optimization": [],
+    "Knapsack problems": [],
+    "Methods for solving knapsack problems": [
+     "Redirects to sections"
+    ],
+    "Napsack problem": [],
+    "Rucksack problem": [],
+    "Unbounded Knapsack Problem": [],
+    "Unbounded knapsack problem": []
+   },
+   "title": "Knapsack problem",
+   "wikidata": [
+    "rucksack problem",
+    "backpack problem"
+   ]
+  },
+  "Longest alternating subsequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In combinatorial mathematics, probability, and computer science, in the <b>longest alternating subsequence</b> problem, one wants to find a subsequence of a given sequence in which the elements are in alternating order, and in which the sequence is as long as possible.",
+   "missing": false,
+   "qid": "Q17079793",
+   "redirects": {
+    "Longest Alternating Subsequence": []
+   },
+   "title": "Longest alternating subsequence",
+   "wikidata": []
+  },
+  "Longest common subsequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>longest common subsequence</b> (<b>LCS</b>) is the longest subsequence common to all sequences in a set of sequences (often just two sequences). It differs from the longest common substring: unlike substrings, elements of subsequences are not required to occupy consecutive positions within the original sequences. The problem of computing longest common subsequences is a classic computer science problem. Because it is polynomial and has an efficient algorithm to solve it, it is employed to compare data and merge changes to files in programs such as the <code>diff</code> utility and revision control systems such as Git. It has similar applications in computational linguistics and bioinformatics.",
+   "missing": false,
+   "qid": "Q141001",
+   "redirects": {
+    "Difference Algorithm": [],
+    "LCS problem": [],
+    "Lcs problem": [],
+    "Longest common subsequence problem": [
+     "Redirects from moves"
+    ],
+    "Longest-common subsequence problem": [],
+    "Longest-common-subsequence problem": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Longest common subsequence",
+   "wikidata": [
+    "LCS"
+   ]
+  },
+  "Longest common substring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>longest common substring</b> of two or more strings is a longest string that is a substring of all of them. There may be more than one longest common substring. Applications include data deduplication and plagiarism detection.",
+   "missing": false,
+   "qid": "Q1936797",
+   "redirects": {
+    "Longest common substring problem": [
+     "Redirects from moves"
+    ],
+    "Longest common subword": [],
+    "Longest-common substring problem": [],
+    "Longest-common-substring problem": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Longest common substring",
+   "wikidata": []
+  },
+  "Longest increasing subsequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>longest increasing subsequence</b> problem aims to find a subsequence of a given sequence in which the subsequence's elements are sorted in an ascending order and in which the subsequence is as long as possible. This subsequence is not necessarily contiguous or unique. The longest increasing subsequences are studied in the context of various disciplines related to mathematics, including algorithmics, random matrix theory, representation theory, and physics. The longest increasing subsequence problem is solvable in time <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> denotes the length of the input sequence.",
+   "missing": false,
+   "qid": "Q4183855",
+   "redirects": {
+    "Longest increasing subsequence problem": [],
+    "Longest nondecreasing subsequence": [],
+    "Nondecreasing subsequence": []
+   },
+   "title": "Longest increasing subsequence",
+   "wikidata": []
+  },
+  "Longest palindromic substring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>longest palindromic substring</b> or <b>longest symmetric factor</b> problem is the problem of finding a maximum-length contiguous substring of a given string that is also a palindrome. For example, the longest palindromic substring of \"bananas\" is \"anana\". The longest palindromic substring is not guaranteed to be unique; for example, in the string \"abracadabra\", there is no palindromic substring with length greater than three, but there are two palindromic substrings with length three, namely, \"aca\" and \"ada\". In some applications it may be necessary to return all maximal palindromic substrings (that is, all substrings that are themselves palindromes and cannot be extended to larger palindromic substrings) rather than returning only one substring or returning the maximum length of a palindromic substring.",
+   "missing": false,
+   "qid": "Q6673742",
+   "redirects": {
+    "Manacher's algorithm": []
+   },
+   "title": "Longest palindromic substring",
+   "wikidata": []
+  },
+  "Matching wildcards": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, an algorithm for <b>matching wildcards</b> (also known as <b>globbing</b>) is useful in comparing text strings that may contain wildcard syntax. Common uses of these algorithms include command-line interfaces, e.g. the Bourne shell or Microsoft Windows command-line or text editor or file manager, as well as the interfaces for some search engines and databases. Wildcard matching is a subset of the problem of matching regular expressions and string matching in general.",
+   "missing": false,
+   "qid": "Q55622415",
+   "redirects": {
+    "Wildcard matching": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Matching wildcards",
+   "wikidata": [
+    "matching wildcards",
+    "globbing"
+   ]
+  },
+  "Matrix chain multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Matrix chain multiplication</b> (or the <b>matrix chain ordering problem</b>) is an optimization problem concerning the most efficient way to multiply a given sequence of matrices.  The problem is not actually to <i>perform</i> the multiplications, but merely to decide the sequence of the matrix multiplications involved.  The problem may be solved using dynamic programming.",
+   "missing": false,
+   "qid": "Q917612",
+   "redirects": {
+    "Chain matrix multiplication": [],
+    "Matrix-chain multiplication": []
+   },
+   "title": "Matrix chain multiplication",
+   "wikidata": []
+  },
+  "Maximum subarray problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>maximum sum subarray problem</b>, also known as the <b>maximum segment sum problem</b>, is the task of finding a contiguous subarray with the largest sum, within a given one-dimensional array A[1...n] of numbers. It can be solved in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> space.",
+   "missing": false,
+   "qid": "Q1334332",
+   "redirects": {
+    "Kadane's Algorithm": [],
+    "Kadane's algorithm": [
+     "Redirects to sections"
+    ],
+    "Kadane’s Algorithm": [
+     "Redirects to sections"
+    ],
+    "Maximum Subarray": [],
+    "Maximum segment sum": [],
+    "Maximum segment sum problem": [],
+    "Maximum subarray": [],
+    "Maximum subarray sum": [],
+    "Maximum sum subarray problem": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Maximum subarray problem",
+   "wikidata": [
+    "maximum sum subarray problem"
+   ]
+  },
+  "Multiple sequence alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multiple sequence alignment</b> (<b>MSA</b>) is the process or the result of sequence alignment of three or more biological sequences, generally protein, DNA, or RNA. These alignments are used to infer evolutionary relationships via phylogenetic analysis and can highlight homologous features between sequences. Alignments highlight mutation events such as point mutations (single amino acid or nucleotide changes), insertion mutations and deletion mutations, and alignments are used to assess sequence conservation and infer the presence and activity of protein domains, tertiary structures, secondary structures, and individual amino acids or nucleotides.",
+   "missing": false,
+   "qid": "Q1377767",
+   "redirects": {
+    "Multiple Sequence Alignment": [
+     "Redirects from other capitalisations"
+    ],
+    "Multiple alignment": []
+   },
+   "title": "Multiple sequence alignment",
+   "wikidata": [
+    "MSA"
+   ]
+  },
+  "Needleman–Wunsch algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Needleman–Wunsch algorithm</b> is an algorithm used in  bioinformatics to align protein or nucleotide sequences. It was one of the first applications of dynamic programming to compare biological sequences. The algorithm was developed by Saul B. Needleman and Christian D. Wunsch and published in 1970. The algorithm essentially divides a large problem (e.g. the full sequence) into a series of smaller problems, and it uses the solutions to the smaller problems to find an optimal solution to the larger problem. It is also sometimes referred to as the optimal matching algorithm and the global alignment technique. The Needleman–Wunsch algorithm is still widely used for optimal global alignment, particularly when the quality of the global alignment is of the utmost importance. The algorithm assigns a score to every possible alignment, and the purpose of the algorithm is to find all possible alignments having the highest score.",
+   "missing": false,
+   "qid": "Q583546",
+   "redirects": {
+    "Christian D. Wunsch": [],
+    "Christian Wunsch": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Needleman and wuncsh": [],
+    "Needleman wunsch": [],
+    "Needleman wunsch algorithm": [],
+    "Needleman-Wuncsh": [],
+    "Needleman-Wunsch": [
+     "Redirects from moves"
+    ],
+    "Needleman-Wunsch algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Needleman-Wunsch distance": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Needleman-wunsch algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Needleman–Wunsch": [],
+    "Needleman–Wunsch distance": [],
+    "Saul B. Needleman": [],
+    "Saul Needleman": []
+   },
+   "title": "Needleman–Wunsch algorithm",
+   "wikidata": []
+  },
+  "Optimal binary search tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science,  an <b>optimal binary search tree</b>, or <b>optimal BST</b>, sometimes called a <b>weight-balanced binary tree</b>, is a binary search tree which provides the smallest possible search time (or expected search time) for a given sequence of accesses (or access probabilities). Optimal BSTs are generally divided into two types: static and dynamic.",
+   "missing": false,
+   "qid": "Q17154715",
+   "redirects": {
+    "Dynamic optimality": [],
+    "Optimum binary search tree": [
+     "Redirects from alternative names"
+    ],
+    "Static optimality": []
+   },
+   "title": "Optimal binary search tree",
+   "wikidata": []
+  },
+  "Partition (number theory)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In number theory and combinatorics, a <b>partition</b> of a non-negative integer <span>n</span>, also called an <b>integer partition</b>, is a way of writing <span>n</span> as a sum of positive integers. Two sums that differ only in the order of their summands are considered the same partition. (If order matters, the sum becomes a composition.)  For example, <span>4</span> can be partitioned in five distinct ways:",
+   "missing": false,
+   "qid": "Q1082910",
+   "redirects": {
+    "Conjugate partition": [],
+    "Conjugate partitions": [],
+    "Euler's partition theorem": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Ferrars diagram": [
+     "Redirects from misspellings"
+    ],
+    "Ferrers Diagrams": [
+     "Redirects to sections"
+    ],
+    "Ferrers diagram": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Ferrers graph": [
+     "Redirects to sections"
+    ],
+    "Integer partitions": [],
+    "Number partitioning problem": [],
+    "Partition (number theory)": [
+     "Redirects from moves"
+    ],
+    "Partition of a number": [],
+    "Partition of an integer": [],
+    "Partition of numbers": [],
+    "Partition theory": [],
+    "Partitions of an integer": [],
+    "Rademacher’s series": [],
+    "Restricted partition": []
+   },
+   "title": "Integer partition",
+   "wikidata": [
+    "partition (number theory)",
+    "partition"
+   ]
+  },
+  "Partition problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In number theory and computer science, the <b>partition problem</b>, or <b>number partitioning</b>, is the task of deciding whether a given multiset <i>S</i> of positive integers can be partitioned into two subsets <i>S</i><sub>1</sub> and <i>S</i><sub>2</sub> such that the sum of the numbers in <i>S</i><sub>1</sub> equals the sum of the numbers in <i>S</i><sub>2</sub>. Although the partition problem is NP-complete, there is a pseudo-polynomial time dynamic programming solution, and there are heuristics that solve the problem in many instances, either optimally or approximately. For this reason, it has been called \"the easiest hard problem\".",
+   "missing": false,
+   "qid": "Q1065968",
+   "redirects": {
+    "Approximations algorithms for the partition problem": [
+     "Redirects to sections"
+    ],
+    "Karmarkar-Karp heuristic": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations",
+     "Redirects to sections"
+    ],
+    "Karmarkar–Karp heuristic": [
+     "Redirects to sections"
+    ],
+    "Partitioning problem": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Partition problem",
+   "wikidata": []
+  },
+  "Sequence alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In bioinformatics, a <b>sequence alignment</b> is a way of arranging the sequences of DNA, RNA, or protein to identify regions of similarity that may be a consequence of functional, structural, or evolutionary relationships between the sequences. Aligned sequences of nucleotide or amino acid residues are typically represented as rows within a matrix. Gaps are inserted between the residues so that identical or similar characters are aligned in successive columns.\nSequence alignments are also used for non-biological sequences such as calculating the distance cost between strings in a natural language, or to display financial data.",
+   "missing": false,
+   "qid": "Q827246",
+   "redirects": {
+    "Aligning sequences": [],
+    "Bioinformatics sequence alignment": [],
+    "CIGAR string": [],
+    "DNA Alignment": [],
+    "Protein sequence alignment": [],
+    "Sequence identity": [],
+    "Sequence similarity search": []
+   },
+   "title": "Sequence alignment",
+   "wikidata": []
+  },
+  "Shortest common supersequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, the <b>shortest common supersequence</b> of two sequences <b>X</b> and <b>Y</b> is the shortest sequence which has <b>X</b> and <b>Y</b> as subsequences. This is a problem closely related to the longest common subsequence problem. Given two sequences <b>X</b> = &lt; x<sub>1</sub>,...,x<sub>m</sub> > and <b>Y</b> = &lt; y<sub>1</sub>,...,y<sub>n</sub> >, a sequence <b>U</b> = &lt; u<sub>1</sub>,...,u<sub>k</sub> > is a common supersequence of <b>X</b> and <b>Y</b> if items can be removed from <b>U</b> to produce <b>X</b> and <b>Y</b>.",
+   "missing": false,
+   "qid": "Q11789272",
+   "redirects": {
+    "Shortest common supersequence problem": [
+     "Redirects from moves"
+    ],
+    "Shortest common superstring": [
+     "Redirects to sections"
+    ],
+    "Shortest common superstring problem": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Shortest common supersequence",
+   "wikidata": [
+    "shortest common superstring"
+   ]
+  },
+  "Smith–Waterman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Smith–Waterman algorithm</b> performs local sequence alignment; that is, for determining similar regions between two strings of nucleic acid sequences or protein sequences. Instead of looking at the entire sequence, the Smith–Waterman algorithm compares segments of all possible lengths and optimizes the similarity measure.",
+   "missing": false,
+   "qid": "Q1683352",
+   "redirects": {
+    "Local alignment": [],
+    "Smith Waterman": [],
+    "Smith Waterman algorithm": [],
+    "Smith algorithm": [],
+    "Smith waterman": [],
+    "Smith-Waterman": [
+     "Redirects from moves"
+    ],
+    "Smith-Waterman algorithm": [
+     "Redirects from incorrect names"
+    ],
+    "Smith–Waterman": []
+   },
+   "title": "Smith–Waterman algorithm",
+   "wikidata": []
+  },
+  "Subset sum problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>subset sum problem</b> (<b>SSP</b>) is a decision problem in computer science. In its most general formulation, there is a multiset <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> of integers and a target-sum <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math>, and the question is to decide whether any subset of the integers sum to precisely <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math><i>.</i> The problem is known to be NP-complete. Moreover, some restricted variants of it are NP-complete too, for example:",
+   "missing": false,
+   "qid": "Q1154420",
+   "redirects": {
+    "Schroeppel and Shamir's algorithm": [],
+    "Subset Sum": [],
+    "Subset sum": [],
+    "Subset sums": [],
+    "Subset-sum": [],
+    "Subset-sum problem": [],
+    "Sum of subsets": []
+   },
+   "title": "Subset sum problem",
+   "wikidata": []
+  },
+  "Travelling salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the theory of computational complexity, the <b>travelling salesman problem</b> (<b>TSP</b>) asks the following question: \"Given a list of cities and the distances between each pair of cities, what is the shortest possible route that visits each city exactly once and returns to the origin city?\" It is an NP-hard problem in combinatorial optimization, important in theoretical computer science and operations research.",
+   "missing": false,
+   "qid": "Q322212",
+   "redirects": {
+    "Approximation algorithms for the traveling salesman problem": [
+     "Redirects to sections"
+    ],
+    "Computational complexity of the travelling salesman problem": [
+     "Redirects to sections"
+    ],
+    "Delta travelling salesman problem": [],
+    "Euclidean TSP": [],
+    "Euclidean traveling salesman": [],
+    "Euclidean traveling salesman problem": [],
+    "Euclidean travelling salesman": [],
+    "Euclidean travelling salesman problem": [],
+    "Euclidian TSP": [],
+    "Generalized traveling salesman problem": [],
+    "Generalized travelling salesman problem": [],
+    "Metric TSP": [],
+    "Metric traveling salesman": [],
+    "Metric tsp": [],
+    "Salesman Problem": [],
+    "Salesman problem": [],
+    "Salesperson Problem": [],
+    "TSP Problem": [],
+    "TSP problem": [],
+    "TSP solver": [],
+    "Traveling Salesman Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Traveling Salesman problem": [],
+    "Traveling salesman problem": [
+     "Redirects from American spelling",
+     "Redirects from moves"
+    ],
+    "Traveling salesman puzzle": [],
+    "Traveling salesmen problem": [],
+    "Traveling salesperson problem": [],
+    "Traveling tourist problem": [],
+    "Travelling Salesman Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Travelling Salesman problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Travelling salesmen problem": [
+     "Redirects from misspellings"
+    ],
+    "Travelling salesperson problem": [],
+    "Travelling-salesman problem": [],
+    "Tsp problem": [],
+    "Wandering salesman problem": [
+     "Redirects from merges"
+    ],
+    "Willy Loman problem": []
+   },
+   "title": "Travelling salesman problem",
+   "wikidata": [
+    "traveling salesman problem",
+    "travelling salesman problem",
+    "traveling salesperson problem",
+    "round-trip problem",
+    "traveling saleswoman problem",
+    "travelling saleswoman problem",
+    "travelling salespersons problem",
+    "traveling salespersons problem",
+    "travelling salespeople problem",
+    "traveling salespeople problem",
+    "traveling saleswomen problem",
+    "travelling saleswomen problem",
+    "traveling salesmen problem",
+    "travelling salesmen problem"
+   ]
+  },
+  "Viterbi algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Viterbi algorithm</b> is a dynamic programming algorithm that finds the most likely sequence of hidden events that would explain a sequence of observed events. The result of the algorithm is often called the <b>Viterbi path</b>. It is most commonly used with hidden Markov models (HMMs). For example, if a doctor observes a patient's symptoms over several days (the observed events), the Viterbi algorithm could determine the most probable sequence of underlying health conditions (the hidden events) that caused those symptoms.",
+   "missing": false,
+   "qid": "Q83886",
+   "redirects": {
+    "Soft Output Viterbi Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Soft output Viterbi algorithm": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Viterbi Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Viterbi coding": [],
+    "Viterbi path": [],
+    "Viterbi search": [],
+    "Viterbi's algorithm": [],
+    "Vitterbi algorithm": []
+   },
+   "title": "Viterbi algorithm",
+   "wikidata": []
+  },
+  "Word wrap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Text wrapping</b>, also known as <b>line wrapping</b>, <b>word wrapping</b>, <b>return</b> or <b>line breaking</b>, is breaking a section of text into lines so that it will fit into the available width of a page, window or other display area. In text display, <b>line wrap</b> is continuing on a new line when a line is full, so that each line fits into the viewable area without overflowing, allowing text to be read from top to bottom without any horizontal scrolling. <b>Word wrap</b> is the additional feature of most text editors, word processors, and web browsers, of breaking lines between words rather than within words, where possible.  Word wrap makes it unnecessary to hard-code newline delimiters within paragraphs, and allows the display of text to adapt flexibly and dynamically to displays of varying sizes.",
+   "missing": false,
+   "qid": "Q1038527",
+   "redirects": {
+    "Line breaking": [
+     "Redirects from alternative names"
+    ],
+    "Line breaking algorithm": [],
+    "Line wrap": [],
+    "Line wrap and word wrap": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Line-breaking algorithm": [],
+    "Line-wrapping": [],
+    "Linebreaking": [],
+    "Linewrap": [],
+    "Linewrapping": [],
+    "Page widening": [],
+    "Soft return": [],
+    "Soft wrap": [],
+    "Text wrap": [],
+    "Text wrapping": [],
+    "Word wrap": [
+     "Redirects from moves"
+    ],
+    "Word wrapping": [],
+    "Word-wrapping": [],
+    "Wordwrap": [],
+    "Wordwrapping": []
+   },
+   "title": "Wrapping (text)",
+   "wikidata": [
+    "line breaking"
+   ]
+  }
+ },
+ "names": {
+  "Aligning sequences": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequence alignment"
+  },
+  "Bahl-Cocke-Jelinek-Raviv (BCJR) algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bellman-Ford (BF) algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Bellman-Ford equation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bellman–Ford–Moore algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Belman-Ford": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Belman-Ford algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Binary knapsack problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knapsack problem"
+  },
+  "Bioinformatics sequence alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequence alignment"
+  },
+  "CIGAR string": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequence alignment"
+  },
+  "CKY": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CKY"
+  },
+  "CKY algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CYK algorithm"
+  },
+  "CKY parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CYK parser": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CYK algorithm"
+  },
+  "CYK parsing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Chain matrix multiplication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Matrix chain multiplication"
+  },
+  "Christian D. Wunsch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Christian Wunsch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Cocke-Kasami-Younger algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CYK algorithm"
+  },
+  "Conjugate partition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Conjugate partitions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "DNA Alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequence alignment"
+  },
+  "Damerau edit distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Damerau–Levenshtein distance"
+  },
+  "Damerau–Levenshtein metric": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Damerau–Levenshtein distance"
+  },
+  "Delta travelling salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Difference Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest common subsequence"
+  },
+  "Distributed Bellman-Ford": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Dynamic optimality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optimal binary search tree"
+  },
+  "Euclidean TSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Euclidean traveling salesman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Euclidean traveling salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Euclidean travelling salesman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Euclidean travelling salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Euclidian TSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Euler's partition theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Ford-Bellman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Generalized traveling salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Generalized travelling salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Integer knapsack problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knapsack problem"
+  },
+  "Knapsack constraints": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knapsack problem"
+  },
+  "Knapsack optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knapsack problem"
+  },
+  "Leonard Baum-Lloyd Welch algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Baum–Welch algorithm"
+  },
+  "Levenshtein string distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Edit distance"
+  },
+  "Local alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Smith–Waterman algorithm"
+  },
+  "Longest common subword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest common substring"
+  },
+  "Longest nondecreasing subsequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest increasing subsequence"
+  },
+  "MSIS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Master of Science in Information Systems"
+  },
+  "Manacher's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest palindromic substring"
+  },
+  "Maximum segment sum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maximum subarray problem"
+  },
+  "Maximum subarray sum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maximum subarray problem"
+  },
+  "Metric traveling salesman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Metric tsp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Multiple alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiple sequence alignment"
+  },
+  "Napsack problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knapsack problem"
+  },
+  "Needleman and wuncsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Needleman-Wuncsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Needleman–Wunsch distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Nondecreasing subsequence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest increasing subsequence"
+  },
+  "OSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Osa"
+  },
+  "Optimum binary search tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Optimal binary search tree"
+  },
+  "Partition of a number": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Partition of an integer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Partition of numbers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Partition theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Partitioning problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Partition problem"
+  },
+  "Partitions of an integer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Protein sequence alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequence alignment"
+  },
+  "Rademacher’s series": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "Restricted partition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integer partition"
+  },
+  "SSP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSP"
+  },
+  "Salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Salesperson Problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Saul B. Needleman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Saul Needleman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Needleman–Wunsch algorithm"
+  },
+  "Schroeppel and Shamir's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Subset sum problem"
+  },
+  "Sequence identity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequence alignment"
+  },
+  "Sequence similarity search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequence alignment"
+  },
+  "Shortest common superstring problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Shortest common supersequence"
+  },
+  "Shortest path faster algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Bellman–Ford algorithm"
+  },
+  "Smith algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Smith–Waterman algorithm"
+  },
+  "Soft output Viterbi algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Viterbi algorithm"
+  },
+  "Static optimality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optimal binary search tree"
+  },
+  "String edit distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Edit distance"
+  },
+  "TSP solver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Traveling salesman puzzle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Traveling tourist problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Viterbi coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Viterbi algorithm"
+  },
+  "Viterbi path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Viterbi algorithm"
+  },
+  "Viterbi search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Viterbi algorithm"
+  },
+  "Vitterbi algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Viterbi algorithm"
+  },
+  "Wandering salesman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "Willy Loman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "backpack problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knapsack problem"
+  },
+  "distance-vector routing algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distance-vector routing protocol"
+  },
+  "longest symmetric factor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "matrix chain ordering problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "maximum segment sum problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Maximum subarray problem"
+  },
+  "maximum sum subarray problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Maximum subarray problem"
+  },
+  "round-trip problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rucksack problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Knapsack problem"
+  },
+  "shortest common superstring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Shortest common supersequence"
+  },
+  "traveling salesmen problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "traveling salespeople problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "traveling saleswoman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "traveling saleswomen problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "travelling salesmen problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from misspellings"
+   ],
+   "redirect": true,
+   "to": "Travelling salesman problem"
+  },
+  "travelling salespeople problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "travelling saleswoman problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "travelling saleswomen problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "weight-balanced binary tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

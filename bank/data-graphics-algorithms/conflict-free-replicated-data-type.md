@@ -4,7 +4,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 
 ## Off-by-one
 - LWW-Register | Last-writer-wins register | LWW (auto)
-- set (auto)
+- set | set ADT | Set data structure (auto)
 
 ## Works on my machine
 
@@ -16,7 +16,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - PN-Counter | positive-negative counter (auto)
 - OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet (auto)
 - counter (auto)
-- RW-Set (auto)
+- RW-Set | Remove-wins set (auto)
 
 ## Memory leak
 - Op-based counter | CRDT.Cm.Counter (auto)
@@ -42,7 +42,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - JSON CRDT (auto)
 - CmRDT | op-based CRDT | commutative replicated data type | operation-based CRDT (auto)
 - CvRDT | state-based CRDT | convergent replicated data type (auto)
-- ORSWOT (auto)
+- ORSWOT | Observed-remove set without tombstones (auto)
 - Fugue (auto)
 - PN-Set (auto)
 - Logoot (auto)

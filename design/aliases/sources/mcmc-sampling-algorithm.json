@@ -1,0 +1,525 @@
+{
+ "articles": {
+  "Data augmentation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Data augmentation</b> is a statistical technique which allows maximum likelihood estimation from incomplete data. Data augmentation has important applications in Bayesian analysis, and the technique is widely used in machine learning to reduce overfitting when training machine learning models, achieved by training models on several slightly-modified copies of existing data.",
+   "missing": false,
+   "qid": "Q85014143",
+   "redirects": {
+    "Data augmentations": [],
+    "Image augmentation": []
+   },
+   "title": "Data augmentation",
+   "wikidata": [
+    "data enrichment",
+    "data enhancement"
+   ]
+  },
+  "Demon algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>demon algorithm</b> is a Monte Carlo method for efficiently sampling members of a microcanonical ensemble with a given energy. An additional degree of freedom, called 'the demon', is added to the system and is able to store and provide energy. If a drawn microscopic state has lower energy than the original state, the excess energy is transferred to the demon. For a sampled state that has higher energy than desired, the demon provides the missing energy if it is available. The demon can not have negative energy and it does not interact with the particles beyond exchanging energy. Note that the additional degree of freedom of the demon does not alter a system with many particles significantly on a macroscopic level.",
+   "missing": false,
+   "qid": "Q5256228",
+   "redirects": {},
+   "title": "Demon algorithm",
+   "wikidata": []
+  },
+  "Gibbs sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In statistics, <b>Gibbs sampling</b> or a <b>Gibbs sampler</b>, also known in statistical mechanics as the <b>heat bath algorithm</b>, is a Markov chain Monte Carlo (MCMC) algorithm for sampling from a specified multivariate probability distribution when direct sampling from the joint distribution is difficult, but sampling from the conditional distribution is more practical.  This sequence can be used to approximate the joint distribution (e.g., to generate a histogram of the distribution); to approximate the marginal distribution of one of the variables, or some subset of the variables (for example, the unknown parameters or latent variables); or to compute an integral (such as the expected value of one of the variables).  Typically, some of the variables correspond to observations whose values are known, and hence do not need to be sampled.",
+   "missing": false,
+   "qid": "Q1191905",
+   "redirects": {
+    "Blocked Gibbs sampler": [],
+    "Blocked Gibbs sampling": [],
+    "Collapsed Gibbs sampler": [],
+    "Collapsed Gibbs sampling": [],
+    "Gibbs Sampling": [
+     "Redirects from other capitalisations"
+    ],
+    "Gibbs point process": [],
+    "Gibbs sampler": [],
+    "Heat bath algorithm": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Gibbs sampling",
+   "wikidata": []
+  },
+  "Hamiltonian Monte Carlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hamiltonian Monte Carlo</b> algorithm (originally known as <b>hybrid Monte Carlo</b>) is a Markov chain Monte Carlo method for obtaining a sequence of random samples whose distribution converges to a target probability distribution that is difficult to sample directly. This sequence can be used to estimate integrals of the target distribution, such as expected values and moments.",
+   "missing": false,
+   "qid": "Q1639846",
+   "redirects": {
+    "Hybrid Monte Carlo": [
+     "Redirects from moves"
+    ],
+    "Hybrid Monte Carlo (HMC)": [],
+    "No U-Turn Sampler": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Hamiltonian Monte Carlo",
+   "wikidata": [
+    "Hybrid Monte Carlo"
+   ]
+  },
+  "Metropolis light transport": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Metropolis light transport</b> (<b>MLT</b>) is a global illumination application of a Monte Carlo method called the Metropolis–Hastings algorithm to the rendering equation for generating images from detailed physical descriptions of three-dimensional scenes.",
+   "missing": false,
+   "qid": "Q6824946",
+   "redirects": {},
+   "title": "Metropolis light transport",
+   "wikidata": [
+    "MLT"
+   ]
+  },
+  "Metropolis-adjusted Langevin algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational statistics, the <b>Metropolis-adjusted Langevin algorithm (MALA)</b> is a Markov chain Monte Carlo (MCMC) method for obtaining random samples – sequences of random observations – from a probability distribution for which direct sampling is difficult.  As the name suggests, MALA uses a combination of two mechanisms to generate the states of a random walk that has the target probability distribution as an invariant measure:",
+   "missing": false,
+   "qid": "Q22906891",
+   "redirects": {
+    "Langevin Monte Carlo": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Metropolis-adjusted Langevin algorithm",
+   "wikidata": []
+  },
+  "Metropolis–Hastings algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In statistics and statistical physics, the <b>Metropolis–Hastings algorithm</b> is a Markov chain Monte Carlo (MCMC) method for obtaining a sequence of random samples from a probability distribution from which direct sampling is difficult. New samples are added to the sequence in two steps: first a new sample is proposed based on the previous sample, then the proposed sample is either added to the sequence or rejected depending on the value of the probability distribution at that point. The resulting sequence can be used to approximate the distribution (e.g. to generate a histogram) or to compute an integral (e.g. an expected value).",
+   "missing": false,
+   "qid": "Q910810",
+   "redirects": {
+    "MRTH algorithm": [],
+    "Metropolis Algorithm": [],
+    "Metropolis Monte Carlo": [],
+    "Metropolis algorithm": [
+     "Redirects from incomplete names"
+    ],
+    "Metropolis criterion": [],
+    "Metropolis hastings": [],
+    "Metropolis hastings algorithm": [],
+    "Metropolis method": [
+     "Redirects from merges"
+    ],
+    "Metropolis procedure": [],
+    "Metropolis sampling": [],
+    "Metropolis-Hastings": [],
+    "Metropolis-Hastings Markov Chain Monte Carlo Sampling": [],
+    "Metropolis-Hastings algorithm": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Metropolis-Hastings sampling": [
+     "Redirects from synonyms"
+    ],
+    "Metropolis-Hastings simulation": [],
+    "Metropolis-Rosenbluth-Teller-Hastings algorithm": [],
+    "Metropolis–Hastings": []
+   },
+   "title": "Metropolis–Hastings algorithm",
+   "wikidata": [
+    "Metropolis algorithm"
+   ]
+  },
+  "Multiple-try Metropolis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multiple-try Metropolis (MTM)</b> is a sampling method that is a modified form of the Metropolis–Hastings method, first presented by Liu, Liang, and Wong in 2000.\nIt is designed to help the sampling trajectory converge faster,\nby increasing both the step size and the acceptance rate.",
+   "missing": false,
+   "qid": "Q17082646",
+   "redirects": {
+    "Multiple-Try Metropolis": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Multiple-try Metropolis",
+   "wikidata": []
+  },
+  "Parallel tempering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parallel tempering</b>, in physics and statistics, is a computer simulation method typically used to find the lowest energy state of a system of many interacting particles. It addresses the problem that at high temperatures, one may have a stable state different from low temperature, whereas simulations at low temperatures may become \"stuck\" in a metastable state.  It does this by using the fact that the high temperature simulation may visit states typical of both stable and metastable low temperature states.",
+   "missing": false,
+   "qid": "Q7135015",
+   "redirects": {
+    "Parallel Tempering": [
+     "Redirects from other capitalisations"
+    ],
+    "REMD": [],
+    "Replica Exchange": [],
+    "Replica exchange": []
+   },
+   "title": "Parallel tempering",
+   "wikidata": [
+    "Replica exchange method"
+   ]
+  },
+  "Pivot algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>pivot algorithm</b> is a form of Monte Carlo algorithm used to generate configurations of self-avoiding walks, typically on a lattice. The algorithm typically begins with a straight line consisting of some number N points on the lattice, and transforms it into a disorganized shape known as a walk, in which no two points on the walk occupy the same site on the lattice. In two dimensions it operates according to the following steps:",
+   "missing": false,
+   "qid": "Q136373319",
+   "redirects": {},
+   "title": "Pivot algorithm",
+   "wikidata": []
+  },
+  "Preconditioned Crank–Nicolson algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational statistics, the <b>preconditioned Crank–Nicolson algorithm (pCN)</b> is a Markov chain Monte Carlo (MCMC) method for obtaining random samples – sequences of random observations – from a target probability distribution for which direct sampling is difficult.",
+   "missing": false,
+   "qid": "Q60794122",
+   "redirects": {
+    "PCN algorithm": [],
+    "Preconditioned Crank-Nicolson": [
+     "Redirects from short names"
+    ],
+    "Preconditioned Crank-Nicolson algorithm": [],
+    "Preconditioned Crank–Nicolson": []
+   },
+   "title": "Preconditioned Crank–Nicolson algorithm",
+   "wikidata": []
+  },
+  "Pseudo-marginal Metropolis–Hastings algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational statistics, the <b>pseudo-marginal Metropolis–Hastings algorithm</b> is a Monte Carlo method to sample from a probability distribution. It is an instance of the popular Metropolis–Hastings algorithm that extends its use to cases where the target density is not available analytically. It relies on the fact that the Metropolis–Hastings algorithm can still sample from the correct target distribution if the target density in the acceptance ratio is replaced by an estimate. It is especially popular in Bayesian statistics, where it is applied if the likelihood function is not tractable (see example below).",
+   "missing": false,
+   "qid": "Q55630732",
+   "redirects": {
+    "Pseudo-Marginal Metropolis-Hastings algorithm": [
+     "Redirects from moves"
+    ],
+    "Pseudo-marginal Metropolis-Hastings algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Pseudo-marginal Metropolis–Hastings algorithm",
+   "wikidata": []
+  },
+  "Reversible-jump Markov chain Monte Carlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational statistics, <b>reversible-jump Markov chain Monte Carlo</b> is an extension to standard Markov chain Monte Carlo (MCMC) methodology, introduced by Peter Green, which allows simulation (the creation of samples) of the posterior distribution on spaces of varying dimensions.\nThus, the simulation is possible even if the number of parameters in the model is not known. The \"jump\" refers to the switching from one parameter space to another during the running of the chain. <b>RJMCMC</b> is useful to compare models of different dimension to see which one fits the data best. It is also useful for predictions of new data points, because we do not need to choose and fix a model, <b>RJMCMC</b> can directly predict the new values for all the models at the same time. Models that suit the data best will be chosen more frequently than the poorer ones.",
+   "missing": false,
+   "qid": "Q17083869",
+   "redirects": {
+    "RJMCMC": [],
+    "Reversible Jump": [],
+    "Reversible jump": [],
+    "Reversible jump MCMC": [],
+    "Reversible jump Markov chain Monte Carlo": [],
+    "Reversible-jump": [],
+    "Transdimensional MCMC": []
+   },
+   "title": "Reversible-jump Markov chain Monte Carlo",
+   "wikidata": [
+    "RJMCMC"
+   ]
+  },
+  "Slice sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Slice sampling</b> is a type of Markov chain Monte Carlo algorithm for pseudo-random number sampling, i.e. for drawing random samples from a statistical distribution. The method is based on the fact that to sample a random variable one can sample uniformly from the region under the graph of its density function.",
+   "missing": false,
+   "qid": "Q4128565",
+   "redirects": {},
+   "title": "Slice sampling",
+   "wikidata": []
+  },
+  "Stochastic gradient Langevin dynamics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stochastic gradient Langevin dynamics</b> (<b>SGLD</b>) is an optimization and sampling technique composed of characteristics from Stochastic gradient descent, a Robbins–Monro optimization algorithm, and Langevin dynamics, a mathematical extension of molecular dynamics models. Like stochastic gradient descent, SGLD is an iterative optimization algorithm which uses minibatching to create a stochastic gradient estimator, as used in SGD to optimize a differentiable objective function. Unlike traditional SGD, SGLD can be used for Bayesian learning as a sampling method. SGLD may be viewed as Langevin dynamics applied to posterior distributions, but the key difference is that the likelihood gradient terms are minibatched, like in SGD. SGLD, like Langevin dynamics, produces samples from a posterior distribution of parameters based on available data. First described by Welling and Teh in 2011, the method has applications in many contexts which require optimization, and is most notably applied in machine learning problems.",
+   "missing": false,
+   "qid": "Q60750312",
+   "redirects": {
+    "Stochastic Gradient Langevin Dynamics": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Stochastic gradient Langevin dynamics",
+   "wikidata": []
+  },
+  "Wang and Landau algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Wang and Landau algorithm</b>, proposed by  Fugao Wang and David P. Landau, is a Monte Carlo method designed to estimate the density of states of a system. The method performs a non-Markovian random walk to build the density of states by quickly visiting all the available energy spectrum. The Wang and Landau algorithm is an important method to obtain the density of states required to perform a multicanonical simulation.",
+   "missing": false,
+   "qid": "Q6522961",
+   "redirects": {},
+   "title": "Wang and Landau algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Adler overrelaxation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Collapsed Gibbs sampler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gibbs sampling"
+  },
+  "Collapsed Gibbs sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gibbs sampling"
+  },
+  "Gibbs point process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gibbs sampling"
+  },
+  "Hybrid MC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Image augmentation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data augmentation"
+  },
+  "LMC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LMC"
+  },
+  "MLT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MLT"
+  },
+  "Metropolis-coupled Markov chain Monte Carlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PMCMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Preconditioned HMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Preconditioned NUTS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Random-access memory"
+  },
+  "REMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Utility cooperative"
+  },
+  "REMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parallel tempering"
+  },
+  "Riemannian manifold HMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SGMCMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Transdimensional MCMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reversible-jump Markov chain Monte Carlo"
+  },
+  "ULA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ula"
+  },
+  "adaptive HMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "birth-death Markov chain Monte Carlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "chromatic Gibbs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "contour SGLD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "coupled Hamiltonian Monte Carlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "data enhancement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "data enrichment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "delayed rejection adaptive Metropolis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "delayed-rejection MH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dynamic Hamiltonian Monte Carlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "emcee stretch move": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "generalized HMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "parallel tempering Monte Carlo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pivot MC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "reptation MC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "stochastic gradient Langevin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

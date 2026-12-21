@@ -1,0 +1,269 @@
+{
+ "articles": {
+  "BIC TCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BIC TCP</b> (<b>Binary Increase Congestion control</b>) is one of the congestion control algorithms that can be used for Transmission Control Protocol (TCP). BIC is optimized for high-speed networks with high latency: so-called long fat networks. For these networks, BIC has significant advantage over previous congestion control schemes in correcting for severely underutilized bandwidth.",
+   "missing": false,
+   "qid": "Q4034698",
+   "redirects": {
+    "BIC-TCP": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Binary Increase Congestion control": [],
+    "Cwnd": []
+   },
+   "title": "BIC TCP",
+   "wikidata": []
+  },
+  "CUBIC TCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CUBIC</b> is a network congestion avoidance algorithm for TCP which can achieve high bandwidth connections over networks more quickly and reliably in the face of high latency than earlier algorithms. It helps optimize long fat networks.",
+   "missing": false,
+   "qid": "Q4035697",
+   "redirects": {
+    "TCP cubic": []
+   },
+   "title": "CUBIC TCP",
+   "wikidata": []
+  },
+  "Compound TCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<mark>Compound TCP (CTCP) is a Microsoft congestion control algorithm introduced in Windows Vista and Windows Server 2008 that remains supported in modern Windows operating systems like Windows 10 and 11 to optimize high-bandwidth, high-latency connections</mark>.",
+   "missing": false,
+   "qid": "Q5156832",
+   "redirects": {},
+   "title": "Compound TCP",
+   "wikidata": [
+    "CTCP"
+   ]
+  },
+  "H-TCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>H-TCP</b> is another implementation of TCP with an optimized congestion control algorithm for high-speed networks with high latency (LFN: Long Fat Networks). It was created by researchers at the Hamilton Institute in Ireland.",
+   "missing": false,
+   "qid": "Q5627845",
+   "redirects": {},
+   "title": "H-TCP",
+   "wikidata": []
+  },
+  "HSTCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HighSpeed TCP</b> (<b>HSTCP</b>) is a congestion control algorithm protocol defined in RFC 3649 for Transport Control Protocol (TCP). Standard TCP performs poorly in networks with a large bandwidth-delay product. It is unable to fully utilize available bandwidth. HSTCP makes minor modifications to standard TCP's congestion control mechanism to overcome this limitation. HSTCP was proposed by Sally Floyd in 2003 specifically to address the needs of high-capacity research networks and grid computing applications, where links with speeds of 1-10 Gbps and round-trip times exceeding 100ms were becoming common.",
+   "missing": false,
+   "qid": "Q5636003",
+   "redirects": {
+    "HS-TCP": [],
+    "High Speed TCP": [],
+    "Highspeed-TCP": []
+   },
+   "title": "HSTCP",
+   "wikidata": [
+    "HighSpeed TCP",
+    "High-Speed TCP"
+   ]
+  },
+  "Scalable TCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Type of Transmission Control Protocol which is designed to provide much higher throughput and scalability.",
+   "missing": false,
+   "qid": "Q7429669",
+   "redirects": {
+    "Scalable Transmission Control Protocol": []
+   },
+   "title": "Scalable TCP",
+   "wikidata": [
+    "STCP",
+    "Scalable Transmission Control Protocol"
+   ]
+  },
+  "TCP Hybla": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Transmission Control Protocol (TCP) uses one of several congestion control algorithms that include various aspects of an additive increase/multiplicative decrease (AIMD) scheme, along with other schemes including slow start and a congestion window (CWND), to achieve congestion avoidance.",
+   "missing": false,
+   "qid": "Q2835766",
+   "redirects": {
+    "Agile-SD": [
+     "Redirects to sections"
+    ],
+    "Congestion window": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Fast recovery": [],
+    "Fast retransmit": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Jacobson/Karels algorithm": [
+     "Redirects with possibilities"
+    ],
+    "Slow start algorithm": [],
+    "Slow-start": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Slow-start phase": [
+     "Redirects to sections"
+    ],
+    "TCP BBR": [
+     "Redirects to sections"
+    ],
+    "TCP Hybla": [
+     "Redirects to sections"
+    ],
+    "TCP New Reno": [
+     "Redirects to sections"
+    ],
+    "TCP Reno": [],
+    "TCP Tahoe": [],
+    "TCP congestion": [],
+    "TCP congestion avoidance algorithm": [],
+    "TCP congestion avoidance algorithms": [],
+    "TCP congestion control algorithm": [],
+    "TCP congestion-avoidance algorithm": [
+     "Redirects from moves"
+    ],
+    "TCP slow start": [],
+    "Taxonomy of congestion control": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Triple-ack": []
+   },
+   "title": "TCP congestion control",
+   "wikidata": [
+    "TCP congestion avoidance algorithm"
+   ]
+  },
+  "TCP Vegas": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TCP Vegas</b> is a TCP congestion avoidance algorithm that emphasizes packet delay, rather than packet loss, as a signal to help determine the rate at which to send packets. It was developed at the University of Arizona by Lawrence Brakmo and Larry L. Peterson and introduced in 1994.",
+   "missing": false,
+   "qid": "Q9081210",
+   "redirects": {
+    "TCP-VEGAS": [],
+    "TCP-Vegas": [],
+    "Tcp vegas": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TCP Vegas",
+   "wikidata": []
+  },
+  "TCP Westwood": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TCP Westwood</b> (<b>TCPW</b>) is a sender-side-only modification to TCP New Reno that is intended to better handle large bandwidth-delay product paths (large pipes), with potential packet loss due to transmission or other errors (leaky pipes), and with dynamic load (dynamic pipes).",
+   "missing": false,
+   "qid": "Q7669752",
+   "redirects": {
+    "TCP Westwood plus": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "TCP-Westwood": [],
+    "TCPW": [
+     "Redirects from abbreviations"
+    ],
+    "Tcp westwood plus": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TCP Westwood",
+   "wikidata": []
+  },
+  "TCP Westwood plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TCP Westwood</b> (<b>TCPW</b>) is a sender-side-only modification to TCP New Reno that is intended to better handle large bandwidth-delay product paths (large pipes), with potential packet loss due to transmission or other errors (leaky pipes), and with dynamic load (dynamic pipes).",
+   "missing": false,
+   "qid": "Q7669752",
+   "redirects": {
+    "TCP Westwood plus": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "TCP-Westwood": [],
+    "TCPW": [
+     "Redirects from abbreviations"
+    ],
+    "Tcp westwood plus": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TCP Westwood",
+   "wikidata": []
+  },
+  "TCP-Illinois": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TCP-Illinois</b> is a variant of TCP congestion control protocol, developed at the University of Illinois at Urbana–Champaign. It is especially targeted at high-speed, long-distance networks. A sender side modification to the standard TCP congestion control algorithm, it achieves a higher average throughput than the standard TCP, allocates the network resource fairly as the standard TCP, is compatible with the standard TCP, and provides incentives for TCP users to switch.",
+   "missing": false,
+   "qid": "Q7669739",
+   "redirects": {
+    "Tcp illinois": [],
+    "Tcp-illinois": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "TCP-Illinois",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "CWV": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CWV"
+  },
+  "Cwnd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BIC TCP"
+  },
+  "General AIMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generalized Additive Increase Multiplicative Decrease": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scalable Transmission Control Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scalable TCP"
+  },
+  "TCPW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "TCP Westwood"
+  }
+ }
+}

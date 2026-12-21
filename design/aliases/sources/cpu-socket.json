@@ -1,0 +1,1982 @@
+{
+ "articles": {
+  "AMD Socket G3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Socket G3</b>, originally as part of the codenamed <i>Piranha</i> server platform, was supposed to be the intermediate successor to Socket F and Socket F+ to be used in AMD Opteron processor for dual-processor (2P) and above server platforms scheduled to be launched 2009. The Socket G3 would have been accompanied by the Socket G3 Memory Extender (Socket G3MX), for connecting large amounts of memory to a single microprocessor by a G3MX chip placed on the motherboard.",
+   "missing": false,
+   "qid": "Q16002816",
+   "redirects": {},
+   "title": "AMD Socket G3",
+   "wikidata": []
+  },
+  "Intel Socket G3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket G3</b>, also known as <b>rPGA 946B/947</b> or <b>FCPGA 946</b>, is a socket for Intel microprocessors that supports Haswell-based mobile CPUs.  Compatible SKUs have an 'M' suffix in the model number.",
+   "missing": false,
+   "qid": "Q4049685",
+   "redirects": {
+    "FCPGA946": [],
+    "RPGA 946B": [],
+    "RPGA 946B/947": [],
+    "RPGA 947": []
+   },
+   "title": "Intel Socket G3",
+   "wikidata": [
+    "rPGA 946B/947",
+    "FCPGA 946",
+    "rPGA 946B/947"
+   ]
+  },
+  "LGA 1150": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1150</b>, also known as <b>Socket H3</b>, is a zero insertion force flip-chip land grid array (LGA) CPU socket designed by Intel for CPUs built on the Haswell and Broadwell microarchitectures. It was first released on June 2, 2013.",
+   "missing": false,
+   "qid": "Q2586433",
+   "redirects": {
+    "FCLGA1150": [],
+    "Flex I/O": [
+     "Redirects to sections"
+    ],
+    "Flex IO": [
+     "Redirects to sections"
+    ],
+    "Flexible I/O": [
+     "Redirects to sections"
+    ],
+    "Flexible IO": [
+     "Redirects to sections"
+    ],
+    "Intel Series 8 chipset": [],
+    "LGA1150": [],
+    "Socket H3": [],
+    "Z87": [],
+    "Z97": []
+   },
+   "title": "LGA 1150",
+   "wikidata": [
+    "Socket H3"
+   ]
+  },
+  "LGA 1151": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1151</b>, also known as <b>Socket H4</b>, is a type of zero insertion force flip-chip land grid array (LGA) socket for Intel desktop processors which comes in two distinct versions: the first revision which supports both Intel's Skylake and Kaby Lake CPUs, and the second revision which supports Coffee Lake CPUs exclusively.",
+   "missing": false,
+   "qid": "Q16939146",
+   "redirects": {
+    "LGA 1151-2": [
+     "Redirects to sections"
+    ],
+    "LGA 1151v2": [
+     "Redirects to sections"
+    ],
+    "LGA1151": [],
+    "Socket 1151": [],
+    "Socket H4": [],
+    "Z170": []
+   },
+   "title": "LGA 1151",
+   "wikidata": [
+    "Socket H4",
+    "FCLGA1151",
+    "LGA1151",
+    "Socket 1151"
+   ]
+  },
+  "LGA 1155": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1155</b>, also called <b>Socket H2</b>, is a zero insertion force flip-chip land grid array (LGA) CPU socket designed by Intel for their CPUs based on the Sandy Bridge (second generation core) and Ivy Bridge (third generation) microarchitectures.",
+   "missing": false,
+   "qid": "Q136257",
+   "redirects": {
+    "FCLGA1155": [],
+    "Intel Socket 1155pin": [
+     "Redirects from alternative names"
+    ],
+    "LGA1155": [],
+    "Socket 1155": [],
+    "Socket H2": [],
+    "Z77": []
+   },
+   "title": "LGA 1155",
+   "wikidata": [
+    "Socket H2"
+   ]
+  },
+  "LGA 1156": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1156</b> (land grid array 1156), also known as <b>Socket H</b> or <b>H1</b>, is an Intel desktop CPU socket. The last processors supporting the LGA 1156 ceased production in 2011. It was succeeded by the mutually incompatible socket LGA 1155.",
+   "missing": false,
+   "qid": "Q1141658",
+   "redirects": {
+    "Intel 1156": [],
+    "LGA 1160": [],
+    "LGA1156": [],
+    "Socket 1156": [],
+    "Socket 1160": [],
+    "Socket H": [],
+    "Socket H1": [],
+    "Socket h": []
+   },
+   "title": "LGA 1156",
+   "wikidata": [
+    "Socket H",
+    "Socket H1"
+   ]
+  },
+  "LGA 1200": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1200</b>, also known as <b>Socket H5</b>, is a zero insertion force flip-chip land grid array (LGA) socket, compatible with Intel desktop processors Comet Lake (10th gen) and Rocket Lake (11th-gen) desktop CPUs, which was released in April 2020.",
+   "missing": false,
+   "qid": "Q70009630",
+   "redirects": {},
+   "title": "LGA 1200",
+   "wikidata": [
+    "LGA1200",
+    "FCLGA1200",
+    "Socket 1200",
+    "Socket H5"
+   ]
+  },
+  "LGA 1248": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1248</b> is an Intel CPU Socket for Itanium processors from the 9300-series to the 9700-series. It replaces PAC611 (also known as PPGA661) used by Itanium 9100-series processors and adds Intel QuickPath Interconnect functionalities.",
+   "missing": false,
+   "qid": "Q866030",
+   "redirects": {
+    "LGA1248": [],
+    "Socket 1248": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "LGA 1248",
+   "wikidata": [
+    "LGA1248",
+    "Socket 1248"
+   ]
+  },
+  "LGA 1356": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1356</b>, also called <b>Socket B2</b>, is an Intel microprocessor socket released in Q1 2012 with 1356 land grid array pins. It launched alongside LGA 2011 to replace its predecessor, LGA 1366 (Socket B) and LGA 1567. It's compatible with Intel Sandy Bridge-EN (also known as Romley-EN) and Ivy Bridge-EN microprocessors. This one, LGA 1155 and the first two revisions of the LGA 2011 socket are the last Intel sockets where it is possible to run Windows XP, Windows Vista, and their respective server counterparts before they were completely phased out.",
+   "missing": false,
+   "qid": "Q4049687",
+   "redirects": {
+    "LGA1356": [],
+    "Socket 1356": [],
+    "Socket B2": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "LGA 1356",
+   "wikidata": []
+  },
+  "LGA 1366": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1366</b> (land grid array 1366), also known as <b>Socket B</b>, is an Intel CPU socket. This socket supersedes Intel's LGA 775 (Socket T) in the high-end and performance desktop segments. It also replaces the server-oriented LGA 771 (Socket J) in the entry level and is superseded itself by LGA 2011. This socket has 1,366 protruding pins which touch contact points on the underside of the processor (CPU) and accesses up to three channels of DDR3 memory via the processor's internal memory controller.",
+   "missing": false,
+   "qid": "Q1053322",
+   "redirects": {
+    "LGA-1366": [],
+    "LGA1366": [],
+    "Socket 1366": [],
+    "Socket B": [],
+    "Socket B1": []
+   },
+   "title": "LGA 1366",
+   "wikidata": []
+  },
+  "LGA 1567": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1567</b> or <b>Socket LS</b>, is a CPU socket used for the high-end server segment. It has 1567 protruding pins to make contact with the pads on the processor. It supports Intel Nehalem, codenamed Beckton, Xeon 7500 and Xeon 6500 series processors first released in March 2010. The 6500 series is scalable up to 2 sockets, while the 7500 series is scalable up to 4/8 sockets on a supporting motherboard. In this server segment, it is a successor of Socket 604, which was first launched in 2002. A modification of LGA 2011, the LGA 2011-1 or Socket R2, is a successor of LGA 1567.",
+   "missing": false,
+   "qid": "Q1049883",
+   "redirects": {
+    "LGA1567": [],
+    "Socket LS": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "LGA 1567",
+   "wikidata": [
+    "Socket LS"
+   ]
+  },
+  "LGA 1700": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1700</b> (<b>Socket V</b>) is a zero insertion force flip-chip land grid array (LGA) socket, compatible with Intel desktop processors based on Alder Lake and Raptor Lake, which was first released in November 2021.",
+   "missing": false,
+   "qid": "Q97354306",
+   "redirects": {
+    "Intel Z690": [],
+    "LGA1700": []
+   },
+   "title": "LGA 1700",
+   "wikidata": [
+    "Socket V"
+   ]
+  },
+  "LGA 1851": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1851</b> (codename <b>Socket V1</b>) is a land grid array CPU socket designed by Intel for Meteor Lake-PS embedded and Arrow Lake-S desktop processors, released on October 24, 2024.",
+   "missing": false,
+   "qid": "Q115249799",
+   "redirects": {},
+   "title": "LGA 1851",
+   "wikidata": [
+    "Socket 1851"
+   ]
+  },
+  "LGA 1954": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 1954</b> is a land grid array CPU socket designed by Intel for Nova Lake-S desktop processors, which will be released in Q1 2027.",
+   "missing": false,
+   "qid": "Q138544003",
+   "redirects": {},
+   "title": "LGA 1954",
+   "wikidata": []
+  },
+  "LGA 2011": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 2011</b>, also called <i>Socket R</i>, is a CPU socket by Intel released on November 14, 2011. It launched along with LGA 1356 to replace its predecessor, LGA 1366 (Socket B) and LGA 1567. While LGA 1356 was designed for dual-processor or low-end servers, LGA 2011 was designed for high-end desktops and high-performance servers. The socket has 2011 protruding pins that touch contact points on the underside of the processor.",
+   "missing": false,
+   "qid": "Q748697",
+   "redirects": {
+    "FCLGA 2011": [],
+    "FCLGA2011": [],
+    "ILM keying": [
+     "Redirects to sections"
+    ],
+    "Independent Loading Mechanism": [
+     "Redirects to sections"
+    ],
+    "Independent loading mechanism": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-0": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-1": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-13": [],
+    "LGA 2011-3": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-v1": [],
+    "LGA 2011-v3": [
+     "Redirects to sections"
+    ],
+    "LGA2011": [],
+    "Narrow ILM": [
+     "Redirects to sections"
+    ],
+    "Romley": [],
+    "Socket R": [],
+    "Socket R1": [],
+    "Socket R2": [],
+    "Socket R3": [],
+    "Square ILM": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "LGA 2011",
+   "wikidata": [
+    "Socket R",
+    "FCLGA2011",
+    "LGA2011",
+    "LGA 2011",
+    "LGA2011-0",
+    "original LGA 2011"
+   ]
+  },
+  "LGA 2011-3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 2011</b>, also called <i>Socket R</i>, is a CPU socket by Intel released on November 14, 2011. It launched along with LGA 1356 to replace its predecessor, LGA 1366 (Socket B) and LGA 1567. While LGA 1356 was designed for dual-processor or low-end servers, LGA 2011 was designed for high-end desktops and high-performance servers. The socket has 2011 protruding pins that touch contact points on the underside of the processor.",
+   "missing": false,
+   "qid": "Q748697",
+   "redirects": {
+    "FCLGA 2011": [],
+    "FCLGA2011": [],
+    "ILM keying": [
+     "Redirects to sections"
+    ],
+    "Independent Loading Mechanism": [
+     "Redirects to sections"
+    ],
+    "Independent loading mechanism": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-0": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-1": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-13": [],
+    "LGA 2011-3": [
+     "Redirects to sections"
+    ],
+    "LGA 2011-v1": [],
+    "LGA 2011-v3": [
+     "Redirects to sections"
+    ],
+    "LGA2011": [],
+    "Narrow ILM": [
+     "Redirects to sections"
+    ],
+    "Romley": [],
+    "Socket R": [],
+    "Socket R1": [],
+    "Socket R2": [],
+    "Socket R3": [],
+    "Square ILM": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "LGA 2011",
+   "wikidata": [
+    "Socket R",
+    "FCLGA2011",
+    "LGA2011",
+    "LGA 2011",
+    "LGA2011-0",
+    "original LGA 2011"
+   ]
+  },
+  "LGA 2066": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 2066</b>, also called <i>Socket R4</i>, is a CPU socket by Intel that debuted with Skylake-X and Kaby Lake-X processors in June 2017. It replaces Intel's LGA 2011-3 (R3) in the performance, high-end desktop and Workstation platforms (based on the X299 \"Basin Falls\" and C422 chipsets), while LGA 3647 (Socket P) replaces LGA 2011-3 (R3) in the server platforms based on Skylake-SP (Xeon \"Purley\").",
+   "missing": false,
+   "qid": "Q28449278",
+   "redirects": {
+    "LGA2066": [],
+    "Socket R4": []
+   },
+   "title": "LGA 2066",
+   "wikidata": [
+    "Socket R4"
+   ]
+  },
+  "LGA 3647": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 3647</b> is an Intel microprocessor compatible socket used by Xeon Phi x200 (\"Knights Landing\"), Xeon Phi 72x5 (\"Knights Mill\"), Skylake-SP, Cascade Lake-SP, and Cascade Lake-W microprocessors.",
+   "missing": false,
+   "qid": "Q28151518",
+   "redirects": {
+    "LGA3647": []
+   },
+   "title": "LGA 3647",
+   "wikidata": [
+    "SVLCLGA3647",
+    "Socket 3647",
+    "LGA3647",
+    "Socket P"
+   ]
+  },
+  "LGA 4189": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 4189</b> is an Intel microprocessor compatible socket, used by Cooper Lake and Ice Lake-SP microprocessors.",
+   "missing": false,
+   "qid": "Q109536398",
+   "redirects": {},
+   "title": "LGA 4189",
+   "wikidata": []
+  },
+  "LGA 4677": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 4677</b> (<b>Socket E</b>) is a zero insertion force flip-chip land grid array (LGA) CPU socket designed by Intel, compatible with Sapphire Rapids server and workstation processors, which was released in January 2023.",
+   "missing": false,
+   "qid": "Q115857692",
+   "redirects": {},
+   "title": "LGA 4677",
+   "wikidata": []
+  },
+  "LGA 4710": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 4710</b> is a zero insertion force flip-chip land grid array (LGA) socket designed by Intel that is used by Sierra Forest, a line of E-core only Xeon processors designed for heavily multithreaded cloud workloads. It also supports the Granite Rapids line of mainstream server and workstation processors.",
+   "missing": false,
+   "qid": "Q130349058",
+   "redirects": {},
+   "title": "LGA 4710",
+   "wikidata": []
+  },
+  "LGA 7529": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 7529</b> is a zero insertion force flip-chip land grid array (LGA) socket designed by Intel which supports the Sierra Forest line of E-core Xeon processors, designed for heavily multithreaded cloud workloads, as well as the Granite Rapids line of P-core Xeon microprocessors, designed for mainstream usage.",
+   "missing": false,
+   "qid": "Q116921927",
+   "redirects": {},
+   "title": "LGA 7529",
+   "wikidata": []
+  },
+  "LGA 771": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 771</b>, also known as <i>Socket J</i>, is a CPU interface introduced by Intel in 2006. It is used in Intel Core microarchitecture and NetBurst microarchitecture (Dempsey) based DP-capable server processors, the Dual-Core Xeon is codenamed Dempsey, Woodcrest, and Wolfdale and the Quad-Core processors Clovertown, Harpertown, and Yorkfield-CL. It is also used for the Core 2 Extreme QX9775, and blade servers designated under Conroe-CL.",
+   "missing": false,
+   "qid": "Q1049460",
+   "redirects": {
+    "LGA771": [],
+    "Socket 771": [],
+    "Socket J": [],
+    "Sokcet J": []
+   },
+   "title": "LGA 771",
+   "wikidata": []
+  },
+  "LGA 775": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LGA 775</b> (land grid array 775), also known as <b>Socket T</b>, is an Intel desktop CPU socket. Unlike PGA CPU sockets, such as its predecessor Socket 478, LGA 775 has no socket holes; instead, it has 775 protruding pins that touch contact points on the underside of the processor (CPU). It is the last Intel socket that supports the front-side bus interface (FSB).",
+   "missing": false,
+   "qid": "Q610702",
+   "redirects": {
+    "LGA-775": [],
+    "LGA755": [],
+    "LGA775": [],
+    "Lga 775": [
+     "Redirects from other capitalisations"
+    ],
+    "Socket 775": [],
+    "Socket LGA775": [],
+    "Socket T": [],
+    "Socket t": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "LGA 775",
+   "wikidata": [
+    "Socket 775",
+    "Socket T"
+   ]
+  },
+  "PAC611": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket PAC611</b> is a 611 pin microprocessor socket designed to interface an Intel Itanium 2 processor to the rest of the computer (usually via the motherboard). It provides both an electrical interface as well as physical support. This socket is designed to support a microprocessor module.",
+   "missing": false,
+   "qid": "Q1257601",
+   "redirects": {
+    "PAC 611": [],
+    "Socket 611": [],
+    "Socket PAC611": []
+   },
+   "title": "PAC611",
+   "wikidata": [
+    "Socket PAC611",
+    "PGA 611"
+   ]
+  },
+  "Socket 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 1</b>, originally called the \"OverDrive\" socket, was the second of a series of standard CPU sockets created by Intel into which various x86 microprocessors were inserted. It was an upgrade to Intel's first standard 169-pin pin grid array (PGA) socket and the first with an official designation. Socket 1 was intended as a 486 upgrade socket, and added one extra pin to prevent upgrade chips from being inserted incorrectly.",
+   "missing": false,
+   "qid": "Q1186486",
+   "redirects": {},
+   "title": "Socket 1",
+   "wikidata": []
+  },
+  "Socket 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 2</b> was one of the series of CPU sockets into which various x86 microprocessors were inserted. It was an updated Socket 1 with added support for Pentium OverDrive processors.",
+   "missing": false,
+   "qid": "Q1075209",
+   "redirects": {},
+   "title": "Socket 2",
+   "wikidata": []
+  },
+  "Socket 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 3</b> was a series of CPU sockets for various x86 microprocessors. It was sometimes found alongside a secondary socket designed for a math coprocessor chip, such as the 487. Socket 3 resulted from Intel's creation of lower voltage microprocessors. An upgrade to Socket 2, it rearranged the pin layout. Socket 3 is compatible with 168-pin socket CPUs.",
+   "missing": false,
+   "qid": "Q925874",
+   "redirects": {},
+   "title": "Socket 3",
+   "wikidata": []
+  },
+  "Socket 370": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 370</b>, also known as <b>PGA370</b>, is a CPU socket first used by Intel for Pentium III and Celeron processors to first complement and later replace the older Slot 1 CPU interface on personal computers. The \"370\" refers to the number of pin holes in the socket for CPU pins.",
+   "missing": false,
+   "qid": "Q835872",
+   "redirects": {
+    "PGA370": [],
+    "PGA370 socket": [
+     "Redirects from alternative names"
+    ],
+    "S370": []
+   },
+   "title": "Socket 370",
+   "wikidata": [
+    "370",
+    "PGA 370"
+   ]
+  },
+  "Socket 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 4</b>, presented in 1993, was the first CPU socket designed for the early  P5 Pentium microprocessors. Socket 4 was the only 5-volt socket for the Pentium. Socket 4 does support a special Pentium OverDrive, which allows running at 120 MHz (for the 60 MHz Pentium) or 133 MHz (for the 66 MHz Pentium).",
+   "missing": false,
+   "qid": "Q1049156",
+   "redirects": {},
+   "title": "Socket 4",
+   "wikidata": []
+  },
+  "Socket 423": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 423</b> is a 423-pin CPU socket used by Intel's first generation of Pentium 4 processors based on the Willamette core. It was replaced by the smaller, microPGA-based Socket 478 in 2001.",
+   "missing": false,
+   "qid": "Q839662",
+   "redirects": {
+    "PGA423": []
+   },
+   "title": "Socket 423",
+   "wikidata": []
+  },
+  "Socket 478": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 478</b>, also known as <b>mPGA478</b> or <b>mPGA478B</b>, is a 478-contact CPU socket used for Intel's Pentium 4 and Celeron series CPUs.",
+   "missing": false,
+   "qid": "Q751327",
+   "redirects": {
+    "MPGA478": [],
+    "MPGA478B": [],
+    "PGA/ZIF sockets": [],
+    "Socket N": [],
+    "Socket478": []
+   },
+   "title": "Socket 478",
+   "wikidata": [
+    "Socket PGA478",
+    "mPGA478B"
+   ]
+  },
+  "Socket 479": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 479</b> is a CPU socket used by some Intel microprocessors normally found in laptops.",
+   "missing": false,
+   "qid": "Q845608",
+   "redirects": {
+    "BGA479": [],
+    "H-PBGA479": [],
+    "MPGA479M": [],
+    "PBGA479": [],
+    "PGA478": [],
+    "PPGA478": []
+   },
+   "title": "Socket 479",
+   "wikidata": []
+  },
+  "Socket 495": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 495</b>, also known as <b>μPGA2</b>, is a CPU socket used for the Intel Pentium III and Celeron mobile processors. This socket was also used in Microsoft's Xbox console for the Xbox CPU, albeit in a BGA (ball grid array) format. It replaces Socket 615 (μPGA1), which was used in Pentium II and early Celeron mobile processors.",
+   "missing": false,
+   "qid": "Q7553007",
+   "redirects": {
+    "Micro PGA2": [],
+    "Micro-PGA2": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "ΜPGA2": []
+   },
+   "title": "Socket 495",
+   "wikidata": [
+    "Silicon Lightning",
+    "Intel Socket 495",
+    "μPGA2"
+   ]
+  },
+  "Socket 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 5</b> was created for the second generation of Intel P5 Pentium processors operating at speeds from 75 to 133 MHz as well as some Pentium OverDrive and early Pentium MMX processors with core voltage 3.3 V. Released in March 1994, it superseded the earlier Socket 4. Consisting of 320 pins, this was the first socket to use a staggered pin grid array (SPGA), which allowed the chip's pins to be spaced closer together than earlier sockets. Socket 5 was replaced by Socket 7 in 1995.",
+   "missing": false,
+   "qid": "Q903483",
+   "redirects": {},
+   "title": "Socket 5",
+   "wikidata": []
+  },
+  "Socket 563": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 563</b> is a microPGA CPU socket used for low-power (16 W and 25 W TDP) Athlon XP-M processors (\"Thoroughbred\" &amp; \"Barton\"; Models 8 &amp; 10). Socket 563 was also reportedly used for the \"Appaloosa\" Duron processors, which were never officially released but did see some very limited circulation. This socket is usually found in laptops and requires a low-power mobile processor in a special 563-pin μPGA package which is different from the Socket A (462 pin) package used for other Athlon processors. Socket 563 supports 32-bit CPUs only.",
+   "missing": false,
+   "qid": "Q1189181",
+   "redirects": {},
+   "title": "Socket 563",
+   "wikidata": []
+  },
+  "Socket 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 6</b> was a 486-generation CPU socket, a slightly modified version of the more common Socket 3. It was used in a few motherboards.",
+   "missing": false,
+   "qid": "Q1088905",
+   "redirects": {},
+   "title": "Socket 6",
+   "wikidata": []
+  },
+  "Socket 603": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 603</b> is a motherboard socket for Intel's Xeon processor.",
+   "missing": false,
+   "qid": "Q1050049",
+   "redirects": {},
+   "title": "Socket 603",
+   "wikidata": []
+  },
+  "Socket 604": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 604</b> is a 604-pin microprocessor socket designed to interface an Intel Xeon processor to the rest of the computer. It provides both an electrical interface as well as physical support. This socket is designed to support a heatsink.",
+   "missing": false,
+   "qid": "Q267807",
+   "redirects": {
+    "Mpga604": []
+   },
+   "title": "Socket 604",
+   "wikidata": [
+    "PGA 604"
+   ]
+  },
+  "Socket 7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 7</b> is a physical and electrical specification for an x86-style CPU socket on a personal computer motherboard. It was released in June 1995. The socket supersedes the earlier Socket 5, and accepts P5 Pentium microprocessors manufactured by Intel, as well as compatibles made by Cyrix/IBM, AMD, IDT and others. Socket 7 was the only socket that supported a wide range of CPUs from different manufacturers and a wide range of speeds.",
+   "missing": false,
+   "qid": "Q732345",
+   "redirects": {},
+   "title": "Socket 7",
+   "wikidata": []
+  },
+  "Socket 754": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 754</b> is a CPU socket originally developed by AMD to supersede its Athlon XP platform (Socket A, also referred to as Socket 462). Socket 754 was one of the first sockets developed by AMD to support their new 64-bit microprocessor family known as AMD64, this time for the consumer market.",
+   "missing": false,
+   "qid": "Q691956",
+   "redirects": {},
+   "title": "Socket 754",
+   "wikidata": []
+  },
+  "Socket 8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Socket 8</b> CPU socket was used exclusively with the Intel Pentium Pro and Pentium II Overdrive computer processors. Intel discontinued Socket 8 in favor of Slot 1 with the introduction of the Pentium II and Slot 2 with the release of the Pentium II Xeon in 1998.",
+   "missing": false,
+   "qid": "Q376234",
+   "redirects": {},
+   "title": "Socket 8",
+   "wikidata": []
+  },
+  "Socket 939": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 939</b> (also known as Socket AM1) is a CPU socket released by AMD in June 2004 to supersede the previous Socket 754 for Athlon 64 processors. Socket 939 was succeeded by Socket AM2 in May 2006. It was the second socket designed for AMD's AMD64 range of processors.",
+   "missing": false,
+   "qid": "Q368175",
+   "redirects": {
+    "AMD Socket 939": [],
+    "S939": []
+   },
+   "title": "Socket 939",
+   "wikidata": []
+  },
+  "Socket 940": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 940</b> is a 940-pin socket for 64-bit AMD Opteron server processors and AMD Athlon 64 FX consumer processors. It was one of the first sockets designed for AMD's AMD64 range of processors.",
+   "missing": false,
+   "qid": "Q1059220",
+   "redirects": {},
+   "title": "Socket 940",
+   "wikidata": []
+  },
+  "Socket A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket 462</b> (also known as <b>Socket A</b>, not to be confused with the socket of the same name used for the PPC G3 processors) is a zero insertion force pin grid array (PGA) CPU socket used for AMD processors ranging from the Athlon Thunderbird to the Athlon XP/MP 3200+, and AMD budget processors including the Duron and Sempron. Socket A also supports AMD Geode NX embedded processors (derived from the Mobile Athlon XP). It compliments (and later supersedes) the prior Slot A CPU interface used in some Athlon Thunderbird processors. The front-side bus frequencies supported for the AMD Athlon XP and Sempron are 133 MHz, 166 MHz, and 200 MHz. Socket A supports 32-bit CPUs only.",
+   "missing": false,
+   "qid": "Q753279",
+   "redirects": {
+    "AMD Socket 462": [],
+    "Socket 453": [],
+    "Socket 462": [],
+    "Socket a": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Socket A",
+   "wikidata": [
+    "Socket 462"
+   ]
+  },
+  "Socket AM1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket AM1</b> is a socket designed by AMD, launched in April 2014 for desktop SoCs in the value segment. Socket AM1 is intended for a class of CPUs that contain both an integrated GPU and a chipset, essentially forming a complete SoC implementation, and as such has pins for display, PCI Express, SATA, and other I/O interfaces directly in the socket. AMD's first compatible CPUs, designated as APUs, are 4 socketable chips in the <i>Kabini</i> family of the Jaguar microarchitecture, marketed under the Athlon and Sempron names and announced on April 9, 2014. Socket AM1 was initially branded as <i>Socket FS1b</i> before its release.",
+   "missing": false,
+   "qid": "Q16688750",
+   "redirects": {
+    "FS1b": [],
+    "Socket FS1b": []
+   },
+   "title": "Socket AM1",
+   "wikidata": [
+    "Socket FS1b"
+   ]
+  },
+  "Socket AM2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Socket AM2</b>, renamed from <b>Socket M2</b> (to prevent using the same name as Cyrix MII processors), is a CPU socket designed by AMD for desktop processors, including the performance, mainstream and value segments. It was released on May 23, 2006, as a replacement for Socket 939.",
+   "missing": false,
+   "qid": "Q732657",
+   "redirects": {
+    "AMD AM2": [],
+    "Socket Am2": [
+     "Redirects from other capitalisations"
+    ],
+    "Socket M2": [],
+    "Socket m2": []
+   },
+   "title": "Socket AM2",
+   "wikidata": []
+  },
+  "Socket AM2+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket AM2+</b> is a CPU socket, which is the immediate successor to Socket AM2 that is used by several AMD processors such as Athlon 64 X2. Socket AM2+ is a mid-migration from Socket AM2 to Socket AM3 and both AM2+ and AM2 socket CPUs and motherboards have the potential to operate together. Actual interoperability depends upon other factors, especially the availability of compatible BIOS firmware, and some PC manufacturers, such as Dell, have not provided compatible BIOS versions that allow use of socket AM2+ CPUs on their products utilizing socket AM2 motherboards, such as the Inspiron 531. It was released in November 2007.",
+   "missing": false,
+   "qid": "Q1053174",
+   "redirects": {
+    "AM2+": [],
+    "Socket am2+": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Socket AM2+",
+   "wikidata": []
+  },
+  "Socket AM3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket AM3</b> is a CPU socket for AMD processors. AM3 was launched on February 9, 2009 as the successor to Socket AM2+, alongside the initial grouping of Phenom II processors designed for it. The sole principal change from AM2+ to AM3 is support for DDR3 SDRAM. The fastest CPU for socket AM3 is the Phenom II X6 1100T.",
+   "missing": false,
+   "qid": "Q876639",
+   "redirects": {
+    "AM3": [],
+    "AM3 socket": [],
+    "Socket am3": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Socket AM3",
+   "wikidata": [
+    "AM3"
+   ]
+  },
+  "Socket AM3+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket AM3+</b> is a modification of Socket AM3, which was released on February 9, 2009. AM3+ was released in mid-2011 designed for CPUs which use the AMD Bulldozer microarchitecture and retains compatibility with processors made for AM3. The Vishera line of AMD CPUs also all use Socket AM3+. It is the last AMD socket for which Windows XP support officially exists.",
+   "missing": false,
+   "qid": "Q2977510",
+   "redirects": {
+    "AM3+": []
+   },
+   "title": "Socket AM3+",
+   "wikidata": [
+    "Socket AM3b"
+   ]
+  },
+  "Socket AM4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket AM4</b> is a PGA microprocessor socket used by AMD's central processing units (CPUs) built on the Zen (including Zen+, Zen 2 and Zen 3) and Excavator microarchitectures.",
+   "missing": false,
+   "qid": "Q21855851",
+   "redirects": {
+    "AMD AM4": [],
+    "PGA 1331": [],
+    "Socket 1331": [],
+    "Socket FM3": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Socket AM4",
+   "wikidata": [
+    "AM4",
+    "PGA-1331",
+    "AM4 socket",
+    "PGA 1331",
+    "PGA1331"
+   ]
+  },
+  "Socket AM5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket AM5</b> (LGA 1718) is a zero insertion force flip-chip land grid array (LGA) CPU socket designed by AMD that is used for AMD Ryzen microprocessors starting with the Zen 4 microarchitecture. AM5 was launched in September 2022 and is the successor to AM4.",
+   "missing": false,
+   "qid": "Q107618523",
+   "redirects": {
+    "LGA 1718": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Socket AM5",
+   "wikidata": [
+    "AM5",
+    "LGA-1718",
+    "LGA 1718",
+    "LGA1718",
+    "AM5 socket",
+    "socket AM5"
+   ]
+  },
+  "Socket C32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket C32</b> is a zero insertion force land grid array CPU socket designed by AMD for their single-CPU and dual-CPU Opteron 4000 series server CPUs. It is the successor to Socket AM3 for single-CPU servers and the successor for Socket F for lower-end dual-CPU servers (High-end dual-CPU servers will use Socket G34). Socket C32 supports two DDR3 SDRAM channels. It is based on the Socket F and uses a similar 1207-pin LGA socket but is not physically or electrically compatible with Socket F due to the use of DDR3 SDRAM instead of the DDR2 SDRAM that Socket F platforms use.",
+   "missing": false,
+   "qid": "Q4049686",
+   "redirects": {},
+   "title": "Socket C32",
+   "wikidata": []
+  },
+  "Socket F": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket F</b> is a CPU socket designed by AMD for its Opteron line of CPUs released on August 15, 2006. In 2010 Socket F was replaced by Socket C32 for entry-level servers and Socket G34 for high-end servers.",
+   "missing": false,
+   "qid": "Q1475023",
+   "redirects": {
+    "LGA 1207": [],
+    "LGA-1207": [],
+    "LGA1207": [],
+    "Socket 1207": [],
+    "Socket 1207 FX": [],
+    "Socket 1207FX": [],
+    "Socket L": [],
+    "Socket L1": []
+   },
+   "title": "Socket F",
+   "wikidata": [
+    "Socket 1207 FX",
+    "Socket L1",
+    "LGA 1207"
+   ]
+  },
+  "Socket F+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket F+</b> (also <b>Socket Fr2</b> internally) is a CPU Socket for AMD server processors starting from the 45 nm generation of the K10 CPU family. It is the successor to Socket F. The main difference between the two sockets is the supported HyperTransport version, while Socket F supports HyperTransport 2.0 at 1.0 GHz speed, Socket F+ supports HyperTransport 3.0 at up to 2.6 GHz speed and is backwards compatible with version 1.0 and 2.0.",
+   "missing": false,
+   "qid": "Q3048904",
+   "redirects": {},
+   "title": "Socket F+",
+   "wikidata": [
+    "Socket Fr2"
+   ]
+  },
+  "Socket FM1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket FM1</b> is a CPU socket for desktop computers used by AMD early A-series APUs (\"Llano\") processors and Llano-derived Athlon II processors. It was released in July 2011. Its direct successors are Socket FM2 (September 2012) and Socket FM2+ (January 2014), while Socket AM1 (January 2014) is targeting low-power SoCs.",
+   "missing": false,
+   "qid": "Q1612398",
+   "redirects": {},
+   "title": "Socket FM1",
+   "wikidata": [
+    "FM1"
+   ]
+  },
+  "Socket FM2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket FM2</b> is a CPU socket used by AMD's desktop <i>Trinity</i> and <i>Richland</i> APUs to connect to the motherboard as well as Athlon X2 and Athlon X4 processors based on them. FM2 was launched on September 27, 2012. Motherboards which feature the at the time new FM2 CPU socket also utilize AMD's at the time new A85X chipset.",
+   "missing": false,
+   "qid": "Q1635324",
+   "redirects": {},
+   "title": "Socket FM2",
+   "wikidata": [
+    "FM2"
+   ]
+  },
+  "Socket FM2+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket FM2+</b> (FM2b, FM2r2) is a zero insertion force CPU socket designed by AMD for their desktop \"Kaveri\" APUs (Steamroller-based) and Godavari APUs (Steamroller-based) to connect to the motherboard. The FM2+ has a slightly different pin configuration to Socket FM2 with two additional pin sockets. Socket FM2+ APUs are not compatible with Socket FM2 motherboards due to the aforementioned additional pins. However, socket FM2 APUs such as \"Richland\" and \"Trinity\" are compatible with the FM2+ socket.",
+   "missing": false,
+   "qid": "Q14790102",
+   "redirects": {
+    "FM2+": [],
+    "FM2+ socket": [],
+    "FM2r2": [],
+    "Socket FM2b": []
+   },
+   "title": "Socket FM2+",
+   "wikidata": [
+    "FM2+"
+   ]
+  },
+  "Socket FP2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Socket FP2</b> or <b>μBGA-827</b> is a CPU socket for notebooks that was released in May 2012 by AMD with its APU processors codenamed <i>Trinity</i> and <i>Richland</i>.",
+   "missing": false,
+   "qid": "Q18155322",
+   "redirects": {},
+   "title": "Socket FP2",
+   "wikidata": [
+    "µBGA-827"
+   ]
+  },
+  "Socket FP3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Socket FP3</b> or <b>μBGA906</b> is a CPU socket for laptops that was released in June 2014 by AMD with its mobility APU products codenamed <i>Kaveri</i>.",
+   "missing": false,
+   "qid": "Q18155326",
+   "redirects": {},
+   "title": "Socket FP3",
+   "wikidata": []
+  },
+  "Socket FS1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Socket FS1</b> is for notebooks using AMD APU processors codenamed <i>Llano</i>, <i>Trinity</i> and <i>Richland</i> (<b>Socket FS1r2</b>).",
+   "missing": false,
+   "qid": "Q619292",
+   "redirects": {
+    "Socket FS1r1": [],
+    "Socket FS1r2": []
+   },
+   "title": "Socket FS1",
+   "wikidata": []
+  },
+  "Socket FT1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Socket FT1</b> or <b>BGA413</b> is a CPU socket released in January 2011 from AMD for its APUs codenamed <i>Desna</i>, <i>Ontario</i>, <i>Zacate</i> and <i>Hondo</i>. The uber name is <i>\"Brazos\"</i>.",
+   "missing": false,
+   "qid": "Q18155330",
+   "redirects": {},
+   "title": "Socket FT1",
+   "wikidata": [
+    "BGA413"
+   ]
+  },
+  "Socket FT3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "AMD's <b>Socket FT3</b> or <b>BGA-769</b> targets mobile devices and was designed for APUs codenamed <i>Kabini</i> and <i>Temash</i>, <i>Beema</i> and <i>Mullins</i> (<b>Socket FT3b</b>).",
+   "missing": false,
+   "qid": "Q18155335",
+   "redirects": {
+    "Socket FT3b": []
+   },
+   "title": "Socket FT3",
+   "wikidata": [
+    "BGA-769",
+    "Package FT3",
+    "Socket FT3b"
+   ]
+  },
+  "Socket G1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket G1</b>, also known as <b>rPGA 988A</b>, is a CPU socket introduced by Intel in 2009 for the mobile variants of the first-generation Intel Core processors. It is the successor to Socket P, and the mobile counterpart to LGA 1156 and LGA 1366.",
+   "missing": false,
+   "qid": "Q2297192",
+   "redirects": {
+    "RGPA 989": [
+     "Redirects from moves"
+    ],
+    "RPGA 988A": [],
+    "RPGA 989": [],
+    "RPGA988A": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Socket G1",
+   "wikidata": []
+  },
+  "Socket G2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket G2</b>, also known as <b>rPGA 988B</b>, is Intel's CPU socket used with their line of mobile Core i7, the successor to the Core 2 line, and also with several mobile Core i5 and Core i3 processors. It is based on Intel's Sandy Bridge and Ivy Bridge architecture. Like its predecessor, socket G1 systems, it can only run in dual-channel memory mode, but with data rates up to 1600 MHz (as opposed to the triple-channel mode which is unique to the LGA-1366 platform and subsequent Xeon sockets). Socket G2 CPUs are also known as FCPGA988 socket processors, which should be pin compatible with PPGA988.",
+   "missing": false,
+   "qid": "Q7553014",
+   "redirects": {
+    "RPGA 988B": [],
+    "RPGA988B": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Socket G2",
+   "wikidata": [
+    "PGA 989"
+   ]
+  },
+  "Socket G34": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket G34</b> is a land grid array CPU socket designed by AMD to support AMD's multi-chip module Opteron 6000-series server processors. G34 was launched on March 29, 2010, alongside the initial grouping of Opteron 6100 processors designed for it. Socket G34 supports four DDR3 SDRAM channels, two for each die in the 1944 pin CPU package. Socket G34 is available in up to four-socket arrangements, which is a change from the Socket F CPUs supporting up to eight-socket arrangements. However, four Socket G34 CPUs have eight dies, which is identical to what eight Socket F CPUs have. AMD declined to extend Socket G34 to eight-way operation citing shrinking demand of the >4-socket market. AMD is targeting Socket G34 at the high-end two-socket market and the four-socket market. The lower-end two-socket market will be serviced by monolithic-die Socket C32 CPUs with half the core count as the equivalent Socket G34 CPUs.",
+   "missing": false,
+   "qid": "Q1707368",
+   "redirects": {},
+   "title": "Socket G34",
+   "wikidata": [
+    "LGA 1944",
+    "LGA 1974"
+   ]
+  },
+  "Socket P": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket P</b> (<b>mPGA478MN</b>) is a CPU socket used by Intel as the mobile processor socket replacement for Core microarchitecture chips such as Core 2 Duo. It was introduced on May 9, 2007, as part of the Santa Rosa platform with the Merom and Penryn processors.",
+   "missing": false,
+   "qid": "Q204329",
+   "redirects": {
+    "MPGA478MN": [],
+    "P socket": [],
+    "Socket p": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Socket P",
+   "wikidata": []
+  },
+  "Socket S1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket S1</b> is the CPU socket type used by AMD for their Turion 64, Athlon 64 Mobile, Phenom II Mobile and later Sempron processors, which debuted with the dual-core Turion 64 X2 CPUs on May 17, 2006.",
+   "missing": false,
+   "qid": "Q787522",
+   "redirects": {
+    "Socket 638": [],
+    "Socket S": [],
+    "Socket S1g1": [],
+    "Socket S1g2": [],
+    "Socket S1g3": [],
+    "Socket S1g4": []
+   },
+   "title": "Socket S1",
+   "wikidata": []
+  },
+  "Socket SP3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket SP3</b> is a zero insertion force land grid array CPU socket designed by AMD supporting its Zen-, Zen 2- and Zen 3-based Epyc server processors, launched on June 20, 2017. Because the socket is physically the same size as socket TR4 and socket sTRX4, users can use CPU coolers not only designed for SP3 but also coolers designed for TR4 and sTRX4.",
+   "missing": false,
+   "qid": "Q30643038",
+   "redirects": {},
+   "title": "Socket SP3",
+   "wikidata": [
+    "AMD SP3",
+    "SP3",
+    "LGA 4094",
+    "SP3r1",
+    "Socket SP3r1",
+    "LGA4094"
+   ]
+  },
+  "Socket SP5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket SP5</b> (LGA 6096) is a zero insertion force land grid array CPU socket designed by AMD supporting its Zen 4-based Epyc server processors codenamed <i>Genoa</i> that launched on November 10, 2022.",
+   "missing": false,
+   "qid": "Q115804577",
+   "redirects": {},
+   "title": "Socket SP5",
+   "wikidata": []
+  },
+  "Socket SP6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket SP6</b> (LGA 4844) is a zero insertion force land grid array CPU socket designed by AMD supporting its Zen 4c-based <i>Siena</i> Epyc server processors that launched on September 18, 2023. It is designed for server systems targeting infrastructure and edge computing segments.",
+   "missing": false,
+   "qid": "Q123018569",
+   "redirects": {},
+   "title": "Socket SP6",
+   "wikidata": [
+    "SP6",
+    "LGA4844",
+    "LGA 4844",
+    "Socket LGA4844",
+    "Socket LGA 4844"
+   ]
+  },
+  "Socket TR4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket TR4</b>, also known as <i>Socket SP3r2</i>, is a zero insertion force  land grid array (LGA) CPU socket designed by AMD supporting its first- and second-generation Zen-based Ryzen Threadripper desktop processors, launched on August 10, 2017 for the high-end desktop and workstation platforms. It was succeeded by Socket sTRX4 for the third generation of Ryzen Threadripper processors.",
+   "missing": false,
+   "qid": "Q30643047",
+   "redirects": {
+    "SP3r2": [],
+    "Socket SP3r2": []
+   },
+   "title": "Socket TR4",
+   "wikidata": [
+    "Socket SP3r2",
+    "sTR4",
+    "TR4",
+    "LGA 4094",
+    "SP3r2",
+    "LGA4094"
+   ]
+  },
+  "Socket sTR5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket sTR5</b> is a land grid array (LGA) CPU socket designed by AMD. It supports the Zen 4-based Ryzen Threadripper 7000 series, which launched in November 2023. It is also used for the Zen 5 Ryzen Threadripper 9000 series.",
+   "missing": false,
+   "qid": "Q123274043",
+   "redirects": {
+    "STR5": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Socket sTR5",
+   "wikidata": [
+    "TR5",
+    "LGA 4844",
+    "LGA4844",
+    "Socket LGA 4844",
+    "Socket LGA4844",
+    "sTR5",
+    "Socket TR5"
+   ]
+  },
+  "Socket sTRX4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket sTRX4</b>, also known as <i>Socket SP3r3</i>, is a land grid array (LGA) CPU socket designed by AMD supporting its Zen 2-based third-generation Ryzen Threadripper desktop processors, launched on November 25, 2019, for the high-end desktop and workstation platforms.",
+   "missing": false,
+   "qid": "Q76735385",
+   "redirects": {
+    "STRX4": [
+     "Redirects from abbreviations"
+    ],
+    "Socket TRX4": []
+   },
+   "title": "Socket sTRX4",
+   "wikidata": [
+    "Socket SP3r3",
+    "Socket TRX4",
+    "TRX4",
+    "sTRX4",
+    "LGA 4094",
+    "LGA4094",
+    "SP3r3",
+    "Socket_sTRX4"
+   ]
+  },
+  "Socket sWRX8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Socket sWRX8</b>, also known as <i>Socket SP3r4</i>, is a land grid array (LGA) CPU socket designed by AMD supporting its Ryzen Threadripper Pro 3000 and 5000 series workstation processors, which are based on Zen 2 and Zen 3 platforms, respectively. It was initially launched in July 2020 for OEMs only, with retail availability coming later in March 2021.",
+   "missing": false,
+   "qid": "Q108198042",
+   "redirects": {
+    "SWRX8": []
+   },
+   "title": "Socket sWRX8",
+   "wikidata": [
+    "Socket SP3r4",
+    "Socket WRX8",
+    "sWRX8",
+    "WRX8",
+    "LGA 4094",
+    "LGA4094"
+   ]
+  },
+  "Super Socket 7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Super Socket 7</b>, also referred to as <b>Super 7</b>, is a hardware-level extension of the Socket 7 ZIF socket specification for x86 processors. It was released in May 1998. Compatible motherboards and chipsets use a standard Socket 7 connection for the CPU, while adding certain features including a maximum 100 MHz front-side bus and support for AGP graphics cards.",
+   "missing": false,
+   "qid": "Q2332420",
+   "redirects": {},
+   "title": "Super Socket 7",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "370": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "370"
+  },
+  "AMD AM2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket AM2"
+  },
+  "AMD SP3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AMD Socket 462": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket A"
+  },
+  "AMD Socket 939": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 939"
+  },
+  "BGA-769": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BGA413": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BGA479": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 479"
+  },
+  "FCLGA1150": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1150"
+  },
+  "FCLGA1151": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FCLGA1155": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1155"
+  },
+  "FCLGA1200": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FCLGA2011": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 2011"
+  },
+  "FCPGA 946": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FM2r2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket FM2+"
+  },
+  "FS1b": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket AM1"
+  },
+  "H-PBGA479": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 479"
+  },
+  "Intel 1156": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1156"
+  },
+  "Intel Series 8 chipset": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1150"
+  },
+  "Intel Socket 1155pin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "LGA 1155"
+  },
+  "Intel Socket 495": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel Z690": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1700"
+  },
+  "LGA 1160": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1156"
+  },
+  "LGA 1207": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket F"
+  },
+  "LGA 1944": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LGA 1974": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LGA-1718": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LGA755": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 775"
+  },
+  "MPGA479M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 479"
+  },
+  "Micro PGA2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 495"
+  },
+  "Mpga604": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 604"
+  },
+  "PBGA479": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 479"
+  },
+  "PGA 604": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PGA 611": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PGA 989": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PGA-1331": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PGA/ZIF sockets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 478"
+  },
+  "PGA423": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 423"
+  },
+  "Package FT3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RGPA 989": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Socket G1"
+  },
+  "RPGA 946B": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel Socket G3"
+  },
+  "RPGA 947": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel Socket G3"
+  },
+  "RPGA 989": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket G1"
+  },
+  "Romley": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 2011"
+  },
+  "S370": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 370"
+  },
+  "S939": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 939"
+  },
+  "SP3r1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SP3r2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket TR4"
+  },
+  "SP3r3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SVLCLGA3647": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Silicon Lightning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket 1160": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1156"
+  },
+  "Socket 1207": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket F"
+  },
+  "Socket 1248": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "LGA 1248"
+  },
+  "Socket 1331": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket AM4"
+  },
+  "Socket 1356": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1356"
+  },
+  "Socket 453": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket A"
+  },
+  "Socket 611": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PAC611"
+  },
+  "Socket 638": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket S1"
+  },
+  "Socket AM3b": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket FM2b": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket FM2+"
+  },
+  "Socket FM3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Socket AM4"
+  },
+  "Socket FS1r1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket FS1"
+  },
+  "Socket FS1r2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket FS1"
+  },
+  "Socket FT3b": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket FT3"
+  },
+  "Socket Fr2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket L": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket F"
+  },
+  "Socket L1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket F"
+  },
+  "Socket LGA775": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 775"
+  },
+  "Socket M2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket AM2"
+  },
+  "Socket N": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 478"
+  },
+  "Socket P+": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket PAC611": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PAC611"
+  },
+  "Socket PGA478": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket R3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 2011"
+  },
+  "Socket S": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket S1"
+  },
+  "Socket S1g1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket S1"
+  },
+  "Socket S1g2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket S1"
+  },
+  "Socket S1g3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket S1"
+  },
+  "Socket S1g4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket S1"
+  },
+  "Socket SP3r1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket SP3r2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket TR4"
+  },
+  "Socket SP3r3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket SP3r4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket TR5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket TRX4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket sTRX4"
+  },
+  "Socket V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket V1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Socket WRX8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sokcet J": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 771"
+  },
+  "TR5": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TR5"
+  },
+  "TRX4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WRX8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Z170": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1151"
+  },
+  "Z77": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1155"
+  },
+  "Z87": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1150"
+  },
+  "Z97": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LGA 1150"
+  },
+  "mPGA478B": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 478"
+  },
+  "mPGA478MN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket P"
+  },
+  "original LGA 2011": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "sTR4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Toro Rosso STR4"
+  },
+  "μBGA-827": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "μBGA906": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "μPGA2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Socket 495"
+  }
+ }
+}

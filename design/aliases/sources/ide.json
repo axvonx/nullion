@@ -1,5 +1,1180 @@
 {
  "articles": {
+  "AgentCubes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AgentCubes</b> is an educational programming language for children to create 3D and 2D online games and simulations. The main application of AgentCubes is as computational thinking tool teaching children computational thinking through game and simulation design based on the Scalable Game Design curriculum.",
+   "missing": false,
+   "qid": "Q51170439",
+   "redirects": {
+    "Agentcubes": []
+   },
+   "title": "AgentCubes",
+   "wikidata": []
+  },
+  "AgentSheets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AgentSheets</b> is a block-based programming language designed for children. AgentSheets uses drag-and-drop mechanisms with commands such as conditions and actions as editable blocks that could be composed into programs.",
+   "missing": false,
+   "qid": "Q4692057",
+   "redirects": {
+    "Agent sheets": [],
+    "Agentsheets": [
+     "Redirects from other capitalisations"
+    ],
+    "Visual AgenTalk": []
+   },
+   "title": "AgentSheets",
+   "wikidata": []
+  },
+  "Android Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Android Studio</b> is the official IDE for writing Android software. It bundles together a source code editor based on IntelliJ IDEA, the Gradle build tool, and the Android SDK. It is available for download on Windows, macOS and Linux based operating systems. ChromeOS is also supported via a Linux virtual machine, while Googlebook OS, Google's own newest desktop operating system, isn't supported at all. Each component provided with Android Studio is licensed under its own terms. Aside from the SDK, most of the components are distributed under the Apache License.",
+   "missing": false,
+   "qid": "Q13233410",
+   "redirects": {},
+   "title": "Android Studio",
+   "wikidata": [
+    "AS"
+   ]
+  },
+  "Anjuta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Anjuta</b> is an integrated development environment written for the GNOME project. It has support for C, C++, Java, JavaScript, Python and Vala programming language. In May 2022, the project was archived due to a lack of maintainers. Since October 2022 the project's former homepage no longer exists and the domain is owned by an SBOBET, an Indonesian gambling website. It has been superseded by GNOME Builder.",
+   "missing": false,
+   "qid": "Q551587",
+   "redirects": {
+    "Anjuta IDE": []
+   },
+   "title": "Anjuta",
+   "wikidata": []
+  },
+  "Aptana": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Aptana, Inc.</b> is a company that makes web application development tools for use with a variety of programming languages (such as JavaScript, Ruby, PHP, and Python). Aptana's main products include <i>Aptana Studio</i>, <i>Aptana Cloud</i>, and <i>Aptana Jaxer</i>.",
+   "missing": false,
+   "qid": "Q23894238",
+   "redirects": {
+    "Aptana Studio": [
+     "Redirects to sections"
+    ],
+    "Jaxer": []
+   },
+   "title": "Aptana",
+   "wikidata": [
+    "Aptana Cloud"
+   ]
+  },
+  "Basic4GL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Basic4GL</b> (<b>B4GL</b>; from <i>Basic for openGL</i>) is an interpreted, open source version of the BASIC programming language which features support for 3D computer graphics using OpenGL. While being interpreted, it is also able to compile programs on top of the virtual machine to produce standalone executable programs.",
+   "missing": false,
+   "qid": "Q4866927",
+   "redirects": {
+    "B4GL": [],
+    "Basic4gl": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Basic4GL",
+   "wikidata": [
+    "B4GL"
+   ]
+  },
+  "BlueJ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BlueJ</b> is an integrated development environment (IDE) for the Java programming language, developed mainly for educational purposes, but also suitable for small-scale software development. It runs with the help of Java Development Kit (JDK).",
+   "missing": false,
+   "qid": "Q885584",
+   "redirects": {
+    "Bluej": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "BlueJ",
+   "wikidata": []
+  },
+  "C++ Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>C++Builder</b> is a rapid application development  and environment for developing software in the C++ programming language. Originally developed by Borland, as of 2009 it is owned by Embarcadero Technologies, a subsidiary of Idera. C++Builder can compile apps for Windows (both IA-32 and x64), iOS, macOS, and Android (32-bit only). It includes tools that allow drag-and-drop visual development, making programming easier by incorporating a WYSIWYG graphical user interface builder.",
+   "missing": false,
+   "qid": "Q890655",
+   "redirects": {
+    "Borland C++ Builder": [],
+    "Borland C++ Builder X": [],
+    "Borland C++Builder": [],
+    "C Plus Plus Builder": [],
+    "C plus plus builder": [],
+    "C++ Builder": [],
+    "C++ Builder XE3": [],
+    "C++ builder": [
+     "Redirects from other capitalisations"
+    ],
+    "C++Builder XE3": []
+   },
+   "title": "C++Builder",
+   "wikidata": [
+    "C++ Builder",
+    "Borland C++ Builder"
+   ]
+  },
+  "CLion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JetBrains</b> is a multinational software company founded in Prague in 2000 and headquartered in Amsterdam. It develops integrated development environments (IDEs), including IntelliJ IDEA, PyCharm, WebStorm and Rider. Its IntelliJ Platform also forms the basis of Android Studio, Google's official IDE for Android development.",
+   "missing": false,
+   "qid": "Q1688472",
+   "redirects": {
+    "AppCode": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with history"
+    ],
+    "Appcode": [
+     "Redirects from miscapitalisations",
+     "Redirects to product names"
+    ],
+    "CLion": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "CLionApp": [
+     "Redirects from merges"
+    ],
+    "Data Grip": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "DataGrip": [
+     "Redirects to embedded anchors"
+    ],
+    "DotCover": [],
+    "DotMemory": [],
+    "DotPeek": [],
+    "DotTrace": [],
+    "GoLand": [],
+    "Jet Brains": [
+     "Redirects from modifications"
+    ],
+    "Jet Brains Mono": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "JetBrains Mono": [
+     "Redirects to sections"
+    ],
+    "JetBrains Rider": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "JetBrains s.r.o.": [],
+    "Jetbrains": [],
+    "Jetbrains.com": [
+     "Redirects from .com domain names"
+    ],
+    "Ktor": [
+     "Redirects from subtopics"
+    ],
+    "List of JetBrains products and services": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from list topics",
+     "Redirects with history"
+    ],
+    "Omea (RSS reader)": [],
+    "PHPStorm": [
+     "Redirects from other capitalisations"
+    ],
+    "Php storm": [],
+    "PhpStorm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Phpstorm": [],
+    "PyCharm Edu": [],
+    "ReSharper": [],
+    "ReSharper C++": [],
+    "Rider (software)": [],
+    "RubyMine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Sergey Dmitriev (businessman)": [
+     "Redirects from members",
+     "Redirects with history",
+     "Redirects with possibilities"
+    ],
+    "Upsource": [],
+    "WebStorm": []
+   },
+   "title": "JetBrains",
+   "wikidata": [
+    "JB",
+    "JetBrains s.r.o."
+   ]
+  },
+  "Catrobat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Catrobat</b> is a block-based visual programming language and Open Source Software non-profit project. First released in 2010 by Wolfgang Slany from the Graz University of Technology in Austria. The multidisciplinary team develops the programming language and free apps for teenagers to create their own games, animations, music videos, or all other kinds of apps directly on a smartphone based on the Catrobat framework.",
+   "missing": false,
+   "qid": "Q45341807",
+   "redirects": {
+    "Catrobat (programming language)": [
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Catrobat",
+   "wikidata": [
+    "Pocket Code",
+    "Catroid"
+   ]
+  },
+  "Cloud9 IDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cloud9 IDE</b> is an online IDE (integrated development environment), published as open source from version 2.0, until version 3.0. It supports multiple programming languages, including C, C++, PHP, Ruby, Perl, Python, JavaScript with Node.js, and Go. It is written almost entirely in JavaScript, and uses Node.js on the back-end. The editor component uses Ace. Cloud9 was acquired by Amazon in July 2016 and became a part of Amazon Web Services (AWS). The service was closed to new customers in 2024.",
+   "missing": false,
+   "qid": "Q4036320",
+   "redirects": {
+    "AWS Cloud9 IDE": [
+     "Redirects from more specific names"
+    ]
+   },
+   "title": "Cloud9 IDE",
+   "wikidata": [
+    "Cloud9 IDE, Inc."
+   ]
+  },
+  "Code Composer Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Code Composer Studio</b> (CCStudio or CCS) is an integrated development environment for developing applications for Texas Instruments  embedded processors.",
+   "missing": false,
+   "qid": "Q2981424",
+   "redirects": {
+    "CCStudio": []
+   },
+   "title": "Code Composer Studio",
+   "wikidata": [
+    "CCStudio",
+    "CCS"
+   ]
+  },
+  "Code::Blocks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Code::Blocks</b> is a free, open-source, cross-platform IDE that supports multiple compilers including GCC, Clang and Visual C++. It is developed in C++ using wxWidgets as the GUI toolkit. Using a plugin architecture, its capabilities and features are defined by the provided plugins.\nCurrently, Code::Blocks is oriented towards C, C++, and Fortran. It has a custom build system and optional Make support.",
+   "missing": false,
+   "qid": "Q835824",
+   "redirects": {
+    "Code Blocks": [],
+    "Code blocks": [],
+    "Code::blocks": [
+     "Redirects from other capitalisations"
+    ],
+    "CodeBlocks": [
+     "Redirects from modifications"
+    ],
+    "Codeblocks": []
+   },
+   "title": "Code::Blocks",
+   "wikidata": [
+    "CodeBlocks"
+   ]
+  },
+  "CodeLite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CodeLite</b> is a free and open-source integrated development environment for the C, C++, PHP, and JavaScript (Node.js) programming languages.",
+   "missing": false,
+   "qid": "Q610854",
+   "redirects": {
+    "Codelite": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CodeLite",
+   "wikidata": []
+  },
+  "CodePen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CodePen</b> is an online community for testing and showcasing user-created HTML, CSS and JavaScript code snippets. It functions as an online code editor and open-source learning environment, where developers can create code snippets, called \"pens,\" and test them. It was founded in 2012 by full-stack developers Alex Vazquez and Tim Sabat and front-end designer Chris Coyier. Its employees work remotely, rarely all meeting together in person. CodePen is a large community for web designers and developers to showcase their coding skills, with an estimated 330,000 registered users and 14.16 million monthly visitors.",
+   "missing": false,
+   "qid": "Q30594871",
+   "redirects": {
+    "Codepen.io": [
+     "Redirects from .io domain names"
+    ]
+   },
+   "title": "CodePen",
+   "wikidata": []
+  },
+  "CodeWarrior": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CodeWarrior</b> is an integrated development environment (IDE) published by NXP Semiconductors for editing, compiling, and debugging software for several microcontrollers and microprocessors (Freescale ColdFire, ColdFire+, Kinetis, Qorivva, PX, Freescale RS08, Freescale S08, and S12Z) and digital signal controllers (DSC MC56F80X and MC5680XX) used in embedded systems.",
+   "missing": false,
+   "qid": "Q1105576",
+   "redirects": {
+    "Code Warrior": [],
+    "Codewarrior": [
+     "Redirects from other capitalisations"
+    ],
+    "MWCW": [],
+    "Metrowerks CodeWarrior": []
+   },
+   "title": "CodeWarrior",
+   "wikidata": []
+  },
+  "Delphi (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Delphi</b> is a general-purpose programming language and a software product that uses the Delphi dialect of the Object Pascal programming language and provides an integrated development environment (IDE) for rapid application development of desktop, mobile, web, and console software, currently developed and maintained by Embarcadero Technologies.",
+   "missing": false,
+   "qid": "Q487378",
+   "redirects": {
+    "AppBuilder": [],
+    "Borland Delphi": [],
+    "Borland Delphi 2006": [],
+    "CodeGear Delphi": [],
+    "Delphi (Computer Language)": [],
+    "Delphi (IDE)": [
+     "Redirects from moves"
+    ],
+    "Delphi (language)": [],
+    "Delphi (programming language)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Delphi 2006": [],
+    "Delphi 2009": [],
+    "Delphi 4": [],
+    "Delphi XE": [],
+    "Delphi XE2": [],
+    "Delphi XE3": [],
+    "Delphi XE4": [],
+    "Delphi code": [],
+    "Delphi language": [],
+    "Delphi programming": [],
+    "Delphi programming language": [],
+    "Delphi rad": [],
+    "Embarcadero Delphi": [
+     "Redirects from moves"
+    ],
+    "Embarcadero RAD Studio": [],
+    "RAD Studio": []
+   },
+   "title": "Delphi (software)",
+   "wikidata": [
+    "Embarcadero Delphi"
+   ]
+  },
+  "Dev-C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dev-C++</b> is a free full-featured integrated development environment (IDE) distributed under the GNU General Public License for programming in C and C++. It was originally developed by Colin Laplace and was first released in 1998. It is written in Delphi.",
+   "missing": false,
+   "qid": "Q640651",
+   "redirects": {
+    "Dev C++": [],
+    "Dev cpp": [],
+    "Dev-C": [],
+    "Dev-C Plus Plus": [],
+    "Dev-C plus plus": [],
+    "Dev-C/C++": [],
+    "Dev-Cpp": [],
+    "DevC++": [
+     "Redirects from modifications"
+    ],
+    "Devcpp": []
+   },
+   "title": "Dev-C++",
+   "wikidata": [
+    "Dev-Cpp",
+    "Dev C++",
+    "DevCpp",
+    "Bloodshed Dev-C Plus Plus",
+    "Bloodshed Dev-Cpp"
+   ]
+  },
+  "Dolphin Smalltalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dolphin Smalltalk</b>, or \"Dolphin\" for short, is an implementation of the programming language Smalltalk for Microsoft Windows.",
+   "missing": false,
+   "qid": "Q5289650",
+   "redirects": {
+    "Object Arts": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Dolphin Smalltalk",
+   "wikidata": []
+  },
+  "DrJava": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DrJava</b> is a lightweight integrated development environment for the Java programming language. Designed primarily for beginners and actively developed and maintained by the JavaPLT group at Rice University, its interface uses Sun Microsystems' Swing toolkit and therefore has a consistent appearance on different platforms. DrJava has the ability to interactively evaluate Java code from a console and to present output as well to the same console. It has many other features that have been designed for advanced users as well. DrJava offers a JUnit test facility.",
+   "missing": false,
+   "qid": "Q5304502",
+   "redirects": {},
+   "title": "DrJava",
+   "wikidata": []
+  },
+  "Eclipse (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Eclipse</b> is an integrated development environment (IDE) used in computer programming. It contains a base workspace and an extensible plug-in system for customizing the environment. It had been the most popular IDE for Java development until 2016, when it was surpassed by IntelliJ IDEA. Eclipse is written mostly in Java and its primary use is for developing Java applications, but it may also be used to develop applications in other programming languages via plug-ins, including Ada, ABAP, C, C++, C#, Clojure, COBOL, D, Erlang, Fortran, Groovy, Haskell, HLASM, JavaScript, Julia, Lasso, Lua, NATURAL, Perl, PHP, PL/I, Prolog, Python, R, Rexx, Ruby (including the Ruby on Rails framework), Rust, Scala, and Scheme. It can also be used to develop documents with LaTeX (via a TeXlipse plug-in) and packages for the software Mathematica. Development environments include the Eclipse Java development tools (JDT) for Java and Scala, Eclipse CDT for C/C++, and Eclipse PDT for PHP, among others.",
+   "missing": false,
+   "qid": "Q82268",
+   "redirects": {
+    "Eclipse (IDE)": [],
+    "Eclipse (SDK)": [],
+    "Eclipse (computing)": [],
+    "Eclipse (ide)": [],
+    "Eclipse (platform)": [],
+    "Eclipse ADT": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Eclipse Classic": [],
+    "Eclipse Europa": [],
+    "Eclipse Galileo": [],
+    "Eclipse IDE": [
+     "Redirects from alternative names"
+    ],
+    "Eclipse Kura": [],
+    "Eclipse RCP": [],
+    "Eclipse SDK": [],
+    "Eclipse ganymede": [],
+    "Eclipse ide": [],
+    "Eclipse java": [],
+    "Eclipse platform": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from alternative names"
+    ],
+    "Eclipse sdk": [],
+    "Eclipse software": [
+     "Redirects from modifications"
+    ],
+    "Eclipseide.org": [
+     "Redirects from .org domain names"
+    ],
+    "Java Development Tools": [],
+    "Java Eclipse": [],
+    "Java Emitter Templates": [],
+    "Java eclipse": [],
+    "Mylyn": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Web Tools Platform": [],
+    "Yoxos": [],
+    "Yoxos OnDemand": []
+   },
+   "title": "Eclipse (software)",
+   "wikidata": [
+    "Visual Age for Java",
+    "Eclipse IDE"
+   ]
+  },
+  "EiffelStudio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EiffelStudio</b> is a development environment for one programming language, Eiffel. Both are developed and distributed by Eiffel Software.",
+   "missing": false,
+   "qid": "Q16992286",
+   "redirects": {
+    "Eiffel Studio": [],
+    "Eiffelstudio": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "EiffelStudio",
+   "wikidata": []
+  },
+  "GLBasic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GLBasic</b> is a commercial BASIC programming language that can compile to various platforms including Windows, Linux, Mac OS X, and some handheld devices. The language is designed to be simple and intuitive.",
+   "missing": false,
+   "qid": "Q2795550",
+   "redirects": {},
+   "title": "GLBasic",
+   "wikidata": []
+  },
+  "GNOME Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNOME Builder</b> is a general purpose integrated development environment (IDE) for the GNOME platform, primarily designed to aid in writing GNOME-based applications. It was initially released on March 24, 2015, replacing Anjuta. The application's tagline is \"A toolsmith for GNOME-based applications\".",
+   "missing": false,
+   "qid": "Q20739542",
+   "redirects": {
+    "Gnome Builder": []
+   },
+   "title": "GNOME Builder",
+   "wikidata": [
+    "Builder"
+   ]
+  },
+  "Geany": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Geany</b> (<span></span>  <i title=\"English pronunciation respelling\"><span>JEE</span>-<span>NEE</span></i>) is a free and open-source lightweight GUI text editor using Scintilla and GTK, including basic IDE features. It is designed to have short load times, with limited dependency on separate packages or external libraries on Linux. It has been ported to a wide range of operating systems, such as BSD, Linux, macOS, Solaris and Windows. The Windows port lacks an embedded terminal window.",
+   "missing": false,
+   "qid": "Q1122464",
+   "redirects": {
+    "Geany (computer program)": [],
+    "Geany (computer software)": [],
+    "Geany (software)": [],
+    "Geany.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Geany",
+   "wikidata": []
+  },
+  "Genera (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Genera</b> is a commercial operating system and integrated development environment for Lisp machines created by Symbolics. It is essentially a fork of an earlier operating system originating on the Massachusetts Institute of Technology (MIT) AI Lab's Lisp machines which Symbolics had used in common with Lisp Machines, Inc. (LMI), and Texas Instruments (TI). Genera was also sold by Symbolics as <b>Open Genera</b>, which runs Genera on computers based on a Digital Equipment Corporation (DEC) Alpha processor using Tru64 UNIX. In 2021 a new version was released as <b>Portable Genera</b> which runs on Tru64 UNIX on Alpha, Linux on x86-64 and Arm64 Linux, and macOS on x86-64 and Arm64 (Apple Silicon M Series). It is released and licensed as proprietary software.",
+   "missing": false,
+   "qid": "Q3100483",
+   "redirects": {
+    "Genera (operating system)": [
+     "Redirects from moves"
+    ],
+    "Genera OS": [],
+    "Open Genera": [],
+    "OpenGenera": [],
+    "Opengenera": [],
+    "Symbolics Genera": []
+   },
+   "title": "Genera (software)",
+   "wikidata": []
+  },
+  "GoLand": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JetBrains</b> is a multinational software company founded in Prague in 2000 and headquartered in Amsterdam. It develops integrated development environments (IDEs), including IntelliJ IDEA, PyCharm, WebStorm and Rider. Its IntelliJ Platform also forms the basis of Android Studio, Google's official IDE for Android development.",
+   "missing": false,
+   "qid": "Q1688472",
+   "redirects": {
+    "AppCode": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with history"
+    ],
+    "Appcode": [
+     "Redirects from miscapitalisations",
+     "Redirects to product names"
+    ],
+    "CLion": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "CLionApp": [
+     "Redirects from merges"
+    ],
+    "Data Grip": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "DataGrip": [
+     "Redirects to embedded anchors"
+    ],
+    "DotCover": [],
+    "DotMemory": [],
+    "DotPeek": [],
+    "DotTrace": [],
+    "GoLand": [],
+    "Jet Brains": [
+     "Redirects from modifications"
+    ],
+    "Jet Brains Mono": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "JetBrains Mono": [
+     "Redirects to sections"
+    ],
+    "JetBrains Rider": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "JetBrains s.r.o.": [],
+    "Jetbrains": [],
+    "Jetbrains.com": [
+     "Redirects from .com domain names"
+    ],
+    "Ktor": [
+     "Redirects from subtopics"
+    ],
+    "List of JetBrains products and services": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from list topics",
+     "Redirects with history"
+    ],
+    "Omea (RSS reader)": [],
+    "PHPStorm": [
+     "Redirects from other capitalisations"
+    ],
+    "Php storm": [],
+    "PhpStorm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Phpstorm": [],
+    "PyCharm Edu": [],
+    "ReSharper": [],
+    "ReSharper C++": [],
+    "Rider (software)": [],
+    "RubyMine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Sergey Dmitriev (businessman)": [
+     "Redirects from members",
+     "Redirects with history",
+     "Redirects with possibilities"
+    ],
+    "Upsource": [],
+    "WebStorm": []
+   },
+   "title": "JetBrains",
+   "wikidata": [
+    "JB",
+    "JetBrains s.r.o."
+   ]
+  },
+  "IDLE (Python)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IDLE</b> (short for <b>Integrated Development and Learning Environment</b>) is an integrated development environment for Python, which has been bundled with the default implementation of the language since 1.5.2b1. It is packaged as an optional part of the Python packaging with many Linux distributions. It is completely written in Python and the Tkinter GUI toolkit (wrapper functions for Tcl/Tk).",
+   "missing": false,
+   "qid": "Q427130",
+   "redirects": {
+    "IDLE (Python programming language)": [],
+    "IDLE (Python)": [
+     "Redirects from moves"
+    ],
+    "Integrated DeveLopment Environment": []
+   },
+   "title": "IDLE",
+   "wikidata": [
+    "Python Programming/Getting Python"
+   ]
+  },
+  "IntelliJ IDEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IntelliJ IDEA</b> (<span>pronounced</span> <span></span> <i title=\"English pronunciation respelling\">in-<span>TEL</span>-ih-jay</i> \"idea\") is an integrated development environment (IDE) written in Java for developing computer software written in Java, Kotlin, Groovy, and other JVM-based languages. It is developed by JetBrains (formerly known as IntelliJ) and is available as an Apache 2 Licensed community edition with proprietary license for some bundled plugins, and in a proprietary commercial edition. Both can be used for commercial development.",
+   "missing": false,
+   "qid": "Q1206660",
+   "redirects": {
+    "IntelliJ": [
+     "Redirects from short names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Intellij": [],
+    "Intellij idea": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "IntelliJ IDEA",
+   "wikidata": [
+    "IntelliJ",
+    "IDEA"
+   ]
+  },
+  "JBuilder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JBuilder</b> is a discontinued integrated development environment (IDE) for the programming language Java from Embarcadero Technologies.  Originally developed by Borland, JBuilder was spun off with CodeGear which was eventually purchased by Embarcadero Technologies in 2008.",
+   "missing": false,
+   "qid": "Q795932",
+   "redirects": {
+    "Jbuilder": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JBuilder",
+   "wikidata": []
+  },
+  "JetBrains Rider": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JetBrains</b> is a multinational software company founded in Prague in 2000 and headquartered in Amsterdam. It develops integrated development environments (IDEs), including IntelliJ IDEA, PyCharm, WebStorm and Rider. Its IntelliJ Platform also forms the basis of Android Studio, Google's official IDE for Android development.",
+   "missing": false,
+   "qid": "Q1688472",
+   "redirects": {
+    "AppCode": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with history"
+    ],
+    "Appcode": [
+     "Redirects from miscapitalisations",
+     "Redirects to product names"
+    ],
+    "CLion": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "CLionApp": [
+     "Redirects from merges"
+    ],
+    "Data Grip": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "DataGrip": [
+     "Redirects to embedded anchors"
+    ],
+    "DotCover": [],
+    "DotMemory": [],
+    "DotPeek": [],
+    "DotTrace": [],
+    "GoLand": [],
+    "Jet Brains": [
+     "Redirects from modifications"
+    ],
+    "Jet Brains Mono": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "JetBrains Mono": [
+     "Redirects to sections"
+    ],
+    "JetBrains Rider": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "JetBrains s.r.o.": [],
+    "Jetbrains": [],
+    "Jetbrains.com": [
+     "Redirects from .com domain names"
+    ],
+    "Ktor": [
+     "Redirects from subtopics"
+    ],
+    "List of JetBrains products and services": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from list topics",
+     "Redirects with history"
+    ],
+    "Omea (RSS reader)": [],
+    "PHPStorm": [
+     "Redirects from other capitalisations"
+    ],
+    "Php storm": [],
+    "PhpStorm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Phpstorm": [],
+    "PyCharm Edu": [],
+    "ReSharper": [],
+    "ReSharper C++": [],
+    "Rider (software)": [],
+    "RubyMine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Sergey Dmitriev (businessman)": [
+     "Redirects from members",
+     "Redirects with history",
+     "Redirects with possibilities"
+    ],
+    "Upsource": [],
+    "WebStorm": []
+   },
+   "title": "JetBrains",
+   "wikidata": [
+    "JB",
+    "JetBrains s.r.o."
+   ]
+  },
+  "KDevelop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KDevelop</b> is a free and open-source integrated development environment (IDE) for Unix-like computer operating systems and Windows. It provides editing, navigation and debugging features for several programming languages, and integration with build automation and version-control systems, using a plugin-based architecture.",
+   "missing": false,
+   "qid": "Q468841",
+   "redirects": {
+    "Kdevelop": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "KDevelop",
+   "wikidata": []
+  },
+  "Kodu Game Lab": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kodu Game Lab</b>, originally named <i>Boku</i>, is a programming integrated development environment (IDE) by Microsoft's FUSE Labs. It runs on Xbox 360 and Microsoft Windows. It was released on the Xbox Live Marketplace on June 30, 2009. A Windows version is available to the general public for download from Microsoft's FUSE web portal. As of 2023, it still receives occasional updates.",
+   "missing": false,
+   "qid": "Q3496255",
+   "redirects": {
+    "Boku (software)": [],
+    "Kodu": []
+   },
+   "title": "Kodu Game Lab",
+   "wikidata": []
+  },
+  "Kylix (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Borland Kylix</b> is a compiler and integrated development environment (IDE) formerly sold by Borland, but later discontinued. It is a Linux software development environment based on Borland Delphi and Borland C++ Builder, which runs under Microsoft Windows. Continuing Delphi's classical Greek theme, Kylix is the name for an ancient Greek drinking cup. The closest supported equivalent to Kylix is the free Lazarus IDE package, designed to be code-compatible with Delphi. As of 2010 the project has been resurrected in the form of Delphi cross compiler for Mac and Linux, as shown in the Embarcadero's Delphi and C++ Builder roadmap. As of September 2011, with Kylix discontinued, the framework for cross-platform development by Embarcadero is FireMonkey.",
+   "missing": false,
+   "qid": "Q752843",
+   "redirects": {
+    "Kylix (software)": [
+     "Redirects from moves"
+    ],
+    "Kylix programming tool": []
+   },
+   "title": "Borland Kylix",
+   "wikidata": [
+    "Borland Kylix"
+   ]
+  },
+  "Lazarus (IDE)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lazarus</b> is a cross-platform, integrated development environment (IDE) for rapid application development (RAD) using the Free Pascal compiler. Its goal is to provide an easy-to-use development environment for developing with the Object Pascal language, which is as close as possible to Delphi. It is free and open-source software with different parts released under different software licenses.",
+   "missing": false,
+   "qid": "Q258448",
+   "redirects": {
+    "Lazarus (IDE)": [
+     "Redirects from moves"
+    ],
+    "Megido (Free Pascal)": []
+   },
+   "title": "Lazarus (software)",
+   "wikidata": []
+  },
+  "MPLAB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MPLAB</b> is a proprietary freeware integrated development environment for the development of embedded applications on PIC and dsPIC microcontrollers, and is developed by Microchip Technology.",
+   "missing": false,
+   "qid": "Q3622166",
+   "redirects": {},
+   "title": "MPLAB",
+   "wikidata": []
+  },
+  "Maestro I": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Maestro I</b> was an early integrated development environment for software. It was developed by Softlab Munich in the 1970s and 1980s.",
+   "missing": false,
+   "qid": "Q1248013",
+   "redirects": {},
+   "title": "Maestro I",
+   "wikidata": []
+  },
+  "Microsoft Visual Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Visual Studio</b> is an integrated development environment (IDE) developed by Microsoft. It is used to develop computer programs including websites, web apps, web services and mobile apps. Visual Studio uses Microsoft software development platforms including Windows API, Windows Forms, Windows Presentation Foundation (WPF), Microsoft Store and Microsoft Silverlight. It can produce both native code and managed code.",
+   "missing": false,
+   "qid": "Q134067",
+   "redirects": {
+    ".sln": [
+     "Redirects from file extensions"
+    ],
+    ".suo": [],
+    "App Center": [],
+    "Azure DevOps Services": [
+     "Redirects to sections"
+    ],
+    "CodeView and the Visual Studio Debugger": [],
+    "DXCore": [],
+    "Data dude": [
+     "Redirects to sections"
+    ],
+    "DevBiz": [
+     "Redirects to sections"
+    ],
+    "DevBiz Business Solutions": [
+     "Redirects to sections"
+    ],
+    "LightSwitch": [
+     "Redirects to sections"
+    ],
+    "MS Visual Studio": [
+     "Redirects from abbreviations"
+    ],
+    "MSDEV": [
+     "Redirects from alternative names"
+    ],
+    "Microsoft Azure DevOps": [],
+    "Microsoft Developer Studio": [],
+    "Microsoft Development Environment": [],
+    "Microsoft Orcas": [
+     "Redirects to sections"
+    ],
+    "Microsoft Test Professional": [
+     "Redirects to sections"
+    ],
+    "Microsoft Test professional": [
+     "Redirects to sections"
+    ],
+    "Microsoft Visual Studio": [
+     "Redirects from moves"
+    ],
+    "Microsoft Visual Studio .NET": [],
+    "Microsoft Visual Studio 2005": [],
+    "Microsoft Visual Studio 2008": [
+     "Redirects to sections"
+    ],
+    "Microsoft Visual Studio 2010": [
+     "Redirects to sections"
+    ],
+    "Microsoft Visual Studio 2015": [
+     "Redirects to sections"
+    ],
+    "Microsoft Visual Studio Community": [],
+    "Microsoft Visual Studio Debugger": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Microsoft Visual Studio debugger": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft visual studio": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft visual studio 2010": [
+     "Redirects to sections"
+    ],
+    "PHP Tools for Visual Studio": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "RefactorPro": [],
+    "Team Foundation Service": [
+     "Redirects from former names",
+     "Redirects to sections"
+    ],
+    "VISUAL STUDIO 2008": [],
+    "VS 2005": [],
+    "VS 2008": [
+     "Redirects to sections"
+    ],
+    "VS05": [],
+    "VS2005": [],
+    "VS2008": [
+     "Redirects to sections"
+    ],
+    "VS2010": [
+     "Redirects to sections"
+    ],
+    "VS2017": [
+     "Redirects to sections"
+    ],
+    "VS6": [
+     "Redirects to sections"
+    ],
+    "Visual Studio .NET": [
+     "Redirects to sections"
+    ],
+    "Visual Studio .NET 2002": [],
+    "Visual Studio .NET 2003": [
+     "Redirects to sections"
+    ],
+    "Visual Studio .NET 2005": [],
+    "Visual Studio 11": [],
+    "Visual Studio 2002": [
+     "Redirects from alternative spellings"
+    ],
+    "Visual Studio 2003": [],
+    "Visual Studio 2005": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Visual Studio 2008": [
+     "Redirects to sections"
+    ],
+    "Visual Studio 2010": [
+     "Redirects to sections"
+    ],
+    "Visual Studio 2012": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Visual Studio 2013": [
+     "Redirects to sections"
+    ],
+    "Visual Studio 2015": [
+     "Redirects to sections"
+    ],
+    "Visual Studio 2017": [
+     "Redirects to sections"
+    ],
+    "Visual Studio 2019": [
+     "Redirects to sections"
+    ],
+    "Visual Studio 2022": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Visual Studio 2026": [],
+    "Visual Studio 6": [],
+    "Visual Studio 6.0": [
+     "Redirects to sections"
+    ],
+    "Visual Studio 97": [
+     "Redirects to sections"
+    ],
+    "Visual Studio ALM": [
+     "Redirects to sections"
+    ],
+    "Visual Studio App Center": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Visual Studio Application Lifecycle Management": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Visual Studio Community": [],
+    "Visual Studio Debugger": [],
+    "Visual Studio LightSwitch": [
+     "Redirects to sections"
+    ],
+    "Visual Studio Online": [
+     "Redirects from former names",
+     "Redirects to sections"
+    ],
+    "Visual Studio Orcas": [
+     "Redirects to sections"
+    ],
+    "Visual Studio Shell": [
+     "Redirects to sections"
+    ],
+    "Visual Studio Team Services": [
+     "Redirects from former names",
+     "Redirects to sections"
+    ],
+    "Visual Studio Team Suite": [
+     "Redirects to sections"
+    ],
+    "Visual Studio Team Test": [
+     "Redirects to sections"
+    ],
+    "Visual Studio Test Professional": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Visual Studio Ultimate 2010": [
+     "Redirects to sections"
+    ],
+    "Visual Studio debugger": [],
+    "Visual Studio.NET": [],
+    "Visual Studio.NET 2005": [],
+    "Visual studio": [],
+    "VisualStudio": [],
+    "Visualstudio.com": [
+     "Redirects from .com domain names"
+    ],
+    "Vs 2010": [
+     "Redirects to sections"
+    ],
+    "Vs.net": [
+     "Redirects to sections"
+    ],
+    "Vs2010": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Visual Studio",
+   "wikidata": [
+    "Visual Studio .NET",
+    "Microsoft Visual Studio .NET",
+    "Microsoft Visual Studio"
+   ]
+  },
+  "MonoDevelop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MonoDevelop</b> (also known as <b>Xamarin Studio</b>) is a discontinued open-source integrated development environment for Linux, macOS, and Windows. Its primary focus is development of projects that use Mono and .NET Framework. MonoDevelop integrates features similar to those of NetBeans and Microsoft Visual Studio, such as automatic code completion, source control, a graphical user interface (GUI), and Web designer. MonoDevelop integrates a Gtk# GUI designer called Stetic. It supports Boo, C, C++, C#, CIL, D, F#, Java, Oxygene, Vala, JavaScript, TypeScript, and Visual Basic.NET. Although there is no word from the developers that it has been discontinued, nonetheless, it hasn't been updated in 4 years and is no longer installable on major operating systems, such as Ubuntu 22.04 and above.",
+   "missing": false,
+   "qid": "Q764454",
+   "redirects": {
+    "Cmbx": [],
+    "MonoDev": [],
+    "Monodevelop": [
+     "Redirects from other capitalisations"
+    ],
+    "Stetic": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Visual Studio for Mac": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "MonoDevelop",
+   "wikidata": []
+  },
+  "NetBeans": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NetBeans</b> is an integrated development environment (IDE) for Java. NetBeans allows applications to be developed from a set of modular software components called <i>modules</i>. NetBeans runs on Linux, macOS, Solaris, and Windows. In addition to Java development, it has extensions for other languages like PHP, C, C++, HTML5, and JavaScript. Applications based on NetBeans, including the NetBeans IDE, can be extended by third party developers.",
+   "missing": false,
+   "qid": "Q264456",
+   "redirects": {
+    "Apache NetBeans": [],
+    "Apache Netbeans": [],
+    "Apache Xelfi": [],
+    "Forte for Java": [],
+    "List of NetBeans-based software": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects with history"
+    ],
+    "Net Beans": [],
+    "NetBeans IDE": [],
+    "NetBeans Platform": [
+     "Redirects to sections"
+    ],
+    "Netbeans": [
+     "Redirects from other capitalisations"
+    ],
+    "Netbeans ide": [],
+    "Project Matisse": [],
+    "Xelfi": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "NetBeans",
+   "wikidata": [
+    "NetBeans"
+   ]
+  },
+  "Open Roberta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Open Roberta</b> is a project within the German education initiative \"Roberta – Learning with robots\", initiated by Fraunhofer IAIS, which is an institute belonging to the Fraunhofer Society. With Open Roberta Fraunhofer IAIS is looking to encourage children to code by using robots such as Lego Mindstorms, and other programmable hardware systems such as Arduino, BBC Micro-Bit, and the Calliope mini. The Cloud-approach of the Open Roberta Lab is intended to simplify programming concepts and make it easier for teachers and schools to teach how to code. Open Roberta is free and does not require any installation. The project was initially founded with €1m by Google.org. Users from up to 120 countries now access the platform.",
+   "missing": false,
+   "qid": "Q18629564",
+   "redirects": {},
+   "title": "Open Roberta",
+   "wikidata": []
+  },
   "Oracle JDeveloper": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -15,9 +1190,572 @@
    "title": "JDeveloper",
    "wikidata": []
   },
+  "Pharo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pharo</b> is a cross-platform implementation of the classic Smalltalk-80 programming language and runtime system. It is based on the OpenSmalltalk virtual machine (VM) named Cog, which evaluates a dynamic, reflective, and object-oriented programming language with a syntax closely resembling Smalltalk-80. It is free and open-source software, released under a mix of MIT, and Apache 2 licenses.",
+   "missing": false,
+   "qid": "Q369096",
+   "redirects": {
+    "Pharo-Project": []
+   },
+   "title": "Pharo",
+   "wikidata": []
+  },
+  "PhpStorm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JetBrains</b> is a multinational software company founded in Prague in 2000 and headquartered in Amsterdam. It develops integrated development environments (IDEs), including IntelliJ IDEA, PyCharm, WebStorm and Rider. Its IntelliJ Platform also forms the basis of Android Studio, Google's official IDE for Android development.",
+   "missing": false,
+   "qid": "Q1688472",
+   "redirects": {
+    "AppCode": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with history"
+    ],
+    "Appcode": [
+     "Redirects from miscapitalisations",
+     "Redirects to product names"
+    ],
+    "CLion": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "CLionApp": [
+     "Redirects from merges"
+    ],
+    "Data Grip": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "DataGrip": [
+     "Redirects to embedded anchors"
+    ],
+    "DotCover": [],
+    "DotMemory": [],
+    "DotPeek": [],
+    "DotTrace": [],
+    "GoLand": [],
+    "Jet Brains": [
+     "Redirects from modifications"
+    ],
+    "Jet Brains Mono": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "JetBrains Mono": [
+     "Redirects to sections"
+    ],
+    "JetBrains Rider": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "JetBrains s.r.o.": [],
+    "Jetbrains": [],
+    "Jetbrains.com": [
+     "Redirects from .com domain names"
+    ],
+    "Ktor": [
+     "Redirects from subtopics"
+    ],
+    "List of JetBrains products and services": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from list topics",
+     "Redirects with history"
+    ],
+    "Omea (RSS reader)": [],
+    "PHPStorm": [
+     "Redirects from other capitalisations"
+    ],
+    "Php storm": [],
+    "PhpStorm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Phpstorm": [],
+    "PyCharm Edu": [],
+    "ReSharper": [],
+    "ReSharper C++": [],
+    "Rider (software)": [],
+    "RubyMine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Sergey Dmitriev (businessman)": [
+     "Redirects from members",
+     "Redirects with history",
+     "Redirects with possibilities"
+    ],
+    "Upsource": [],
+    "WebStorm": []
+   },
+   "title": "JetBrains",
+   "wikidata": [
+    "JB",
+    "JetBrains s.r.o."
+   ]
+  },
+  "Processing (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Processing</b> is a graphics library and integrated development environment (IDE) built for the electronic arts, new media art, and visual design communities with the purpose of teaching non-programmers the fundamentals of computer programming in a visual context. It is free and open-source software released under a GNU General Public License (GPL) and a GNU Lesser General Public License (LGPL).",
+   "missing": false,
+   "qid": "Q1053535",
+   "redirects": {
+    ".pde": [
+     "Redirects from file extensions"
+    ],
+    "P5 (programming language)": [],
+    "P5.js": [],
+    "Proce55ing": [],
+    "Processing (Proce55ing)": [],
+    "Processing (programming language)": [
+     "Redirects from merges"
+    ],
+    "Processing (software)": [],
+    "Processing IDE": [],
+    "Processing.js": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Processing.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Processing",
+   "wikidata": [
+    "Proce55ing",
+    "p5"
+   ]
+  },
+  "PyCharm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PyCharm</b> is an integrated development environment (IDE) used for programming in Python. It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems, and supports web development with Django. PyCharm is developed by the Czech company JetBrains and built on their IntelliJ platform.",
+   "missing": false,
+   "qid": "Q1484375",
+   "redirects": {
+    "Pycharm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PyCharm",
+   "wikidata": []
+  },
+  "QBasic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QBasic</b> is an integrated development environment (IDE) and interpreter for a variety of dialects of BASIC which are based on the QuickBASIC compiler and the QuickBASIC Interpreter. Code entered into the IDE is an intermediate representation (IR), and this IR is immediately executed on demand within the IDE.",
+   "missing": false,
+   "qid": "Q381247",
+   "redirects": {
+    "Microsoft QBASIC": [],
+    "Q Basic": [],
+    "Q-BASIC": [],
+    "Q-Basic": [],
+    "QBASIC": [
+     "Redirects from other capitalisations"
+    ],
+    "QBASIC programming language": [],
+    "QBasic programming language": [],
+    "Qbasic": [
+     "Redirects from other capitalisations"
+    ],
+    "Qbasic notes": [],
+    "Remline": []
+   },
+   "title": "QBasic",
+   "wikidata": []
+  },
+  "Qt Creator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Qt Creator</b> is a cross-platform C++, JavaScript, Python and QML integrated development environment (IDE) which simplifies GUI application development. It is part of the SDK for the Qt GUI application development framework and uses the Qt API, which encapsulates host OS GUI function calls. It includes a visual debugger and an integrated WYSIWYG GUI layout and forms designer. The editor has features such as syntax highlighting and autocompletion. Qt Creator uses the C++ compiler from the GNU Compiler Collection on Linux. On Windows it can use MinGW or MSVC with the default install and can also use Microsoft Console Debugger when compiled from source code. Clang is also supported.",
+   "missing": false,
+   "qid": "Q2121795",
+   "redirects": {
+    "Qt Designer": [],
+    "Qt creator": [
+     "Redirects from miscapitalisations"
+    ],
+    "Qt-creator": [
+     "Redirects from alternative names"
+    ],
+    "QtCreator": []
+   },
+   "title": "Qt Creator",
+   "wikidata": [
+    "qt-creator",
+    "qtcreator"
+   ]
+  },
+  "RStudio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RStudio IDE</b> (or <b>RStudio</b>) is an integrated development environment for R, a programming language for statistical computing and graphics. It is available in two formats: RStudio Desktop, a regular desktop application, and RStudio Server, which runs on a remote server and allows accessing RStudio using a web browser. The RStudio IDE is a product of Posit PBC (formerly RStudio PBC, formerly RStudio Inc.).",
+   "missing": false,
+   "qid": "Q4798119",
+   "redirects": {
+    "Bookdown": [],
+    "R Markdown": [],
+    "R Studio": [
+     "Redirects from misspellings"
+    ],
+    "R studio": [
+     "Redirects from misspellings"
+    ],
+    "RMarkdown": [],
+    "Rstudio": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "RStudio",
+   "wikidata": [
+    "R Studio",
+    "rstudio.com"
+   ]
+  },
+  "Replit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Replit</b> (<span> <span></span></span>), formerly Repl.it, is an American technology company that operates a cloud-based platform for writing and running software. Founded in 2016, the company first developed a browser-based Online integrated development environment (IDE) that supported multiple programming languages. It later added tools that use artificial intelligence to generate code.",
+   "missing": false,
+   "qid": "Q60768699",
+   "redirects": {
+    "Repl.co": [],
+    "Repl.it": [
+     "Redirects from .it domain names",
+     "Redirects from moves"
+    ],
+    "Replit Agent": [
+     "Redirects from subtopics"
+    ],
+    "Replit, Inc": [],
+    "Replit.com": [
+     "Redirects from .com domain names"
+    ]
+   },
+   "title": "Replit",
+   "wikidata": [
+    "Repl.it"
+   ]
+  },
   "RubyMine": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "lead": "<b>JetBrains</b> is a multinational software company founded in Prague in 2000 and headquartered in Amsterdam. It develops integrated development environments (IDEs), including IntelliJ IDEA, PyCharm, WebStorm and Rider. Its IntelliJ Platform also forms the basis of Android Studio, Google's official IDE for Android development.",
+   "missing": false,
+   "qid": "Q1688472",
+   "redirects": {
+    "AppCode": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with history"
+    ],
+    "Appcode": [
+     "Redirects from miscapitalisations",
+     "Redirects to product names"
+    ],
+    "CLion": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "CLionApp": [
+     "Redirects from merges"
+    ],
+    "Data Grip": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "DataGrip": [
+     "Redirects to embedded anchors"
+    ],
+    "DotCover": [],
+    "DotMemory": [],
+    "DotPeek": [],
+    "DotTrace": [],
+    "GoLand": [],
+    "Jet Brains": [
+     "Redirects from modifications"
+    ],
+    "Jet Brains Mono": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "JetBrains Mono": [
+     "Redirects to sections"
+    ],
+    "JetBrains Rider": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "JetBrains s.r.o.": [],
+    "Jetbrains": [],
+    "Jetbrains.com": [
+     "Redirects from .com domain names"
+    ],
+    "Ktor": [
+     "Redirects from subtopics"
+    ],
+    "List of JetBrains products and services": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from list topics",
+     "Redirects with history"
+    ],
+    "Omea (RSS reader)": [],
+    "PHPStorm": [
+     "Redirects from other capitalisations"
+    ],
+    "Php storm": [],
+    "PhpStorm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Phpstorm": [],
+    "PyCharm Edu": [],
+    "ReSharper": [],
+    "ReSharper C++": [],
+    "Rider (software)": [],
+    "RubyMine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Sergey Dmitriev (businessman)": [
+     "Redirects from members",
+     "Redirects with history",
+     "Redirects with possibilities"
+    ],
+    "Upsource": [],
+    "WebStorm": []
+   },
+   "title": "JetBrains",
+   "wikidata": [
+    "JB",
+    "JetBrains s.r.o."
+   ]
+  },
+  "Spyder (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spyder</b> is an open-source cross-platform integrated development environment (IDE) for scientific programming in the Python language. Spyder integrates with a number of prominent packages in the scientific Python stack, as well as other open-source software. Created by Pierre Raybaut and released in 2009 under the MIT license, since 2012 Spyder has been maintained and continuously improved by Python developers and the community.",
+   "missing": false,
+   "qid": "Q7581736",
+   "redirects": {
+    "Spyder IDE": [],
+    "Spyder3": []
+   },
+   "title": "Spyder (software)",
+   "wikidata": [
+    "Pydee"
+   ]
+  },
+  "Text Adventure Development System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Text Adventure Development System</b> (<b>TADS</b>) is a prototype-based domain-specific programming language and set of standard libraries for creating interactive fiction (IF) games.",
+   "missing": false,
+   "qid": "Q4050562",
+   "redirects": {
+    "TADS": [
+     "Redirects from initialisms"
+    ],
+    "TADS 3": [],
+    "TADS interpreter": [],
+    "TADS programming language": [],
+    "TADS3": []
+   },
+   "title": "Text Adventure Development System",
+   "wikidata": [
+    "Text Adventure Development System"
+   ]
+  },
+  "Thonny": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Thonny</b> (<span></span> <i title=\"English pronunciation respelling\"><span>THON</span>-ee</i>) is a free and open-source integrated development environment for Python that is designed for beginners. It was created by Aivar Annamaa, an Estonian programmer. It supports different ways of stepping through code, step-by-step expression evaluation, detailed visualization of the call stack and a mode for explaining the concepts of references and heap.",
+   "missing": false,
+   "qid": "Q22909401",
+   "redirects": {},
+   "title": "Thonny",
+   "wikidata": []
+  },
+  "Turbo C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "C (programming language)",
+   "missing": false,
+   "qid": "Q1144729",
+   "redirects": {
+    "Borland Turbo C": [
+     "Redirects from moves"
+    ],
+    "Turbo c": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Turbo C",
+   "wikidata": [
+    "Turbo C"
+   ]
+  },
+  "Turbo Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Turbo Pascal</b> is a software development system that includes a compiler and an integrated development environment (IDE) for the programming language Pascal running on the operating systems CP/M, CP/M-86, and MS-DOS. It was originally developed by Anders Hejlsberg at Borland, and was notable for its very fast compiling. Turbo Pascal, and the later but similar Turbo C, made Borland a leader in PC-based development tools.",
+   "missing": false,
+   "qid": "Q473201",
+   "redirects": {
+    "Borland Pascal": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Borland pascal": [],
+    "Runtime Error 200": [
+     "Redirects to related topics"
+    ],
+    "Runtime error 200": [
+     "Redirects from miscapitalisations",
+     "Redirects to related topics"
+    ],
+    "TURBO.EXE": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Turbo Pascal for Windows": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Turbo pascal": [
+     "Redirects from other capitalisations"
+    ],
+    "TurboPascal": [
+     "Redirects from misspellings"
+    ],
+    "Turbopascal": []
+   },
+   "title": "Turbo Pascal",
+   "wikidata": []
+  },
+  "Turbo Prolog": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Visual Prolog</b>, previously known as <b>PDC Prolog</b> and <b>Turbo Prolog</b>, is a strongly typed object-oriented extension of Prolog. It was marketed by Borland as Turbo Prolog (version 1.0 in 1986 and version 2.0 in 1988). It is now developed and marketed by the Danish firm PDC that originally created it. Visual Prolog can build Microsoft Windows GUI-applications, console applications, DLLs (dynamic link libraries), and CGI-programs. It can also link to COM components and to databases by means of ODBC.",
+   "missing": false,
+   "qid": "Q627600",
+   "redirects": {
+    "Turbo Prolog": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from former names"
+    ]
+   },
+   "title": "Visual Prolog",
+   "wikidata": []
+  },
+  "Turtlestitch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Turtlestitch</b> (stylized as <b>TurtleStitch</b>) is a free and open source platform (or web application) for generating and sharing patterns for embroidery machines. Turtlestitch is derived from educational programming languages such as Logo, Scratch and Snap! using the same jigsaw style programming paradigm which offers simplicity suitable for novices but has powerful features, described as ‘low threshold, high ceiling’ by Seymour Papert. Its microworld is a turtle representing the needle of a programmable embroidery machine. Turtlestitch can be used for creating novel patterns for embroidery, combining the abstract logic of computing and the physical materiality of textiles. Its primary use is educational, as it offers a way of introducing programming to audiences with diverse interests. A growing gallery of open source embroidery designs enables community-based collaboration and shared learning. In 2017, Turtlestitch received the award for the best Open Educational Resource in the German-speaking countries.",
+   "missing": false,
+   "qid": "Q107419092",
+   "redirects": {},
+   "title": "Turtlestitch",
+   "wikidata": []
+  },
+  "Unknown Worlds Entertainment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unknown Worlds Entertainment, Inc.</b> is an American video game developer based in San Francisco. The studio is best known for the <i>Natural Selection</i> and <i>Subnautica</i> series. In October 2021, the studio was acquired by South Korean video game developer Krafton.",
+   "missing": false,
+   "qid": "Q3022081",
+   "redirects": {
+    "Charlie Cleveland": [],
+    "Decoda": [
+     "Redirects with possibilities"
+    ],
+    "Future Perfect (video game)": [],
+    "Unknown Worlds Entertainment, Inc.": [],
+    "Unknown worlds entertainment": [
+     "Redirects from other capitalisations"
+    ],
+    "Zen of Sudoku": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Zen of sudoku": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Unknown Worlds Entertainment",
+   "wikidata": []
+  },
+  "Visual Studio Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Visual Studio Code</b> (commonly referred to as <b>VS Code</b>) is an integrated development environment developed by Microsoft for Windows, Linux, macOS and web browsers. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded version control with Git. Users can change the theme, keyboard shortcuts and preferences, as well as install extensions that add functionality, including to extend its capabilities to function as an IDE for other languages.",
+   "missing": false,
+   "qid": "Q19841877",
+   "redirects": {
+    "Microsoft Visual Studio Code": [],
+    "VS Code": [
+     "Redirects from initialisms"
+    ],
+    "VSCode": [],
+    "VSCodium": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "VScode": [],
+    "Visual Studio Code for the Web": [],
+    "Visual studio code": [],
+    "Vscode": [
+     "Redirects from other capitalisations",
+     "Redirects from short names"
+    ],
+    "Vscode.dev": [
+     "Redirects from .dev domain names"
+    ]
+   },
+   "title": "Visual Studio Code",
+   "wikidata": [
+    "VS Code",
+    "vscode",
+    "VSC",
+    "VSCode"
+   ]
+  },
+  "VisualAge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VisualAge</b> is a family of computer integrated development environments from IBM, which supports multiple programming languages. VisualAge was first released in October 1993. It was discontinued on April 30, 2007, and its web page was removed in September 2011. VisualAge was also marketed as VisualAge Smalltalk, and in 2005, Instantiations, Inc. acquired the worldwide rights to this product. IBM has stated that XL C/C++ is the followup product to VisualAge.",
+   "missing": false,
+   "qid": "Q1370704",
+   "redirects": {
+    "IBM VisualAge": [
+     "Redirects from more specific names",
+     "Redirects from moves"
+    ],
+    "VA Smalltalk": [],
+    "Visual Age": []
+   },
+   "title": "VisualAge",
+   "wikidata": [
+    "IBM VisualAge",
+    "VA Smalltalk"
+   ]
+  },
+  "VisualWorks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VisualWorks</b> (formerly <b>ObjectWorks</b>, afterward <b>Cincom Smalltalk</b>) is a cross-platform implementation of the Smalltalk language. It is implemented as a development system based on <i>images</i>, which are dynamic collections of software objects, each contained in a system image.",
+   "missing": false,
+   "qid": "Q3561125",
+   "redirects": {},
+   "title": "VisualWorks",
+   "wikidata": []
+  },
+  "WebStorm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "lead": "<b>JetBrains</b> is a multinational software company founded in Prague in 2000 and headquartered in Amsterdam. It develops integrated development environments (IDEs), including IntelliJ IDEA, PyCharm, WebStorm and Rider. Its IntelliJ Platform also forms the basis of Android Studio, Google's official IDE for Android development.",
    "missing": false,
    "qid": "Q1688472",
@@ -146,15 +1884,752 @@
    },
    "title": "Xcode",
    "wikidata": []
+  },
+  "Xilinx ISE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xilinx ISE</b> (short for <i>Integrated Synthesis Environment</i>) is a discontinued software tool from Xilinx for synthesis and analysis of HDL designs, which primarily targets development of embedded firmware for Xilinx FPGA and CPLD integrated circuit (IC) product families. It was succeeded by Xilinx Vivado. Use of the last released edition from October 2013 continues for in-system programming of legacy hardware designs containing older FPGAs and CPLDs otherwise orphaned by the replacement design tool, Vivado Design Suite.",
+   "missing": false,
+   "qid": "Q8044441",
+   "redirects": {
+    "AMD ISE": [
+     "Redirects from moves"
+    ],
+    "ISE Webpack": []
+   },
+   "title": "Xilinx ISE",
+   "wikidata": [
+    "ISE Design Suite",
+    "Integrated Synthesis Environment",
+    "Xilinx Integrated Synthesis Environmen"
+   ]
   }
  },
  "names": {
+  ".suo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "8051 IDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AMD ISE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Xilinx ISE"
+  },
+  "APSE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Ada Programming Support Environment"
+  },
+  "AVR Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adobe Flex Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adobe Flash Builder"
+  },
+  "Apache Xelfi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBeans"
+  },
+  "App Center": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "AppBuilder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Apple Project Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Aptana Cloud": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "B4GL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Basic4GL"
+  },
+  "Bloodshed Dev-Cpp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Boku": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Boku"
+  },
+  "Bookdown": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RStudio"
+  },
+  "Borland Turbo C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Borland C++"
+  },
+  "Borland pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Turbo Pascal"
+  },
+  "Builder": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Builder"
+  },
+  "C++ Builder XE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "C++Builder"
+  },
+  "CCStudio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code Composer Studio"
+  },
+  "CODESYS Development System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Catroid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cincom Smalltalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cmbx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MonoDevelop"
+  },
+  "CodeCharge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CodeGear Delphi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "CodeView and the Visual Studio Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "CubeIDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DXCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Delphi XE2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi XE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi XE4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi rad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Dev-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dev-C++"
+  },
+  "Dev-C/C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dev-C++"
+  },
+  "Dolphin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dolphin"
+  },
+  "Eclipse ADT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse Classic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse Europa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse Galileo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse Kura": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse RCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse SDK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse ganymede": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse java": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Eclipse platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Embarcadero RAD Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "FBEditor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Flex Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adobe Flash Builder"
+  },
+  "GAMA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Gama"
+  },
+  "IAR EW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ISE"
+  },
+  "ISE Design Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISE Webpack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xilinx ISE"
+  },
+  "Integrated DeveLopment Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IDLE"
+  },
+  "Integrated Development and Learning Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Integrated Synthesis Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Java Development Tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Java Emitter Templates": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Java eclipse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Jaxer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aptana"
+  },
+  "Kylix programming tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Borland Kylix"
+  },
+  "MSDEV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "MWCW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CodeWarrior"
+  },
+  "Megido": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings",
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "Megiddo"
+  },
+  "Microsoft Azure DevOps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Microsoft Developer Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Microsoft Development Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Microsoft QuickBASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "QuickBASIC"
+  },
+  "Microsoft QuickC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Visual Studio Community": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "MonoDev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MonoDevelop"
+  },
+  "Nokia Carbide": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ObjectWorks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Omnis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Omnis Studio"
+  },
+  "Open Genera": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genera (software)"
+  },
+  "Oracle Forms Developer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Oracle JDeveloper": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "JDeveloper"
+  },
+  "P5.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Processing"
+  },
+  "PHP Tools for Visual Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "PascalABC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pharo-Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pharo"
+  },
+  "Pocket Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Portable Genera": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Proce55ing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Processing"
+  },
+  "Project Matisse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NetBeans"
+  },
+  "Pydee": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Python Programming/Getting Python": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "QBasic programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QBasic"
+  },
+  "Qbasic notes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QBasic"
+  },
+  "Qt Designer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qt Creator"
+  },
+  "R1000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Rational R1000"
+  },
+  "RMarkdown": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RStudio"
+  },
+  "Rapid PHP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Realizer": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Realizer"
+  },
+  "RefactorPro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Remline": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "QBasic"
   },
   "RubyMine": {
    "disambiguation": false,
@@ -167,12 +2642,192 @@
    "redirect": true,
    "to": "JetBrains"
   },
+  "SQL Developer": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SQL Developer"
+  },
+  "SageMathCloud": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "CoCalc"
+  },
+  "Script Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AppleScript Editor"
+  },
+  "Solaris Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle Developer Studio"
+  },
+  "TADS interpreter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Text Adventure Development System"
+  },
+  "TADS programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Text Adventure Development System"
+  },
+  "Titanium Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Turbo Pascal for Windows": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Turbo Pascal"
+  },
+  "VB Express": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VC++ Express": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VS05": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "VS2005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "VSC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "VSC"
+  },
+  "Visual AgenTalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AgentSheets"
+  },
+  "Visual J#": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "invalid_title": true,
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Visual Studio .NET 2002": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Visual Studio Code for the Web": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio Code"
+  },
+  "Visual Studio Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Visual Studio.NET 2005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio"
+  },
+  "Web Tools Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "WebMatrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft WebMatrix"
+  },
+  "XDE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "XDE"
+  },
   "Xcode": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Xcode"
+  },
+  "Xilinx Integrated Synthesis Environmen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Yoxos": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
+  },
+  "Yoxos OnDemand": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eclipse (software)"
   }
  }
 }

@@ -3,7 +3,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 > Any named model that specifies the allowed orderings of memory reads and writes across processors or replicas, from hardware, language or distributed-systems literature.
 
 ## Off-by-one
-- sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model | SC (auto)
+- sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model | SC | Sequentially consistent (auto)
 - strict consistency (auto)
 
 ## Works on my machine
@@ -14,13 +14,13 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
 - x86-TSO | Total store order | total store ordering | x86 total store ordering (auto)
 - C++11 memory model | C11 memory model | C++ memory model | C/C++11 memory model (auto)
-- ARMv8 | ARM memory model | ARMv8 memory model | AArch64 memory model (auto)
+- ARMv8 | ARM memory model | ARMv8 memory model | AArch64 memory model | AArch64 | ARM64 (auto)
 - Go memory model | Golang memory model | Go language memory model (auto)
 - processor consistency (auto)
 - causal memory | Causal consistency (auto)
-- linearizability (auto)
+- linearizability | linearisability | linearizable | Linearisable (auto)
 - SPARC TSO (auto)
-- JavaScript memory model | ECMAScript memory model (auto)
+- JavaScript memory model | ECMAScript memory model | JS memory model (auto)
 - weak ordering | Weak Memory Ordering (WMO) | WMO | Weak consistency (auto)
 - release-acquire model | Acquire release (auto)
 - RC11 | Repaired C11 (auto)
@@ -30,7 +30,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - OpenMP memory model | OpenMP (auto)
 
 ## Race condition
-- z/Architecture memory model (auto)
+- z/Architecture memory model | s390x memory model (auto)
 - UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
 
 ## Heisenbug
@@ -72,7 +72,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - HRF | HRF (heterogeneous-race-free) | heterogeneous-race-free (auto)
 - SPARC RMO | RMO | Relaxed Memory Order (auto)
 - HSA memory model | Heterogeneous System Architecture memory model (auto)
-- original Java memory model (auto)
+- original Java memory model | old Java memory model | pre-JSR-133 Java memory model (auto)
 - RISC-V RVTSO | RVTSO (auto)
 - LoongArch memory model (auto)
 - OCaml memory model (auto)

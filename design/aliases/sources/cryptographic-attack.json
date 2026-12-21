@@ -1,0 +1,3173 @@
+{
+ "articles": {
+  "3-subset meet-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>3-subset meet-in-the-middle</b> (hereafter shortened <b>MITM</b>) <b>attack</b> is a variant of the generic meet-in-the-middle attack, which is used in cryptology for hash and block cipher cryptanalysis. The 3-subset variant opens up the possibility to apply MITM attacks on ciphers, where it is not trivial to divide the keybits into two independent key-spaces, as required by the MITM attack.",
+   "missing": false,
+   "qid": "Q17508476",
+   "redirects": {
+    "3-Subset Meet-in-the-Middle attack": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "3-subset meet-in-the-middle attack",
+   "wikidata": []
+  },
+  "Acoustic cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Acoustic cryptanalysis</b> is a type of side-channel attack that exploits sounds emitted by computers or other devices.",
+   "missing": false,
+   "qid": "Q955164",
+   "redirects": {
+    "Acoustic keylogger": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Acoustic cryptanalysis",
+   "wikidata": []
+  },
+  "Adaptive chosen-ciphertext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>adaptive chosen-ciphertext attack</b> (abbreviated as <b>CCA2</b>) is an interactive form of chosen-ciphertext attack in which an attacker first sends a number of ciphertexts to be decrypted chosen adaptively and then uses the results to distinguish a target ciphertext without consulting the oracle on the challenge ciphertext. In an adaptive attack, the attacker is further allowed adaptive queries to be asked after the target is revealed (but the target query is disallowed). It is extending the indifferent (non-adaptive) chosen-ciphertext attack (CCA1), where the second stage of adaptive queries is not allowed.",
+   "missing": false,
+   "qid": "Q4680729",
+   "redirects": {
+    "Adaptive chosen ciphertext attack": [],
+    "Adaptive chosen plaintext and chosen ciphertext attack": [],
+    "Adaptive-chosen-ciphertext attack": [],
+    "Bleichenbacher’s attack": [],
+    "CCA-2": []
+   },
+   "title": "Adaptive chosen-ciphertext attack",
+   "wikidata": [
+    "CCA2"
+   ]
+  },
+  "BREACH (security exploit)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BREACH</b> (a backronym: <b>Browser Reconnaissance and Exfiltration via Adaptive Compression of Hypertext</b>) is a security vulnerability against HTTPS when using HTTP compression. BREACH is built based on the CRIME security exploit. BREACH was announced at the August 2013 Black Hat USA conference by security researchers Angelo Prado, Neal Harris and Yoel Gluck.",
+   "missing": false,
+   "qid": "Q15700545",
+   "redirects": {
+    "BREACH (security exploit)": [
+     "Redirects from moves"
+    ],
+    "Browser Reconnaissance and Exfiltration via Adaptive Compression of Hypertext": []
+   },
+   "title": "BREACH",
+   "wikidata": [
+    "BREACH attack"
+   ]
+  },
+  "Banburismus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Banburismus</b> was a cryptanalytic process developed by Alan Turing at Bletchley Park in Britain during the Second World War. It was used by Bletchley Park's Hut 8 to help break German <i>Kriegsmarine</i> (naval) messages enciphered on Enigma machines. The process used sequential conditional probability to infer information about the likely settings of the Enigma machine. It gave rise to Turing's invention of the <i>ban</i> as a measure of the weight of evidence in favour of a hypothesis. This concept was later applied in Turingery and all the other methods used for breaking the Lorenz cipher.",
+   "missing": false,
+   "qid": "Q4119888",
+   "redirects": {
+    "Scritchmus": []
+   },
+   "title": "Banburismus",
+   "wikidata": []
+  },
+  "Biclique attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>biclique attack</b> is a variant of the meet-in-the-middle (MITM) method of cryptanalysis. It utilizes a biclique structure to extend the number of possibly attacked rounds by the MITM attack. Since biclique cryptanalysis is based on MITM attacks, it is applicable to both block ciphers and (iterated) hash-functions. Biclique attacks are known for having weakened both full AES and full IDEA, though only with slight advantage over brute force. It has also been applied to the KASUMI cipher and preimage resistance of the Skein-512 and SHA-2 hash functions.",
+   "missing": false,
+   "qid": "Q16937479",
+   "redirects": {},
+   "title": "Biclique attack",
+   "wikidata": []
+  },
+  "Birthday attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>birthday attack</b> is a brute-force collision attack that exploits the mathematics behind the birthday problem in probability theory. This attack can be used to abuse communication between two or more parties. The attack depends on the higher likelihood of collisions found between random attack attempts and a fixed degree of permutations (pigeonholes). Let <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math> be the number of possible values of a hash function, with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mi>l</mi></mrow></msup></mstyle></mrow></math>. With a birthday attack, it is possible to find a collision of a hash function with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mn>50</mn><mi mathvariant=\"normal\">%</mi></mstyle></mrow></math> chance in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><msqrt><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mi>l</mi></mrow></msup></msqrt></mrow><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>l</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msup><mo>,</mo></mstyle></mrow></math>  where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>l</mi></mstyle></mrow></math> is the bit length of the hash output,  and with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>l</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup></mstyle></mrow></math> being the classical preimage resistance security with the same probability. There is a general (though disputed) result that quantum computers can perform birthday attacks, thus breaking collision resistance, in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mroot><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mi>l</mi></mrow></msup><mrow data-mjx-texclass=\"ORD\"><mn>3</mn></mrow></mroot></mrow><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>l</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>3</mn></mrow></mrow></msup></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q615485",
+   "redirects": {
+    "Ataque de Aniversário": [],
+    "Birth day attack": [],
+    "Birthday bound": [],
+    "Birthday-attack": []
+   },
+   "title": "Birthday attack",
+   "wikidata": []
+  },
+  "Bit-flipping attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>bit-flipping attack</b> is an attack on a cryptographic cipher in which the attacker can change the ciphertext in such a way as to result in a predictable change of the plaintext, although the attacker is not able to learn the plaintext itself. Note that this type of attack is not—directly—against the cipher itself (as cryptanalysis of it would be), but against a particular message or series of messages. In the extreme, this could become a Denial of service attack against all messages on a particular channel using that cipher.",
+   "missing": false,
+   "qid": "Q4918655",
+   "redirects": {},
+   "title": "Bit-flipping attack",
+   "wikidata": []
+  },
+  "Black-bag cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>black-bag cryptanalysis</b> is a euphemism for the acquisition of cryptographic secrets via burglary, or other covert means – rather than mathematical or technical cryptanalytic attack. The term refers to the black bag of equipment that a burglar would carry or a black bag operation.",
+   "missing": false,
+   "qid": "Q4920072",
+   "redirects": {},
+   "title": "Black-bag cryptanalysis",
+   "wikidata": []
+  },
+  "Boomerang attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>boomerang attack</b> is a method for the cryptanalysis of block ciphers based on differential cryptanalysis. The attack was published in 1999 by David Wagner, who used it to break the COCONUT98 cipher.",
+   "missing": false,
+   "qid": "Q2869899",
+   "redirects": {
+    "Amplified boomerang attack": [],
+    "Amplified boomerang cryptanalysis": [],
+    "Boomerang cryptanalysis": [],
+    "Rectangle attack": []
+   },
+   "title": "Boomerang attack",
+   "wikidata": []
+  },
+  "Brute-force attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>brute-force attack</b> or <b>exhaustive key search</b> is a cryptanalytic attack that consists of an attacker submitting many possible keys or passwords with the hope of eventually guessing correctly. This strategy can theoretically be used to break any form of encryption that is not information-theoretically secure. However, in a properly designed cryptosystem the chance of successfully guessing the key is negligible.",
+   "missing": false,
+   "qid": "Q869370",
+   "redirects": {
+    "Anti-hammering": [],
+    "Brute force attack": [
+     "Redirects from alternative hyphenations",
+     "Redirects with history"
+    ],
+    "Brute-force attacks": [
+     "Redirects from plurals"
+    ],
+    "Bruteforcing": [],
+    "Credential recycling": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Exhaustive key search": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Brute-force attack",
+   "wikidata": [
+    "exhaustive key search",
+    "brute force attack"
+   ]
+  },
+  "CRIME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CRIME</b> (<b>Compression Ratio Info-leak Made Easy</b>) is a security vulnerability in HTTPS and SPDY protocols that utilize compression, which can leak the content of secret web cookies. When used to recover the content of secret authentication cookies, it allows an attacker to perform session hijacking on an authenticated web session, allowing the launching of further attacks. CRIME was assigned CVE-2012-4929.",
+   "missing": false,
+   "qid": "Q3084134",
+   "redirects": {
+    "CRIME (security exploit)": [
+     "Redirects from moves"
+    ],
+    "CRIME attack": [],
+    "CRIME security exploit": [],
+    "CVE-2012-4929": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ]
+   },
+   "title": "CRIME",
+   "wikidata": [
+    "Compression Ratio Info-leak Made Easy",
+    "CRIME attack"
+   ]
+  },
+  "Chosen-ciphertext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>chosen-ciphertext attack</b> (<b>CCA</b>) is an attack model for cryptanalysis in which the cryptanalyst can gather information by obtaining the decryptions of chosen ciphertexts. From those pieces of information, the adversary can attempt to recover the secret key used for decryption.",
+   "missing": false,
+   "qid": "Q2420767",
+   "redirects": {
+    "CCA-1": [
+     "Redirects to sections"
+    ],
+    "Chosen ciphertext": [],
+    "Chosen ciphertext attack": [],
+    "Chosen-ciphertext": [],
+    "Indifferent chosen ciphertext attack": [],
+    "Indifferent chosen-ciphertext attack": [],
+    "Indifferent-chosen-ciphertext attack": [],
+    "Lunchtime attack": [],
+    "Non-adaptive chosen ciphertext attack": [],
+    "Non-adaptive chosen-ciphertext attack": []
+   },
+   "title": "Chosen-ciphertext attack",
+   "wikidata": [
+    "CCA"
+   ]
+  },
+  "Chosen-plaintext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>chosen-plaintext attack</b> (<b>CPA</b>) is an attack model for cryptanalysis which presumes that the attacker can obtain the ciphertexts for arbitrary plaintexts. The goal of the attack is to gain information that reduces the security of the encryption scheme.",
+   "missing": false,
+   "qid": "Q2981730",
+   "redirects": {
+    "Adaptive chosen plaintext attack": [],
+    "Adaptive chosen-plaintext attack": [],
+    "Chosen plaintext": [],
+    "Chosen plaintext attack": [],
+    "Chosen plaintexts": [],
+    "Chosen-plaintext": [],
+    "Chosen-text attack": [],
+    "Known plaintext injection": [],
+    "Known-plaintext injection": [],
+    "Plaintext injection": []
+   },
+   "title": "Chosen-plaintext attack",
+   "wikidata": [
+    "CPA"
+   ]
+  },
+  "Ciphertext-only attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>ciphertext-only attack</b> (<b>COA</b>) or <b>known ciphertext attack</b> is an attack model for cryptanalysis where the attacker is assumed to have access only to a set of ciphertexts. While the attacker has no channel providing access to the plaintext prior to encryption, in all practical ciphertext-only attacks, the attacker still has some knowledge of the plaintext. For instance, the attacker might know the language in which the plaintext is written or the expected statistical distribution of characters in the plaintext. Standard protocol data and messages are commonly part of the plaintext in many deployed systems, and can usually be guessed or known efficiently as part of a ciphertext-only attack on these systems.",
+   "missing": false,
+   "qid": "Q2734040",
+   "redirects": {
+    "Ciphertext only attack": [],
+    "Ciphertext-only": [],
+    "Known ciphertext": [],
+    "Known ciphertext attack": [],
+    "Known-ciphertext": [],
+    "Known-ciphertext attack": []
+   },
+   "title": "Ciphertext-only attack",
+   "wikidata": [
+    "known ciphertext attack"
+   ]
+  },
+  "Cold boot attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer security, a <b>cold boot attack</b> (or to a lesser extent, a <b>platform reset attack</b>) is a type of side channel attack in which an attacker with physical access to a computer performs a memory dump of a computer's random-access memory (RAM) by performing a hard reset of the target machine. Typically, cold boot attacks are used for retrieving encryption keys from a running operating system for malicious or criminal investigative reasons. The attack relies on the data remanence property of DRAM and SRAM to retrieve memory contents that remain readable in the seconds to minutes following a power switch-off.",
+   "missing": false,
+   "qid": "Q1584046",
+   "redirects": {
+    "Cold Boot Attack": [
+     "Redirects from other capitalisations"
+    ],
+    "Full memory encryption": [
+     "Redirects to sections"
+    ],
+    "Iceman attack": [],
+    "Platform reset attack": []
+   },
+   "title": "Cold boot attack",
+   "wikidata": [
+    "platform reset attack"
+   ]
+  },
+  "Collision attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>collision attack</b> on a cryptographic hash tries to find two inputs producing the same hash value, i.e. a hash collision. This is in contrast to a preimage attack where a specific target hash value is specified.",
+   "missing": false,
+   "qid": "Q389463",
+   "redirects": {
+    "Chosen prefix collision": [],
+    "Chosen prefix collision attack": [],
+    "Chosen-prefix attack": [],
+    "Chosen-prefix collision": [],
+    "Chosen-prefix collision attack": [],
+    "Hash flooding": [],
+    "HashDOS": [],
+    "HashDoS": [],
+    "Prefix collision attack": []
+   },
+   "title": "Collision attack",
+   "wikidata": []
+  },
+  "Coppersmith's attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Coppersmith's attack</b> describes a class of cryptographic attacks on the public-key cryptosystem RSA based on the Coppersmith method. Particular applications of the Coppersmith method for attacking RSA include cases when the public exponent <i>e</i> is small, when the private key <i>d</i> is small, or when partial knowledge of a prime factor of the secret key is available.",
+   "missing": false,
+   "qid": "Q5168852",
+   "redirects": {
+    "Coppersmith Attack": [],
+    "Coppersmith's Attack": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Coppersmith's attack",
+   "wikidata": []
+  },
+  "Correlation attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Correlation attacks</b> are a class of cryptographic known-plaintext attacks for breaking stream ciphers whose keystreams are generated by combining the output of several linear-feedback shift registers (LFSRs) using a Boolean function. Correlation attacks exploit a statistical weakness that arises from the specific Boolean function chosen for the keystream. While some Boolean functions are vulnerable to correlation attacks, stream ciphers generated using such functions are not inherently insecure.",
+   "missing": false,
+   "qid": "Q5172844",
+   "redirects": {
+    "Correlation attacks": []
+   },
+   "title": "Correlation attack",
+   "wikidata": []
+  },
+  "Cube attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>cube attack</b> is a method of cryptanalysis applicable to a wide variety of symmetric-key algorithms, published by Itai Dinur and Adi Shamir in a September 2008 preprint. A revised version of this preprint was placed online in January 2009, and the paper has also been accepted for presentation at Eurocrypt 2009.",
+   "missing": false,
+   "qid": "Q5192214",
+   "redirects": {},
+   "title": "Cube attack",
+   "wikidata": []
+  },
+  "DROWN attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>DROWN</b> (<b>Decrypting RSA with Obsolete and Weakened eNcryption</b>) attack is a cross-protocol security bug that attacks servers supporting modern SSLv3/TLS protocol suites by using their support for the obsolete, insecure, SSL v2 protocol to leverage an attack on connections using up-to-date protocols that would otherwise be secure. DROWN can affect all types of servers that offer services encrypted with SSLv3/TLS yet still support SSLv2, provided they share the same public key credentials between the two protocols.  Additionally, if the same public key certificate is used on a different server that supports SSLv2, the TLS server is also vulnerable due to the SSLv2 server leaking key information that can be used against the TLS server.",
+   "missing": false,
+   "qid": "Q22985864",
+   "redirects": {
+    "CVE-2016-0800": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "DROWN": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "Drown attack": []
+   },
+   "title": "DROWN attack",
+   "wikidata": [
+    "DROWN"
+   ]
+  },
+  "Davies attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>Davies attack</b> is a dedicated statistical cryptanalysis method for attacking the Data Encryption Standard (DES). The attack was originally created in 1987 by Donald Davies. In 1994, Eli Biham and Alex Biryukov made significant improvements to the technique. It is a known-plaintext attack based on the non-uniform distribution of the outputs of pairs of adjacent S-boxes. It works by collecting many known plaintext/ciphertext pairs and calculating the empirical distribution of certain characteristics. Bits of the key can be deduced given sufficiently many known plaintexts, leaving the remaining bits to be found through brute force. There are tradeoffs between the number of required plaintexts, the number of key bits found, and the probability of success; the attack can find 24 bits of the key with 2<sup>52</sup> known plaintexts and 53% success rate.",
+   "missing": false,
+   "qid": "Q568825",
+   "redirects": {
+    "Davies' attack": [
+     "Redirects from moves"
+    ],
+    "Davies's attack": []
+   },
+   "title": "Davies attack",
+   "wikidata": []
+  },
+  "Dictionary attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptanalysis and computer security, a <b>dictionary attack</b> is an attack using a restricted subset of a keyspace to defeat a cipher or authentication mechanism by trying to determine its decryption key or passphrase, sometimes trying thousands or millions of likely possibilities often obtained from lists of past security breaches.",
+   "missing": false,
+   "qid": "Q599809",
+   "redirects": {
+    "Dictionary attacks": [
+     "Redirects from plurals"
+    ],
+    "Password dictionary": [],
+    "Pre-computed dictionary attack": [],
+    "Word lists": []
+   },
+   "title": "Dictionary attack",
+   "wikidata": []
+  },
+  "Differential cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Differential cryptanalysis</b> is a general form of cryptanalysis applicable primarily to block ciphers, but also to stream ciphers and cryptographic hash functions. In the broadest sense, it is the study of how differences in information input can affect the resultant difference at the output. In the case of a block cipher, it refers to a set of techniques for tracing differences through the network of transformation, discovering where the cipher exhibits non-random behavior, and exploiting such properties to recover the secret key (cryptography key).",
+   "missing": false,
+   "qid": "Q1224471",
+   "redirects": {
+    "Degenerate Key": [],
+    "Differential Cryptanalysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Differential attack": [],
+    "Differential attacks": [],
+    "T-attack": [
+     "Redirects from alternative names"
+    ],
+    "Tickle attack": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Differential cryptanalysis",
+   "wikidata": []
+  },
+  "Differential fault analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Differential fault analysis</b> (DFA) is a type of active side-channel attack in the field of cryptography, specifically cryptanalysis. The principle is to induce <i>faults</i>—unexpected environmental conditions—into cryptographic operations to reveal their internal states.",
+   "missing": false,
+   "qid": "Q5275344",
+   "redirects": {
+    "Differential Fault Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Differential fault attack": [],
+    "Fault attack": []
+   },
+   "title": "Differential fault analysis",
+   "wikidata": [
+    "DFA",
+    "Fault Injection Attack",
+    "FIA"
+   ]
+  },
+  "Differential-linear attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Introduced by Martin Hellman and Susan K. Langford in 1994, the <b>differential-linear</b> attack is a mix of both linear cryptanalysis and differential cryptanalysis.",
+   "missing": false,
+   "qid": "Q3005749",
+   "redirects": {
+    "Differential-linear cryptanalysis": []
+   },
+   "title": "Differential-linear attack",
+   "wikidata": []
+  },
+  "Distinguishing attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>distinguishing attack</b> is any form of cryptanalysis on data encrypted by a cipher that allows an attacker to distinguish the encrypted data from random data. Modern symmetric-key ciphers are specifically designed to be immune to such an attack. In other words, modern encryption schemes are pseudorandom permutations and are designed to have ciphertext indistinguishability. If an algorithm is found that can distinguish the output from random faster than a brute force search, then that is considered a break of the cipher.",
+   "missing": false,
+   "qid": "Q5283008",
+   "redirects": {},
+   "title": "Distinguishing attack",
+   "wikidata": []
+  },
+  "Downgrade attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>downgrade attack</b>, also called a <b>bidding-down attack,</b> or <b>version rollback attack</b>, is a form of cryptographic attack on a computer system or communications protocol that makes it abandon a high-quality mode of operation (e.g. an encrypted connection) in favor of an older, lower-quality mode of operation (e.g. cleartext) that is typically provided for backward compatibility with older systems. An example of such a flaw was found in OpenSSL that allowed the attacker to negotiate the use of a lower version of TLS between the client and server. This is one of the most common types of downgrade attacks.",
+   "missing": false,
+   "qid": "Q20707942",
+   "redirects": {
+    "Blockchain rollback attack": [
+     "Redirects with possibilities"
+    ],
+    "Downgrade attacks": [
+     "Redirects from plurals"
+    ],
+    "Protocol downgrade attack": [
+     "Redirects from alternative names"
+    ],
+    "Protocol rollback attacks": [],
+    "Rollback attack": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Version rollback attack": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Downgrade attack",
+   "wikidata": []
+  },
+  "Electromagnetic attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>electromagnetic attacks</b> are side-channel attacks performed by measuring the electromagnetic radiation emitted from a device and performing signal analysis on it. These attacks are a more specific type of what is sometimes referred to as Van Eck phreaking, with the intention to capture encryption keys. Electromagnetic attacks are typically non-invasive and passive, meaning that these attacks are able to be performed by observing the normal functioning of the target device without causing physical damage. However, an attacker may get a better signal with less noise by depackaging the chip and collecting the signal closer to the source. These attacks are successful against cryptographic implementations that perform different operations based on the data currently being processed, such as the square-and-multiply implementation of RSA. Different operations emit different amounts of radiation and an electromagnetic trace of encryption may show the exact operations being performed, allowing an attacker to retrieve full or partial private keys.",
+   "missing": false,
+   "qid": "Q25305279",
+   "redirects": {},
+   "title": "Electromagnetic attack",
+   "wikidata": [
+    "EMA"
+   ]
+  },
+  "Evil maid attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>evil maid attack</b> is a class of cyberattacks on an unattended device, in which an attacker with physical access alters it in some undetectable way so that they can later access the device, or the data on it.",
+   "missing": false,
+   "qid": "Q60178212",
+   "redirects": {
+    "Evil Maid": [],
+    "Evil Maid attack": [],
+    "Evil maid": []
+   },
+   "title": "Evil maid attack",
+   "wikidata": []
+  },
+  "FREAK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FREAK</b> (\"<b>Factoring RSA Export Keys</b>\") is a security exploit of a cryptographic weakness in the SSL/TLS protocols introduced decades earlier for compliance with U.S. cryptography export regulations. These involved limiting exportable software to use only public key pairs with RSA moduli of 512 bits or fewer (so-called <i>RSA EXPORT</i> keys), with the intention of allowing them to be broken easily by the National Security Agency (NSA), but not by other organizations with lesser computing resources. However, by the early 2010s, increases in computing power meant that they could be broken by anyone with access to relatively modest computing resources using the well-known Number Field Sieve algorithm, using as little as $100 of cloud computing services. Combined with the ability of a man-in-the-middle attack to manipulate the initial cipher suite negotiation between the endpoints in the connection and the fact that the finished hash only depended on the master secret, this meant that a man-in-the-middle attack with only a modest amount of computation could break the security of any website that allowed the use of 512-bit export-grade keys. While the exploit was only discovered in 2015, its underlying vulnerabilities had been present for many years, dating back to the 1990s.",
+   "missing": false,
+   "qid": "Q19410276",
+   "redirects": {
+    "CVE-2015-0204": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2015-1067": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2015-1637": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "FREAK (security exploit)": [
+     "Redirects from moves"
+    ],
+    "FREAK attack": [],
+    "FREAK exploit": [],
+    "FREAK vulnerability": [],
+    "Factoring RSA Export Keys": []
+   },
+   "title": "FREAK",
+   "wikidata": [
+    "Factoring RSA Export Keys"
+   ]
+  },
+  "Fault attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Differential fault analysis</b> (DFA) is a type of active side-channel attack in the field of cryptography, specifically cryptanalysis. The principle is to induce <i>faults</i>—unexpected environmental conditions—into cryptographic operations to reveal their internal states.",
+   "missing": false,
+   "qid": "Q5275344",
+   "redirects": {
+    "Differential Fault Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Differential fault attack": [],
+    "Fault attack": []
+   },
+   "title": "Differential fault analysis",
+   "wikidata": [
+    "DFA",
+    "Fault Injection Attack",
+    "FIA"
+   ]
+  },
+  "Fluhrer, Mantin and Shamir attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>Fluhrer, Mantin and Shamir attack</b> is a stream cipher attack on the widely used RC4 stream cipher. The attack allows an attacker to recover the key in an RC4 encrypted stream from a large number of messages in that stream.",
+   "missing": false,
+   "qid": "Q5462700",
+   "redirects": {
+    "FMS attack": [],
+    "Fluhrer, Mantin, and Shamir attack": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Fluhrer, Mantin and Shamir attack",
+   "wikidata": []
+  },
+  "Frequency analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptanalysis, <b>frequency analysis</b> (also known as <b>counting letters</b>) is the study of the frequency of letters or groups of letters in a ciphertext. The method is used as an aid to breaking classical ciphers.",
+   "missing": false,
+   "qid": "Q565636",
+   "redirects": {
+    "Etaoi": [],
+    "Frequency Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Frequency analysis (cryptanalysis)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Letter frequency analysis": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Frequency analysis",
+   "wikidata": [
+    "frequence analysis",
+    "counting letters"
+   ]
+  },
+  "Gardening (cryptanalysis)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptanalysis, <b>gardening</b> is the act of encouraging a target to use known plaintext in an encrypted message, typically by performing some action the target is sure to report. It was a term used during World War II at the British Government Code and Cypher School at Bletchley Park, England,  for schemes to entice the Germans to include particular words – which the British called \"cribs\" – in their encrypted messages. This term presumably came from RAF minelaying missions, or \"gardening\" sorties. \"Gardening\" was standard RAF slang for sowing mines in rivers, ports and oceans from low heights, possibly because each sea area around the European coasts was given a code-name of flowers or vegetables.",
+   "missing": false,
+   "qid": "Q5522459",
+   "redirects": {
+    "Gardening (cryptography)": []
+   },
+   "title": "Gardening (cryptanalysis)",
+   "wikidata": []
+  },
+  "Hertzbleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hertzbleed</b> is a hardware security attack which describes exploiting dynamic frequency scaling to reveal secret data. The attack is a kind of timing attack, bearing similarity to previous power analysis vulnerabilities. Hertzbleed is more dangerous than power analysis, as it can be exploited by a remote attacker. Disclosure of cryptographic keys is the main concern regarding the exploit but other uses of the attack have been demonstrated since its initial discovery.",
+   "missing": false,
+   "qid": "Q112573766",
+   "redirects": {
+    "CVE-2022-24436": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ]
+   },
+   "title": "Hertzbleed",
+   "wikidata": []
+  },
+  "Higher-order differential cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>higher-order differential cryptanalysis</b> is a generalization of differential cryptanalysis, an attack used against block ciphers. While in standard differential cryptanalysis the difference between only two texts is used, higher-order differential cryptanalysis studies the propagation of a set of differences between a larger set of texts. Xuejia Lai, in 1994, laid the groundwork by showing that differentials are a special case of the more general case of higher order derivates. Lars Knudsen, in the same year, was able to show how the concept of higher order derivatives can be used to mount attacks on block ciphers. These attacks can be superior to standard differential cryptanalysis. Higher-order differential cryptanalysis has notably been used to break the KN-Cipher, a cipher which had previously been proved to be immune against standard differential cryptanalysis.",
+   "missing": false,
+   "qid": "Q11673206",
+   "redirects": {
+    "Higher order differential cryptanalysis": []
+   },
+   "title": "Higher-order differential cryptanalysis",
+   "wikidata": []
+  },
+  "Impossible differential cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>impossible differential cryptanalysis</b> is a form of differential cryptanalysis for block ciphers. While ordinary differential cryptanalysis tracks differences that propagate through the cipher with greater than expected probability, impossible differential cryptanalysis exploits differences that are impossible (having probability 0) at some intermediate state of the cipher algorithm.",
+   "missing": false,
+   "qid": "Q3005748",
+   "redirects": {
+    "Impossible cryptanalysis": [],
+    "Impossible differential attack": [],
+    "Miss in the middle attack": [],
+    "Miss-in-the-middle attack": []
+   },
+   "title": "Impossible differential cryptanalysis",
+   "wikidata": []
+  },
+  "Index calculus algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computational number theory, the <b>index calculus algorithm</b> is a probabilistic algorithm  for computing discrete logarithms.\nDedicated to the discrete logarithm in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow data-mjx-texclass=\"ORD\"><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mi>q</mi><mrow data-mjx-texclass=\"ORD\"><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\">∗</mo></mrow></msup></mstyle></mrow></math> where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi></mstyle></mrow></math> is a prime, index calculus leads to a family of algorithms adapted to finite fields and to some families of elliptic curves. The algorithm collects relations among the discrete logarithms of small primes, computes them by a linear algebra procedure and finally expresses the desired discrete logarithm with respect to the discrete logarithms of small primes.",
+   "missing": false,
+   "qid": "Q657705",
+   "redirects": {
+    "Index calculus": [],
+    "Index-calculus": []
+   },
+   "title": "Index calculus algorithm",
+   "wikidata": []
+  },
+  "Integral cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>integral cryptanalysis</b> is a cryptanalytic attack that is particularly applicable to block ciphers based on substitution–permutation networks. It was originally designed by Lars Knudsen as a dedicated attack against Square,  so it is commonly known as the <b>Square attack</b>. It was also extended to a few other ciphers related to Square: CRYPTON, Rijndael, and SHARK. Stefan Lucks generalized the attack to what he called a <i>saturation attack</i> and used it to attack Twofish, which is not at all similar to Square, having a radically different Feistel network structure. Forms of integral cryptanalysis have since been applied to a variety of ciphers, including Hierocrypt, IDEA, Camellia, Skipjack, MISTY1, MISTY2, SAFER++, KHAZAD, and <i>FOX</i> (now called IDEA NXT).",
+   "missing": false,
+   "qid": "Q3005754",
+   "redirects": {
+    "Integral attack": [],
+    "Square attack": [],
+    "Square cryptanalysis": []
+   },
+   "title": "Integral cryptanalysis",
+   "wikidata": []
+  },
+  "Interpolation attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, an <b>interpolation attack</b> is a type of cryptanalytic attack against block ciphers.",
+   "missing": false,
+   "qid": "Q11078257",
+   "redirects": {},
+   "title": "Interpolation attack",
+   "wikidata": []
+  },
+  "Kasiski examination": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptanalysis, <b>Kasiski examination</b> (also known as <b>Kasiski's test</b> or <b>Kasiski's method</b>) is a method of attacking polyalphabetic substitution ciphers, such as the Vigenère cipher. It was first published by Friedrich Kasiski in 1863, but seems to have been independently discovered by Charles Babbage as early as 1846.",
+   "missing": false,
+   "qid": "Q1546264",
+   "redirects": {
+    "Kasiski Test": [],
+    "Kasiski test": []
+   },
+   "title": "Kasiski examination",
+   "wikidata": [
+    "Kasiski analysis"
+   ]
+  },
+  "Known-key distinguishing attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>known-key distinguishing attack</b> is an attack model against symmetric ciphers, whereby an attacker who knows the key can find a structural property in cipher, where the transformation from plaintext to ciphertext is not random. There is no common formal definition for what such a transformation may be. The <b>chosen-key distinguishing attack</b> is strongly related, where the attacker can choose a key to introduce such transformations.",
+   "missing": false,
+   "qid": "Q22678508",
+   "redirects": {
+    "Chosen key": [],
+    "Chosen key attack": [],
+    "Chosen key distinguisher": [],
+    "Chosen key distinguishing": [],
+    "Chosen key distinguishing attack": [],
+    "Chosen-key": [],
+    "Chosen-key attack": [],
+    "Chosen-key distinguisher": [],
+    "Chosen-key distinguishing": [],
+    "Chosen-key distinguishing attack": [],
+    "Known key": [],
+    "Known key attack": [],
+    "Known key distinguisher": [],
+    "Known key distinguishers": [],
+    "Known key distinguishing": [],
+    "Known key distinguishing attack": [],
+    "Known key indifferentiability": [],
+    "Known key model": [],
+    "Known-key": [],
+    "Known-key attack": [],
+    "Known-key distinguisher": [],
+    "Known-key distinguishers": [],
+    "Known-key distinguishing": [],
+    "Known-key indifferentiability": [],
+    "Known-key model": [],
+    "Open key": [],
+    "Open key model": [],
+    "Open-key": [],
+    "Open-key model": []
+   },
+   "title": "Known-key distinguishing attack",
+   "wikidata": []
+  },
+  "Known-plaintext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>known-plaintext attack</b> (<b>KPA</b>) is an attack model for cryptanalysis where the attacker has access to both the plaintext (called a <b>crib</b>) and its encrypted version (ciphertext). These can be used to reveal secret keys and codebooks. The term \"crib\" originated at Bletchley Park, the British World War II decryption operation, which defined it:",
+   "missing": false,
+   "qid": "Q700583",
+   "redirects": {
+    "Crib (cryptanalysis)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cryptographic crib": [],
+    "Known plain-text attack": [],
+    "Known plaintext": [],
+    "Known plaintext attack": [],
+    "Known plaintexts": [],
+    "Known-plaintext": []
+   },
+   "title": "Known-plaintext attack",
+   "wikidata": [
+    "KPA"
+   ]
+  },
+  "Length extension attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography and computer security, a <b>length extension attack</b> is a type of attack where an attacker can use <b>Hash</b>(<i>message<sub>1</sub></i>) and the length of <i>message<sub>1</sub></i> to calculate <b>Hash</b>(<i>message<sub>1</sub></i> ‖ <i>message<sub>2</sub></i>) for an attacker-controlled <i>message<sub>2</sub></i>, without needing to know the content of <i>message<sub>1</sub></i>.  This is problematic when the hash is used as a message authentication code with construction <b>Hash</b>(<i>secret</i> ‖ <i>message</i>), and <i>message</i> and the length of <i>secret</i> is known, because an attacker can include extra information at the end of the message and produce a valid hash without knowing the secret. Algorithms like MD5, SHA-1 and most of SHA-2 that are based on the Merkle–Damgård construction are susceptible to this kind of attack. Truncated versions of SHA-2, including SHA-384 and SHA-512/256 are not susceptible, nor is the SHA-3 algorithm.\nHMAC also uses a different construction and so is not vulnerable to length extension attacks. A secret suffix MAC, which is calculated as <b>Hash</b>(<i>message</i> ‖ <i>secret</i>), isn't vulnerable to a length extension attack, but is vulnerable to another attack based on a hash collision.",
+   "missing": false,
+   "qid": "Q6522491",
+   "redirects": {
+    "Hash length extension attack": [],
+    "Length extension": [],
+    "Length-extension": []
+   },
+   "title": "Length extension attack",
+   "wikidata": [
+    "Hash"
+   ]
+  },
+  "Linear cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>linear cryptanalysis</b> is a general form of cryptanalysis based on finding affine approximations to the action of a cipher. Attacks have been developed for block ciphers and stream ciphers. Linear cryptanalysis is one of the two most widely used attacks on block ciphers; the other being differential cryptanalysis.",
+   "missing": false,
+   "qid": "Q1826463",
+   "redirects": {},
+   "title": "Linear cryptanalysis",
+   "wikidata": []
+  },
+  "Lucky Thirteen attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Lucky Thirteen attack</b> is a cryptographic timing attack against implementations of the Transport Layer Security (TLS) protocol that use the CBC mode of operation, first reported in February 2013 by its developers Nadhem J. AlFardan and Kenny Paterson of the Information Security Group at Royal Holloway, University of London.",
+   "missing": false,
+   "qid": "Q6698050",
+   "redirects": {
+    "Lucky 13 attack": [],
+    "Lucky thirteen attack": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Lucky Thirteen attack",
+   "wikidata": []
+  },
+  "Man-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information security, a <b>man-in-the-middle</b> (<b>MITM</b>) <b>attack</b>, or <b>on-path attack</b>, is a scenario where an attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating with each other.",
+   "missing": false,
+   "qid": "Q554830",
+   "redirects": {
+    "AITM": [],
+    "Adversary in the middle": [],
+    "Bucket-brigade attack": [],
+    "Credential forwarding attack": [
+     "Redirects from alternative names"
+    ],
+    "Intruder-in-the-middle": [],
+    "Intruder-in-the-middle attack": [],
+    "Janus attack": [],
+    "MITM attack": [],
+    "MITM attacks": [],
+    "Machine in the middle": [],
+    "Machine in the middle attack": [],
+    "Machine-in-the-middle attack": [],
+    "Mafia Fraud Attack": [],
+    "Man In The Middle": [],
+    "Man in the Middle attack": [],
+    "Man in the middle attack": [],
+    "Man-in-the-Middle": [],
+    "Man-in-the-middle": [],
+    "Man-in-the-middle attacks": [],
+    "Manipulator-in-the-middle": [],
+    "Manipulator-in-the-middle attack": [],
+    "Meddler-in-the-middle attack": [
+     "Redirects from alternative names"
+    ],
+    "Middleman attack": [],
+    "Middleperson attack": [],
+    "MitM attack": [],
+    "MitM attacks": [],
+    "Monkey-in-the-middle attack": [
+     "Redirects from alternative names"
+    ],
+    "Monster-in-the-middle attack": [
+     "Redirects from alternative names"
+    ],
+    "On-path attack": [
+     "Redirects from alternative names"
+    ],
+    "Person in the middle": [],
+    "Person-in-the-middle attack": []
+   },
+   "title": "Man-in-the-middle attack",
+   "wikidata": [
+    "MITMA",
+    "MITM",
+    "monster-in-the-middle",
+    "man in the middle",
+    "monster in the middle",
+    "Channel Accessible by Non-Endpoint",
+    "manipulator-in-the-middle attack",
+    "manipulator-in-the-middle",
+    "machine-in-the-middle",
+    "monkey-in-the-middle",
+    "meddler-in-the-middle",
+    "person-in-the-middle",
+    "adversary-in-the-middle"
+   ]
+  },
+  "Meet-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>meet-in-the-middle attack</b> (<b>MITM</b>), a known-plaintext attack, is a generic space–time tradeoff cryptographic attack against encryption schemes that rely on performing multiple encryption operations in sequence. The MITM attack is the primary reason why Double DES is not used and why a Triple DES key (168-bit) can be brute-forced by an attacker with 2<sup>56</sup> space and 2<sup>112</sup> operations.",
+   "missing": false,
+   "qid": "Q938066",
+   "redirects": {
+    "Meet in the middle attack": [],
+    "Meet-in-the-middle": []
+   },
+   "title": "Meet-in-the-middle attack",
+   "wikidata": [
+    "MITM"
+   ]
+  },
+  "Meltdown (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Meltdown</b> is one of the two original speculative execution CPU vulnerabilities (the other being Spectre). Meltdown affects Intel x86 microprocessors, IBM Power microprocessors, and some ARM-based microprocessors. It allows a rogue process to read all memory, even when it is not authorized to do so.",
+   "missing": false,
+   "qid": "Q47036859",
+   "redirects": {
+    "CPUgate": [],
+    "CVE-2017-5754": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "GPZ V3": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 3": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 3": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 3": [
+     "Redirects from alternative names"
+    ],
+    "Intel KPTI flaw": [
+     "Redirects from merges"
+    ],
+    "Intel LKML flaw": [
+     "Redirects from moves"
+    ],
+    "Intelbleed": [
+     "Redirects from moves"
+    ],
+    "Meltdown (security bug)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Meltdown V3": [
+     "Redirects from incorrect names"
+    ],
+    "Meltdown attack": [],
+    "Meltdown bug": [],
+    "Meltdown exploit": [
+     "Redirects from other disambiguation"
+    ],
+    "Meltdown vulnerability": [],
+    "Meltdown-V3": [
+     "Redirects from incorrect names"
+    ],
+    "RDCL": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Rogue Data Cache Load": [
+     "Redirects to related topics"
+    ],
+    "Rogue data cache load": [
+     "Redirects to related topics"
+    ],
+    "Spectre 3.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre3.0": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Meltdown (security vulnerability)",
+   "wikidata": [
+    "CVE-2017-5754"
+   ]
+  },
+  "Mod n cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>mod <span>n</span> cryptanalysis</b> is an attack applicable to block and stream ciphers. It is a form of partitioning cryptanalysis that exploits unevenness in how the cipher operates over equivalence classes (congruence classes) modulo <span>n</span>. The method was first suggested in 1999 by John Kelsey, Bruce Schneier, and David Wagner and applied to RC5P (a variant of RC5) and M6 (a family of block ciphers used in the FireWire standard). These attacks used the properties of binary addition and bit rotation modulo a Fermat prime.",
+   "missing": false,
+   "qid": "Q3005747",
+   "redirects": {
+    "Mod-n cryptanalysis": []
+   },
+   "title": "Mod n cryptanalysis",
+   "wikidata": []
+  },
+  "POODLE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>POODLE</b> (which stands for \"<b>Padding Oracle On Downgraded Legacy Encryption</b>\") is a security vulnerability which takes advantage of the fallback behavior of TLS clients to SSL 3.0. If attackers successfully exploit this vulnerability, on average, they only need to make 256 SSL 3.0 requests to reveal one byte of encrypted messages. Bodo Möller, Thai Duong and Krzysztof Kotowicz from the Google Security Team discovered this vulnerability; they disclosed the vulnerability publicly on October 14, 2014 (despite the paper being dated \"September 2014\"). On December 8, 2014, a variation of the POODLE vulnerability that affected TLS was announced.",
+   "missing": false,
+   "qid": "Q18274255",
+   "redirects": {
+    "CVE-2014-3566": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "CVE-2014-8730": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "POODLE attack": [],
+    "POODLE vulnerability": [],
+    "Padding Oracle On Downgraded Legacy Encryption": [],
+    "Poodle attack": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "POODLE",
+   "wikidata": [
+    "Padding Oracle On Downgraded Legacy Encryption",
+    "POODLE attack",
+    "POODLE vulnerability"
+   ]
+  },
+  "Padding oracle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>padding oracle attack</b> is an attack which uses the padding validation of a cryptographic message to decrypt the ciphertext. In cryptography, variable-length plaintext messages often have to be padded (expanded) to be compatible with the underlying cryptographic primitive. The attack relies on having a \"padding oracle\" which freely responds to queries about whether a message is correctly padded or not. The information could be directly given, or leaked through a side-channel.",
+   "missing": false,
+   "qid": "Q7123320",
+   "redirects": {
+    "CBC oracle": [],
+    "CBC padding oracle": [],
+    "CBC padding oracle attack": [],
+    "Padding oracle": []
+   },
+   "title": "Padding oracle attack",
+   "wikidata": []
+  },
+  "Partitioning cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>partitioning cryptanalysis</b> is a form of cryptanalysis for block ciphers. Developed by Carlo Harpes in 1995, the attack is a generalization of linear cryptanalysis. Harpes originally replaced the bit sums (affine transformations) of linear cryptanalysis with more general balanced Boolean functions. He demonstrated a toy cipher that exhibits resistance against ordinary linear cryptanalysis but is susceptible to this sort of partitioning cryptanalysis. In its full generality, partitioning cryptanalysis works by dividing the sets of possible plaintexts and ciphertexts into efficiently computable partitions such that the distribution of ciphertexts is significantly non-uniform when the plaintexts are chosen uniformly from a given block of the partition. Partitioning cryptanalysis has been shown to be more effective than linear cryptanalysis against variants of DES and CRYPTON. A specific partitioning attack called mod n cryptanalysis uses the congruence classes modulo some integer for partitions.",
+   "missing": false,
+   "qid": "Q7140656",
+   "redirects": {},
+   "title": "Partitioning cryptanalysis",
+   "wikidata": []
+  },
+  "Pohlig–Hellman algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In group theory, the <b>Pohlig–Hellman algorithm</b>, sometimes credited as the <b>Silver–Pohlig–Hellman algorithm</b>, is a special-purpose algorithm for computing discrete logarithms in a finite abelian group whose order is a smooth integer.",
+   "missing": false,
+   "qid": "Q1755812",
+   "redirects": {
+    "Pohlig-Hellman": [],
+    "Pohlig-Hellman algorithm": [
+     "Redirects from modifications"
+    ],
+    "Pohlig-Hellman system": [],
+    "Silver-Pohlig-Hellman algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Silver–Pohlig–Hellman algorithm": []
+   },
+   "title": "Pohlig–Hellman algorithm",
+   "wikidata": []
+  },
+  "Pollard's rho algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pollard's rho algorithm</b> is an algorithm for integer factorization. It was invented by John Pollard in 1975. It uses only a small amount of space, and its expected running time is proportional to the square root of the smallest prime factor of the composite number being factorized.",
+   "missing": false,
+   "qid": "Q946489",
+   "redirects": {
+    "Lambda algorithms": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Pollard lambda algorithms": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Pollard rho": [],
+    "Pollard rho Factorization Method": [],
+    "Pollard rho algorithm": [],
+    "Pollard rho factorization method": [],
+    "Pollard rho method": [],
+    "Pollard's Rho Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Pollard's lambda algorithms": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Pollard's rho": [],
+    "Pollard's rho method": [],
+    "Pollard-rho": [],
+    "Rho algorithm": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Pollard's rho algorithm",
+   "wikidata": []
+  },
+  "Power analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Power analysis</b> is a form of side channel attack in which the attacker studies the power consumption of a cryptographic hardware device. These attacks rely on basic physical properties of the device: semiconductor devices are governed by the laws of physics, which dictate that changes in voltages within the device require very small movements of electric charges (currents). By measuring those currents, it is possible to learn a small amount of information about the data being manipulated.",
+   "missing": false,
+   "qid": "Q2845210",
+   "redirects": {
+    "Differential Power Analysis": [
+     "Redirects to sections"
+    ],
+    "Differential power analysis": [
+     "Redirects to sections"
+    ],
+    "HO-DPA": [
+     "Redirects to sections"
+    ],
+    "High-order Differential Power Analysis": [
+     "Redirects to sections"
+    ],
+    "High-order differential power analysis": [
+     "Redirects to sections"
+    ],
+    "Simple Power Analysis": [],
+    "Simple power analysis": []
+   },
+   "title": "Power analysis",
+   "wikidata": []
+  },
+  "Pre-play attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the field of security engineering, a <b>pre-play attack</b> is a cryptographic attack in which an attacker prepares for the attack in advance by carrying out a simulated transaction while pretending to be the device to be attacked, and then repeats the attack a second time with the real device at a time when it is likely to carry out the same series of operations as in the simulation. The technique relies on being able to guess the content of the transaction in advance, something usually made possible by a poor choice of unpredictability within the system. The name is a play on \"replay attack\". Pre-play attacks are not very effective and chances of success are slim.",
+   "missing": false,
+   "qid": "Q7239256",
+   "redirects": {},
+   "title": "Pre-play attack",
+   "wikidata": []
+  },
+  "Preimage resistance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>preimage attack</b>  on cryptographic hash functions tries to find a message that has a specific hash value. A cryptographic hash function should resist attacks on its preimage (set of possible inputs).",
+   "missing": false,
+   "qid": "Q1187426",
+   "redirects": {
+    "First preimage": [],
+    "First preimage attack": [
+     "Redirects from alternative names"
+    ],
+    "First preimage resistance": [],
+    "Hash function pre-image": [],
+    "Hash function preimage": [],
+    "Hash pre-image": [],
+    "Hash preimage": [],
+    "Pre-image Attack": [],
+    "Pre-image attack": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Preimage attacks": [],
+    "Preimage resistance": [],
+    "Preimage resistant": [],
+    "Second preimage": [],
+    "Second preimage attack": [
+     "Redirects from alternative names"
+    ],
+    "Second preimage resistance": [],
+    "Second-preimage attack": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Preimage attack",
+   "wikidata": []
+  },
+  "ROCA vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>ROCA vulnerability</b> is a cryptographic weakness that allows the private key of a key pair to be recovered from the public key in keys generated by devices with the vulnerability. \"ROCA\" is an acronym for \"Return of Coppersmith's attack\". The vulnerability has been given the identifier CVE-2017-15361.",
+   "missing": false,
+   "qid": "Q42936978",
+   "redirects": {
+    "CVE-2017-15361": [
+     "Redirects from Common Vulnerabilities and Exposures"
+    ],
+    "ROCA attack": []
+   },
+   "title": "ROCA vulnerability",
+   "wikidata": [
+    "Return of the Coppersmith Attack",
+    "Return Of Coppersmith Attack",
+    "CVE-2017-15361"
+   ]
+  },
+  "Rainbow table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>rainbow table</b> is a precomputed table for caching the outputs of a cryptographic hash function, usually for cracking password hashes. Passwords are typically stored not in plain text form, but as hash values. If such a database of hashed passwords falls into the hands of attackers, they can use a precomputed rainbow table to recover the plaintext passwords. A common defense against this attack is to compute the hashes using a key derivation function that adds a \"salt\" to each password before hashing it, with different passwords receiving different salts, which are stored in plain text along with the hash.",
+   "missing": false,
+   "qid": "Q1139146",
+   "redirects": {
+    "Rainbow Table": [
+     "Redirects from other capitalisations"
+    ],
+    "Rainbow attack": [],
+    "Rainbow tables": [
+     "Redirects from moves",
+     "Redirects from plurals"
+    ],
+    "Reduction function": [],
+    "Thunder table": []
+   },
+   "title": "Rainbow table",
+   "wikidata": [
+    "rainbow table attack"
+   ]
+  },
+  "Random number generator attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The security of cryptographic systems depends on some secret data that is known to authorized persons but unknown and unpredictable to others. To achieve this unpredictability, some randomization is typically employed. Modern cryptographic protocols often require frequent generation of random quantities. Cryptographic attacks that subvert or exploit weaknesses in this process are known as <b>random number generator attacks</b>.",
+   "missing": false,
+   "qid": "Q4071926",
+   "redirects": {
+    "RNG attack": [],
+    "RNGA": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Random number generator attack",
+   "wikidata": [
+    "RNG attack"
+   ]
+  },
+  "Rebound attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>rebound attack</b> is a tool in the cryptanalysis of cryptographic hash functions. The attack was first published in 2009 by Florian Mendel, Christian Rechberger, Martin Schläffer and Søren Thomsen. It was conceived to attack AES like functions such as Whirlpool and Grøstl, but was later shown to also be applicable to other designs such as Keccak, JH and Skein.",
+   "missing": false,
+   "qid": "Q7759767",
+   "redirects": {
+    "The Rebound Attack": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Rebound attack",
+   "wikidata": []
+  },
+  "Related-key attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>related-key attack</b> is any form of cryptanalysis where the attacker can observe the operation of a cipher under several different keys whose values are initially unknown, but where some mathematical relationship connecting the keys is known to the attacker. For example, the attacker might know that the last 80 bits of the keys are always the same, even though they don't know, at first, what the bits are.",
+   "missing": false,
+   "qid": "Q515265",
+   "redirects": {
+    "Related key": [],
+    "Related key attack": [],
+    "Related-key": []
+   },
+   "title": "Related-key attack",
+   "wikidata": []
+  },
+  "Replay attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>replay</b> <b>attack</b> (also known as a <b>repeat attack</b> or <b>playback attack</b>) is a form of network attack in which valid data transmission is maliciously or fraudulently repeated or delayed. This is carried out either by the originator or by an adversary who intercepts the data and re-transmits it, possibly as part of a spoofing attack by IP packet substitution. This is one of the lower-tier versions of a man-in-the-middle attack. Replay attacks are usually passive in nature.",
+   "missing": false,
+   "qid": "Q1756025",
+   "redirects": {
+    "Freshness (cryptography)": [],
+    "Playback attack": [],
+    "Repeat attack": [],
+    "Replay attacks": [
+     "Redirects from plurals"
+    ],
+    "Replay-safe": []
+   },
+   "title": "Replay attack",
+   "wikidata": [
+    "playback attack",
+    "CWE-294: Authentication Bypass by Capture-replay",
+    "capture-replay attack"
+   ]
+  },
+  "Rotational cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>rotational cryptanalysis</b> is a generic cryptanalytic attack against algorithms that rely on three operations: modular addition, rotation and XOR — <b>ARX</b> for short. Algorithms relying on these operations are popular because they are relatively cheap in both hardware and software and run in constant time, making them safe from timing attacks in common implementations.",
+   "missing": false,
+   "qid": "Q7370323",
+   "redirects": {},
+   "title": "Rotational cryptanalysis",
+   "wikidata": []
+  },
+  "Row hammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rowhammer</b> (also written as <b>row hammer</b> or <b>RowHammer</b>) is a computer security exploit that takes advantage of an unintended and undesirable side effect in dynamic random-access memory (DRAM) in which memory cells interact electrically between themselves by leaking their charges, possibly changing the contents of nearby memory rows that were not addressed in the original memory access. This circumvention of the isolation between DRAM memory cells results from the high cell density in modern DRAM, and can be triggered by specially crafted memory access patterns that rapidly activate the same memory rows numerous times.",
+   "missing": false,
+   "qid": "Q19545664",
+   "redirects": {
+    "CVE-2015-0565": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "Disturbance error": [
+     "Redirects to sections"
+    ],
+    "Double-sided hammering": [
+     "Redirects to sections"
+    ],
+    "Hammer Test": [
+     "Redirects to sections"
+    ],
+    "Hammer test": [
+     "Redirects to sections"
+    ],
+    "Maximum activate count": [
+     "Redirects to sections"
+    ],
+    "Maximum activate window": [
+     "Redirects to sections"
+    ],
+    "PTRR": [
+     "Redirects to sections"
+    ],
+    "Pseudo Target Row Refresh": [
+     "Redirects to sections"
+    ],
+    "Pseudo target row refresh": [
+     "Redirects to sections"
+    ],
+    "Row Hammer": [],
+    "Row Hammering": [],
+    "Row hammer effect": [],
+    "Row hammering": [],
+    "RowHammer": [],
+    "Rowhammer": [],
+    "Rowhammer effect": [],
+    "Rowhammer.js": [
+     "Redirects to sections"
+    ],
+    "Target Row Refresh": [
+     "Redirects to sections"
+    ],
+    "Target row refresh": [
+     "Redirects to sections"
+    ],
+    "Victim row": [
+     "Redirects to sections"
+    ],
+    "ZenHammer": [],
+    "Zenhammer": []
+   },
+   "title": "Row hammer",
+   "wikidata": [
+    "rowhammer"
+   ]
+  },
+  "Side-channel attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer security, a <b>side-channel attack</b> is a type of security exploit that uses information inadvertently leaked by a system—such as timing, power consumption, or electromagnetic or acoustic emissions—to gain unauthorized access to sensitive information. These attacks differ from those targeting flaws in the design of cryptographic protocols or algorithms (notwithstanding the fact that cryptanalysis may identify vulnerabilities relevant to both types of attacks).",
+   "missing": false,
+   "qid": "Q2267081",
+   "redirects": {
+    "Cache side-channel attack": [],
+    "PortSmash": [
+     "Redirects with possibilities"
+    ],
+    "Side channel": [],
+    "Side channel attack": [
+     "Redirects from moves"
+    ],
+    "Side channels": [],
+    "Side-channel": [],
+    "Side-channel attacks": [
+     "Redirects from plurals"
+    ],
+    "Side-channels": [],
+    "Sidechannel attack": []
+   },
+   "title": "Side-channel attack",
+   "wikidata": [
+    "observable discrepancy"
+   ]
+  },
+  "Slide attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>slide attack</b> is a form of cryptanalysis designed to deal with the prevailing idea that even weak ciphers can become very strong by increasing the number of rounds, which can ward off a differential attack. The slide attack works in such a way as to make the number of rounds in a cipher irrelevant. Rather than looking at the data-randomizing aspects of the block cipher, the slide attack works by analyzing the key schedule and exploiting weaknesses in it to break the cipher. The most common one is the keys repeating in a cyclic manner.",
+   "missing": false,
+   "qid": "Q7540343",
+   "redirects": {
+    "Slid pair": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Slide attack",
+   "wikidata": []
+  },
+  "Small subgroup confinement attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>subgroup confinement attack</b>, or <b>small subgroup confinement attack</b>, on a cryptographic method that operates in a large finite group is where an attacker attempts to compromise the method by forcing a key to be confined to an unexpectedly small subgroup of the desired group.",
+   "missing": false,
+   "qid": "Q7543585",
+   "redirects": {},
+   "title": "Small subgroup confinement attack",
+   "wikidata": []
+  },
+  "Spectre (security vulnerability)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spectre</b> is a class of speculative execution CPU vulnerabilities that involve side-channel attacks, first discovered in 2017. There are multiple variants that affect modern microprocessors capable of performing branch prediction and other forms of speculative execution. On most processors, the speculative execution resulting from a branch misprediction may leave observable side effects that may reveal private data to attackers. For example, if the pattern of memory accesses performed by such speculative execution depends on private data, the resulting state of the data cache constitutes a side-channel through which an attacker may be able to extract information about the private data using a timing attack.",
+   "missing": false,
+   "qid": "Q47037422",
+   "redirects": {
+    "Bounds Check Bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds Check Bypass Store": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass": [
+     "Redirects to related topics"
+    ],
+    "Bounds check bypass store": [
+     "Redirects to related topics"
+    ],
+    "Branch Target Injection": [
+     "Redirects to related topics"
+    ],
+    "Branch target injection": [
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5715": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2017-5753": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3640": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "CVE-2018-3693": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to related topics"
+    ],
+    "Dynamically Allocated Way Guard": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "GPZ V1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ V2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 1": [
+     "Redirects from alternative names"
+    ],
+    "GPZ variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Google Project Zero Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Google Retpoline": [
+     "Redirects to related topics"
+    ],
+    "HP PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "Intel SA-00115": [
+     "Redirects to related topics"
+    ],
+    "NetSpectre": [
+     "Redirects to related topics"
+    ],
+    "PSR-2018-0074": [
+     "Redirects to related topics"
+    ],
+    "RSRR": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Read-only Protection Bypass": [
+     "Redirects to related topics"
+    ],
+    "Ret2spec": [
+     "Redirects to related topics"
+    ],
+    "Retpoline": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Retpoline code": [
+     "Redirects to related topics"
+    ],
+    "Retpoline sequence": [
+     "Redirects to related topics"
+    ],
+    "Return trampoline": [
+     "Redirects to related topics"
+    ],
+    "Rogue System Register Read": [
+     "Redirects to related topics"
+    ],
+    "Rogue system register read": [
+     "Redirects to related topics"
+    ],
+    "SA-00115": [
+     "Redirects to related topics"
+    ],
+    "Skyfall (security vulnerability)": [],
+    "Skyfall and Solace": [],
+    "Solace (security vulnerability)": [],
+    "Spectre (security bug)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Spectre (vulnerability)": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre 3.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V1.1": [
+     "Redirects to related topics"
+    ],
+    "Spectre V1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre Variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre attack": [],
+    "Spectre bug": [],
+    "Spectre exploit": [
+     "Redirects from other disambiguation"
+    ],
+    "Spectre v5": [
+     "Redirects to related topics"
+    ],
+    "Spectre variant 1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre variant 3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre vulnerability": [],
+    "Spectre-NG": [
+     "Redirects to related topics"
+    ],
+    "Spectre-NG 1": [
+     "Redirects to related topics"
+    ],
+    "Spectre-Next Generation": [
+     "Redirects to related topics"
+    ],
+    "Spectre-V1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-V3a": [
+     "Redirects from alternative names"
+    ],
+    "Spectre-class flaw": [
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerabilities": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Spectre-class vulnerability": [
+     "Redirects to related topics"
+    ],
+    "Spectre-ng": [],
+    "Spectre1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.1": [
+     "Redirects from alternative names"
+    ],
+    "Spectre1.2": [
+     "Redirects to related topics"
+    ],
+    "Spectre2": [
+     "Redirects from alternative names"
+    ],
+    "Spectre2.0": [
+     "Redirects from alternative names"
+    ],
+    "Spectre3.1": [
+     "Redirects to related topics"
+    ],
+    "SpectreRSB": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Spectre (security vulnerability)",
+   "wikidata": []
+  },
+  "TLBleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TLBleed</b> is a cryptographic side-channel attack that uses machine learning to exploit a timing side-channel via the translation look-aside buffer (TLB) on modern microprocessors that use simultaneous multithreading. As of June 2018, the attack has only been demonstrated experimentally on Intel processors; it is speculated that other processors may also potentially be vulnerable to a variant of the attack, but no proof of concept has been demonstrated. AMD had indicated that their processors would not be vulnerable to this attack.",
+   "missing": false,
+   "qid": "Q55391968",
+   "redirects": {},
+   "title": "TLBleed",
+   "wikidata": []
+  },
+  "Time/memory/data tradeoff attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>time/memory/data tradeoff attack</b> is a type of cryptographic attack where an attacker tries to achieve a situation similar to the space–time tradeoff but with the additional parameter of <i>data</i>, representing the amount of data available to the attacker. An attacker balances or reduces one or two of those parameters in favor of the other one or two. This type of attack is very difficult, so most of the ciphers and encryption schemes in use were not designed to resist it.",
+   "missing": false,
+   "qid": "Q18394427",
+   "redirects": {
+    "Time/Memory/Data Tradeoff attack": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Time/memory/data tradeoff attack",
+   "wikidata": []
+  },
+  "Timing attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>timing attack</b> is a side-channel attack in which the attacker attempts to compromise a cryptosystem by analyzing the time taken to execute cryptographic algorithms. Every logical operation in a computer takes time to execute, and the time can differ based on the input; with precise measurements of the time for each operation, an attacker may be able to work backwards to the input.",
+   "missing": false,
+   "qid": "Q2665075",
+   "redirects": {
+    "Constant-time cryptography": [],
+    "Constant-time implementations": [],
+    "Timing attacks": [],
+    "Timing side-channel attack": [],
+    "Timing-channel attack": []
+   },
+   "title": "Timing attack",
+   "wikidata": [
+    "timing side-channel attack",
+    "timing-channel attack"
+   ]
+  },
+  "Traffic analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Traffic analysis</b> is the process of intercepting and examining messages in order to deduce information from patterns in communication. It can be performed even when the messages are encrypted. In general, the greater the number of messages observed, the greater information be inferred. Traffic analysis can be performed in the context of military intelligence, counterintelligence, or pattern-of-life analysis, and is also a concern in computer security.",
+   "missing": false,
+   "qid": "Q7832483",
+   "redirects": {
+    "Bandwidth analysis": [],
+    "Traffic analysis attack": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Traffic flow security": [],
+    "Traffic-flow security": []
+   },
+   "title": "Traffic analysis",
+   "wikidata": []
+  },
+  "Truncated differential cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>truncated differential cryptanalysis</b> is a generalization of differential cryptanalysis, an attack against block ciphers. Lars Knudsen developed the technique in 1994. Whereas ordinary differential cryptanalysis analyzes the full difference between two texts, the truncated variant considers differences that are only partially determined. That is, the attack makes predictions of only some of the bits instead of the full block. This technique has been applied to SAFER, IDEA, Skipjack, E2, Twofish, Camellia, CRYPTON, and even the stream cipher Salsa20.",
+   "missing": false,
+   "qid": "Q3307263",
+   "redirects": {
+    "Truncated differential": []
+   },
+   "title": "Truncated differential cryptanalysis",
+   "wikidata": []
+  },
+  "Turingery": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Turingery</b> or <b>Turing's method</b> (playfully dubbed <b>Turingismus</b> by Peter Ericsson, Peter Hilton and Donald Michie) was a manual codebreaking method devised in July 1942 by the mathematician and cryptanalyst Alan Turing at the British Government Code and Cypher School at Bletchley Park during World War II. It was for use in cryptanalysis of the Lorenz cipher produced by the SZ40 and SZ42 teleprinter rotor stream cipher machines, one of the Germans' <i>Geheimschreiber</i> (secret writer) machines. The British codenamed non-Morse traffic \"Fish\", and that from this machine \"Tunny\" (another word for the tuna fish).",
+   "missing": false,
+   "qid": "Q7854970",
+   "redirects": {
+    "Turing's Method": [],
+    "Turingismus": []
+   },
+   "title": "Turingery",
+   "wikidata": []
+  },
+  "Unknown key-share attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "As defined by Blake-Wilson &amp; Menezes (1999), an <b>unknown key-share</b> (<b>UKS</b>) <b>attack</b> on an authenticated key agreement (AK) or authenticated key agreement with key confirmation (AKC) protocol is an attack whereby an entity <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> ends up believing she shares a key with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math>, and although this is in fact the case, <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> mistakenly believes the key is instead shared with an entity <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi><mo stretchy=\"false\">≠</mo><mi>A</mi></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q7896987",
+   "redirects": {},
+   "title": "Unknown key-share attack",
+   "wikidata": []
+  },
+  "Wiener's attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wiener's attack</b>, named after cryptologist Michael J. Wiener, is a type of cryptographic attack against the RSA cryptosystem. The attack uses continued fraction representation to expose the private key <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math> when <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math> is small.",
+   "missing": false,
+   "qid": "Q7999118",
+   "redirects": {
+    "Wiener's Attack": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Wiener's attack",
+   "wikidata": []
+  },
+  "XSL attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b><i>eXtended Sparse Linearization</i> (XSL) attack</b> is a method of cryptanalysis for block ciphers. The attack was first published in 2002 by researchers Nicolas Courtois and Josef Pieprzyk. It has caused some controversy as it was claimed to have the potential to break the Advanced Encryption Standard (AES) cipher, also known as Rijndael, faster than an exhaustive search. Since AES is already widely used in commerce and government for the transmission of secret information, finding a technique that can shorten the amount of time it takes to retrieve the secret message without having the key could have wide implications.",
+   "missing": false,
+   "qid": "Q2443442",
+   "redirects": {},
+   "title": "XSL attack",
+   "wikidata": []
+  },
+  "Zygalski sheets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The method of <b>Zygalski sheets</b> was a cryptologic technique used by the Polish Cipher Bureau before and during World War II, and during the war also by British cryptologists at Bletchley Park, to decrypt messages enciphered on German Enigma machines.",
+   "missing": false,
+   "qid": "Q2185271",
+   "redirects": {
+    "Jeffreys sheets": [],
+    "Perforate sheets": [],
+    "Perforated sheet": [],
+    "Perforated sheets": [],
+    "Zygalski sheets.": []
+   },
+   "title": "Zygalski sheets",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "AITM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "ARX": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Arx"
+  },
+  "Adaptive chosen plaintext and chosen ciphertext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adaptive chosen-ciphertext attack"
+  },
+  "Amplified boomerang attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boomerang attack"
+  },
+  "Amplified boomerang cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boomerang attack"
+  },
+  "Anti-hammering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brute-force attack"
+  },
+  "Ataque de Aniversário": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Birthday attack"
+  },
+  "Bandwidth analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traffic analysis"
+  },
+  "Birthday bound": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Birthday attack"
+  },
+  "Blockchain rollback attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Downgrade attack"
+  },
+  "Boomerang cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boomerang attack"
+  },
+  "Browser Reconnaissance and Exfiltration via Adaptive Compression of Hypertext": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BREACH"
+  },
+  "Bruteforcing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brute-force attack"
+  },
+  "Bucket-brigade attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "CBC oracle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Padding oracle attack"
+  },
+  "CBC padding oracle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Padding oracle attack"
+  },
+  "CBC padding oracle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Padding oracle attack"
+  },
+  "CCA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CCA"
+  },
+  "CCA2": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CCA2"
+  },
+  "COA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "COA"
+  },
+  "CPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CPA"
+  },
+  "CPUgate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "CRIME security exploit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CRIME"
+  },
+  "CVE-2012-4929": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "CRIME"
+  },
+  "CVE-2014-3566": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "POODLE"
+  },
+  "CVE-2014-8730": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "POODLE"
+  },
+  "CVE-2015-0204": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "FREAK"
+  },
+  "CVE-2015-1067": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "FREAK"
+  },
+  "CVE-2015-1637": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "FREAK"
+  },
+  "CVE-2016-0800": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "DROWN attack"
+  },
+  "CVE-2017-15361": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "ROCA vulnerability"
+  },
+  "CVE-2017-5754": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "CVE-2022-24436": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Common Vulnerabilities and Exposures"
+   ],
+   "redirect": true,
+   "to": "Hertzbleed"
+  },
+  "CWE-294: Authentication Bypass by Capture-replay": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cache side-channel attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Side-channel attack"
+  },
+  "Channel Accessible by Non-Endpoint": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Chosen key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Chosen key distinguishing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Chosen-key attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Chosen-key distinguisher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Chosen-text attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chosen-plaintext attack"
+  },
+  "Constant-time cryptography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Timing attack"
+  },
+  "Constant-time implementations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Timing attack"
+  },
+  "Coppersmith Attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coppersmith's attack"
+  },
+  "Credential forwarding attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Cryptographic crib": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-plaintext attack"
+  },
+  "Decrypting RSA with Obsolete and Weakened eNcryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Degenerate Key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Differential cryptanalysis"
+  },
+  "Differential fault attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Differential fault analysis"
+  },
+  "Differential-linear cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Differential-linear attack"
+  },
+  "Etaoi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frequency analysis"
+  },
+  "FIA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Fédération Internationale de l'Automobile"
+  },
+  "FREAK exploit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FREAK"
+  },
+  "FREAK vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FREAK"
+  },
+  "First preimage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "First preimage attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "First preimage resistance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "Freshness": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Freshness"
+  },
+  "GPZ V1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ V2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ V3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "GPZ Variant 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ Variant 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "GPZ Variant 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Google Project Zero Variant 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Google Project Zero Variant 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Google Project Zero Variant 3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Hash": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hash"
+  },
+  "Hash flooding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Collision attack"
+  },
+  "Hash function preimage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "Hash preimage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "HashDoS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Collision attack"
+  },
+  "Iceman attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cold boot attack"
+  },
+  "Impossible cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Impossible differential cryptanalysis"
+  },
+  "Indifferent chosen-ciphertext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chosen-ciphertext attack"
+  },
+  "Intel KPTI flaw": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Intel LKML flaw": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Intelbleed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Intruder-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Intruder-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Janus attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Jeffreys sheets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zygalski sheets"
+  },
+  "KPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "KPA"
+  },
+  "Kasiski analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Known ciphertext": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ciphertext-only attack"
+  },
+  "Known key model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Known-key distinguisher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Known-key distinguishers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Known-key indifferentiability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Known-plaintext injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chosen-plaintext attack"
+  },
+  "Lucky 13 attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lucky Thirteen attack"
+  },
+  "MITMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Machine in the middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Mafia Fraud Attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Meddler-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Meltdown bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Meltdown vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Middleman attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Middleperson attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Miss in the middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Impossible differential cryptanalysis"
+  },
+  "Monkey-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Monster-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Non-adaptive chosen-ciphertext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chosen-ciphertext attack"
+  },
+  "Open key model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "Open-key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "POODLE vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "POODLE"
+  },
+  "Padding Oracle On Downgraded Legacy Encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "POODLE"
+  },
+  "Perforate sheets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zygalski sheets"
+  },
+  "Perforated sheet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zygalski sheets"
+  },
+  "Perforated sheets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zygalski sheets"
+  },
+  "Person-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "Plaintext injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chosen-plaintext attack"
+  },
+  "Pollard rho": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pollard's rho algorithm"
+  },
+  "Pollard rho Factorization Method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pollard's rho algorithm"
+  },
+  "Pollard rho algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pollard's rho algorithm"
+  },
+  "Pollard rho method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pollard's rho algorithm"
+  },
+  "PortSmash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Side-channel attack"
+  },
+  "Pre-computed dictionary attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dictionary attack"
+  },
+  "Prefix collision attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Collision attack"
+  },
+  "Preimage resistance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "Preimage resistant": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "Protocol rollback attacks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Downgrade attack"
+  },
+  "RDCL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "RNG attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Random number generator attack"
+  },
+  "RNGA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Random number generator attack"
+  },
+  "RSRR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Rainbow attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rainbow table"
+  },
+  "Rectangle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boomerang attack"
+  },
+  "Reduction function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rainbow table"
+  },
+  "Replay-safe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Replay attack"
+  },
+  "Return Of Coppersmith Attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Return of the Coppersmith Attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rollback attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Downgrade attack"
+  },
+  "Row hammer effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Row hammer"
+  },
+  "Row hammering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Row hammer"
+  },
+  "Scritchmus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Banburismus"
+  },
+  "Second preimage resistance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Preimage attack"
+  },
+  "Skyfall": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Skyfall"
+  },
+  "Skyfall and Solace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Solace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Consolation"
+  },
+  "Spectre bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre variant 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre variant 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre variant 3a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre-ng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spectre (security vulnerability)"
+  },
+  "Spectre3.0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Meltdown (security vulnerability)"
+  },
+  "Square attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integral cryptanalysis"
+  },
+  "Square cryptanalysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integral cryptanalysis"
+  },
+  "T-attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Differential cryptanalysis"
+  },
+  "TMDTO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TMDTO attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Thunder table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rainbow table"
+  },
+  "Tickle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Differential cryptanalysis"
+  },
+  "Traffic-flow security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traffic analysis"
+  },
+  "Truncated differential": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Truncated differential cryptanalysis"
+  },
+  "Turing's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Turing's method"
+  },
+  "Turingismus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Turingery"
+  },
+  "ZenHammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Row hammer"
+  },
+  "adversary-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bidding-down attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "capture-replay attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "chosen-key distinguishing attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Known-key distinguishing attack"
+  },
+  "counting letters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "eXtended Sparse Linearization (XSL) attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "frequence analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "higher-order differential attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "impossible differential attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Impossible differential cryptanalysis"
+  },
+  "known ciphertext attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ciphertext-only attack"
+  },
+  "machine-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "manipulator-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "manipulator-in-the-middle attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "meddler-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mod n attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "monkey-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "monster-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "observable discrepancy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "on-path attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Man-in-the-middle attack"
+  },
+  "person-in-the-middle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "platform reset attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cold boot attack"
+  },
+  "playback attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Replay attack"
+  },
+  "repeat attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Replay attack"
+  },
+  "subgroup confinement attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "timing-channel attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Timing attack"
+  },
+  "truncated differential attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "version rollback attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Downgrade attack"
+  }
+ }
+}

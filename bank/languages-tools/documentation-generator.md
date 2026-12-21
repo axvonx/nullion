@@ -11,7 +11,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 ## Null pointer exception
 - Sphinx | sphinx documentation generator | sphinx-doc (auto)
 - pydoc (auto)
-- YARD | YARD software | yardoc (auto)
+- YARD | YARD software | yardoc | Yay! A Ruby Documentation Tool (auto)
 - TypeDoc (auto)
 - rustdoc (auto)
 - godoc (auto)
@@ -28,7 +28,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 - VuePress (auto)
 
 ## Memory leak
-- Sandcastle | Sandcastle software | Sandcastle Help File Builder (auto)
+- Sandcastle | Sandcastle software | Sandcastle Help File Builder | SHFB (auto)
 - DocFX (auto)
 - Epydoc (auto)
 - Redoc (auto)
@@ -71,7 +71,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 - protoc-gen-doc (auto)
 - Mkd (auto)
 - NSwag (auto)
-- drf-yasg (auto)
+- drf-yasg | Yet Another Swagger Generator (auto)
 - dartdoc_modern (auto)
 
 ## Heisenbug

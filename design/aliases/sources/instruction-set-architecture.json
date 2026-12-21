@@ -1,5 +1,1588 @@
 {
  "articles": {
+  "AArch64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AArch64</b>, also known as <b>ARM64</b>, is a 64-bit version of the ARM architecture family, a widely used set of computer processor designs. It was introduced in 2011 with the ARMv8 architecture and later became part of the ARMv9 series. AArch64 allows processors to handle more memory and perform faster calculations than earlier 32-bit versions. It is designed to work alongside the older 32-bit mode, known as AArch32, allowing compatibility with a wide range of software. Devices that use AArch64 include smartphones, tablets, personal computers, and servers. The AArch64 architecture has continued to evolve through updates that improve performance, security, and support for advanced computing tasks.",
+   "missing": false,
+   "qid": "Q18384745",
+   "redirects": {
+    "ARM SVE": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "ARM-R": [
+     "Redirects to sections"
+    ],
+    "ARM64": [
+     "Redirects from alternative names"
+    ],
+    "ARMv8-A SVE": [],
+    "ARMv8.1": [
+     "Redirects from moves"
+    ],
+    "ARMv8.1-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.2": [
+     "Redirects to sections"
+    ],
+    "ARMv8.2-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.3-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.4-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.5-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.6-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.7-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.8-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8.9-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9-A": [],
+    "ARMv9.0-A": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "ARMv9.1-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.2-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.3-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.4-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.5-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.6-A": [
+     "Redirects to sections"
+    ],
+    "ARMv9.7-A": [
+     "Redirects to sections"
+    ],
+    "Aarch64": [
+     "Redirects from moves"
+    ],
+    "Arm64": [],
+    "Arm64e": [],
+    "SVE2": [
+     "Redirects to sections"
+    ],
+    "Scalable Matrix Extension": [],
+    "Scalable Memory Extension": [],
+    "Scalable Vector Extension": [
+     "Redirects from proper nouns",
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Scalable vector extension": [
+     "Redirects from miscapitalisations",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "AArch64",
+   "wikidata": [
+    "ARMv8"
+   ]
+  },
+  "ARC (processor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Argonaut RISC Core</b> (<b>ARC</b>) is a family of 32-bit and 64-bit reduced instruction set computer (RISC) central processing units (CPUs) originally designed by ARC International.",
+   "missing": false,
+   "qid": "Q22041439",
+   "redirects": {
+    "ARC Processor": [],
+    "ARC625D": [],
+    "ARCompact": [],
+    "Argonaut RISC Core": []
+   },
+   "title": "ARC (processor)",
+   "wikidata": [
+    "Argonaut RISC Core"
+   ]
+  },
+  "ARM architecture family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ARM</b> (stylised in lowercase as <b>arm</b>) is a family of RISC instruction set architectures for computer processors. Arm Holdings develops the instruction set architecture and licenses it to other companies, who build the physical devices that use the instruction set. It also designs and licenses cores that implement these instruction set architectures.",
+   "missing": false,
+   "qid": "Q16980",
+   "redirects": {
+    "A32 (instruction set)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "A64 (instruction set)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "AArch32": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM (architecture)": [
+     "Redirects from moves"
+    ],
+    "ARM (processor)": [],
+    "ARM 610": [],
+    "ARM Advanced SIMD": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM Architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "ARM CPU": [],
+    "ARM CoreSight": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-A32": [
+     "Redirects with possibilities"
+    ],
+    "ARM Cortex-A35": [
+     "Redirects with possibilities"
+    ],
+    "ARM Cortex-A53 MPCore": [],
+    "ARM NEON": [],
+    "ARM Thumb": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "ARM TrustZone": [
+     "Redirects to sections"
+    ],
+    "ARM architecture": [
+     "Redirects from moves",
+     "Redirects from short names"
+    ],
+    "ARM architectures": [],
+    "ARM chip": [],
+    "ARM chips": [],
+    "ARM family": [],
+    "ARM hardfloat": [],
+    "ARM hardfp": [],
+    "ARM instruction set": [],
+    "ARM instruction sets": [],
+    "ARM microprocessor": [
+     "Redirects from synonyms"
+    ],
+    "ARM port": [],
+    "ARM processor": [],
+    "ARM processors": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "ARM-64": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM32": [
+     "Redirects to sections"
+    ],
+    "ARM610": [],
+    "ARM8-A": [
+     "Redirects to sections"
+    ],
+    "ARMel": [],
+    "ARMhf": [],
+    "ARMv4T": [
+     "Redirects to related topics"
+    ],
+    "ARMv4T architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv5": [
+     "Redirects to related topics"
+    ],
+    "ARMv5 architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv6": [
+     "Redirects to sections"
+    ],
+    "ARMv7": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "ARMv7 architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv7-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8": [
+     "Redirects from moves"
+    ],
+    "ARMv8-A": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "ARMv8-R": [],
+    "ARMv8.0": [
+     "Redirects to sections"
+    ],
+    "ARMv9": [
+     "Redirects to sections"
+    ],
+    "ASIMD": [
+     "Redirects to sections"
+    ],
+    "Acorn RISC Machine": [],
+    "Acorn Risc Machine": [
+     "Redirects to initialisms"
+    ],
+    "Advanced RISC Machine": [],
+    "Arm architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "Arm architecture family": [
+     "Redirects from moves"
+    ],
+    "Arm instruction set": [],
+    "Arm port": [],
+    "Armhf": [
+     "Redirects to embedded anchors"
+    ],
+    "Armv6l": [],
+    "Armv7": [
+     "Redirects from moves",
+     "Redirects to sections"
+    ],
+    "Armv8": [
+     "Redirects to sections"
+    ],
+    "Armv8-A": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Armv8-A SVE": [
+     "Redirects from moves"
+    ],
+    "CPSR register": [],
+    "CoreSight": [
+     "Redirects to sections"
+    ],
+    "Cortex-A32": [
+     "Redirects to related topics"
+    ],
+    "Cortex-A35": [
+     "Redirects with possibilities"
+    ],
+    "Generic Interrupt Controller": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "Hard float": [],
+    "Hardfloat": [],
+    "Hardfp": [],
+    "History of the ARM architecture": [
+     "Redirects to sections"
+    ],
+    "Jazelle RCT": [],
+    "LPAE": [
+     "Redirects with possibilities"
+    ],
+    "Large Physical Address Extension": [
+     "Redirects with possibilities"
+    ],
+    "Large Physical Address Extensions": [
+     "Redirects from moves",
+     "Redirects from plurals",
+     "Redirects to embedded anchors"
+    ],
+    "NEON (instruction set)": [
+     "Redirects to embedded anchors"
+    ],
+    "Neon (instruction set)": [
+     "Redirects to sections"
+    ],
+    "Neon instructions": [],
+    "Non-secure world": [
+     "Redirects to sections"
+    ],
+    "Secure world": [
+     "Redirects to sections"
+    ],
+    "Thumb code": [],
+    "Thumb-2": [],
+    "TrustZone": [
+     "Redirects to sections"
+    ],
+    "Unified Assembly Language": [
+     "Redirects to sections"
+    ],
+    "VFP (instruction set)": [
+     "Redirects to embedded anchors"
+    ],
+    "VFP3-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv1": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv2": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-D32": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-F16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4-D32": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv5-D16-M": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Vector Floating Point": [],
+    "X86-ARM": []
+   },
+   "title": "ARM architecture family",
+   "wikidata": [
+    "Advanced RISC Machine"
+   ]
+  },
+  "AVR microcontrollers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AVR</b> is a family of microcontrollers developed since 1996 by Atmel, acquired by Microchip Technology in 2016. They are 8-bit RISC single-chip microcontrollers based on a modified Harvard architecture. AVR was one of the first microcontroller families to use on-chip flash memory for program storage, as opposed to one-time programmable ROM, EPROM, or EEPROM used by other microcontrollers at the time.",
+   "missing": false,
+   "qid": "Q216651",
+   "redirects": {
+    "AT90S8515": [
+     "Redirects to related topics"
+    ],
+    "ATmega": [],
+    "ATtiny85": [],
+    "AVR controller": [
+     "Redirects to plurals",
+     "Redirects to related topics"
+    ],
+    "AVR microcontroller": [
+     "Redirects to plurals"
+    ],
+    "AVR orthogonality": [],
+    "AVR-8": [],
+    "AVR8": [],
+    "AWire": [],
+    "AtMega1280": [],
+    "AtMega1281": [],
+    "AtMega169": [],
+    "AtMega2560": [],
+    "AtMega2561": [],
+    "AtMega320": [],
+    "AtMega8": [],
+    "Atmel AVR": [
+     "Redirects from moves"
+    ],
+    "Atmel AVR-8": [],
+    "Atmel AVR8": [],
+    "Atmel Norway": [],
+    "Atmel XMEGA": [
+     "Redirects to related topics"
+    ],
+    "HVPP": [],
+    "HVSP": [
+     "Redirects to sections"
+    ],
+    "High Voltage Serial Programming": [
+     "Redirects to sections"
+    ],
+    "High voltage serial programming": [
+     "Redirects to sections"
+    ],
+    "Hvsp": [
+     "Redirects to sections"
+    ],
+    "MegaAVR": [],
+    "Microchip AVR": [
+     "Redirects to related topics"
+    ],
+    "Program and Debug Interface": [],
+    "STK500": [],
+    "XMEGA": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "AVR microcontrollers",
+   "wikidata": [
+    "AVR"
+   ]
+  },
+  "AVR32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AVR32</b> is a 32-bit RISC microcontroller architecture produced by Atmel, which was acquired by Microchip Technology in 2016. The microcontroller architecture was designed by a handful of people educated at the Norwegian University of Science and Technology, including lead designer Øyvind Strøm and CPU architect Erik Renno in Atmel's Norwegian design center.",
+   "missing": false,
+   "qid": "Q651111",
+   "redirects": {
+    "AT32UC3L": [
+     "Redirects to related topics"
+    ],
+    "AVR-32": [],
+    "AVR32 architecture": [
+     "Redirects from abbreviations"
+    ],
+    "AVR32A": [
+     "Redirects to related topics"
+    ],
+    "AVR32B": [
+     "Redirects to related topics"
+    ],
+    "Atmel AVR32": [
+     "Redirects to related topics"
+    ],
+    "Avr32": [
+     "Redirects from other capitalisations"
+    ],
+    "Microchip AVR32": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "AVR32",
+   "wikidata": [
+    "Atmel AVR32"
+   ]
+  },
+  "Blackfin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Blackfin</b> is a family of hybrid 16/32-bit microprocessors developed, manufactured and marketed by Analog Devices. The processors have built-in, fixed-point digital signal processor (DSP) functionality performed by 16-bit multiply–accumulates (MACs), accompanied on-chip by a 32-bit microcontroller. It was designed for a unified low-power processor architecture that can run operating systems while simultaneously handling complex numeric tasks such as real-time H.264 video encoding.",
+   "missing": false,
+   "qid": "Q185426",
+   "redirects": {
+    "Analog Devices Blackfin": [],
+    "Black fin": [
+     "Redirects from alternative punctuations"
+    ],
+    "Black-fin": []
+   },
+   "title": "Blackfin",
+   "wikidata": []
+  },
+  "Burroughs B6x00-7x00 instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Burroughs B6x00-7x00 instruction set</b> includes the set of valid operations for the Burroughs B6500, \nB7500 and later Burroughs Large Systems, including the current (as of 2006) Unisys Clearpath/MCP systems; it does not include the instruction for other Burroughs Large Systems including the B5000, B5500, B5700 and the B8500. These unique machines have a distinctive design and instruction set. Each word of data is associated with a type, and the effect of an operation on that word can depend on the type. Further, the machines are stack based to the point that they had no user-addressable registers.",
+   "missing": false,
+   "qid": "Q5000490",
+   "redirects": {
+    "Burroughs large systems instruction Set": [
+     "Redirects from other capitalisations"
+    ],
+    "Burroughs large systems instruction set": [],
+    "Burroughs large systems instruction sets": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Burroughs B6x00-7x00 instruction set",
+   "wikidata": []
+  },
+  "Burroughs Large Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Burroughs Large Systems Group</b> produced a family of large 48-bit mainframes using stack machine instruction sets with dense syllables. The first machine in the family was the B5000 in 1961, which was optimized for compiling ALGOL 60 programs extremely well, using single-pass compilers. The B5000 evolved into the B5500 (disk rather than drum) and the B5700 (up to four systems running as a cluster). Subsequent major redesigns include the B6500/B6700 line and its successors, as well as the separate B8500 line.",
+   "missing": false,
+   "qid": "Q3359776",
+   "redirects": {
+    "B5000": [
+     "Redirects to sections"
+    ],
+    "B5500": [],
+    "B5700": [],
+    "B6500": [
+     "Redirects to sections"
+    ],
+    "Burroughs B5000": [
+     "Redirects to sections"
+    ],
+    "Burroughs B5500": [
+     "Redirects to related topics"
+    ],
+    "Burroughs B5700": [
+     "Redirects to related topics"
+    ],
+    "Burroughs B6500": [],
+    "Burroughs B6700": [
+     "Redirects to related topics"
+    ],
+    "Burroughs B7700": [
+     "Redirects to related topics"
+    ],
+    "Burroughs B8500": [
+     "Redirects to sections"
+    ],
+    "Burroughs Large systems": [
+     "Redirects from other capitalisations"
+    ],
+    "Burroughs large system": [
+     "Redirects from moves"
+    ],
+    "Burroughs large systems": [
+     "Redirects from moves"
+    ],
+    "Burroughts B5000": [
+     "Redirects to sections"
+    ],
+    "ClearPath Libra": [],
+    "DCALGOL": [],
+    "ESPOL (programming language)": [],
+    "Executive Systems Problem Oriented Language": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "NEWP": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Burroughs Large Systems",
+   "wikidata": [
+    "B5000"
+   ]
+  },
+  "C-SKY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "C-SKY is a RISC-based 32-bit architecture developed by C-SKY Microsystems, a subsidiary of Alibaba Group's T-Head semiconductor division. The instruction set was derived by the M·CORE.",
+   "missing": false,
+   "qid": "Q11192842",
+   "redirects": {},
+   "title": "C-SKY",
+   "wikidata": []
+  },
+  "Cell (processor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cell Broadband Engine</b> (Cell/B.E.) is a 64-bit reduced instruction set computer (RISC) multi-core processor and microarchitecture developed by Sony, Toshiba, and IBM—an alliance known as \"STI\". It combines several elements: a general-purpose PowerPC core, named the Power Processing Element (PPE); and multiple specialized coprocessors, known as Synergistic Processing Elements (SPEs), which accelerate tasks such as multimedia and vector processing.",
+   "missing": false,
+   "qid": "Q863823",
+   "redirects": {
+    "CELL": [],
+    "Cell (microprocessor)": [
+     "Redirects from moves"
+    ],
+    "Cell BE": [],
+    "Cell Broadband Engine": [],
+    "Cell Broadband Engine Architecture": [],
+    "Cell CPU": [],
+    "Cell Computer": [],
+    "Cell Microprocessor": [],
+    "Cell Processor": [],
+    "Cell architecture": [],
+    "Cell chip": [],
+    "Cell microchip": [],
+    "Cell microprocessor": [
+     "Redirects from modifications"
+    ],
+    "Cell processor": [],
+    "Cell workstation": [],
+    "Element Interconnect Bus": [],
+    "IBM Cell": [],
+    "Power Processor Element": [],
+    "PowerXCell": [],
+    "PowerXCell 8i": [],
+    "Ps3 cpu": [],
+    "Sti processor": [],
+    "Synergistic Processing Elements (Cell)": [
+     "Redirects to embedded anchors"
+    ],
+    "Synergistic Processing Unit": [],
+    "Synergistic Processor Element": [],
+    "Synergistic processing element": []
+   },
+   "title": "Cell (processor)",
+   "wikidata": [
+    "Cell Broadband Engine Architecture",
+    "CBEA",
+    "Cell BE",
+    "Cell processor",
+    "Cell Broadband Engine"
+   ]
+  },
+  "DEC Alpha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Alpha</b> (originally <b>Alpha AXP</b>) is a 64-bit reduced instruction set computer (RISC) instruction set architecture (ISA) developed by Digital Equipment Corporation (DEC). Alpha was designed to replace 32-bit VAX complex instruction set computers (CISC) and to be a highly competitive RISC processor for Unix workstations and similar markets.",
+   "missing": false,
+   "qid": "Q858065",
+   "redirects": {
+    "ALPHA processor": [],
+    "Alpha (microprocessor)": [],
+    "Alpha AXP": [],
+    "Alpha CPU": [],
+    "Alpha axp": [],
+    "Alpha chip": [],
+    "Alpha processor": [],
+    "DEC alpha": [
+     "Redirects from other capitalisations"
+    ],
+    "Dec Alpha": [
+     "Redirects from other capitalisations"
+    ],
+    "Dec alpha": [],
+    "Digital Alpha": [],
+    "Digital Equipment Corp. vs. Intel": [],
+    "Motion Video Instructions": []
+   },
+   "title": "DEC Alpha",
+   "wikidata": [
+    "Alpha processor",
+    "alpha"
+   ]
+  },
+  "DEC PRISM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PRISM</b> (<b>P</b>arallel <b>R</b>educed <b>I</b>nstruction <b>S</b>et <b>M</b>achine) was a 32-bit RISC instruction set architecture (ISA) developed by Digital Equipment Corporation (DEC). It was the outcome of a number of DEC research projects from the 1982–1985 time-frame, and the project was subject to continually changing requirements and planned uses that delayed its introduction. This process eventually decided to use the design for a new line of Unix workstations.",
+   "missing": false,
+   "qid": "Q3700326",
+   "redirects": {
+    "DEC Prism": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "MicroPRISM": [],
+    "Parallel Reduced Instruction Set Machine": []
+   },
+   "title": "DEC PRISM",
+   "wikidata": [
+    "DEC PRISM"
+   ]
+  },
+  "DLX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>DLX</b> (pronounced \"Deluxe\") is a RISC processor architecture designed by John L. Hennessy and David A. Patterson, the principal designers of the Stanford MIPS and the Berkeley RISC designs (respectively), the two benchmark examples of RISC design (named after the Berkeley design).",
+   "missing": false,
+   "qid": "Q362451",
+   "redirects": {
+    "ASPIDA DLX": [],
+    "Dlx": [
+     "Redirects from other capitalisations"
+    ],
+    "WinDLX": []
+   },
+   "title": "DLX",
+   "wikidata": [
+    "DLX processor",
+    "DLX architecture"
+   ]
+  },
+  "EBPF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>eBPF</b>  is a technology that can run programs in a privileged context such as the operating system kernel. It is the successor to the Berkeley Packet Filter (BPF, with the \"e\" originally meaning \"extended\") filtering mechanism in Linux and is also used in non-networking parts of the Linux kernel.",
+   "missing": false,
+   "qid": "Q116197108",
+   "redirects": {
+    "EBPF Foundation": [],
+    "EBPF on Windows": []
+   },
+   "title": "EBPF",
+   "wikidata": [
+    "extended Berkeley Packet Filter"
+   ]
+  },
+  "ETRAX CRIS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>ETRAX CRIS</b> is a RISC ISA and series of CPUs designed and manufactured by Axis Communications for use in embedded systems since 1993. The name is an acronym of the chip's features: <i>Ethernet, Token Ring, AXis - Code Reduced Instruction Set</i>. Token Ring support has been taken out from the latest chips as it has become obsolete.",
+   "missing": false,
+   "qid": "Q1276125",
+   "redirects": {
+    "Axis 82": [],
+    "CRISv32": []
+   },
+   "title": "ETRAX CRIS",
+   "wikidata": [
+    "Ethernet, Token Ring, AXis - Code Reduced Instruction Set"
+   ]
+  },
+  "FR-V (microprocessor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The Fujitsu <b>FR-V</b> (Fujitsu RISC-VLIW) is a processor able to process both a very long instruction word (VLIW) and vector processor instructions at the same time, increasing throughput with high parallel computing while increasing performance per watt and hardware efficiency. The family was presented in 1999. Its design was influenced by the VPP500/5000 models of the Fujitsu VP/2000 vector processor supercomputer line.",
+   "missing": false,
+   "qid": "Q2857770",
+   "redirects": {
+    "FR-V": [],
+    "Fr-v": [
+     "Redirects from alternative names",
+     "Redirects to related topics"
+    ],
+    "Fujitsu FR-V": [],
+    "Fujitsu fr-v": [
+     "Redirects from misspellings",
+     "Redirects from other capitalisations"
+    ],
+    "Fujitsu frv": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "FR-V (microprocessor)",
+   "wikidata": [
+    "Fujitsu RISC-VLIW"
+   ]
+  },
+  "Graphics Core Next": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GCN</b> (also known as <b>Graphics Core Next</b>) is a series of graphics processor architectures developed by AMD. GCN was introduced in 2012 as a non-VLIW redesign of AMD's TeraScale architecture.",
+   "missing": false,
+   "qid": "Q20714248",
+   "redirects": {
+    "AMD Polaris": [
+     "Redirects to sections"
+    ],
+    "AMD ZeroCore Power": [
+     "Redirects to sections"
+    ],
+    "Asynchronous Compute Engine": [
+     "Redirects to sections"
+    ],
+    "GCN 1": [
+     "Redirects to sections"
+    ],
+    "GCN 1.0": [
+     "Redirects to sections"
+    ],
+    "GCN 1.1": [
+     "Redirects to sections"
+    ],
+    "GCN 1.2": [
+     "Redirects to sections"
+    ],
+    "GCN 2": [
+     "Redirects to sections"
+    ],
+    "GCN 3": [
+     "Redirects to sections"
+    ],
+    "GCN 4": [
+     "Redirects to sections"
+    ],
+    "GCN 5": [
+     "Redirects to sections"
+    ],
+    "GCN 5th gen": [],
+    "Graphics Core Next 1": [
+     "Redirects to sections"
+    ],
+    "Graphics Core Next 1.0": [
+     "Redirects to sections"
+    ],
+    "Graphics Core Next 1.1": [
+     "Redirects to sections"
+    ],
+    "Graphics Core Next 1.2": [
+     "Redirects to sections"
+    ],
+    "Graphics Core Next 2": [
+     "Redirects to sections"
+    ],
+    "Graphics Core Next 3": [
+     "Redirects to sections"
+    ],
+    "Graphics Core Next 4": [
+     "Redirects to sections"
+    ],
+    "Graphics Core Next 5": [
+     "Redirects to sections"
+    ],
+    "Polaris (microarchitecture)": [
+     "Redirects to sections"
+    ],
+    "Shader processing units": [],
+    "ZeroCore Power": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Graphics Core Next",
+   "wikidata": [
+    "GCN"
+   ]
+  },
+  "IBM System/360 architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>IBM System/360 architecture</b> is the model independent architecture for the entire S/360 line of mainframe computers, including but not limited to the instruction set architecture. The elements of the architecture are documented in the <i>IBM System/360 Principles of Operation</i> and the <i>IBM System/360 I/O Interface Channel to Control Unit Original Equipment Manufacturers' Information</i> manuals.",
+   "missing": false,
+   "qid": "Q16927945",
+   "redirects": {
+    "IBM 360 architecture": [],
+    "Load Program Status Word instruction": [],
+    "System/360 architecture": [],
+    "Unit exception": []
+   },
+   "title": "IBM System/360 architecture",
+   "wikidata": []
+  },
+  "Infineon TriCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TriCore</b> is a 32-bit microcontroller architecture from Infineon. It combines a RISC processor core, a microcontroller, and a DSP in one chip package.",
+   "missing": false,
+   "qid": "Q1662391",
+   "redirects": {
+    "TriCore": [],
+    "Tricore": []
+   },
+   "title": "Infineon TriCore",
+   "wikidata": []
+  },
+  "Intel 8086": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Intel 8086</b> (\"<i>eighty-eighty-six</i>\", also called the <b>iAPX 86</b>)<b></b> is a 16-bit microprocessor introduced by Intel in June 1978. It established the x86 instruction set architecture (ISA), which subsequent generations of processors extended while retaining backward binary compatibility with software written for the 8086.",
+   "missing": false,
+   "qid": "Q207539",
+   "redirects": {
+    "8086": [],
+    "8086 Microprocessor": [],
+    "8086 microprocessor": [],
+    "8086-1": [
+     "Redirects to related topics"
+    ],
+    "8086-2": [
+     "Redirects to related topics"
+    ],
+    "8086-4": [
+     "Redirects to related topics"
+    ],
+    "80C86": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "C8086": [
+     "Redirects to related topics"
+    ],
+    "Harris 80C86": [
+     "Redirects to related topics"
+    ],
+    "I8086": [],
+    "IAPX 86": [
+     "Redirects from former names"
+    ],
+    "IAPX 86/10": [
+     "Redirects from former names"
+    ],
+    "Intel 8086-1": [
+     "Redirects to related topics"
+    ],
+    "Intel 8086-2": [
+     "Redirects to related topics"
+    ],
+    "Intel 8086-4": [
+     "Redirects to related topics"
+    ],
+    "Intel 80C86": [
+     "Redirects to related topics"
+    ],
+    "Intel C8086": [
+     "Redirects to related topics"
+    ],
+    "Intel I8086": [
+     "Redirects to related topics"
+    ],
+    "Intel M8086": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS 86": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS-86": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS86": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set 86": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set-86": [
+     "Redirects to related topics"
+    ],
+    "Intel iAPX 86": [
+     "Redirects from former names"
+    ],
+    "Intel iAPX 86/10": [
+     "Redirects from former names"
+    ],
+    "M8086": [
+     "Redirects to related topics"
+    ],
+    "MCS 86": [
+     "Redirects to related topics"
+    ],
+    "MCS-86": [
+     "Redirects to related topics"
+    ],
+    "MCS86": [
+     "Redirects to related topics"
+    ],
+    "Maximum mode": [
+     "Redirects to sections"
+    ],
+    "Micro Computer Set 86": [
+     "Redirects to related topics"
+    ],
+    "Micro Computer Set-86": [
+     "Redirects to related topics"
+    ],
+    "Microprocessor 8086": [],
+    "Minimum mode": [
+     "Redirects to sections"
+    ],
+    "SAB 8086": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-1": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-1-C": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-1-P": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-2": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-2-C": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-2-P": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-4": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-4-C": [
+     "Redirects to related topics"
+    ],
+    "SAB 8086-C": [
+     "Redirects to related topics"
+    ],
+    "SAB8086": [
+     "Redirects to related topics"
+    ],
+    "SAB8086-1": [
+     "Redirects to related topics"
+    ],
+    "SAB8086-1-C": [
+     "Redirects to related topics"
+    ],
+    "SAB8086-1-P": [
+     "Redirects to related topics"
+    ],
+    "SAB8086-2": [
+     "Redirects to related topics"
+    ],
+    "SAB8086-2-C": [
+     "Redirects to related topics"
+    ],
+    "SAB8086-2-P": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-1": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-1-C": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-1-P": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-2": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-2-C": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-2-P": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-4": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-4-C": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB 8086-C": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-1": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-1-C": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-1-P": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-2": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-2-C": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-2-P": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-4": [
+     "Redirects to related topics"
+    ],
+    "Siemens SAB8086-4-C": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Intel 8086",
+   "wikidata": [
+    "8086",
+    "iAPX 86"
+   ]
+  },
+  "Intel iAPX 432": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>iAPX 432</b> (<i>Intel Advanced Performance Architecture</i>) is a discontinued computer architecture introduced in 1981. It was Intel's first 32-bit processor design.",
+   "missing": false,
+   "qid": "Q971102",
+   "redirects": {
+    "I432": [],
+    "IAPX 432": [
+     "Redirects from short names"
+    ],
+    "IAPX432": [],
+    "Intel 432": [],
+    "Intel 8800": [
+     "Redirects to sections"
+    ],
+    "Intel i432": []
+   },
+   "title": "Intel iAPX 432",
+   "wikidata": [
+    "iAPX 432"
+   ]
+  },
+  "Java bytecode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JVM bytecode</b> is the instruction set architecture (ISA) of the Java virtual machine (JVM), the language to which Java and other JVM-compatible source code is compiled. Each instruction is represented by one byte, hence the name bytecode, making it a compact form of data.",
+   "missing": false,
+   "qid": "Q137496",
+   "redirects": {
+    "Invokedynamic": [],
+    "Java Bytecode": [
+     "Redirects from other capitalisations"
+    ],
+    "Java assembler": [
+     "Redirects to sections"
+    ],
+    "Java byte code": [],
+    "Java byte-code": [],
+    "Java bytecode": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "JVM bytecode",
+   "wikidata": [
+    "Java byte code"
+   ]
+  },
+  "LatticeMico32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LatticeMico32</b> is a 32-bit microprocessor reduced instruction set computer (RISC) soft core from Lattice Semiconductor optimized for field-programmable gate arrays (FPGAs). It uses a Harvard architecture, so the instruction and data buses are separate. Bus arbitration logic can be used to combine the two buses, if desired.",
+   "missing": false,
+   "qid": "Q3218554",
+   "redirects": {
+    "Lattice Mico32": [],
+    "Mico32": []
+   },
+   "title": "LatticeMico32",
+   "wikidata": []
+  },
+  "M32R": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>M32R</b> is a 32-bit RISC instruction set architecture (ISA) developed by Mitsubishi Electric for embedded microprocessors and microcontrollers. The ISA is now owned by Renesas Electronics Corporation, and the company designs and fabricates M32R implementations. M32R processors are used in embedded systems such as Engine Control Units, digital cameras and PDAs. The ISA was supported by Linux and the GNU Compiler Collection but was dropped in Linux kernel version 4.16. GCC removed support for this architecture in the GCC 12.1 release.",
+   "missing": false,
+   "qid": "Q6713752",
+   "redirects": {},
+   "title": "M32R",
+   "wikidata": []
+  },
+  "MCS-51": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Intel MCS-51</b> (commonly termed <b>8051</b>) is a single-chip microcontroller (MCU) series developed by Intel in 1980 for use in embedded systems. Intel's original versions were popular in the 1980s and early 1990s, and enhanced binary compatible derivatives remain popular today. It is a complex instruction set computer with separate memory spaces for program instructions and data.",
+   "missing": false,
+   "qid": "Q330086",
+   "redirects": {
+    "8031": [
+     "Redirects from numerals",
+     "Redirects to product names"
+    ],
+    "8032": [],
+    "8051": [],
+    "8052": [],
+    "80C51": [],
+    "80C537": [
+     "Redirects from merges"
+    ],
+    "8751": [],
+    "8752": [],
+    "Boolean processor": [],
+    "C8051": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "I8051": [],
+    "Intel 80151": [],
+    "Intel 80251": [],
+    "Intel 8031": [],
+    "Intel 8051": [
+     "Redirects from moves"
+    ],
+    "Intel 8052": [],
+    "Intel 80C31": [],
+    "Intel MCS 151": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS 251": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS 51": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS-151": [
+     "Redirects to sections"
+    ],
+    "Intel MCS-251": [
+     "Redirects to sections"
+    ],
+    "Intel MCS151": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS251": [
+     "Redirects to related topics"
+    ],
+    "Intel MCS51": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set 151": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set 251": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set 51": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set-151": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set-251": [
+     "Redirects to related topics"
+    ],
+    "Intel Micro Computer Set-51": [
+     "Redirects to related topics"
+    ],
+    "MCS 151": [
+     "Redirects to related topics"
+    ],
+    "MCS 251": [
+     "Redirects to related topics"
+    ],
+    "MCS 51": [],
+    "MCS-151": [
+     "Redirects to related topics"
+    ],
+    "MCS-251": [
+     "Redirects to related topics"
+    ],
+    "MCS-51": [
+     "Redirects from moves"
+    ],
+    "MCS151": [
+     "Redirects to related topics"
+    ],
+    "MCS251": [
+     "Redirects to related topics"
+    ],
+    "MCS51": [
+     "Redirects to related topics"
+    ],
+    "Micro Computer Set 151": [
+     "Redirects to related topics"
+    ],
+    "Micro Computer Set 251": [
+     "Redirects to related topics"
+    ],
+    "Micro Computer Set 51": [
+     "Redirects to related topics"
+    ],
+    "Micro Computer Set-151": [
+     "Redirects to related topics"
+    ],
+    "Micro Computer Set-251": [
+     "Redirects to related topics"
+    ],
+    "Micro Computer Set-51": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Intel MCS-51",
+   "wikidata": [
+    "8051",
+    "Intel 80251"
+   ]
+  },
+  "MIPS architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MIPS</b> (<b>Microprocessor without Interlocked Pipelined Stages</b>) is a family of reduced instruction set computer (RISC) instruction set architectures (ISA) developed by MIPS Computer Systems, now MIPS Technologies, based in the United States.",
+   "missing": false,
+   "qid": "Q527464",
+   "redirects": {
+    "Application-specific extensions": [
+     "Redirects to sections"
+    ],
+    "MIPS I": [],
+    "MIPS II": [],
+    "MIPS III": [],
+    "MIPS ISA": [],
+    "MIPS IV": [],
+    "MIPS V": [],
+    "MIPS assembly": [],
+    "MIPS instruction set": [
+     "Redirects from moves",
+     "Redirects from subtopics"
+    ],
+    "MIPS-32": [],
+    "MIPS-3D": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "MIPS16e ASE": [],
+    "MIPS32": [],
+    "MIPS64": [],
+    "Mips4": [
+     "Redirects from incorrect names"
+    ],
+    "Mips64el": []
+   },
+   "title": "MIPS architecture",
+   "wikidata": [
+    "Microprocessor without Interlocked Pipeline Stages",
+    "MIPS16",
+    "MIPS"
+   ]
+  },
+  "MIPS-X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MIPS-X</b> is a reduced instruction set computer (RISC) microprocessor and instruction set architecture (ISA) developed as a follow-on project to the MIPS project at Stanford University by the same team that developed MIPS. The project was supported by the Defense Advanced Research Projects Agency (DARPA) and began in 1984. Its final form was described in a set of papers released in 1986–87. Unlike its older cousin, MIPS-X was never commercialized as a workstation central processing unit (CPU), and has mainly been seen in embedded system designs based on chips designed by Integrated Information Technology (IIT) for use in digital video applications.",
+   "missing": false,
+   "qid": "Q3841338",
+   "redirects": {},
+   "title": "MIPS-X",
+   "wikidata": []
+  },
+  "MN103": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MN103</b> (also called <b>MN10300</b> or <b>AM33</b>) is a 32-bit microprocessor series developed by Matsushita Electric Industrial, now Panasonic Corporation. Most variants include a media processor, working as an image processor or video processor. It is used in digital cameras, set-top boxes and DVD players.",
+   "missing": false,
+   "qid": "Q6716885",
+   "redirects": {
+    "AM33": [],
+    "MN10300": []
+   },
+   "title": "MN103",
+   "wikidata": [
+    "MN10300",
+    "AM33"
+   ]
+  },
+  "MOS Technology 6502": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MOS Technology 6502</b> (\"<i>sixty-five-oh-two</i>\") is an 8-bit microprocessor that was designed by a small team led by Chuck Peddle at MOS Technology and was launched in September 1975. The design team had formerly worked at Motorola on the Motorola 6800 project; the 6502 is essentially a simplified, less expensive and faster version of that design using depletion-load NMOS technology that made using the microchip in computers much cheaper.",
+   "missing": false,
+   "qid": "Q255528",
+   "redirects": {
+    "6501": [
+     "Redirects from numerals"
+    ],
+    "6502": [],
+    "6502 Processor": [],
+    "6502 architecture computer": [
+     "Redirects to sections"
+    ],
+    "6502 assembly": [
+     "Redirects to sections"
+    ],
+    "6502 microprocessor": [],
+    "6502 processor": [],
+    "6502A": [],
+    "6502C": [],
+    "650x": [],
+    "65F11": [],
+    "65xx": [],
+    "CM630": [
+     "Redirects to related topics"
+    ],
+    "M6502": [],
+    "MOS 6501": [],
+    "MOS 6502": [],
+    "MOS 6502C": [],
+    "MOS 6512": [],
+    "MOS Technologies 6501": [],
+    "MOS Technologies 6502": [],
+    "MOS Technologies 650x": [],
+    "MOS Technology 6501": [
+     "Redirects from former names",
+     "Redirects to sections"
+    ],
+    "MOS Technology 6502A": [],
+    "MOS Technology 6502C": [],
+    "MOS Technology 650x": [],
+    "MOS Technology 6512": [],
+    "MOS Technology 65xx": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Motorola M6502": [],
+    "SALLY (microprocessor)": [
+     "Redirects to embedded anchors"
+    ],
+    "SPLB20D2": [
+     "Redirects to related topics"
+    ],
+    "Sunplus Technology SPLB20D2": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "MOS Technology 6502",
+   "wikidata": [
+    "6502 (microprocessor)",
+    "MOS 6502",
+    "6502",
+    "MOS Technology 6502 microprocessor)",
+    "Rockwell 6502 microprocessor",
+    "6502 microprocessor"
+   ]
+  },
+  "MicroBlaze": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MicroBlaze</b> is a soft microprocessor core designed for Xilinx field-programmable gate arrays (FPGA).  As a soft-core processor, MicroBlaze is implemented entirely in the general-purpose memory and logic fabric of Xilinx FPGAs.",
+   "missing": false,
+   "qid": "Q1644704",
+   "redirects": {
+    "Fast Simplex Link": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Microblaze": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MicroBlaze",
+   "wikidata": []
+  },
+  "Motorola 68000 series": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Motorola 68000 series</b> (also known as <b>680x0</b>, <b>m68000</b>, <b>m68k</b>, or <b>68k</b>) is a family of 32-bit complex instruction set computer (CISC) microprocessors. During the 1980s and early 1990s, they were popular in personal computers and workstations and were the primary competitors of Intel's x86 microprocessors.",
+   "missing": false,
+   "qid": "Q937498",
+   "redirects": {
+    "0x0": [],
+    "68000 family": [],
+    "68000 series": [],
+    "680x0": [],
+    "68K": [
+     "Redirects from other capitalisations"
+    ],
+    "68k": [],
+    "Amiga Virtual Machine": [],
+    "M680x0": [],
+    "M68K": [],
+    "M68k": [
+     "Redirects from alternative names"
+    ],
+    "Motorola 68000 family": [
+     "Redirects from moves"
+    ],
+    "Motorola 68050": [
+     "Redirects from merges",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Motorola 680x0": [],
+    "Motorola 68K": [],
+    "Motorola 68k": []
+   },
+   "title": "Motorola 68000 series",
+   "wikidata": [
+    "M68k",
+    "Motorola 680x0",
+    "680x0"
+   ]
+  },
+  "Motorola 88000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>88000</b> (<b>m88k</b> for short) is a RISC instruction set architecture developed by Mitch Alsup at Motorola during the 1980s. The major design goal was to be the fastest microprocessor in the world. The first version, the MC88100, arrived on the market in 1988, some two years after the competing SPARC, MIPS and ARM. Due to the late start and extensive delays releasing the second-generation MC88110, the m88k achieved very limited success outside of Motorola's own MVME platform and embedded controller environments. When Motorola joined the AIM alliance in 1991 to develop the PowerPC, further development of the 88000 ended.",
+   "missing": false,
+   "qid": "Q972581",
+   "redirects": {
+    "88000": [],
+    "88000 Microprocessor": [],
+    "88K": [],
+    "88k": [],
+    "DolphinOS": [
+     "Redirects to sections"
+    ],
+    "M88k": [],
+    "MC88000": [],
+    "MC88200": [],
+    "Motorola 88200": [],
+    "Motorola System V/88": [],
+    "System V/88": []
+   },
+   "title": "Motorola 88000",
+   "wikidata": [
+    "Motorola 88000 series",
+    "Motorola 88000 line",
+    "Motorola 88000 family"
+   ]
+  },
+  "NCR/32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>NCR/32 VLSI Processor family</b> was a 32-bit microprocessor architecture and chipset developed by NCR Corporation in the early 1980s. Generally used in minicomputer systems, it was noteworthy for being externally microprogrammable.",
+   "missing": false,
+   "qid": "Q121279746",
+   "redirects": {},
+   "title": "NCR/32",
+   "wikidata": []
+  },
+  "NEC SX-Aurora TSUBASA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>NEC SX-Aurora TSUBASA</b> is a vector processor of the NEC SX architecture family. Unlike previous SX supercomputers, the SX-Aurora TSUBASA is provided as a PCIe card, termed by NEC as a \"Vector Engine\" (VE). Eight VE cards can be inserted into a vector host (VH) which is typically a x86-64 server running the Linux operating system. The product has been announced in a press release on 25 October 2017 and NEC has started selling it in February 2018. The product succeeds the SX-ACE.",
+   "missing": false,
+   "qid": "Q55231575",
+   "redirects": {
+    "Numerical Library Collection": [],
+    "SX-Aurora TSUBASA": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "NEC SX-Aurora TSUBASA",
+   "wikidata": []
+  },
+  "OpenRISC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenRISC</b> is a project to develop a series of open-source hardware based central processing units (CPUs) on established reduced instruction set computer (RISC) principles. It includes an instruction set architecture (ISA) using an open-source license. It is the original flagship project of the OpenCores community.",
+   "missing": false,
+   "qid": "Q1092481",
+   "redirects": {
+    "Or1k": []
+   },
+   "title": "OpenRISC",
+   "wikidata": []
+  },
+  "PA-RISC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Precision Architecture RISC</b> (<b>PA-RISC</b>) or <b>Hewlett Packard Precision Architecture</b> (<b>HP/PA</b> or <b>HPPA</b>), is a general purpose computer instruction set architecture (ISA) developed by Hewlett-Packard from the 1980s until the 2000s.",
+   "missing": false,
+   "qid": "Q113585",
+   "redirects": {
+    "HP PA-RISC": [],
+    "HP-PA": [],
+    "HP/PA": [],
+    "HPPA": [],
+    "Hewlett Packard Precision Architecture": [],
+    "Hppa": [],
+    "PA-RISC family": [],
+    "PA-Risc": [
+     "Redirects from other capitalisations"
+    ],
+    "PARISC": [
+     "Redirects from modifications"
+    ],
+    "Precision Architecture": [],
+    "System Object Model (file format)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "PA-RISC",
+   "wikidata": [
+    "HP/PA",
+    "Hewlett Packard Precision Architecture",
+    "hppa"
+   ]
+  },
   "PDP-11 architecture": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,9 +1592,2618 @@
    "redirects": {},
    "title": "PDP-11 architecture",
    "wikidata": []
+  },
+  "PIC microcontrollers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PIC</b> (usually pronounced <span></span>) is a family of microcontrollers made by Microchip Technology, derived from the PIC1640 originally developed by General Instrument's Microelectronics Division. The name PIC initially referred to <i>Peripheral Interface Controller</i>, and was subsequently expanded for a short time to include <i>Programmable Intelligent Computer</i>, though the name PIC is no longer used as an acronym for any term.\nThe first parts of the family were available in 1976; by 2013 the company had shipped more than twelve billion individual parts, used in a wide variety of embedded systems.",
+   "missing": false,
+   "qid": "Q650553",
+   "redirects": {
+    "12C508": [
+     "Redirects to related topics"
+    ],
+    "16f628": [],
+    "DSPIC30": [],
+    "DsPIC": [
+     "Redirects to sections"
+    ],
+    "DsPIC30": [],
+    "DsPIC33F": [],
+    "DsPIC33f": [],
+    "In-circuit debugging": [],
+    "Microchip PIC": [],
+    "PIC 12C508": [
+     "Redirects to related topics"
+    ],
+    "PIC 16C54": [
+     "Redirects to related topics"
+    ],
+    "PIC Microcontroller": [
+     "Redirects from other capitalisations"
+    ],
+    "PIC micro": [],
+    "PIC microcontroller": [
+     "Redirects from moves",
+     "Redirects to plurals"
+    ],
+    "PIC microprocessor": [],
+    "PIC10": [],
+    "PIC12": [],
+    "PIC12C508": [
+     "Redirects to related topics"
+    ],
+    "PIC14": [],
+    "PIC16": [],
+    "PIC16C54": [
+     "Redirects to related topics"
+    ],
+    "PIC16F": [
+     "Redirects to related topics"
+    ],
+    "PIC17": [],
+    "PIC18": [],
+    "PIC18F": [
+     "Redirects to related topics"
+    ],
+    "PIC20": [],
+    "PIC24": [],
+    "PIC30": [],
+    "PIC32": [],
+    "PIC33": [],
+    "PIC33F": [],
+    "PIC33f": [],
+    "PICmicro": [],
+    "Peripheral Interface Controller": [],
+    "Peripheral interface controller": [],
+    "Pic microcontroller": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PIC microcontrollers",
+   "wikidata": []
+  },
+  "Parallel Thread Execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parallel Thread Execution</b> (<b>PTX</b> or <b>NVPTX</b>) is a low-level parallel thread execution virtual machine and instruction set architecture used in Nvidia's Compute Unified Device Architecture (CUDA) programming environment. The LLVM-based Nvidia CUDA Compiler (NVCC) translates code written in OpenCL C and CUDA C/C++ into PTX instructions (an IL), and the graphics driver contains a compiler which translates PTX instructions into executable binary code, which can run on the processing cores of Nvidia graphics processing units (GPUs). Inline PTX assembly can be used in CUDA and OpenCL.",
+   "missing": false,
+   "qid": "Q7134977",
+   "redirects": {
+    "NVPTX": [
+     "Redirects from initialisms"
+    ],
+    "Nvidia NVPTX": [
+     "Redirects to related topics"
+    ],
+    "Nvidia PTX": [
+     "Redirects to related topics"
+    ],
+    "Nvidia Parallel Thread Execution": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Parallel Thread Execution",
+   "wikidata": [
+    "PTX"
+   ]
+  },
+  "PowerPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PowerPC</b> (<b>PPC</b>) is a reduced instruction set computer (RISC) instruction set architecture (ISA) developed by the AIM alliance, a partnership formed in 1991 by Apple, IBM and Motorola. Based on IBM's earlier POWER architecture, PowerPC was designed for a range of computing applications, including personal computers and embedded systems.",
+   "missing": false,
+   "qid": "Q209860",
+   "redirects": {
+    "Embedded PowerPC Operating System": [
+     "Redirects to list entries"
+    ],
+    "IBM PPC": [
+     "Redirects to related topics"
+    ],
+    "IBM PowerPC": [
+     "Redirects to related topics"
+    ],
+    "Macppc": [
+     "Redirects from related words"
+    ],
+    "PPC32": [],
+    "Performance Optimization With Enhanced RISC - Performance Computing": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Performance Optimization With Enhanced RISC – Performance Computing": [
+     "Redirects to acronyms"
+    ],
+    "Power PC": [],
+    "Power Performance Computing": [],
+    "Power pc": [
+     "Redirects from misspellings"
+    ],
+    "PowerPC 2.0": [],
+    "PowerPC 2.01": [],
+    "PowerPC 2.02": [],
+    "PowerPC Endian Modes": [],
+    "PowerPC Platform": [],
+    "PowerPC chip": [],
+    "PowerPC family": [],
+    "PowerPC processor": [],
+    "Powerpc": [
+     "Redirects from other capitalisations"
+    ],
+    "Powerpc processor": []
+   },
+   "title": "PowerPC",
+   "wikidata": [
+    "ppc"
+   ]
+  },
+  "Qualcomm Hexagon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hexagon</b> is the brand name for a family of digital signal processor (DSP) and later neural processing unit (NPU) products by Qualcomm. Hexagon is also known as QDSP6, standing for \"sixth generation digital signal processor.\" According to Qualcomm, the Hexagon architecture is designed to deliver performance with low power over a variety of applications.",
+   "missing": false,
+   "qid": "Q7268615",
+   "redirects": {},
+   "title": "Qualcomm Hexagon",
+   "wikidata": [
+    "Hexagon",
+    "Qualcomm Hexagon DSP",
+    "Hexagon DSP"
+   ]
+  },
+  "RISC-V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RISC-V</b> (pronounced \"risk-five\") is a free and open standard instruction set architecture (ISA) for computer CPUs based on reduced instruction set computer (RISC) principles. Unlike proprietary ISAs such as x86 and ARM, RISC-V is described as \"free and open\" because its specifications are released under permissive open-source licenses and can be implemented without paying royalties.",
+   "missing": false,
+   "qid": "Q17637401",
+   "redirects": {
+    "Claire Wolf": [
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "RISC V": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "RISC-V Foundation": [
+     "Redirects from former names"
+    ],
+    "RISC-V International": [
+     "Redirects from company names",
+     "Redirects from subtopics",
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "RISC-V V": [
+     "Redirects to sections"
+    ],
+    "RISC-V architecture": [
+     "Redirects from long names"
+    ],
+    "RISCV": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "RV32C": [],
+    "Risc 5": [
+     "Redirects from incorrect names",
+     "Redirects from pronunciation"
+    ],
+    "Risc-v": [
+     "Redirects from miscapitalisations"
+    ],
+    "Riscv": [
+     "Redirects from incorrect hyphenation",
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "RISC-V",
+   "wikidata": [
+    "RISCV",
+    "RISC V"
+   ]
+  },
+  "RL78": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RL78</b> is a family of 16-bit CPU cores for embedded microcontrollers that Renesas Electronics introduced in 2010.",
+   "missing": false,
+   "qid": "Q7276935",
+   "redirects": {
+    "Renesas RL78": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "RL78",
+   "wikidata": []
+  },
+  "Rekursiv": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rekursiv</b> was a computer processor designed by David M. Harland in the mid-1980s at a division of hi-fi manufacturer Linn Products. It was one of the few computer architectures intended to implement object-oriented concepts directly in hardware, a form of high-level language computer architecture. The Rekursiv operated directly on objects rather than bits, nibbles, bytes and words. Virtual memory was used as a persistent object store and unusually, the processor instruction set supported recursion (hence the name).",
+   "missing": false,
+   "qid": "Q7310667",
+   "redirects": {
+    "Linn Rekursiv": [],
+    "Linn Smart Rekursiv": []
+   },
+   "title": "Rekursiv",
+   "wikidata": []
+  },
+  "SPARC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SPARC</b> (<b>Scalable Processor ARChitecture</b>) is a reduced instruction set computer (RISC) instruction set architecture originally developed by Sun Microsystems. Its design was strongly influenced by the experimental Berkeley RISC system developed in the early 1980s. First developed in 1986 and released in 1987, SPARC was one of the most successful early commercial RISC systems, and its success led to the introduction of similar RISC designs from many vendors through the 1980s and 1990s. After acquiring Sun, Oracle Corporation ended its SPARC development in 2017, though Fujitsu continued shipping SPARC-based servers into the 2020s.",
+   "missing": false,
+   "qid": "Q273190",
+   "redirects": {
+    "SPARC International": [],
+    "SPARC V7": [],
+    "SPARC V8": [],
+    "SPARC V8E": [],
+    "SPARC V9": [],
+    "SPARC processor architecture": [],
+    "SPARCv9": [],
+    "Scalable Processor ARChitecture": [
+     "Redirects to acronyms"
+    ],
+    "Scalable Processor Architecture": [],
+    "Silicon secured memory": [],
+    "Sparc": [
+     "Redirects from other capitalisations"
+    ],
+    "Sparc 32": [],
+    "Sun SPARC": [],
+    "Sun Sparc": []
+   },
+   "title": "SPARC",
+   "wikidata": []
+  },
+  "SuperH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SuperH</b> (or <b>SH</b>) is a 32-bit reduced instruction set computing (RISC) instruction set architecture (ISA) developed by Hitachi and currently produced by Renesas. It is implemented by microcontrollers and microprocessors for embedded systems.",
+   "missing": false,
+   "qid": "Q1205020",
+   "redirects": {
+    "Hitachi SH-2": [],
+    "Hitachi SH-3": [],
+    "Hitachi SH-4": [],
+    "Hitachi SH-4A": [],
+    "Hitachi SH2": [],
+    "Hitachi SH4": [],
+    "Renesas SH": [
+     "Redirects from alternative names"
+    ],
+    "Renesas SH-2": [],
+    "Renesas SH-3": [],
+    "Renesas SH-4": [],
+    "Renesas SH-4A": [],
+    "Renesas SH2": [],
+    "SH (instruction set architecture)": [],
+    "SH-3 (SuperH)": [
+     "Redirects to list entries"
+    ],
+    "SHcompact": [],
+    "SHmedia": [],
+    "Shcompact": [],
+    "Shmedia": [],
+    "Superh": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "SuperH",
+   "wikidata": [
+    "SH"
+   ]
+  },
+  "TI MSP430": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MSP430</b> is a mixed-signal microcontroller family from Texas Instruments, first introduced on 14 February 1992. Built around a <span>16-bit</span> CPU, the MSP430 was designed for low power consumption, embedded applications and low cost.",
+   "missing": false,
+   "qid": "Q1028009",
+   "redirects": {
+    "CC430": [],
+    "Ez430": [],
+    "MSP430": [
+     "Redirects from incomplete names"
+    ],
+    "MSP430 microcontroller": [
+     "Redirects to related topics"
+    ],
+    "Texas Instruments MSP430": []
+   },
+   "title": "TI MSP430",
+   "wikidata": [
+    "MSP430"
+   ]
+  },
+  "TRIPS architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TRIPS</b> was a microprocessor architecture designed by a team at the University of Texas at Austin in conjunction with IBM, Intel, and Sun Microsystems. TRIPS uses an instruction set architecture designed to be easily broken down into large groups of instructions (graphs) that can run on independent processing elements. The design collects related data into the graphs, attempting to avoid expensive data reads and writes and keeping the data in high speed memory close to the processing elements. The prototype TRIPS processor contains 16 such elements. TRIPS hoped to reach 1 TFLOP on a single processor per paper published from 2003 to 2006.",
+   "missing": false,
+   "qid": "Q2384809",
+   "redirects": {},
+   "title": "TRIPS architecture",
+   "wikidata": []
+  },
+  "Unicore": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unicore</b> is a computer instruction set architecture designed by the Microprocessor Research and Development Center (MPRC) of Peking University in the PRC. The computer built on this architecture is called the Unity-863.\nThe CPU is integrated into a fully functional SoC to make a PC-like system.",
+   "missing": false,
+   "qid": "Q7884761",
+   "redirects": {
+    "UniCore32": [],
+    "Unicore32": []
+   },
+   "title": "Unicore",
+   "wikidata": [
+    "Unicore32"
+   ]
+  },
+  "Unisys 2200 Series system architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The figure shows a high-level architecture of the OS 2200 system identifying major hardware and software components.   The majority of the Unisys software is included in the subsystems and applications area of the model.  For example, the database managers are subsystems and the compilers are applications.",
+   "missing": false,
+   "qid": "Q7887051",
+   "redirects": {
+    "Unisys 2200 series": []
+   },
+   "title": "Unisys 2200 Series system architecture",
+   "wikidata": []
+  },
+  "V850": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>V850</b> is a 32-bit RISC CPU architecture produced by Renesas Electronics for embedded microcontrollers. It was designed by NEC as a replacement for their earlier NEC V60 family, and was introduced shortly before NEC sold their designs to Renesas in the early 1990s. It has continued to be developed by Renesas as of 2018.",
+   "missing": false,
+   "qid": "Q7906406",
+   "redirects": {
+    "NEC V850": [
+     "Redirects from alternative names"
+    ],
+    "NEC V850E": [
+     "Redirects to related topics"
+    ],
+    "Renesas Electronics V850": [
+     "Redirects from alternative names"
+    ],
+    "Renesas V850": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "V850",
+   "wikidata": []
+  },
+  "VAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VAX</b> (an acronym for <b>virtual address extension</b>) is a series of computers featuring a 32-bit instruction set architecture (ISA) and virtual memory that was developed and sold by Digital Equipment Corporation (DEC) in the late 20th century. The VAX-11/780, introduced October 25, 1977, was the first of a range of popular and influential computers implementing the VAX ISA. The VAX family was a huge success for DEC, with the last members arriving in the early 1990s. The VAX was succeeded by the DEC Alpha, which included several features from VAX machines to make porting from the VAX easier.",
+   "missing": false,
+   "qid": "Q960616",
+   "redirects": {
+    "DEC VAX": [],
+    "VAX Security Kernel": [],
+    "VAX VMS": [],
+    "VAXen": [],
+    "Vax": [
+     "Redirects from other capitalisations"
+    ],
+    "Vaxen": []
+   },
+   "title": "VAX",
+   "wikidata": [
+    "Virtual Address eXtension"
+   ]
+  },
+  "WebAssembly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WebAssembly</b> (<b>Wasm</b>) defines a portable binary code format and a corresponding text format for executable programs and software interfaces for facilitating communication between such programs and their host environment.",
+   "missing": false,
+   "qid": "Q20155677",
+   "redirects": {
+    ".wasm": [
+     "Redirects from file extensions"
+    ],
+    ".wat": [
+     "Redirects from file extensions"
+    ],
+    "Binaryen": [
+     "Redirects to sections"
+    ],
+    "Bytecode Alliance": [
+     "Redirects with possibilities"
+    ],
+    "Linear Assembly Bytecode": [
+     "Redirects to sections"
+    ],
+    "Web Assembly": [],
+    "Web assembly": [],
+    "WebAssembly System Interface": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "WebAssembly text format": [],
+    "Webasm": [],
+    "Webassembly": [],
+    "Webassembly.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "WebAssembly",
+   "wikidata": [
+    "wasm",
+    "WebASM",
+    "Wasm",
+    "WASM"
+   ]
+  },
+  "X86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>x86</b> (also known as <b>80x86</b> or the <b>8086 family</b>) is a family of complex instruction set computer (CISC) instruction set architectures initially developed by Intel, based on the 8086 microprocessor and its 8-bit-external-bus variant, the 8088. The 8086 was introduced in 1978 as a fully 16-bit extension of Intel's 8-bit 8080 microprocessor, with memory segmentation as a solution for addressing more memory than can be covered by a plain 16-bit address. The term \"x86\" came into being because the names of several successors to Intel's 8086 processor end in \"86\", including the 80186, 80286, 80386 and 80486. Colloquially, their names were \"186\", \"286\", \"386\" and \"486\".",
+   "missing": false,
+   "qid": "Q182933",
+   "redirects": {
+    "80786": [],
+    "8086 family": [
+     "Redirects from alternative names"
+    ],
+    "80x86": [
+     "Redirects from alternative names"
+    ],
+    "8x86": [],
+    "AH register": [],
+    "AL register": [],
+    "AX register": [],
+    "Accumulator eXtended": [],
+    "Advanced Performance Extensions": [
+     "Redirects to initialisms",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Advanced performance extensions": [
+     "Redirects from miscapitalisations"
+    ],
+    "BH register": [],
+    "BL register": [],
+    "BP register": [
+     "Redirects to sections"
+    ],
+    "BX register": [],
+    "Base pointer": [],
+    "CH register": [],
+    "CL register": [],
+    "CS register": [],
+    "CX register": [],
+    "DH register": [],
+    "DI register": [],
+    "DL register": [],
+    "DS register": [],
+    "DX register": [],
+    "Destination index": [],
+    "EAX register": [
+     "Redirects to sections"
+    ],
+    "EBP register": [
+     "Redirects to sections"
+    ],
+    "EBX register": [
+     "Redirects to sections"
+    ],
+    "ECX register": [
+     "Redirects to sections"
+    ],
+    "EDI register": [
+     "Redirects to sections"
+    ],
+    "EDX register": [
+     "Redirects to sections"
+    ],
+    "EIP register": [
+     "Redirects to sections"
+    ],
+    "ES register": [],
+    "ESI register": [
+     "Redirects to sections"
+    ],
+    "ESP register": [
+     "Redirects to sections"
+    ],
+    "FS register": [],
+    "GDTR register": [
+     "Redirects to sections"
+    ],
+    "GS register": [],
+    "IA 32": [],
+    "IAPX 86 series": [],
+    "IDTR register": [
+     "Redirects to sections"
+    ],
+    "IP register": [],
+    "Intel 16": [],
+    "Intel 80786": [],
+    "Intel 80x86": [
+     "Redirects from long names"
+    ],
+    "Intel clone": [
+     "Redirects from alternative names"
+    ],
+    "Intel compatible": [],
+    "Intel x86": [],
+    "Intel-based CPU": [],
+    "Intel-based cpu": [],
+    "Intel-compatible": [],
+    "LDTR register": [
+     "Redirects to sections"
+    ],
+    "RAX register": [
+     "Redirects to sections"
+    ],
+    "RBP register": [
+     "Redirects to sections"
+    ],
+    "RBX register": [
+     "Redirects to sections"
+    ],
+    "RCX register": [
+     "Redirects to sections"
+    ],
+    "RDI register": [
+     "Redirects to sections"
+    ],
+    "RDX register": [
+     "Redirects to sections"
+    ],
+    "RFLAGS register": [
+     "Redirects to sections"
+    ],
+    "RIP register": [
+     "Redirects to sections"
+    ],
+    "RSI register": [
+     "Redirects to sections"
+    ],
+    "RSP register": [
+     "Redirects to sections"
+    ],
+    "SI register": [],
+    "SS register": [],
+    "Source index": [],
+    "TR register": [
+     "Redirects to sections"
+    ],
+    "X-86": [
+     "Redirects from modifications"
+    ],
+    "X86 Ecosystem Advisory Group": [],
+    "X86 architecture": [
+     "Redirects from more specific names",
+     "Redirects from moves"
+    ],
+    "X86 based": [],
+    "X86 clone": [],
+    "X86 compatible": [],
+    "X86 microprocessor": [],
+    "X86 pro": [],
+    "X86 registers": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "X86-16": [],
+    "X86-S": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "X86-based CPU": [],
+    "X86-based system": [],
+    "X86S": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "X86",
+   "wikidata": [
+    "X86 Architecture"
+   ]
+  },
+  "XMOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XMOS</b> is a fabless semiconductor company that develops generative systems-on-chips designed to integrate control, input/output, digital signal processing, and artificial intelligence functions. The company's XCORE platform enables users to generate customizable system-on-chips with real-time reconfigurability and deterministic parallel architecture, enabling developers to execute multiple tasks simultaneously.",
+   "missing": false,
+   "qid": "Q64698",
+   "redirects": {
+    "Software Defined Silicon": [],
+    "XC (programming language)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "XC Programming Language": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "XC programming language": [],
+    "XCORE-200": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "XCORE-VOICE": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "XCore": [],
+    "XCore Architecture": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "XCore Open Source License": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "XCore XS1": [
+     "Redirects to an article without mention"
+    ],
+    "XCore XS1-AnA": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "XCore XS1-G4": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "XCore XS1-L1": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to an article without mention",
+     "Redirects with history"
+    ],
+    "XCore XS1-SU": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "XSwitch": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Xcore": []
+   },
+   "title": "XMOS",
+   "wikidata": [
+    "XMOS (United Kingdom)"
+   ]
+  },
+  "Z/Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>z/Architecture</b>, initially and briefly called <b>ESA Modal Extensions</b> (<b>ESAME</b>), is IBM's 64-bit complex instruction set computer (CISC) instruction set architecture, implemented by its mainframe computers. IBM introduced its first z/Architecture-based system, the z900, in late 2000. Subsequent z/Architecture systems include the IBM z800, z990, z890, System z9, System z10, zEnterprise 196, zEnterprise 114, zEC12, zBC12, z13, z14, z15, z16, and z17.",
+   "missing": false,
+   "qid": "Q8062893",
+   "redirects": {
+    "Dataspaces and Hiperspaces": [],
+    "ESAME": [],
+    "Expanded storage": [
+     "Redirects to sections"
+    ],
+    "Hiperspace": [],
+    "IBM /Architecture": [
+     "Redirects from moves"
+    ],
+    "IBM mainframe expanded storage": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "IBM z/Architecture": [],
+    "Ibm mainframe expanded storage": [
+     "Redirects from other capitalisations"
+    ],
+    "Vector Facility for z/Architecture": [
+     "Redirects from long names",
+     "Redirects to sections"
+    ],
+    "ZArchitecture": [],
+    "Zarchitecture": []
+   },
+   "title": "Z/Architecture",
+   "wikidata": []
+  },
+  "Zilog Z80": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Zilog Z80</b> is an 8-bit microprocessor designed by Zilog, first released in 1976; it played an important role in the evolution of early personal computing. It was designed to be software-compatible with the Intel 8080, offering a compelling alternative due to its better integration and increased performance. Along with the 8080's seven registers and flags register, the Z80 introduced an alternate register set, two 16-bit index registers, and additional instructions, including bit manipulation and block copy/search.",
+   "missing": false,
+   "qid": "Q203315",
+   "redirects": {
+    "D780C": [
+     "Redirects from alternative names"
+    ],
+    "LH0080A": [
+     "Redirects to related topics"
+    ],
+    "NEC 780C": [
+     "Redirects from alternative names"
+    ],
+    "NEC D780C": [
+     "Redirects from alternative names"
+    ],
+    "NEC uPD780C": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative transliterations"
+    ],
+    "NEC μPD9002": [
+     "Redirects to related topics"
+    ],
+    "Sharp LH-0080": [],
+    "Sharp LH0080": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Sharp LH0080A": [
+     "Redirects to related topics"
+    ],
+    "Sharp Z80A-CPU-D": [
+     "Redirects to related topics"
+    ],
+    "UPD780C": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative transliterations"
+    ],
+    "Z-80": [],
+    "Z-80A": [],
+    "Z380": [],
+    "Z80": [
+     "Redirects from short names"
+    ],
+    "Z80 A": [],
+    "Z80 architecture": [],
+    "Z80 microprocessor": [],
+    "Z80A": [],
+    "Z80A-CPU-D": [
+     "Redirects to related topics"
+    ],
+    "Z80B": [
+     "Redirects to related topics"
+    ],
+    "Z80H": [
+     "Redirects to related topics"
+    ],
+    "Z80a": [],
+    "ZiLOG Z80": [
+     "Redirects from other capitalisations"
+    ],
+    "Zilog Z-80": [
+     "Redirects from modifications"
+    ],
+    "Zilog Z380": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Zilog Z80A": [],
+    "Zilog Z80B": [],
+    "Zilog z80": [
+     "Redirects from other capitalisations"
+    ],
+    "ΜPD780C-1": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Zilog Z80",
+   "wikidata": [
+    "Z-80",
+    "Z80",
+    "Zilog Z-80"
+   ]
   }
  },
  "names": {
+  "0x0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68000 series"
+  },
+  "16f628": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "29K": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AMD Am29000"
+  },
+  "6501": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from numerals"
+   ],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "6502 Processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "6502 microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "6502A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "6502C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "650x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "65F11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "65xx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "68000 series": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68000 series"
+  },
+  "8031": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from numerals",
+    "Redirects to product names"
+   ],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "8032": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "8052": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "80786": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "8086 Microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 8086"
+  },
+  "8086 family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "X86"
+  },
+  "80C51": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "80C537": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "80x86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "X86"
+  },
+  "8751": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "8752": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "88000 Microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 88000"
+  },
+  "88k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 88000"
+  },
+  "8x86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "AH register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "AL register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "AM33": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MN103"
+  },
+  "ARM A64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ARM CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM Cortex-A32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM Cortex-A35": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM Cortex-A53 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM NEON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM Thumb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM chip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM chips": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM hardfloat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM hardfp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM instruction sets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from synonyms"
+   ],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM port": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARM processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARMel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARMhf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "ARMv8.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "AArch64"
+  },
+  "ARMv9-A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AArch64"
+  },
+  "ASPIDA DLX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DLX"
+  },
+  "ATtiny85": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "AVR microcontroller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to plurals"
+   ],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "AVR orthogonality": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "AWire": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "AX register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Accumulator eXtended": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Acorn RISC Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Advanced RISC Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Alpha CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC Alpha"
+  },
+  "Alpha chip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC Alpha"
+  },
+  "Alpha processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC Alpha"
+  },
+  "Amiga Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68000 series"
+  },
+  "Analog Devices Blackfin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackfin"
+  },
+  "Argonaut RISC Core": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARC (processor)"
+  },
+  "Arm instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Arm64e": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AArch64"
+  },
+  "Atmel Norway": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "Axis 82": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ETRAX CRIS"
+  },
+  "BH register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "BL register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "BX register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Base pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Boolean processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "Burroughs large systems instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burroughs B6x00-7x00 instruction set"
+  },
+  "Burroughs large systems instruction sets": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Burroughs B6x00-7x00 instruction set"
+  },
+  "Bytecode Alliance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "WebAssembly"
+  },
+  "C54x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CC430": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TI MSP430"
+  },
+  "CDC 160": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CDC 160 series"
+  },
+  "CH register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "CL register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "CPSR register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "CS register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "CX register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Control Data 6600": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CDC 6600"
+  },
+  "Cortex-A35": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "D780C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "DH register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "DI register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "DL register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "DLX processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DS register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "DX register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Dataspaces and Hiperspaces": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z/Architecture"
+  },
+  "Destination index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Digital Alpha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC Alpha"
+  },
+  "Digital Equipment Corp. vs. Intel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC Alpha"
+  },
+  "DsPIC30": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "DsPIC33F": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "EBPF Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EBPF"
+  },
+  "EBPF on Windows": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "EBPF"
+  },
+  "ES register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "ESA Modal Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ESAME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z/Architecture"
+  },
+  "Ethernet, Token Ring, AXis - Code Reduced Instruction Set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ez430": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TI MSP430"
+  },
+  "FS register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Fairchild Clipper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clipper architecture"
+  },
+  "Freescale ColdFire": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "NXP ColdFire"
+  },
+  "Fujitsu RISC-VLIW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GCN 5th gen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graphics Core Next"
+  },
+  "GS register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "HP PA-RISC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PA-RISC"
+  },
+  "HVPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "Hardfloat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Hardfp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Hewlett Packard Precision Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PA-RISC"
+  },
+  "Hexagon DSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hiperspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z/Architecture"
+  },
+  "Hitachi SH-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Hitachi SH-3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Hitachi SH-4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Hitachi SH-4A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "I432": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel iAPX 432"
+  },
+  "I8051": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "IAPX 86 series": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "IAPX 86/10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Intel 8086"
+  },
+  "IBM /Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Z/Architecture"
+  },
+  "IBM 360": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative punctuations"
+   ],
+   "redirect": true,
+   "to": "IBM System/360"
+  },
+  "IBM 360 architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM System/360 architecture"
+  },
+  "IBM 370": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "IBM System/370"
+  },
+  "IBM mainframe expanded storage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Z/Architecture"
+  },
+  "IBM z/Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Z/Architecture"
+  },
+  "INMOS Transputer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Transputer"
+  },
+  "IP register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "In-circuit debugging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "Intel 16": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Intel 432": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel iAPX 432"
+  },
+  "Intel 80151": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "Intel 80251": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "Intel 8031": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "Intel 8052": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "Intel 80786": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Intel 80C31": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel MCS-51"
+  },
+  "Intel 80x86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Intel clone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Intel compatible": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Intel i432": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel iAPX 432"
+  },
+  "Intel iAPX 86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Intel 8086"
+  },
+  "Intel iAPX 86/10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Intel 8086"
+  },
+  "Intel x86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Intel-based CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Invokedynamic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JVM bytecode"
+  },
+  "Jazelle RCT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "LPAE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Large Physical Address Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Linn Rekursiv": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rekursiv"
+  },
+  "Linn Smart Rekursiv": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rekursiv"
+  },
+  "Load Program Status Word instruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM System/360 architecture"
+  },
+  "M6502": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "M68000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68000"
+  },
+  "M680x0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68000 series"
+  },
+  "MC88000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 88000"
+  },
+  "MC88200": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 88000"
+  },
+  "MIPS ISA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MIPS architecture"
+  },
+  "MIPS assembly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MIPS architecture"
+  },
+  "MIPS16e ASE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MIPS architecture"
+  },
+  "MOS 6501": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS 6502C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS 6512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technologies 6501": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technologies 6502": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technologies 650x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technology 6502 microprocessor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MOS Technology 6502A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technology 6502C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technology 650x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technology 6512": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MOS Technology 65xx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "MegaAVR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "MicroPRISM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC PRISM"
+  },
+  "Microprocessor 8086": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 8086"
+  },
+  "Microprocessor without Interlocked Pipeline Stages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stanford MIPS"
+  },
+  "Microprocessor without Interlocked Pipelined Stages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mill CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mips64el": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MIPS architecture"
+  },
+  "Motion Video Instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC Alpha"
+  },
+  "Motorola 680x0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 68000 series"
+  },
+  "Motorola 88000 family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Motorola 88000 line": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Motorola 88000 series": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Motorola 88200": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 88000"
+  },
+  "Motorola M6502": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MOS Technology 6502"
+  },
+  "Motorola System V/88": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 88000"
+  },
+  "NCR/32 VLSI Processor family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NEC 780C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "NEC D780C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "Neon instructions": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Numerical Library Collection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NEC SX-Aurora TSUBASA"
+  },
+  "PA-RISC family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PA-RISC"
+  },
+  "PIC microcontroller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects to plurals"
+   ],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "PIC microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "PICmicro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "Panasonic MN10300": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Parallel Reduced Instruction Set Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DEC PRISM"
+  },
+  "Performance Optimization With Enhanced RISC – Performance Computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "PowerPC"
+  },
+  "Peripheral interface controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PIC microcontrollers"
+  },
+  "Power Performance Computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerPC"
+  },
+  "PowerPC Endian Modes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerPC"
+  },
+  "PowerPC Platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerPC"
+  },
+  "PowerPC chip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerPC"
+  },
+  "PowerPC family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerPC"
+  },
+  "PowerPC processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerPC"
+  },
+  "Precision Architecture RISC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Program and Debug Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "Programmable Real-Time Unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Qualcomm Hexagon DSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RISC-V Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "RISC-V"
+  },
+  "RV32C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RISC-V"
+  },
+  "Renesas Electronics V850": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "V850"
+  },
+  "Renesas M32C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas RH850": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Renesas SH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Renesas SH-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Renesas SH-3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Renesas SH-4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Renesas SH-4A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "Renesas V850": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "V850"
+  },
+  "Rockwell 6502 microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SHmedia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SuperH"
+  },
+  "SI register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "SIC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SIC"
+  },
+  "SPARC International": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPARC"
+  },
+  "SPARC processor architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPARC"
+  },
+  "SS register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "STK500": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AVR microcontrollers"
+  },
+  "SX-Aurora TSUBASA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "NEC SX-Aurora TSUBASA"
+  },
+  "Samsung SAM8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Saturn": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Saturn"
+  },
+  "Scalable Matrix Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AArch64"
+  },
+  "Scalable Memory Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AArch64"
+  },
+  "Scalable Processor ARChitecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "SPARC"
+  },
+  "Shader processing units": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graphics Core Next"
+  },
+  "Sharp LH0080": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "Silicon secured memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPARC"
+  },
+  "Source index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Sun SPARC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPARC"
+  },
   "Super Harvard Architecture": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -25,6 +4217,272 @@
    "rcats": [],
    "redirect": false,
    "to": "Super Harvard Architecture Single-Chip Computer"
+  },
+  "System Object Model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM System Object Model"
+  },
+  "System V/88": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Motorola 88000"
+  },
+  "Texas Instruments MSP430": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TI MSP430"
+  },
+  "Thumb code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Thumb-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Unit exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM System/360 architecture"
+  },
+  "V60": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "V60"
+  },
+  "VAX Security Kernel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VAX"
+  },
+  "VAX VMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VAX"
+  },
+  "VAXen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VAX"
+  },
+  "Vector Floating Point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "Virtual Instruction Set Computer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WebASM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WebAssembly text format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebAssembly"
+  },
+  "WinDLX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DLX"
+  },
+  "X86 Ecosystem Advisory Group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "X86 based": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "X86 clone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "X86 compatible": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "X86 microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "X86 registers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "X86"
+  },
+  "X86-ARM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM architecture family"
+  },
+  "X86-based CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "X86-based system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X86"
+  },
+  "Z380": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "Z80 microprocessor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "Z80a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "Zilog Z80A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "Zilog Z80B": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zilog Z80"
+  },
+  "i4004": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 4004"
+  },
+  "i8008": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Intel 8008"
+  },
+  "i8080": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 8080"
+  },
+  "i8085": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 8085"
+  },
+  "i8086": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 8086"
+  },
+  "iAPX 86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Intel 8086"
+  },
+  "uCOM-87": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "virtual address extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

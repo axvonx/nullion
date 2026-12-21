@@ -1,5 +1,50 @@
 {
  "articles": {
+  "A5/1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>A5/1</b> is a stream cipher used to provide over-the-air communication privacy in the GSM cellular telephone standard. It is one of several implementations of the A5 security protocol. It was initially kept secret, but became public knowledge through leaks and reverse engineering. A number of serious weaknesses in the cipher have been identified.",
+   "missing": false,
+   "qid": "Q783541",
+   "redirects": {
+    "A5 (cryptography)": [],
+    "A5/1 encryption algorithm": []
+   },
+   "title": "A5/1",
+   "wikidata": []
+  },
+  "A5/2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>A5/2</b> is a stream cipher used to provide voice privacy in the GSM cellular telephone protocol. It was designed in 1992-1993 (finished March 1993) as a replacement for the relatively stronger (but still weak) A5/1, to allow the GSM standard to be exported to countries \"with restrictions on the import of products with cryptographic security features\".",
+   "missing": false,
+   "qid": "Q1632201",
+   "redirects": {},
+   "title": "A5/2",
+   "wikidata": []
+  },
+  "ABC (stream cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>ABC</b> is a stream cypher algorithm developed by Vladimir Anashin, Andrey Bogdanov, Ilya Kizhvatov, and Sandeep Kumar. It has been submitted to the eSTREAM Project of the eCRYPT network.",
+   "missing": false,
+   "qid": "Q57295167",
+   "redirects": {
+    "ABC (cipher)": []
+   },
+   "title": "ABC (stream cipher)",
+   "wikidata": []
+  },
+  "Achterbahn (stream cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Achterbahn</b> is a synchronous stream cipher algorithm submitted to the eSTREAM Project of the eCRYPT network.",
+   "missing": false,
+   "qid": "Q4673923",
+   "redirects": {},
+   "title": "Achterbahn (stream cipher)",
+   "wikidata": []
+  },
   "Alternating step generator": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -13,7 +58,1048 @@
    },
    "title": "Alternating step generator",
    "wikidata": []
+  },
+  "CJCSG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, Cascade Jump Controlled Sequence Generator (<b>CJCSG</b>) is a stream cypher algorithm developed by Cees Jansen, Tor Helleseth, and Alexander Kholosha. It has been submitted to the eSTREAM Project of the eCRYPT network. It has been classified as an archival algorithm and will not be further considered.",
+   "missing": false,
+   "qid": "Q5012039",
+   "redirects": {},
+   "title": "CJCSG",
+   "wikidata": []
+  },
+  "CryptMT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>CryptMT</b> is a stream cipher algorithm which internally uses the Mersenne twister. It was developed by Makoto Matsumoto, Mariko Hagita, Takuji Nishimura and Mutsuo Saito and is patented. It was one of the final Phase 3 candidates in the eSTREAM project of the eCRYPT network but was not selected because the non-linear filter component was not as well-understood in terms of its security.",
+   "missing": false,
+   "qid": "Q5190608",
+   "redirects": {
+    "CryptMT/Fubuki": [],
+    "Fubuki (cipher)": []
+   },
+   "title": "CryptMT",
+   "wikidata": []
+  },
+  "Crypto-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Crypto1</b> is a proprietary encryption algorithm (stream cipher) and authentication protocol created by NXP Semiconductors for its MIFARE Classic RFID contactless smart cards launched in 1994. Such cards have been used in many notable systems, including Oyster card, CharlieCard and OV-chipkaart.",
+   "missing": false,
+   "qid": "Q4036726",
+   "redirects": {
+    "CRYPTO1": []
+   },
+   "title": "Crypto-1",
+   "wikidata": []
+  },
+  "DECIM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>DECIM</b> is a stream cypher algorithm designed by Come Berbain, Olivier Billet, Anne Canteaut, Nicolas Courtois, Blandine Debraize, Henri Gilbert, Louis Goubin, Aline Gouget, Louis Granboulan, Cédric Lauradoux, Marine Minier, Thomas Pornin and Hervé Sibert.",
+   "missing": false,
+   "qid": "Q4037123",
+   "redirects": {},
+   "title": "DECIM",
+   "wikidata": []
+  },
+  "DICING": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>DICING</b> is a stream cypher algorithm developed by Li An-Ping. It has been submitted to the eSTREAM project of the eCRYPT network.",
+   "missing": false,
+   "qid": "Q5205097",
+   "redirects": {},
+   "title": "DICING",
+   "wikidata": []
+  },
+  "Dragon (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dragon</b> is a stream cipher developed at the Information Security Institute by William Millan with some help from Ed Dawson, Kevin Chen, Matt Henricksen, Leonie Simpson, HoonJae Lee, and SangJae Moon.",
+   "missing": false,
+   "qid": "Q4037582",
+   "redirects": {},
+   "title": "Dragon (cipher)",
+   "wikidata": []
+  },
+  "E0 (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>E0</b> is a stream cipher used in the Bluetooth protocol. It generates a sequence of pseudorandom numbers and combines it with the data using the XOR operator. The key length may vary, but is generally 128 bits.",
+   "missing": false,
+   "qid": "Q3045752",
+   "redirects": {},
+   "title": "E0 (cipher)",
+   "wikidata": []
+  },
+  "F-FCSR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>F-FCSR</b> is a stream cipher developed by Thierry Berger, François Arnault, and Cédric Lauradoux.   The core of the cipher is a Feedback with Carry Shift Register (FCSR) automaton, which is similar to a LFSR, but they perform operations with carries so their transition function is nonlinear.",
+   "missing": false,
+   "qid": "Q3736465",
+   "redirects": {},
+   "title": "F-FCSR",
+   "wikidata": []
+  },
+  "FISH (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>FISH (FIbonacci SHrinking)</b> stream cipher is a fast software based stream cipher using Lagged Fibonacci generators, plus a concept from the shrinking generator cipher. It was published by Siemens in 1993. FISH is quite fast in software and has a huge key length. However, in the same paper where he proposed Pike, Ross Anderson showed that FISH can be broken with just a few thousand bits of known plaintext.",
+   "missing": false,
+   "qid": "Q5425865",
+   "redirects": {
+    "FISH (cypher)": []
+   },
+   "title": "FISH (cipher)",
+   "wikidata": [
+    "FISH (FIbonacci SHrinking)"
+   ]
+  },
+  "Frogbit (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Frogbit</b> is a stream cypher algorithm developed by Thierry Moreau and is patented. It includes a message authentication code feature. It has been submitted to the eSTREAM Project of the eCRYPT network. It has not been selected as a focus algorithm nor for Phase 2; it has been 'archived'.",
+   "missing": false,
+   "qid": "Q5505243",
+   "redirects": {},
+   "title": "Frogbit (cipher)",
+   "wikidata": []
+  },
+  "Grain (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Grain</b> is a stream cipher submitted to eSTREAM in 2004 by Martin Hell, Thomas Johansson and Willi Meier. It has been selected for the final eSTREAM portfolio for Profile 2 by the eSTREAM project. Grain is designed primarily for restricted hardware environments.  It accepts an 80-bit key and a 64-bit IV. The specifications do not recommend a maximum length of output per (key, iv) pair. A number of potential weaknesses in the cipher have been identified and corrected in Grain 128a which is now the recommended cipher to use for hardware environments providing both 128bit security and authentication.",
+   "missing": false,
+   "qid": "Q5593489",
+   "redirects": {},
+   "title": "Grain (cipher)",
+   "wikidata": []
+  },
+  "Grain 128a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Grain 128a</b> stream cipher was first purposed at Symmetric Key Encryption Workshop (SKEW) in 2011 as an improvement of the predecessor Grain 128, which added security enhancements and optional message authentication using the Encrypt &amp; MAC approach. One of the important features of the Grain family is that the throughput can be increased at the expense of additional hardware. Grain 128a is designed by Martin Ågren, Martin Hell, Thomas Johansson and Willi Meier.",
+   "missing": false,
+   "qid": "Q17081239",
+   "redirects": {},
+   "title": "Grain 128a",
+   "wikidata": []
+  },
+  "HC-256": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HC-256</b> is a stream cipher designed to provide bulk encryption in software at high speeds while permitting strong confidence in its security. A 128-bit variant was submitted as an eSTREAM cipher candidate and has been selected as one of the four final contestants in the software profile.",
+   "missing": false,
+   "qid": "Q660919",
+   "redirects": {
+    "HC-128": []
+   },
+   "title": "HC-256",
+   "wikidata": []
+  },
+  "Helix (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Phelix</b> is a high-speed stream cipher with a built-in single-pass message authentication code (MAC) functionality, submitted in 2004 to the eSTREAM contest by Doug Whiting, Bruce Schneier, Stefan Lucks, and Frédéric Muller. The cipher uses only the operations of addition modulo 2<sup>32</sup>, exclusive or, and rotation by a fixed number of bits. Phelix uses a 256-bit key and a 128-bit nonce, claiming a design strength of 128 bits.  Concerns have been raised over the ability to recover the secret key if the cipher is used incorrectly.",
+   "missing": false,
+   "qid": "Q3901296",
+   "redirects": {
+    "Helix (cipher)": []
+   },
+   "title": "Phelix",
+   "wikidata": []
+  },
+  "Hermes8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Hermes8</b> is the name of a stream cipher designed by Ulrich Kaiser. It has been submitted to the eSTREAM Project of the eCRYPT network. It has been classified as an 'archive' algorithm and will not be further considered.",
+   "missing": false,
+   "qid": "Q16920774",
+   "redirects": {},
+   "title": "Hermes8",
+   "wikidata": []
+  },
+  "ISAAC (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ISAAC</b> (<b>indirection, shift, accumulate, add, and count</b>) is a cryptographically secure pseudorandom number generator and a stream cipher designed by Robert J. Jenkins Jr. in 1993. The reference implementation source code was dedicated to the public domain.",
+   "missing": false,
+   "qid": "Q1994471",
+   "redirects": {
+    "ISAAC (cryptography)": [],
+    "Issac (cipher)": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "ISAAC (cipher)",
+   "wikidata": [
+    "indirection, shift, accumulate, add, and count"
+   ]
+  },
+  "LEVIATHAN (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LEVIATHAN</b> is a stream cipher submitted to NESSIE by Scott Fluhrer and David McGrew.  It is a seekable stream cipher, which means that the user may efficiently skip forward to any part of the keystream, much like CTR mode or Salsa20, but unlike those ciphers generating contiguous blocks of the keystream is made especially efficient by LEVIATHAN's unique tree structure based stream generation.  LEVIATHAN achieves around 11 cycles per byte on a Pentium II processor.",
+   "missing": false,
+   "qid": "Q3237218",
+   "redirects": {
+    "Leviathan (cipher)": [
+     "Redirects from other capitalisations"
+    ],
+    "Leviathan cipher": []
+   },
+   "title": "LEVIATHAN (cipher)",
+   "wikidata": []
+  },
+  "LEX (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LEX</b> is a stream cipher based on the round transformation of AES.  LEX provides the same key agility and short message block performance as AES while handling longer messages faster than AES.  In addition, it has the same hardware and software flexibility as AES, and hardware implementations of LEX can share resources with AES implementations.",
+   "missing": false,
+   "qid": "Q4042437",
+   "redirects": {},
+   "title": "LEX (cipher)",
+   "wikidata": []
+  },
+  "LILI-128": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LILI-128</b> is an LFSR based synchronous stream cipher with a 128-bit key. On 13 November 2000, LILI-128 was presented at the NESSIE workshop. It is designed to be simple to implement in both software and hardware. In 2007, LILI-128 was totally broken by using a notebook running MATLAB in 1.61 hours.",
+   "missing": false,
+   "qid": "Q6458681",
+   "redirects": {},
+   "title": "LILI-128",
+   "wikidata": []
+  },
+  "Lorenz cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Lorenz SZ40</b>, <b>SZ42a,</b> and <b>SZ42b</b> were German rotor stream cipher machines used by the German Army during World War II.  They were developed by C. Lorenz AG in Berlin. The model name <i>SZ</i> is derived from <i>Schlüssel-Zusatz</i>, meaning <i>cipher attachment</i>. The machines implemented a Vernam stream cipher.",
+   "missing": false,
+   "qid": "Q695493",
+   "redirects": {
+    "Lorentz Cipher": [],
+    "Lorentz Cypher": [],
+    "Lorentz Machine": [],
+    "Lorenz Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Lorenz Machine": [],
+    "Lorenz S42": [],
+    "Lorenz SZ 40": [],
+    "Lorenz SZ 40/42": [],
+    "Lorenz SZ40/42": [],
+    "Lorenz SZ42": [],
+    "Lorenz cypher": [
+     "Redirects from British spelling"
+    ],
+    "Lorenz machine": [],
+    "SZ40": [],
+    "Schlusselzusatz 40": [],
+    "Tunny (code name)": [],
+    "Tunny (cryptography)": [],
+    "Tunny cipher": [],
+    "Tunny decrypts": []
+   },
+   "title": "Lorenz cipher",
+   "wikidata": [
+    "TUNNY"
+   ]
+  },
+  "MICKEY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Mutual Irregular Clocking KEYstream generator (MICKEY)</b> is a stream cipher algorithm developed by Steve Babbage and Matthew Dodd. The cipher is designed to be used in hardware platforms with limited resources, and was one of the three ciphers accepted into Profile 2 of the eSTREAM portfolio. The algorithm is not patented and is free for any use.",
+   "missing": false,
+   "qid": "Q3841332",
+   "redirects": {
+    "MICKEY-128": []
+   },
+   "title": "MICKEY",
+   "wikidata": []
+  },
+  "MUGI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>MUGI</b> is a pseudorandom number generator (PRNG) designed for use as a stream cipher.  It was among the cryptographic techniques recommended for Japanese government use by CRYPTREC in 2003, however, has been dropped to \"candidate\" by CRYPTREC revision in 2013.",
+   "missing": false,
+   "qid": "Q4043510",
+   "redirects": {},
+   "title": "MUGI",
+   "wikidata": []
+  },
+  "MULTI-S01": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>MULTI-S01</b> (pronounced <i>multi-ess-zero-one</i>), is an encryption algorithm based on a pseudorandom number generator (PRNG). MULTI-S01 is an encryption scheme preserving both confidentiality and data integrity. The scheme defines a pair of algorithms; the encryption, the corresponding decryption with verification. Coupling with an efficient keystream generator, such as Panama, MUGI, and RC4, the algorithm efficiently encrypts a message in the manner of a single path process, i.e. online algorithm. The decryption function cannot be used in such manner for keeping whole resultant data until successful verification.",
+   "missing": false,
+   "qid": "Q6719054",
+   "redirects": {},
+   "title": "MULTI-S01",
+   "wikidata": []
+  },
+  "Mir-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Mir-1</b> is a software-oriented stream cipher algorithm developed by Alexander Maximov. The algorithm was submitted to the eSTREAM project of the eCRYPT network in 2005. Mir-1 is named after the Russian space station Mir.",
+   "missing": false,
+   "qid": "Q6871636",
+   "redirects": {},
+   "title": "Mir-1",
+   "wikidata": []
+  },
+  "NLS (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>NLS</b> is a stream cipher algorithm designed by Gregory Rose, Philip Hawkes, Michael Paddon, and Miriam Wiggers de Vries. It has been submitted to the eSTREAM Project of the eCRYPT network.",
+   "missing": false,
+   "qid": "Q6954681",
+   "redirects": {},
+   "title": "NLS (cipher)",
+   "wikidata": []
+  },
+  "ORYX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ORYX</b> is an encryption algorithm used in cellular communications in order to protect data traffic. It is a stream cipher designed to have a very strong 96-bit key strength with a way to reduce the strength to 32-bits for export. However, due to mistakes the actual strength is a trivial 16-bits and any signal can be cracked after the first 25–27 bytes.",
+   "missing": false,
+   "qid": "Q7072958",
+   "redirects": {
+    "ORYX (encryption algorithm)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "ORYX",
+   "wikidata": []
+  },
+  "One-time pad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>one-time pad</b> (<b>OTP</b>), also known as the <b>Vernam cipher</b>, is an encryption technique that cannot be cracked in cryptography. It requires the use of a single-use pre-shared key that is larger than or equal to the size of the message being sent. In this technique, a plaintext is paired with a random secret key (also referred to as a <i>one-time pad</i>). Then, each bit or character of the plaintext is encrypted by combining it with the corresponding bit or character from the pad using modular addition.",
+   "missing": false,
+   "qid": "Q150474",
+   "redirects": {
+    "Cipher pad": [],
+    "One Time Pad": [],
+    "One time Pad": [],
+    "One time code": [],
+    "One time key": [],
+    "One time pad": [
+     "Redirects from alternative hyphenations"
+    ],
+    "One time padding": [],
+    "One time pads": [],
+    "One-time pads": [],
+    "One-time system": [],
+    "One-time tape": [],
+    "OneTimePads": [
+     "Redirects with old history"
+    ],
+    "Onetime pad": [
+     "Redirects from modifications"
+    ],
+    "Vernam cipher": []
+   },
+   "title": "One-time pad",
+   "wikidata": [
+    "Vernam cypher",
+    "OTP",
+    "unconditionally Secure"
+   ]
+  },
+  "Panama (cryptography)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Panama</b> is a cryptographic primitive which can be used both as a hash function and a stream cipher, but its hash function mode of operation has been broken and is not suitable for cryptographic use.  Based on StepRightUp, it was designed by Joan Daemen and Craig Clapp and presented in the paper <i>Fast Hashing and Stream Encryption with PANAMA</i> on the Fast Software Encryption (FSE) conference 1998.  The cipher has influenced several other designs, for example MUGI and SHA-3.",
+   "missing": false,
+   "qid": "Q3359556",
+   "redirects": {
+    "PANAMA": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "Panama (cipher)": [],
+    "Panama (hash function)": []
+   },
+   "title": "Panama (cryptography)",
+   "wikidata": [
+    "PANAMA",
+    "Panama (cryptography)"
+   ]
+  },
+  "Phelix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Phelix</b> is a high-speed stream cipher with a built-in single-pass message authentication code (MAC) functionality, submitted in 2004 to the eSTREAM contest by Doug Whiting, Bruce Schneier, Stefan Lucks, and Frédéric Muller. The cipher uses only the operations of addition modulo 2<sup>32</sup>, exclusive or, and rotation by a fixed number of bits. Phelix uses a 256-bit key and a 128-bit nonce, claiming a design strength of 128 bits.  Concerns have been raised over the ability to recover the secret key if the cipher is used incorrectly.",
+   "missing": false,
+   "qid": "Q3901296",
+   "redirects": {
+    "Helix (cipher)": []
+   },
+   "title": "Phelix",
+   "wikidata": []
+  },
+  "Pike (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Pike</b> stream cipher was invented by Ross Anderson to be a \"leaner and meaner\" version of FISH after he broke FISH in 1994. Its name is supposed to be a humorous allusion to the pike fish.",
+   "missing": false,
+   "qid": "Q4046203",
+   "redirects": {
+    "Pike (cryptography)": []
+   },
+   "title": "Pike (cipher)",
+   "wikidata": []
+  },
+  "Polar Bear (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Polar Bear</b> is a stream cypher algorithm designed by Johan Håstad and Mats Näslund. It has been submitted to the eSTREAM Project of the eCRYPT network.",
+   "missing": false,
+   "qid": "Q7209007",
+   "redirects": {},
+   "title": "Polar Bear (cipher)",
+   "wikidata": []
+  },
+  "Py (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Py</b> is a stream cipher submitted to eSTREAM by Eli Biham and Jennifer Seberry.  It is one of the fastest eSTREAM candidates at around 2.6 cycles per byte on some platforms.  It has a structure a little like RC4, but adds an array of 260 32-bit words which are indexed using a permutation of bytes, and produces 64 bits in each round.",
+   "missing": false,
+   "qid": "Q3411162",
+   "redirects": {
+    "РУ": []
+   },
+   "title": "Py (cipher)",
+   "wikidata": []
+  },
+  "QUAD (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>QUAD</b> cipher is a stream cipher which was designed with provable security arguments in mind.",
+   "missing": false,
+   "qid": "Q7265594",
+   "redirects": {},
+   "title": "QUAD (cipher)",
+   "wikidata": []
+  },
+  "RC4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>RC4</b> (also known as <b>ARC4</b> or <b>ARCFOUR</b>, meaning Alleged RC4, see below) is a stream cipher. While it is remarkable for its simplicity and speed in software, multiple vulnerabilities have been discovered in RC4, rendering it insecure. It is especially vulnerable when the beginning of the output keystream is not discarded, or when nonrandom or related keys are used. Particularly problematic uses of RC4 have led to insecure protocols such as the obsolete WEP protocol historically used to secure WiFi networks.",
+   "missing": false,
+   "qid": "Q846955",
+   "redirects": {
+    "ARC4": [],
+    "ARCFOUR": [],
+    "Arc4random": [],
+    "Arcfour": [],
+    "Key-scheduling algorithm": [],
+    "RC 4": [],
+    "RC4 (cipher)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "RC4 Cipher": [],
+    "RC4 Keyspace": [],
+    "RC4 cipher": [],
+    "RC4 decryption algorithm": [],
+    "RC4 stream cipher": [],
+    "Rc 4": [],
+    "Rc4": [
+     "Redirects from other capitalisations"
+    ],
+    "Rivest Cipher 4": [],
+    "Rivest Cipher4": [],
+    "Rivest cipher 4": [],
+    "Rivest cipher4": [],
+    "Spritz (cipher)": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "RC4",
+   "wikidata": [
+    "ARC4",
+    "ARCFOUR",
+    "Rivest Cipher 4",
+    "Ron's Code 4",
+    "RC4 Cipher Suites"
+   ]
+  },
+  "Rabbit (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rabbit</b> is a high-speed stream cipher from 2003. The algorithm and source code was released in 2008 as public domain software.",
+   "missing": false,
+   "qid": "Q492162",
+   "redirects": {
+    "Cryptico": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from related words"
+    ]
+   },
+   "title": "Rabbit (cipher)",
+   "wikidata": []
+  },
+  "SEAL (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>SEAL (Software-Optimized Encryption Algorithm)</b>  is a stream cipher optimised for machines with a 32-bit word size and plenty of RAM with a reported performance of around 4 cycles per byte.  SEAL is actually a pseudorandom function family in that it can easily generate arbitrary portions of the keystream without having to start from the beginning.  This makes it particularly well suited for applications like encrypting hard drives.",
+   "missing": false,
+   "qid": "Q474401",
+   "redirects": {
+    "SEAL (cryptography)": []
+   },
+   "title": "SEAL (cipher)",
+   "wikidata": []
+  },
+  "SFINKS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>SFINKS</b> is a stream cypher algorithm developed by An Braeken, Joseph Lano, Nele Mentens, Bart Preneel, and Ingrid Verbauwhede. It includes a message authentication code. It has been submitted to the eSTREAM Project of the eCRYPT network. In 2005, Nicolas T. Courtois noted that, while the cipher is elegant and secure against some simple algebraic attacks, it is vulnerable to more elaborate known attacks.",
+   "missing": false,
+   "qid": "Q7389958",
+   "redirects": {},
+   "title": "SFINKS",
+   "wikidata": []
+  },
+  "SNOW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SNOW</b> is a family of word-based synchronous stream ciphers developed by Thomas Johansson and Patrik Ekdahl at Lund University.",
+   "missing": false,
+   "qid": "Q3943791",
+   "redirects": {
+    "SNOW 2.0": [],
+    "SNOW3G": [
+     "Redirects with possibilities"
+    ],
+    "Snow (cipher)": [],
+    "Snow stream cipher": [],
+    "Snow3G": [
+     "Redirects from other capitalisations",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "SNOW",
+   "wikidata": [
+    "SNOW 1.0",
+    "SNOW 2.0",
+    "SNOW 3G"
+   ]
+  },
+  "SOBER-128": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SOBER-128</b> is a synchronous stream cipher designed by Hawkes and Rose (2003) and is a member of the SOBER family of ciphers. SOBER-128 was also designed to provide MAC (message authentication code) functionality.",
+   "missing": false,
+   "qid": "Q7391997",
+   "redirects": {},
+   "title": "SOBER-128",
+   "wikidata": []
+  },
+  "SOSEMANUK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sosemanuk</b> is a stream cipher developed by Come Berbain, Olivier Billet, Anne Canteaut, Nicolas Courtois, Henri Gilbert, Louis Goubin, Aline Gouget, Louis Granboulan, Cédric Lauradoux, Marine Minier, Thomas Pornin and Hervé Sibert.  Along with HC-128, Rabbit, and Salsa20/12, Sosemanuk is one of the final four Profile 1 (software) ciphers selected for the eSTREAM Portfolio.",
+   "missing": false,
+   "qid": "Q3943814",
+   "redirects": {
+    "Sosemanuk": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SOSEMANUK",
+   "wikidata": []
+  },
+  "SSS (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>SSS</b> is a stream cypher algorithm developed by Gregory Rose, Philip Hawkes, Michael Paddon, and Miriam Wiggers de Vries. It includes a message authentication code feature. It has been submitted to the eSTREAM Project of the eCRYPT network. It has not selected for focus nor for consideration during Phase 2; it has been 'archived'.",
+   "missing": false,
+   "qid": "Q7393069",
+   "redirects": {},
+   "title": "SSS (cipher)",
+   "wikidata": []
+  },
+  "Salsa20": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Salsa20</b> (formerly known as <b>Snuffle 2005</b>) and the closely related <b>ChaCha</b> are stream ciphers developed by Daniel J. Bernstein. Salsa20, the original cipher, was designed in 2005, then later submitted to the eSTREAM European Union cryptographic validation process by Bernstein. ChaCha is a modification of Salsa20 published in 2008. It uses a new round function that increases diffusion and increases performance on some architectures.",
+   "missing": false,
+   "qid": "Q2563030",
+   "redirects": {
+    "ChaCha (cipher)": [
+     "Redirects to sections"
+    ],
+    "ChaCha20": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Chacha20": [],
+    "Salsa 20": [],
+    "Salsa10": [],
+    "Salsa20 and ChaCha": [
+     "Redirects from moves"
+    ],
+    "Salsa20/12": [],
+    "Salsa20/8": [],
+    "Snuffle 2005": [],
+    "XChaCha": [
+     "Redirects to sections"
+    ],
+    "XSalsa20": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Salsa20",
+   "wikidata": []
+  },
+  "Schlüsselgerät 41": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b><i>Schlüsselgerät</i> 41</b> (\"Cipher Machine 41\"), also known as the <b>SG-41</b> or <b>Hitler mill</b>, was a rotor cipher machine, first produced in 1941 in Nazi Germany, that was designed as a potential successor for the Enigma machine. It saw limited use by the <i>Abwehr</i> (German Army intelligence) towards the end of World War II.",
+   "missing": false,
+   "qid": "Q1632826",
+   "redirects": {
+    "SG-41": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Schlüsselgerät 41",
+   "wikidata": [
+    "SG‑41"
+   ]
+  },
+  "Scream (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Scream</b> cipher is a word-based stream cipher developed by Shai Halevi, Don Coppersmith and Charanjit Jutla from IBM.",
+   "missing": false,
+   "qid": "Q7438883",
+   "redirects": {},
+   "title": "Scream (cipher)",
+   "wikidata": []
+  },
+  "Shrinking generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>shrinking generator</b> is a form of pseudorandom number generator intended to be used in a stream cipher. It was published in Crypto 1993 by Don Coppersmith, Hugo Krawczyk and Yishay Mansour.",
+   "missing": false,
+   "qid": "Q3123151",
+   "redirects": {},
+   "title": "Shrinking generator",
+   "wikidata": []
+  },
+  "TRBDK3 YAEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>TRBDK3 YAEA</b> is a stream cypher algorithm developed by Timothy Brigham. It has been submitted to the eSTREAM Project of the eCRYPT network. It has not been selected for focus nor for consideration during Phase 2; it has been 'archived'.",
+   "missing": false,
+   "qid": "Q7671292",
+   "redirects": {},
+   "title": "TRBDK3 YAEA",
+   "wikidata": []
+  },
+  "TSC-3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>TSC-3</b> is a stream cypher algorithm developed by Jin Hong, Dong Hoon Lee, Yongjin Yeom, Daewan Han, and Seongtaek Chee. It has been submitted to the eSTREAM Project of the eCRYPT network.",
+   "missing": false,
+   "qid": "Q7671563",
+   "redirects": {},
+   "title": "TSC-3",
+   "wikidata": []
+  },
+  "Trivium (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Trivium</b> is a synchronous stream cipher designed to provide a flexible trade-off between speed and gate count in hardware, and reasonably efficient software implementation.",
+   "missing": false,
+   "qid": "Q666421",
+   "redirects": {
+    "Trivium (cypher)": [],
+    "Trivium (encryption)": []
+   },
+   "title": "Trivium (cipher)",
+   "wikidata": []
+  },
+  "Turing (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Turing</b> is a stream cipher developed by Gregory G. Rose and Philip Hawkes at Qualcomm for CDMA.",
+   "missing": false,
+   "qid": "Q7854955",
+   "redirects": {},
+   "title": "Turing (cipher)",
+   "wikidata": []
+  },
+  "VEST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VEST (Very Efficient Substitution Transposition)</b> ciphers are a set of families of general-purpose hardware-dedicated ciphers that support single pass authenticated encryption and can operate as collision-resistant hash functions designed by Sean O'Neil, Benjamin Gittins and Howard Landman. VEST cannot be implemented efficiently in software.",
+   "missing": false,
+   "qid": "Q4052503",
+   "redirects": {
+    "NLPFSR": [],
+    "VEST (cipher)": []
+   },
+   "title": "VEST",
+   "wikidata": []
+  },
+  "WAKE (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>WAKE</b> is a stream cipher designed by David Wheeler in 1993.",
+   "missing": false,
+   "qid": "Q4052821",
+   "redirects": {},
+   "title": "WAKE (cipher)",
+   "wikidata": [
+    "Word Auto Key Encryption"
+   ]
+  },
+  "WG (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>WG</b> is a stream cypher algorithm developed by Guang Gong and Yassir Nawaz. It has been submitted to the eSTREAM Project of the eCRYPT network.",
+   "missing": false,
+   "qid": "Q7950027",
+   "redirects": {},
+   "title": "WG (cipher)",
+   "wikidata": []
+  },
+  "ZUC stream cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ZUC</b> is a stream cipher included in the Long Term Evolution standards used in 3GPP specifications for confidentiality and integrity. It is named after Zu Chongzhi, the fifth-century Chinese mathematician.",
+   "missing": false,
+   "qid": "Q60995314",
+   "redirects": {
+    "Zuc stream cipher": [
+     "Redirects from miscapitalisations",
+     "Redirects from moves"
+    ]
+   },
+   "title": "ZUC stream cipher",
+   "wikidata": [
+    "ZUC"
+   ]
   }
  },
- "names": {}
+ "names": {
+  "128-EEA1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "A5/1 encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A5/1"
+  },
+  "Arc4random": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "Bluetooth E0": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cipher pad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "CryptMT/Fubuki": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CryptMT"
+  },
+  "DSC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DSC"
+  },
+  "Hitler mill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Issac": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Issac"
+  },
+  "Key-scheduling algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "Lorentz Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorentz Cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorentz Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorenz Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorenz S42": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorenz SZ40": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lorenz SZ40/42": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorenz SZ42": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorenz cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Mutual Irregular Clocking KEYstream generator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NLPFSR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VEST"
+  },
+  "One time code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "One time key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "One time padding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "One-time system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "One-time tape": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "Pontifex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pontiff"
+  },
+  "RC4 Cipher Suites": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RC4 Keyspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "RC4 decryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC4"
+  },
+  "Ron's Code 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SZ42a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SZ42b": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Salsa20 and ChaCha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Salsa20"
+  },
+  "Schlusselzusatz 40": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Snuffle 2005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Salsa20"
+  },
+  "Tunny": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tunny"
+  },
+  "Tunny cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Tunny decrypts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "UEA2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vernam cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Welch-Gong": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "indirection, shift, accumulate, add, and count": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "unconditionally Secure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
 }

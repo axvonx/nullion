@@ -1,5 +1,383 @@
 {
  "articles": {
+  "3DMark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>3DMark</b> is a computer benchmarking tool created and developed by UL (formerly Futuremark), to determine the  performance of a computer's 3D graphic rendering and CPU workload processing capabilities. Running 3DMark produces a 3DMark score, with higher numbers indicating better performance. The 3DMark measurement unit is intended to give a normalized means for comparing different PC hardware configurations (mostly graphics processing units and central processing units), which proponents such as gamers and overclocking enthusiasts assert is indicative of end-user performance capabilities.",
+   "missing": false,
+   "qid": "Q229414",
+   "redirects": {
+    "3D Mark": [],
+    "3DMark 99": [],
+    "3DMark Vantage": [],
+    "3DMark03": [],
+    "3DMark05": [],
+    "3DMark06": [],
+    "3DMark2000": [],
+    "3DMark2001": [],
+    "3DMark99": [],
+    "3DMarkMobile": [
+     "Redirects to sections"
+    ],
+    "3Dmark": [
+     "Redirects from other capitalisations"
+    ],
+    "3d mark": [],
+    "3d mark vantage": [],
+    "3d marks": [],
+    "3dMark": [
+     "Redirects from other capitalisations"
+    ],
+    "3dmark": [
+     "Redirects from other capitalisations"
+    ],
+    "3dmarks": []
+   },
+   "title": "3DMark",
+   "wikidata": []
+  },
+  "AIM Multiuser Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>AIM Multiuser Benchmark</b>, also called the AIM Benchmark Suite VII or AIM7, is a job throughput benchmark widely used by UNIX computer system vendors.  Current research operating systems such as K42 use the <i>reaim</i> form of the benchmark for performance analysis. The AIM7 benchmark measures some of the same things as the SDET benchmark.",
+   "missing": false,
+   "qid": "Q4651962",
+   "redirects": {},
+   "title": "AIM Multiuser Benchmark",
+   "wikidata": []
+  },
+  "AnTuTu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AnTuTu</b> (Chinese: <span lang=\"zh\">安兔兔</span>; pinyin: <i><span lang=\"zh-Latn-pinyin\">ĀnTùTu</span></i>) is a software benchmarking tool commonly used to benchmark smartphones and other devices. It is developed by Beijing Antutu Technology Company Limited and owned by Chinese company.",
+   "missing": false,
+   "qid": "Q19839909",
+   "redirects": {
+    "Antutu": []
+   },
+   "title": "AnTuTu",
+   "wikidata": []
+  },
+  "Apache JMeter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache JMeter</b> is an Apache project that can be used as a load testing tool for analyzing and measuring the performance of a variety of services, with a focus on web applications.",
+   "missing": false,
+   "qid": "Q616885",
+   "redirects": {
+    "JMeter": [],
+    "Jakarta jmeter": [],
+    "Jmeter": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Apache JMeter",
+   "wikidata": []
+  },
+  "ApacheBench": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ApacheBench</b> (<code>ab</code> is the real program file name) is a single-threaded command line computer program used for benchmarking (measuring the performance of) HTTP web servers.  Originally it was used to test the Apache HTTP Server but it is generic enough to test any web server supporting HTTP/1.0 or HTTP/1.1 protocol versions.",
+   "missing": false,
+   "qid": "Q4778888",
+   "redirects": {
+    "Apachebench": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ApacheBench",
+   "wikidata": [
+    "ab"
+   ]
+  },
+  "Benchmark (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>benchmark</b> is the act of running a computer program, a set of programs, or other operations, in order to assess the relative performance of an object, normally by running a number of standard tests and trials against it.",
+   "missing": false,
+   "qid": "Q816747",
+   "redirects": {
+    "Bench mark program": [],
+    "Benchmark program": [],
+    "Benchmark test": [],
+    "Benchmarks in computation": [],
+    "CPU benchmark": [
+     "Redirects from subtopics"
+    ],
+    "Computer benchmark": [],
+    "Disk benchmark": [
+     "Redirects to sections"
+    ],
+    "Epoch Capabilities Index": [
+     "Redirects to sections"
+    ],
+    "List of open source benchmarks": [
+     "Redirects to sections"
+    ],
+    "Microbenchmark": [],
+    "Software benchmark": [
+     "Redirects to related topics"
+    ],
+    "ZDBOp": [],
+    "Ziff-Davis benchmarks": []
+   },
+   "title": "Benchmark (computing)",
+   "wikidata": [
+    "performance benchmark",
+    "hardware benchmark",
+    "performance test",
+    "computer benchmark",
+    "software benchmark",
+    "benchmarking"
+   ]
+  },
+  "Bonnie++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bonnie++</b> is a free software file system benchmarking tool for Unix-like operating systems, developed by Russell Coker. Bonnie++ is a benchmark suite that is aimed at performing a number of simple tests of hard drive and file system performance.",
+   "missing": false,
+   "qid": "Q4942263",
+   "redirects": {},
+   "title": "Bonnie++",
+   "wikidata": []
+  },
+  "Byte Sieve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Byte Sieve</b> is a computer-based implementation of the Sieve of Eratosthenes published by <i>Byte</i> as a programming language performance benchmark. It first appeared in the September 1981 edition of the magazine and was revisited on occasion. Although intended to compare the performance of different languages on the same computers, it quickly became a widely used machine benchmark.",
+   "missing": false,
+   "qid": "Q65066684",
+   "redirects": {},
+   "title": "Byte Sieve",
+   "wikidata": []
+  },
+  "Cinebench": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cinema 4D</b> is a 3D software suite developed by the German company Maxon.",
+   "missing": false,
+   "qid": "Q1092448",
+   "redirects": {
+    "BodyPaint 3D": [],
+    "CINEMA 4D": [
+     "Redirects from other capitalisations"
+    ],
+    "Cinebench": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Cinema4D": [],
+    "Cinema4d": [],
+    "Cinerenderer": [],
+    "Cinima 4d": [],
+    "Physical Render": [],
+    "Physical Render Engine": [],
+    "Physical Render engine": [],
+    "Physical Renderer": [],
+    "Physical render": [],
+    "Physical renderer": [],
+    "Physical rendering": [],
+    "Physical rendering engine": []
+   },
+   "title": "Cinema 4D",
+   "wikidata": [
+    "C4D"
+   ]
+  },
+  "Commercial Processing Workload": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Commercial Processing Workload</b> (<b>CPW</b>) is a simplified variant of the industry-wide TPC-C benchmarking standard originally developed by IBM to compare the performance of their various AS/400 (now IBM i) server offerings.",
+   "missing": false,
+   "qid": "Q371253",
+   "redirects": {
+    "Computational Intensive Workload": [],
+    "IBM iSeries benchmarks": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Commercial Processing Workload",
+   "wikidata": []
+  },
+  "CoreMark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CoreMark</b> is a benchmark that measures the performance of central processing units (CPU) used in embedded systems. It was developed in 2009 by Shay Gal-On at EEMBC and is intended to become an industry standard, replacing the Dhrystone benchmark. The code is written in C and contains implementations of the following algorithms: list processing (find and sort), matrix manipulation (common matrix operations), state machine (determine if an input stream contains valid numbers), and CRC. The code is under the Apache License 2.0 and is free of cost to use, but ownership is retained by the Consortium and publication of modified versions under the CoreMark name prohibited.",
+   "missing": false,
+   "qid": "Q5170262",
+   "redirects": {
+    "CoreMark": [
+     "Redirects from merges",
+     "Redirects from products",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Coremark",
+   "wikidata": []
+  },
+  "Creative Computing Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Creative Computing Benchmark</b>, also called <b>Ahl's Simple Benchmark</b>, is a computer benchmark that was used to compare the performance of the BASIC programming language on various machines. It was first introduced in the November 1983 issue of <i>Creative Computing</i> magazine with the measures from a number of 8-bit computers that were popular at the time. Over a period of a few months, the list was greatly expanded to include practically every contemporary machine, topped by the Cray-1 supercomputer, which ran it in 0.01 seconds.",
+   "missing": false,
+   "qid": "Q65083038",
+   "redirects": {
+    "Creative Computing benchmark": [],
+    "David Ahl's benchmark": []
+   },
+   "title": "Creative Computing Benchmark",
+   "wikidata": []
+  },
+  "CrystalDiskMark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CrystalDiskMark</b> is an open source disk drive benchmark tool for Microsoft Windows from Crystal Dew World. Based on Microsoft's MIT-licensed Diskspd tool, this graphical benchmark is commonly used for testing the performance of solid-state storage. It works by reading and writing through the filesystem in a volume-dependent way. It generates read/write speeds in sequential and random positions with varying numbers of queues and threads. Solid-state drives tend to excel at random IO, as unlike hard drives, they do not need to seek for the specific position to read from or write to.",
+   "missing": false,
+   "qid": "Q56351965",
+   "redirects": {
+    "CrystalDiskInfo": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ]
+   },
+   "title": "CrystalDiskMark",
+   "wikidata": []
+  },
+  "DxOMark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DXOMARK</b> is a commercial website described as \"an independent benchmark that scientifically assesses smartphones, lenses and cameras\". Founded in 2008, DXOMARK was originally owned by DxO Labs, a French engineering and consulting company, which is headquartered in Boulogne-Billancourt, Paris, France.  DXOMARK Image Labs was separated from DxO Labs in September 2017, and was later re-branded to DXOMARK in 2019. DXOMARK is now a wholly independent privately-owned company.",
+   "missing": false,
+   "qid": "Q28154196",
+   "redirects": {
+    "DXOMARK": [
+     "Redirects from moves"
+    ],
+    "DxOmark": [],
+    "Dxomark": []
+   },
+   "title": "DxOMark",
+   "wikidata": []
+  },
+  "EEMBC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EEMBC</b>, the <b>Embedded Microprocessor Benchmark Consortium</b>, was a non-profit, member-funded organization formed in 1997, focused on the creation of standard benchmarks for the hardware and software used in embedded systems. The goal of its members is to make EEMBC benchmarks an industry standard for evaluating the capabilities of embedded processors, compilers, and the associated embedded system implementations, according to objective, clearly defined, application-based criteria. EEMBC members may contribute to the development of benchmarks, vote at various stages before public distribution, and accelerate testing of their platforms through early access to benchmarks and associated specifications.",
+   "missing": false,
+   "qid": "Q5322928",
+   "redirects": {
+    "Embedded Microprocessor Benchmark Consortium": [
+     "Redirects to initialisms"
+    ]
+   },
+   "title": "EEMBC",
+   "wikidata": []
+  },
+  "Fhourstones": {
+   "fetched": "2026-12-21",
+   "missing": true,
+   "title": "Fhourstones"
+  },
+  "Geekbench": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Geekbench</b> is a proprietary and freemium cross-platform utility for benchmarking the central processing unit (CPU) and graphics processing unit (GPU) of computers, laptops, tablets, and phones.",
+   "missing": false,
+   "qid": "Q20708054",
+   "redirects": {
+    "Geek bench": [],
+    "GeekBench": [],
+    "Geekbench 1": [],
+    "Geekbench 2": [],
+    "Geekbench 3": [],
+    "Geekbench 4": [],
+    "Geekbench.com": [
+     "Redirects from .com domain names"
+    ],
+    "Primate Labs": [],
+    "Primate Labs Inc": [],
+    "Primate Labs Inc.": []
+   },
+   "title": "Geekbench",
+   "wikidata": []
+  },
+  "Graph500": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Graph500</b> is a rating of supercomputer systems, focused on data-intensive loads. The project was announced on International Supercomputing Conference in June 2010. The first list was published at the ACM/IEEE Supercomputing Conference in November 2010. New versions of the list are published twice a year. The main performance metric used to rank the supercomputers is GTEPS (giga- traversed edges per second).",
+   "missing": false,
+   "qid": "Q4039665",
+   "redirects": {
+    "Graph 500": []
+   },
+   "title": "Graph500",
+   "wikidata": []
+  },
+  "HD Tach": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HD Tach</b> is a software program for Microsoft Windows (2000 or XP) that tests and graphs the sequential read, random access and interface burst speeds of attached storage devices (hard drive, flash drive, removable drive etc.). Drive technologies such as SCSI, IDE/ATA, IEEE 1394, USB, SATA and RAID are supported.",
+   "missing": false,
+   "qid": "Q5629394",
+   "redirects": {},
+   "title": "HD Tach",
+   "wikidata": []
+  },
+  "HPC Challenge Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HPC Challenge Benchmark</b> combines several benchmarks to test a number of independent attributes of the performance of high-performance computer (HPC) systems.  The project has been co-sponsored by the DARPA High Productivity Computing Systems program, the United States Department of Energy and the National Science Foundation.",
+   "missing": false,
+   "qid": "Q4040289",
+   "redirects": {
+    "HPCC Challenge Benchmark": []
+   },
+   "title": "HPC Challenge Benchmark",
+   "wikidata": []
+  },
+  "HPCG benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>High Performance Conjugate Gradients Benchmark</b> (<b>HPCG benchmark</b>) is a supercomputing benchmark test proposed by Michael Heroux from Sandia National Laboratories, and Jack Dongarra and Piotr Luszczek from the University of Tennessee.",
+   "missing": false,
+   "qid": "Q25345993",
+   "redirects": {
+    "HPCG": [],
+    "High performance conjugate gradient benchmark": []
+   },
+   "title": "HPCG benchmark",
+   "wikidata": [
+    "high performance conjugate gradient"
+   ]
+  },
+  "HammerDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HammerDB</b> is an open source database benchmarking application developed by Steve Shaw. HammerDB supports databases such as Oracle, SQL Server, Db2, MySQL and MariaDB. HammerDB is written in TCL and C, and is licensed under the GPL v3.",
+   "missing": false,
+   "qid": "Q111736551",
+   "redirects": {},
+   "title": "HammerDB",
+   "wikidata": []
+  },
+  "Humanity's Last Exam": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Humanity's Last Exam</b> (<b>HLE</b>) is a language model benchmark consisting of 2,500 questions across a broad range of subjects. It was created jointly by the Center for AI Safety and Scale AI and publicly released in January 2025.",
+   "missing": false,
+   "qid": "Q132127662",
+   "redirects": {
+    "HLE (Humanity's Last Exam)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Humanity's Last Exam",
+   "wikidata": [
+    "HLE",
+    "lastexam.ai"
+   ]
+  },
   "IOzone": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,9 +387,688 @@
    "redirects": {},
    "title": "IOzone",
    "wikidata": []
+  },
+  "Iometer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Iometer</b> is an I/O subsystem measurement and characterization tool for single and clustered systems. It is used as a benchmark and troubleshooting tool and is easily configured to replicate the behaviour of many popular applications. One commonly quoted measurement provided by the tool is IOPS.",
+   "missing": false,
+   "qid": "Q4041560",
+   "redirects": {
+    "IOmeter": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Iometer",
+   "wikidata": []
+  },
+  "Iperf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>iperf</b>, also known as <b>Iperf</b> or <b>iPerf</b>, is a tool for network performance measurement and tuning. It is a cross-platform tool that can produce standardized performance measurements for any network. iperf has client and server functionality, and can create data streams to measure the throughput between the two ends in one or both directions. Typical iperf output contains a time-stamped report of the amount of data transferred and the throughput measured.",
+   "missing": false,
+   "qid": "Q1067122",
+   "redirects": {
+    "Iperf3": [
+     "Redirects from more specific names"
+    ]
+   },
+   "title": "Iperf",
+   "wikidata": [
+    "iperf3"
+   ]
+  },
+  "Khornerstone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer performance testing, <b>Khornerstone</b> is a multipurpose benchmark from Workstation Labs used in various periodicals such as <i>UNIX Review</i>.",
+   "missing": false,
+   "qid": "Q3934999",
+   "redirects": {
+    "Khornerstones": []
+   },
+   "title": "Khornerstone",
+   "wikidata": []
+  },
+  "LINPACK benchmarks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>LINPACK benchmarks</b> are a measure of a system's floating-point computing power. Introduced by Jack Dongarra, they measure how fast a computer solves a dense <i>n</i> × <i>n</i> system of linear equations <i>Ax</i> = <i>b</i>, which is a common task in engineering.",
+   "missing": false,
+   "qid": "Q6458761",
+   "redirects": {
+    "HPL (benchmark)": [],
+    "LINPACK Benchmarks": [
+     "Redirects from other capitalisations"
+    ],
+    "LINPACK benchmark": [],
+    "Rmax (computing)": []
+   },
+   "title": "LINPACK benchmarks",
+   "wikidata": []
+  },
+  "Lancichinetti–Fortunato–Radicchi benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lancichinetti–Fortunato–Radicchi</b> <b>benchmark</b> is an algorithm that generates benchmark networks (artificial networks that resemble real-world networks). They have <i>a priori</i> known communities and are used to compare different community detection methods.  The advantage of the benchmark over other methods is that it accounts for the heterogeneity in the distributions of node degrees and of community sizes.",
+   "missing": false,
+   "qid": "Q25111430",
+   "redirects": {
+    "Lancichinetti-Fortunato-Radicchi Benchmark": [
+     "Redirects from moves"
+    ],
+    "Lancichinetti-Fortunato-Radicchi benchmark": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Lancichinetti–Fortunato–Radicchi benchmark",
+   "wikidata": []
+  },
+  "List of web browser performance tests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "There are a variety of software performance tests for web browsers, which measure rendering and animation, DOM transformations, string operations, mathematical calculations, sorting algorithms, graphic performance tests and memory instructions. Browser speed tests have been used during browser wars to prove superiority of specific web browsers.",
+   "missing": false,
+   "qid": "Q4976864",
+   "redirects": {
+    "Browser speed test": [
+     "Redirects from moves"
+    ],
+    "JetStream (software test)": [
+     "Redirects to sections"
+    ],
+    "Kraken (software test)": [
+     "Redirects to sections"
+    ],
+    "Octane (software test)": [
+     "Redirects to sections"
+    ],
+    "Peacekeeper (benchmark)": [
+     "Redirects to sections"
+    ],
+    "SunSpider": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "SunSpider JavaScript Benchmark": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Sunspider (benchmark)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "List of web browser performance tests",
+   "wikidata": [
+    "browser benchmark",
+    "web browser benchmark"
+   ]
+  },
+  "Livermore loops": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Livermore loops</b> (also known as the <b>Livermore Fortran kernels</b> or <b>LFK</b>) is a benchmark for parallel computers. It was created by Francis H. McMahon from scientific source code run on computers at Lawrence Livermore National Laboratory. It consists of 24 do loops, some of which can be vectorized, and some of which cannot.",
+   "missing": false,
+   "qid": "Q6658267",
+   "redirects": {
+    "Livermore Fortran kernels": [],
+    "Livermore loop": []
+   },
+   "title": "Livermore loops",
+   "wikidata": []
+  },
+  "MLPerf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>neural processing unit</b> (<b>NPU</b>), also known as an <b>AI accelerator</b> or <b>deep learning processor</b>, is a class of specialized hardware accelerator or computer system designed to accelerate artificial intelligence and machine learning applications, including artificial neural networks and computer vision. An NPU can be a standalone unit, a part of a central processing unit (CPU), or a part of a graphics processing unit (GPU).",
+   "missing": false,
+   "qid": "Q24895600",
+   "redirects": {
+    "AI accelerator": [
+     "Redirects from moves"
+    ],
+    "AI accelerator (computer hardware)": [
+     "Redirects from moves"
+    ],
+    "AI accelerators": [
+     "Redirects from plurals"
+    ],
+    "AI hardware accelerator": [
+     "Redirects from alternative names"
+    ],
+    "Deep Learning Accelerator": [
+     "Redirects to related topics"
+    ],
+    "Deep Learning Processor": [
+     "Redirects from moves"
+    ],
+    "Deep learning accelerator": [
+     "Redirects from alternative names"
+    ],
+    "Deep learning processor": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Graphcore IPU": [
+     "Redirects to sections"
+    ],
+    "Hardware accelerated neural network": [
+     "Redirects from alternative names"
+    ],
+    "Hardware accelerators for machine learning": [
+     "Redirects to related topics"
+    ],
+    "INPU": [],
+    "List of AI accelerators": [
+     "Redirects from moves"
+    ],
+    "MLPerf": [],
+    "Neural Processing Unit": [],
+    "Neural net accelerator": [
+     "Redirects from subtopics"
+    ],
+    "Neural network accelerator": [
+     "Redirects from alternative names"
+    ],
+    "Neural processing units": [
+     "Redirects from plurals"
+    ],
+    "Versatile Processor Unit": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Neural processing unit",
+   "wikidata": [
+    "neural processing unit",
+    "AI processor",
+    "AI coprocessor",
+    "deep learning processor",
+    "deep learning coprocessor",
+    "neural processor",
+    "tensor processing unit",
+    "TPU",
+    "neural network processor",
+    "NNP",
+    "intelligence processing unit",
+    "IPU",
+    "vision processing unit",
+    "VPU"
+   ]
+  },
+  "MMMU": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MMMU</b> (Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark) is a benchmark for evaluating multimodal large language models on tasks that require college-level subject knowledge and deliberate reasoning.",
+   "missing": false,
+   "qid": "Q141496376",
+   "redirects": {},
+   "title": "MMMU",
+   "wikidata": [
+    "Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark"
+   ]
+  },
+  "NAS Parallel Benchmarks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NAS Parallel Benchmarks</b> (<b>NPB</b>) are a set of benchmarks targeting performance evaluation of highly parallel supercomputers. They are developed and maintained by the NASA Advanced Supercomputing (NAS) Division (formerly the NASA Numerical Aerodynamic Simulation Program) based at the NASA Ames Research Center. NAS solicits performance results for NPB from all sources.",
+   "missing": false,
+   "qid": "Q4044819",
+   "redirects": {
+    "NAS Benchmarks": [],
+    "NAS benchmarking": [],
+    "NAS benchmarks": []
+   },
+   "title": "NAS Parallel Benchmarks",
+   "wikidata": []
+  },
+  "NBench": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NBench</b>, short for <b>Native mode Benchmark</b> and later known as <b>BYTEmark</b>, is a synthetic computing benchmark program developed in the mid-1990s by the now defunct BYTE magazine intended to measure a computer's CPU, FPU, and Memory System speed.",
+   "missing": false,
+   "qid": "Q6952883",
+   "redirects": {},
+   "title": "NBench",
+   "wikidata": []
+  },
+  "Novabench": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Novabench</b> is a computer benchmarking utility for Microsoft Windows, macOS, and Linux. The program tests the performance of computer components and assigns proprietary scores, with higher scores indicating better performance. An online repository is available where submitted scores can be compared. A user can create an account to keep all of their submitted scores in one place. The tool has been noted for its speed and simplicity.",
+   "missing": false,
+   "qid": "Q17082811",
+   "redirects": {},
+   "title": "Novabench",
+   "wikidata": []
+  },
+  "PCMark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PCMark</b> is a computer benchmark tool developed by UL (formerly Futuremark) for Microsoft Windows operating systems to test the performance of a PC at the system and component level. In most cases, the tests in PCMark are designed to represent typical home user workloads.  Running PCMark produces a score with higher numbers indicating better performance. Several versions of PCMark have been released. Scores cannot be compared across versions since each includes different tests.",
+   "missing": false,
+   "qid": "Q2471206",
+   "redirects": {
+    "Pcmark": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PCMark",
+   "wikidata": []
+  },
+  "POPLmark challenge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In programming language theory, the <b>POPLmark challenge</b> (from \"Principles of Programming Languages benchmark\", formerly <b>Mechanized Metatheory for the Masses!</b>) (Aydemir, 2005) is a set of benchmarks designed to evaluate the state of automated reasoning (or mechanization) in the metatheory of programming languages, and to stimulate discussion and collaboration among a diverse cross section of the formal methods community. Very loosely speaking, the challenge is about measurement of how well programs may be proven to match a specification of how they are intended to behave (and the many complex issues that this involves). The challenge was initially proposed by the members of the <i>PL club</i> at the University of Pennsylvania, in association with collaborators around the world. The <i>Workshop on Mechanized Metatheory</i> is the main meeting of researchers participating in the challenge.",
+   "missing": false,
+   "qid": "Q7120017",
+   "redirects": {
+    "POPLMARK": [],
+    "POPLmark": []
+   },
+   "title": "POPLmark challenge",
+   "wikidata": []
+  },
+  "Phoronix Test Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Phoronix Test Suite</b> (<b>PTS</b>) is a free and open-source benchmark software for Linux and other operating systems developed by Michael Larabel and Matthew Tippett.",
+   "missing": false,
+   "qid": "Q7187399",
+   "redirects": {
+    "Larabel": [],
+    "Michael Larabel": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "PTS Desktop Live": [],
+    "Phoronix": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Phoronix.com": []
+   },
+   "title": "Phoronix Test Suite",
+   "wikidata": []
+  },
+  "Prime95": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Prime95</b>, also distributed as the command-line utility <b>mprime</b> for FreeBSD, Linux, and macOS is a freeware application written by George Woltman. It is the official client of the Great Internet Mersenne Prime Search (GIMPS), a volunteer computing project dedicated to searching for Mersenne primes. It is also used in overclocking to test for system stability.",
+   "missing": false,
+   "qid": "Q1313004",
+   "redirects": {
+    "MPrime": [
+     "Redirects from merges"
+    ],
+    "Prime 95": []
+   },
+   "title": "Prime95",
+   "wikidata": [
+    "MPrime",
+    "mprime"
+   ]
+  },
+  "Princeton Application Repository for Shared-Memory Computers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Princeton Application Repository for Shared-Memory Computers</b> (PARSEC) is a benchmark suite composed of multi-threaded emerging workloads that is used to evaluate and develop next-generation chip-multiprocessors. It was collaboratively created by Intel and Princeton University to drive research efforts on future computer systems. Since its inception the benchmark suite has become a community project that is continued to be improved by a broad range of research institutions. PARSEC is freely available and is used for both academic and non-academic research.",
+   "missing": false,
+   "qid": "Q7244933",
+   "redirects": {
+    "PARSEC Benchmark Suite": []
+   },
+   "title": "Princeton Application Repository for Shared-Memory Computers",
+   "wikidata": []
+  },
+  "Rugg/Feldman benchmarks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Rugg/Feldman benchmarks</b> are a series of seven short BASIC programming language programs that are used to test the performance of BASIC implementations on various microcomputers. They were published by Tom Rugg and Phil Feldman in the June 1977 issue of the US computer magazine, <i>Kilobaud</i>.",
+   "missing": false,
+   "qid": "Q65043057",
+   "redirects": {
+    "PCW benchmarks": []
+   },
+   "title": "Rugg/Feldman benchmarks",
+   "wikidata": []
+  },
+  "SPECpower": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SPECpower_ssj2008</b> is the first industry-standard benchmark that evaluates the power and performance characteristics of volume server class computers. It is available from the Standard Performance Evaluation Corporation (SPEC). SPECpower_ssj2008 is SPEC's first attempt at defining server power measurement standards.  It was introduced in December, 2007.",
+   "missing": false,
+   "qid": "Q16976710",
+   "redirects": {
+    "SPECpower ssj2008": [],
+    "Specpower": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SPECpower",
+   "wikidata": []
+  },
+  "SPECvirt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SPECvirt_sc2010</b> is a computer benchmark that evaluates the performance of a server computer for virtualization. It is available from the Standard Performance Evaluation Corporation (SPEC). It was introduced in July, 2010.",
+   "missing": false,
+   "qid": "Q7392519",
+   "redirects": {},
+   "title": "SPECvirt",
+   "wikidata": []
+  },
+  "Server Efficiency Rating Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Server Efficiency Rating Tool (SERT)</b> is a performance analysis tool that is specifically designed to address the requirements of the Environmental Protection Agency's ENERGY STAR for Servers v2.0 specification.\nThe SERT Beta 1 was introduced in September, 2011.",
+   "missing": false,
+   "qid": "Q16944479",
+   "redirects": {},
+   "title": "Server Efficiency Rating Tool",
+   "wikidata": []
+  },
+  "Standard Performance Evaluation Corporation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Standard Performance Evaluation Corporation</b> (<b>SPEC</b>) is a non-profit consortium that establishes and maintains standardized benchmarks and performance evaluation tools for new generations of computing systems. SPEC was founded in 1988 and its membership comprises over 120 computer hardware and software vendors, educational institutions, research organizations, and government agencies internationally.",
+   "missing": false,
+   "qid": "Q654853",
+   "redirects": {
+    "CPU2006": [],
+    "Ksi2k": [],
+    "SPEC": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "SPEC CPU": [],
+    "SPEC CPU92": [],
+    "SPEC CPU95": [],
+    "SPEC SFS 1": [],
+    "SPEC XPC": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with history"
+    ],
+    "SPECjbb": [],
+    "SPECmark": [],
+    "SPECweb2005": [],
+    "SPECweb96": [],
+    "SPECweb97": [],
+    "Specmark": [],
+    "Standards Performance Evaluation Corporation": []
+   },
+   "title": "Standard Performance Evaluation Corporation",
+   "wikidata": [
+    "SPEC"
+   ]
+  },
+  "Super PI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Super PI</b> is a computer program that calculates pi to a specified number of digits after the decimal point—up to a maximum of 32 million. It uses the Gauss–Legendre algorithm and is a Windows port of the program used by Yasumasa Kanada in 1995 to compute pi to 2<sup>32</sup> digits.",
+   "missing": false,
+   "qid": "Q1786021",
+   "redirects": {
+    "Super Pi": [
+     "Redirects from other capitalisations"
+    ],
+    "Super pi": [
+     "Redirects from other capitalisations"
+    ],
+    "Super-PI": [],
+    "SuperPI": [],
+    "SuperPi": [],
+    "Superpi": []
+   },
+   "title": "Super PI",
+   "wikidata": []
+  },
+  "TPC-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TPC-C</b>, short for <b>Transaction Processing Performance Council Benchmark C</b>, is a benchmark used to compare the performance of online transaction processing (OLTP) systems. This industry standard was published in August 1992, and eventually replaced the earlier TPC-A, which was declared obsolete in 1995. It has undergone a number of changes to keep it relevant as computer performance grew by several orders of magnitude, with the current version as of 2021, 5.11, released in 2010. In 2006, a newer OLTP benchmark was added to the suite, TPC-E, but TPC-C remains in widespread use.",
+   "missing": false,
+   "qid": "Q109536144",
+   "redirects": {
+    "Transaction Processing Performance Council Benchmark C": []
+   },
+   "title": "TPC-C",
+   "wikidata": []
+  },
+  "TPC-W": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TPC-W</b> was a web server and database performance benchmark, proposed by Transaction Processing Performance Council.",
+   "missing": false,
+   "qid": "Q7671105",
+   "redirects": {},
+   "title": "TPC-W",
+   "wikidata": []
+  },
+  "The Computer Language Benchmarks Game": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>The Computer Language Benchmarks Game</b> (formerly called <b>The Great Computer Language Shootout</b>) is a free software project for comparing how a given subset of simple algorithms can be implemented in various popular programming languages.",
+   "missing": false,
+   "qid": "Q30596044",
+   "redirects": {
+    "Benchmarksgame": []
+   },
+   "title": "The Computer Language Benchmarks Game",
+   "wikidata": [
+    "The Great Computer Language Shootout"
+   ]
+  },
+  "Transaction Processing over XML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Transaction Processing over XML</b> (TPoX) is a computing benchmark for XML database systems. As a benchmark, TPoX is used for the performance testing of database management systems that are capable of storing, searching, modifying and retrieving XML data. The goal of TPoX is to allow database designers, developers and users to evaluate the performance of XML database features, such as the XML query languages XQuery and SQL/XML, XML storage, XML indexing, XML Schema support, XML updates, transaction processing and logging, and concurrency control. TPoX includes XML update tests based on the XQuery Update Facility.",
+   "missing": false,
+   "qid": "Q683516",
+   "redirects": {
+    "TPoX": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Transaction Processing over XML",
+   "wikidata": []
+  },
+  "Tsung": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tsung</b> (formerly known as <b>idx-Tsunami</b>) is a software load testing tool written in the Erlang language and distributed under the GPL license. It can currently stress test HTTP, WebDAV, LDAP, MySQL, PostgreSQL, SOAP and XMPP servers. Tsung can simulate hundreds of simultaneous users on a single system. It can also function in a clustered environment.",
+   "missing": false,
+   "qid": "Q4051849",
+   "redirects": {},
+   "title": "Tsung",
+   "wikidata": []
+  },
+  "Unigine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UNIGINE</b> is a proprietary cross-platform game engine developed by UNIGINE Company used in simulators, virtual reality systems, serious games and visualization. It supports OpenGL 4, Vulkan and DirectX 12.",
+   "missing": false,
+   "qid": "Q2564057",
+   "redirects": {
+    "UNIGINE Company": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Unigine Company": [
+     "Redirects from moves"
+    ],
+    "Unigine Corp": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Unigine",
+   "wikidata": []
+  },
+  "UserBenchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UserBenchmark</b> is a computer benchmarking website that provides users with performance scores for various hardware components. It offers user-submitted reviews and dedicated tools to evaluate and compare the performance of individual components based on system tests. Its controversial opinions and perceived biases in its computer hardware rankings against AMD products have drawn criticism in the tech press.",
+   "missing": false,
+   "qid": "Q131870661",
+   "redirects": {
+    "Userbenchmark": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "UserBenchmark",
+   "wikidata": []
+  },
+  "VMmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VMmark</b> is a freeware virtual machine benchmark software suite from VMware, Inc.  The suite measures the performance of virtualized servers while running under load on a set of physical hardware.  VMmark was independently developed by VMware.",
+   "missing": false,
+   "qid": "Q7907328",
+   "redirects": {
+    "VMMark": [
+     "Redirects from other capitalisations"
+    ],
+    "VMware VMmark": [],
+    "Vmmark": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "VMmark",
+   "wikidata": []
+  },
+  "Whetstone (benchmark)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Whetstone benchmark</b> is a synthetic benchmark for evaluating the performance of computers. It was first written in ALGOL 60 in 1972 at the Technical Support Unit (TSU) of the Department of Trade and Industry (later part of the Central Computer and Telecommunications Agency (CCTA)) in the United Kingdom. It was derived from statistics on program behaviour gathered on the KDF9 computer at the National Physical Laboratory (NPL), using a modified version of its Whetstone ALGOL 60 compiler. The workload on the machine was represented as a set of frequencies of execution of the 124 instructions of the Whetstone Code. The Whetstone Compiler was built at the Atomic Power Division of the English Electric Company in Whetstone, Leicestershire, England, hence its name. Dr. B.A. Wichman at NPL produced a set of 42 simple ALGOL 60 statements, which in a suitable combination matched the execution statistics.",
+   "missing": false,
+   "qid": "Q608140",
+   "redirects": {
+    "KWIPS": [],
+    "KWips": [],
+    "MWIPS": [],
+    "Whetstone benchmark": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Whetstone (benchmark)",
+   "wikidata": []
+  },
+  "Windows System Assessment Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Windows System Assessment Tool</b> (<b>WinSAT</b>) is a module of Microsoft Windows Vista, Windows 7, Windows 8, Windows 8.1, Windows 10, and Windows 11 that is available in the Control Panel under <i>Performance Information and Tools</i> (except in Windows 8.1, Windows 10, and Windows 11). It measures various performance characteristics and capabilities of the hardware it is running on and reports them as a <b>Windows Experience Index</b> (<b>WEI</b>) score. The WEI includes five subscores: processor, memory, 2D graphics, 3D graphics, and disk; the basescore is equal to the lowest of the subscores and is not an average of the subscores. WinSAT reports WEI scores on a scale from 1.0 to 5.9 for Windows Vista, 7.9 for Windows 7, and 9.9 for Windows 8, Windows 8.1, Windows 10, and Windows 11.",
+   "missing": false,
+   "qid": "Q1193278",
+   "redirects": {
+    "WEI score": [],
+    "WinSAT": [],
+    "Windows Experience": [
+     "Redirects from technical names"
+    ],
+    "Windows Experience Index": [],
+    "Winsat": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Windows System Assessment Tool",
+   "wikidata": [
+    "WinSAT"
+   ]
+  },
+  "WorldBench": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<i><b>WorldBench</b></i> is a Windows benchmark\ntool offered by PC World Labs since 2000. The PC World Test Center uses this same tool every month to test contenders for PC World's Top Desktop PCs and Top Notebook PCs charts. WorldBench is also used in conjunction with other tests to evaluate Top Graphics Boards, Top Hard Drives, and other product categories.",
+   "missing": false,
+   "qid": "Q8035289",
+   "redirects": {
+    "Worldbench": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "WorldBench",
+   "wikidata": []
+  },
+  "Y-cruncher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>y-cruncher</b> is a computer program used for the calculation of some mathematical constant with theoretical accuracy limited only by computing time and available storage space. It was originally developed to calculate the Euler-Mascheroni constant 𝛾; the y is derived from it in the name.",
+   "missing": false,
+   "qid": "Q97176725",
+   "redirects": {},
+   "title": "Y-cruncher",
+   "wikidata": [
+    "y-cruncher - A Multi-Threaded Pi-Program"
+   ]
   }
  },
  "names": {
+  "3DMark Vantage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "3DMark"
+  },
+  "Ahl's Simple Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BigANN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CPU2006": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard Performance Evaluation Corporation"
+  },
+  "Computational Intensive Workload": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Commercial Processing Workload"
+  },
+  "DaCapo Benchmark Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "David Ahl's benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Creative Computing Benchmark"
+  },
+  "ECI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ECI"
+  },
+  "Geekbench ML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Geeks3D GpuTest": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -19,9 +1076,289 @@
    "redirect": false,
    "to": null
   },
+  "Google Octane": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grinder": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Grinder"
+  },
+  "HPCC Challenge Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HPC Challenge Benchmark"
+  },
+  "IBM iSeries benchmarks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Commercial Processing Workload"
+  },
   "IOZone Filesystem Benchmark": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jakarta jmeter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache JMeter"
+  },
+  "KWips": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Whetstone (benchmark)"
+  },
+  "Ksi2k": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard Performance Evaluation Corporation"
+  },
+  "Larabel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phoronix Test Suite"
+  },
+  "MWIPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Whetstone (benchmark)"
+  },
+  "Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mechanized Metatheory for the Masses!": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Micro Focus LoadRunner": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NAS benchmarking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NAS Parallel Benchmarks"
+  },
+  "NIST FRVT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Native mode Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OSB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "OSB"
+  },
+  "OpenText LoadRunner": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PARSEC Benchmark Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Princeton Application Repository for Shared-Memory Computers"
+  },
+  "PTS Desktop Live": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phoronix Test Suite"
+  },
+  "Primate Labs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Geekbench"
+  },
+  "Rmax": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "R max"
+  },
+  "SPEC SFS 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard Performance Evaluation Corporation"
+  },
+  "SPECpower ssj2008": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPECpower"
+  },
+  "SPECvirt_sc2010": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SPECweb2005": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard Performance Evaluation Corporation"
+  },
+  "SPECweb96": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard Performance Evaluation Corporation"
+  },
+  "SPECweb97": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard Performance Evaluation Corporation"
+  },
+  "Specmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard Performance Evaluation Corporation"
+  },
+  "The Great Computer Language Shootout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Transaction Processing Performance Council Benchmark C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TPC-C"
+  },
+  "VMware VMmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VMmark"
+  },
+  "WEI": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Wei"
+  },
+  "WEI score": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows System Assessment Tool"
+  },
+  "Windows Experience": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from technical names"
+   ],
+   "redirect": true,
+   "to": "Windows System Assessment Tool"
+  },
+  "Windows Experience Index": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows System Assessment Tool"
+  },
+  "Yandex Phantom": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "benchmark": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Benchmark"
+  },
+  "idx-Tsunami": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "y-cruncher - A Multi-Threaded Pi-Program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null

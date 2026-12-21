@@ -1,0 +1,1093 @@
+{
+ "articles": {
+  ".NET Persistence API": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>.NET Persistence API</b>, also referred to as <b>NPA</b>, is a persistence and object–relational mapping (ORM) specification for the .NET framework.",
+   "missing": false,
+   "qid": "Q4545415",
+   "redirects": {
+    "NPersistence": []
+   },
+   "title": ".NET Persistence API",
+   "wikidata": []
+  },
+  "Active record pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>active record pattern</b> is an architectural pattern. It is found in software that stores in-memory object data in relational databases. It was named by Martin Fowler in his 2003 book <i>Patterns of Enterprise Application Architecture</i>. The interface of an object conforming to this pattern would include functions such as Insert, Update, and Delete, plus properties that correspond more or less directly to the columns in the underlying database table.",
+   "missing": false,
+   "qid": "Q344181",
+   "redirects": {
+    "Active Record": [],
+    "Active Record Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Active record": [],
+    "Active record Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Active record design pattern": [],
+    "ActiveRecord": [],
+    "ActiveRecord (Castle)": [],
+    "ActiveRecord (Rails)": [],
+    "Architectural pattern, Active Record": [],
+    "Castle ActiveRecord": [],
+    "PHP ActiveRecord": []
+   },
+   "title": "Active record pattern",
+   "wikidata": [
+    "active record"
+   ]
+  },
+  "Apache OJB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Apache ObJectRelationalBridge</b> (<b>OJB</b>) is an Object/Relational mapping tool that allows transparent persistence for Java Objects against relational databases. It was released on April 6, 2005.",
+   "missing": false,
+   "qid": "Q7081599",
+   "redirects": {
+    "Apache OJB (retired)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Apache ObJectRelationalBridge": [],
+    "OJB": [
+     "Redirects from moves"
+    ],
+    "ObJectRelationalBridge": [],
+    "Object Relational Bridge": [],
+    "Ojb": []
+   },
+   "title": "Apache OJB",
+   "wikidata": []
+  },
+  "Apache OpenJPA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OpenJPA</b> is an open source implementation of the Java Persistence API specification. It is an object-relational mapping (ORM) solution for the Java language, which simplifies storing objects in databases. It is open-source software distributed under the Apache License 2.0.",
+   "missing": false,
+   "qid": "Q773193",
+   "redirects": {
+    "OpenJPA": []
+   },
+   "title": "Apache OpenJPA",
+   "wikidata": []
+  },
+  "Core Data": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Core Data</b> is an object graph and persistence framework provided by Apple in the macOS and iOS operating systems. It was introduced in Mac OS X 10.4 Tiger and iOS with iPhone SDK 3.0. It allows data organized by the relational entity–attribute model to be serialized into XML, binary, or SQLite stores. The data can be manipulated using higher level objects representing entities and their relationships. Core Data manages the serialized version, providing object lifecycle and object graph management, including persistence. Core Data interfaces directly with SQLite, insulating the developer from the underlying SQL.",
+   "missing": false,
+   "qid": "Q2146830",
+   "redirects": {
+    "CoreData": []
+   },
+   "title": "Core Data",
+   "wikidata": []
+  },
+  "Data mapper pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, the <b>data mapper pattern</b> is an architectural pattern. It was named by Martin Fowler in his 2003 book <i>Patterns of Enterprise Application Architecture</i>. The interface of an object conforming to this pattern would include functions such as Create, Read, Update, and Delete, that operate on objects that represent domain entity types in a data store.",
+   "missing": false,
+   "qid": "Q5227311",
+   "redirects": {
+    "Datamapper": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Data mapper pattern",
+   "wikidata": []
+  },
+  "DataNucleus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DataNucleus</b> (formerly known as Java Persistent Objects <b>JPOX</b>) is an open source project (under the Apache 2 license) which provides software products around data management in Java. The DataNucleus project started in 2008 (the JPOX project started in 2003 and was relaunched as DataNucleus in 2008 with broader scope).",
+   "missing": false,
+   "qid": "Q1172181",
+   "redirects": {
+    "Datanucleus": [
+     "Redirects from other capitalisations"
+    ],
+    "JPOX": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "DataNucleus",
+   "wikidata": []
+  },
+  "Ebean": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ebean</b> is an object–relational mapping product written in Java. It is designed to be simpler to use and understand than JPA (Java Persistence API) or JDO (Java Data Objects) products.",
+   "missing": false,
+   "qid": "Q5331584",
+   "redirects": {},
+   "title": "Ebean",
+   "wikidata": []
+  },
+  "EclipseLink": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>EclipseLink</b> is the open source Eclipse Persistence Services Project from the Eclipse Foundation. The software provides an extensible framework that allows Java developers to interact with various data services, including databases, web services, Object XML mapping (OXM), and enterprise information systems (EIS). EclipseLink supports a number of persistence standards including:",
+   "missing": false,
+   "qid": "Q897058",
+   "redirects": {},
+   "title": "EclipseLink",
+   "wikidata": [
+    "EclipseLink Project"
+   ]
+  },
+  "Entity Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Entity Framework</b> (<b>EF</b>) is an open source object–relational mapping (ORM) framework for ADO.NET. It was originally shipped as an integral part of .NET Framework, however starting with Entity Framework version 6.0 it has been delivered separately from the .NET Framework.",
+   "missing": false,
+   "qid": "Q851939",
+   "redirects": {
+    ".csdl": [],
+    ".msl": [],
+    ".ssdl": [],
+    "ADO.NET Entity Framework": [],
+    "EF Core": [],
+    "Entity Data Model": [
+     "Redirects to sections"
+    ],
+    "Entity Framework Core": [],
+    "Entity SQL": [],
+    "Entity framework": [
+     "Redirects from other capitalisations"
+    ],
+    "Entity framework extensions": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "EntityFramework": [],
+    "LINQ to Entities": []
+   },
+   "title": "Entity Framework",
+   "wikidata": [
+    "ADO.NET Entity Framework",
+    "EF"
+   ]
+  },
+  "Hibernate (framework)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hibernate ORM</b> (or simply <b>Hibernate</b>) is an object–relational mapping tool for the Java programming language. It provides a framework for mapping an object-oriented domain model to a relational database. Hibernate handles object–relational impedance mismatch problems by replacing direct, persistent database accesses with high-level object handling functions.",
+   "missing": false,
+   "qid": "Q747866",
+   "redirects": {
+    "Hibernate (Java)": [
+     "Redirects from moves"
+    ],
+    "Hibernate (java)": [
+     "Redirects from other capitalisations"
+    ],
+    "Hibernate (software)": [],
+    "Hibernate Core": [
+     "Redirects from alternative names"
+    ],
+    "Hibernate OGM": [],
+    "Hibernate Query Language": [],
+    "Hibernate search": [],
+    "Hibernate.org": [],
+    "Hibernet": []
+   },
+   "title": "Hibernate (framework)",
+   "wikidata": []
+  },
+  "Jakarta Persistence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jakarta Persistence</b>, also known as <b>JPA</b> (abbreviated from the former name <b>Java Persistence API</b>) is a Jakarta EE application programming interface specification that describes the management of relational data in enterprise Java applications.",
+   "missing": false,
+   "qid": "Q908660",
+   "redirects": {
+    "Java Persistence API": [
+     "Redirects from former names",
+     "Redirects from moves"
+    ],
+    "Java persistence api": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Jakarta Persistence",
+   "wikidata": [
+    "JPA",
+    "Java Persistence API"
+   ]
+  },
+  "Ming dynasty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Ming dynasty</b>, officially the <b>Great Ming</b>, was an imperial dynasty of China that ruled from 1368 to 1644, following the collapse of the Mongol-led Yuan dynasty. The Ming was the last imperial dynasty of China ruled by the Han people, the majority ethnic group in China. Although the primary capital of Beijing fell in 1644 to a rebellion led by Li Zicheng (who established the short-lived Shun dynasty), numerous rump regimes ruled by remnants of the Ming imperial family, collectively called the Southern Ming, survived until 1662.",
+   "missing": false,
+   "qid": "Q9903",
+   "redirects": {
+    "Capitals of the Ming Dynasty": [],
+    "Chen Jianhu": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "China under Ming Dynasty rule": [],
+    "Code of the Great Ming": [],
+    "Decline of Ming": [],
+    "Decline of the Ming Dynasty": [],
+    "Empire of the Great Ming": [],
+    "Eunuchs during the Ming Dynasty": [],
+    "Great Ming": [],
+    "Great Ming Empire": [],
+    "Great ming": [],
+    "Growth of the Ming Dynasty": [],
+    "Li Tianbao": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Li Zhen (Taoist)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Ming": [
+     "Redirects from moves",
+     "Redirects from short names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Ming (Chinese name)": [],
+    "Ming Chao": [],
+    "Ming China": [],
+    "Ming Chinese": [],
+    "Ming Dai": [],
+    "Ming Dynasty": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Ming Dynasty China": [],
+    "Ming Dynasty Navy": [],
+    "Ming Dynasty of China": [],
+    "Ming Empire": [],
+    "Ming Gap": [],
+    "Ming empire": [],
+    "Ming era": [],
+    "Ming period": [],
+    "Ming-ch'ao": [],
+    "Ming-dynasty": [],
+    "Ming-era": [
+     "Redirects from adjectives",
+     "Redirects from phrases"
+    ],
+    "Minh dynasty": [],
+    "Míng": [],
+    "Míng Dynasty": [
+     "Redirects from titles with diacritics"
+    ],
+    "Míng dynasty": [],
+    "Philosophy in the Ming dynasty": [
+     "Redirects to sections"
+    ],
+    "Science and technology of the Ming dynasty": [
+     "Redirects to sections"
+    ],
+    "The Great Ming": [],
+    "The Ming Dynasty": [],
+    "The Ming dynasty": [],
+    "The great ming": [],
+    "Transition from Yuan to Ming": [],
+    "大明": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms"
+    ],
+    "明": [],
+    "明朝": [
+     "Redirects from Chinese-language terms",
+     "Redirects to undetermined-language terms"
+    ]
+   },
+   "title": "Ming dynasty",
+   "wikidata": [
+    "Empire of the Great Ming",
+    "Ming China",
+    "Ming Empire",
+    "Ming imperium",
+    "Ming-era",
+    "Ming era",
+    "Ming period",
+    "Great Ming",
+    "Ming"
+   ]
+  },
+  "Mongoose": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>mongoose</b> is a small terrestrial carnivorous mammal belonging to the family <b>Herpestidae</b>. This family has two subfamilies, the <b>Herpestinae</b> and the <b>Mungotinae</b>. The Herpestinae is composed of 23 living species that are native to southern Europe, Africa and Asia, whereas the Mungotinae comprises 11 species native to Africa. The Herpestidae originated about <span>21.8 ± 3.6 million years ago</span> in the Early Miocene and genetically diverged into two main lineages between 19.1 and <span>18.5 ± 3.5 million years ago</span>. There is a large introduced population on the islands of Hawaii. Mongoose diets are varied but consist of mainly insects, rodents, reptiles and birds.",
+   "missing": false,
+   "qid": "Q80479",
+   "redirects": {
+    "Cultural depictions of mongooses": [
+     "Redirects to sections"
+    ],
+    "Herpestid": [],
+    "Herpestidae": [
+     "Redirects from moves",
+     "Redirects from scientific names of mammals"
+    ],
+    "Herpestinae": [
+     "Redirects from scientific names of mammals",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Keeri (animal)": [],
+    "Mongander": [],
+    "Mongeese": [
+     "Redirects from plurals"
+    ],
+    "Mongeeses": [],
+    "Mongooses": [
+     "Redirects from plurals"
+    ],
+    "Mongooses in popular culture": [],
+    "Mungoose": [
+     "Redirects from alternative spellings"
+    ],
+    "Mungotinae": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from scientific names of mammals",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Polygoose": []
+   },
+   "title": "Mongoose",
+   "wikidata": [
+    "mongoose family",
+    "mongooses",
+    "herpestids",
+    "herpestid"
+   ]
+  },
+  "NHibernate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>NHibernate</b> is a port of the Hibernate object–relational mapping (ORM) framework for the Microsoft .NET platform. It provides a framework for mapping an object-oriented domain model to a traditional relational database. It is used to map an object-oriented domain model to a relational database, aiming to reduce the amount of manual coding required for data persistence. NHibernate is free and open-source software, distributed under the GNU Lesser General Public License.",
+   "missing": false,
+   "qid": "Q1213732",
+   "redirects": {
+    "Nhibernate": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NHibernate",
+   "wikidata": []
+  },
+  "Oracle TopLink": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oracle TopLink</b> is a mapping and persistence framework for Java developers. TopLink is produced by Oracle and is a part of Oracle's OracleAS, WebLogic, and OC4J servers. It is an object-persistence and object-transformation framework. TopLink provides development tools and run-time functionalities that ease the development process and help increase functionality. Persistent object-oriented data is stored in relational databases which helps build high-performance applications. Storing data in either XML (Extensible Markup Language) or relational databases is made possible by transforming it from object-oriented data.",
+   "missing": false,
+   "qid": "Q28956371",
+   "redirects": {
+    "TopLink": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Toplink": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Oracle TopLink",
+   "wikidata": []
+  },
+  "Public speaking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Public speaking</b>, or <b>oratory</b>, is the delivery of a <b>speech</b> (sometimes called an <b>oration</b>) to a live audience. Throughout history, public speaking has held significant cultural, religious, and political importance, emphasizing the necessity of effective rhetorical skills. It allows individuals to connect with a group of people to discuss any topic. The goal of a public speaker may be to educate, teach, or influence an audience. Public speakers often utilize visuals such as slideshows, images, and short videos to enhance audience understanding.",
+   "missing": false,
+   "qid": "Q18342738",
+   "redirects": {
+    "After dinner speech": [],
+    "After-dinner speaker": [],
+    "After-dinner speech": [],
+    "Ancient Greek oratory": [
+     "Redirects to sections"
+    ],
+    "Applause line": [],
+    "Ars oratoria": [],
+    "Elements of public speaking": [],
+    "Forensics (public speaking)": [],
+    "Guest speaker": [],
+    "List of orators": [],
+    "Oral presentation": [],
+    "Orate": [],
+    "Orateur": [],
+    "Orateurs": [],
+    "Oration": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Orations": [],
+    "Oratist": [],
+    "Orator": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from common nouns",
+     "Redirects from merges"
+    ],
+    "Oratorical": [],
+    "Oratoricals": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Oratories": [],
+    "Orators": [
+     "Redirects from plurals"
+    ],
+    "Oratory (speaking)": [],
+    "Oratory (speech)": [],
+    "Oratory art": [],
+    "Oratory speech": [],
+    "Public Speaker": [
+     "Redirects from other capitalisations"
+    ],
+    "Public Speaking": [
+     "Redirects from miscapitalisations"
+    ],
+    "Public speaker": [
+     "Redirects from alternative names",
+     "Redirects from related words",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Public speakers": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Public speech": [],
+    "Public speeches": [],
+    "Pulpit orator": [],
+    "Sacred orator": [],
+    "Speaking engagement": [
+     "Redirects from related words"
+    ],
+    "Speaking engagements": [],
+    "Speaking in public": [],
+    "Speaking with confidence": [],
+    "Speech (public address)": [],
+    "Speech maker": [],
+    "Speech makers": [],
+    "Speech making": [],
+    "Speech-maker": [],
+    "Speech-makers": [],
+    "Speech-making": [],
+    "Speechmaker": [],
+    "Speechmakers": [],
+    "Speechmaking": [],
+    "Types of speeches": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Public speaking",
+   "wikidata": [
+    "public address",
+    "oratory"
+   ]
+  },
+  "Reform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Reform</b> refers to the improvement or amendment of what is wrong, corrupt, unsatisfactory, etc. The modern usage of the word emerged in the late 18th century and is believed to have originated from Christopher Wyvill's Association movement, which identified \"Parliamentary Reform\" as its primary aim. Reform is generally regarded as antithetical to revolution.",
+   "missing": false,
+   "qid": "Q900406",
+   "redirects": {
+    "Policy reform": [],
+    "Political reform": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Political reformer": [],
+    "Reforming processes": [],
+    "Reforms": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Reform",
+   "wikidata": [
+    "reforms"
+   ]
+  },
+  "SQLAlchemy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SQLAlchemy</b> is an open-source Python library that provides an SQL toolkit (called \"SQLAlchemy Core\") and an object–relational mapper (ORM) for database interactions. It allows developers to work with databases using Python objects, enabling efficient and flexible database access.",
+   "missing": false,
+   "qid": "Q1092514",
+   "redirects": {
+    "SQL Alchemy": [],
+    "Sql alchemy": [],
+    "Sqlalchemy": []
+   },
+   "title": "SQLAlchemy",
+   "wikidata": [
+    "sqlalchemy"
+   ]
+  },
+  "Storm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>storm</b> is any disturbed state of the natural environment or the atmosphere of an astronomical body. It may be marked by significant disruptions to normal conditions such as strong winds (tropical cyclones, tornadoes, dust storms), thunder and lightning (a thunderstorm), or heavy precipitation (snowstorm, rainstorm, ice storm), among other forms of severe weather.",
+   "missing": false,
+   "qid": "Q81054",
+   "redirects": {
+    "Alternative versions of Storm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Coastal storm": [],
+    "Storm damage": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Storm system": [],
+    "Storms": [
+     "Redirects from plurals"
+    ],
+    "Wind storm": [],
+    "Windstorm": [
+     "Redirects mentioned in hatnotes"
+    ]
+   },
+   "title": "Storm",
+   "wikidata": []
+  },
+  "WebObjects": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WebObjects</b> is a discontinued Java web application server and a server-based web application framework originally developed by NeXT Software, Inc.",
+   "missing": false,
+   "qid": "Q1928563",
+   "redirects": {
+    "Project Wonder": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "WebScript": [],
+    "Webobjects": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "WebObjects",
+   "wikidata": []
+  }
+ },
+ "names": {
+  ".csdl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity Framework"
+  },
+  ".msl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity Framework"
+  },
+  ".ssdl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity Framework"
+  },
+  "ADO.NET Entity Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity Framework"
+  },
+  "Apache ObJectRelationalBridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache OJB"
+  },
+  "Capitals of the Ming Dynasty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Chen Jianhu": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "China under Ming Dynasty rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Coastal storm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Storm"
+  },
+  "Code of the Great Ming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Common Lisp SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Decline of Ming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Decline of the Ming Dynasty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "EclipseLink Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Empire of the Great Ming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Entity SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity Framework"
+  },
+  "Eunuchs during the Ming Dynasty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Great Ming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Great Ming Empire": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Growth of the Ming Dynasty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Herpestidae": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from scientific names of mammals"
+   ],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "Herpestinae": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from scientific names of mammals",
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "Hibernate Core": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hibernate (framework)"
+  },
+  "Hibernate OGM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hibernate (framework)"
+  },
+  "Hibernate Query Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hibernate (framework)"
+  },
+  "Hibernate search": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hibernate (framework)"
+  },
+  "Hibernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hibernate (framework)"
+  },
+  "JPOX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "DataNucleus"
+  },
+  "Keeri": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Keeri"
+  },
+  "LINQ to Entities": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity Framework"
+  },
+  "Li Tianbao": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Li Zhen": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Li Zhen"
+  },
+  "Ming Chao": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming China": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming Chinese": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming Dai": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming Dynasty China": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming Dynasty Navy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming Dynasty of China": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming Empire": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming Gap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming imperium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ming period": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Ming-era": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from adjectives",
+    "Redirects from phrases"
+   ],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Minh dynasty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Mongander": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "Mongeeses": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "Mongooses in popular culture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "Mungoose": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "Mungotinae": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from scientific names of mammals",
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "NPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NPA"
+  },
+  "NPersistence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": ".NET Persistence API"
+  },
+  "Object Relational Bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache OJB"
+  },
+  "Objection": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Objection"
+  },
+  "Policy reform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reform"
+  },
+  "Political reform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Reform"
+  },
+  "Political reformer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reform"
+  },
+  "Polygoose": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "Reforming processes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reform"
+  },
+  "Storm system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Storm"
+  },
+  "The Ming Dynasty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "The great ming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "Transition from Yuan to Ming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ming dynasty"
+  },
+  "WebScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebObjects"
+  },
+  "Windstorm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Storm"
+  },
+  "herpestid": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mongoose"
+  },
+  "herpestids": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mongoose family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "web2py DAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

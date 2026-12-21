@@ -1,5 +1,243 @@
 {
- "articles": {},
+ "articles": {
+  "CNAME record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>CNAME record</b> is a resource record type in the Domain Name System (DNS) that maps one domain name (the alias) to another (the canonical name).",
+   "missing": false,
+   "qid": "Q201911",
+   "redirects": {
+    "ANAME": [],
+    "CNAME": [
+     "Redirects from short names"
+    ],
+    "CName Record": [
+     "Redirects from other capitalisations"
+    ],
+    "Canonical Name record": [
+     "Redirects from other capitalisations"
+    ],
+    "Canonical domain name": [],
+    "Canonical name": [
+     "Redirects from short names"
+    ],
+    "Canonical name record": [
+     "Redirects from long names"
+    ],
+    "Cname": [],
+    "Cname record": [
+     "Redirects from other capitalisations"
+    ],
+    "DNAME": [],
+    "DNAME record": [],
+    "DNAME records": [],
+    "DNS alias": [],
+    "Domain name alias": []
+   },
+   "title": "CNAME record",
+   "wikidata": [
+    "Canonical Name record",
+    "CNAME"
+   ]
+  },
+  "DNS Certification Authority Authorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DNS Certification Authority Authorization</b> (<b>CAA</b>) is an Internet security policy mechanism for domain name registrants to indicate to certificate authorities whether they are authorized to issue digital certificates for a particular internet domain name. Registrants publish a \"CAA\" Domain Name System (DNS) resource record, which compliant certificate authorities verify before issuing digital certificates.",
+   "missing": false,
+   "qid": "Q20707880",
+   "redirects": {
+    "CAA record": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Certificate Authority Authorization": [],
+    "Certification Authority Authorization": [
+     "Redirects from short names"
+    ],
+    "DNS CAA": []
+   },
+   "title": "DNS Certification Authority Authorization",
+   "wikidata": [
+    "DNS Certification Authority Authorization"
+   ]
+  },
+  "DNS-based Authentication of Named Entities": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DNS-based Authentication of Named Entities</b> (<b>DANE</b>) is an Internet security protocol to allow X.509 digital certificates, commonly used for Transport Layer Security (TLS), to be bound to domain names using Domain Name System Security Extensions (DNSSEC).",
+   "missing": false,
+   "qid": "Q4036847",
+   "redirects": {
+    "TLSA": []
+   },
+   "title": "DNS-based Authentication of Named Entities",
+   "wikidata": [
+    "DANE"
+   ]
+  },
+  "MX record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A  <b>mail exchanger record</b> (<b>MX record</b>) specifies the mail server responsible for accepting email messages on behalf of a domain name. It is a resource record in the Domain Name System (DNS). It is possible to configure several MX records, typically pointing to an array of mail servers for load balancing and redundancy.",
+   "missing": false,
+   "qid": "Q1088528",
+   "redirects": {
+    "Backup MX record": [],
+    "MX Record": [
+     "Redirects from other capitalisations"
+    ],
+    "MX Records": [],
+    "MX entry": [],
+    "MX records": [],
+    "Mail exchanger record": [
+     "Redirects from long names"
+    ],
+    "Mx record": [
+     "Redirects from other capitalisations"
+    ],
+    "Mx records": [],
+    "Reverse MX": []
+   },
+   "title": "MX record",
+   "wikidata": [
+    "MX record"
+   ]
+  },
+  "NAPTR record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Name Authority Pointer</b> (<b>NAPTR</b>) is a type of resource record in the Domain Name System of the Internet.",
+   "missing": false,
+   "qid": "Q1362540",
+   "redirects": {
+    "NAPTR": []
+   },
+   "title": "NAPTR record",
+   "wikidata": [
+    "NAPTR record"
+   ]
+  },
+  "SOA record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>start of authority record</b> (abbreviated as <b>SOA record</b>) is a type of resource record in the Domain Name System (DNS) containing administrative information about the zone, especially regarding zone transfers. The SOA record format is specified in RFC 1035.",
+   "missing": false,
+   "qid": "Q1477730",
+   "redirects": {
+    "SOA Record": [
+     "Redirects from miscapitalisations"
+    ],
+    "SOA Resource Record": [
+     "Redirects from moves"
+    ],
+    "Start of Authority": [],
+    "Start of authority": []
+   },
+   "title": "SOA record",
+   "wikidata": [
+    "SOA record"
+   ]
+  },
+  "SRV record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Service record</b> (<b>SRV record</b>) is a specification of data in the Domain Name System defining the location, i.e., the hostname and port number, of servers for specified services. It is defined in RFC 2782, and its type code is 33. Some Internet protocols such as the Session Initiation Protocol (SIP) and the Extensible Messaging and Presence Protocol (XMPP) often require SRV support by network elements.",
+   "missing": false,
+   "qid": "Q1411974",
+   "redirects": {
+    "Dns srv": [],
+    "SRV Record": [
+     "Redirects from other capitalisations"
+    ],
+    "SRV Records": [],
+    "SRV records": [],
+    "SRV resource record": [],
+    "Srv record": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SRV record",
+   "wikidata": [
+    "SRV record",
+    "service locator record"
+   ]
+  },
+  "SSHFP record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Secure Shell fingerprint record</b> (abbreviated as <b>SSHFP record</b>) is a type of resource record in the Domain Name System (DNS) which identifies SSH keys that are associated with a host name. The acquisition of an SSHFP record needs to be secured with a mechanism such as DNSSEC for a chain of trust to be established.",
+   "missing": false,
+   "qid": "Q2207849",
+   "redirects": {
+    "SSHFP": [],
+    "SSHFP Resource Record": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SSHFP record",
+   "wikidata": [
+    "SSHFP record",
+    "SSH Public Key Fingerprint record"
+   ]
+  },
+  "Sender Policy Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sender Policy Framework</b> (<b>SPF</b>) is an email authentication method that allows checking whether the sending mail server is authorized to originate mail from the email sender's domain. This authentication only applies to the email sender listed in the \"envelope from\" field during the initial SMTP connection. If the email is bounced, a message is sent to this address, and for downstream transmission it typically appears in the \"Return-Path\" header. To authenticate the email address which is actually visible to recipients on the \"From:\" line, other technologies, such as DMARC, must be used. Forgery of this address is known as email spoofing, and is often used in phishing and email spam.",
+   "missing": false,
+   "qid": "Q1569151",
+   "redirects": {
+    "SPF record": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from initialisms"
+    ],
+    "Sender Permitted From": [],
+    "Sender Policy Framework record": [
+     "Redirects from more specific names"
+    ],
+    "Sender policy framework": [
+     "Redirects from other capitalisations"
+    ],
+    "Spf1": []
+   },
+   "title": "Sender Policy Framework",
+   "wikidata": [
+    "SPF",
+    "Sender Permitted From"
+   ]
+  },
+  "TSIG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TSIG</b> (<b>transaction signature</b>) is a  computer-networking protocol defined\nin RFC 2845. Primarily it enables the Domain Name System (DNS) to authenticate updates to a DNS database. It is most commonly used to update Dynamic DNS or a secondary/slave DNS server. TSIG uses shared secret keys and one-way hashing to provide a cryptographically secure means of authenticating each endpoint of a connection as being allowed to make or respond to a DNS update.",
+   "missing": false,
+   "qid": "Q350772",
+   "redirects": {},
+   "title": "TSIG",
+   "wikidata": [
+    "TSIG record"
+   ]
+  },
+  "TXT record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>TXT record</b> (short for <b>text record</b>) is a type of resource record in the Domain Name System (DNS) used to provide the ability to associate arbitrary text with a host or other name, such as human readable information about a server, network, data center, or other accounting information.",
+   "missing": false,
+   "qid": "Q2386111",
+   "redirects": {
+    "Dns txt": [],
+    "TXT Record": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "TXT record",
+   "wikidata": [
+    "TXT string",
+    "text string",
+    "text record"
+   ]
+  }
+ },
  "names": {
   "AAAA": {
    "disambiguation": true,
@@ -7,6 +245,296 @@
    "rcats": [],
    "redirect": false,
    "to": "AAAA"
+  },
+  "ANAME": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CNAME record"
+  },
+  "ATM address": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Application Visibility and Control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Backup MX record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MX record"
+  },
+  "Canonical domain name": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CNAME record"
+  },
+  "Certificate Authority Authorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DNS Certification Authority Authorization"
+  },
+  "DNS CAA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DNS Certification Authority Authorization"
+  },
+  "DNS alias": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CNAME record"
+  },
+  "Digital Object Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Digital identity"
+  },
+  "Dns srv": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SRV record"
+  },
+  "Dns txt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TXT record"
+  },
+  "Domain name alias": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CNAME record"
+  },
+  "MX entry": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MX record"
+  },
+  "NSAP pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Name Authority Pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NetBIOS Statistics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NetBIOS name service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Network Service Access Point pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Next domain": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Reverse MX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MX record"
+  },
+  "S/MIME certificate association": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SOA Resource Record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "SOA record"
+  },
+  "SRV resource record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SRV record"
+  },
+  "SSH Public Key Fingerprint record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSHFP Resource Record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "SSHFP record"
+  },
+  "Secure Shell fingerprint record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sender Permitted From": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sender Policy Framework"
+  },
+  "Sender Policy Framework record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from more specific names"
+   ],
+   "redirect": true,
+   "to": "Sender Policy Framework"
+  },
+  "TSIG record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TXT string": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "X.400 mapping information": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "address prefix list": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "child DNSKEY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "geographical position": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Geographic coordinate system"
+  },
+  "key exchanger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "locator pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mail exchanger record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "MX record"
+  },
+  "network service access point": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "service locator record": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "text string": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "String (computer science)"
   }
  }
 }

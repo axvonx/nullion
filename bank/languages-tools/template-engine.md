@@ -17,7 +17,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Jinja | Jinja2 | Jinja2Cpp (auto)
 - Handlebars | handlebars.js | hbs | Handlebars-rust | Handlebars.Net | Handlebars.java | Handlebars.scala (auto)
 - Liquid | Liquid templates | Shopify Liquid | liquid-rust | LiquidJS (auto)
-- Pug | Pug4J (auto)
+- Pug | Pug4J | Jade (auto)
 - EJS | Embedded JavaScript (auto)
 - Blade | Laravel Blade | Blade One (auto)
 - Dust | dustjs (auto)
@@ -26,7 +26,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Inja (auto)
 - Lustache (auto)
 - Smarty (auto)
-- Haml (auto)
+- Haml | HTML Abstraction Markup Language (auto)
 
 ## Memory leak
 - FreeMarker | FTL | Apache FreeMarker (auto)
@@ -45,7 +45,7 @@ id: template-engine · domain: languages-tools · status: approved
 
 ## Race condition
 - MiniJinja (auto)
-- Jakarta Server Pages | JSP | JavaServer Pages (auto)
+- Jakarta Server Pages | JSP | JavaServer Pages | Jakarta Pages (auto)
 - Pystache (auto)
 - Jinjava (auto)
 - Latte | Nette Latte (auto)
@@ -80,7 +80,7 @@ id: template-engine · domain: languages-tools · status: approved
 
 ## Heisenbug
 - Open Power Template (auto)
-- Template Attribute Language (auto)
+- Template Attribute Language | TAL | Tag Attribute Language (auto)
 - doT (auto)
 - hmpl (auto)
 - Slim (auto)
@@ -108,8 +108,8 @@ id: template-engine · domain: languages-tools · status: approved
 - CTPP (auto)
 - Chevron (auto)
 - Dwoo (auto)
-- ECT (auto)
-- Epsilon Generation Language | Epsilon Generation Language [ 1 ] (auto)
+- ECT | Embedded CoffeeScript Templates (auto)
+- Epsilon Generation Language | Epsilon Generation Language [ 1 ] | EGL (auto)
 - Fenom (auto)
 - GoRazor (auto)
 - Hamlit (auto)

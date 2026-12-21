@@ -5,8 +5,8 @@ id: xr-headset · domain: everyday-computing · status: approved
 ## Off-by-one
 - Oculus Rift | Rift | Oculus Rift CV1 | Oculus Rift S | Rift S | Rift DK1 | Rift DK2 | drv_oculus_rift | drv_oculus_rift_s | Rift CV1 | Oculus Rift DK1 | Oculus Rift DK2 (auto)
 - Meta Quest | Quest | Oculus Quest | Quest 2 | Meta Quest 3 | Meta Quest 3S | Meta Quest Pro | Quest Pro | Quest 3 | Quest 1 | Meta Quest 2 (auto)
-- PlayStation VR | PlayStation VR2 | PS VR | PS VR2 | drv_psvr | Project Morpheus | PlayStation VR1 (auto)
-- Apple Vision Pro | Vision Pro | AVP | Apple Vision (auto)
+- PlayStation VR | PlayStation VR2 | PS VR | PS VR2 | drv_psvr | Project Morpheus | PlayStation VR1 | Sony PlayStation VR | Sony PSVR | PlayStation Project Morpheus | PlayStation Morpheus | Sony PlayStation Virtual Reality (auto)
+- Apple Vision Pro | Vision Pro | AVP | Apple Vision | Apple Reality Pro | Reality Pro (auto)
 
 ## Works on my machine
 - Virtual Boy | Nintendo Virtual Boy
@@ -14,23 +14,23 @@ id: xr-headset · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - Valve Index | Index | Steam Index | Valve Index VR (auto)
-- Oculus Go | Go | Oculus Go headset (auto)
+- Oculus Go | Go | Oculus Go headset | Mi VR Standalone | MH-A32 | MH-A64 (auto)
 - Pico | Pico 4 | Pico Neo | Pico Neo 3 (auto)
-- HoloLens | Microsoft HoloLens | HoloLens 2 | HoloLens 1 | HoloLens Development Edition (auto)
+- HoloLens | Microsoft HoloLens | HoloLens 2 | HoloLens 1 | HoloLens Development Edition | Project Baraboo (auto)
 - HTC Vive | Vive | HTC Vive XR Elite | Vive XR Elite | drv_htc_vive | Vive Pro | HTC Vive Pro 2 | Vive Pro 2 | HTC Vive Cosmos | HTC Vive Flow | HTC Vive Pro (auto)
 - Google Cardboard | Cardboard | Google VR Cardboard (auto)
 - Samsung Gear VR | Gear VR (auto)
-- Steam Frame | Valve Steam Frame (auto)
+- Steam Frame | Valve Steam Frame | Deckard | Valve Deckard | Valve Frame (auto)
 - Magic Leap | Magic Leap 1 | Magic Leap 2 | Magic Leap One | ML1 (auto)
-- Google Glass | Glass | Project Glass | Google Glass Explorer Edition | Glass Enterprise Edition (auto)
-- Snap Spectacles | Spectacles | Spectacles (product) (auto)
-- Meta smart glasses | Ray-Ban Meta | Ray-Ban Meta glasses | Meta Ray-Ban | Meta Ray-Ban Display (auto)
+- Google Glass | Glass | Project Glass | Google Glass Explorer Edition | Glass Enterprise Edition | GLΛSS (auto)
+- Snap Spectacles | Spectacles | Spectacles (product) | SPECS | Snapchat Spectacles (auto)
+- Meta smart glasses | Ray-Ban Meta | Ray-Ban Meta glasses | Meta Ray-Ban | Meta Ray-Ban Display | Meta ray-ban glasses (auto)
 - HP Reverb | Reverb G2 | HP Reverb G2 (auto)
 - Samsung Odyssey | Odyssey+ | HMD Odyssey (auto)
 - Google Daydream | Daydream View | Daydream (auto)
 
 ## Memory leak
-- Samsung Galaxy XR | Galaxy XR (auto)
+- Samsung Galaxy XR | Galaxy XR | Project Moohan (auto)
 - Vuzix | Vuzix Blade | Vuzix M400 (auto)
 - Xreal | Nreal | Xreal Air | Nreal Light (auto)
 - Razer OSVR (auto)
@@ -38,7 +38,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Google Daydream View | Google Daydream View [ 142 ] (auto)
 
 ## Race condition
-- Nintendo Labo VR | Nintendo Labo | Labo VR (auto)
+- Nintendo Labo VR | Nintendo Labo | Labo VR | Nintendo Labo - Toy-Con 04: VR Kit | Nintendo Labo VR Kit (auto)
 - IVAS | Integrated Visual Augmentation System (auto)
 - Lynx | Lynx R-1 (auto)
 - Golden-i | Kopin Golden-i (auto)
@@ -49,7 +49,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - StarVR | StarVR One (auto)
 - North Focals | Focals (auto)
 - Avegant Glyph (auto)
-- Windows Mixed Reality | HP WMR headset [ 56 ] (auto)
+- Windows Mixed Reality | HP WMR headset [ 56 ] | WMR | Windows Holographic | Windows MR (auto)
 - Meta 1 | Meta 1 Developer Kit (auto)
 - NVIS nVisor SX | NVIS nVisor SX [ 4 ] | nVisor SX (auto)
 - Orion (auto)
@@ -61,7 +61,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Wearality Sky (auto)
 - Xiaomi Mi VR | Mi VR (auto)
 - Meta Orion (auto)
-- Acer Windows Mixed Reality Headset (auto)
+- Acer Windows Mixed Reality Headset | Acer WMR (auto)
 - DAQRI Smart Glasses | DAQRI Smart Glasses by DAQRI (auto)
 - Engo Eyewear | Engo Eyewear from Microoled [ 60 ] (auto)
 - Eye-Trek | Olympus Eye-Trek (auto)
@@ -70,7 +70,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - VRgineers VRHero | VRgineers VRHero 5K Plus (auto)
 - Cy-Visor (auto)
 - LEEP (auto)
-- VR-1 (auto)
+- VR-1 | Virtual Research VR-1 (auto)
 
 ## Heisenbug
 - Sega VR
@@ -84,7 +84,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - EyeTap (auto)
 - Lenovo Mirage | Mirage Solo | Lenovo Mirage Solo (auto)
 - Q-Warrior | BAE Q-Warrior (auto)
-- Varjo | Varjo XR | Varjo XR-3 | Varjo XR-4 | Varjo VR-3 | Varjo Aero (auto)
+- Varjo | Varjo XR | Varjo XR-3 | Varjo XR-4 | Varjo VR-3 | Varjo Aero | Varjo Technologies Oyj (auto)
 - Huawei VR Glass (auto)
 - Virtuality | Virtuality (product) | Virtuality VR | Virtuality 1000 | Virtuality 1000CS (auto)
 - Ivan Sutherland's head-mounted 3D display | Sword of Damocles (auto)

@@ -1,5 +1,507 @@
 {
  "articles": {
+  "Beam tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Beam tracing</b> is an algorithm to simulate wave propagation.\nIt was developed in the context of computer graphics to render 3D scenes, but it has also been used in other similar areas such as acoustics and electromagnetism simulations.",
+   "missing": false,
+   "qid": "Q4876194",
+   "redirects": {},
+   "title": "Beam tracing",
+   "wikidata": []
+  },
+  "Bidirectional texture function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bidirectional texture function</b> (BTF) is a 6-dimensional function depending on planar texture coordinates (x,y) as well as on view and illumination spherical angles. In practice this function is obtained as a set of several thousand color images of material sample taken during different camera and light positions.",
+   "missing": false,
+   "qid": "Q261078",
+   "redirects": {},
+   "title": "Bidirectional texture function",
+   "wikidata": []
+  },
+  "Bump mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bump mapping</b> is a texture mapping technique in computer graphics for simulating bumps and wrinkles on the surface of an object. This is achieved by perturbing the surface normals of the object and using the perturbed normal during lighting calculations. The result is an apparently bumpy surface rather than a smooth surface, although the surface of the underlying object is not changed. Bump mapping was introduced by James Blinn in 1978.",
+   "missing": false,
+   "qid": "Q851953",
+   "redirects": {
+    "Bump Map": [],
+    "Bump Mapping": [
+     "Redirects from other capitalisations"
+    ],
+    "Bump map": [],
+    "Bump-mapping": [],
+    "Bumpmap": [],
+    "Bumpmapping": [],
+    "Fake bump mapping": []
+   },
+   "title": "Bump mapping",
+   "wikidata": []
+  },
+  "Cone tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cone tracing</b> and beam tracing are a derivative of the ray tracing algorithm that replaces rays, which have no thickness, with \"thick\" rays (cone of rays).",
+   "missing": false,
+   "qid": "Q5159470",
+   "redirects": {},
+   "title": "Cone tracing",
+   "wikidata": []
+  },
+  "Cube mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>cube mapping</b> is a method of environment mapping that uses the six faces of a cube as the map shape. The environment is projected onto the sides of a cube and stored as six square textures, or unfolded into six regions of a single texture.",
+   "missing": false,
+   "qid": "Q4243637",
+   "redirects": {
+    "Cube map": [],
+    "Cube maps": [],
+    "Cubemap": [],
+    "Cubemapping": [],
+    "Dynamic reflection": []
+   },
+   "title": "Cube mapping",
+   "wikidata": [
+    "cubemaps"
+   ]
+  },
+  "Displacement mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Displacement mapping</b> is an alternative computer graphics technique in contrast to bump, normal, and parallax mapping, using a texture or height map to cause an effect where the actual geometric position of points over the textured surface are <i>displaced</i>, often along the local surface normal, according to the value the texture function evaluates to at each point on the surface. It gives surfaces a sense of depth and detail, permitting in particular self-occlusion, self-shadowing and silhouettes; on the other hand, it is the most costly of this class of techniques owing to the large amount of additional geometry.",
+   "missing": false,
+   "qid": "Q1229184",
+   "redirects": {
+    "Displacement Mapping": [
+     "Redirects from other capitalisations"
+    ],
+    "Displacement Maps": [],
+    "Displacement map": [],
+    "Displacement maps": [],
+    "Displacement shader": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Displacement mapping",
+   "wikidata": []
+  },
+  "Distributed ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Distributed ray tracing</b>, also called <b>distribution ray tracing</b> and <b>stochastic ray tracing</b>, is a refinement of ray tracing that allows for the rendering of \"soft\" phenomena.",
+   "missing": false,
+   "qid": "Q951513",
+   "redirects": {
+    "Distribution ray tracing": [],
+    "Stochastic ray tracing": []
+   },
+   "title": "Distributed ray tracing",
+   "wikidata": []
+  },
+  "Gooch shading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gooch shading</b> is a non-photorealistic rendering technique for shading objects. It is also known as <b>\"cool to warm\" shading</b>, and is widely used in technical illustration.",
+   "missing": false,
+   "qid": "Q29860068",
+   "redirects": {},
+   "title": "Gooch shading",
+   "wikidata": [
+    "cool to warm shading",
+    "\"cool to warm\" shading"
+   ]
+  },
+  "Halftone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Halftone</b> is the reprographic technique that simulates continuous-tone imagery through the use of dots, varying either in size or in spacing, thus generating a gradient-like effect. \"Halftone\" can also be used to refer specifically to the image that is produced by this process.",
+   "missing": false,
+   "qid": "Q1110021",
+   "redirects": {
+    "Autotype (printing)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Demi-tint": [],
+    "Dot etching": [
+     "Redirects to sections"
+    ],
+    "Dot screen": [],
+    "Half Toning": [],
+    "Half-tone": [],
+    "Half-tone block": [],
+    "Half-toning": [],
+    "Halftone Process": [],
+    "Halftone screen": [],
+    "Halftone screening": [],
+    "Halftones": [],
+    "Halftoning": [],
+    "Linescreen": [],
+    "Photomechanical reproduction": [],
+    "Screen angle": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Screening (printing)": []
+   },
+   "title": "Halftone",
+   "wikidata": []
+  },
+  "Hapke parameters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hapke parameters</b> are a set of parameters for an empirical model that is commonly used to describe the directional reflectance properties of the airless regolith surfaces of bodies in the Solar System. The model has been developed by astronomer Bruce Hapke at the University of Pittsburgh.",
+   "missing": false,
+   "qid": "Q5651619",
+   "redirects": {
+    "Hapke model": [
+     "Redirects from synonyms"
+    ],
+    "Hapke parameter": []
+   },
+   "title": "Hapke parameters",
+   "wikidata": []
+  },
+  "Hatching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hatching</b> (French: <i lang=\"fr\">hachure</i>) is an artistic technique used to create tonal or shading effects by drawing, painting, or scribing closely spaced parallel lines. When lines are placed at an angle to one another, it is called <b>cross-hatching</b>. Hatching is also sometimes used to encode colours in monochromatic representations of colour images, particularly in heraldry.",
+   "missing": false,
+   "qid": "Q2734755",
+   "redirects": {
+    "Cross hatching": [],
+    "Cross-hatch": [],
+    "Cross-hatched": [],
+    "Cross-hatching": [],
+    "Crosshatch": [],
+    "Crosshatching": []
+   },
+   "title": "Hatching",
+   "wikidata": [
+    "crosshatching",
+    "cross hatching",
+    "contoured hatching",
+    "linear hatching"
+   ]
+  },
+  "Horizon mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Horizon mapping</b> is a texture mapping technique in 3D computer graphics used to simulate realistic self-shadowing on surfaces with displaced details, such as bump maps or other digital elevation models (DEMs). It achieves this by pre-recording the shape of the surrounding terrain for every point on a surface, allowing the graphics engine to quickly check if a light source is blocked by these features. This results in the illusion of bumps casting shadows on one another, greatly enhancing depth perception without the performance cost of modifying the underlying 3D geometry. Horizon mapping was introduced by Nelson L. Max in 1988.",
+   "missing": false,
+   "qid": "Q139854298",
+   "redirects": {},
+   "title": "Horizon mapping",
+   "wikidata": []
+  },
+  "Image-based lighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Image-based lighting</b> (<b>IBL</b>) is a 3D rendering technique which involves capturing an omnidirectional representation of real-world light information as an image, typically using a 360° camera. This image is then projected onto a dome or sphere analogously to environment mapping, and this is used to simulate the lighting for the objects in the scene. This allows highly detailed real-world lighting to be used to light a scene, instead of trying to accurately model illumination using an existing rendering technique.",
+   "missing": false,
+   "qid": "Q6002069",
+   "redirects": {
+    "Image based lighting": [],
+    "Wickmania": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Image-based lighting",
+   "wikidata": []
+  },
+  "Irregular z-buffer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>irregular z-buffer</b> is an algorithm designed to solve the visibility problem in real-time 3-d computer graphics. It is related to the classical z-buffer in that it maintains a depth value for each image sample and uses these to determine which geometric elements of a scene are visible. The key difference, however, between the classical z-buffer and the irregular z-buffer is that the latter allows arbitrary placement of image samples in the image plane, whereas the former requires samples to be arranged in a regular grid.",
+   "missing": false,
+   "qid": "Q17092688",
+   "redirects": {
+    "Irregular Z-buffer": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Irregular z-buffer",
+   "wikidata": []
+  },
+  "Lambertian reflectance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lambertian reflectance</b> is the property that defines an ideal \"matte\" or diffusely reflecting surface. The apparent brightness of a Lambertian surface to an observer is the same regardless of the observer's angle of view. More precisely, the reflected radiant intensity obeys Lambert's cosine law, which makes the reflected radiance the same in all directions. Lambertian reflectance is named after Johann Heinrich Lambert, who introduced the concept of perfect diffusion in his 1760 book <i>Photometria</i>.",
+   "missing": false,
+   "qid": "Q1057392",
+   "redirects": {
+    "Lambertian diffusion": [],
+    "Lambertian reflection": [],
+    "Lambertian reflector": [],
+    "Lambertian surface": []
+   },
+   "title": "Lambertian reflectance",
+   "wikidata": [
+    "lambertienne"
+   ]
+  },
+  "Lightmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>lightmap</b> is a data structure used in <b>lightmapping</b>, a form of surface caching in which the brightness of surfaces in a virtual scene is pre-calculated and stored in texture maps for later use. Lightmaps are most commonly applied to static objects in applications that use real-time 3D computer graphics, such as video games, in order to provide lighting effects such as global illumination at a relatively low computational cost.",
+   "missing": false,
+   "qid": "Q2360820",
+   "redirects": {
+    "Light map": [
+     "Redirects from alternative spellings"
+    ],
+    "Light mapping": [],
+    "Lightmapping": [],
+    "Lightmaps": [],
+    "Precomputed lighting": []
+   },
+   "title": "Lightmap",
+   "wikidata": []
+  },
+  "Metropolis light transport": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Metropolis light transport</b> (<b>MLT</b>) is a global illumination application of a Monte Carlo method called the Metropolis–Hastings algorithm to the rendering equation for generating images from detailed physical descriptions of three-dimensional scenes.",
+   "missing": false,
+   "qid": "Q6824946",
+   "redirects": {},
+   "title": "Metropolis light transport",
+   "wikidata": [
+    "MLT"
+   ]
+  },
+  "Parallax occlusion mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parallax occlusion mapping</b> (POM) is an enhancement of the parallax mapping technique.  Parallax occlusion mapping is used to procedurally create 3D definition in textured surfaces, using a displacement map (similar to a topography map) instead of through the generation of new geometry. This allows developers of 3D rendering applications to add 3D complexity in textures, which correctly change relative to perspective and with self occlusion in real time (self-shadowing is additionally possible), without sacrificing the processor cycles required to create the same effect with geometry calculations. Standard parallax occlusion mapping changes apparent interior surface detail but does not change the underlying mesh silhouette, and later work such as prism parallax occlusion mapping targeted accurate silhouette generation.",
+   "missing": false,
+   "qid": "Q4046445",
+   "redirects": {
+    "Parallax occlusion maps": []
+   },
+   "title": "Parallax occlusion mapping",
+   "wikidata": []
+  },
+  "Path tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Path tracing</b> is a rendering algorithm in computer graphics that simulates how light interacts with objects and participating media to generate realistic (<i>physically plausible</i>) images. It is based on earlier, more limited, ray tracing algorithms.",
+   "missing": false,
+   "qid": "Q72948",
+   "redirects": {
+    "Full path tracing": [],
+    "Full ray tracing": [],
+    "Full raytracing": [],
+    "Path Tracing": [
+     "Redirects from other capitalisations"
+    ],
+    "Path ray tracing": [],
+    "Path-tracing": [],
+    "Pathtracing": [],
+    "Real time path tracing": [],
+    "Real-time path tracing": [],
+    "Realtime path tracing": []
+   },
+   "title": "Path tracing",
+   "wikidata": []
+  },
+  "Per-pixel lighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>per-pixel lighting</b> refers to any technique for lighting an image or scene that calculates illumination for each pixel on a rendered image. This is in contrast to other popular methods of lighting such as vertex lighting, which calculates illumination at each vertex of a 3D model and then interpolates the resulting values over the model's faces to calculate the final per-pixel color values.",
+   "missing": false,
+   "qid": "Q1645604",
+   "redirects": {
+    "Per pixel lighting": []
+   },
+   "title": "Per-pixel lighting",
+   "wikidata": []
+  },
+  "Phong reflection model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Phong reflection model</b> (also called <b>Phong illumination</b> or <b>Phong lighting</b>) is an empirical model of the local illumination of points on a surface designed by the computer graphics researcher Bui Tuong Phong. In 3D computer graphics, it is sometimes referred to as \"Phong shading\", particularly if the model is used with the interpolation method of the same name and in the context of pixel shaders or other places where a lighting calculation can be referred to as “shading”.",
+   "missing": false,
+   "qid": "Q678734",
+   "redirects": {
+    "Phong Illumination Model": [],
+    "Phong illumination": [],
+    "Phong lighting": [],
+    "Phong reflectance": []
+   },
+   "title": "Phong reflection model",
+   "wikidata": []
+  },
+  "Photon mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>photon mapping</b> is a two-pass global illumination rendering algorithm developed by Henrik Wann Jensen between 1995 and 2001 that approximately solves the rendering equation for integrating light radiance at a given point in space. Rays from the light source (like photons) and rays from the camera are traced independently until some termination criterion is met, then they are connected in a second step to produce a radiance value. The algorithm is used to realistically simulate the interaction of light with different types of objects (similar to other photorealistic rendering techniques). Specifically, it is capable of simulating the refraction of light through a transparent substance such as glass or water (including caustics), diffuse interreflection between illuminated objects, the subsurface scattering of light in translucent materials, and some of the effects caused by particulate matter such as smoke or water vapor.  Photon mapping can also be extended to more accurate simulations of light, such as spectral rendering. Progressive photon mapping (PPM) starts with ray tracing and then adds more and more photon mapping passes to provide a progressively more accurate render.",
+   "missing": false,
+   "qid": "Q1659515",
+   "redirects": {},
+   "title": "Photon mapping",
+   "wikidata": [
+    "photon mapper"
+   ]
+  },
+  "Polynomial texture mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Polynomial texture mapping</b> (<b>PTM</b>), also known as <b>Reflectance Transformation Imaging</b> (RTI), is a technique of imaging and interactively displaying objects under varying lighting conditions to reveal surface phenomena. The data acquisition method is single camera multi light (SCML).",
+   "missing": false,
+   "qid": "Q7226647",
+   "redirects": {
+    "Reflectance Transformation Imaging": [],
+    "Relighting": []
+   },
+   "title": "Polynomial texture mapping",
+   "wikidata": [
+    "Reflectance Transformation Imaging"
+   ]
+  },
+  "Precomputed radiance transfer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Precomputed Radiance Transfer</b> (<b>PRT</b>) is a computer graphics technique used to render a scene in real time with complex light interactions being precomputed to save time.  Radiosity methods can be used to determine the diffuse lighting of the scene, however PRT offers a method to dynamically change the lighting environment.",
+   "missing": false,
+   "qid": "Q205593",
+   "redirects": {
+    "Pre-computed radiance transfer": [],
+    "Precomputed radiance transfer": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Precomputed Radiance Transfer",
+   "wikidata": []
+  },
+  "Radiosity (computer graphics)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In 3D computer graphics, <b>radiosity</b> is an application of the finite element method to solving the rendering equation for scenes with surfaces that reflect light diffusely.  Unlike rendering methods that use Monte Carlo algorithms (such as path tracing), which handle all types of light paths, typical radiosity only account for paths (represented by the code \"LD*E\") which leave a light source and are reflected diffusely some number of times (possibly zero) before hitting the eye. Radiosity is a global illumination algorithm in the sense that the illumination arriving on a surface comes not just directly from the light sources, but also from other surfaces reflecting light. Radiosity is viewpoint independent, which increases the calculations involved, but makes them useful for all viewpoints.",
+   "missing": false,
+   "qid": "Q1068239",
+   "redirects": {
+    "False radiosity": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Radiosity (3D computer graphics)": []
+   },
+   "title": "Radiosity (computer graphics)",
+   "wikidata": []
+  },
+  "Ray tracing (graphics)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In 3D computer graphics, <b>ray tracing</b> is a technique for modeling light transport for use in a wide variety of rendering algorithms for generating digital images.",
+   "missing": false,
+   "qid": "Q619942",
+   "redirects": {
+    "Algorithms for ray tracing": [
+     "Redirects to sections"
+    ],
+    "Backwards ray tracing": [],
+    "Bidirectional path tracing": [],
+    "Computational complexity of ray tracing": [
+     "Redirects to sections"
+    ],
+    "History of ray tracing": [
+     "Redirects to sections"
+    ],
+    "Interactive raytracing": [
+     "Redirects to sections"
+    ],
+    "RTRT": [],
+    "Ray Trace": [],
+    "Ray trace": [],
+    "Ray traced graphics": [],
+    "Ray tracer": [],
+    "Ray tracing (video games)": [
+     "Redirects from other disambiguation"
+    ],
+    "Ray-trace": [],
+    "Ray-tracer": [],
+    "Ray-tracing (graphics)": [],
+    "Raytrace": [],
+    "Raytracer": [],
+    "Raytracing (graphics)": [],
+    "Real time ray tracing": [],
+    "Real time raytracing": [],
+    "Real-time ray tracing": [],
+    "Real-time raytracing": [
+     "Redirects to sections"
+    ],
+    "Realtime raytracing": [],
+    "Recursive ray tracing": []
+   },
+   "title": "Ray tracing (graphics)",
+   "wikidata": [
+    "RT"
+   ]
+  },
+  "Ray-traced ambient occlusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ray-traced ambient occlusion</b> is a computer graphics technique and ambient occlusion global illumination algorithm using ray-tracing.",
+   "missing": false,
+   "qid": "Q105625952",
+   "redirects": {},
+   "title": "Ray-traced ambient occlusion",
+   "wikidata": []
+  },
+  "Reflection mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>reflection mapping</b> or <b>environment mapping</b> is an efficient image-based lighting technique for approximating the appearance of a reflective surface by means of a precomputed texture. The texture is used to store the image of the distant environment surrounding the rendered object.",
+   "missing": false,
+   "qid": "Q444148",
+   "redirects": {
+    "Cube mapped reflection": [],
+    "Environment map": [],
+    "Environment mapping": [],
+    "Reflexion mapping": []
+   },
+   "title": "Reflection mapping",
+   "wikidata": [
+    "environment mapping"
+   ]
+  },
+  "Relief mapping (computer graphics)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>relief mapping</b> is a texture mapping technique first introduced in 2000 used to render the surface details of three-dimensional objects accurately and efficiently. It can produce accurate depictions of self-occlusion, self-shadowing, and parallax. Relief mapping works by transforming the view direction into tangent space and intersecting the viewing ray with a depth map; in the 2005 real-time GPU formulation, this was implemented as a pixel-driven ray-height-field intersection that maps relief textures onto arbitrary polygonal models and can be applied to deforming surfaces. That formulation did not render surface details at object silhouettes, although later extensions added correct silhouette rendering. A 2006 multilayer extension generalized relief mapping to non-height-field surface details, enabling real-time rendering of structures such as weave patterns. Relief mapping is highly comparable in both function and approach to another displacement texture mapping technique, parallax occlusion mapping, considering that they both rely on ray marching, though the two are not to be confused with each other, as parallax occlusion mapping uses reverse heightmap tracing.",
+   "missing": false,
+   "qid": "Q3932319",
+   "redirects": {
+    "Relief Texture Mapping": []
+   },
+   "title": "Relief mapping (computer graphics)",
+   "wikidata": []
+  },
+  "Reyes rendering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Reyes rendering</b> is a computer software architecture used in 3D computer graphics to render photo-realistic images. It was developed in the mid-1980s by Loren Carpenter and Robert L. Cook at Lucasfilm's Computer Graphics Research Group, which is now Pixar. It was first used in 1982 to render images for the <i>Genesis effect</i> sequence in the movie <i>Star Trek II: The Wrath of Khan</i>. Pixar's RenderMan was an implementation of the Reyes algorithm, It has been deprecated as of 2016 and removed as of RenderMan 21. According to the original paper describing the algorithm, the Reyes image rendering system is \"An architecture for fast high-quality rendering of complex images.\" Reyes was proposed as a collection of algorithms and data processing systems. However, the terms \"algorithm\" and \"architecture\" have come to be used synonymously in this context and are used interchangeably in this article.",
+   "missing": false,
+   "qid": "Q2124159",
+   "redirects": {
+    "Reyes algorithm": [],
+    "Reyes rendering algorithm": []
+   },
+   "title": "Reyes rendering",
+   "wikidata": []
+  },
+  "Schlick's approximation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In 3D computer graphics, <b>Schlick's approximation</b>, named after Christophe Schlick, is a formula for approximating the contribution of the Fresnel factor in the specular reflection of light from a non-conducting interface (surface) between two media.",
+   "missing": false,
+   "qid": "Q7431712",
+   "redirects": {},
+   "title": "Schlick's approximation",
+   "wikidata": []
+  },
   "Screen space directional occlusion": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -11,15 +513,679 @@
    "wikidata": [
     "SSDO"
    ]
+  },
+  "Shadow volume": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Shadow volume</b> is a technique used in 3D computer graphics to add shadows to a rendered scene. It was first proposed by Frank Crow in 1977 as the geometry describing the 3D shape of the region occluded from a light source. A shadow volume divides the virtual world in two: areas that are in shadow and areas that are not.",
+   "missing": false,
+   "qid": "Q1933828",
+   "redirects": {
+    "Carmack's Reversal": [],
+    "Carmack's Reverse": [],
+    "Carmack's reverse": [],
+    "Depth pass": [],
+    "Shadow Volume": [
+     "Redirects from other capitalisations"
+    ],
+    "Shadow Volumes": [],
+    "Stencil shadow volume": [],
+    "Stencil shadow volumes": [],
+    "Stencil shadowing": [],
+    "Stencil shadows": [],
+    "Z-pass": []
+   },
+   "title": "Shadow volume",
+   "wikidata": []
+  },
+  "Spatiotemporal reservoir resampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spatiotemporal reservoir resampling</b>, commonly known as <b>ReSTIR</b> (from \"Reservoir-based SpatioTemporal Importance Resampling\"), is a collection of computer graphics techniques for reusing samples during rendering. It was developed primarily to allow more realistic  lighting in real-time rendering, because relatively few rays can be traced per pixel while maintaining an acceptable frame rate. It can also be used to speed up off-line path tracing.",
+   "missing": false,
+   "qid": "Q137393393",
+   "redirects": {
+    "ReSTIR": []
+   },
+   "title": "Spatiotemporal reservoir resampling",
+   "wikidata": [
+    "ReSTIR"
+   ]
+  },
+  "Spectral rendering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>spectral rendering</b> is a technique in which a scene's light transport is modeled with real wavelengths.  This process is typically slower than traditional rendering, which renders the scene in its red, green, and blue components and then overlays the images.  Spectral rendering is often used in ray tracing or photon mapping to more accurately simulate the scene, often for comparison with an actual photograph to test the rendering algorithm (as in a Cornell Box) or to simulate different portions of the electromagnetic spectrum for the purpose of scientific work.  The images simulated are not necessarily more realistic <i>appearing,</i> but when compared to a real image pixel for pixel the result is often much closer.",
+   "missing": false,
+   "qid": "Q17131176",
+   "redirects": {},
+   "title": "Spectral rendering",
+   "wikidata": []
+  },
+  "Sphere mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer graphics, <b>sphere mapping</b> (or <b>spherical environment mapping</b>) is a parameterization of directional radiance obtained by projecting the reflection of a mirrored sphere onto a plane using an orthographic projection. The resulting 2D texture encodes incident light as a function of direction and is used for reflection mapping by converting a surface reflection vector into texture coordinates. The method assumes the environment is distant (so radiance depends only on direction), but it introduces non-uniform distortion and contains a singularity in the direction opposite the viewing direction used to create the map.",
+   "missing": false,
+   "qid": "Q7576679",
+   "redirects": {
+    "Sphere map": [],
+    "Spherical mapping": []
+   },
+   "title": "Sphere mapping",
+   "wikidata": []
+  },
+  "Stippling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stippling</b> is the creation of a pattern simulating varying degrees of solidity or shading by using small dots. Such a pattern may occur in nature and these effects are frequently emulated by artists.",
+   "missing": false,
+   "qid": "Q1640859",
+   "redirects": {
+    "Stipple": []
+   },
+   "title": "Stippling",
+   "wikidata": [
+    "stippling"
+   ]
+  },
+  "Thin-film interference": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Thin-film interference</b> occurs when light waves reflected by the upper and lower boundaries of a thin film interfere with one another, increasing reflection at some wavelengths and decreasing it at others. When white light is incident on a thin film, this effect produces colorful reflections.",
+   "missing": false,
+   "qid": "Q221764",
+   "redirects": {
+    "Colours of a soap film": [],
+    "Thin film diffraction": [],
+    "Thin film interference": [],
+    "Thin-film diffraction": []
+   },
+   "title": "Thin-film interference",
+   "wikidata": []
+  },
+  "Volumetric lighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Volumetric lighting</b>, also known as \"<b>God rays</b>\", is a technique used in 3D computer graphics to add lighting effects to a rendered scene. It allows the viewer to see beams of light shining across the environment. Examples of volumetric lighting are seeing sunbeams shining through a window and seeing sunbeams radiating when the Sun is below the horizon, also known as crepuscular rays. The term seems to have been introduced from cinematography and is now widely applied to 3D modeling and rendering, especially in the development of 3D video games.",
+   "missing": false,
+   "qid": "Q265259",
+   "redirects": {
+    "Volumetric light": []
+   },
+   "title": "Volumetric lighting",
+   "wikidata": []
+  },
+  "Volumetric path tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Volumetric path tracing</b> is a method for rendering images in computer graphics which was first introduced by Lafortune and Willems. This method enhances the rendering of the lighting in a scene by extending the path tracing method with the effect of light scattering. It is used for photorealistic effects of participating media like fire, explosions, smoke, clouds, fog or soft shadows.",
+   "missing": false,
+   "qid": "Q21296203",
+   "redirects": {
+    "Volumetric Path Tracing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Volumetric path tracing",
+   "wikidata": []
   }
  },
  "names": {
+  "BTF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BTF"
+  },
+  "Backwards ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray tracing (graphics)"
+  },
+  "Bump map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bump mapping"
+  },
+  "Carmack's Reversal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "Carmack's Reverse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "Colours of a soap film": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Thin-film interference"
+  },
+  "Cross-hatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hatching"
+  },
+  "Cross-hatched": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hatching"
+  },
+  "Cube mapped reflection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflection mapping"
+  },
+  "Cubemap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cube mapping"
+  },
+  "Depth pass": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "Displacement Maps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Displacement mapping"
+  },
+  "Displacement map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Displacement mapping"
+  },
+  "Dynamic reflection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cube mapping"
+  },
+  "Environment map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflection mapping"
+  },
+  "Fake bump mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bump mapping"
+  },
+  "False radiosity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Radiosity (computer graphics)"
+  },
+  "Full path tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Path tracing"
+  },
+  "Full ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Path tracing"
+  },
+  "God rays": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Crepuscular rays"
+  },
+  "HBAO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Screen space ambient occlusion"
+  },
+  "Hapke model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from synonyms"
+   ],
+   "redirect": true,
+   "to": "Hapke parameters"
+  },
+  "Hapke parameter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hapke parameters"
+  },
+  "Lambertian diffusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambertian reflectance"
+  },
+  "Lambertian reflection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambertian reflectance"
+  },
+  "Lambertian reflector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambertian reflectance"
+  },
+  "Lambertian surface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lambertian reflectance"
+  },
+  "Parallax occlusion maps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parallax occlusion mapping"
+  },
+  "Path ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Path tracing"
+  },
+  "Phong Illumination Model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phong reflection model"
+  },
+  "Phong illumination": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phong reflection model"
+  },
+  "Phong interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Phong lighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phong reflection model"
+  },
+  "Phong lighting model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Phong reflectance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Phong reflection model"
+  },
+  "Precomputed lighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lightmap"
+  },
+  "RTRT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray tracing (graphics)"
+  },
+  "Ray traced graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray tracing (graphics)"
+  },
+  "Ray tracer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray tracing (graphics)"
+  },
+  "Raytrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray tracing (graphics)"
+  },
+  "Real-time path tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Path tracing"
+  },
+  "Real-time ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray tracing (graphics)"
+  },
+  "Recursive ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ray tracing (graphics)"
+  },
+  "Reflectance Transformation Imaging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polynomial texture mapping"
+  },
+  "Reflexion mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reflection mapping"
+  },
+  "Relief Texture Mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relief mapping (computer graphics)"
+  },
+  "Relighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polynomial texture mapping"
+  },
+  "Schlick Fresnel approximation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sphere map": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sphere mapping"
+  },
+  "Spherical mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sphere mapping"
+  },
+  "Stencil shadow volume": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "Stencil shadow volumes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "Stencil shadowing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "Stencil shadows": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "Strauss model": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Thin film diffraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Thin-film interference"
+  },
+  "Volumetric light": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Volumetric lighting"
+  },
+  "Wickmania": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Image-based lighting"
+  },
+  "Z-pass": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shadow volume"
+  },
+  "constant shading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "contoured hatching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cool to warm\" shading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cubemaps": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "distribution ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distributed ray tracing"
+  },
+  "hemispherical lighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lambertienne": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "linear hatching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "material capture": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "offset mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parallax mapping"
+  },
+  "per-pixel shading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "photon mapper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "physically based shading": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rim light": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Backlighting (lighting design)"
+  },
   "screen space directional occlusion": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "Screen space directional occlusion"
+  },
+  "spherical environment mapping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "stochastic ray tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distributed ray tracing"
+  },
+  "tiled deferred rendering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "volumetric light scattering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

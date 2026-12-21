@@ -1,0 +1,1777 @@
+{
+ "articles": {
+  "AN codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AN codes</b> are error-correcting code that are used in arithmetic applications.\n\nArithmetic codes were commonly used in computer processors to ensure the accuracy of its arithmetic operations when electronics were more unreliable.  Arithmetic codes help the processor to detect when an error is made and correct it.  Without these codes, processors would be unreliable since any errors would go undetected.  AN codes are arithmetic codes that are named for the integers <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> that are used to encode and decode the codewords.",
+   "missing": false,
+   "qid": "Q4653113",
+   "redirects": {},
+   "title": "AN codes",
+   "wikidata": []
+  },
+  "Adler-32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adler-32</b> is a checksum algorithm written by Mark Adler in 1995, modifying Fletcher's checksum. Compared to a cyclic redundancy check of the same length, it trades reliability for speed. Adler-32 is more reliable than Fletcher-16, and slightly less reliable than Fletcher-32.",
+   "missing": false,
+   "qid": "Q358014",
+   "redirects": {
+    "ADLER32": [],
+    "Adler 32": [],
+    "Adler checksum": [],
+    "Adler32": [
+     "Redirects from modifications"
+    ],
+    "Adlers checksum": []
+   },
+   "title": "Adler-32",
+   "wikidata": []
+  },
+  "Alternant code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, <b>alternant codes</b> form a class of parameterised error-correcting codes which generalise the BCH codes.",
+   "missing": false,
+   "qid": "Q4736328",
+   "redirects": {},
+   "title": "Alternant code",
+   "wikidata": [
+    "alternant codes"
+   ]
+  },
+  "BCH code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, the <b>Bose–Chaudhuri–Hocquenghem codes</b> (<b>BCH codes</b>) form a class of cyclic error-correcting codes that are constructed using polynomials over a finite field (also called a <i>Galois field</i>). BCH codes were invented in 1959 by French mathematician Alexis Hocquenghem, and independently in 1960 by Raj Chandra Bose and D. K. Ray-Chaudhuri. The name <i>Bose–Chaudhuri–Hocquenghem</i> (and the abbreviation <i>BCH</i>) arises from the inventors' surnames (mistakenly, in the case of Ray-Chaudhuri).",
+   "missing": false,
+   "qid": "Q795705",
+   "redirects": {
+    "BCH Code": [
+     "Redirects from other capitalisations"
+    ],
+    "BCH codes": [
+     "Redirects from plurals"
+    ],
+    "Bch error correcting codes": [],
+    "Bose-Chadhuri-Hocquenghem Code": [],
+    "Bose-Chadhuri-Hocquenghem Codes": [],
+    "Bose-Chaudhuri- Hochquenghem": [],
+    "Bose-Chaudhuri-Hocquenghem": [
+     "Redirects to initialisms"
+    ],
+    "Bose-Chaudhuri-Hocquenghem code": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Bose–Chaudhuri–Hocquenghem code": [],
+    "Peterson-Gorenstein-Zierler algorithm": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Peterson–Gorenstein–Zierler algorithm": []
+   },
+   "title": "BCH code",
+   "wikidata": [
+    "Bose–Chaudhuri–Hocquenghem codes",
+    "Bose-Chaudhuri-Hocquenghem codes"
+   ]
+  },
+  "Berger code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In telecommunications, a <b>Berger code</b> is a unidirectional error-detecting code. It is named after J. M. Berger, its inventor.",
+   "missing": false,
+   "qid": "Q4891620",
+   "redirects": {
+    "Unidirectional error": []
+   },
+   "title": "Berger code",
+   "wikidata": []
+  },
+  "Binary Golay code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and electronics engineering, a <b>binary Golay code</b> is a type of linear error-correcting code used in digital communications. The binary Golay code, along with the ternary Golay code, has deep connection to the theory of finite sporadic groups in mathematics. These codes are named in honor of Marcel J. E. Golay whose 1949 paper introducing them has been called, by E. R. Berlekamp, the \"best single published page\" in coding theory.",
+   "missing": false,
+   "qid": "Q1534522",
+   "redirects": {
+    "Binary golay code": [
+     "Redirects from miscapitalisations"
+    ],
+    "Extended binary Golay code": [
+     "Redirects to related topics"
+    ],
+    "Perfect binary Golay code": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Binary Golay code",
+   "wikidata": []
+  },
+  "Constant-weight code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, a <b>constant-weight code</b>, also called an <b><i>m</i>-of-<i>n</i> code</b> or <b><i>m</i>-out-of-<i>n</i> code</b>, is an error detection and correction code where all codewords share the same Hamming weight.\nThe one-hot code and the <b>balanced code</b> are two widely used kinds of constant-weight code.",
+   "missing": false,
+   "qid": "Q5163613",
+   "redirects": {
+    "Balanced code": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Constant weight code": [],
+    "M of n code": [
+     "Redirects to related topics"
+    ],
+    "M of n codes": [
+     "Redirects from merges"
+    ],
+    "M-of-n code": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Constant-weight code",
+   "wikidata": [
+    "constant weight code"
+   ]
+  },
+  "Convolutional code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In telecommunication, a <b>convolutional code</b> is a type of error-correcting code that generates parity symbols via the sliding application of a boolean polynomial function to a data stream.  The sliding application represents the 'convolution' of the encoder over the data, which gives rise to the term 'convolutional coding'.  The sliding nature of the convolutional codes facilitates trellis decoding using a time-invariant trellis.  Time invariant trellis decoding allows convolutional codes to be maximum-likelihood soft-decision decoded with reasonable complexity.",
+   "missing": false,
+   "qid": "Q1395022",
+   "redirects": {
+    "Constraint length": [],
+    "Convolution code": [],
+    "Convolution coding": [],
+    "Convolution encoding": [],
+    "Convolutional coders": [],
+    "Convolutional codes": [],
+    "Convolutional coding": [],
+    "Feed forward Convolutional code": [],
+    "Recursive Convolutional code": [],
+    "Recursive Systematic Convolutional code": [],
+    "Trellis diagram": []
+   },
+   "title": "Convolutional code",
+   "wikidata": [
+    "Convolution code"
+   ]
+  },
+  "Cyclic redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>cyclic redundancy check</b> (<b>CRC</b>) is an error-detecting code commonly used in digital networks and storage devices to detect accidental changes to digital data. Blocks of data entering these systems get a short <i>check value</i> attached, based on the remainder of a polynomial division of their contents. On retrieval, the calculation is repeated and, in the event the check values do not match, corrective action can be taken against data corruption. CRCs can be used for error correction (see bitfilters).",
+   "missing": false,
+   "qid": "Q245471",
+   "redirects": {
+    "CRC Values": [],
+    "CRC check": [],
+    "CRC-12": [],
+    "CRC-16": [],
+    "CRC-24": [],
+    "CRC-32C": [],
+    "CRC-32K": [],
+    "CRC-64": [],
+    "CRC-8": [],
+    "CRC-CCITT": [],
+    "CRC16": [],
+    "CRC32c": [],
+    "CRC8": [],
+    "Crc16": [],
+    "Crc32 mpeg2": [],
+    "Crc32c": [],
+    "Crc64": [],
+    "Cyclic Redundancy Check": [
+     "Redirects from other capitalisations"
+    ],
+    "Cyclic redundancy": [],
+    "Cyclic redundancy checks": [],
+    "Cyclic redundancy checksum": [
+     "Redirects from related words"
+    ],
+    "Cyclic redundancy code": [
+     "Redirects from alternative names"
+    ],
+    "Cyclical redundancy checking": [],
+    "FCS-32": [],
+    "List of CRC polynomials": [],
+    "Polynomial CRC representations": [],
+    "Polynomial representations of cyclic redundancy checks": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Cyclic redundancy check",
+   "wikidata": [
+    "CRC",
+    "CRC8",
+    "CRC32",
+    "cyclical redundancy check"
+   ]
+  },
+  "Damm algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In error detection, the <b>Damm algorithm</b> is a check digit algorithm that detects all single-digit errors and all adjacent transposition errors. It was presented by H. Michael Damm in 2004, as a part of his PhD dissertation entitled <i>Totally Antisymmetric Quasigroups.</i>",
+   "missing": false,
+   "qid": "Q5212665",
+   "redirects": {},
+   "title": "Damm algorithm",
+   "wikidata": []
+  },
+  "Delsarte–Goethals code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Delsarte–Goethals code</b> is a type of error-correcting code.",
+   "missing": false,
+   "qid": "Q30325230",
+   "redirects": {
+    "Delsarte Goethals code": [
+     "Redirects from moves"
+    ],
+    "Delsarte-Goethals code": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Delsarte–Goethals code",
+   "wikidata": []
+  },
+  "Even code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A binary linear code is called an <b>even code</b> if the Hamming weight of each of its codewords is even. An even code should have a generator polynomial that includes the (<i>x</i>+1) minimal polynomial as a product. Furthermore, a binary code is called <b>doubly even</b> if the Hamming weight of all its codewords is divisible by 4. An even code which is not doubly even is said to be strictly even.",
+   "missing": false,
+   "qid": "Q5416566",
+   "redirects": {
+    "Doubly even code": [],
+    "Doubly-even code": []
+   },
+   "title": "Even code",
+   "wikidata": [
+    "even-weight code"
+   ]
+  },
+  "Expander code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, <b>expander codes</b> form a class of error-correcting codes that are constructed from bipartite expander graphs.\nAlong with Justesen codes, expander codes are of particular interest since they have a constant positive rate, positive relative distance, and alphabet size.\nIn fact, the alphabet contains only two elements, so expander codes belong to the class of binary codes.\nFurthermore, expander codes can be both encoded and decoded in time proportional to the block length of the code.",
+   "missing": false,
+   "qid": "Q5420758",
+   "redirects": {},
+   "title": "Expander code",
+   "wikidata": []
+  },
+  "Fire code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fire safety</b> is the set of practices intended to reduce destruction caused by fire. Fire safety measures include those that are intended to prevent the ignition of an uncontrolled fire and those that are used to limit the spread and impact of a fire.",
+   "missing": false,
+   "qid": "Q2997557",
+   "redirects": {
+    "Fire Safety": [
+     "Redirects from other capitalisations"
+    ],
+    "Fire code": [
+     "Redirects from alternative names",
+     "Redirects from short names"
+    ],
+    "Fire hazard": [
+     "Redirects to related topics"
+    ],
+    "Fire hazards": [],
+    "Fire safety code": [
+     "Redirects to related topics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Fire safety director": [],
+    "Fire safety education": [],
+    "Fire safety plan": [
+     "Redirects from merges"
+    ],
+    "Fire safety regulation": [],
+    "Fire safety regulations": [],
+    "Fire security": [],
+    "Fire-safety": [],
+    "Fire-safety education": [],
+    "Firefighting System": [],
+    "Pre-fire planning": [],
+    "Пожежонебезпека": [
+     "Redirects from Ukrainian-language terms",
+     "Redirects to undetermined-language terms"
+    ]
+   },
+   "title": "Fire safety",
+   "wikidata": []
+  },
+  "Fletcher's checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fletcher's checksum</b> (or the <b>Fletcher checksum</b>) is an algorithm for computing a position-dependent checksum devised by John G. Fletcher (1934–2012) at Lawrence Livermore Labs in the late 1970s.  The objective of the Fletcher checksum was to provide error-detection properties approaching those of a cyclic redundancy check but with the lower computational effort associated with summation techniques.",
+   "missing": false,
+   "qid": "Q5458747",
+   "redirects": {
+    "Fletcher checksum": [],
+    "Fletcher-16": [
+     "Redirects to sections"
+    ],
+    "Fletcher-32": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Fletcher's checksum",
+   "wikidata": [
+    "Fletcher-2"
+   ]
+  },
+  "Fountain code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, <b>fountain codes</b> (also known as <b>rateless erasure codes</b>) are a class of erasure codes with the property that a potentially limitless sequence of encoding symbols can be generated from a given set of source symbols such that the original source symbols can ideally be recovered from any subset of the encoding symbols of size equal to or only slightly larger than the number of source symbols. The term <i>fountain</i> or <i>rateless</i> refers to the fact that these codes do not exhibit a fixed code rate.",
+   "missing": false,
+   "qid": "Q5474786",
+   "redirects": {
+    "Digital Fountain": [],
+    "Fountain codes": [],
+    "Rateless erasure code": [],
+    "Rateless erasure codes": [],
+    "Rateless erasure correcting code": []
+   },
+   "title": "Fountain code",
+   "wikidata": []
+  },
+  "Goppa code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Algebraic geometry codes</b>, often abbreviated AG codes, are a type of linear code that generalize Reed–Solomon codes. The Russian mathematician V. D. Goppa constructed these codes for the first time in 1982.",
+   "missing": false,
+   "qid": "Q2981471",
+   "redirects": {
+    "AG code": [],
+    "AG-code": [],
+    "Algebraic Geometric Codes": [],
+    "Algebraic Geometric Coding Theory": [],
+    "Algebraic geometric code": [],
+    "Goppa code": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Algebraic geometry code",
+   "wikidata": [
+    "algebraic geometry code"
+   ]
+  },
+  "Hadamard code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hadamard code</b> is an error-correcting code named after the French mathematician Jacques Hadamard that is used for error detection and correction when transmitting messages over very noisy or unreliable channels. In 1971, the code was used to transmit photos of Mars back to Earth from the NASA space probe Mariner 9. Because of its unique mathematical properties, the Hadamard code is not only used by engineers, but also intensely studied in coding theory, mathematics, and theoretical computer science.\nThe Hadamard code is also known under the names <b>Walsh code</b>, <b>Walsh family</b>, and <b>Walsh–Hadamard code</b> in recognition of the American mathematician Joseph Leonard Walsh.",
+   "missing": false,
+   "qid": "Q1567339",
+   "redirects": {
+    "Augmented Hadamard code": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Walsh code": [],
+    "Walsh codes": [],
+    "Walsh-Hadamard code": [
+     "Redirects from long names"
+    ],
+    "Walsh–Hadamard code": [
+     "Redirects from long names",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Hadamard code",
+   "wikidata": [
+    "Walsh code",
+    "Walsh–Hadamard code"
+   ]
+  },
+  "Hagelbarger code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In telecommunications, a <b>Hagelbarger code</b> is a convolutional code that enables error bursts to be corrected provided that there are relatively long error-free intervals between the error bursts.",
+   "missing": false,
+   "qid": "Q5638580",
+   "redirects": {},
+   "title": "Hagelbarger code",
+   "wikidata": []
+  },
+  "Hamming code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and telecommunications, <b>Hamming codes</b> are a family of linear error-correcting codes.Hamming codes can detect one-and two-bit errors, or correct one-bit errors without detection of uncorrected errors. By contrast, the simple parity code cannot correct errors, and can detect only an odd number of bits in error. Hamming codes are perfect codes, that is, they achieve the highest possible rate for codes with their block length and minimum distance of three.",
+   "missing": false,
+   "qid": "Q853922",
+   "redirects": {
+    "Hamming Code": [
+     "Redirects from other capitalisations"
+    ],
+    "Hamming codes": [],
+    "Hamming coding": [],
+    "Hamming matrix": [],
+    "Hamming's code": [],
+    "SEC-DED": [],
+    "SECDED": [
+     "Redirects to embedded anchors"
+    ],
+    "Single error correction and double error detection": [
+     "Redirects to sections"
+    ],
+    "Single-error correction and double-error detection": [
+     "Redirects to embedded anchors"
+    ],
+    "Single-error correction, double-error detection": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Hamming code",
+   "wikidata": []
+  },
+  "ISO/IEC 7064": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ISO/IEC 7064</b> is a standard promulgated by the International Standards Organization (ISO) and International Electrotechnical Commission (IEC) that defines algorithms for calculating check digit characters. The checks should be applicable to alphanumeric strings and should be able to detect all single substitution errors, all or nearly all single local transposition errors, all or nearly all circular shift errors, a high proportion of double substitution errors, and a high proportion of all other errors.",
+   "missing": false,
+   "qid": "Q5974416",
+   "redirects": {
+    "ISO 7064": [
+     "Redirects from moves"
+    ],
+    "ISO 7064:1983": [],
+    "ISO/IEC 7064:2003": []
+   },
+   "title": "ISO/IEC 7064",
+   "wikidata": [
+    "ISO 7064",
+    "ISO/IEC 7064:2003",
+    "iso7064 1983.mod11-2"
+   ]
+  },
+  "Internet checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Internet checksum</b>, also called the <b>IPv4 header checksum</b> is a checksum used in version 4 of the Internet Protocol (IPv4) to detect corruption in the header of IPv4 packets. It is carried in the IPv4 packet header, and represents the 16-bit result of the summation of the header words.",
+   "missing": false,
+   "qid": "Q3800504",
+   "redirects": {
+    "IPv4 header checksum": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Internet checksum",
+   "wikidata": [
+    "IPv4 header checksum",
+    "IP header checksum",
+    "IP checksum",
+    "IPv4 checksum"
+   ]
+  },
+  "Justesen code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, <b>Justesen codes</b> form a class of error-correcting codes that have a constant rate, constant relative distance, and a constant alphabet size.",
+   "missing": false,
+   "qid": "Q13640215",
+   "redirects": {},
+   "title": "Justesen code",
+   "wikidata": []
+  },
+  "Lexicographic code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lexicographic codes</b> or lexicodes are a group of error-correcting codes produced independently by\nVladimir Levenshtein and by John Horton Conway and Neil Sloane in 1960 and 1986, respectively. The binary lexicographic codes are linear codes, and include the Hamming codes and the binary Golay codes.",
+   "missing": false,
+   "qid": "Q6537710",
+   "redirects": {
+    "Lexicode": []
+   },
+   "title": "Lexicographic code",
+   "wikidata": []
+  },
+  "Locally decodable code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>locally decodable code</b> (<b>LDC</b>) is an error-correcting code that allows a single bit of the original message to be decoded with high probability by only examining (or querying) a small number of bits of a possibly corrupted codeword.\nThis property could be useful, say, in a context where information is being transmitted over a noisy channel, and only a small subset of the data is required at a particular time and there is no need to decode the entire message at once. Locally decodable codes are not a subset of locally testable codes, though there is some overlap between the two.",
+   "missing": false,
+   "qid": "Q6664678",
+   "redirects": {
+    "Locally decodable": []
+   },
+   "title": "Locally decodable code",
+   "wikidata": [
+    "LDC"
+   ]
+  },
+  "Locally recoverable code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Locally recoverable codes</b> are a family of error correction codes that were introduced first by D. S. Papailiopoulos and A. G. Dimakis and have been widely studied in information theory due to their applications related to distributive and cloud storage systems.",
+   "missing": false,
+   "qid": "Q131324774",
+   "redirects": {
+    "Locally Recoverable Codes": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Locally recoverable code",
+   "wikidata": []
+  },
+  "Locally testable code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>locally testable code</b> is a type of error-correcting code for which it can be determined if a string is a word in that code by looking at a small (frequently constant) number of bits of the string.  In some situations, it is useful to know if the data is corrupted without decoding all of it so that appropriate action can be taken in response.  For example, in communication, if the receiver encounters a corrupted code, it can request the data be re-sent, which could increase the accuracy of said data.  Similarly, in data storage, these codes can allow for damaged data to be recovered and rewritten properly.",
+   "missing": false,
+   "qid": "Q6664705",
+   "redirects": {},
+   "title": "Locally testable code",
+   "wikidata": []
+  },
+  "Longitudinal redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In telecommunication, a <b>longitudinal redundancy check</b> (LRC), or <b>horizontal redundancy check</b>, is a form of redundancy check that is applied independently to each of a parallel group of bit streams.  The data must be divided into transmission blocks, to which the additional check data is added.",
+   "missing": false,
+   "qid": "Q1502482",
+   "redirects": {
+    "Horizontal redundancy check": [],
+    "ISO 1155": [],
+    "ORC (code)": [
+     "Redirects to related topics"
+    ],
+    "Optimal Rectangular Code": [
+     "Redirects to related topics"
+    ],
+    "Optimal rectangular code": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Longitudinal redundancy check",
+   "wikidata": []
+  },
+  "Low-density parity-check code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Low-density parity-check</b> (<b>LDPC</b>) <b>codes</b>, also known as <b>Gallager codes</b>, are a class of error-correction codes first proposed in 1960.  Together with the closely related turbo codes, they have gained prominence in coding theory and information theory since the late 1990s.  The codes today are widely used in applications ranging from wireless communications to flash-memory storage.  Together with turbo codes, they sparked a revolution in coding theory, achieving order-of-magnitude improvements in performance compared to traditional error correction codes.",
+   "missing": false,
+   "qid": "Q187444",
+   "redirects": {
+    "Gallager code": [],
+    "Gallager codes": [],
+    "LDPC": [
+     "Redirects from initialisms"
+    ],
+    "LDPC code": [],
+    "LDPC codes": [],
+    "Ldpc": [],
+    "Ldpc code": [],
+    "Ldpc codes": [],
+    "Low Density Parity Check Codes": [],
+    "Low density parity check code": [],
+    "Low-density parity check": [],
+    "Low-density parity-check codes": [
+     "Redirects from plurals"
+    ],
+    "Parity check code": []
+   },
+   "title": "Low-density parity-check code",
+   "wikidata": [
+    "LDPC codes",
+    "Gallager codes"
+   ]
+  },
+  "Luby transform code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Luby transform codes</b> (<b>LT codes</b>) are the first class of practical fountain codes that are near-optimal erasure correcting codes. They were invented by Michael Luby in 1998 and published in 2002. Like some other fountain codes, LT codes depend on sparse bipartite graphs to trade reception overhead for encoding and decoding speed. The distinguishing characteristic of LT codes is in employing a particularly simple algorithm based on the exclusive or operation (<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⊕</mo></mstyle></mrow></math>) to encode and decode the message.",
+   "missing": false,
+   "qid": "Q13563306",
+   "redirects": {
+    "LT code": [
+     "Redirects from abbreviations"
+    ],
+    "LT codes": [],
+    "LT-Codes": [],
+    "Lt code": [
+     "Redirects from other capitalisations"
+    ],
+    "Luby Transform": [],
+    "Luby Transform code": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Luby transform code",
+   "wikidata": []
+  },
+  "Luhn algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Luhn algorithm</b> or <b>Luhn formula</b> (creator: IBM scientist Hans Peter Luhn), also known as the \"modulus 10\" or \"mod 10\" algorithm, is a simple check digit formula used to validate a variety of identification numbers. The purpose is to design a numbering scheme in such a way that when a human is entering a number, a computer can quickly check it for errors.",
+   "missing": false,
+   "qid": "Q915402",
+   "redirects": {
+    "Luhn": [],
+    "Luhn Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Luhn check": [],
+    "Luhn checksum": [
+     "Redirects from synonyms"
+    ],
+    "Luhn formula": [],
+    "Luhn validation": [],
+    "Mod 10": [],
+    "Mod+10": [],
+    "Modulus 10": [],
+    "Modulus 10 algorithm": [],
+    "Modulus+10": []
+   },
+   "title": "Luhn algorithm",
+   "wikidata": [
+    "Luhn formula",
+    "modulus 10 algorithm",
+    "modulus 10 formula",
+    "mod 10 algorithm",
+    "mod 10 formula"
+   ]
+  },
+  "Luhn mod N algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Luhn mod <i>N</i> algorithm</b> is an extension to the Luhn algorithm (also known as mod 10 algorithm) that allows it to work with sequences of values in any even-numbered base. This can be useful when a check digit is required to validate an identification string composed of letters, a combination of letters and digits or any arbitrary set of <var style=\"padding-right: 1px;\">N</var> characters where <var style=\"padding-right: 1px;\">N</var> is divisible by 2.",
+   "missing": false,
+   "qid": "Q6699881",
+   "redirects": {
+    "Luhn mod N Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Luhn mod n algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Luhn mod N algorithm",
+   "wikidata": []
+  },
+  "Multidimensional parity-check code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>multidimensional parity-check code (MDPC)</b> is a type of error-correcting code that generalizes two-dimensional parity checks to higher dimensions. It was developed as an extension of simple parity check methods used in magnetic recording systems and radiation-hardened memory designs.",
+   "missing": false,
+   "qid": "Q6934658",
+   "redirects": {
+    "Multidimensional parity": []
+   },
+   "title": "Multidimensional parity-check code",
+   "wikidata": []
+  },
+  "Parity bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>parity bit</b>, or <b>check bit</b>, is a bit added to a string of binary code. Parity bits are a simple form of error detecting code. Parity bits are generally applied to the smallest units of a communication protocol, typically 8-bit octets (bytes), although they can also be applied separately to an entire message string of bits.",
+   "missing": false,
+   "qid": "Q625502",
+   "redirects": {
+    "Bit interface parity": [],
+    "Check bit": [],
+    "Check bits": [],
+    "Even Parity": [],
+    "Even parity": [
+     "Redirects from subtopics"
+    ],
+    "Odd Parity": [],
+    "Odd parity": [
+     "Redirects from subtopics"
+    ],
+    "Parity (telecommunication)": [],
+    "Parity Bit": [
+     "Redirects from other capitalisations"
+    ],
+    "Parity Error": [],
+    "Parity bits": [],
+    "Parity block": [],
+    "Parity check": [],
+    "Parity checking": [],
+    "Parity checking bit": [],
+    "Parity code": [],
+    "Parity error": []
+   },
+   "title": "Parity bit",
+   "wikidata": [
+    "parity",
+    "check bit"
+   ]
+  },
+  "Parvaresh–Vardy code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Parvaresh–Vardy codes</b> are a family of error-correcting codes first described in 2005 by Farzad Parvaresh and Alexander Vardy. They can be used for efficient list-decoding.",
+   "missing": false,
+   "qid": "Q7141267",
+   "redirects": {
+    "Parvaresh-Vardy code": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Parvaresh–Vardy code",
+   "wikidata": []
+  },
+  "Permutation code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Permutation codes</b> are a family of error correction codes that were introduced first by Slepian in 1965. and have been widely studied both in Combinatorics and Information theory due to their applications related to Flash memory and Power-line communication.",
+   "missing": false,
+   "qid": "Q116188797",
+   "redirects": {
+    "Permutation Codes": [
+     "Redirects from moves"
+    ],
+    "Permutation codes": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Permutation code",
+   "wikidata": []
+  },
+  "Polar code (coding theory)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory, <b>polar codes</b> are a linear block error-correcting codes. The code construction is based on a multiple recursive concatenation of a short kernel code which transforms the physical channel into virtual outer channels. When the number of recursions becomes large, the virtual channels tend to either have high reliability or low reliability (in other words, they polarize or become sparse), and the data bits are allocated to the most reliable channels. It is the first code with an explicit construction to provably achieve the channel capacity for symmetric binary-input, discrete, memoryless channels (B-DMC) with polynomial dependence on the gap to capacity. Polar codes were developed by Erdal Arikan, a professor of electrical engineering at Bilkent University.",
+   "missing": false,
+   "qid": "Q7209069",
+   "redirects": {
+    "Polar code (telecommunication)": []
+   },
+   "title": "Polar code (coding theory)",
+   "wikidata": []
+  },
+  "Quadratic residue code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>quadratic residue code</b> is a type of cyclic code.",
+   "missing": false,
+   "qid": "Q7268368",
+   "redirects": {
+    "Gleason-Prange theorem": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Gleason–Prange theorem": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Quadratic residue code",
+   "wikidata": []
+  },
+  "Raptor code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Raptor codes</b> (<i><b>rap</b>id <b>tor</b>nado</i>; see Tornado codes) are the first known class of fountain codes with linear time encoding and decoding. They were invented by Amin Shokrollahi in 2000/2001 and were first published in 2004 as an extended abstract. Raptor codes are a significant theoretical and practical improvement over LT codes, which were the first practical class of fountain codes.",
+   "missing": false,
+   "qid": "Q7294373",
+   "redirects": {
+    "Raptor codes": []
+   },
+   "title": "Raptor code",
+   "wikidata": []
+  },
+  "Reed–Muller code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Reed–Muller codes</b> are error-correcting codes that are used in wireless communications applications, particularly in deep-space communication. In cryptography, duplicated Reed–Muller codes are concatenated with shortened Reed–Solomon codes in the Hamming Quasi-Cyclic (HQC) key encapsulation mechanism selected by NIST for standardization as an alternative quantum-resistant algorithm.  Moreover, the proposed 5G standard relies on the closely related polar codes for error correction in the control channel. Due to their favorable theoretical and mathematical properties, Reed–Muller codes have also been extensively studied in theoretical computer science. For example, they have been shown to asymptotically achieve Shannon capacity on symmetric memoryless channels.",
+   "missing": false,
+   "qid": "Q201972",
+   "redirects": {
+    "Reed Muller": [],
+    "Reed-Muller Code": [],
+    "Reed-Muller code": [
+     "Redirects from modifications"
+    ],
+    "Reed-Muller codes": [],
+    "Reed–Muller codes": []
+   },
+   "title": "Reed–Muller code",
+   "wikidata": []
+  },
+  "Reed–Solomon error correction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory and coding theory, <b>Reed–Solomon codes</b> are a group of error-correcting codes that were introduced by Irving S. Reed and Gustave Solomon in 1960.\nThey have many applications, including consumer technologies such as MiniDiscs, CDs, DVDs, Blu-ray discs, QR codes, Data Matrix, data transmission technologies such as DSL and WiMAX, broadcast systems such as satellite communications, DVB and ATSC, and storage systems such as RAID 6.",
+   "missing": false,
+   "qid": "Q1061598",
+   "redirects": {
+    "Cross Interleaved Reed-Solomon Code": [],
+    "Cross interleaved Reed-Solomon code": [
+     "Redirects with possibilities"
+    ],
+    "Generalized Reed-Solomon code": [],
+    "Generalized Reed–Solomon code": [
+     "Redirects with possibilities"
+    ],
+    "RS code": [],
+    "RS coding": [],
+    "Reed Solomon": [],
+    "Reed Solomon Matrix": [],
+    "Reed solomon codes": [],
+    "Reed-Solomon": [],
+    "Reed-Solomon code": [],
+    "Reed-Solomon codes": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Reed-Solomon codeword": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Reed-Solomon coding": [],
+    "Reed-Solomon erasure code": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Reed-Solomon erasure codes": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Reed-Solomon error correction": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Reed-Solomon error correction algorithm": [],
+    "Reed-solomon codes": [],
+    "Reed–Solomon": [],
+    "Reed–Solomon code": [],
+    "Reed–Solomon codes": [
+     "Redirects to related topics"
+    ],
+    "Reed–Solomon codeword": [],
+    "Reed–Solomon erasure code": [],
+    "Reed–Solomon erasure codes": [],
+    "Solomon-Reed error correction": [],
+    "Solomon-reed error correction": []
+   },
+   "title": "Reed–Solomon error correction",
+   "wikidata": [
+    "Reed-Solomon error correction",
+    "Reed-solomon codes",
+    "Reed–Solomon error correction",
+    "RS code"
+   ]
+  },
+  "Repeat-accumulate code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>repeat-accumulate codes</b> (<b>RA codes</b>) are a low complexity class of error-correcting codes. They were devised so that their ensemble weight distributions are easy to derive. RA codes were introduced by Divsalar <i>et al.</i>",
+   "missing": false,
+   "qid": "Q7313939",
+   "redirects": {
+    "Iterative Error Correction": [],
+    "RA code": [],
+    "Repeat-Accumulate Code": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Repeat-accumulate code",
+   "wikidata": []
+  },
+  "Repetition code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, the <b>repetition code</b> is one of the most basic linear error-correcting codes. In order to transmit a message over a noisy channel that may corrupt the transmission in a few places, the idea of the repetition code is to just repeat the message several times. The hope is that the channel corrupts only a minority of these repetitions. This way, the receiver will notice that a transmission error occurred since the received data stream is not the repetition of a single message, and moreover, the receiver can recover the original message by looking at the received message in the data stream that occurs most often.",
+   "missing": false,
+   "qid": "Q369367",
+   "redirects": {},
+   "title": "Repetition code",
+   "wikidata": []
+  },
+  "SYSV checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>SYSV checksum algorithm</b> was a commonly used, legacy checksum algorithm.\nIt has been implemented in UNIX System V and is also available through the sum command line utility.",
+   "missing": false,
+   "qid": "Q7395276",
+   "redirects": {
+    "SYSV sum": [],
+    "System V checksum": [],
+    "Unix System V checksum": []
+   },
+   "title": "SYSV checksum",
+   "wikidata": []
+  },
+  "Serial concatenated convolutional codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Serial concatenated convolutional codes</b> (<b>SCCC</b>) are a class of forward error correction (FEC) codes highly suitable for turbo (iterative) decoding.  Data to be transmitted over a noisy channel may first be encoded using an SCCC.  Upon reception, the coding may be used to remove any errors introduced during transmission. The decoding is performed by repeated decoding and [de]interleaving of the received symbols.",
+   "missing": false,
+   "qid": "Q18378194",
+   "redirects": {},
+   "title": "Serial concatenated convolutional codes",
+   "wikidata": []
+  },
+  "Sparse graph code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>sparse graph code</b> is a code which is represented by a sparse graph.",
+   "missing": false,
+   "qid": "Q7573792",
+   "redirects": {
+    "Sparse graph codes": []
+   },
+   "title": "Sparse graph code",
+   "wikidata": []
+  },
+  "Srivastava code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, <b>Srivastava codes</b>, formulated by  Professor J. N. Srivastava, form a class of parameterised error-correcting codes which are a special case of alternant codes.",
+   "missing": false,
+   "qid": "Q7586536",
+   "redirects": {
+    "J. N. Srivastava code": []
+   },
+   "title": "Srivastava code",
+   "wikidata": [
+    "Srivastava codes"
+   ]
+  },
+  "Tanner graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, a <b>Tanner graph</b> is a bipartite graph that can be used to express constraints (typically equations) that specify an error correcting code.  Tanner graphs play a central role in the design and decoding of low-density parity-check codes.  They have also been applied to the construction of longer codes from smaller ones.  Both encoders and decoders employ these graphs extensively.",
+   "missing": false,
+   "qid": "Q7683664",
+   "redirects": {},
+   "title": "Tanner graph",
+   "wikidata": []
+  },
+  "Ternary Golay code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, the <b>ternary Golay codes</b> are two closely related error-correcting codes.\nThe code generally known simply as the <b>ternary Golay code</b> is an <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>11</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>5</mn><msub><mo stretchy=\"false\">]</mo><mrow data-mjx-texclass=\"ORD\"><mn>3</mn></mrow></msub></mstyle></mrow></math>-code, that is, it is a linear code over a ternary alphabet; the relative distance of the code is as large as it possibly can be for a ternary code, and hence, the ternary Golay code is a perfect code.\nThe <b>extended ternary Golay code</b> is a [12, 6, 6] linear code obtained by adding a zero-sum check digit to the [11, 6, 5] code.\nIn finite group theory, the extended ternary Golay code is sometimes referred to as the ternary Golay code.",
+   "missing": false,
+   "qid": "Q7702927",
+   "redirects": {
+    "Extended ternary Golay code": [
+     "Redirects to related topics"
+    ],
+    "Perfect ternary Golay code": [
+     "Redirects to related topics"
+    ],
+    "Ternary golay code": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "Ternary Golay code",
+   "wikidata": []
+  },
+  "Tornado code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, <b>Tornado codes</b> are a class of erasure codes that support error correction.  Tornado codes require a constant C more redundant blocks than the more data-efficient Reed–Solomon erasure codes, but are much faster to generate and can fix erasures faster.  Software-based implementations of tornado codes are about 100 times faster on small lengths and about 10,000 times faster on larger lengths than Reed–Solomon erasure codes. Since the introduction of Tornado codes, many other similar erasure codes have emerged, most notably Online codes, LT codes and Raptor codes.",
+   "missing": false,
+   "qid": "Q7826005",
+   "redirects": {
+    "Tornado codes": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Tornado code",
+   "wikidata": []
+  },
+  "Transverse redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In telecommunications, a <b>transverse redundancy check</b> (TRC) or <b>vertical redundancy check</b> is a redundancy check for synchronized parallel bits applied once per bit time, across the bit streams.  This requires additional parallel channels for the check bit or bits.",
+   "missing": false,
+   "qid": "Q2518765",
+   "redirects": {
+    "Vertical redundancy check": [],
+    "Vertical redundancy checking": []
+   },
+   "title": "Transverse redundancy check",
+   "wikidata": []
+  },
+  "Trellis modulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Trellis coded modulation</b> (<b>TCM</b>) is a modulation scheme that transmits information with high efficiency over band-limited channels such as telephone lines. Gottfried Ungerboeck invented trellis modulation while working for IBM in the 1970s, and first described it in a conference paper in 1976. It went largely unnoticed, however, until he published a new, detailed exposition in 1982 that achieved sudden and widespread recognition.",
+   "missing": false,
+   "qid": "Q557200",
+   "redirects": {
+    "Pragmatic TCM": [],
+    "Trellis (coding theory)": [],
+    "Trellis coding": [],
+    "Trellis modulation": [
+     "Redirects from long names"
+    ],
+    "Trellis network": [],
+    "Trellis-coded modulation": []
+   },
+   "title": "Trellis coded modulation",
+   "wikidata": []
+  },
+  "Turbo code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory, <b>turbo codes</b> are a class of high-performance forward error correction (FEC) codes developed around 1990–91, but first published in 1993. They were the first practical codes to closely approach the maximum channel capacity or Shannon limit, a theoretical maximum for the code rate at which reliable communication is still possible given a specific noise level. Turbo codes are used in 3G/4G mobile communications (e.g., in UMTS and LTE) and in (deep space) satellite communications as well as other applications where designers seek to achieve reliable information transfer over bandwidth- or latency-constrained communication links in the presence of data-corrupting noise. Turbo codes compete with low-density parity-check (LDPC) codes, which provide similar performance. Until the patent for turbo codes expired, the patent-free status of LDPC codes was an important factor in LDPC's continued relevance.",
+   "missing": false,
+   "qid": "Q2164281",
+   "redirects": {
+    "Parallel concatenated convolutional code": [],
+    "Turbo Code": [
+     "Redirects from other capitalisations"
+    ],
+    "Turbo codes": [
+     "Redirects from plurals"
+    ],
+    "Turbo coding": [],
+    "Turbo product code": [],
+    "Turbo-code": [],
+    "Turbocode": [],
+    "Turbocodes": []
+   },
+   "title": "Turbo code",
+   "wikidata": []
+  },
+  "Two-out-of-five code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>two-out-of-five code</b> uses ten possible combinations of two ones and three zeroes to encode the decimal digits using five bits. It is used for its error detection and correction properties, and is a constant-weight code because the Hamming distance to \"00000\" is the same for all strings.  Each bit position is assigned a weight; the bit value is multiplied by this factor and then the products summed to decode the represented number (with an exception for the number zero).",
+   "missing": false,
+   "qid": "Q2778226",
+   "redirects": {
+    "2 out of 5": [
+     "Redirects to related topics"
+    ],
+    "2 out of 5 code": [
+     "Redirects to related topics"
+    ],
+    "2-out-of-5": [
+     "Redirects to related topics"
+    ],
+    "2-out-of-5 code": [
+     "Redirects to related topics"
+    ],
+    "74210 code": [
+     "Redirects to related topics"
+    ],
+    "Two out of five": [
+     "Redirects to related topics"
+    ],
+    "Two out of five binary code": [
+     "Redirects to related topics"
+    ],
+    "Two out of five code": [
+     "Redirects to related topics"
+    ],
+    "Two-out-of-five": [
+     "Redirects to related topics"
+    ],
+    "Two-out-of-five binary code": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Two-out-of-five code",
+   "wikidata": []
+  },
+  "Verhoeff algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Verhoeff algorithm</b> is a checksum for error detection first published by Dutch mathematician Jacobus Verhoeff in 1969.  It was the first decimal check digit algorithm that detects all single-digit errors, and all transposition errors involving two adjacent digits, which was at the time thought impossible with such a code.",
+   "missing": false,
+   "qid": "Q4060666",
+   "redirects": {},
+   "title": "Verhoeff algorithm",
+   "wikidata": []
+  },
+  "Zigzag code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In coding theory, a <b>zigzag code</b> is a type of linear error-correcting code introduced by Ping, Huang &amp; Phamdo (2001). They are defined by partitioning the input data into segments of fixed size, and adding sequence of check bits to the data, where each check bit is the exclusive or of the bits in a single segment and of the previous check bit in the sequence.",
+   "missing": false,
+   "qid": "Q8071825",
+   "redirects": {},
+   "title": "Zigzag code",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "2D parity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adlers checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adler-32"
+  },
+  "Bch error correcting codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BCH code"
+  },
+  "Bit interface parity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parity bit"
+  },
+  "Bose-Chadhuri-Hocquenghem Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BCH code"
+  },
+  "Bose-Chadhuri-Hocquenghem Codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BCH code"
+  },
+  "Bose-Chaudhuri- Hochquenghem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BCH code"
+  },
+  "CCITT CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CRC Values": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "CRC check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Check bits": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parity bit"
+  },
+  "Constraint length": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Convolution code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Convolution coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Convolution encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Convolutional coders": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Crc32 mpeg2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Cross Interleaved Reed-Solomon Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Cyclical redundancy checking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Digital Fountain": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fountain code"
+  },
+  "Doubly-even code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Even code"
+  },
+  "FCS-32": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Feed forward Convolutional code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Gallager code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Low-density parity-check code"
+  },
+  "Gallager codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Low-density parity-check code"
+  },
+  "Generalized Reed–Solomon code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Gleason–Prange theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Quadratic residue code"
+  },
+  "Hamming coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hamming code"
+  },
+  "Hamming matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hamming code"
+  },
+  "IP header checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IPv4 checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IPv4 header checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Internet checksum"
+  },
+  "ISO 1155": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longitudinal redundancy check"
+  },
+  "Iterative Error Correction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Repeat-accumulate code"
+  },
+  "J. N. Srivastava code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Srivastava code"
+  },
+  "Laflamme code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lexicode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lexicographic code"
+  },
+  "List of CRC polynomials": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Luhn checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from synonyms"
+   ],
+   "redirect": true,
+   "to": "Luhn algorithm"
+  },
+  "Luhn validation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Luhn algorithm"
+  },
+  "Mod 10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Luhn algorithm"
+  },
+  "Mod+10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Luhn algorithm"
+  },
+  "Modulus 10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Luhn algorithm"
+  },
+  "Modulus+10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Luhn algorithm"
+  },
+  "Multidimensional parity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multidimensional parity-check code"
+  },
+  "PV code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Parallel concatenated convolutional code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Turbo code"
+  },
+  "Parity block": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parity bit"
+  },
+  "Parity checking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parity bit"
+  },
+  "Parity checking bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parity bit"
+  },
+  "Parity error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parity bit"
+  },
+  "Peterson–Gorenstein–Zierler algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BCH code"
+  },
+  "Polynomial CRC representations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cyclic redundancy check"
+  },
+  "Pragmatic TCM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trellis coded modulation"
+  },
+  "RS coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Rateless erasure code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fountain code"
+  },
+  "Rateless erasure correcting code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fountain code"
+  },
+  "Recursive Convolutional code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Recursive Systematic Convolutional code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Reed Solomon Matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Reed-Solomon coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Reed–Solomon codeword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Reed–Solomon erasure code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Reed–Solomon erasure codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "SYSV sum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SYSV checksum"
+  },
+  "Solomon-reed error correction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reed–Solomon error correction"
+  },
+  "Trellis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Trellis"
+  },
+  "Trellis coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trellis coded modulation"
+  },
+  "Trellis diagram": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Convolutional code"
+  },
+  "Trellis modulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Trellis coded modulation"
+  },
+  "Trellis network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Trellis coded modulation"
+  },
+  "Unidirectional error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berger code"
+  },
+  "Unix System V checksum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SYSV checksum"
+  },
+  "Vertical redundancy checking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transverse redundancy check"
+  },
+  "Walsh code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hadamard code"
+  },
+  "Walsh codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hadamard code"
+  },
+  "Walsh family": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Walsh–Hadamard code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Hadamard code"
+  },
+  "balanced code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Constant-weight code"
+  },
+  "check bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parity bit"
+  },
+  "codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Code"
+  },
+  "cyclical redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "doubly even": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Singly and doubly even"
+  },
+  "extended ternary Golay code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Ternary Golay code"
+  },
+  "horizontal redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longitudinal redundancy check"
+  },
+  "m-out-of-n code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mod 10 algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mod 10 formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mod 11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "modulus 10 algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Luhn algorithm"
+  },
+  "modulus 10 formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rateless erasure codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fountain code"
+  },
+  "vertical redundancy check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transverse redundancy check"
+  }
+ }
+}

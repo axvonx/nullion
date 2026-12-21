@@ -1,6 +1,2677 @@
 {
- "articles": {},
+ "articles": {
+  "10 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>10 Gigabit Ethernet</b> (<b>10GE</b>, <b>10GbE</b>, or <b>10 GigE</b>) is a group of computer networking technologies for transmitting Ethernet frames at a rate of 10 gigabits per second. It was first defined by the IEEE 802.3ae-2002 standard. Unlike previous Ethernet standards, 10GbE defines only full-duplex point-to-point links which are generally connected by network switches; shared-medium CSMA/CD operation has not been carried over from the previous generations of Ethernet standards so half-duplex operation and repeater hubs do not exist in 10GbE. The first standard for faster 100 Gigabit Ethernet links was approved in 2010.",
+   "missing": false,
+   "qid": "Q2474721",
+   "redirects": {
+    "10 GbE": [],
+    "10 Gbit Ethernet": [],
+    "10 Gbps Ethernet": [],
+    "10 GigE": [],
+    "10 gigabit Ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "10 gigabit ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "10-Gigabit Ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "10-gigabit Ethernet": [
+     "Redirects from moves"
+    ],
+    "10G-bit Ethernet": [],
+    "10GB Ethernet": [],
+    "10GBASE-BR": [],
+    "10GBASE-CX4": [],
+    "10GBASE-ER": [],
+    "10GBASE-EW": [],
+    "10GBASE-KR": [],
+    "10GBASE-KX4": [],
+    "10GBASE-Kx": [],
+    "10GBASE-LR": [],
+    "10GBASE-LRM": [
+     "Redirects to sections"
+    ],
+    "10GBASE-LW": [],
+    "10GBASE-LX4": [],
+    "10GBASE-R": [],
+    "10GBASE-SR": [],
+    "10GBASE-SW": [],
+    "10GBASE-T": [],
+    "10GBASE-W": [],
+    "10GBASE-ZR": [],
+    "10GBase-T": [],
+    "10GBaseT": [],
+    "10GE": [],
+    "10GbE": [],
+    "10Gbit Ethernet": [],
+    "10GigE": [],
+    "10g ethernet": [],
+    "802.3ae": [],
+    "802.3ak": [],
+    "802.3an": [
+     "Redirects to sections"
+    ],
+    "802.3aq": [],
+    "IEEE 802.3ae": [],
+    "IEEE 802.3ak": [],
+    "IEEE 802.3an": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "IEEE 802.3an-2006": [
+     "Redirects to sections"
+    ],
+    "Ten gigabit ethernet": [],
+    "Ultra Fast Ethernet": [],
+    "WAN PHY": [],
+    "XGbE": [],
+    "XSBI": []
+   },
+   "title": "10 Gigabit Ethernet",
+   "wikidata": [
+    "10GE",
+    "10GbE",
+    "10 GigE",
+    "IEEE 802.3ae",
+    "10GBASE-CX4",
+    "10GBASE-T",
+    "10GBaseT",
+    "Ultra Fast Ethernet",
+    "802.3ae",
+    "802.3ak",
+    "10GBASE-LR",
+    "10GBase-T",
+    "802.3an",
+    "IEEE 802.3ak",
+    "IEEE 802.3an",
+    "10GBASE-LRM",
+    "10GBASE-SR",
+    "10GBASE-ER",
+    "10GBASE-LX4",
+    "10GBASE-EW",
+    "10GBASE-LW",
+    "10GBASE-SW",
+    "10G-bit Ethernet",
+    "10GigE",
+    "10GBASE-ZR",
+    "10GBASE-Kx",
+    "10 gigabit Ethernet",
+    "IEEE 802.3an-2006",
+    "10 GbE",
+    "10GB Ethernet",
+    "10 gigabit ethernet",
+    "10GBASE-R",
+    "802.3aq",
+    "10-Gigabit Ethernet",
+    "10 Gbit Ethernet",
+    "10Gbit Ethernet",
+    "10GBASE-KX4",
+    "10GBASE-KR",
+    "10 Gigabit Ethernet",
+    "Ten Gigabit Ethernet"
+   ]
+  },
+  "100 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>40 Gigabit Ethernet</b> (<b>40GbE</b>) and <b>100 Gigabit Ethernet</b> (<b>100GbE</b>) are groups of computer networking technologies for transmitting Ethernet frames at rates of 40 and 100 gigabits per second (Gbit/s), respectively. These technologies offer significantly higher speeds than 10 Gigabit Ethernet. The technology was first defined by the IEEE 802.3ba-2010 standard and later by the 802.3bg-2011, 802.3bj-2014, 802.3bm-2015, and 802.3cd-2018 standards. The first succeeding Terabit Ethernet specifications were approved in 2017.",
+   "missing": false,
+   "qid": "Q2091565",
+   "redirects": {
+    "100 GbE": [],
+    "100 Gbit Ethernet": [],
+    "100 gigabit Ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "100-gigabit Ethernet": [
+     "Redirects from moves"
+    ],
+    "100G": [],
+    "100GBASE": [],
+    "100GBASE-CR10": [
+     "Redirects to sections"
+    ],
+    "100GBASE-CR4": [
+     "Redirects to sections"
+    ],
+    "100GBASE-DR": [
+     "Redirects to sections"
+    ],
+    "100GBASE-ER4": [
+     "Redirects to sections"
+    ],
+    "100GBASE-FR1": [
+     "Redirects to sections"
+    ],
+    "100GBASE-KP4": [
+     "Redirects to sections"
+    ],
+    "100GBASE-KR4": [
+     "Redirects to sections"
+    ],
+    "100GBASE-LR1": [
+     "Redirects to sections"
+    ],
+    "100GBASE-LR4": [
+     "Redirects to sections"
+    ],
+    "100GBASE-R": [],
+    "100GBASE-SR10": [
+     "Redirects to sections"
+    ],
+    "100GBASE-SR4": [
+     "Redirects to sections"
+    ],
+    "100GBASE-ZR": [
+     "Redirects to sections"
+    ],
+    "100GbE": [],
+    "100Gbit Ethernet": [],
+    "40 GbE": [],
+    "40 Gbit Ethernet": [],
+    "40 Gigabit Ethernet": [],
+    "40 gigabit Ethernet": [],
+    "40-gigabit Ethernet": [],
+    "40GBASE-CR4": [
+     "Redirects to sections"
+    ],
+    "40GBASE-ER4": [
+     "Redirects to sections"
+    ],
+    "40GBASE-FR": [
+     "Redirects to sections"
+    ],
+    "40GBASE-KR4": [],
+    "40GBASE-LR4": [
+     "Redirects to sections"
+    ],
+    "40GBASE-SR4": [
+     "Redirects to sections"
+    ],
+    "40GBASE-T": [],
+    "40GbE": [],
+    "40Gbit Ethernet": [],
+    "802.3ba": [],
+    "Fast Gigabit": [],
+    "IEEE 802.3ba": [
+     "Redirects from merges"
+    ],
+    "IEEE 802.3bj": [],
+    "P802.3ba": []
+   },
+   "title": "100 Gigabit Ethernet",
+   "wikidata": [
+    "40GbE",
+    "100GbE"
+   ]
+  },
+  "1000BASE-T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>Gigabit Ethernet</b> (<b>GbE</b> or <b>1 GigE</b>) is the transmission of Ethernet frames at a rate of a gigabit per second. The most popular variant, <b>1000BASE-T</b>, is defined by the <b>IEEE 802.3ab</b> standard. It came into use in 1999 and has largely replaced Fast Ethernet in wired local networks due to its considerable speed improvement over Fast Ethernet, as well as its use of cables and equipment that are widely available, economical, and similar to previous standards.",
+   "missing": false,
+   "qid": "Q1069084",
+   "redirects": {
+    "1 Gbps Ethernet": [],
+    "1 GigE": [],
+    "1 gigabit Ethernet": [],
+    "1000 BASE-T": [],
+    "1000 Base-T": [],
+    "1000BASE-BX10": [
+     "Redirects to sections"
+    ],
+    "1000BASE-CX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-LX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-LX10": [
+     "Redirects to sections"
+    ],
+    "1000BASE-SX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-T": [],
+    "1000BASE-T1": [
+     "Redirects to sections"
+    ],
+    "1000BASE-TX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-X": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-ZX": [
+     "Redirects to sections"
+    ],
+    "1000BASE‑T": [
+     "Redirects from alternative names"
+    ],
+    "1000BASE‑TX": [],
+    "1000Base-CX": [
+     "Redirects to sections"
+    ],
+    "1000Base-LX": [],
+    "1000Base-SX": [],
+    "1000Base-T": [],
+    "1000Base-TX": [
+     "Redirects to sections"
+    ],
+    "1000BaseCX": [],
+    "1000BaseLX": [],
+    "1000BaseSX": [],
+    "1000BaseTX": [],
+    "1000base-CX": [
+     "Redirects to sections"
+    ],
+    "1000baseCX": [
+     "Redirects to sections"
+    ],
+    "1000baseSX": [],
+    "1000baseT": [],
+    "1000bt": [],
+    "1GbE": [],
+    "1GigE": [],
+    "802.3ab": [],
+    "802.3z": [],
+    "GbE": [],
+    "Gig E": [],
+    "Gig-e": [],
+    "GigE": [],
+    "GigaNet": [
+     "Redirects with possibilities"
+    ],
+    "Gigabit ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Gigabit lan": [],
+    "GigabitEthernet": [],
+    "IEEE 1000BASE-T1": [
+     "Redirects to related topics"
+    ],
+    "IEEE 1000BASE-TX": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3ab": []
+   },
+   "title": "Gigabit Ethernet",
+   "wikidata": [
+    "GigE",
+    "1 Gigabit Ethernet",
+    "Ethernet 1 Gb/s",
+    "GbE",
+    "1GbE"
+   ]
+  },
+  "100VG-AnyLAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>100BaseVG</b> is a 100 Mbit/s Ethernet standard specified to run over four pairs of Category 3 cable (cable also known as voice grade, hence the \"VG\"). It is also called <b>100VG-AnyLAN</b> because it was defined to carry both Ethernet and Token Ring frame types.",
+   "missing": false,
+   "qid": "Q492788",
+   "redirects": {
+    "100VG": [],
+    "100VG-AnyLAN": [],
+    "AnyLAN": [],
+    "Demand periority": [],
+    "Demand priority": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "IEEE 802.12": []
+   },
+   "title": "100BaseVG",
+   "wikidata": [
+    "100VG-AnyLAN",
+    "100BaseVG"
+   ]
+  },
+  "10BASE2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>10BASE2</b> (also known as <b>cheapernet</b>, <b>thin Ethernet</b>, <b>thinnet</b>, and <b>thinwire</b>) is a variant of Ethernet that uses thin coaxial cable terminated with BNC connectors to build a local area network. Standardized in 1984, it was the dominant <span><span data-sort-value=\"7007100000000000000♠\"></span>10 Mbit/s</span> Ethernet standard during the mid to late 1980s.",
+   "missing": false,
+   "qid": "Q169033",
+   "redirects": {
+    "10BASE-2": [],
+    "10Base-2": [],
+    "10Base2": [
+     "Redirects from other capitalisations"
+    ],
+    "10Base2 thinnet coaxial cable": [],
+    "10base2": [
+     "Redirects from other capitalisations"
+    ],
+    "802.3a": [],
+    "Cheapernet": [],
+    "Thin Ethernet": [],
+    "ThinNet": [],
+    "Thinnet": [],
+    "Thinwire": []
+   },
+   "title": "10BASE2",
+   "wikidata": [
+    "Thin Ethernet",
+    "ThinWire",
+    "Cheapernet",
+    "thin Ethernet"
+   ]
+  },
+  "10BROAD36": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>10BROAD36</b> is an obsolete computer network standard in the Ethernet family. It was developed during the 1980s and specified in <b>IEEE 802.3b-1985</b>. The Institute of Electrical and Electronics Engineers standards committee IEEE 802 published the standard, ratified in 1985, as an additional section, 11, to the base Ethernet standard. It was also issued as ISO/IEC 8802-3 in 1989.",
+   "missing": false,
+   "qid": "Q169041",
+   "redirects": {
+    "10broad36": [
+     "Redirects from other capitalisations"
+    ],
+    "802.3b": []
+   },
+   "title": "10BROAD36",
+   "wikidata": []
+  },
+  "10G-EPON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>10 Gbit/s Ethernet Passive Optical Network</b> standard, better known as <b>10G-EPON</b> allows computer network connections over telecommunication provider infrastructure. The standard supports two configurations: <i>symmetric</i>, operating at 10 Gbit/s data rate in both directions, and <i>asymmetric</i>, operating at 10 Gbit/s in the downstream (provider to customer) direction and 1 Gbit/s in the upstream direction. It was ratified as IEEE 802.3av standard in 2009. EPON is a type of passive optical network, with  Time-division multiple access which is a point-to-multipoint network using passive fiber-optic splitters rather than powered devices for fan-out from hub to customers.",
+   "missing": false,
+   "qid": "Q16000536",
+   "redirects": {
+    "10G Passive Optical Network": [],
+    "802.3av": [],
+    "G-EPON": [],
+    "G-epon": [],
+    "GEPON": [],
+    "IEEE P802.3av": []
+   },
+   "title": "10G-EPON",
+   "wikidata": []
+  },
+  "10GBASE-T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>10 Gigabit Ethernet</b> (<b>10GE</b>, <b>10GbE</b>, or <b>10 GigE</b>) is a group of computer networking technologies for transmitting Ethernet frames at a rate of 10 gigabits per second. It was first defined by the IEEE 802.3ae-2002 standard. Unlike previous Ethernet standards, 10GbE defines only full-duplex point-to-point links which are generally connected by network switches; shared-medium CSMA/CD operation has not been carried over from the previous generations of Ethernet standards so half-duplex operation and repeater hubs do not exist in 10GbE. The first standard for faster 100 Gigabit Ethernet links was approved in 2010.",
+   "missing": false,
+   "qid": "Q2474721",
+   "redirects": {
+    "10 GbE": [],
+    "10 Gbit Ethernet": [],
+    "10 Gbps Ethernet": [],
+    "10 GigE": [],
+    "10 gigabit Ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "10 gigabit ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "10-Gigabit Ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "10-gigabit Ethernet": [
+     "Redirects from moves"
+    ],
+    "10G-bit Ethernet": [],
+    "10GB Ethernet": [],
+    "10GBASE-BR": [],
+    "10GBASE-CX4": [],
+    "10GBASE-ER": [],
+    "10GBASE-EW": [],
+    "10GBASE-KR": [],
+    "10GBASE-KX4": [],
+    "10GBASE-Kx": [],
+    "10GBASE-LR": [],
+    "10GBASE-LRM": [
+     "Redirects to sections"
+    ],
+    "10GBASE-LW": [],
+    "10GBASE-LX4": [],
+    "10GBASE-R": [],
+    "10GBASE-SR": [],
+    "10GBASE-SW": [],
+    "10GBASE-T": [],
+    "10GBASE-W": [],
+    "10GBASE-ZR": [],
+    "10GBase-T": [],
+    "10GBaseT": [],
+    "10GE": [],
+    "10GbE": [],
+    "10Gbit Ethernet": [],
+    "10GigE": [],
+    "10g ethernet": [],
+    "802.3ae": [],
+    "802.3ak": [],
+    "802.3an": [
+     "Redirects to sections"
+    ],
+    "802.3aq": [],
+    "IEEE 802.3ae": [],
+    "IEEE 802.3ak": [],
+    "IEEE 802.3an": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "IEEE 802.3an-2006": [
+     "Redirects to sections"
+    ],
+    "Ten gigabit ethernet": [],
+    "Ultra Fast Ethernet": [],
+    "WAN PHY": [],
+    "XGbE": [],
+    "XSBI": []
+   },
+   "title": "10 Gigabit Ethernet",
+   "wikidata": [
+    "10GE",
+    "10GbE",
+    "10 GigE",
+    "IEEE 802.3ae",
+    "10GBASE-CX4",
+    "10GBASE-T",
+    "10GBaseT",
+    "Ultra Fast Ethernet",
+    "802.3ae",
+    "802.3ak",
+    "10GBASE-LR",
+    "10GBase-T",
+    "802.3an",
+    "IEEE 802.3ak",
+    "IEEE 802.3an",
+    "10GBASE-LRM",
+    "10GBASE-SR",
+    "10GBASE-ER",
+    "10GBASE-LX4",
+    "10GBASE-EW",
+    "10GBASE-LW",
+    "10GBASE-SW",
+    "10G-bit Ethernet",
+    "10GigE",
+    "10GBASE-ZR",
+    "10GBASE-Kx",
+    "10 gigabit Ethernet",
+    "IEEE 802.3an-2006",
+    "10 GbE",
+    "10GB Ethernet",
+    "10 gigabit ethernet",
+    "10GBASE-R",
+    "802.3aq",
+    "10-Gigabit Ethernet",
+    "10 Gbit Ethernet",
+    "10Gbit Ethernet",
+    "10GBASE-KX4",
+    "10GBASE-KR",
+    "10 Gigabit Ethernet",
+    "Ten Gigabit Ethernet"
+   ]
+  },
+  "2.5GBASE-T and 5GBASE-T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.3bz</b>, <b>NBASE-T</b> and <b>MGBASE-T</b> are standards released in 2016 for Ethernet over twisted pair at speeds of 2.5 and <span>5 Gbit/s</span>. These use the same cabling as the ubiquitous Gigabit Ethernet, yet offer higher speeds. The resulting standards are named <b>2.5GBASE-T</b> and <b>5GBASE-T</b>.",
+   "missing": false,
+   "qid": "Q24589633",
+   "redirects": {
+    "2.5 GbE": [
+     "Redirects from initialisms"
+    ],
+    "2.5 Gbps Ethernet": [],
+    "2.5 Gigabit Ethernet": [],
+    "2.5GBASE-T": [],
+    "2.5GbE": [
+     "Redirects from initialisms"
+    ],
+    "5 GbE": [
+     "Redirects from initialisms"
+    ],
+    "5 Gigabit Ethernet": [],
+    "5GBASE-T": [],
+    "802.3bz": [
+     "Redirects from alternative names"
+    ],
+    "Automotive Ethernet": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3bz": [],
+    "MGBASE-T": [],
+    "Multi-Gig": [
+     "Redirects from synonyms"
+    ],
+    "NBASE-T": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "2.5GBASE-T and 5GBASE-T",
+   "wikidata": [
+    "2.5GBASE-T",
+    "5GBASE-T"
+   ]
+  },
+  "25 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>25 Gigabit Ethernet</b> and <b>50 Gigabit Ethernet</b> are standards for Ethernet connectivity in a datacenter environment, developed by IEEE 802.3 task forces 802.3by and 802.3cd and are available from multiple vendors.",
+   "missing": false,
+   "qid": "Q18201910",
+   "redirects": {
+    "25-gigabit Ethernet": [
+     "Redirects from moves"
+    ],
+    "25GBASE-CR": [],
+    "25GBASE-T": [],
+    "50 Gigabit Ethernet": [],
+    "802.3by": [],
+    "Ethernet Technology Consortium": [],
+    "IEEE 802.3bq": []
+   },
+   "title": "25 Gigabit Ethernet",
+   "wikidata": [
+    "25 gigabit Ethernet",
+    "25GbE",
+    "25Gbit/s",
+    "25Gb/s",
+    "25Gbit Ethernet",
+    "25G Ethernet"
+   ]
+  },
+  "Audio Video Bridging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Audio Video Bridging (AVB)</b> is a common name for a set of technical standards that provide improved synchronization, low latency, and reliability for switched Ethernet networks. AVB embodies the following technologies and standards:",
+   "missing": false,
+   "qid": "Q758837",
+   "redirects": {
+    "802.1BA": [],
+    "Ethernet AVB": [],
+    "IEEE 1722": [],
+    "IEEE 1722.1": [],
+    "IEEE 1733": [],
+    "IEEE 802.1BA": [
+     "Redirects to sections"
+    ],
+    "Video Bridge": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Audio Video Bridging",
+   "wikidata": [
+    "AVB"
+   ]
+  },
+  "Bluetooth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bluetooth</b> is a short-range wireless technology standard that is used for exchanging data between fixed and mobile devices over short distances and building personal area networks (PANs). In the most widely used mode, transmission power is limited to 2.5 milliwatts, giving it a very short range of up to 10 metres (33 ft). It employs UHF radio waves in the ISM bands, from 2.402<span> </span>GHz to 2.48<span> </span>GHz. It serves as an alternative to wired connections, and is mainly used to exchange files between nearby portable devices, to connect cell phones and music players with wireless headphones, wireless speakers, HIFI systems, or car audio, and for wireless transmission between TVs and soundbars.",
+   "missing": false,
+   "qid": "Q39531",
+   "redirects": {
+    "2.0 EDR": [],
+    "AVDTP": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "BR/EDR": [
+     "Redirects to sections"
+    ],
+    "Bcommerce": [],
+    "Blooth": [],
+    "Blue Tooth": [
+     "Redirects from misspellings"
+    ],
+    "Blue tooth": [
+     "Redirects from alternative spacings"
+    ],
+    "BlueTooth": [
+     "Redirects from miscapitalisations"
+    ],
+    "Bluetooth 1": [],
+    "Bluetooth 1.0": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 1.1": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 1.2": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 1B": [],
+    "Bluetooth 1b": [],
+    "Bluetooth 2": [],
+    "Bluetooth 2.0": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 2.0 + EDR": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 2.0+EDR": [],
+    "Bluetooth 2.1": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 2.1 + EDR": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 3.0": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 4": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 4.0": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 4.1": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 4.2": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 5": [
+     "Redirects to embedded anchors"
+    ],
+    "Bluetooth 5.0": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors"
+    ],
+    "Bluetooth 5.1": [],
+    "Bluetooth 5.2": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 5.3": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 5.4": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 6": [
+     "Redirects to sections"
+    ],
+    "Bluetooth 6.0": [
+     "Redirects to sections"
+    ],
+    "Bluetooth BR/EDR": [
+     "Redirects to sections"
+    ],
+    "Bluetooth Basic Rate/Enhanced Data Rate": [
+     "Redirects to sections"
+    ],
+    "Bluetooth Classic": [],
+    "Bluetooth Collaboration": [],
+    "Bluetooth Technology": [],
+    "Bluetooth Wireless Protocol": [],
+    "Bluetooth security": [
+     "Redirects to sections"
+    ],
+    "Bluetooth specification": [],
+    "Bluetooth technology": [],
+    "Bluetooth v2.1": [
+     "Redirects to sections"
+    ],
+    "Bluetooth v2.1+EDR": [
+     "Redirects to sections"
+    ],
+    "Bluetooth v4.0": [
+     "Redirects to sections"
+    ],
+    "Bluetooth v4.2": [
+     "Redirects to sections"
+    ],
+    "Bluetooth v5.3": [
+     "Redirects from subtopics"
+    ],
+    "Blututh": [
+     "Redirects from misspellings"
+    ],
+    "Classic Bluetooth": [],
+    "Cordless desktop": [],
+    "EDR/A2DP": [],
+    "Hardcopy Cable Replacement Profile": [],
+    "High speed Bluetooth": [
+     "Redirects to sections"
+    ],
+    "History of Bluetooth": [
+     "Redirects to sections"
+    ],
+    "List of Bluetooth applications": [
+     "Redirects to sections"
+    ],
+    "List of applications of Bluetooth": [
+     "Redirects to sections"
+    ],
+    "Passkey-agent": []
+   },
+   "title": "Bluetooth",
+   "wikidata": []
+  },
+  "Body area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>body area network</b> (<b>BAN</b>), also referred to as a <b>wireless body area network</b> (<b>WBAN</b>), a <b>body sensor network</b> (<b>BSN</b>) or a <b>medical body area network</b> (<b>MBAN</b>), is a wireless network of wearable computing devices. BAN devices may be embedded inside the body as implants or pills, may be surface-mounted on the body in a fixed position, or may be accompanied devices which humans can carry in different positions, such as in clothes pockets, by hand, or in various bags.",
+   "missing": false,
+   "qid": "Q890056",
+   "redirects": {
+    "BSN (network)": [
+     "Redirects to related topics"
+    ],
+    "Body Area Network": [
+     "Redirects from other capitalisations"
+    ],
+    "Body Sensor Networks": [],
+    "Body sensor network": [],
+    "Human Area Network": [],
+    "Physiological Signal Based Security": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Wireless BAN": [
+     "Redirects to related topics"
+    ],
+    "Wireless body area network": []
+   },
+   "title": "Body area network",
+   "wikidata": [
+    "BAN",
+    "Intra-body Communication",
+    "wireless body area network",
+    "WBAN",
+    "body sensor network",
+    "BSN",
+    "medical body area network",
+    "MBAN"
+   ]
+  },
+  "BroadR-Reach": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BroadR-Reach</b> (later also known as <i>OPEN Alliance BroadR-Reach</i> or <i>OABR</i>) technology is an Ethernet physical layer standard designed for automotive connectivity applications. BroadR-Reach allows multiple in-vehicle systems to simultaneously access information over unshielded single twisted pair cable. BroadR-Reach was invented and is promoted by Broadcom Corporation, now Broadcom Limited.",
+   "missing": false,
+   "qid": "Q15622064",
+   "redirects": {
+    "802.3bw": [
+     "Redirects to related topics"
+    ],
+    "Broad-R Reach Ethernet Standard": [],
+    "BroadR-Reach Ethernet standard": [
+     "Redirects from moves"
+    ],
+    "IEEE 802.3bw": [
+     "Redirects to related topics"
+    ],
+    "OABR": [
+     "Redirects to related topics"
+    ],
+    "OPEN Alliance BroadR-Reach": [
+     "Redirects to related topics"
+    ],
+    "Open Alliance BroadR-Reach": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "BroadR-Reach",
+   "wikidata": []
+  },
+  "Class of service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Class of service</b> (<b>COS</b> or <b>CoS</b>) is a parameter used in data and voice protocols to differentiate the types of payloads contained in the packet being transmitted. The objective of such differentiation is generally associated with assigning priorities to the data payload or access levels to the telephone call.",
+   "missing": false,
+   "qid": "Q909216",
+   "redirects": {
+    "Class of Service": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Class of service",
+   "wikidata": [
+    "Class of Service"
+   ]
+  },
+  "Data center bridging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Data center bridging</b> (<b>DCB</b>) is a set of enhancements to the Ethernet local area network communication protocol for use in data center environments, in particular for use with clustering and storage area networks.",
+   "missing": false,
+   "qid": "Q11303153",
+   "redirects": {
+    "Converged Enhanced Ethernet": [],
+    "Converged Ethernet": [],
+    "Data Center Bridging": [
+     "Redirects from other capitalisations"
+    ],
+    "Data Center Ethernet": [],
+    "Datacenter bridging": [
+     "Redirects from alternative spellings"
+    ],
+    "IEEE 802.1Qaz": [],
+    "Lossless Ethernet": []
+   },
+   "title": "Data center bridging",
+   "wikidata": [
+    "Converged Enhanced Ethernet"
+   ]
+  },
+  "Distributed-queue dual-bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In telecommunications, a <b>distributed-queue dual-bus network</b> (<b>DQDB</b>) is a distributed multi-access network that (a) supports integrated communications using a dual bus and distributed queuing, (b) provides access to local or metropolitan area networks, and (c) supports connectionless data transfer, connection-oriented data transfer, and isochronous communications, such as voice communications.",
+   "missing": false,
+   "qid": "Q1229614",
+   "redirects": {
+    "DQDB": [],
+    "Distributed Queue Dual Bus": [],
+    "Distributed-queue dual-bus network": []
+   },
+   "title": "Distributed-queue dual-bus",
+   "wikidata": [
+    "DQDB"
+   ]
+  },
+  "Energy-efficient Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>Energy-Efficient Ethernet</b> (<b>EEE</b>) is a set of enhancements to twisted-pair, twinaxial, backplane, and optical fiber Ethernet physical-layer variants that reduce power consumption during periods of low data activity.  The intention is to reduce power consumption by at least half, while retaining full compatibility with existing equipment.",
+   "missing": false,
+   "qid": "Q1028096",
+   "redirects": {
+    "802.3az": [],
+    "Energy Efficient Ethernet": [],
+    "Energy efficient Ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Energy efficient ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Energy-efficient Ethernet": [
+     "Redirects from titles without diacritics"
+    ],
+    "Energy-efficient ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Green Ethernet": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "IEEE 802.3az": [],
+    "P802.3az": []
+   },
+   "title": "Energy-Efficient Ethernet",
+   "wikidata": [
+    "IEEE 802.3az"
+   ]
+  },
+  "Ethernet in the first mile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ethernet in the first mile</b> (<b>EFM</b>) is the use of one of the Ethernet family of computer network technologies between a telecommunications company and a customer's premises. From the customer's point of view, it is their first mile, although from the access network's point of view it is known as the last mile.",
+   "missing": false,
+   "qid": "Q1371214",
+   "redirects": {
+    "10PASS-TS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "10passts": [],
+    "2BASE-TL": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "2basetl": [],
+    "802.3ah": [],
+    "ETTH": [
+     "Redirects from alternative names",
+     "Redirects from initialisms"
+    ],
+    "Ethernet Passive Optical Network": [],
+    "Ethernet To The Home": [],
+    "Ethernet in the First Kilometer": [],
+    "Ethernet in the First Kilometre": [],
+    "Ethernet in the First Mile": [
+     "Redirects from other capitalisations"
+    ],
+    "Ethernet in the Last Kilometer": [],
+    "Ethernet in the Last Kilometre": [],
+    "Ethernet in the Last Mile": [],
+    "Ethernet in the first kilometer": [],
+    "Ethernet in the first kilometre": [],
+    "Ethernet in the last kilometer": [],
+    "Ethernet in the last kilometre": [],
+    "Ethernet in the last mile": [],
+    "Ethernet over copper": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Ethernet passive optical network": [
+     "Redirects with possibilities"
+    ],
+    "IEEE 802.3ah": []
+   },
+   "title": "Ethernet in the first mile",
+   "wikidata": [
+    "EFM"
+   ]
+  },
+  "Fast Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>Fast Ethernet</b> physical layers carry traffic at the nominal rate of <span>100 Mbit/s</span>. The prior Ethernet speed was <span>10 Mbit/s</span>. Of the Fast Ethernet physical layers, <b>100BASE-TX</b> is by far the most common.",
+   "missing": false,
+   "qid": "Q546389",
+   "redirects": {
+    "100 base F network": [
+     "Redirects to sections"
+    ],
+    "100BASE-BX": [
+     "Redirects to sections"
+    ],
+    "100BASE-FX": [
+     "Redirects to sections"
+    ],
+    "100BASE-LX10": [
+     "Redirects to sections"
+    ],
+    "100BASE-SX": [
+     "Redirects to sections"
+    ],
+    "100BASE-T": [
+     "Redirects to sections"
+    ],
+    "100BASE-T1": [
+     "Redirects to sections"
+    ],
+    "100BASE-T2": [
+     "Redirects to sections"
+    ],
+    "100BASE-T4": [
+     "Redirects to sections"
+    ],
+    "100BASE-TX": [
+     "Redirects to sections"
+    ],
+    "100BASE-X": [],
+    "100BASE‑SX": [
+     "Redirects to sections"
+    ],
+    "100BT": [],
+    "100Base-FX": [
+     "Redirects to sections"
+    ],
+    "100Base-T": [
+     "Redirects to sections"
+    ],
+    "100Base-TX": [],
+    "100Base-X": [
+     "Redirects from other capitalisations"
+    ],
+    "100BaseFX": [],
+    "100BaseT": [
+     "Redirects to sections"
+    ],
+    "100BaseTX": [
+     "Redirects to sections"
+    ],
+    "100BaseX": [],
+    "100base-FX": [
+     "Redirects to sections"
+    ],
+    "100base-T": [
+     "Redirects to sections"
+    ],
+    "100base-TX": [
+     "Redirects to sections"
+    ],
+    "100base-X": [
+     "Redirects from other capitalisations"
+    ],
+    "100base-x": [
+     "Redirects from other capitalisations"
+    ],
+    "100baseT": [
+     "Redirects to sections"
+    ],
+    "100baseTX": [
+     "Redirects to sections"
+    ],
+    "100baseX": [],
+    "802.3U": [],
+    "802.3u": [],
+    "802.3y": [
+     "Redirects to sections"
+    ],
+    "Fast ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "FastEthernet": [],
+    "IEEE 100BASE-T1": [
+     "Redirects to sections"
+    ],
+    "IEEE 100BASE-TX": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3u": [],
+    "IEEE 802.3y": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Fast Ethernet",
+   "wikidata": [
+    "1000Mbit/s",
+    "100 Mbit/s",
+    "100 Base-T"
+   ]
+  },
+  "Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, <b>Gigabit Ethernet</b> (<b>GbE</b> or <b>1 GigE</b>) is the transmission of Ethernet frames at a rate of a gigabit per second. The most popular variant, <b>1000BASE-T</b>, is defined by the <b>IEEE 802.3ab</b> standard. It came into use in 1999 and has largely replaced Fast Ethernet in wired local networks due to its considerable speed improvement over Fast Ethernet, as well as its use of cables and equipment that are widely available, economical, and similar to previous standards.",
+   "missing": false,
+   "qid": "Q1069084",
+   "redirects": {
+    "1 Gbps Ethernet": [],
+    "1 GigE": [],
+    "1 gigabit Ethernet": [],
+    "1000 BASE-T": [],
+    "1000 Base-T": [],
+    "1000BASE-BX10": [
+     "Redirects to sections"
+    ],
+    "1000BASE-CX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-LX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-LX10": [
+     "Redirects to sections"
+    ],
+    "1000BASE-SX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-T": [],
+    "1000BASE-T1": [
+     "Redirects to sections"
+    ],
+    "1000BASE-TX": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-X": [
+     "Redirects with possibilities"
+    ],
+    "1000BASE-ZX": [
+     "Redirects to sections"
+    ],
+    "1000BASE‑T": [
+     "Redirects from alternative names"
+    ],
+    "1000BASE‑TX": [],
+    "1000Base-CX": [
+     "Redirects to sections"
+    ],
+    "1000Base-LX": [],
+    "1000Base-SX": [],
+    "1000Base-T": [],
+    "1000Base-TX": [
+     "Redirects to sections"
+    ],
+    "1000BaseCX": [],
+    "1000BaseLX": [],
+    "1000BaseSX": [],
+    "1000BaseTX": [],
+    "1000base-CX": [
+     "Redirects to sections"
+    ],
+    "1000baseCX": [
+     "Redirects to sections"
+    ],
+    "1000baseSX": [],
+    "1000baseT": [],
+    "1000bt": [],
+    "1GbE": [],
+    "1GigE": [],
+    "802.3ab": [],
+    "802.3z": [],
+    "GbE": [],
+    "Gig E": [],
+    "Gig-e": [],
+    "GigE": [],
+    "GigaNet": [
+     "Redirects with possibilities"
+    ],
+    "Gigabit ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Gigabit lan": [],
+    "GigabitEthernet": [],
+    "IEEE 1000BASE-T1": [
+     "Redirects to related topics"
+    ],
+    "IEEE 1000BASE-TX": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3ab": []
+   },
+   "title": "Gigabit Ethernet",
+   "wikidata": [
+    "GigE",
+    "1 Gigabit Ethernet",
+    "Ethernet 1 Gb/s",
+    "GbE",
+    "1GbE"
+   ]
+  },
+  "IEEE 802": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802</b> is a family of Institute of Electrical and Electronics Engineers (IEEE) standards for local area networks (LANs), personal area networks (PANs), and metropolitan area networks (MANs). The IEEE 802 LAN/MAN Standards Committee (LMSC) maintains these standards. The IEEE 802 family of standards has had twenty-four members, numbered 802.1 through 802.24, with a working group of the LMSC devoted to each. However, not all of these working groups are currently active.",
+   "missing": false,
+   "qid": "Q616245",
+   "redirects": {
+    "802.x": [],
+    "802.xx": [],
+    "IEEE 802 Committee": [],
+    "IEEE 802 Working Groups": [],
+    "IEEE Project 802": []
+   },
+   "title": "IEEE 802",
+   "wikidata": []
+  },
+  "IEEE 802.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.1</b> is a working group of the IEEE 802 project of the IEEE Standards Association.",
+   "missing": false,
+   "qid": "Q2471001",
+   "redirects": {
+    "802.1": [],
+    "802.1v": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "IEEE 802.1",
+   "wikidata": []
+  },
+  "IEEE 802.10": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.10</b> is a former standard for security functions that could be used in both local area networks and metropolitan area networks based on IEEE 802 protocols.",
+   "missing": false,
+   "qid": "Q2082387",
+   "redirects": {},
+   "title": "IEEE 802.10",
+   "wikidata": [
+    "802.10"
+   ]
+  },
+  "IEEE 802.11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.11</b> is part of the IEEE 802 set of local area network (LAN) technical standards, and specifies the set of medium access control (MAC) and physical layer (PHY) protocols for implementing wireless local area network (WLAN) computer communication. The standard and amendments provide the basis for wireless network products using the Wi-Fi brand and are the world's most widely used wireless computer networking standards. IEEE 802.11 is used in most home and office networks to allow laptops, printers, smartphones, and other devices to communicate with each other and access the Internet without connecting wires.",
+   "missing": false,
+   "qid": "Q193228",
+   "redirects": {
+    "802 11": [],
+    "802-11": [],
+    "802.11": [
+     "Redirects from short names"
+    ],
+    "802.11 a/b/g/n": [],
+    "802.11 b/g/n": [],
+    "802.11 security protocols": [],
+    "802.11 standards": [
+     "Redirects from alternative names"
+    ],
+    "802.11a/b/g/n": [],
+    "802.11aa": [],
+    "802.11aj": [],
+    "802.11aq": [],
+    "802.11b/g/n": [],
+    "802.11l": [],
+    "802.11m": [],
+    "802.11o": [],
+    "802.11t": [],
+    "802.11x": [
+     "Redirects mentioned in hatnotes",
+     "Redirects to related topics"
+    ],
+    "History of IEEE 802.11": [],
+    "IEEE 802.11-2007": [],
+    "IEEE 802.11-2012": [],
+    "IEEE 802.11-2016": [],
+    "IEEE 802.11T": [],
+    "IEEE 802.11aj": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.11aq": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.11m": [],
+    "IEEE 802.11t": [
+     "Redirects from other capitalisations"
+    ],
+    "IEEE 802.11x": [],
+    "Ieee 802.11": [
+     "Redirects from miscapitalisations"
+    ],
+    "List of WLAN frames": [],
+    "List of wlan frames": [],
+    "Probe request": [],
+    "Regdomain": [],
+    "Wi-Fi Technical Information": [
+     "Redirects from other capitalisations",
+     "Redirects to technical names"
+    ],
+    "Wi-Fi technical information": [
+     "Redirects to technical names"
+    ]
+   },
+   "title": "IEEE 802.11",
+   "wikidata": [
+    "802.11",
+    "802.11 standard",
+    "IEEE 802.11 standard"
+   ]
+  },
+  "IEEE 802.15": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.15</b> is a working group of the Institute of Electrical and Electronics Engineers (IEEE) IEEE 802 standards committee which specifies Wireless Specialty Networks (WSN) standards. The working group was formerly known as Working Group for Wireless Personal Area Networks.",
+   "missing": false,
+   "qid": "Q3267095",
+   "redirects": {
+    "802.15": [],
+    "IEEE 802.15.1": [],
+    "IEEE 802.15.2": [],
+    "IEEE 802.15.3": [],
+    "IEEE 802.15.3a": [],
+    "IEEE 802.15.5": [],
+    "IEEE 802.15.7": [],
+    "IEEE802.15.4g": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "IEEE 802.15",
+   "wikidata": [
+    "802.15"
+   ]
+  },
+  "IEEE 802.15.4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.15.4</b> is a technical standard that defines the operation of a <b>low-rate wireless personal area network</b> (<b>LR-WPAN</b>).  It specifies the physical layer and media access control for LR-WPANs, and is maintained by the IEEE 802.15 working group, which defined the standard in 2003.  It is the basis for the Zigbee, ISA100.11a, WirelessHART, MiWi, 6LoWPAN, Thread, SNAP, and Clear Connect Type X specifications, each of which further extends the standard by developing the upper layers, which are not defined in IEEE 802.15.4.  In particular, 6LoWPAN defines a binding for the IPv6 version of the Internet Protocol (IP) over WPANs, and is itself used by upper layers such as Thread.",
+   "missing": false,
+   "qid": "Q242039",
+   "redirects": {
+    "802.15.4": [],
+    "IEEE 802.15.4-2003": [],
+    "IEEE 802.15.4-2006": [],
+    "Ieee802.15.4": [],
+    "LR-WPAN": [
+     "Redirects from initialisms"
+    ],
+    "Low-rate wireless personal area network": []
+   },
+   "title": "IEEE 802.15.4",
+   "wikidata": [
+    "802.15.4"
+   ]
+  },
+  "IEEE 802.15.6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>IEEE 802.15.6 standard</b> is the latest international standard for Wireless Body Area Network (WBAN).",
+   "missing": false,
+   "qid": "Q24534424",
+   "redirects": {},
+   "title": "IEEE 802.15.6",
+   "wikidata": [
+    "802.15.6"
+   ]
+  },
+  "IEEE 802.18": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.18</b>, the Radio Regulatory Technical Advisory Group (\"RR-TAG\"), is a working group of IEEE 802, the LAN/MAN Standards Committee (LMCS). The working group currently has 6 projects on standards for radio-based systems:",
+   "missing": false,
+   "qid": "Q5970268",
+   "redirects": {},
+   "title": "IEEE 802.18",
+   "wikidata": [
+    "802.18"
+   ]
+  },
+  "IEEE 802.19": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.19</b> is the Wireless Coexistence Working Group (WG) within the IEEE 802 LAN/MAN Standards Committee. The WG deals with coexistence between unlicensed wireless networks. Many of the IEEE 802 wireless standards use unlicensed spectrum and hence need to address the issue of coexistence. These unlicensed wireless devices may operate in the same unlicensed frequency band in the same location. This can lead to interference between these two wireless networks.",
+   "missing": false,
+   "qid": "Q5970274",
+   "redirects": {},
+   "title": "IEEE 802.19",
+   "wikidata": [
+    "802.19"
+   ]
+  },
+  "IEEE 802.1Q": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.1Q</b>, often referred to as <b>Dot1q</b>, is the networking standard that supports virtual local area networking (VLANs) on an IEEE 802.3 Ethernet network. The standard defines a system of <b>VLAN tagging</b> for Ethernet frames and the accompanying procedures to be used by bridges and switches in handling such frames. The standard also contains provisions for a quality-of-service prioritization scheme commonly known as IEEE 802.1p and defines the Generic Attribute Registration Protocol.",
+   "missing": false,
+   "qid": "Q1535269",
+   "redirects": {
+    "802.11q": [],
+    "802.1Q": [],
+    "802.1Q VLAN tag": [],
+    "802.1Q VLAN tagging": [],
+    "802.1Q standard": [
+     "Redirects from alternative names"
+    ],
+    "802.1Q tagging": [
+     "Redirects from alternative names"
+    ],
+    "802.1q": [],
+    "802.3ac": [],
+    "Dot1Q": [
+     "Redirects from other capitalisations",
+     "Redirects from short names"
+    ],
+    "Dot1q": [
+     "Redirects from short names"
+    ],
+    "IEEE 802.1Q-1998": [],
+    "IEEE 802.1Q-2005": [],
+    "IEEE 802.1Q-2011": [],
+    "IEEE 802.1Q-2014": [],
+    "IEEE 802.1q": [
+     "Redirects from other capitalisations"
+    ],
+    "Native VLAN": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "VLAN Tagging": [],
+    "VLAN tagging": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "IEEE 802.1Q",
+   "wikidata": [
+    "802.1Q"
+   ]
+  },
+  "IEEE 802.1X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.1X</b> is an IEEE Standard for port-based network access control. It is part of the IEEE 802.1 group of networking protocols.  It provides an authentication mechanism to devices wishing to attach to a LAN or Wireless LAN.",
+   "missing": false,
+   "qid": "Q1428844",
+   "redirects": {
+    "802.1AA": [],
+    "802.1X": [
+     "Redirects from short names"
+    ],
+    "802.1X-2001": [],
+    "802.1X-2010": [],
+    "802.1x": [
+     "Redirects from miscapitalisations"
+    ],
+    "Dot1x": [
+     "Redirects from short names"
+    ],
+    "EAPOL": [],
+    "IEEE 802.1X-2001": [],
+    "IEEE 802.1X-2004": [],
+    "IEEE 802.1X-2010": [],
+    "IEEE 802.1x": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "IEEE 802.1X",
+   "wikidata": [
+    "IEEE Standard for Local and metropolitan area networks--Port-Based Network Access Control",
+    "dot1x",
+    "802.1X",
+    "IEEE 802.1 X",
+    "dot1 X",
+    ".1X"
+   ]
+  },
+  "IEEE 802.1ad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.1ad</b> is an amendment to the IEEE 802.1Q-1998 networking standard which adds support for <b>provider bridges</b>. It was incorporated into the base 802.1Q standard in 2011. The technique specified by the standard is known informally as <b>stacked VLANs</b> or <b>QinQ</b>.",
+   "missing": false,
+   "qid": "Q52641",
+   "redirects": {
+    "802.1QinQ": [],
+    "802.1ad": [],
+    "IEEE 802.1ad-2005": [],
+    "Provider Bridge Network": [],
+    "Provider Bridges": [],
+    "Provider bridge network": [],
+    "Provider bridges": [],
+    "Provider bridging": [],
+    "Q-in-Q": [],
+    "QinQ": [],
+    "Stacked VLANs": []
+   },
+   "title": "IEEE 802.1ad",
+   "wikidata": [
+    "802.1ad",
+    "QinQ"
+   ]
+  },
+  "IEEE 802.21": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>IEEE 802.21</b> standard for <b>Media Independent Handoff</b> (<b>MIH</b>) is an IEEE standard published in 2008. The standard supports algorithms enabling seamless handover between wired and wireless networks of the same type as well as handover between different wired and wireless network types also called media independent handover (MIH) or vertical handover. The vertical handover was first introduced by Mark Stemn and Randy Katz at U C Berkeley. The standard provides information to allow handing over to and from wired 802.3 networks to wireless 802.11, 802.15, 802.16, 3GPP and 3GPP2 networks through different handover mechanisms.",
+   "missing": false,
+   "qid": "Q5906790",
+   "redirects": {
+    "802.21": [],
+    "Media Independent Handoff": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "IEEE 802.21",
+   "wikidata": [
+    "802.21"
+   ]
+  },
+  "IEEE 802.22": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.22</b>, is a standard for wireless regional area network (WRAN) using white spaces in the television (TV) frequency spectrum.\nThe development of the IEEE 802.22 WRAN standard is aimed at using cognitive radio (CR) techniques to allow sharing of geographically unused spectrum allocated to the television broadcast service, on a non-interfering basis, to bring broadband access to hard-to-reach, low population density areas, typical of rural environments, and is therefore timely and has the potential for a wide applicability worldwide. It is the first worldwide effort to define a standardized air interface based on CR techniques for the opportunistic use of TV bands on a non-interfering basis.",
+   "missing": false,
+   "qid": "Q2598552",
+   "redirects": {
+    "802.22": []
+   },
+   "title": "IEEE 802.22",
+   "wikidata": [
+    "Wireless Regional Area Network",
+    "WRAN",
+    "802.22"
+   ]
+  },
+  "IEEE 802.3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.3</b> is a working group and a collection of standards defining the physical layer and data link layer's media access control (MAC) of wired Ethernet. The standards are produced by the working group of the Institute of Electrical and Electronics Engineers (IEEE). This set of standards generally applies to local area networks (LANs) and metropolitan area networks. It also has some applications to access networks and wide area network (WAN) applications. The international standard IEEE/ISO/IEC 8802-3-2021 was adopted from 802.3-2018.",
+   "missing": false,
+   "qid": "Q570951",
+   "redirects": {
+    "802.3": [],
+    "802.3 standards": [
+     "Redirects from alternative names"
+    ],
+    "802.3c": [
+     "Redirects to sections"
+    ],
+    "802.3q": [
+     "Redirects to sections"
+    ],
+    "IEE 802.3": [],
+    "IEEE 802.3 standard": [],
+    "IEEE 802.3-1983": [],
+    "IEEE 802.3-1998": [],
+    "IEEE 802.3-2002": [],
+    "IEEE 802.3-2005": [],
+    "IEEE 802.3-2008": [],
+    "IEEE 802.3-2012": [],
+    "IEEE 802.3-2015": [],
+    "IEEE 802.3c": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.3q": [
+     "Redirects to sections"
+    ],
+    "IEEE 802·3": [],
+    "Ieee802.3": []
+   },
+   "title": "IEEE 802.3",
+   "wikidata": [
+    "IEEE Standard for Ethernet"
+   ]
+  },
+  "IEEE 802.6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.6</b> is a standard governed by the ANSI for Metropolitan Area Networks (MAN). It is an improvement of an older standard (also created by ANSI) which used the Fiber distributed data interface (FDDI) network structure. The FDDI-based standard failed due to its expensive implementation and lack of compatibility with current LAN standards. The IEEE 802.6 standard uses the Distributed Queue Dual Bus (DQDB) network form. This form supports 150 Mbit/s transfer rates. It consists of two unconnected unidirectional buses. DQDB is rated for a maximum of 160 km before significant signal degradation over fiberoptic cable with an optical wavelength of 1310 nm.",
+   "missing": false,
+   "qid": "Q913556",
+   "redirects": {},
+   "title": "IEEE 802.6",
+   "wikidata": [
+    "802.6"
+   ]
+  },
+  "IEEE 802.7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.7</b> is a withdrawn sub-standard of the IEEE 802 which covered broadband local area networks. The standard was approved in 1989 and withdrawn in 2003.",
+   "missing": false,
+   "qid": "Q5970295",
+   "redirects": {},
+   "title": "IEEE 802.7",
+   "wikidata": [
+    "IEEE Recommended Practices for Broadband Local Area Networks"
+   ]
+  },
+  "IEEE 802.8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Fiber Optic Technical Advisory Group</b> was to create a LAN standard for fiber optic media used in token passing computer networks like FDDI. This was part of the IEEE 802 group of standards.",
+   "missing": false,
+   "qid": "Q2082398",
+   "redirects": {},
+   "title": "IEEE 802.8",
+   "wikidata": [
+    "802.8"
+   ]
+  },
+  "IEEE 802.9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>802.9 Working Group</b> of the IEEE 802 networking committee developed standards for integrated voice and data access over existing Category 3 twisted-pair network cable installations. Its major standard was usually known as <b>isoEthernet</b>.",
+   "missing": false,
+   "qid": "Q3487181",
+   "redirects": {
+    "IsoEthernet": []
+   },
+   "title": "IEEE 802.9",
+   "wikidata": [
+    "802.9",
+    "isoEthernet"
+   ]
+  },
+  "Inter-Access Point Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Inter-Access Point Protocol</b> or <b>IEEE 802.11F</b> is a recommendation that describes an optional extension to IEEE 802.11 that provides wireless access point communications among multivendor systems. 802.11 is a set of IEEE standards that govern wireless networking transmission methods. They are commonly used today in their 802.11a, 802.11b, 802.11g and 802.11n versions to provide wireless connectivity in the home, office and some commercial establishments.",
+   "missing": false,
+   "qid": "Q492197",
+   "redirects": {
+    "802.11f": [],
+    "IEEE 802.11F": [],
+    "IEEE 802.11f": []
+   },
+   "title": "Inter-Access Point Protocol",
+   "wikidata": [
+    "Inter-Access Point Protocol",
+    "802.11F",
+    "802.11f"
+   ]
+  },
+  "Link Layer Discovery Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Link Layer Discovery Protocol</b> (<b>LLDP</b>) is a link-layer protocol used by network devices for advertising their identity, capabilities, and neighbors on a local area network based on IEEE 802 technology, principally wired Ethernet.",
+   "missing": false,
+   "qid": "Q742003",
+   "redirects": {
+    "802.1AB": [],
+    "Data Center Bridging Capabilities Exchange Protocol": [
+     "Redirects to sections"
+    ],
+    "Data Center Bridging Exchange Protocol": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.1AB": [],
+    "IEEE 802.1AB-2005": [],
+    "IEEE 802.1AB-2009": [],
+    "IEEE 802.1AB-2016": [],
+    "IEEE 802.1ab": [],
+    "LLDP": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "LLDP-MED": [
+     "Redirects to sections"
+    ],
+    "Link Layer Discovery Protocol - Media Endpoint Discovery": [
+     "Redirects to sections"
+    ],
+    "Link Layer Discovery Protocol-Media Endpoint Discovery": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Link Layer Discovery Protocol",
+   "wikidata": [
+    "LLDP",
+    "Station and Media Access Control Connectivity Discovery"
+   ]
+  },
+  "Link aggregation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking,  <b>link aggregation</b> is the combining (aggregating) of multiple network connections in parallel by any of several methods. Link aggregation increases total bandwidth beyond what a single connection could sustain, and provides redundancy where all but one of the physical links may fail without losing connectivity. A <b>link aggregation group</b> (<b>LAG</b>) is the combined collection of physical ports.",
+   "missing": false,
+   "qid": "Q352072",
+   "redirects": {
+    "802.1AX": [
+     "Redirects to sections"
+    ],
+    "802.1AX-2008": [
+     "Redirects to sections"
+    ],
+    "802.1ax": [
+     "Redirects to sections"
+    ],
+    "802.3ad": [
+     "Redirects to sections"
+    ],
+    "Adaptive Transmit Load Balancing": [
+     "Redirects from miscapitalisations",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Adaptive transmit load balancing": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Bonding (networking)": [],
+    "Broadband bonding": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Channel bonding": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Ethernet bonding": [],
+    "IEEE 802.1AX": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.1AX-2008": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.1AX-2014": [],
+    "IEEE 802.1ax": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.3ad": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.3ad-2000": [],
+    "ISDN bonding": [
+     "Redirects from alternative names"
+    ],
+    "Interface bonding": [],
+    "Link Aggregation": [
+     "Redirects from other capitalisations"
+    ],
+    "Link Aggregation Control Protocol": [
+     "Redirects to sections"
+    ],
+    "Link aggregate": [],
+    "Link aggregate group": [],
+    "Link aggregation group": [],
+    "Link bonding": [],
+    "Modem bonding": [],
+    "NIC bonding": [],
+    "NIC teaming": [],
+    "Network Fault Tolerance": [],
+    "Network bonding": [],
+    "Network teaming": [],
+    "Port channel": [],
+    "Port teaming": [],
+    "Port trunk": [],
+    "Port trunking": [],
+    "Teamd daemon": []
+   },
+   "title": "Link aggregation",
+   "wikidata": [
+    "port trunking",
+    "link bundling",
+    "port aggregation",
+    "NIC bonding",
+    "bonding",
+    "network bonding",
+    "channel bonding",
+    "NIC teaming",
+    "teaming"
+   ]
+  },
+  "Logical link control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the IEEE 802 reference model of computer networking, the <b>logical link control</b> (<b>LLC</b>) data communication protocol layer is the upper sublayer of the data link layer (layer 2) of the seven-layer OSI model. The LLC sublayer acts as an interface between the medium access control (MAC) sublayer and the network layer.",
+   "missing": false,
+   "qid": "Q126998",
+   "redirects": {
+    "802 LLC": [],
+    "IEEE 802 LLC": [],
+    "Logical Link Control": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Logical link control",
+   "wikidata": [
+    "LLC"
+   ]
+  },
+  "MACsec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.1AE</b> (also known as <b>MACsec</b>) is a network security standard that operates at the medium access control layer and defines connectionless data confidentiality and integrity for media access independent protocols. It is standardized by the IEEE 802.1 working group.",
+   "missing": false,
+   "qid": "Q5970272",
+   "redirects": {
+    "802.1ae": [],
+    "IEEE 802.1AE-2006": [],
+    "IEEE 802.1ae": [],
+    "MACsec": []
+   },
+   "title": "IEEE 802.1AE",
+   "wikidata": [
+    "802.1AE",
+    "MACsec",
+    "IEEE Standard for Local and metropolitan area networks—Media Access Control (MAC) Security"
+   ]
+  },
+  "Power over Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Power over Ethernet</b> (<b>PoE</b>) describes any of several standards or ad hoc systems that pass electric power along with data on twisted-pair Ethernet cabling. This allows a single cable to provide both a data connection and enough electricity to power networked devices such as wireless access points (WAPs), IP cameras and VoIP phones.",
+   "missing": false,
+   "qid": "Q831858",
+   "redirects": {
+    "4 Pair Power over Ethernet": [
+     "Redirects to related topics"
+    ],
+    "4-Pair Power over Ethernet": [
+     "Redirects to related topics"
+    ],
+    "4PPoE": [],
+    "802.3af": [],
+    "802.3at": [],
+    "802.3at Type 1": [
+     "Redirects to related topics"
+    ],
+    "802.3at Type 2": [
+     "Redirects to related topics"
+    ],
+    "802.3at type 1": [
+     "Redirects to related topics"
+    ],
+    "802.3at type 2": [
+     "Redirects to related topics"
+    ],
+    "802.3au": [
+     "Redirects to related topics"
+    ],
+    "802.3bt": [
+     "Redirects to sections"
+    ],
+    "802.3bt Type 3": [
+     "Redirects to related topics"
+    ],
+    "802.3bt Type 4": [
+     "Redirects to related topics"
+    ],
+    "802.3bt type 3": [
+     "Redirects to related topics"
+    ],
+    "802.3bt type 4": [
+     "Redirects to related topics"
+    ],
+    "802.3bu": [
+     "Redirects to related topics"
+    ],
+    "802.3ch": [
+     "Redirects to related topics"
+    ],
+    "802.3cq": [
+     "Redirects to related topics"
+    ],
+    "802.3cv": [
+     "Redirects to related topics"
+    ],
+    "802.3dd": [
+     "Redirects to related topics"
+    ],
+    "802.af": [],
+    "Active PoE": [],
+    "Active power over Ethernet": [],
+    "Alternative A (PoE)": [
+     "Redirects to related topics"
+    ],
+    "Alternative B (PoE)": [
+     "Redirects to related topics"
+    ],
+    "Cisco UPOE": [
+     "Redirects to related topics"
+    ],
+    "Cisco UPoE": [
+     "Redirects to related topics"
+    ],
+    "Cisco Universal Power over Ethernet": [
+     "Redirects to related topics"
+    ],
+    "EEPoE": [],
+    "Endspan PoE": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3af": [],
+    "IEEE 802.3af-2003": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3at": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "IEEE 802.3at Type 1": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3at Type 2": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3at type 1": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3at type 2": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3at-2009": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3au": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3bt": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.3bt Type 3": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3bt Type 4": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3bt type 3": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3bt type 4": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3bt-2018": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3bu": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3ch": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3cq": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3cv": [
+     "Redirects to related topics"
+    ],
+    "IEEE 802.3dd": [
+     "Redirects to related topics"
+    ],
+    "IEEE802.3af": [],
+    "LT LTPoE++": [
+     "Redirects to related topics"
+    ],
+    "Linear LTPoE++": [
+     "Redirects to related topics"
+    ],
+    "Linear Technology LTPoE++": [
+     "Redirects to related topics"
+    ],
+    "Midspan PoE": [
+     "Redirects to related topics"
+    ],
+    "PD (PoE)": [
+     "Redirects to related topics"
+    ],
+    "POE adapter": [],
+    "PSE (PoE)": [
+     "Redirects to related topics"
+    ],
+    "Passive PoE": [],
+    "Passive power over Ethernet": [],
+    "Picker (PoE)": [
+     "Redirects to related topics"
+    ],
+    "PoDL": [
+     "Redirects to related topics"
+    ],
+    "PoE": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "PoE Alternative A": [
+     "Redirects to related topics"
+    ],
+    "PoE Alternative B": [
+     "Redirects to related topics"
+    ],
+    "PoE PSE": [],
+    "PoE Plus": [
+     "Redirects to related topics"
+    ],
+    "PoE alternative A": [
+     "Redirects to related topics"
+    ],
+    "PoE alternative B": [
+     "Redirects to related topics"
+    ],
+    "PoE endpoint": [
+     "Redirects to related topics"
+    ],
+    "PoE endspan": [
+     "Redirects to related topics"
+    ],
+    "PoE injector": [
+     "Redirects to related topics"
+    ],
+    "PoE midspan": [
+     "Redirects to related topics"
+    ],
+    "PoE picker": [
+     "Redirects to related topics"
+    ],
+    "PoE plus": [],
+    "PoE splitter": [
+     "Redirects to related topics"
+    ],
+    "PoE tap": [
+     "Redirects to related topics"
+    ],
+    "PoE+": [],
+    "PoE++": [
+     "Redirects to related topics"
+    ],
+    "Power Over Ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Power Sourcing Equipment": [
+     "Redirects from other capitalisations"
+    ],
+    "Power over Data Lines": [
+     "Redirects to related topics"
+    ],
+    "Power over Ethernet+": [
+     "Redirects to related topics"
+    ],
+    "Power over Ethernet++": [
+     "Redirects to related topics"
+    ],
+    "Power over LAN": [
+     "Redirects to related topics"
+    ],
+    "Power over data lines": [
+     "Redirects to related topics"
+    ],
+    "Power over ethernet": [
+     "Redirects from other capitalisations"
+    ],
+    "Power sourcing equipment": [],
+    "Powered Device": [
+     "Redirects to related topics"
+    ],
+    "Powered device": [
+     "Redirects to sections"
+    ],
+    "Tap (PoE)": [
+     "Redirects to related topics"
+    ],
+    "UPOE": [
+     "Redirects to related topics"
+    ],
+    "UPoE": [
+     "Redirects to related topics"
+    ],
+    "Universal Power over Ethernet": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Power over Ethernet",
+   "wikidata": [
+    "IEEE 802.3af",
+    "PoE",
+    "802.3af",
+    "IEEE 802.3at",
+    "PoE PSE",
+    "802.3at",
+    "PoE+",
+    "power sourcing equipment"
+   ]
+  },
+  "Precision Time Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Precision Time Protocol</b> (<b>PTP</b>) is a protocol for clock synchronization throughout a computer network with relatively high precision as compared to using the earlier-developed Network Time Protocol (NTP) and therefore <i>potentially</i> higher accuracy depending on the configuration. In a local area network (LAN), accuracy can be sub-microsecond – making it suitable for measurement and control-systems applications. PTP can be used to synchronize financial transactions, mobile phone tower transmissions, sub-sea acoustic arrays, and networks that require precise timing as an alternative to using the timestamp of satellite navigation signals or where sub-nanosecond accuracy as provided by the White Rabbit Project is unnecessary.",
+   "missing": false,
+   "qid": "Q1143243",
+   "redirects": {
+    "IEC 61588": [],
+    "IEEE 1588": [],
+    "IEEE 1588-2002": [],
+    "IEEE 1588-2008": [],
+    "IEEE 1588-2019": [],
+    "IEEE 1588v2": [],
+    "IEEE 802.1AS": [],
+    "IEEE1588 Clock Synchronization": [],
+    "Precise Time Protocol": [],
+    "Precise time protocol": [],
+    "Precision time protocol": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Precision Time Protocol",
+   "wikidata": []
+  },
+  "Shortest Path Bridging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.1aq</b> is an amendment to the IEEE 802.1Q  networking standard which adds support for <b>Shortest Path Bridging</b> (<b>SPB</b>). This technology is intended to simplify the creation and configuration of Ethernet networks while enabling multipath routing.",
+   "missing": false,
+   "qid": "Q1653458",
+   "redirects": {
+    "802.1aq": [],
+    "RFC 6329": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from RFCs",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "SPBM": [
+     "Redirects to sections"
+    ],
+    "Shortest Path Bridging": [],
+    "Shortest Path Bridging Media Access Control": [
+     "Redirects to sections"
+    ],
+    "Shortest path bridging": []
+   },
+   "title": "IEEE 802.1aq",
+   "wikidata": [
+    "Shortest Path Bridging",
+    "802.1aq"
+   ]
+  },
+  "Spanning Tree Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Spanning Tree Protocol </b>(<b>STP</b>) is a network protocol that builds a loop-free logical topology for Ethernet networks. The basic function of STP is to prevent bridge loops and the broadcast radiation that results from them. Spanning tree also allows a network design to include backup links providing fault tolerance if an active link fails.",
+   "missing": false,
+   "qid": "Q852555",
+   "redirects": {
+    "802.1s": [
+     "Redirects to sections"
+    ],
+    "802.1w": [],
+    "802.1w-2001": [],
+    "BPDU": [
+     "Redirects from initialisms",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "BPDUs": [],
+    "Bridge ID": [
+     "Redirects from initialisms",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Bridge Protocol Data Unit": [
+     "Redirects from moves"
+    ],
+    "Bridge Protocol Data Units (EN)": [
+     "Redirects from moves"
+    ],
+    "Bridge identifier": [
+     "Redirects to sections"
+    ],
+    "Bridge protocol data unit": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "IEEE 802.1s": [
+     "Redirects to sections"
+    ],
+    "IEEE 802.1w": [],
+    "MaxAge Timer": [],
+    "PVST": [],
+    "RPVST": [],
+    "Rapid Spanning Tree": [],
+    "Rapid Spanning Tree Protocol": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Rapid spanning tree": [],
+    "Rapid spanning tree protocol": [],
+    "Spanning tree protocol": [
+     "Redirects from other capitalisations"
+    ],
+    "Spanning tree trotocol": [],
+    "Spanning-tree": [
+     "Redirects from modifications"
+    ],
+    "Spanning-tree protocol": [],
+    "Topology change acknowledgement": [],
+    "Topology change notification": []
+   },
+   "title": "Spanning Tree Protocol",
+   "wikidata": [
+    "STP"
+   ]
+  },
+  "Stream Reservation Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stream Reservation Protocol</b> (<b>SRP</b>) is an enhancement to Ethernet that implements admission control. In September 2010 SRP was standardized as <b>IEEE 802.1Qat</b> which has subsequently been incorporated into IEEE 802.1Q-2011. SRP defines the concept of streams at layer 2 of the OSI model. Also provided is a mechanism for end-to-end management of the streams' resources, to guarantee quality of service (QoS).",
+   "missing": false,
+   "qid": "Q7622657",
+   "redirects": {
+    "802.1Qat": [],
+    "IEEE 802.1Qat": []
+   },
+   "title": "Stream Reservation Protocol",
+   "wikidata": []
+  },
+  "Terabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Terabit Ethernet</b> (<b>TbE</b>) is Ethernet with speeds above 100 Gigabit Ethernet. The <b>400 Gigabit Ethernet</b> (<b>400G</b>, <b>400GbE</b>) and <b>200 Gigabit Ethernet</b> (<b>200G</b>, <b>200GbE</b>) standard developed by the IEEE P802.3bs Task Force using broadly similar technology to 100 Gigabit Ethernet was approved on December 6, 2017. On February 16, 2024 the <b>800 Gigabit Ethernet (800G, 800GbE</b>) standard developed by the IEEE P802.3df Task Force was approved.",
+   "missing": false,
+   "qid": "Q7701491",
+   "redirects": {
+    "1000 gigabit Ethernet": [],
+    "200 Gigabit Ethernet": [],
+    "200G": [],
+    "200GbE": [],
+    "400 Gigabit Ethernet": [],
+    "400-gigabit Ethernet": [],
+    "400G": [],
+    "400GbE": [],
+    "800 GbE": [],
+    "IEEE 802.3cd": [],
+    "TbE": []
+   },
+   "title": "Terabit Ethernet",
+   "wikidata": [
+    "1000 Gigabit Ethernet"
+   ]
+  },
+  "Time-Sensitive Networking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Time-Sensitive Networking</b> (<b>TSN</b>) is a set of standards under development by the Time-Sensitive Networking task group of the IEEE 802.1 working group. The TSN task group was formed in November 2012 by renaming the existing Audio Video Bridging Task Group and continuing its work. The name changed as a result of the extension of the working area of the standardization group. The standards define mechanisms for the time-sensitive transmission of data over deterministic Ethernet networks.",
+   "missing": false,
+   "qid": "Q15850965",
+   "redirects": {
+    "AVB/TSN": [
+     "Redirects from initialisms"
+    ],
+    "IEEE 802.1Qav": [
+     "Redirects to sections"
+    ],
+    "PSFP": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Time Sensitive Networking": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Time-Sensitive Networking",
+   "wikidata": []
+  },
+  "Token bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, a <b>token bus network</b> is a network implementing a token-passing protocol over a virtual ring on a coaxial cable.",
+   "missing": false,
+   "qid": "Q904595",
+   "redirects": {
+    "802.4": [],
+    "IEEE 802.4": [],
+    "Token Bus": [],
+    "Token bus": [],
+    "Token-bus network": []
+   },
+   "title": "Token bus network",
+   "wikidata": [
+    "token bus",
+    "Token Bus"
+   ]
+  },
+  "Token ring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Token Ring</b> is a physical and data link layer computer networking technology used to build local area networks. It was introduced by IBM in 1984 and standardized in 1989 as <b>IEEE 802.5</b>. It uses a special three-byte frame called a <i>token</i> that is passed around a logical <i>ring</i> of workstations or servers. This token passing is a channel access method providing fair access for all stations and eliminating the collisions of contention-based access methods.",
+   "missing": false,
+   "qid": "Q207971",
+   "redirects": {
+    "802.5": [],
+    "802.5 network": [],
+    "Active monitor": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "IBM Token Ring": [],
+    "IBM Token ring": [
+     "Redirects from merges",
+     "Redirects from other capitalisations",
+     "Redirects with old history"
+    ],
+    "IBM data connector": [],
+    "IBM token ring": [],
+    "IEEE 802.5": [],
+    "NAUN": [],
+    "Nearest Active Upstream Neighbour": [],
+    "Token ring": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Token ring adapter": [],
+    "Token ring connector": [],
+    "Token ring network": [],
+    "Token rings": [],
+    "Token-Ring": [],
+    "Token-ring": [],
+    "Token-ring network": [],
+    "TokenRing": [],
+    "Tokenring": []
+   },
+   "title": "Token Ring",
+   "wikidata": [
+    "IEEE 802.5"
+   ]
+  },
+  "WPA2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wi-Fi Protected Access</b> (<b>WPA</b>), <b>Wi-Fi Protected Access 2</b> (<b>WPA2</b>), and <b>Wi-Fi Protected Access 3</b> (<b>WPA3</b>)  are the three security certification programs developed after 2000 by the Wi-Fi Alliance to secure wireless computer networks. The Alliance defined these in response to serious weaknesses researchers had found in the previous system, Wired Equivalent Privacy (WEP).",
+   "missing": false,
+   "qid": "Q272165",
+   "redirects": {
+    "Dragonblood": [
+     "Redirects to sections"
+    ],
+    "Enterprise key": [
+     "Redirects from alternative names"
+    ],
+    "WPA key": [
+     "Redirects from related words"
+    ],
+    "WPA packet spoofing": [
+     "Redirects to sections"
+    ],
+    "WPA security": [],
+    "WPA-Enterprise": [
+     "Redirects to sections"
+    ],
+    "WPA-PSK": [],
+    "WPA-Personal": [
+     "Redirects to sections"
+    ],
+    "WPA2": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from initialisms"
+    ],
+    "WPA3": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Wi-Fi Protected Access 2": [
+     "Redirects from alternative names"
+    ],
+    "Wi-Fi Protected Access II": [],
+    "WiFi Protection Access": [],
+    "Wifi Protected Access": [],
+    "Wifi protected access 2": [],
+    "Wireless Protected Access": [],
+    "Wpa2": [
+     "Redirects from abbreviations"
+    ]
+   },
+   "title": "Wi-Fi Protected Access",
+   "wikidata": [
+    "Wi-Fi_Protected_Access"
+   ]
+  },
+  "Wi-Fi 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.11ax-2021</b>, or <b>802.11ax</b>, is an IEEE standard from the Wi-Fi Alliance for wireless networks (WLANs). The standard is marketed as <b>Wi-Fi 6</b>.<b></b> It operates in the 2.4 GHz and 5 GHz bands, with an extended version, <b>Wi-Fi 6E</b>, that adds the 6 GHz band; these are license-exempt ISM bands. It is an upgrade from Wi-Fi 5 (IEEE 802.11ac), with improvements for better performance in crowded places.",
+   "missing": false,
+   "qid": "Q24534575",
+   "redirects": {
+    "11ax": [],
+    "802.11 ax": [
+     "Redirects from moves"
+    ],
+    "802.11ax": [
+     "Redirects from alternative names"
+    ],
+    "Basic service set coloring": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "IEEE 802.11ax": [
+     "Redirects from moves"
+    ],
+    "IEEE 802.11ax-2021": [
+     "Redirects from moves",
+     "Redirects from technical names"
+    ],
+    "Wi-Fi 6E": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "Wi-Fi 6e": [],
+    "Wi-Fi six": [],
+    "Wi-fi 6": [],
+    "WiFi 6": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "WiFi 6E": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "WiFi 6e": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "WiFi6": [
+     "Redirects from alternative names"
+    ],
+    "WiFi6E": [
+     "Redirects from alternative names"
+    ],
+    "Wifi 6": [
+     "Redirects from alternative names"
+    ],
+    "Wi‑Fi 6": [],
+    "Wi‑Fi 6E": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Wi-Fi 6",
+   "wikidata": [
+    "802.11ax",
+    "Wi-Fi 6",
+    "Wi-Fi 6E",
+    "WiFi 6",
+    "WiFi 6E"
+   ]
+  },
+  "Wi-Fi 7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.11be-2024</b> or <b>802.11be</b>, dubbed <i>Extremely High Throughput (EHT)</i>, is a wireless networking standard in the IEEE 802.11 set of protocols which is designated <b><span>Wi-Fi 7</span></b> by the Wi-Fi Alliance. It is built upon Wi-Fi 6 (IEEE 802.11ax), focusing on WLAN indoor and outdoor operation with stationary and pedestrian speeds in the 2.4, 5, and 6 GHz frequency bands.",
+   "missing": false,
+   "qid": "Q65071978",
+   "redirects": {
+    "11be": [],
+    "802.11be": [],
+    "Extremely High Throughput": [
+     "Redirects from related words"
+    ],
+    "IEEE 802.11be": [
+     "Redirects from moves",
+     "Redirects from short names"
+    ],
+    "IEEE 802.11be-2024": [
+     "Redirects from moves"
+    ],
+    "Multi-Link Operation": [
+     "Redirects to sections"
+    ],
+    "WiFi 7": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Wifi 7": [
+     "Redirects from alternative names"
+    ],
+    "Wi‑Fi 7": []
+   },
+   "title": "Wi-Fi 7",
+   "wikidata": []
+  },
+  "Wi-Fi 8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>IEEE 802.11bn</b>, dubbed <i>Ultra High Reliability (UHR)</i>, is an upcoming IEEE 802.11 wireless networking standard. It is also designated <b>Wi-Fi 8</b> by the Wi-Fi Alliance. As its designation suggests, 802.11bn aims to improve the reliability of wireless communications rather than primarily increasing data rates. The standard is projected to be finalized in May 2028.",
+   "missing": false,
+   "qid": "Q124049233",
+   "redirects": {
+    "IEEE 802.11bn": [
+     "Redirects from moves"
+    ],
+    "Wifi 8": []
+   },
+   "title": "Wi-Fi 8",
+   "wikidata": []
+  },
+  "WiGig": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WiGig</b>, alternatively known as <b>60 GHz Wi-Fi</b>, refers to a set of 60 GHz wireless network protocols. It includes the current IEEE 802.11ad standard and also the IEEE 802.11ay standard.",
+   "missing": false,
+   "qid": "Q59325959",
+   "redirects": {
+    "Wi-gig": []
+   },
+   "title": "WiGig",
+   "wikidata": []
+  },
+  "WiMAX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Worldwide Interoperability for Microwave Access</b> (<b>WiMAX</b>) is a family of wireless broadband communication standards based on the IEEE 802.16 set of standards, which provide physical layer (PHY) and media access control (MAC) options.",
+   "missing": false,
+   "qid": "Q133973",
+   "redirects": {
+    "802.16-2004": [],
+    "IEEE 802.16d": [],
+    "IEEE802.16m": [],
+    "Mobile WiMAX": [],
+    "Mobile WiMAX Release 2": [],
+    "Radio Spectrum Decision": [],
+    "WIMAX": [
+     "Redirects from other capitalisations"
+    ],
+    "Wi Max": [],
+    "Wi-Max": [],
+    "Wi-max": [],
+    "WiMAX 2": [],
+    "WiMAX Forum": [
+     "Redirects with possibilities"
+    ],
+    "WiMAX network": [],
+    "WiMAX-Advanced": [],
+    "WiMax": [
+     "Redirects from other capitalisations"
+    ],
+    "Wifi on steroids": [],
+    "Wimax": [
+     "Redirects from other capitalisations"
+    ],
+    "Wimax 2": [],
+    "World Interoperability for Microwave Access": [],
+    "Worldwide Interoperability for Microwave Access": [],
+    "Y Max": [],
+    "Y max": [],
+    "Y-Max": []
+   },
+   "title": "WiMAX",
+   "wikidata": [
+    "Worldwide Interoperability for Microwave Access",
+    "IEEE 802.16d",
+    "802.16d"
+   ]
+  }
+ },
  "names": {
+  "10 Gbit/s Ethernet Passive Optical Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "10 Gbps Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "10 GigE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "100 Base-T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "100 Gbit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "100 Mbit/s": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "1000 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "1000BASE-TX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Gigabit Ethernet"
+  },
+  "1000Mbit/s": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "100BASE-X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fast Ethernet"
+  },
+  "100BT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fast Ethernet"
+  },
+  "100G": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "100GBASE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "100GBASE-R": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "10Base2 thinnet coaxial cable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10BASE2"
+  },
+  "10G Passive Optical Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10G-EPON"
+  },
+  "10G-bit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "10GB Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "10GBASE-KX4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "10GBASE-LX4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "10g ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "10passts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
   "11a": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -10,6 +2681,1718 @@
    ],
    "redirect": true,
    "to": "11A"
+  },
+  "11ax": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi 6"
+  },
+  "11be": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi 7"
+  },
+  "2.0 EDR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "200 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Terabit Ethernet"
+  },
+  "200G": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Terabit Ethernet"
+  },
+  "200GbE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Terabit Ethernet"
+  },
+  "25G Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "25Gb/s": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "25Gbit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "25Gbit/s": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "2basetl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "40 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "400 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Terabit Ethernet"
+  },
+  "400G": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Terabit Ethernet"
+  },
+  "40GBASE-KR4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "40GbE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "40Gbit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "50 Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "25 Gigabit Ethernet"
+  },
+  "60 GHz Wi-Fi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "800 Gigabit Ethernet (800G, 800GbE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "802.11 security protocols": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "802.11a/b/g/n": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "802.11aa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "802.11bp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "802.11l": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "802.11m": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "802.11o": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "802.11q": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1Q"
+  },
+  "802.11t": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "802.15.2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "802.15.5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "802.16.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "802.16.2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "802.16d": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.16"
+  },
+  "802.1AA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1X"
+  },
+  "802.1Q VLAN tag": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1Q"
+  },
+  "802.1Q VLAN tagging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1Q"
+  },
+  "802.1Q tagging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "IEEE 802.1Q"
+  },
+  "802.1QinQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1ad"
+  },
+  "802.5 network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "802.9 Working Group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "802.af": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "802.x": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802"
+  },
+  "802.xx": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802"
+  },
+  "ATS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ATS"
+  },
+  "AVB/TSN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Time-Sensitive Networking"
+  },
+  "Active PoE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "Active monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Active power over Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "AnyLAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100BaseVG"
+  },
+  "Asynchronous Traffic Shaping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BAN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ban"
+  },
+  "BPDUs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "BSN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BSN"
+  },
+  "Bcommerce": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Blooth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Bluetooth 2.0+EDR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Bluetooth Classic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Bluetooth Collaboration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Bluetooth Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Bluetooth Wireless Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Bluetooth specification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Body Area Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Body area network"
+  },
+  "Body Sensor Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Body area network"
+  },
+  "Bridge Protocol Data Unit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Bridge Protocol Data Units": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Broad-R Reach Ethernet Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "BroadR-Reach"
+  },
+  "Classic Bluetooth": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Converged Enhanced Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data center bridging"
+  },
+  "Converged Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data center bridging"
+  },
+  "Cordless desktop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Data Center Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data center bridging"
+  },
+  "EAPOL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1X"
+  },
+  "EDR/A2DP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "EEPoE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "ETTH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Enhanced Broadcast Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Enterprise key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Wi-Fi Protected Access"
+  },
+  "Ethernet AVB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Audio Video Bridging"
+  },
+  "Ethernet Technology Consortium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "25 Gigabit Ethernet"
+  },
+  "Ethernet To The Home": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Ethernet bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Ethernet in the first kilometer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Ethernet in the first kilometre": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Ethernet in the last kilometer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Ethernet in the last kilometre": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Ethernet in the last mile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Ethernet over copper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "Ethernet passive optical network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "FILS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fast Gigabit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "Fast Transition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fiber Optic Technical Advisory Group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GEPON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10G-EPON"
+  },
+  "Hardcopy Cable Replacement Profile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "High Throughput": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "History of IEEE 802.11": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "Human Area Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Body area network"
+  },
+  "IBM data connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "IBM token ring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "IEE 802.3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.3"
+  },
+  "IEEE 1722": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Audio Video Bridging"
+  },
+  "IEEE 1722.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Audio Video Bridging"
+  },
+  "IEEE 1733": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Audio Video Bridging"
+  },
+  "IEEE 802 Committee": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802"
+  },
+  "IEEE 802 Working Groups": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802"
+  },
+  "IEEE 802.11T": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "IEEE 802.11m": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "IEEE 802.15.3a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.15"
+  },
+  "IEEE 802.16d": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "IEEE 802.3ad-2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "IEEE 802.3ae": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "IEEE 802.3af": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "IEEE 802.3ah": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ethernet in the first mile"
+  },
+  "IEEE 802.3ak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "IEEE 802.3an": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "IEEE 802.3an-2006": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "IEEE 802.3at": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "IEEE 802.3az": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Energy-Efficient Ethernet"
+  },
+  "IEEE 802.3b-1985": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE 802.3ba": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "IEEE 802.3bj": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "IEEE 802.3bq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "25 Gigabit Ethernet"
+  },
+  "IEEE 802.3cd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Terabit Ethernet"
+  },
+  "IEEE 802.3u": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fast Ethernet"
+  },
+  "IEEE P802.3av": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10G-EPON"
+  },
+  "IEEE Project 802": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802"
+  },
+  "IEEE Recommended Practices for Broadband Local Area Networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE Standard for Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE Standard for Local and metropolitan area networks--Port-Based Network Access Control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE Standard for Local and metropolitan area networks—Media Access Control (MAC) Security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IEEE802.16m": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "ISDN bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "IVD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "IVD"
+  },
+  "Interface bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Intra-body Communication": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Isochronous Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LAG": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Lag"
+  },
+  "LMSC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LMSC"
+  },
+  "LR-WPAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "IEEE 802.15.4"
+  },
+  "Link aggregate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Link aggregate group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Link bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "List of WLAN frames": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "Lossless Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data center bridging"
+  },
+  "MBAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MaxAge Timer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Media Independent Handoff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "IEEE 802.21"
+  },
+  "Mobile Broadband Wireless Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.20"
+  },
+  "Mobile WiMAX Release 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "Modem bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "NAUN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "NIC bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "NIC teaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Nearest Active Upstream Neighbour": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Network Fault Tolerance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Network teaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "P802.3az": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Energy-Efficient Ethernet"
+  },
+  "P802.3ba": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "100 Gigabit Ethernet"
+  },
+  "POE adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "PVST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Passive PoE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "Passive power over Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "Passkey-agent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bluetooth"
+  },
+  "Physiological Signal Based Security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Body area network"
+  },
+  "PoE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "PoE PSE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "Port channel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Port teaming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Port trunk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Probe request": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "Provider Bridge Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1ad"
+  },
+  "Provider bridging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1ad"
+  },
+  "QCN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quake-Catcher Network"
+  },
+  "Quantized Congestion Notification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RPVST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "RRTAG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radio Regulatory TAG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Radio Spectrum Decision": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "Rapid spanning tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Rapid spanning tree protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Regdomain": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "Spanning tree trotocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Super Wi-Fi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Super Wi-Fi"
+  },
+  "TbE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Terabit Ethernet"
+  },
+  "Teamd daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "Ten Gigabit Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Thick Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10BASE5"
+  },
+  "Token ring adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Token ring connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Token ring network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token Ring"
+  },
+  "Topology change acknowledgement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Topology change notification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spanning Tree Protocol"
+  },
+  "Ultra Fast Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "Video Bridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Audio Video Bridging"
+  },
+  "WAN PHY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "WNM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "WNM"
+  },
+  "WPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "WPA"
+  },
+  "WPA security": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Access"
+  },
+  "WPA-PSK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Access"
+  },
+  "WPA3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Wi-Fi Protected Access"
+  },
+  "WRAN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Wran"
+  },
+  "WUR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Wi-Fi 6E": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Wi-Fi 6"
+  },
+  "Wi-Fi 8": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Wi-Fi 8"
+  },
+  "Wi-Fi HaLow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.11ah"
+  },
+  "Wi-Fi six": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi 6"
+  },
+  "Wi-Fi technical information": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to technical names"
+   ],
+   "redirect": true,
+   "to": "IEEE 802.11"
+  },
+  "WiFi Protection Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Access"
+  },
+  "WiMAX Forum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "WiMAX network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "WiMAX-Advanced": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "Wifi on steroids": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "Wireless Protected Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Access"
+  },
+  "Wireless Regional Area Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "World Interoperability for Microwave Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "Worldwide Interoperability for Microwave Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "XGbE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "XSBI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10 Gigabit Ethernet"
+  },
+  "Y max": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WiMAX"
+  },
+  "body sensor network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Body area network"
+  },
+  "channel bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "distributed-queue dual-bus network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distributed-queue dual-bus"
+  },
+  "link aggregation group": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "link bundling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "low-rate wireless personal area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.15.4"
+  },
+  "medical body area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "network bonding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "port aggregation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "port trunking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Link aggregation"
+  },
+  "power sourcing equipment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Power over Ethernet"
+  },
+  "provider bridges": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1ad"
+  },
+  "stacked VLANs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "IEEE 802.1ad"
+  },
+  "thin Ethernet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10BASE2"
+  },
+  "thinwire": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "10BASE2"
   }
  }
 }

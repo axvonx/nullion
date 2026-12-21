@@ -1,0 +1,1455 @@
+{
+ "articles": {
+  "Adaptive partition scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adaptive partition schedulers</b> are a relatively new type of partition scheduler, which in turn is a kind of scheduling algorithm, pioneered with the most recent version of the QNX operating system. Adaptive partitioning, or AP, allows the real-time system designer to request that a percentage of processing resources be reserved for a particular partition (group of threads and/or processes making up a subsystem).  The operating system's priority-driven pre-emptive scheduler will behave in the same way that a non-AP system would until the system is overloaded (i.e. system-wide there is more computation to perform than the processor is capable of sustaining over the long term).  During overload, the AP scheduler enforces hard limits on total run-time for the subsystems within a partition, as dictated by the allocated percentage of processor bandwidth for the particular partition.",
+   "missing": false,
+   "qid": "Q4680753",
+   "redirects": {
+    "Adaptive Partition Scheduler": [
+     "Redirects from other capitalisations"
+    ],
+    "Adaptive Partition Schedulers": []
+   },
+   "title": "Adaptive partition scheduler",
+   "wikidata": []
+  },
+  "Anticipatory scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Anticipatory scheduling</b> is an algorithm for scheduling hard disk input/output (I/O scheduling). It seeks to increase the efficiency of disk utilization by \"anticipating\" future synchronous read operations.",
+   "missing": false,
+   "qid": "Q549863",
+   "redirects": {},
+   "title": "Anticipatory scheduling",
+   "wikidata": []
+  },
+  "Cilk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cilk</b>, <b>Cilk++</b>, <b>Cilk Plus</b> and <b>OpenCilk</b> are general-purpose programming languages designed for multithreaded parallel computing. They are based on the C and C++ programming languages, which they extend with constructs to express parallel loops and the fork–join idiom.",
+   "missing": false,
+   "qid": "Q2569373",
+   "redirects": {
+    "Cilk (programming language)": [],
+    "Cilk Arts": [],
+    "Cilk Plus": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Cilk programming language": [],
+    "Cilk++": [],
+    "CilkChess": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Intel Cilk Plus": [],
+    "OpenCilk": [],
+    "Task stealing": []
+   },
+   "title": "Cilk",
+   "wikidata": [
+    "Cilk Plus",
+    "Cilk++"
+   ]
+  },
+  "Class-based queueing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Class-based queuing</b> (<b>CBQ</b>) is a queuing discipline for the network scheduler that allows traffic to share bandwidth equally, after being grouped by classes. The classes can be based upon a variety of parameters, such as priority, interface, or originating program.",
+   "missing": false,
+   "qid": "Q5127842",
+   "redirects": {
+    "Class Based Queueing": [
+     "Redirects from other capitalisations"
+    ],
+    "Class based queueing": [],
+    "Class based queuing": [],
+    "Class based weighted fair queuing": []
+   },
+   "title": "Class-based queueing",
+   "wikidata": [
+    "CBQ"
+   ]
+  },
+  "CoDel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CoDel</b> (<i>Controlled Delay</i>; pronounced \"coddle\") is an active queue management (AQM) algorithm in network routing, developed by Van Jacobson and Kathleen Nichols and published as RFC8289. It is designed to overcome bufferbloat in networking hardware, such as routers, by setting limits on the delay network packets experience as they pass through buffers in this equipment. CoDel aims to improve on the overall performance of the random early detection (RED) algorithm by addressing some of its fundamental misconceptions, as perceived by Jacobson, and by being easier to manage.",
+   "missing": false,
+   "qid": "Q404749",
+   "redirects": {
+    "CAKE (queue management algorithm)": [],
+    "Codel": [
+     "Redirects from other capitalisations"
+    ],
+    "Common Applications Kept Enhanced": [],
+    "Controlled Delay": [],
+    "FQ-CoDel": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "CoDel",
+   "wikidata": []
+  },
+  "Coffman–Graham algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Coffman–Graham algorithm</b> is an algorithm for arranging the elements of a partially ordered set into a sequence of levels. The algorithm chooses an arrangement such that an element that comes after another in the order is assigned to a lower level, and such that each level has a number of elements that does not exceed a fixed width bound <span>W</span>. When <span><i>W</i> = 2</span>, it uses the minimum possible number of distinct levels, and in general it uses at most <span>2 − 2/<i>W</i></span> times as many levels as necessary.",
+   "missing": false,
+   "qid": "Q5141033",
+   "redirects": {
+    "Coffman-Graham algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Coffman–Graham algorithm",
+   "wikidata": [
+    "CG algorithm"
+   ]
+  },
+  "Completely Fair Scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Completely Fair Scheduler</b> (<b>CFS</b>) was a process scheduler that was merged into the 2.6.23 (October 2007) release of the Linux kernel. It was the default scheduler of the tasks of the <code>SCHED_NORMAL</code> class (i.e., tasks that have no real-time execution constraints) and handled CPU resource allocation for executing processes, aiming to maximize overall CPU utilization while also maximizing interactive performance.",
+   "missing": false,
+   "qid": "Q29186",
+   "redirects": {
+    "CFS scheduler": [],
+    "Completely Fair Scheduler (CFS)": []
+   },
+   "title": "Completely Fair Scheduler",
+   "wikidata": [
+    "CFS"
+   ]
+  },
+  "Completely fair queueing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Completely Fair Queuing</b> (<b>CFQ</b>) is an I/O scheduler for the Linux kernel which was written in 2003 by Jens Axboe.",
+   "missing": false,
+   "qid": "Q2990443",
+   "redirects": {
+    "CFQ": [
+     "Redirects from moves"
+    ],
+    "Complete Fair Queuing": [],
+    "Completely Fair Queueing": [],
+    "Completely Fair Queuing": [
+     "Redirects to acronyms"
+    ]
+   },
+   "title": "Completely fair queueing",
+   "wikidata": []
+  },
+  "Credit-based fair queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Credit-based fair queuing</b> is a computationally efficient alternative to fair queueing. Credit is accumulated to queues as they wait for service. Credit is spent by queues while they are being serviced. Queues with positive credit are eligible for service. The rate of credit accumulation and release can be adjusted on a queue-by-queue basis to produce a weighted queuing behavior.",
+   "missing": false,
+   "qid": "Q5183704",
+   "redirects": {
+    "Credit-based fair qeuing": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Credit-based fair queuing",
+   "wikidata": []
+  },
+  "Deadline-monotonic scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Deadline-monotonic priority assignment</b> is a priority assignment policy used with fixed-priority pre-emptive scheduling.",
+   "missing": false,
+   "qid": "Q1146103",
+   "redirects": {},
+   "title": "Deadline-monotonic scheduling",
+   "wikidata": [
+    "deadline-monotonic priority assignment"
+   ]
+  },
+  "Deficit round robin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Deficit round robin</b> (<b>DRR</b>), also <b>deficit-weighted round robin</b> (<b>DWRR</b>), is a scheduling algorithm for the network scheduler. DRR is, similar to weighted fair queueing (WFQ), a packet-based implementation of the ideal generalized processor sharing (GPS) policy. It was proposed by M. Shreedhar and G. Varghese in 1995 as an efficient (with <i>O(1)</i> complexity) and fair algorithm.",
+   "missing": false,
+   "qid": "Q5251561",
+   "redirects": {
+    "DWRR": [],
+    "Deficit Weighted Round Robin": [],
+    "Deficit weighted round robin": []
+   },
+   "title": "Deficit round robin",
+   "wikidata": [
+    "deficit weighted round robin",
+    "DRR",
+    "DWRR"
+   ]
+  },
+  "Disk scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Input/output</b> (<b>I/O</b>) <b>scheduling</b> is the method that computer operating systems use to decide in which order I/O operations will be submitted to storage volumes. I/O scheduling is sometimes called <b>disk scheduling</b>.",
+   "missing": false,
+   "qid": "Q968362",
+   "redirects": {
+    "Budget Fair Queueing": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Disk Scheduling": [],
+    "Disk head scheduling": [],
+    "Disk scheduling": [],
+    "I/O Scheduling": [
+     "Redirects from other capitalisations"
+    ],
+    "I/O scheduler": [],
+    "Kyber (scheduler)": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "I/O scheduling",
+   "wikidata": []
+  },
+  "Dominant resource fairness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dominant resource fairness</b> (<b>DRF</b>) is a rule for fair division. It is particularly useful for dividing computing resources in among users in cloud computing environments, where each user may require a different combination of resources. DRF was presented by Ali Ghodsi, Matei Zaharia, Benjamin Hindman, Andy Konwinski, Scott Shenker and Ion Stoica in 2011.",
+   "missing": false,
+   "qid": "Q124097531",
+   "redirects": {},
+   "title": "Dominant resource fairness",
+   "wikidata": []
+  },
+  "Drift plus penalty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the mathematical theory of probability, the <b>drift-plus-penalty method</b> is used for optimization of queueing networks and other stochastic systems.",
+   "missing": false,
+   "qid": "Q5307460",
+   "redirects": {
+    "Drift Plus Penalty": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Drift plus penalty",
+   "wikidata": [
+    "drift-plus-penalty method"
+   ]
+  },
+  "Earliest deadline first scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Earliest deadline first</b> (<b>EDF</b>) or <b>least time to go</b> is a dynamic priority scheduling algorithm used in real-time operating systems to place processes in a priority queue. Whenever a scheduling event occurs (task finishes, new task released, etc.) the queue will be searched for the process closest to its deadline. This process is the next to be scheduled for execution.",
+   "missing": false,
+   "qid": "Q666365",
+   "redirects": {
+    "Earliest deadline first": [],
+    "Earliest dealine first scheduling": []
+   },
+   "title": "Earliest deadline first scheduling",
+   "wikidata": [
+    "EDF",
+    "earliest deadline first"
+   ]
+  },
+  "Elevator algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>elevator algorithm</b>, or <b>SCAN</b>, is a disk-scheduling algorithm to determine the motion of the disk's arm and head in servicing read and write requests.",
+   "missing": false,
+   "qid": "Q988829",
+   "redirects": {
+    "C-SCAN": [],
+    "C-SCAN scheduling": [],
+    "Circular elevator algorithm": [],
+    "Elevator scheduler": [
+     "Redirects from alternative names"
+    ],
+    "Elevator seeking": [],
+    "Elevator sort": [],
+    "SCAN scheduling": []
+   },
+   "title": "Elevator algorithm",
+   "wikidata": [
+    "SCAN"
+   ]
+  },
+  "Enhanced Transmission Selection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Enhanced Transmission Selection</b> (<b>ETS</b>) is a  network scheduler scheduling algorithm that has been defined by the Data Center Bridging Task Group  of the IEEE 802.1 Working Group. It is a hierarchical scheduler that combines static priority scheduling and a bandwidth sharing algorithms (such as Weighted round robin or Deficit round robin).",
+   "missing": false,
+   "qid": "Q105359458",
+   "redirects": {},
+   "title": "Enhanced Transmission Selection",
+   "wikidata": []
+  },
+  "FINO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>FINO</b> is a humorous scheduling algorithm. It is an acronym for <i>first in, never out</i> as opposed to traditional <i>first in, first out</i> (FIFO) and <i>last in, first out</i> (LIFO) algorithms.  A similar acronym is \"FISH\", for <i>first in, still here</i>.",
+   "missing": false,
+   "qid": "Q5425837",
+   "redirects": {},
+   "title": "FINO",
+   "wikidata": [
+    "First In, Never Out"
+   ]
+  },
+  "FSCAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FSCAN</b> is a disk scheduling algorithm to determine the motion of the disk's arm and head in servicing read and write requests. It uses two sub-queues. During the scan, all of the requests are in the first queue and all new requests are put into the second queue. Thus, service of new requests is deferred until all of the old requests have been processed. When the scan ends, the arm is taken to the first queue entries and is started all over again.",
+   "missing": false,
+   "qid": "Q4543506",
+   "redirects": {},
+   "title": "FSCAN",
+   "wikidata": []
+  },
+  "Fair queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fair queuing</b> is a family of scheduling algorithms used in some process and network schedulers. The algorithm is designed to achieve fairness when a limited resource is shared, for example to prevent flows with large packets or processes that generate small jobs from consuming more throughput or CPU time than other flows or processes.",
+   "missing": false,
+   "qid": "Q1392979",
+   "redirects": {
+    "Fair Queueing": [],
+    "Fair Queuing": [
+     "Redirects from other capitalisations"
+    ],
+    "Fair Queuing (FQ)": [],
+    "Fair queue": [],
+    "Fair queueing": [
+     "Redirects from alternative spellings"
+    ],
+    "Fair queuing (FQ)": [],
+    "Fair scheduling": []
+   },
+   "title": "Fair queuing",
+   "wikidata": []
+  },
+  "Fair-share scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fair-share scheduling</b> is a scheduling algorithm for computer operating systems in which the CPU usage is equally distributed among system users or groups, as opposed to equal distribution of resources among processes.",
+   "missing": false,
+   "qid": "Q733809",
+   "redirects": {},
+   "title": "Fair-share scheduling",
+   "wikidata": []
+  },
+  "First-come, first-served": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Queueing theory</b> is the mathematical study of queues, or waiting lines. A queueing model is constructed so that queue lengths and waiting times can be predicted. Queueing theory is generally considered a branch of operations research because the results are often used when making business decisions about the resources needed to provide a service.",
+   "missing": false,
+   "qid": "Q847526",
+   "redirects": {
+    "Arrival rate": [
+     "Redirects with possibilities"
+    ],
+    "FCFS": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "First Come - First Serve": [
+     "Redirects to sections"
+    ],
+    "First come first serve": [
+     "Redirects from misspellings"
+    ],
+    "First come first served": [],
+    "First come, first serve": [
+     "Redirects from misspellings"
+    ],
+    "First come, first served": [],
+    "First-come first-serve": [],
+    "First-come first-served": [],
+    "First-come, first-serve": [
+     "Redirects from misspellings"
+    ],
+    "First-come, first-served": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "First-come-first-served": [],
+    "QUEUEING THEORY": [
+     "Redirects from other capitalisations"
+    ],
+    "Queue (mathematics)": [],
+    "Queue Theory": [],
+    "Queue theory": [],
+    "Queueing Theory": [
+     "Redirects from other capitalisations"
+    ],
+    "Queueing model": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Queueing models": [],
+    "Queueing network": [],
+    "Queueing system": [],
+    "Queueing time": [],
+    "Queuing Theory": [],
+    "Queuing model": [],
+    "Queuing systems": [],
+    "Queuing theory": [],
+    "Reversible queueing system": [],
+    "Stochastic network": [],
+    "Teletraffic Queuing Theory": [],
+    "Teletraffic queuing theory": [],
+    "Theory of queuing": [],
+    "Waiting line theory": [],
+    "Waiting time": [],
+    "Waiting times": []
+   },
+   "title": "Queueing theory",
+   "wikidata": [
+    "queuing theory"
+   ]
+  },
+  "Fixed-priority pre-emptive scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fixed-priority preemptive scheduling</b> is a scheduling system commonly used in real-time systems. With fixed priority preemptive scheduling, the scheduler ensures that at any given time, the processor executes the highest priority task of all those tasks that are currently ready to execute.",
+   "missing": false,
+   "qid": "Q5456330",
+   "redirects": {
+    "Fixed priority pre-emptive scheduling": [],
+    "Fixed-priority scheduling": []
+   },
+   "title": "Fixed-priority pre-emptive scheduling",
+   "wikidata": []
+  },
+  "Foreground-background": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Foreground-background</b> is a scheduling algorithm that is used to control an execution of multiple processes on a single processor. It is based on two waiting lists, the first one is called <b>foreground</b> because this is the one in which all processes initially enter, and the second one is called <b>background</b> because all processes, after using all of their execution time in foreground, are moved to background.",
+   "missing": false,
+   "qid": "Q5468188",
+   "redirects": {
+    "Foreground Background": []
+   },
+   "title": "Foreground-background",
+   "wikidata": []
+  },
+  "Gang scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>gang scheduling</b> is a scheduling algorithm for parallel systems that schedules related threads or processes to run simultaneously on different processors. Usually these will be threads all belonging to the same process, but they may also be from different processes, where the processes could have a producer-consumer relationship or come from the same MPI program.",
+   "missing": false,
+   "qid": "Q5520966",
+   "redirects": {},
+   "title": "Gang scheduling",
+   "wikidata": []
+  },
+  "Generalized foreground-background": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Generalized Foreground-Background (FB)</b>, also known as <b>Least Attained Service (LAS) </b> is a  scheduling policy. It consists in scheduling the process that has received the least service so far. Similarly to SRPT, the aim of FB is to improve the performance of a system, specifically mean response time. While SRPT is optimal it is more difficult to apply in practice as it requires accurate estimations of the service time of each request. In contrast, FB does not require estimations of service times, making it more practical but also less performing than SRPT.",
+   "missing": false,
+   "qid": "Q39048211",
+   "redirects": {},
+   "title": "Generalized foreground-background",
+   "wikidata": [
+    "Generalized Foreground-Background (FB)"
+   ]
+  },
+  "Generalized processor sharing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Generalized processor sharing</b> (<b>GPS</b>) is an ideal scheduling algorithm for process schedulers and network schedulers. It is related to the fair-queuing principle which groups packets into classes and shares the service capacity between them. GPS shares this capacity <i>according to some fixed weights</i>.",
+   "missing": false,
+   "qid": "Q5532503",
+   "redirects": {
+    "Generalized Processor Sharing": [
+     "Redirects from other capitalisations"
+    ],
+    "Generalized processor-sharing": []
+   },
+   "title": "Generalized processor sharing",
+   "wikidata": []
+  },
+  "Generic cell rate algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>generic cell rate algorithm</b> (GCRA) is a leaky bucket-type scheduling algorithm for the network scheduler that is used in Asynchronous Transfer Mode (ATM) networks. It is used to measure the timing of cells on virtual channels (VCs) and or Virtual Paths (VPs) against bandwidth and jitter limits contained in a traffic contract for the VC or VP to which the cells belong. Cells that do not conform to the limits given by the traffic contract may then be re-timed (delayed) in traffic shaping, or may be dropped (discarded) or reduced in priority (demoted) in traffic policing. Nonconforming cells that are reduced in priority may then be dropped, in preference to higher priority cells, by downstream components in the network that are experiencing congestion. Alternatively they may reach their destination (VC or VP termination) if there is enough capacity for them, despite them being excess cells as far as the contract is concerned: see priority control.",
+   "missing": false,
+   "qid": "Q5532665",
+   "redirects": {
+    "GCRA": [],
+    "Generic Cell Rate Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Virtual scheduling algorithm": []
+   },
+   "title": "Generic cell rate algorithm",
+   "wikidata": [
+    "GCRA"
+   ]
+  },
+  "Heterogeneous earliest finish time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Heterogeneous earliest finish time</b> (<b>HEFT</b>) is a heuristic algorithm to schedule a set of dependent tasks onto a network of heterogenous workers taking communication time into account. \nFor inputs HEFT takes a set of tasks, represented as a directed acyclic graph, a set of workers, the times to execute each task on each worker, and the times to communicate the results from each job to each of its children between each pair of workers. It descends from list scheduling algorithms.",
+   "missing": false,
+   "qid": "Q5747210",
+   "redirects": {
+    "Heterogeneous Earliest Finish Time": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Heterogeneous earliest finish time",
+   "wikidata": []
+  },
+  "Hierarchical fair-service curve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>hierarchical fair-service curve</b> (<b>HFSC</b>) is a network scheduling algorithm for a network scheduler proposed by Ion Stoica, Hui Zhang, and T. S. Eugene from Carnegie Mellon University at SIGCOMM 1997",
+   "missing": false,
+   "qid": "Q5753078",
+   "redirects": {
+    "Hierarchical Fair Service Curve": []
+   },
+   "title": "Hierarchical fair-service curve",
+   "wikidata": [
+    "HFSC",
+    "hierarchical fair service curve"
+   ]
+  },
+  "Highest response ratio next": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Highest response ratio next</b> (<b>HRRN</b>) scheduling is a non-preemptive discipline. It was developed by Brinch Hansen as modification of shortest job next or shortest job first (SJN or SJF) to mitigate the problem of process starvation. In HRRN, the next job is not that with the shortest estimated run time, but that with the highest response ratio defined as",
+   "missing": false,
+   "qid": "Q1617906",
+   "redirects": {
+    "HRRN": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Highest response ratio next",
+   "wikidata": []
+  },
+  "Interleaved polling with adaptive cycle time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Interleaved polling with adaptive cycle time</b> (IPACT) is an algorithm designed by Glen Kramer, Biswanath Mukherjee and Gerry Pesavento of the Advanced Technology Lab at the University of California, Davis in 2002. IPACT is a dynamic bandwidth allocation algorithm for use in Ethernet passive optical networks (EPONs).",
+   "missing": false,
+   "qid": "Q16979463",
+   "redirects": {},
+   "title": "Interleaved polling with adaptive cycle time",
+   "wikidata": [
+    "IPACT"
+   ]
+  },
+  "Leaky bucket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>leaky bucket</b> is an algorithm based on an analogy of how a bucket with a constant leak will overflow if either the average rate at which water is poured in exceeds the rate at which the bucket leaks or if more water than the capacity of the bucket is poured in all at once. It can be used to determine whether some sequence of discrete events conforms to defined limits on their average and peak rates or frequencies, e.g. to limit the actions associated with these events to these rates or delay them until they do conform to the rates. It may also be used to check conformance or limit to an average rate alone, i.e. remove any variation from the average.",
+   "missing": false,
+   "qid": "Q1378386",
+   "redirects": {
+    "Leaky Bucket": [
+     "Redirects from other capitalisations"
+    ],
+    "Leaky bucket algorithm": [],
+    "Leaky bucket counter": [],
+    "Leaky mothertrucking bucket": []
+   },
+   "title": "Leaky bucket",
+   "wikidata": []
+  },
+  "Least slack time scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dynamic priority scheduling</b> is a type of scheduling algorithm in which the priorities are calculated during the execution of the system. The goal of dynamic priority scheduling is to adapt to dynamically changing progress and to form an optimal configuration in a self-sustained manner. It can be very hard to produce well-defined policies to achieve the goal depending on the difficulty of a given problem.",
+   "missing": false,
+   "qid": "Q5319000",
+   "redirects": {
+    "Least slack time scheduling": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Dynamic priority scheduling",
+   "wikidata": []
+  },
+  "Longest-processing-time-first scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Longest-processing-time-first (LPT)</b> is a greedy algorithm for job scheduling. The input to the algorithm is a set of <i>jobs</i>, each of which has a specific processing-time. There is also a number <i>m</i> specifying the number of <i>machines</i> that can process the jobs. The LPT algorithm works as follows:",
+   "missing": false,
+   "qid": "Q109297361",
+   "redirects": {
+    "LPT algorithm": [],
+    "LPT scheduling": [],
+    "Longest processing time": [],
+    "Longest-processing-time-first algorithm": []
+   },
+   "title": "Longest-processing-time-first scheduling",
+   "wikidata": [
+    "LPT"
+   ]
+  },
+  "Lottery scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lottery scheduling</b> is a probabilistic scheduling algorithm for processes in an operating system. Processes are each assigned some number of lottery tickets, and the scheduler draws a random ticket to select the next process. The distribution of tickets need not be uniform; granting a process more tickets provides it a relative higher chance of selection. This technique can be used to approximate other scheduling algorithms, such as \nShortest job next and Fair-share scheduling.",
+   "missing": false,
+   "qid": "Q267053",
+   "redirects": {
+    "Lottery Scheduling": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Lottery scheduling",
+   "wikidata": []
+  },
+  "Max-min fairness": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In communication networks, multiplexing and the division of scarce resources, <b>max-min fairness</b> is said to be achieved by an allocation if and only if the allocation is feasible and an attempt to increase the allocation of any participant necessarily results in the decrease in the allocation of some other participant with an equal or smaller allocation.",
+   "missing": false,
+   "qid": "Q17097315",
+   "redirects": {
+    "Max-min fair": [],
+    "Max-min fair scheduling": []
+   },
+   "title": "Max-min fairness",
+   "wikidata": []
+  },
+  "Multilevel feedback queue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>multilevel feedback queue</b> is a scheduling algorithm. Scheduling algorithms are designed to have some process running at all times to keep the central processing unit (CPU) busy. The multilevel feedback queue extends standard algorithms with the following design requirements:",
+   "missing": false,
+   "qid": "Q660380",
+   "redirects": {
+    "MLFQ": [
+     "Redirects from initialisms"
+    ],
+    "Multi level feedback queue": [
+     "Redirects from alternative spellings"
+    ],
+    "Multilevel Feedback Queue": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Multilevel feedback queue",
+   "wikidata": []
+  },
+  "Multilevel queue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multi-level queueing</b>, used at least since the late 1950s/early 1960s, is a queue with a predefined number of levels. Items get assigned to a particular level at insert (using some predefined algorithm), and thus cannot be moved to another level (unlike in the multilevel feedback queue). Items get removed from the queue by removing all items from a level, and then moving to the next. If an item is added to a level above, the \"fetching\" restarts from there. Each level of the queue is free to use its own scheduling, thus adding greater flexibility than merely having multiple levels in a queue.",
+   "missing": false,
+   "qid": "Q16801758",
+   "redirects": {},
+   "title": "Multilevel queue",
+   "wikidata": []
+  },
+  "N-Step-SCAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>N-Step-SCAN</b>  (also referred to as N-Step LOOK) is a disk scheduling algorithm to determine the motion of the disk's arm and head in servicing read and write requests. It segments the request queue into subqueues of length <i>N</i>. Breaking the queue into segments of <i>N</i> requests makes service guarantees possible.  Subsequent requests entering the request queue will not get pushed into <i>N</i> sized subqueues which are already full by the elevator algorithm. As such, starvation is eliminated and guarantees of service within <i>N</i> requests is possible.",
+   "missing": false,
+   "qid": "Q4543689",
+   "redirects": {
+    "N-Step SCAN scheduling": []
+   },
+   "title": "N-Step-SCAN",
+   "wikidata": []
+  },
+  "Noop scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>NOOP scheduler</b> is the simplest I/O scheduler for the Linux kernel.  This scheduler was developed by Jens Axboe.",
+   "missing": false,
+   "qid": "Q3343404",
+   "redirects": {
+    "NOOP scheduler": [
+     "Redirects from other capitalisations"
+    ],
+    "Nomerges": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Noop scheduler",
+   "wikidata": [
+    "no-op scheduler",
+    "NOOP scheduler"
+   ]
+  },
+  "Pinwheel scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and computer science, the <b>pinwheel scheduling</b> problem is a problem in real-time scheduling with  repeating tasks of unit length and hard constraints on the time between repetitions.",
+   "missing": false,
+   "qid": "Q65077715",
+   "redirects": {
+    "Pinwheel Scheduling Problem": [],
+    "Pinwheel scheduling problem": []
+   },
+   "title": "Pinwheel scheduling",
+   "wikidata": []
+  },
+  "Proportional fair": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Proportional-fair scheduling</b> is a compromise-based scheduling algorithm. It is based upon maintaining a balance between two competing interests: Trying to maximize the total throughput of the network (wired or not) while at the same time allowing all users at least a minimal level of service. This is done by assigning each data flow a data rate or a scheduling priority (depending on the implementation) that is inversely proportional to its anticipated resource consumption.",
+   "missing": false,
+   "qid": "Q7250364",
+   "redirects": {
+    "Proportional fair": [],
+    "Proportionally Fair": [
+     "Redirects from other capitalisations"
+    ],
+    "Proportionally fair": [
+     "Redirects from moves"
+    ],
+    "Proportionally fair scheduling": [],
+    "Proportionally-Fair Scheduling": []
+   },
+   "title": "Proportional-fair scheduling",
+   "wikidata": []
+  },
+  "Random early detection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Random early detection</b> (<b>RED</b>), also known as <b>random early discard</b> or <b>random early drop</b>, is a queuing discipline for a network scheduler suited for congestion avoidance.",
+   "missing": false,
+   "qid": "Q560448",
+   "redirects": {
+    "RED buffer": [],
+    "Random Early Detection": [
+     "Redirects from other capitalisations"
+    ],
+    "Random Early Drop": [],
+    "Random early discard": [],
+    "Random early drop": []
+   },
+   "title": "Random early detection",
+   "wikidata": [
+    "RED",
+    "random early discard",
+    "random early drop",
+    "Random early detection, RED"
+   ]
+  },
+  "Rate-monotonic scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>rate-monotonic scheduling</b> (<b>RMS</b>) is a priority assignment algorithm used in real-time operating systems (RTOS) with a static-priority scheduling class. The static priorities are assigned according to the cycle duration of the job, so a shorter cycle duration results in a higher job priority.",
+   "missing": false,
+   "qid": "Q238879",
+   "redirects": {
+    "Rate Monotonic Scheduling": [],
+    "Static-priority scheduling class": []
+   },
+   "title": "Rate-monotonic scheduling",
+   "wikidata": [
+    "RMS"
+   ]
+  },
+  "Round-robin scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Round-robin</b> (<b>RR</b>) is one of the algorithms employed by process and network schedulers in computing.\nAs the term is generally used, time slices (also known as time quanta) are assigned to each process in equal portions and in circular order, handling all processes without priority (also known as cyclic executive). Round-robin scheduling is simple, easy to implement, and starvation-free. Round-robin scheduling can be applied to other scheduling problems, such as data packet scheduling in computer networks. It is an operating system concept.",
+   "missing": false,
+   "qid": "Q1196582",
+   "redirects": {
+    "Round robin scheduling": [],
+    "Round-robin schedule": []
+   },
+   "title": "Round-robin scheduling",
+   "wikidata": [
+    "interlaboratory test",
+    "cooperative test",
+    "interlaboratory comparison",
+    "ring test"
+   ]
+  },
+  "Shortest job next": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Shortest job next</b> (<b>SJN</b>) – also known as <b>shortest job first</b> (<b>SJF</b>) or <b>shortest process next</b> (<b>SPN</b>) – is a method used by a computer operating system to decide which task to run first. When a computer has multiple programs or commands waiting to be processed, this scheduling policy chooses the waiting process with the smallest execution time.",
+   "missing": false,
+   "qid": "Q1194678",
+   "redirects": {
+    "SJF scheduling": [],
+    "Shortest Job First": [],
+    "Shortest Job Next": [
+     "Redirects from other capitalisations"
+    ],
+    "Shortest job first": [],
+    "Shortest job first scheduling": []
+   },
+   "title": "Shortest job next",
+   "wikidata": []
+  },
+  "Shortest remaining time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Shortest remaining time</b>, also known as <b>shortest remaining time first (SRTF)</b>, is a scheduling method that is a preemptive version of shortest job next scheduling. In this scheduling algorithm, the process with the smallest amount of time remaining until completion is selected to execute. Since the currently executing process is the one with the shortest amount of time remaining by definition, and since that time should only reduce as execution progresses, the process will either run until it completes or get pre-empted if a new process is added that requires a smaller amount of time.",
+   "missing": false,
+   "qid": "Q3063286",
+   "redirects": {
+    "SRPT": [],
+    "SRT scheduling": [],
+    "SRTF": [],
+    "Shortest remaining processing time": [],
+    "Shortest remaining time scheduling": []
+   },
+   "title": "Shortest remaining time",
+   "wikidata": []
+  },
+  "Stack resource policy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Stack Resource Policy</b> (SRP)  is a resource allocation policy used in real-time computing, used for accessing shared resources when using earliest deadline first scheduling. It was defined by T. P. Baker. SRP is not the same as the Priority ceiling protocol which is for fixed priority tasks (FP).",
+   "missing": false,
+   "qid": "Q7595950",
+   "redirects": {
+    "Stack Resource Policy": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Stack resource policy",
+   "wikidata": []
+  },
+  "Stride scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stride scheduling</b> is a type of scheduling mechanism that has been introduced as a simple concept to achieve proportional central processing unit (CPU) capacity reservation among concurrent processes. Stride scheduling aims to sequentially allocate a resource for the duration of standard time-slices (quantum) in a fashion, that performs periodic recurrences of allocations. Thus, a process <var>p1</var> which has reserved twice the share of a process <var>p2</var> will be allocated twice as often as <var>p2</var>. In particular, process <var>p1</var> will even be allocated two times every time <var>p2</var> is waiting for allocation, assuming that neither of the two processes performs a blocking operation.",
+   "missing": false,
+   "qid": "Q7623705",
+   "redirects": {},
+   "title": "Stride scheduling",
+   "wikidata": []
+  },
+  "Token bucket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>token bucket</b> is an algorithm used in packet-switched and telecommunications networks. It can be used to check that data transmissions, in the form of packets, conform to defined limits on bandwidth and burstiness (a measure of the unevenness or variations in the traffic flow). It can also be used as a scheduling algorithm to determine the timing of transmissions that will comply with the limits set for the bandwidth and burstiness: see network scheduler.",
+   "missing": false,
+   "qid": "Q386456",
+   "redirects": {
+    "Hierarchical Token Bucket": [],
+    "Hierarchical token bucket": [],
+    "Token Bucket": [
+     "Redirects from other capitalisations"
+    ],
+    "Token Bucket Filter": [],
+    "Token Bucket algorithm": [],
+    "Token bucket filter": []
+   },
+   "title": "Token bucket",
+   "wikidata": []
+  },
+  "Top-nodes algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>top-nodes algorithm</b> is an algorithm for managing a resource reservation calendar. The algorithm has been first published in 2003, and has been improved in 2009. It is used when a resource is shared among many users (for example bandwidth in a telecommunication link, or disk capacity in a large data center).",
+   "missing": false,
+   "qid": "Q2835860",
+   "redirects": {
+    "Rayrole's algorithm": []
+   },
+   "title": "Top-nodes algorithm",
+   "wikidata": []
+  },
+  "Two-level scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Two-level scheduling</b> is a computer science term to describe a method to more efficiently perform process scheduling that involves swapped out processes.",
+   "missing": false,
+   "qid": "Q7858726",
+   "redirects": {},
+   "title": "Two-level scheduling",
+   "wikidata": []
+  },
+  "ULE scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ULE</b> is the default scheduler for the FreeBSD operating system (versions 7.1 and forward) for the i386 and AMD64 architectures. It was introduced in FreeBSD version 5, but it was disabled by default for a time in favor of the traditional BSD scheduler until it reached maturity.  The original BSD scheduler does not make full use of SMP or SMT, which is important in modern computing environments.  The primary goal of the ULE project is to make better use of SMP and SMT environments.  ULE should improve performance in both uniprocessor and multiprocessor environments, as well as interactive response under heavy load. The user may switch between the BSD scheduler and ULE using a kernel compile-time tunable.",
+   "missing": false,
+   "qid": "Q4052129",
+   "redirects": {},
+   "title": "ULE scheduler",
+   "wikidata": []
+  },
+  "Weighted fair queueing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Weighted fair queueing</b> (<b>WFQ</b>) is a  network scheduling algorithm. WFQ is both a packet-based implementation of the generalized processor sharing (GPS) policy, and a natural extension of fair queueing (FQ). Whereas FQ shares the link's capacity in equal subparts, WFQ allows schedulers to specify, for each flow, which fraction of the capacity will be given.",
+   "missing": false,
+   "qid": "Q457762",
+   "redirects": {
+    "WFQ": [],
+    "Weighted Fair Queueing": [],
+    "Weighted Fair Queuing": [
+     "Redirects from other capitalisations"
+    ],
+    "Weighted fair queue": [],
+    "Weighted fair queuing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Weighted fair queueing",
+   "wikidata": [
+    "WFQ"
+   ]
+  },
+  "Weighted round robin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Weighted round robin</b> (<b>WRR</b>) is a network scheduler for data flows, but also used to schedule processes.",
+   "missing": false,
+   "qid": "Q7979905",
+   "redirects": {
+    "Weighted Round Robin": [
+     "Redirects from other capitalisations"
+    ],
+    "Weighted round robin queuing": [],
+    "Weighted round-robin scheduling": []
+   },
+   "title": "Weighted round robin",
+   "wikidata": [
+    "WRR"
+   ]
+  },
+  "Windows NT processor scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Windows NT processor scheduling</b> refers to the process by which Windows NT determines which job (task) should be run on the computer processor at which time.  Without scheduling, the processor would give attention to jobs based on when they arrived in the queue, which is usually not optimal. As part of the scheduling, the processor gives a priority level to different processes running on the machine.  When two processes are requesting service at the same time, the processor performs the jobs for the one with the higher priority.",
+   "missing": false,
+   "qid": "Q8024440",
+   "redirects": {
+    "Random boosting": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Windows NT Processor scheduling": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Windows NT processor scheduling",
+   "wikidata": []
+  },
+  "Work stealing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In parallel computing, <b>work stealing</b> is a scheduling strategy for multithreaded computer programs. It solves the problem of executing a <i>dynamically multithreaded</i> computation, one that can \"spawn\" new threads of execution, on a <i>statically multithreaded</i> computer, with a fixed number of processors (or cores). It does so efficiently in terms of execution time, memory usage, and inter-processor communication.",
+   "missing": false,
+   "qid": "Q2593434",
+   "redirects": {
+    "Work-stealing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Work stealing",
+   "wikidata": []
+  },
+  "YDS algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>YDS</b> is a scheduling algorithm for dynamic speed scaling processors which minimizes the total energy consumption. It was named after and developed by Yao et al. There is both an online and an offline version of the algorithm.",
+   "missing": false,
+   "qid": "Q17097364",
+   "redirects": {},
+   "title": "YDS algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "4.4BSD scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "C-SCAN scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elevator algorithm"
+  },
+  "CG algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cilk Arts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cilk"
+  },
+  "Cilk programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cilk"
+  },
+  "CilkChess": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Cilk"
+  },
+  "Circular LOOK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Circular elevator algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elevator algorithm"
+  },
+  "Class based weighted fair queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Class-based queueing"
+  },
+  "Class-based queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Complete Fair Queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Completely fair queueing"
+  },
+  "DPP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "DPP"
+  },
+  "Deadline-monotonic priority assignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "EDF scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Earliest dealine first scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Earliest deadline first scheduling"
+  },
+  "Egalitarian processor sharing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Processor sharing"
+  },
+  "Elevator scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Elevator algorithm"
+  },
+  "Elevator seeking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elevator algorithm"
+  },
+  "Elevator sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elevator algorithm"
+  },
+  "FCFS scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fair Queueing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fair queuing"
+  },
+  "Fair queue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fair queuing"
+  },
+  "First In, Never Out": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fixed-priority scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fixed-priority pre-emptive scheduling"
+  },
+  "Intel Cilk Plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cilk"
+  },
+  "LAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LAS"
+  },
+  "LPT scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest-processing-time-first scheduling"
+  },
+  "Leaky bucket counter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leaky bucket"
+  },
+  "Leaky mothertrucking bucket": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leaky bucket"
+  },
+  "Longest processing time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest-processing-time-first scheduling"
+  },
+  "Longest-processing-time-first": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Longest-processing-time-first algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Longest-processing-time-first scheduling"
+  },
+  "Max-min fair scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Max-min fairness"
+  },
+  "Multi-level queueing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "N-Step SCAN scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "N-Step-SCAN"
+  },
+  "OpenCilk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cilk"
+  },
+  "Proportional fair": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proportional-fair scheduling"
+  },
+  "Proportionally fair": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Proportional-fair scheduling"
+  },
+  "Proportionally-Fair Scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proportional-fair scheduling"
+  },
+  "RED buffer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Random early detection"
+  },
+  "Random boosting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Windows NT processor scheduling"
+  },
+  "Random early detection, RED": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Rayrole's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Top-nodes algorithm"
+  },
+  "Round-robin schedule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Round-robin scheduling"
+  },
+  "SCAN scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elevator algorithm"
+  },
+  "SJF scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shortest job next"
+  },
+  "SPN": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SPN"
+  },
+  "SRPT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shortest remaining time"
+  },
+  "SRT scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shortest remaining time"
+  },
+  "Shortest job first scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shortest job next"
+  },
+  "Shortest remaining processing time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shortest remaining time"
+  },
+  "Shortest remaining time scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shortest remaining time"
+  },
+  "Static-priority scheduling class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rate-monotonic scheduling"
+  },
+  "TDS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TDS"
+  },
+  "Task stealing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cilk"
+  },
+  "Virtual scheduling algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Generic cell rate algorithm"
+  },
+  "WLM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "WLM"
+  },
+  "Weighted fair queue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weighted fair queueing"
+  },
+  "Weighted round robin queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weighted round robin"
+  },
+  "Weighted round-robin scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Weighted round robin"
+  },
+  "cooperative test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "interlaboratory comparison": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "interlaboratory test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "least time to go": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "random early discard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Random early detection"
+  },
+  "random early drop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Random early detection"
+  },
+  "ring test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "shortest process next": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

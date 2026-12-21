@@ -1,5 +1,2542 @@
 {
  "articles": {
+  "AWK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AWK</b> (<span></span>) is a scripting language designed for text processing and typically used as a data extraction and reporting tool. Like sed and grep, it is a filter, and it is a standard feature of most Unix-like operating systems. The shell command that runs the AWK processor is named <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">awk</code>.",
+   "missing": false,
+   "qid": "Q213970",
+   "redirects": {
+    "AWK (programming language)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "AWK programming language": [],
+    "Awk": [
+     "Redirects from other capitalisations"
+    ],
+    "Awk (language)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Awk language": [],
+    "Awk programming language": [],
+    "GAWK": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "GNU Awk": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "GNU awk": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Gawk (GNU package)": [
+     "Redirects from unnecessary disambiguation",
+     "Redirects to sections"
+    ],
+    "Nawk": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "One True AWK": [
+     "Redirects from more specific names",
+     "Redirects to sections"
+    ],
+    "One true AWK": [
+     "Redirects from more specific names",
+     "Redirects to sections"
+    ],
+    "One true awk": [
+     "Redirects from more specific names",
+     "Redirects to sections"
+    ],
+    "Tawk": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "AWK",
+   "wikidata": []
+  },
+  "Ar (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>ar</code></b>, short for <b>archiver</b>, is a shell command for maintaining multiple files as a single archive file (i.e. a file archiver).\nIt is often used to create and update static library files that the link editor or linker uses and for generating deb format packages for the Debian Linux distribution. It can be used to create archives for any purpose, but has been largely replaced by <code>tar</code> for purposes other than static libraries.",
+   "missing": false,
+   "qid": "Q300839",
+   "redirects": {
+    "Ar (computing)": [],
+    "Ar (file format)": [],
+    "Ranlib": []
+   },
+   "title": "Ar (Unix)",
+   "wikidata": [
+    "archiver",
+    "ar(1)"
+   ]
+  },
+  "At (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>at</code></b> is a shell command \nfor scheduling commands to be executed once, at a future time. The command was originally developed for use with Unix and is now available on a variety of Unix-like systems, as well as Windows, and ReactOS.",
+   "missing": false,
+   "qid": "Q283937",
+   "redirects": {
+    "At (Unix command)": [],
+    "At (Unix)": [
+     "Redirects from moves"
+    ],
+    "At.exe": [
+     "Redirects from filenames"
+    ],
+    "Batch (Unix)": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "At (command)",
+   "wikidata": []
+  },
+  "Badblocks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>badblocks</b> is a Linux utility to check for bad sectors on a disk drive. It can create a text file with a list of these sectors that can be used with other programs, like mkfs, so that they are not used in the future and thus do not cause data corruption. It is part of the e2fsprogs project, and a port is available for BSD operating systems.",
+   "missing": false,
+   "qid": "Q307247",
+   "redirects": {},
+   "title": "Badblocks",
+   "wikidata": []
+  },
+  "Bc (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>bc</b> is an arbitrary-precision mathematical calculator program with an input language similar to C. It supports both interactive, command-line user-interface and script processing.",
+   "missing": false,
+   "qid": "Q300897",
+   "redirects": {
+    "Bc (Unix)": [],
+    "Bc programming language": [],
+    "GNU bc": []
+   },
+   "title": "Bc (programming language)",
+   "wikidata": [
+    "Basic Calculator",
+    "UNIX bc"
+   ]
+  },
+  "Beep (sound)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>beep</b> is a short, single tone, typically high-pitched, generally made by a computer or other machine. The term has its origin in onomatopoeia. The word \"beep-beep\" is recorded for the noise of a car horn in 1929, and the modern usage of \"beep\" for a high-pitched tone is attributed to Arthur C. Clarke in 1951.",
+   "missing": false,
+   "qid": "Q814068",
+   "redirects": {
+    "*beep*": [],
+    "BEEP (DOS command)": [],
+    "Beep (command)": [],
+    "Beep sound": [
+     "Redirects from modifications"
+    ],
+    "Bleep (sound)": [
+     "Redirects from synonyms"
+    ],
+    "Bleep sound": [],
+    "Breep": []
+   },
+   "title": "Beep (sound)",
+   "wikidata": []
+  },
+  "Bourne shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Bourne shell</b> (<b><code>sh</code></b>) is a shell command-line interpreter for computer operating systems. It first appeared on Version 7 Unix, as its default shell. Unix-like systems continue to have <code>/bin/sh</code>—which will be the Bourne shell, or a symbolic link or hard link to a compatible shell—even when other shells are used by most users.",
+   "missing": false,
+   "qid": "Q844595",
+   "redirects": {
+    "/bin/sh": [],
+    "BSD Bourne Shell": [],
+    "Born shell": [
+     "Redirects from misspellings"
+    ],
+    "Bourn shell": [
+     "Redirects from misspellings"
+    ],
+    "Bourne Shell": [
+     "Redirects from other capitalisations"
+    ],
+    "Bourne shell (programming language)": [],
+    "Bournegol": [
+     "Redirects to embedded anchors"
+    ],
+    "System V Bourne Shell": [],
+    "The Bourne shell": [],
+    "The bourne shell": []
+   },
+   "title": "Bourne shell",
+   "wikidata": [
+    "sh",
+    "/bin/sh"
+   ]
+  },
+  "Bzip2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>bzip2</b> is a file format and a file compression program. The program uses the Burrows–Wheeler algorithm to compress and decompress a single file using the bzip2 file format. <b>libbzip2</b> is a lossless data compression software library used by the bzip2 program.",
+   "missing": false,
+   "qid": "Q283563",
+   "redirects": {
+    ".bz2": [
+     "Redirects from file extensions"
+    ],
+    "BZ2": [
+     "Redirects from abbreviations"
+    ],
+    "BZIP2": [
+     "Redirects from other capitalisations"
+    ],
+    "BZip2": [
+     "Redirects from other capitalisations"
+    ],
+    "Bunzip": [],
+    "Bunzip2": [],
+    "Bz2": [],
+    "Bz2 (file format)": [],
+    "Bzip": [
+     "Redirects from former names"
+    ],
+    "Bzip2 (algorithm)": [],
+    "Bzip2 (file format)": [],
+    "Bzip2 file format": [],
+    "Libbzip2": []
+   },
+   "title": "Bzip2",
+   "wikidata": []
+  },
+  "C shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>C shell</b> (<b>csh</b> or the improved version, tcsh) is a Unix shell created by Bill Joy while he was a graduate student at University of California, Berkeley in the late 1970s. It has been widely distributed, beginning with the 2BSD release of the Berkeley Software Distribution (BSD) which Joy first distributed in 1978. Other early contributors to the ideas or the code were Michael Ubell, Eric Allman, Mike O'Brien and Jim Kulp.",
+   "missing": false,
+   "qid": "Q1064516",
+   "redirects": {
+    "Berkeley shell": [],
+    "C Shell": [
+     "Redirects from other capitalisations"
+    ],
+    "C shell (programming language)": []
+   },
+   "title": "C shell",
+   "wikidata": [
+    "csh",
+    "tcsh",
+    "csh.1",
+    "csh(1)",
+    "Csh"
+   ]
+  },
+  "CURL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>curl</b> (<span></span>) is a free and open-source computer program for transferring data to and from Internet servers. It can download resources identified by URLs from a web server over HTTP and supports a variety of other network protocols, URI schemes, multiple versions of HTTP, and proxying. The project consists of a library (<b>libcurl</b>) and command-line tool (<b>curl</b>), which have been widely ported to different computing platforms. It was created by Daniel Stenberg, who is still the lead developer of the project.",
+   "missing": false,
+   "qid": "Q286306",
+   "redirects": {
+    "CURL unix": [],
+    "Curl (Unix)": [],
+    "Curl (command)": [],
+    "Curl (software)": [
+     "Redirects from other disambiguation"
+    ],
+    "Curl software": [],
+    "HttpGet": [],
+    "LibCURL": [],
+    "Libcurl": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Urlget": []
+   },
+   "title": "CURL",
+   "wikidata": [
+    "cURL",
+    "Client for URLs"
+   ]
+  },
+  "Cal (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">cal</code></b> is a shell command that prints a calendar as ASCII text for one or more months. With no command-line options, it prints a calendar for the current month.",
+   "missing": false,
+   "qid": "Q31773",
+   "redirects": {
+    "Cal (Unix)": [
+     "Redirects from moves"
+    ],
+    "Cal (program)": []
+   },
+   "title": "Cal (command)",
+   "wikidata": [
+    "Unix cal"
+   ]
+  },
+  "Cat (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>cat</code></b> is a shell command for writing the content of a file or input stream to standard output. The name is an abbreviation of catenate, a variant form of <i>concatenate</i>. Originally developed for Unix, it is available on many operating systems and shells today.",
+   "missing": false,
+   "qid": "Q300918",
+   "redirects": {
+    "Cat (UNIX)": [
+     "Redirects from other capitalisations"
+    ],
+    "Cat (command)": [
+     "Redirects from other disambiguation"
+    ],
+    "Cat (unix)": [
+     "Redirects from incorrect disambiguation"
+    ],
+    "Cat command": [],
+    "Cat unix": [],
+    "Cat(1)": [],
+    "Tac (Unix)": [
+     "Redirects to an article without mention",
+     "Redirects with history"
+    ],
+    "UUOC": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Useless use of cat": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Cat (Unix)",
+   "wikidata": []
+  },
+  "Cd (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">cd</code></b> is a shell command that changes the working directory. It is available in many shells and other applications that maintain a working directory. In some contexts, the command can perform actions other than change directory. Some environments provide the change directory feature via a different command name such as <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">chdir</code>.",
+   "missing": false,
+   "qid": "Q283438",
+   "redirects": {
+    "CD (DOS command)": [],
+    "CD (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "CD (command)": [
+     "Redirects from other capitalisations"
+    ],
+    "CHDIR": [
+     "Redirects from alternative spellings"
+    ],
+    "CHDIR (DOS command)": [],
+    "CHDIR (command)": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "Cd (DOS / UNIX Command)": [],
+    "Cd (DOS / Unix Command)": [],
+    "Cd (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Cd (MS-DOS / Unix Command)": [],
+    "Cd ..": [],
+    "Change directory": [],
+    "Change wdir": [],
+    "Chdir": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from alternative names"
+    ],
+    "Chdir (command)": [],
+    "Cwd (command)": []
+   },
+   "title": "Cd (command)",
+   "wikidata": [
+    "CHDIR()",
+    "change directory",
+    "A Quick Introduction to Unix/Changing Directories"
+   ]
+  },
+  "Chmod": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">chmod</code></b> is a shell command for changing access permissions and special mode flags of files (including special files such as directories). The name is short for <i><b>ch</b>ange <b>mod</b>e</i> where <i>mode</i> refers to the permissions and flags collectively.",
+   "missing": false,
+   "qid": "Q310986",
+   "redirects": {
+    "CHMOD": [
+     "Redirects from other capitalisations"
+    ],
+    "Chmoded": []
+   },
+   "title": "Chmod",
+   "wikidata": []
+  },
+  "Chown": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">chown</code></b> <span></span>, short for <b>ch</b>ange <b>own</b>er, is a shell command for changing the owning user of Unix-based file system files – including special files such as directories.",
+   "missing": false,
+   "qid": "Q283954",
+   "redirects": {
+    "Chowned": [],
+    "Linux Command: chown": []
+   },
+   "title": "Chown",
+   "wikidata": []
+  },
+  "Chroot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>chroot</code></b> is a shell command and a system call on Unix and Unix-like operating systems that changes the apparent root directory for the current running process and its children. A program that is run in such a modified environment cannot name (and therefore normally cannot access) files outside the designated directory tree. The term <i>chroot</i> may refer to the <span>chroot(2)</span> system call or the <span>chroot(8)</span> command-line utility. The modified environment is called a <b>chroot jail</b>.",
+   "missing": false,
+   "qid": "Q175297",
+   "redirects": {
+    "Chroot (Unix)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Chroot environment": [],
+    "Chroot jail": [],
+    "Chroot jails": [],
+    "Chroot prison": [],
+    "Chrooted": [],
+    "Chrooted X": [],
+    "Chrooted environment": []
+   },
+   "title": "Chroot",
+   "wikidata": []
+  },
+  "Clang": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Clang</b> (<span></span>) is a compiler front end for the programming languages C, C++, Objective-C, and Objective-C++ and the software frameworks OpenMP, OpenCL, RenderScript, CUDA, SYCL, and HIP. It acts as a drop-in replacement for the GNU Compiler Collection (GCC), supporting most of its compiling flags and unofficial language extensions. It includes a static analyzer and several code analysis tools.",
+   "missing": false,
+   "qid": "Q864915",
+   "redirects": {
+    "Clang (compiler)": [],
+    "Clang C++": [],
+    "Clang++": [],
+    "ClangBSD": [],
+    "Flang": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Libclang": []
+   },
+   "title": "Clang",
+   "wikidata": []
+  },
+  "Cmp (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>cmp</code></b> is a shell command that compares two files of any type and reports differences. By default, it outputs nothing if the files match. If they differ, it reports the byte and line number of the first difference. The exit code can be used programmatically since it is 0 if the files match, 1 if the files differ or 2 if comparison fails (i.e. inaccessible or missing argument).",
+   "missing": false,
+   "qid": "Q641958",
+   "redirects": {},
+   "title": "Cmp (Unix)",
+   "wikidata": []
+  },
+  "Compress": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>compress</b></code> is a shell command for compressing data based on the LZW algorithm. <code><b>uncompress</b></code> is a companion shell command that restores files to their original state (both content and metadata) from a file created with <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">compress</code>.",
+   "missing": false,
+   "qid": "Q291486",
+   "redirects": {
+    "COMPRESS": [
+     "Redirects from other capitalisations"
+    ],
+    "Compress": [
+     "Redirects from moves"
+    ],
+    "UNIX Compress": [],
+    "Uncompress": [
+     "Redirects from merges"
+    ],
+    "Z (file format)": []
+   },
+   "title": "Compress (software)",
+   "wikidata": [
+    "uncompress"
+   ]
+  },
+  "Cp (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>cp</code></b> is a shell command for copying files and directories.",
+   "missing": false,
+   "qid": "Q305946",
+   "redirects": {
+    "CP (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Cp (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Cp (Unix command)": [
+     "Redirects from alternative names"
+    ],
+    "Cp (command)": [
+     "Redirects from other disambiguation"
+    ],
+    "Cp unix": []
+   },
+   "title": "Cp (Unix)",
+   "wikidata": []
+  },
+  "Cpio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>cpio</b> is a general file archiver utility and its associated file format. It is primarily installed on Unix-like computer operating systems. The software utility was originally intended as a tape archiving program as part of the Programmer's Workbench (PWB/UNIX), and has been a component of virtually every Unix operating system released thereafter. Its name is derived from the phrase <i>copy in and out</i>, in close description of the program's use of standard input and standard output in its operation.",
+   "missing": false,
+   "qid": "Q285296",
+   "redirects": {
+    ".cpio": [
+     "Redirects from file extensions"
+    ],
+    "CPIO": [
+     "Redirects from other capitalisations"
+    ],
+    "Cpgz": []
+   },
+   "title": "Cpio",
+   "wikidata": [
+    ".cpio"
+   ]
+  },
+  "Ctags": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>ctags</b></code> is a shell command that generates an index (tag) file of programmatic identifiers parsed from source code files of various programming languages to aid with code comprehension. The tags are often used by a source-code editor to lookup the definition of an identifier while the user develops the source code. Alternatively, the command supports an output format that is a human-readable cross reference.",
+   "missing": false,
+   "qid": "Q1946121",
+   "redirects": {
+    "CTags": [
+     "Redirects from other capitalisations"
+    ],
+    "Exuberant ctags": [],
+    "Tag files": []
+   },
+   "title": "Ctags",
+   "wikidata": [
+    "ectags",
+    "ctags.1",
+    "ctags(1)"
+   ]
+  },
+  "Cut (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>cut</b></code> is a shell command that extracts sections from each line of input text — usually from a file. Extraction of line segments can typically be done by bytes (<code>-b</code>), characters (<code>-c</code>), or fields (<code>-f</code>) separated by a delimiter (<code>-d</code> — the tab character by default). A range must be provided in each case which consists of one of <code>N</code>, <code>N-M</code>, <code>N-</code> (<code>N</code> to the end of the line), or <code>-M</code> (beginning of the line to <code>M</code>), where N and M are counted from 1 (there is no zeroth value). Since version 6, an error is thrown if you include a zeroth value. Prior to this the value was ignored and assumed to be 1.",
+   "missing": false,
+   "qid": "Q283916",
+   "redirects": {
+    "Cut unix": []
+   },
+   "title": "Cut (Unix)",
+   "wikidata": []
+  },
+  "Date (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>date</b></code> is a Unix command for calendar/clock computations and working with timestamps, particularly the system time. It exists in most Unix-like operating systems, and its primary purpose is to print or set the current time.",
+   "missing": false,
+   "qid": "Q133816331",
+   "redirects": {
+    "Date (Unix)": [
+     "Redirects from merges",
+     "Redirects from other disambiguation",
+     "Redirects that were subjects of Articles for deletion discussions"
+    ]
+   },
+   "title": "Date (Unix command)",
+   "wikidata": []
+  },
+  "Dc (computer program)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>dc</b> (<i>desk calculator</i>) is a cross-platform reverse-Polish calculator which supports arbitrary-precision arithmetic. It was written by Lorinda Cherry and Robert Morris at Bell Labs. dc is one of the oldest Unix utilities, preceding even the development of the C programming language. Like other utilities of that vintage, it has a powerful set of features but terse syntax.\nAlthough the bc calculator program (which uses infix notation) was traditionally implemented on top of dc, the modern GNU implementation of dc bases off of bc.",
+   "missing": false,
+   "qid": "Q344670",
+   "redirects": {
+    "DC (unix)": [],
+    "Dc (Unix)": [],
+    "Dc (programming language)": [],
+    "Dc programming language": [],
+    "GNU dc": []
+   },
+   "title": "Dc (computer program)",
+   "wikidata": [
+    "UNIX dc"
+   ]
+  },
+  "Dd (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>dd</code></b> (<b>Data(set) Definition</b>)  is a shell command for reading, writing and converting file data. Originally developed for Unix, it has been implemented on many other environments including Unix-like operating systems, Windows, Plan 9 and Inferno.",
+   "missing": false,
+   "qid": "Q310581",
+   "redirects": {
+    "Dcfldd": [],
+    "Dd (Linux)": [],
+    "Dd (Unix software)": [
+     "Redirects from moves"
+    ],
+    "Dd (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Dd rescue": [],
+    "Dd rhelp": [],
+    "Dd unix": [],
+    "Disk Destroyer": [],
+    "Gddrescue": [],
+    "Unix dd": []
+   },
+   "title": "Dd (Unix)",
+   "wikidata": []
+  },
+  "Df (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>df</code></b> is a shell command for reporting the amount of available and consumed storage space on a file system.",
+   "missing": false,
+   "qid": "Q269484",
+   "redirects": {
+    "Df (command)": [
+     "Redirects from other disambiguation"
+    ],
+    "Disk free": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Df (Unix)",
+   "wikidata": [
+    "disk free",
+    "Df (UNIX)"
+   ]
+  },
+  "Diff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>diff</b></code> is a shell command that compares the content of files and reports differences. The term <i>diff</i> is also used to identify the output of the command and is used as a verb for running the command. To diff files, one runs diff to create a diff.",
+   "missing": false,
+   "qid": "Q300901",
+   "redirects": {
+    ".diff": [],
+    "Colordiff": [],
+    "Context format": [],
+    "Diff (Unix)": [],
+    "Diff utility": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ],
+    "Diffmk": [],
+    "Diffutils": [],
+    "Sdiff": [],
+    "Spiff (UNIX)": [],
+    "Spiff (Unix)": [],
+    "Unidiff": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Unified diff": [],
+    "Unified diff format": [],
+    "Unified format": [],
+    "Unipatch": []
+   },
+   "title": "Diff",
+   "wikidata": []
+  },
+  "Dig (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>dig</b> is a network administration command-line tool for querying the Domain Name System (DNS).",
+   "missing": false,
+   "qid": "Q285726",
+   "redirects": {
+    "Dig (Command)": [
+     "Redirects from other capitalisations"
+    ],
+    "Dig (Unix command)": [],
+    "Dig (Unix)": [],
+    "Domain Information Groper": [],
+    "Domain information groper": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Dig (command)",
+   "wikidata": [
+    "domain information groper"
+   ]
+  },
+  "Dmesg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>dmesg</b> (<i>diagnostic messages</i>) is a command on most Unix-like operating systems that prints the message buffer of the kernel. The output includes messages produced by the device drivers.",
+   "missing": false,
+   "qid": "Q1050537",
+   "redirects": {},
+   "title": "Dmesg",
+   "wikidata": []
+  },
+  "Dsw (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>dsw</code></b>  (<b>d</b>elete from <b>sw</b>itches) is an obsolete Unix shell command which enables deletion of files with non-typeable characters. The command debuted in Unix Version 1 and was replaced by adding the <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">-i</code> option to <code>rm</code> in Version 7. Doug McIlroy wrote that <code>dsw</code> \"was a desperation tool designed to clean up files with unutterable names\".",
+   "missing": false,
+   "qid": "Q65082704",
+   "redirects": {},
+   "title": "Dsw (command)",
+   "wikidata": []
+  },
+  "Du (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>du</code></b> is a shell command for reporting the file system storage allocated to files and directory trees. With no command-line arguments, it reports the space allocated to the working directory and to each directory tree that it contains, recursively. Space allocated to files is reported if files are specified for inclusion. For a symbolic link file, the size of the link file is reported, not what it links to.",
+   "missing": false,
+   "qid": "Q306178",
+   "redirects": {
+    "Disk Usage": [],
+    "Disk usage": [],
+    "Du (command)": [
+     "Redirects from other disambiguation"
+    ]
+   },
+   "title": "Du (Unix)",
+   "wikidata": []
+  },
+  "Echo (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>echo</code></b> is a shell command that writes input text to standard output. It is available in many operating system and shells. It is often used in a shell script to log status, provide feedback to the user and for debugging. For an interactive session, output by default displays on the terminal screen, but output can be re-directed to a file or piped to another process.",
+   "missing": false,
+   "qid": "Q709571",
+   "redirects": {
+    "ECHO (DOS command)": [],
+    "ECHO (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "ECHO (command)": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "Echo (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Echo command": [
+     "Redirects from modifications"
+    ],
+    "Echo statement": []
+   },
+   "title": "Echo (command)",
+   "wikidata": [
+    "Echo"
+   ]
+  },
+  "Ed (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span>ed</span></b> (pronounced as distinct letters, <span></span>) is a line editor. It was one of the first features of the Unix operating system. Although not commonly used today, it remains part of the POSIX and Open Group standards, alongside the full-screen editor vi.",
+   "missing": false,
+   "qid": "Q283992",
+   "redirects": {
+    "Ed (UNIX)": [],
+    "Ed (Unix)": [],
+    "Ed (editor)": [],
+    "Ed (software)": [
+     "Redirects from moves"
+    ],
+    "Ed UNIX": [],
+    "Ed is the standard text editor": [],
+    "Ed text editor": [],
+    "GNU ed": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Standard text editor": [],
+    "The standard text editor": []
+   },
+   "title": "Ed (text editor)",
+   "wikidata": [
+    "UNIX ed"
+   ]
+  },
+  "Env": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>env</b></code> is a shell command that either reports environment variables or runs a command in a subprocess with modified environment variables. The command is provided in a Unix-like system.",
+   "missing": false,
+   "qid": "Q284029",
+   "redirects": {
+    "/usr/bin/env": [],
+    "Env (Unix)": [],
+    "Env (command)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Env (shell)": []
+   },
+   "title": "Env",
+   "wikidata": []
+  },
+  "Expr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>expr</b></code> is a shell command that evaluates an expression and outputs the result. It evaluates integer or string expressions, including pattern matching regular expressions. Comparison operators (equal, not equal, less than, etc.) apply to both integer and string values. Integer-specific operations include addition, subtraction, multiplication, division and modulus. String-specific operators include:",
+   "missing": false,
+   "qid": "Q292020",
+   "redirects": {
+    "Expr (Unix)": []
+   },
+   "title": "Expr",
+   "wikidata": []
+  },
+  "File (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>file</code></b> is a shell command for reporting the type of data contained in a file. It is commonly supported in Unix and Unix-like operating systems.",
+   "missing": false,
+   "qid": "Q181820",
+   "redirects": {
+    "File (Unix)": [],
+    "File (software)": [],
+    "File command": [
+     "Redirects from modifications"
+    ],
+    "Libmagic": []
+   },
+   "title": "File (command)",
+   "wikidata": [
+    "libmagic",
+    "file command"
+   ]
+  },
+  "Find (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>find</b></code> is a shell command that locates files based on search criteria and performs actions on the matching files such as printing the file system path to the standard output. It starts searching at a directory in a hierarchical structure and recursively traverses the tree although can be limited to a maximum number of levels. Commonly used search criteria include file name pattern matching, file type matching, and time range matching for last modification or last access. With no arguments, the command outputs the path of each file in the tree rooted at the working directory. The command can search through different file systems of partitions belonging to one or more storage devices mounted under the starting directory. The command is available on most Unix-like systems.",
+   "missing": false,
+   "qid": "Q114633",
+   "redirects": {},
+   "title": "Find (Unix)",
+   "wikidata": [
+    "UNIX find"
+   ]
+  },
+  "Finger (protocol)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, the <b>Name/Finger protocol</b> and the <b>Finger user information protocol</b> are simple network protocols for the exchange of human-oriented status and user information.",
+   "missing": false,
+   "qid": "Q709588",
+   "redirects": {
+    ".plan": [
+     "Redirects to sections"
+    ],
+    ".project": [
+     "Redirects to sections"
+    ],
+    "Finger (Unix)": [],
+    "Finger (unix)": [],
+    "Finger protocol": [
+     "Redirects from moves"
+    ],
+    "Fingerd": [],
+    "Plan file": []
+   },
+   "title": "Finger (protocol)",
+   "wikidata": [
+    "Finger protocol"
+   ]
+  },
+  "Fortune (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>fortune</code></b> is a program that displays a pseudorandom message from a database of quotations.\nEarly versions of the program appeared in Version 7 Unix in 1979.\nThe most common version on modern systems is the BSD <code>fortune</code>, originally written by Ken Arnold. Distributions of fortune are usually bundled with a collection of themed files, containing sayings like those found on fortune cookies (hence the name), quotations from famous people, jokes, or poetry.",
+   "missing": false,
+   "qid": "Q491498",
+   "redirects": {
+    ".fortune": [],
+    "Fortune (program)": [],
+    "Fortune (software)": [],
+    "Fortune file": [],
+    "UNIX fortune": []
+   },
+   "title": "Fortune (Unix)",
+   "wikidata": [
+    "Fortune"
+   ]
+  },
+  "GNU Core Utilities": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>GNU Core Utilities</b> or <b>Coreutils</b> is a collection of GNU software that implements many standard, Unix-based shell commands. The utilities generally provide POSIX compliant interface when the <span>POSIXLY_CORRECT</span> environment variable is set, but otherwise offers a superset to the standard interface. For example, the utilities support long options and options after parameters. This environment variable enables a different functionality in BSD.",
+   "missing": false,
+   "qid": "Q1348204",
+   "redirects": {
+    "Coreutil": [],
+    "Coreutils": [],
+    "Fileutils": [],
+    "GNU Core Utils": [],
+    "GNU Coreutils": [],
+    "GNU core utils": [],
+    "GNU coreutils": [],
+    "Gnu coreutils": [],
+    "List of GNU Core Utilities commands": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Shellutils": [],
+    "Textutils": []
+   },
+   "title": "GNU Core Utilities",
+   "wikidata": [
+    "Coreutils",
+    "GNU Coreutils"
+   ]
+  },
+  "Gprof": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gprof</b> is a performance analysis tool for Unix applications. It used a hybrid of instrumentation and sampling and was created as an extended version of the older \"prof\" tool. Unlike prof, gprof is capable of limited call graph collecting and printing.",
+   "missing": false,
+   "qid": "Q3112910",
+   "redirects": {},
+   "title": "Gprof",
+   "wikidata": [
+    "gprof",
+    "Gprof"
+   ]
+  },
+  "Grep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>grep</b> is a command-line utility for searching text for lines that match a regular expression. Its name comes from the ed command <code>g/<var>re</var>/p</code> (global, regular expression, print), which has the same effect. grep was originally developed for the Unix operating system, and is commonly available on Unix-like and some other systems such as OS-9. The shell command that runs the utility has the same name: <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">grep</code>.",
+   "missing": false,
+   "qid": "Q283302",
+   "redirects": {
+    "Egrep": [],
+    "FGREP": [],
+    "FGREP (command)": [
+     "Redirects to related topics"
+    ],
+    "Fgrep": [],
+    "G/re/p": [],
+    "GREP": [
+     "Redirects from other capitalisations"
+    ],
+    "Globally search a regular expression and print": [],
+    "Grep (Unix)": [],
+    "Grepping": [],
+    "Pcre1grep": [
+     "Redirects from alternative names"
+    ],
+    "Pcre2grep": [
+     "Redirects from alternative names"
+    ],
+    "Pcregrep": [
+     "Redirects to embedded anchors"
+    ],
+    "Rgrep": []
+   },
+   "title": "Grep",
+   "wikidata": [
+    "Global Regular Expression Print"
+   ]
+  },
+  "Gzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>gzip</b> is a file format and a file compression program. The program uses the Deflate algorithm to compress and decompress a single file using the gzip file format.",
+   "missing": false,
+   "qid": "Q283647",
+   "redirects": {
+    ".gz": [
+     "Redirects from file extensions"
+    ],
+    ".gzip": [],
+    "Application/gzip": [
+     "Redirects from media types"
+    ],
+    "GNU Gzip": [],
+    "GNU Zip": [],
+    "GNU zip": [],
+    "GZIP": [
+     "Redirects from other capitalisations"
+    ],
+    "GZip": [
+     "Redirects from other capitalisations"
+    ],
+    "Gunzip": [],
+    "Gz (file format)": [],
+    "Gzip (File format)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Gzip (file format)": [],
+    "Gzip compression": [],
+    "Gzip encoding": [],
+    "Gzip file format": [],
+    "RFC 1952": [
+     "Redirects from RFCs"
+    ],
+    "Rfc 1952": [
+     "Redirects from moves"
+    ],
+    "Zcat": [
+     "Redirects to sections"
+    ],
+    "Zcat (Unix)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Gzip",
+   "wikidata": []
+  },
+  "Head (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">head</code></b> is a program on Unix and Unix-like operating systems used to display the beginning  of a text file or piped data.",
+   "missing": false,
+   "qid": "Q283926",
+   "redirects": {},
+   "title": "Head (Unix)",
+   "wikidata": []
+  },
+  "Hostname": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer networking, a <b>hostname</b> (previously <b>nodename</b>) is a label that is assigned to a device connected to a computer network and that is used to identify the device in various forms of electronic communication, such as in the URL for World Wide Web access. Hostnames may be simple names consisting of a single word or phrase, or they may be structured. Each hostname usually has at least one numeric network address associated with it for routing packets.",
+   "missing": false,
+   "qid": "Q1073408",
+   "redirects": {
+    "Host name": [],
+    "Nodename": [],
+    "Sitename": []
+   },
+   "title": "Hostname",
+   "wikidata": [
+    "nodename",
+    "host name"
+   ]
+  },
+  "Iconv": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix and Unix-like operating systems, <b>iconv</b> (an abbreviation of internationalization conversion) is a command-line program and a standardized application programming interface (API) used to convert between different character encodings. \"It can convert from any of these encodings to any other, through Unicode conversion.\"",
+   "missing": false,
+   "qid": "Q284678",
+   "redirects": {
+    "Iconv (Unix)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Libiconv": []
+   },
+   "title": "Iconv",
+   "wikidata": []
+  },
+  "Ifconfig": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ifconfig</b> (short for <i>interface configuration</i>) is a system administration utility in Unix-like operating systems for network interface configuration.",
+   "missing": false,
+   "qid": "Q283722",
+   "redirects": {
+    "Ifconfig (Unix)": []
+   },
+   "title": "Ifconfig",
+   "wikidata": []
+  },
+  "Indent (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>indent</b> is a Unix utility that reformats C and C++ code in a user-defined indentation style and coding style. Support for C++ code is minimal.",
+   "missing": false,
+   "qid": "Q2716036",
+   "redirects": {
+    "GNU Indent": [],
+    "GNU indent": [],
+    "Indent (unix)": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Indent (Unix)",
+   "wikidata": [
+    "indent",
+    "gindent"
+   ]
+  },
+  "Kill (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>kill</code></b> is a command that is used in several popular operating systems to send signals to running processes.",
+   "missing": false,
+   "qid": "Q283834",
+   "redirects": {
+    "End a process": [],
+    "Force Quit": [],
+    "Kill (Unix)": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Kill (computing)": [],
+    "Kill (system call)": [],
+    "Kill -9": [],
+    "Kill -9 -1": [],
+    "Kill command": [],
+    "Kill process": [],
+    "Kill()": [],
+    "Taskkill": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Taskkill.exe": [
+     "Redirects from filenames",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Kill (command)",
+   "wikidata": []
+  },
+  "Killall": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>killall</b></code> is a command line utility available on Unix-like systems. There are two very different implementations.",
+   "missing": false,
+   "qid": "Q709137",
+   "redirects": {
+    "Killall (Unix)": []
+   },
+   "title": "Killall",
+   "wikidata": []
+  },
+  "Ldd (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ldd</b> (<i>List Dynamic Dependencies</i>)  is a *nix utility that prints the shared libraries required by each program or shared library specified on the command line. It was developed by Roland McGrath and Ulrich Drepper. If some shared library is missing for any program, that program won't come up.",
+   "missing": false,
+   "qid": "Q3828275",
+   "redirects": {
+    "List Dynamic Dependencies": []
+   },
+   "title": "Ldd (Unix)",
+   "wikidata": []
+  },
+  "Less (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>less</code></b> is a terminal pager program on Unix, Windows, and Unix-like systems used to view (but not change) the contents of a text file one screen at a time. It is similar to <span>more</span>, but has the extended capability of allowing both forward and backward navigation through the file. Unlike most Unix text editors/viewers, <span>less</span> does not need to read the entire file before starting, allowing for immediate viewing regardless of file size.",
+   "missing": false,
+   "qid": "Q345096",
+   "redirects": {
+    "GNU less": [],
+    "Less (pager)": [],
+    "Less (unix command)": []
+   },
+   "title": "Less (Unix)",
+   "wikidata": [
+    "GNU less"
+   ]
+  },
+  "Lex (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lex</b> is a computer program that generates lexical analyzers (\"scanners\" or \"lexers\"). It is commonly used with the yacc parser generator and is the standard lexical analyzer generator on many Unix and Unix-like systems. An equivalent tool is specified as part of the POSIX standard.",
+   "missing": false,
+   "qid": "Q306650",
+   "redirects": {
+    ".L": [],
+    ".l": [],
+    "Lex programming language": [],
+    "Lex programming tool": []
+   },
+   "title": "Lex (software)",
+   "wikidata": [
+    "lex.1",
+    "lex(1)",
+    "flex",
+    "flex.1",
+    "flex(1)",
+    "flex++"
+   ]
+  },
+  "Ln (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">ln</code></b> is a shell command for creating a link file to an existing file or directory. By default, the command creates a hard link, but with the <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">-s</code> command line option, it creates a symbolic link. Most systems disallow a hard link to a directory since such links could disrupt the structure of a file system and interfere with the operation of other utilities. The command can create a symbolic link to non-existent file.",
+   "missing": false,
+   "qid": "Q19026",
+   "redirects": {
+    "Readlink": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "Ln (Unix)",
+   "wikidata": []
+  },
+  "Ls": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>ls</code></b> is a shell command for listing files – including special files such as directories. Originally developed for Unix and later codified by POSIX and Single UNIX Specification, it is supported in many operating systems today, including Unix-like variants, Windows (via PowerShell and UnxUtils), EFI, and MSX-DOS (via MSX-DOS2 Tools).",
+   "missing": false,
+   "qid": "Q283503",
+   "redirects": {
+    "Dir (Unix)": [],
+    "LS (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "List (command)": [],
+    "Ls (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Ls (Unix and Linux command)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Ls (Unix)": [],
+    "Ls -l": [],
+    "Ls(1)": [],
+    "Vdir": []
+   },
+   "title": "Ls",
+   "wikidata": []
+  },
+  "M4 (computer language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>m4</b> is a general-purpose macro processor included in most Unix-like operating systems, and is a component of the POSIX standard.",
+   "missing": false,
+   "qid": "Q292068",
+   "redirects": {
+    ".m4": [],
+    "GNU m4": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "M4 (language)": [],
+    "M4 (programming language)": [],
+    "M4 macro language": [],
+    "M4 macros": [],
+    "M4 programming language": []
+   },
+   "title": "M4 (computer language)",
+   "wikidata": [
+    "UNIX m4"
+   ]
+  },
+  "Mail (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>mail</b> is a command-line email client for Unix and Unix-like operating systems.",
+   "missing": false,
+   "qid": "Q307045",
+   "redirects": {},
+   "title": "Mail (Unix)",
+   "wikidata": []
+  },
+  "Man page": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>man page</b> (sometimes spelled <b>manpage</b>), short for <b>manual page</b>, is a form of software documentation found on Unix and Unix-like operating systems. Topics covered include programs, system libraries, system calls, and sometimes local system details. The local host administrators can create and install manual pages associated with the specific host.  A manual end user may invoke a documentation page by issuing the <code>man</code> command followed by the name of the item for which they want the documentation. These manual pages are typically requested by end users, programmers and administrators doing real time work but can also be formatted for printing.",
+   "missing": false,
+   "qid": "Q47512572",
+   "redirects": {
+    "Linux manual page": [
+     "Redirects from alternative names"
+    ],
+    "Man (UNIX)": [],
+    "Man (Unix)": [],
+    "Man (command)": [
+     "Redirects from other disambiguation"
+    ],
+    "Man (software)": [],
+    "Man file": [
+     "Redirects from alternative names"
+    ],
+    "Man pages": [
+     "Redirects from plurals"
+    ],
+    "Man-db": [],
+    "Man-page": [],
+    "Manpage": [],
+    "Manpages": [],
+    "Manual Page (UNIX)": [
+     "Redirects from alternative spellings"
+    ],
+    "Manual Page (Unix)": [
+     "Redirects from alternative spellings"
+    ],
+    "Manual page": [],
+    "Manual page (UNIX)": [
+     "Redirects from other capitalisations"
+    ],
+    "Manual page (Unix)": [],
+    "Manual page (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Manual pages": [],
+    "UNIX Manual": [
+     "Redirects from alternative names"
+    ],
+    "UNIX Programmer's Manual": [],
+    "UNIX Programmer's manual": [
+     "Redirects from alternative names"
+    ],
+    "UNIX Programmers Manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "UNIX Programmers manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "UNIX manual": [],
+    "UNIX programmer's manual": [
+     "Redirects from alternative names"
+    ],
+    "UNIX programmers manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Unix Manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Unix Programmer's Manual": [],
+    "Unix Programmer's manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Unix Programmers Manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Unix Programmers manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Unix manual": [],
+    "Unix programmer's manual": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Unix programmers manual": [
+     "Redirects from alternative names",
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Man page",
+   "wikidata": [
+    "manual page",
+    "man-page",
+    "manpage"
+   ]
+  },
+  "Md5sum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span>md5sum</span></b> is a computer program that calculates and verifies 128-bit MD5 hashes, as described in RFC 1321. The MD5 hash functions as a compact digital fingerprint of a file. As with all such hashing algorithms, there is theoretically an unlimited number of files that will have any given MD5 hash. However, it is very unlikely that any two non-identical files in the real world will have the same MD5 hash, unless they have been specifically created to do so.",
+   "missing": false,
+   "qid": "Q1932013",
+   "redirects": {
+    "MD5sum": [
+     "Redirects from other capitalisations"
+    ],
+    "Md5sum (Unix)": []
+   },
+   "title": "Md5sum",
+   "wikidata": []
+  },
+  "Mkdir": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b><code>mkdir</code></b> (<b>m</b>a<b>k</b>e <b>dir</b>ectory) command in the Unix, DOS, DR FlexOS, IBM OS/2, Microsoft Windows, and ReactOS operating systems is used to make a new directory. It is also available in the EFI shell and in the PHP scripting language. In DOS, OS/2, Windows and ReactOS, the command is often abbreviated to <code><b>md</b></code>.",
+   "missing": false,
+   "qid": "Q709350",
+   "redirects": {
+    "MAKEDIR": [],
+    "MD (DOS command)": [],
+    "MKDIR": [
+     "Redirects from alternative spellings"
+    ],
+    "MKDIR (DOS command)": [],
+    "MKDIR (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Make directory": [],
+    "Mkdir (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mkdir (command)": []
+   },
+   "title": "Mkdir",
+   "wikidata": [
+    "Make directory"
+   ]
+  },
+  "Modprobe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\n<b>modprobe</b> is a Linux program that provides for loading a loadable kernel module into a Linux kernel, unloading a loaded module, and many other related features. It provides the ability to make decisions about which modules to load, awareness of module dependencies, so that when requested to load a module, it adds other required modules first, and resolution of recursive module dependencies.",
+   "missing": false,
+   "qid": "Q6889593",
+   "redirects": {
+    "Insmod": [],
+    "Module-Init-Tools": [],
+    "Modutils": []
+   },
+   "title": "Modprobe",
+   "wikidata": []
+  },
+  "More (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>more</code></b> is a command to view (but not modify) the contents of a text file one screen at a time. It is available on Unix and Unix-like systems, MS-DOS, Digital Research FlexOS, IBM/Toshiba 4690 OS, IBM OS/2, Windows and ReactOS. Programs of this sort are called <i>pagers</i>. <code>more</code> is a very basic pager, originally allowing only forward navigation through a file, though newer implementations do allow for limited backward movement.",
+   "missing": false,
+   "qid": "Q253509",
+   "redirects": {
+    "MORE (DOS command)": [
+     "Redirects from other capitalisations"
+    ],
+    "MORE (command)": [
+     "Redirects from other capitalisations"
+    ],
+    "More (Unix)": [],
+    "More Utility": [],
+    "More.exe": [
+     "Redirects from filenames"
+    ]
+   },
+   "title": "More (command)",
+   "wikidata": [
+    "MORE"
+   ]
+  },
+  "Mount (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>mount</code></b> is a command in various operating systems. Before a user can access a file on a Unix-like machine, the file system on the device which contains the file needs to be mounted with the <b>mount</b> command. Frequently <b><code>mount</code></b> is used for SD card, USB storage, DVD and other removable storage devices. The command is also available in the EFI shell.",
+   "missing": false,
+   "qid": "Q14710",
+   "redirects": {
+    "Gnome-mount": [
+     "Redirects to sections"
+    ],
+    "MOUNT (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mount (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mount (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Mount unix": [],
+    "Pmount": [
+     "Redirects to sections"
+    ],
+    "Umount": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Mount (Unix)",
+   "wikidata": [
+    "mount command",
+    "Unix mount command"
+   ]
+  },
+  "Mv (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>mv</b></code> is a shell command for renaming and moving files and directories. If both items are on the same file system, the command renames; otherwise items are copied to the destination and the old items are removed (more specifically unlinked). To move between two directories, the user must have write permission for both because the command modifies the content of both. For a rename, an item's timestamp is not modified.",
+   "missing": false,
+   "qid": "Q270597",
+   "redirects": {
+    "Mv (command)": [
+     "Redirects from other disambiguation"
+    ]
+   },
+   "title": "Mv (Unix)",
+   "wikidata": []
+  },
+  "Netcat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>netcat</b> (often abbreviated to <b>nc</b>) is a computer networking utility for reading from and writing to network connections using TCP or UDP. The command is designed to be a dependable back-end that can be used directly or easily driven by other programs and scripts. At the same time, it is a feature-rich network debugging and investigation tool, since it can produce almost any kind of connection its user could need and has a number of built-in capabilities.",
+   "missing": false,
+   "qid": "Q306070",
+   "redirects": {
+    "GNU Netcat": [],
+    "GNU netcat": [],
+    "Nc (Unix)": [],
+    "Ncat": [
+     "Redirects to sections"
+    ],
+    "Socat": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Netcat",
+   "wikidata": [
+    "nc"
+   ]
+  },
+  "Netstat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>netstat</code></b> is a command-line network utility that displays open network sockets, routing tables, and a number of network interface (network interface controller or software-defined network interface) and network protocol statistics. It is available on Unix, Plan 9, Inferno, and Unix-like operating systems including macOS, Linux, Solaris and BSD. It is also available on IBM OS/2 and on Microsoft Windows NT-based operating systems including Windows XP, Windows Vista, Windows 7, Windows 8 and Windows 10.",
+   "missing": false,
+   "qid": "Q612510",
+   "redirects": {
+    "Netstat (Unix)": [],
+    "Netstat.exe": []
+   },
+   "title": "Netstat",
+   "wikidata": [
+    "NETSTAT"
+   ]
+  },
+  "Nice (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>nice</b></code> is a program found on Unix and Unix-like operating systems such as Linux. It directly maps to a kernel call of the same name. <code>nice</code> is used to invoke a utility or shell script with a particular CPU priority, thus giving the process more or less CPU time than other processes. A niceness of −20 is the lowest niceness, or highest priority. The default niceness for processes is inherited from its parent process and is usually 0.",
+   "missing": false,
+   "qid": "Q1050563",
+   "redirects": {
+    "IO scheduling class": [],
+    "Ionice": [],
+    "Nice (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Nice level": [],
+    "Niceness (Unix)": [],
+    "Niceness level": [
+     "Redirects from alternative names"
+    ],
+    "Niceness value": [
+     "Redirects from subtopics"
+    ],
+    "Renice": []
+   },
+   "title": "Nice (Unix)",
+   "wikidata": []
+  },
+  "Nm (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>nm</b></code> is a Unix command used to dump the symbol table and their attributes from a binary executable file (including libraries, compiled object modules, shared-object files, and standalone executables).",
+   "missing": false,
+   "qid": "Q838079",
+   "redirects": {
+    "Nm (UNIX)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Nm (Unix)",
+   "wikidata": []
+  },
+  "Nohup": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>nohup</b> is a POSIX command which means \"no hang up\". Its purpose is to execute a command such that it ignores the HUP (hangup) signal and therefore does not stop when the user logs out.",
+   "missing": false,
+   "qid": "Q1050623",
+   "redirects": {},
+   "title": "Nohup",
+   "wikidata": []
+  },
+  "Nslookup": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>nslookup</b> (from <i>name server lookup</i>) is a network administration command-line tool for querying the Domain Name System (DNS) to obtain the mapping between domain name and IP address, or other DNS records.",
+   "missing": false,
+   "qid": "Q283972",
+   "redirects": {
+    "NSLOOKUP": [
+     "Redirects from other capitalisations"
+    ],
+    "Nslookup.exe": []
+   },
+   "title": "Nslookup",
+   "wikidata": []
+  },
+  "Od (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>od</code></b> is a command on various operating systems for displaying (\"dumping\") data in various human-readable output formats.  The name is an acronym for \"octal dump\" since it defaults to printing in the octal data format.",
+   "missing": false,
+   "qid": "Q2566585",
+   "redirects": {
+    "Od(1)": []
+   },
+   "title": "Od (Unix)",
+   "wikidata": []
+  },
+  "Passwd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>passwd</b> is a command on Unix, Plan 9, Inferno, and most Unix-like operating systems used to change a user's password. The password entered by the user is run through a key derivation function to create a hashed version of the new password, which is saved. Only the hashed version is stored; the entered password is not saved for security reasons.",
+   "missing": false,
+   "qid": "Q838075",
+   "redirects": {
+    "/etc/master.passwd": [
+     "Redirects to sections"
+    ],
+    "/etc/passwd": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "/etc/shadow": [],
+    "Passwd (command)": [
+     "Redirects from merges"
+    ],
+    "Passwd (file)": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Password Shadowing": [],
+    "Password file": [],
+    "Password shadowing": [],
+    "Shadow (file)": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Shadow file": [],
+    "Shadow password": [],
+    "Shadow passwords": [],
+    "Shadowed password": []
+   },
+   "title": "Passwd",
+   "wikidata": [
+    "passwd command",
+    "passwd utility",
+    "/usr/bin/passwd",
+    "/bin/passwd"
+   ]
+  },
+  "Patch (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>patch</b></code> is a shell command that updates text files according to instructions in a separate file, called a <i>patch file</i>. The patch file is a text file that lists the differences between the input file and the desired content. The command is designed to support patch files created via <code>diff</code>. A user creates a patch file by running <code>diff</code> for two versions of a file (original and target), which produces a list of differences that <code>patch</code> can later use to generate the target file from the original file plus the patch file. The term <i>patch</i> is also a verb for applying a patch.",
+   "missing": false,
+   "qid": "Q300846",
+   "redirects": {
+    "Patch (diff)": [],
+    "Patch file": []
+   },
+   "title": "Patch (Unix)",
+   "wikidata": [
+    "UNIX patch",
+    "patch (Unix)"
+   ]
+  },
+  "Pax (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>pax</b> is an archiving utility available for various operating systems and defined since 1995. Rather than sort out the incompatible options that have crept up between <code>tar</code> and <code>cpio</code>, along with their implementations across various versions of Unix, the IEEE designed a new archive utility, pax, that could support various archive formats with useful options from both archivers. The <code>pax</code> command is available on Unix and Unix-like operating systems and on IBM i, and Microsoft Windows NT until Windows 2000.",
+   "missing": false,
+   "qid": "Q289323",
+   "redirects": {
+    "Pax (Unix)": [
+     "Redirects from moves"
+    ],
+    "Pax (program)": [],
+    "Portable archive exchange": []
+   },
+   "title": "Pax (command)",
+   "wikidata": []
+  },
+  "Ping (networking utility)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ping</b> is a network management software utility used to test the reachability of a host on an Internet Protocol (IP) network. It is available in a wide range of operating systems.",
+   "missing": false,
+   "qid": "Q188876",
+   "redirects": {
+    "Echo Reply": [],
+    "Echo Request": [],
+    "Echo reply": [
+     "Redirects from related words"
+    ],
+    "Echo request": [
+     "Redirects from related words"
+    ],
+    "ICMP Echo": [],
+    "ICMP Echo Reply": [
+     "Redirects to sections"
+    ],
+    "ICMP Echo Request": [
+     "Redirects to sections"
+    ],
+    "ICMP Echo Response": [],
+    "ICMP echo": [],
+    "ICMP echo reply": [],
+    "ICMP echo request": [
+     "Redirects to sections"
+    ],
+    "ICMP echo response": [],
+    "Icmp echo reply": [],
+    "Icmp echo request": [],
+    "Icmp echo response": [],
+    "Packet Internet Groper": [],
+    "Packet Internet Grouper": [],
+    "Ping (Unix)": [],
+    "Ping (command)": [],
+    "Ping command": [],
+    "Ping test": [
+     "Redirects from alternative names"
+    ],
+    "Ping utility": [],
+    "Ping6": []
+   },
+   "title": "Ping (networking utility)",
+   "wikidata": [
+    "Ping",
+    "ICMP Echo Request"
+   ]
+  },
+  "Pkill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<span><b>pkill</b></span> (see <span>pgrep</span>) is a command-line utility initially written for use with the Solaris 7 operating system in 1998. It has since been reimplemented for Linux and some BSDs.",
+   "missing": false,
+   "qid": "Q586640",
+   "redirects": {},
+   "title": "Pkill",
+   "wikidata": []
+  },
+  "Printf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span>printf</span></b> is a C standard library function and is also a Linux terminal <i>(shell)</i> command that formats text and writes it to standard output. The function accepts a format C-string argument and a variable number of value arguments that the function serializes per the format string. Mismatch between the format specifiers and count and type of values results in undefined behavior, and the program might crash or vulnerabilities may arise.",
+   "missing": false,
+   "qid": "Q838016",
+   "redirects": {
+    "%s (printf)": [],
+    "Printf format string": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves"
+    ],
+    "Printf()": [],
+    "Std::printf": []
+   },
+   "title": "Printf",
+   "wikidata": []
+  },
+  "Ps (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In most Unix and Unix-like operating systems, the <b><code>ps</code></b> (<i>process status</i>) program displays the currently-running processes.  The related Unix utility <code>top</code> provides a real-time view of the running processes.",
+   "missing": false,
+   "qid": "Q284263",
+   "redirects": {
+    "Ps (command)": [
+     "Redirects from other disambiguation"
+    ]
+   },
+   "title": "Ps (Unix)",
+   "wikidata": []
+  },
+  "Pwd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\n<code><b>pwd</b></code> (<b>p</b>rint <b>w</b>orking <b>d</b>irectory) is a shell command that reports the working directory path to standard output.",
+   "missing": false,
+   "qid": "Q305928",
+   "redirects": {
+    "$OLDPWD": [
+     "Redirects to sections"
+    ],
+    "$PWD": [
+     "Redirects to sections"
+    ],
+    "Print wdir": [],
+    "Print working directory": [
+     "Redirects from long names",
+     "Redirects to initialisms"
+    ]
+   },
+   "title": "Pwd",
+   "wikidata": []
+  },
+  "Readelf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>readelf</b> is a program for displaying various information about object files on Unix-like systems, similar to objdump. It is part of the GNU binutils.",
+   "missing": false,
+   "qid": "Q55950710",
+   "redirects": {},
+   "title": "Readelf",
+   "wikidata": []
+  },
+  "Recovery Console": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Recovery Console</b> is a feature of the Windows 2000, Windows XP and Windows Server 2003 operating systems. It provides the means for administrators to perform a limited range of tasks using a command-line interface.",
+   "missing": false,
+   "qid": "Q1050594",
+   "redirects": {
+    "Batch (command)": [
+     "Redirects to sections"
+    ],
+    "Cmdcons": [
+     "Redirects from filenames"
+    ],
+    "Disable (command)": [
+     "Redirects to sections"
+    ],
+    "Enable (command)": [
+     "Redirects to sections"
+    ],
+    "FIXMBR": [],
+    "Fixboot": [
+     "Redirects to sections"
+    ],
+    "Fixmbr": [
+     "Redirects to sections"
+    ],
+    "Listsvc": [
+     "Redirects to sections"
+    ],
+    "Logon (command)": [
+     "Redirects to sections"
+    ],
+    "Map (command)": [
+     "Redirects to sections"
+    ],
+    "Recovery console": [
+     "Redirects from other capitalisations"
+    ],
+    "Systemroot": [
+     "Redirects to sections"
+    ],
+    "Windows Recovery Console": []
+   },
+   "title": "Recovery Console",
+   "wikidata": []
+  },
+  "Remote Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>remote shell</b> (<b>rsh</b>) is a command-line computer program that can execute shell commands as another user, and on another computer across a computer network.",
+   "missing": false,
+   "qid": "Q1314935",
+   "redirects": {
+    "Remote shell": [
+     "Redirects from other capitalisations"
+    ],
+    "Remote shell daemon": [],
+    "Rsh daemon": [],
+    "Rsh remote shell": [],
+    "Rsh shell": [],
+    "Rshd": []
+   },
+   "title": "Remote Shell",
+   "wikidata": [
+    "rsh",
+    "Remote Shell, rsh",
+    "remote shell",
+    "rsh protocol"
+   ]
+  },
+  "Revision Control System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Revision Control System</b> (<b>RCS</b>) is an early implementation of a version control system (VCS). It is a set of UNIX commands that allow multiple users to develop and maintain program code or documents.  With RCS, users can make their own revisions of a document, commit changes, and merge them. RCS was originally developed for programs but is also useful for text documents or configuration files that are frequently revised.",
+   "missing": false,
+   "qid": "Q705851",
+   "redirects": {
+    "Ci (command)": [],
+    "Co (command)": [],
+    "GNU RCS": [],
+    "Ident (command)": [],
+    "Rcs (command)": [],
+    "Rcsdiff": [],
+    "Rcsmerge": [],
+    "Rlog": []
+   },
+   "title": "Revision Control System",
+   "wikidata": [
+    "RCS",
+    "Revision Control System",
+    "rcs"
+   ]
+  },
+  "Rm (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>rm</code></b>, short for <b>r</b>e<b>m</b>ove, is a shell command for removing files (which includes special files such as directories) from the file system. The command may not actually delete a file (release its storage for reuse) since it only unlinks it – removes a hard link to a file via the <code>unlink()</code> system call. If a file has multiple links and less than all are removed, then the file remains in the file system; accessible via its other links. When a file's only link is removed, then the file is deleted – releasing its storage space for other use.",
+   "missing": false,
+   "qid": "Q274336",
+   "redirects": {
+    "RM (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Rm (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Rm (UNIX / Linux Command)": [],
+    "Rm (Unix / Linux Command)": [],
+    "Rm (command)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Rm (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Rm -fr /": [],
+    "Rm -rf": [
+     "Redirects from codes"
+    ],
+    "Rm -rf *": [],
+    "Rm -rf /": [],
+    "Rm star": [],
+    "Rm(1)": [],
+    "Rm-star": []
+   },
+   "title": "Rm (Unix)",
+   "wikidata": []
+  },
+  "Rmdir": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>rmdir</code></b> (or <b><code>rd</code></b>) is a command which will remove an empty directory on various operating systems.",
+   "missing": false,
+   "qid": "Q218127",
+   "redirects": {
+    "RD (DOS command)": [
+     "Redirects to related topics"
+    ],
+    "RMDIR": [
+     "Redirects from alternative spellings"
+    ],
+    "RMDIR (DOS command)": [
+     "Redirects to related topics"
+    ],
+    "Remove directory": []
+   },
+   "title": "Rmdir",
+   "wikidata": [
+    "rd"
+   ]
+  },
+  "Route (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <code><b>route</b></code> is a command used to view and manipulate the IP routing table in Unix-like and Microsoft Windows operating systems and also in IBM OS/2 and ReactOS. Manual manipulation of the routing table is characteristic of static routing.",
+   "missing": false,
+   "qid": "Q1051976",
+   "redirects": {
+    "Route (Command)": [
+     "Redirects from other capitalisations"
+    ],
+    "Route (Unix command)": []
+   },
+   "title": "Route (command)",
+   "wikidata": [
+    "ROUTE"
+   ]
+  },
+  "Script (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>script</b> command is a Unix utility that records a terminal session. It dates back to the 1979 3.0 Berkeley Software Distribution (BSD).",
+   "missing": false,
+   "qid": "Q2261620",
+   "redirects": {
+    "Asciinema": []
+   },
+   "title": "Script (Unix)",
+   "wikidata": [
+    "script"
+   ]
+  },
+  "Sed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>sed</b> (short for \"stream editor\") is a utility that transforms text via a script written in a relatively simple and compact programming language. It was developed from 1973 to 1974 by Lee E. McMahon of Bell Labs,\nand is available today for most operating systems. The functionality of sed is based on the scripting features of the interactive editor ed (\"editor\", 1971) and the earlier qed (\"quick editor\", 1965–66). It was one of the earliest tools to support regular expressions, and remains in use for text processing, most notably with the substitution command. Popular alternative tools for text manipulation and stream editing include AWK and Perl.",
+   "missing": false,
+   "qid": "Q305876",
+   "redirects": {
+    "Hold space": [],
+    "Holdspace": [],
+    "Pattern space": [],
+    "Patternspace": [],
+    "Sed (Unix)": [],
+    "Sed (programming language)": [],
+    "Sed programming language": [],
+    "Ssed (Unix)": [],
+    "Stream EDitor": [],
+    "Super-Sed": [],
+    "Super-sed": []
+   },
+   "title": "Sed",
+   "wikidata": []
+  },
+  "Sha1sum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span>sha1sum</span></b> is a computer program that calculates and verifies SHA-1 hashes. It is commonly used to verify the integrity of files. It (or a variant) is installed by default on most Linux distributions. Typically distributed alongside <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">sha1sum</code> are <b><span>sha224sum</span></b>, <b><span>sha256sum</span></b>, <b><span>sha384sum</span></b> and <b><span>sha512sum</span></b>, which use a specific SHA-2 hash function and <b><span>b2sum</span></b>, which uses the BLAKE2 cryptographic hash function.",
+   "missing": false,
+   "qid": "Q1943260",
+   "redirects": {
+    "SHA1SUM": [
+     "Redirects from other capitalisations"
+    ],
+    "Sha1sum (Unix)": [],
+    "Sha224sum": [],
+    "Sha256sum": [],
+    "Sha384sum": [],
+    "Sha3sum": [],
+    "Sha512sum": [],
+    "Shasum": []
+   },
+   "title": "Sha1sum",
+   "wikidata": []
+  },
+  "Sleep (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>sleep</b> is a command in Unix, Unix-like and other operating systems that suspends program execution for a specified time.",
+   "missing": false,
+   "qid": "Q693387",
+   "redirects": {
+    "Sleep (Unix command)": [],
+    "Sleep (Unix)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Sleep (command)",
+   "wikidata": []
+  },
+  "Sort (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>sort</b> is a standard command line program of Unix and Unix-like operating systems, that prints the lines of its input or concatenation of all files listed in its argument list in sorted order. Sorting is done based on one or more sort keys extracted from each line of input. By default, the entire input is taken as sort key. Blank space is the default field separator. The command supports a number of command-line options that can vary by implementation. For instance the \"<code>-r</code>\" flag will reverse the sort order. Sort ordering is affected by the environment's locale settings.",
+   "missing": false,
+   "qid": "Q709123",
+   "redirects": {
+    "Sort (unix command)": []
+   },
+   "title": "Sort (Unix)",
+   "wikidata": []
+  },
+  "Ssh-keygen": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ssh-keygen</b> is a standard component of the Secure Shell (SSH) protocol suite found on Unix, Unix-like and Microsoft Windows computer systems used to establish secure shell sessions between remote computers over insecure networks, through the use of various cryptographic techniques. The ssh-keygen utility is used to generate, manage, and convert authentication keys.",
+   "missing": false,
+   "qid": "Q7586641",
+   "redirects": {
+    "Id dsa.pub": []
+   },
+   "title": "Ssh-keygen",
+   "wikidata": []
+  },
+  "Strings (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>strings</b></code> is a shell command that extracts printable character strings from a file – which is particular useful for analyzing the content of a binary file. By definition, a binary file contains data that is not printable text yet a binary file often does contain some printable character text – often in relatively short sequences distributed throughout the file. These portions of the binary file can be informative as to what the file contains overall. For a text file, a file containing all printable characters, the command prints the entire file content, and therefore, provides no utility over more commonly used file output commands such as <code>cat</code>.",
+   "missing": false,
+   "qid": "Q709099",
+   "redirects": {},
+   "title": "Strings (Unix)",
+   "wikidata": [
+    "strings utility"
+   ]
+  },
+  "Stty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "This is a list of the shell commands of the most recent version of the Portable Operating System Interface (POSIX) – IEEE Std 1003.1-2024 which is part of the Single UNIX Specification (SUS). These commands are implemented in many shells on modern Unix, Unix-like and other operating systems. This list does not cover commands for all versions of Unix and Unix-like shells nor other versions of POSIX.",
+   "missing": false,
+   "qid": "Q839478",
+   "redirects": {
+    "Asa (Unix)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Cxref": [],
+    "Delta (Unix)": [],
+    "Gencat": [],
+    "Getconf": [],
+    "Id (Unix)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Linux commands": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Linux programs": [],
+    "List of Linux programs": [],
+    "List of Unix Programs": [],
+    "List of Unix commands": [
+     "Redirects from moves"
+    ],
+    "List of Unix program": [],
+    "List of Unix programs": [],
+    "List of Unix utilities": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "List of popular Linux programs": [],
+    "List of popular Unix programs": [],
+    "List of unix commands": [],
+    "List of unix programs": [],
+    "Localedef": [],
+    "Newgrp": [],
+    "Pathchk": [],
+    "Qalter": [
+     "Redirects to list entries"
+    ],
+    "Qselect": [],
+    "Readlink (Unix)": [],
+    "Rmdel": [],
+    "Stty": [],
+    "Stty (Unix)": [],
+    "UNIX command": [],
+    "Unix command": [],
+    "Unix commandline tools": [],
+    "Unix commands": [],
+    "Unix tool": [],
+    "Unix utilities": [],
+    "Unix utility": []
+   },
+   "title": "List of POSIX commands",
+   "wikidata": [
+    "UNIX commands",
+    "unix utility",
+    "unix utilities",
+    "List of Unix utilities",
+    "unix command",
+    "basic  unix commands"
+   ]
+  },
+  "Su (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The Unix command <b><span>su</span></b>, which stands for \"substitute user\" (or historically \"superuser\"), is used by a computer user to execute commands with the privileges of another user account. When executed it invokes a shell without changing the current working directory or the user environment.",
+   "missing": false,
+   "qid": "Q283617",
+   "redirects": {
+    "Su (command)": [
+     "Redirects from other disambiguation"
+    ],
+    "Su (computing)": [
+     "Redirects from incomplete disambiguation",
+     "Redirects from moves"
+    ],
+    "Su -": []
+   },
+   "title": "Su (Unix)",
+   "wikidata": [
+    "substitute user"
+   ]
+  },
+  "Sync (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>sync</b> is a standard system call in the Unix operating system, which commits all data from the kernel filesystem buffers to non-volatile storage, i.e., data which has been scheduled for writing via low-level I/O system calls. Higher-level I/O layers such as stdio may maintain separate buffers of their own.",
+   "missing": false,
+   "qid": "Q1956265",
+   "redirects": {
+    "Fsync": []
+   },
+   "title": "Sync (Unix)",
+   "wikidata": []
+  },
+  "Tail (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">tail</code></b> is a program available on Unix, Unix-like systems, FreeDOS and MSX-DOS used to display the tail end of a text file or piped data.",
+   "missing": false,
+   "qid": "Q310583",
+   "redirects": {
+    "Tail (software)": []
+   },
+   "title": "Tail (Unix)",
+   "wikidata": []
+  },
+  "Talk (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>talk</b></code> is a Unix text chat program, originally allowing messaging only between the users logged on to one multi-user computer—but later extended to allow chat to users on other systems.",
+   "missing": false,
+   "qid": "Q225244",
+   "redirects": {
+    "Ntalk": [],
+    "Phone (software)": [],
+    "Talk (Unix)": [],
+    "UNIX talk": [],
+    "Unix talk": [],
+    "Ytalk": []
+   },
+   "title": "Talk (software)",
+   "wikidata": [
+    "talk (UNIX)"
+   ]
+  },
+  "Tar (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>tar</b>  is a file format and a file archiver program. The program combines multiple files into a single archive file in the tar file format. It was originally developed for magnetic tape computer storage – reading and writing data for a sequential I/O device with no file system, and the name is short for the format description \"<b>t</b>ape <b>ar</b>chive\". When stored in a file system, a file that tar reads and writes is often called a <i>tarball</i>.",
+   "missing": false,
+   "qid": "Q283579",
+   "redirects": {
+    ".tZ": [
+     "Redirects to sections"
+    ],
+    ".tar": [
+     "Redirects from file extensions"
+    ],
+    ".tar (file format)": [],
+    ".tar.Z": [
+     "Redirects to sections"
+    ],
+    ".tar.bz2": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tar.gz": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tar.gz file": [],
+    ".tar.gz.gpg": [],
+    ".tar.lz": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tar.lzma": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tar.lzo": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tar.xz": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tar.zst": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tb2": [
+     "Redirects to sections"
+    ],
+    ".tbz": [
+     "Redirects to sections"
+    ],
+    ".tbz2": [
+     "Redirects to sections"
+    ],
+    ".tgz": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tlz": [
+     "Redirects to sections"
+    ],
+    ".txz": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    ".tzst": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    "GNU tar": [],
+    "Gnu tar": [],
+    "Gtar": [],
+    "Kdat": [],
+    "Linux Command: tar": [],
+    "Lzm (file format)": [],
+    "Mxtar": [],
+    "Star (Unix)": [
+     "Redirects from merges"
+    ],
+    "TAR (file format)": [
+     "Redirects from other capitalisations"
+    ],
+    "TAR (file)": [],
+    "TAR file format": [],
+    "Tape Archive": [],
+    "Tape archive": [],
+    "Tar (Unix)": [],
+    "Tar (archive)": [
+     "Redirects from other disambiguation"
+    ],
+    "Tar (command)": [],
+    "Tar (computer)": [],
+    "Tar (file format)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Tar (file)": [],
+    "Tar (program)": [],
+    "Tar (software)": [],
+    "Tar archive": [],
+    "Tar command": [],
+    "Tar file": [],
+    "Tar file format": [
+     "Redirects from modifications"
+    ],
+    "Tar gz": [],
+    "Tar gzip": [],
+    "Tar.Z": [
+     "Redirects from file extensions"
+    ],
+    "Tar.bz2": [],
+    "Tar.gz": [],
+    "Tar.gz.gpg": [],
+    "Tar.xz": [],
+    "Tarball (computing)": [],
+    "Tarbomb": [
+     "Redirects to sections"
+    ],
+    "Tarchive": [],
+    "Tarfile": [],
+    "Tarpipe": [
+     "Redirects to sections"
+    ],
+    "Ustar": []
+   },
+   "title": "Tar (computing)",
+   "wikidata": [
+    "tarball",
+    ".tar",
+    "Tar",
+    "tar file",
+    "tar archive"
+   ]
+  },
+  "Tc (Linux)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>tc</b> (<b>traffic control</b>) is the user-space system administration utility program used to configure the Linux kernel packet scheduler. tc is usually packaged as part of the iproute2 package.",
+   "missing": false,
+   "qid": "Q280597",
+   "redirects": {
+    "Netem": [],
+    "Tc (command)": []
+   },
+   "title": "Tc (Linux)",
+   "wikidata": [
+    "traffic control"
+   ]
+  },
+  "Tcpdump": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>tcpdump</b> is a data-network packet analyzer computer program that runs under a command line interface. It allows the user to display TCP/IP and other packets being transmitted or received over a network to which the computer is attached. Distributed under the BSD license, tcpdump is free software.",
+   "missing": false,
+   "qid": "Q306039",
+   "redirects": {},
+   "title": "Tcpdump",
+   "wikidata": [
+    "Tcpdump"
+   ]
+  },
+  "Tee (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>tee</code></b> is a shell command that copies data from standard input to one or more files in addition to standard output, duplicating the input to each output. The name derives from the tee pipe fitting even though the <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">tee</code> command duplicates the input into each output instead of dividing the input into portions for each output. The command is often used with pipes and filters. Similar behaving commands are provided by many shells although syntax varies.",
+   "missing": false,
+   "qid": "Q284337",
+   "redirects": {
+    "Tee (Linux)": [],
+    "Tee (UNIX)": [
+     "Redirects from other capitalisations"
+    ],
+    "Tee (Unix)": [],
+    "Tee (WPS)": [],
+    "Tee (program)": [],
+    "Tee (unix)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Tee (command)",
+   "wikidata": []
+  },
+  "Telnet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Telnet</b> (sometimes stylized <b>TELNET</b>) is a client-server application protocol that provides access to virtual terminals of remote systems on local area networks or the Internet. It is a protocol for bidirectional 8-bit communications. Its main goal was to connect terminal devices and terminal-oriented processes.",
+   "missing": false,
+   "qid": "Q160470",
+   "redirects": {
+    "Port 23": [],
+    "RFC 15": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from RFCs"
+    ],
+    "TELNET": [
+     "Redirects from other capitalisations"
+    ],
+    "Telnetd": []
+   },
+   "title": "Telnet",
+   "wikidata": [
+    "Telecommunications Network",
+    "telnet:"
+   ]
+  },
+  "Test (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>test</b> is a command-line utility found in Unix, Plan 9, and Unix-like operating systems that evaluates conditional expressions. <b>test</b> was turned into a shell builtin command in 1981 with UNIX System III and at the same time made available under the alternate name <b>[</b>.",
+   "missing": false,
+   "qid": "Q257491",
+   "redirects": {
+    "Test (UNIX)": [
+     "Redirects from other capitalisations"
+    ],
+    "Test (unix)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Test (Unix)",
+   "wikidata": [
+    "["
+   ]
+  },
+  "Time (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <code><b>time</b></code> is a command in Unix and Unix-like operating systems. It is used to determine the duration of execution of a particular command.",
+   "missing": false,
+   "qid": "Q284081",
+   "redirects": {
+    "Time (UNIX command)": [
+     "Redirects from other disambiguation"
+    ]
+   },
+   "title": "Time (Unix)",
+   "wikidata": [
+    "UNIX time"
+   ]
+  },
+  "Top (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>top</b> is a task manager or system monitor program, found in many Unix-like operating systems, that displays information about CPU and memory utilization.",
+   "missing": false,
+   "qid": "Q256479",
+   "redirects": {
+    "Top (UNIX)": [
+     "Redirects from other capitalisations"
+    ],
+    "Top (Unix)": [],
+    "Top (command)": [
+     "Redirects from other disambiguation"
+    ],
+    "Top command": [],
+    "Top unix": [],
+    "Unix top": []
+   },
+   "title": "Top (software)",
+   "wikidata": [
+    "top (software)",
+    "table of processes"
+   ]
+  },
+  "Touch (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code>touch</code></b> is a shell command that sets the modification timestamp of an existing file to be current – which on a Unix-based file system includes special files such as directories. If the input path does not specify an existing file, then it creates a new, regular file at the path.",
+   "missing": false,
+   "qid": "Q284243",
+   "redirects": {
+    "TOUCH (DOS command)": [],
+    "Touch (Unix)": [
+     "Redirects from moves"
+    ],
+    "Touch (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Unix touch": []
+   },
+   "title": "Touch (command)",
+   "wikidata": []
+  },
+  "Tr (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>tr</b> is a command in Unix, Plan 9, Inferno, and Unix-like operating systems. It is an abbreviation of <i><b>translate</b></i> or <i><b>transliterate</b></i>, indicating its operation of replacing or removing specific characters in its input data set.",
+   "missing": false,
+   "qid": "Q709372",
+   "redirects": {
+    "Tr (program)": []
+   },
+   "title": "Tr (Unix)",
+   "wikidata": [
+    "tr.1",
+    "tr(1)",
+    "/usr/bin/tr"
+   ]
+  },
+  "Traceroute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>traceroute</code></b> and <b><code>tracert</code></b> are diagnostic command-line interface commands for displaying possible routes (paths) and transit delays of packets across an Internet Protocol (IP) network.",
+   "missing": false,
+   "qid": "Q603227",
+   "redirects": {
+    "Geographic traceroute": [],
+    "Graphic traceroute": [],
+    "Graphical traceroute": [],
+    "IP tracing": [],
+    "TRACERT": [],
+    "Trace route": [],
+    "Tracepath": [
+     "Redirects to embedded anchors"
+    ],
+    "Tracerout": [],
+    "Traceroute program": [],
+    "Traceroute6": [
+     "Redirects from alternative names"
+    ],
+    "Tracert": [],
+    "Tracert6": [],
+    "Tracerts": [],
+    "Visual traceroute": []
+   },
+   "title": "Traceroute",
+   "wikidata": [
+    "tracert",
+    "trace route"
+   ]
+  },
+  "Troff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>troff</b> (<span></span>), short for \"typesetter roff\", is the major component of a document processing system developed by Bell Labs for the Unix operating system. troff and the related nroff were both developed from the original roff.",
+   "missing": false,
+   "qid": "Q307306",
+   "redirects": {
+    "Ditroff": [],
+    "Lroff": [],
+    "Psroff": [],
+    "Tbl": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Troff macro": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Troff macros": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Troff",
+   "wikidata": []
+  },
   "True and false (commands)": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -14,15 +2551,2547 @@
    },
    "title": "True and false (commands)",
    "wikidata": []
+  },
+  "Tsort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>tsort</b> program is a command line utility on Unix and Unix-like platforms, that performs a topological sort on its input. It is part of the POSIX.1 standard. and has been since The Single UNIX Specification, Version 2.",
+   "missing": false,
+   "qid": "Q7849856",
+   "redirects": {
+    "Tsort (Unix)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Tsort",
+   "wikidata": []
+  },
+  "Tty (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>tty</b> is a command in Unix and Unix-like operating systems to print the file name of the terminal connected to standard input.",
+   "missing": false,
+   "qid": "Q1956457",
+   "redirects": {
+    "Tty (unix)": [
+     "Redirects from incorrect disambiguation"
+    ]
+   },
+   "title": "Tty (Unix)",
+   "wikidata": []
+  },
+  "Umount": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>mount</code></b> is a command in various operating systems. Before a user can access a file on a Unix-like machine, the file system on the device which contains the file needs to be mounted with the <b>mount</b> command. Frequently <b><code>mount</code></b> is used for SD card, USB storage, DVD and other removable storage devices. The command is also available in the EFI shell.",
+   "missing": false,
+   "qid": "Q14710",
+   "redirects": {
+    "Gnome-mount": [
+     "Redirects to sections"
+    ],
+    "MOUNT (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mount (EFI command)": [
+     "Redirects to related topics"
+    ],
+    "Mount (unix)": [
+     "Redirects from other capitalisations"
+    ],
+    "Mount unix": [],
+    "Pmount": [
+     "Redirects to sections"
+    ],
+    "Umount": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Mount (Unix)",
+   "wikidata": [
+    "mount command",
+    "Unix mount command"
+   ]
+  },
+  "Uname": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>uname</b> (short for <i>unix name</i>) is a computer program in Unix and Unix-like computer operating systems that prints the name, version and other details about the current machine and the operating system running on it.",
+   "missing": false,
+   "qid": "Q310597",
+   "redirects": {},
+   "title": "Uname",
+   "wikidata": []
+  },
+  "Uniq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<code><b>uniq</b></code> is a utility command on Unix, Plan 9, Inferno, and Unix-like operating systems which, when fed a text file or standard input, outputs the text with adjacent identical lines collapsed to one, unique line of text.",
+   "missing": false,
+   "qid": "Q587241",
+   "redirects": {
+    "Uniq (Unix)": []
+   },
+   "title": "Uniq",
+   "wikidata": []
+  },
+  "Uptime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Uptime</b> is a measure of system reliability, expressed as the period of time a machine, typically a computer, has been continuously working and available. Uptime is the opposite of downtime.",
+   "missing": false,
+   "qid": "Q709277",
+   "redirects": {
+    "99% Uptime": [],
+    "Machine uptime": [],
+    "Nine (unit of measure)": [],
+    "Up time": [],
+    "Up-time": [],
+    "Uptime (command)": []
+   },
+   "title": "Uptime",
+   "wikidata": []
+  },
+  "Users (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The standard Unix command <code>who</code> displays a list of users who are currently logged into the computer.",
+   "missing": false,
+   "qid": "Q311681",
+   "redirects": {
+    "Users (Unix)": []
+   },
+   "title": "Who (Unix)",
+   "wikidata": []
+  },
+  "Vi (text editor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>vi</b> (pronounced as two letters, <span> <span></span></span>) is a screen-oriented text editor originally created for the Unix operating system. The portable subset of the behavior of vi and programs based on it, and the ex editor language supported within these programs, is standardized by the Single Unix Specification and POSIX.",
+   "missing": false,
+   "qid": "Q214743",
+   "redirects": {
+    "Ex/vi": [],
+    "Traditional Vi": [
+     "Redirects to sections"
+    ],
+    "Traditional vi": [
+     "Redirects to sections"
+    ],
+    "Vi (Unix)": [
+     "Redirects from other disambiguation"
+    ],
+    "Vi (editor)": [
+     "Redirects from other disambiguation"
+    ],
+    "Vi editor": []
+   },
+   "title": "Vi (text editor)",
+   "wikidata": []
+  },
+  "Vmstat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>vmstat</b> (<i><b>v</b>irtual <b>m</b>emory <b>stat</b>istics</i>) is a computer system monitoring tool that collects and displays summary information about operating system memory, processes, interrupts, paging and block I/O. Users of <code>vmstat</code> can specify a sampling interval which permits observing system activity in near-real time.",
+   "missing": false,
+   "qid": "Q3561976",
+   "redirects": {
+    "Vmstat (Unix)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Vmstat",
+   "wikidata": []
+  },
+  "WHOIS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WHOIS</b> (pronounced as the phrase \"who is\") is a query and response protocol that is used for querying databases that store an Internet resource's registered users or assignees. These resources include domain names, IP address blocks and autonomous systems, but it is also used for a wider range of other information. The protocol stores and delivers database content in a human-readable format. The current iteration of the WHOIS protocol was drafted by the Internet Society, and is documented in RFC 3912.",
+   "missing": false,
+   "qid": "Q590967",
+   "redirects": {
+    "Cross Registry Information Service Protocol": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Ip address lookup": [],
+    "NICNAME": [
+     "Redirects to sections"
+    ],
+    "Qhois": [],
+    "RFC 3912": [
+     "Redirects from subtopics"
+    ],
+    "RWHOIS": [
+     "Redirects from other capitalisations"
+    ],
+    "RWhois": [],
+    "Rwhois": [
+     "Redirects from other capitalisations"
+    ],
+    "Who is": [],
+    "WhoIs": [
+     "Redirects from other capitalisations"
+    ],
+    "Whois": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Whois database": [],
+    "Whois lookup": []
+   },
+   "title": "WHOIS",
+   "wikidata": []
+  },
+  "Wall (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<span><b>wall</b></span> (an abbreviation of write to all) is a Unix command-line utility that displays the contents of a computer file or standard input to all logged-in users. It is typically used by root to send out shutting down message to all users just before poweroff.",
+   "missing": false,
+   "qid": "Q709294",
+   "redirects": {
+    "Wall (Linux)": [],
+    "Wall (program)": []
+   },
+   "title": "Wall (Unix)",
+   "wikidata": []
+  },
+  "Watch (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>watch</b> is a command-line tool, part of the Linux <span>procps</span> and <span>procps-ng</span> packages, that runs the specified command repeatedly and displays the results on standard output so the user can watch it change over time. By default, the command is run every two seconds, although this is adjustable with the <code>-n <i>secs</i></code> argument. Since the command is passed to <code>sh -c</code>, it may be necessary to encase it in quotes for it to run correctly.",
+   "missing": false,
+   "qid": "Q1934809",
+   "redirects": {
+    "Watch (Unix)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Watch (command)",
+   "wikidata": []
+  },
+  "Wc (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">wc</code></b> (short for <b>word count</b>) is a command in Unix, Plan 9, Inferno, and operating systems that are Unix-like. The program reads either standard input or a list of computer files and generates one or more of the following statistics: newline count, word count, and byte count. If a list of files is provided, both individual file and total statistics follow.",
+   "missing": false,
+   "qid": "Q306043",
+   "redirects": {
+    "Wc (Unix utility)": []
+   },
+   "title": "Wc (Unix)",
+   "wikidata": [
+    "W_ord c_ount"
+   ]
+  },
+  "Wget": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>GNU Wget</b> (or just <b>Wget</b>, formerly <b>Geturl</b>, also written as its package name, <b>wget</b>) is a computer program that retrieves content from web servers. It is part of the GNU Project. Its name derives from \"World Wide Web\" and \"<i>get</i>\", a HTTP request method. It supports downloading via HTTP, HTTPS, and FTP.",
+   "missing": false,
+   "qid": "Q535461",
+   "redirects": {
+    "CocoaWget": [],
+    "Cocoawget": [],
+    "GNU Wget": [],
+    "GNU Wget2": [],
+    "GNU wget": [],
+    "GWget": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "GetURL": [
+     "Redirects from former names"
+    ],
+    "Gwget": [
+     "Redirects from other capitalisations"
+    ],
+    "VisualWget": [],
+    "Visualwget": [],
+    "WGetGUI": [],
+    "Wget2": [],
+    "Wgetgui": [],
+    "WinWGet": [],
+    "Winwget": []
+   },
+   "title": "Wget",
+   "wikidata": [
+    "GNU Wget",
+    "wget"
+   ]
+  },
+  "Which (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b><code>which</code></b> is a command for various operating systems used to identify the location of executables. The command is available in Unix and Unix-like systems, the AROS shell, for FreeDOS and for Microsoft Windows. The functionality of the <i>which</i> command is similar to some implementations of the <code>type</code> command. POSIX specifies a command named <code>command</code> that also covers this functionality.",
+   "missing": false,
+   "qid": "Q711821",
+   "redirects": {
+    "Unix which": [],
+    "Which (Unix)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Which (command)",
+   "wikidata": [
+    "UNIX which"
+   ]
+  },
+  "Whoami": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <kbd class=\"mw-tmpl-kbd\" style=\"letter-spacing:0.05em; padding-left:0.25em; padding-right:0.2em;\"><b>whoami</b></kbd> is a command found on most Unix-like operating systems, Intel iRMX 86, every Microsoft Windows operating system since Windows Server 2003, and on ReactOS. It is a concatenation of the words \"Who am I?\" and prints the effective username of the current user when invoked.",
+   "missing": false,
+   "qid": "Q283945",
+   "redirects": {
+    "Whoami (Unix)": [
+     "Redirects from subtopics"
+    ],
+    "Whoami (command)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Whoami",
+   "wikidata": [
+    "WHOAMI"
+   ]
+  },
+  "WireGuard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WireGuard</b> is a communication protocol and free and open-source software that implements encrypted virtual private networks (VPNs). It aims to be lighter and better performing than IPsec and OpenVPN, two common tunneling protocols. The WireGuard protocol passes traffic over UDP.",
+   "missing": false,
+   "qid": "Q28975568",
+   "redirects": {
+    "Wireguard": []
+   },
+   "title": "WireGuard",
+   "wikidata": [
+    "Wire Guard"
+   ]
+  },
+  "Write (Unix)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In Unix and Unix-like operating systems, <span><b>write</b></span> is a utility used to send messages to another user by writing a message directly to another user's TTY.",
+   "missing": false,
+   "qid": "Q709113",
+   "redirects": {},
+   "title": "Write (Unix)",
+   "wikidata": []
+  },
+  "XZ Utils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>XZ Utils</b> (previously <b>LZMA Utils</b>) is a set of free-software command-line lossless data compressors, including the programs <code>lzma</code> and <code>xz</code>, for Unix-like operating systems and, from version 5.0 onwards, Microsoft Windows. For compression/decompression the Lempel–Ziv–Markov chain algorithm (LZMA) is used. XZ Utils started as a Unix port of Igor Pavlov's LZMA-SDK that has been adapted to fit seamlessly into Unix environments and their usual structure and behavior.",
+   "missing": false,
+   "qid": "Q539460",
+   "redirects": {
+    ".xz": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    "LZMA Utils": [],
+    "Lasse Collin": [
+     "Redirects from people"
+    ],
+    "Liblzma": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "XZ (file format)": [],
+    "XZ flaw": [],
+    "Xz Utils": [
+     "Redirects from other capitalisations"
+    ],
+    "Xz file format": [
+     "Redirects to sections"
+    ],
+    "Xz utils": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "XZ Utils",
+   "wikidata": []
+  },
+  "Xargs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>xargs</b> (short for \"extended arguments\") is a command on Unix and most Unix-like operating systems used to build and execute commands from standard input. It converts input from standard input into arguments to a command.",
+   "missing": false,
+   "qid": "Q306592",
+   "redirects": {
+    "Xargs (Unix)": [
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "Xargs",
+   "wikidata": [
+    "UNIX xargs"
+   ]
+  },
+  "Xwd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<br/>\nIn the X Window System, the program <b>xwd</b> (<b>X Window dump</b>) captures the content of a screen or of a window and optionally saves it into a file.",
+   "missing": false,
+   "qid": "Q1949770",
+   "redirects": {
+    ".xwd": [
+     "Redirects from file extensions",
+     "Redirects to sections"
+    ],
+    "XWD": [
+     "Redirects from other capitalisations"
+    ],
+    "Xwud": []
+   },
+   "title": "Xwd",
+   "wikidata": [
+    "X Window Dump"
+   ]
+  },
+  "Yacc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Yacc</b> (<b>Yet Another Compiler-Compiler</b>) is a computer program for the Unix operating system developed by Stephen C. Johnson.  It is a lookahead left-to-right rightmost derivation (LALR) parser generator, generating a LALR parser (the part of a compiler that tries to make syntactic sense of the source code) based on a formal grammar, written in a notation similar to Backus–Naur form (BNF). Yacc is supplied as a standard utility on BSD and AT&amp;T Unix. GNU-based Linux distributions include Bison, a forward-compatible Yacc replacement.",
+   "missing": false,
+   "qid": "Q305932",
+   "redirects": {
+    ".y": [],
+    "Christopher F. Clark, Compiler Writer": [],
+    "YACC": [
+     "Redirects from other capitalisations"
+    ],
+    "Yacc programming language": [],
+    "Yet Another Compiler Compiler": [],
+    "Yet Another Compiler-Compiler": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Yacc",
+   "wikidata": [
+    "Yet Another Compiler Compiler",
+    "yet another compiler of compilers"
+   ]
+  },
+  "Zstd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zstandard</b> is a lossless data compression algorithm developed by Yann Collet at Facebook. <b>Zstd</b> is the corresponding reference implementation in C, released as open-source software on 31 August 2016.",
+   "missing": false,
+   "qid": "Q26737171",
+   "redirects": {
+    ".zst": [
+     "Redirects from file extensions"
+    ],
+    "Z standard": [],
+    "Zstandard": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Zstd",
+   "wikidata": [
+    "Zstd",
+    "RFC 8478",
+    "RFC 8878"
+   ]
   }
  },
  "names": {
+  "*beep*": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beep (sound)"
+  },
+  ".tar.gz file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  ".tar.gz.gpg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "/bin/passwd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "/bin/sh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bourne shell"
+  },
   "/bin/true": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "True and false (commands)"
+  },
+  "/etc/shadow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Passwd"
+  },
+  "/usr/bin/env": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Env"
+  },
+  "/usr/bin/passwd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "/usr/bin/tr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "99% Uptime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Uptime"
+  },
+  "A Quick Introduction to Unix/Changing Directories": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Application/gzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from media types"
+   ],
+   "redirect": true,
+   "to": "Gzip"
+  },
+  "Asciinema": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Script (Unix)"
+  },
+  "Awk programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "AWK"
+  },
+  "BSD Bourne Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bourne shell"
+  },
+  "Berkeley shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "C shell"
+  },
+  "Bleep": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bleep"
+  },
+  "Bleep sound": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beep (sound)"
+  },
+  "Breep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beep (sound)"
+  },
+  "Bunzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "Bz2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "Bzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "C compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "List of compilers"
+  },
+  "CHDIR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Cd (command)"
+  },
+  "CURL unix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CURL"
+  },
+  "Change wdir": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cd (command)"
+  },
+  "Chmoded": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chmod"
+  },
+  "Chowned": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chown"
+  },
+  "Christopher F. Clark, Compiler Writer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yacc"
+  },
+  "Chroot environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chroot jails": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chroot prison": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chrooted": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chrooted X": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Chrooted environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "Clang C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clang"
+  },
+  "ClangBSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clang"
+  },
+  "Client for URLs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CocoaWget": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wget"
+  },
+  "Colordiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Context format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Cpgz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cpio"
+  },
+  "Cross Registry Information Service Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "WHOIS"
+  },
+  "Curl software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CURL"
+  },
+  "Cwd": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "CWD"
+  },
+  "Data(set) Definition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dc programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dc (computer program)"
+  },
+  "Dcfldd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dd (Unix)"
+  },
+  "Dd rescue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dd (Unix)"
+  },
+  "Dd rhelp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dd (Unix)"
+  },
+  "Diff utility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Diffmk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Diffutils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Disk Destroyer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dd (Unix)"
+  },
+  "Ditroff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Troff"
+  },
+  "Echo Reply": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "Echo Request": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "Echo statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Echo (command)"
+  },
+  "Ed UNIX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ed (text editor)"
+  },
+  "Ed is the standard text editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ed (text editor)"
+  },
+  "Egrep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grep"
+  },
+  "End a process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "Ex/vi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vi (text editor)"
+  },
+  "Exuberant ctags": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ctags"
+  },
+  "Fgrep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grep"
+  },
+  "Fileutils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Core Utilities"
+  },
+  "Finger user information protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fingerd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finger (protocol)"
+  },
+  "Force Quit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "Fortune file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fortune (Unix)"
+  },
+  "GNU Coreutils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Core Utilities"
+  },
+  "GNU Gzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gzip"
+  },
+  "GNU Indent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Indent (Unix)"
+  },
+  "GNU Wget": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wget"
+  },
+  "GNU Wget2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wget"
+  },
+  "GNU bc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bc (programming language)"
+  },
+  "GNU dc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dc (computer program)"
+  },
+  "GNU ed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Ed (text editor)"
+  },
+  "GNU less": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Less (Unix)"
+  },
+  "GNU make": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Make (software)"
+  },
+  "GNU netcat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netcat"
+  },
+  "GNU tar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "GNU troff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gddrescue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dd (Unix)"
+  },
+  "Geographic traceroute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "Geturl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Globally search a regular expression and print": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grep"
+  },
+  "Graphic traceroute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "Graphical traceroute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "Grepping": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grep"
+  },
+  "Gtar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Gzip compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gzip"
+  },
+  "Gzip encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gzip"
+  },
+  "Hold space": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sed"
+  },
+  "HttpGet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CURL"
+  },
+  "ICMP Echo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "ICMP Echo Request": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "ICMP echo reply": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "ICMP echo response": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "IO scheduling class": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "IP tracing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "Id dsa.pub": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ssh-keygen"
+  },
+  "Insmod": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modprobe"
+  },
+  "Ip address lookup": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WHOIS"
+  },
+  "Kdat": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Kill -9 -1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "Kill process": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kill (command)"
+  },
+  "LZMA Utils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XZ Utils"
+  },
+  "Lex programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lex (software)"
+  },
+  "Lex programming tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lex (software)"
+  },
+  "Libclang": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clang"
+  },
+  "Libiconv": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iconv"
+  },
+  "Linux Command: chown": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chown"
+  },
+  "Linux Command: tar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Linux manual page": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "List": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "List"
+  },
+  "List of GNU Core Utilities commands": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "GNU Core Utilities"
+  },
+  "Lroff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Troff"
+  },
+  "Lzm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Slax"
+  },
+  "M4 macro language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "M4 (computer language)"
+  },
+  "M4 macros": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "M4 (computer language)"
+  },
+  "M4 programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "M4 (computer language)"
+  },
+  "MAKEDIR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mkdir"
+  },
+  "Machine uptime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Uptime"
+  },
+  "Make directory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mkdir"
+  },
+  "Man file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "Man-db": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "Manpages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "Manual pages": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "Module-Init-Tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modprobe"
+  },
+  "Modutils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modprobe"
+  },
+  "More Utility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "More (command)"
+  },
+  "Mxtar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Name/Finger protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Netem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tc (Linux)"
+  },
+  "Netstat.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Netstat"
+  },
+  "Nice level": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "Niceness": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Niceness"
+  },
+  "Niceness level": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Nice (Unix)"
+  },
+  "Nine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to numerals"
+   ],
+   "redirect": true,
+   "to": "9"
+  },
+  "Nslookup.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nslookup"
+  },
+  "Ntalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Talk (software)"
+  },
+  "Packet Internet Groper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "Packet Internet Grouper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "Password file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Passwd"
+  },
+  "Password shadowing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Passwd"
+  },
+  "Patch file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Patch (Unix)"
+  },
+  "Patternspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sed"
+  },
+  "Pcre1grep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Grep"
+  },
+  "Pcre2grep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Grep"
+  },
+  "Phone": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from short names",
+    "Redirects from synonyms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Telephone"
+  },
+  "Ping utility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ping (networking utility)"
+  },
+  "Plan file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Finger (protocol)"
+  },
+  "Port 23": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Telnet"
+  },
+  "Portable archive exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pax (command)"
+  },
+  "Print wdir": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pwd"
+  },
+  "Printf format string": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Printf"
+  },
+  "Psroff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Troff"
+  },
+  "Qhois": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WHOIS"
+  },
+  "RFC 15": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from RFCs"
+   ],
+   "redirect": true,
+   "to": "Telnet"
+  },
+  "RFC 1952": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from RFCs"
+   ],
+   "redirect": true,
+   "to": "Gzip"
+  },
+  "RFC 8478": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 8878": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RWhois": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WHOIS"
+  },
+  "Ranlib": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ar (Unix)"
+  },
+  "Remote Shell, rsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Remote shell daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Remote Shell"
+  },
+  "Remove directory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rmdir"
+  },
+  "Rgrep": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Grep"
+  },
+  "Rm -fr /": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rm (Unix)"
+  },
+  "Rm -rf *": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rm (Unix)"
+  },
+  "Rm-star": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rm (Unix)"
+  },
+  "Rsh daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Remote Shell"
+  },
+  "Rsh remote shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Remote Shell"
+  },
+  "Rsh shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Remote Shell"
+  },
+  "Rshd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Remote Shell"
+  },
+  "Sed programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sed"
+  },
+  "Sha3sum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sha1sum"
+  },
+  "Shadow file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Passwd"
+  },
+  "Shadow password": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Passwd"
+  },
+  "Shadow passwords": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Passwd"
+  },
+  "Shadowed password": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Passwd"
+  },
+  "Shasum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sha1sum"
+  },
+  "Shellutils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Core Utilities"
+  },
+  "Sitename": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hostname"
+  },
+  "Spiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Spiff"
+  },
+  "Ssed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Standard text editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ed (text editor)"
+  },
+  "Star": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Star"
+  },
+  "Std::printf": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Printf"
+  },
+  "Super-sed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sed"
+  },
+  "System V Bourne Shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bourne shell"
+  },
+  "Tag files": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ctags"
+  },
+  "Tar gzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Tar.bz2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Tar.gz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Tar.xz": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Tarchive": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Tbl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Troff"
+  },
+  "Telecommunications Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Telnetd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Telnet"
+  },
+  "Textutils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Core Utilities"
+  },
+  "The standard text editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ed (text editor)"
+  },
+  "Top unix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Top (software)"
+  },
+  "Tracerout": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "Traceroute program": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "Tracert6": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "Tracerts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "UNIX Programmer's Manual": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "UNIX bc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UNIX dc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UNIX ed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UNIX find": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UNIX fortune": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fortune (Unix)"
+  },
+  "UNIX m4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UNIX manual": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "UNIX patch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UNIX time": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Unix time"
+  },
+  "UNIX which": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UNIX xargs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Unidiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Unified diff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Unified diff format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Unified format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Unipatch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Diff"
+  },
+  "Unix cal": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Unix dd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dd (Unix)"
+  },
+  "Unix mount command": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Unix talk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Talk (software)"
+  },
+  "Unix top": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Top (software)"
+  },
+  "Unix touch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Touch (command)"
+  },
+  "Urlget": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CURL"
+  },
+  "Ustar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "Vi editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vi (text editor)"
+  },
+  "Visual traceroute": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "VisualWget": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wget"
+  },
+  "WGetGUI": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wget"
+  },
+  "Whois database": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WHOIS"
+  },
+  "Whois lookup": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WHOIS"
+  },
+  "WinWGet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wget"
+  },
+  "X Window dump": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "XZ flaw": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "XZ Utils"
+  },
+  "Xwud": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Xwd"
+  },
+  "Yacc programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yacc"
+  },
+  "Ytalk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Talk (software)"
+  },
+  "archiver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from common nouns"
+   ],
+   "redirect": true,
+   "to": "Archive"
+  },
+  "basic calculator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "blake2sum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "change directory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cd (command)"
+  },
+  "change root": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "chroot jail": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chroot"
+  },
+  "csh.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ctags.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "desk calculator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Calculator"
+  },
+  "disk free": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Df (Unix)"
+  },
+  "domain information groper": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Dig (command)"
+  },
+  "ectags": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "file system check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "flex++": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flex (lexical analyzer generator)"
+  },
+  "flex.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gindent": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lex.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "libbzip2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "libcurl": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "CURL"
+  },
+  "libmagic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "File (command)"
+  },
+  "line printer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Line printer"
+  },
+  "manual page": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Man page"
+  },
+  "no hangup": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nodename": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hostname"
+  },
+  "octal dump": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "passwd utility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pkg-config": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pkg-config"
+  },
+  "portable archive interchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "process status": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Process state"
+  },
+  "set tty": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "strings utility": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "system activity reporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sar (Unix)"
+  },
+  "table of processes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tar archive": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "tar file": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tar (computing)"
+  },
+  "tarball": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tarball"
+  },
+  "tcsh": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tcsh"
+  },
+  "tr.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tracert": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traceroute"
+  },
+  "traffic control": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Traffic management"
+  },
+  "visual editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Visual editor"
+  },
+  "wireguard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WireGuard"
+  },
+  "yet another compiler of compilers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "zstandard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Zstd"
   }
  }
 }

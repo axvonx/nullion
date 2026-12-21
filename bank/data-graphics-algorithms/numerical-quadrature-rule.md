@@ -3,7 +3,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 > Any named rule or method for approximating a definite integral numerically from function samples.
 
 ## Off-by-one
-- trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule (auto)
+- trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule | Composite trapezoid method | Composite trapezium rule | Composite Trapezoid Rule (auto)
 - Rectangle rule | left Riemann sum | right Riemann sum (auto)
 - Riemann sum (auto)
 
@@ -13,13 +13,13 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 
 ## Null pointer exception
 - Gauss–Legendre quadrature | Gauss-Legendre quadrature | Gauss–Legendre | Legendre quadrature (auto)
-- Simpson's rule | Simpson rule | Simpson's | Simpson quadrature | Simpson's 1/3 rule | Composite Simpson's rule (auto)
+- Simpson's rule | Simpson rule | Simpson's | Simpson quadrature | Simpson's 1/3 rule | Composite Simpson's rule | Simpson formula | Simpson's formula | Simpson's formulas | Simpson formulas (auto)
 - Romberg integration | Romberg method | Romberg quadrature | Romberg (auto)
 - midpoint rule | midpoint rectangle rule | midpoint quadrature (auto)
-- Gaussian quadrature | Gauss quadrature (auto)
+- Gaussian quadrature | Gauss quadrature | Gaussian integration | Gaussian numerical integration (auto)
 
 ## Memory leak
-- Adaptive Simpson's method (auto)
+- Adaptive Simpson's method | Adaptive Simpson quadrature (auto)
 - Romberg's method (auto)
 
 ## Race condition
@@ -35,7 +35,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - sinh–sinh quadrature | sinh-sinh quadrature (auto)
 - Ooura Fourier integral quadrature | Ooura (auto)
 - Filon quadrature | Filon's method (auto)
-- Clenshaw-Curtis | Clenshaw–Curtis quadrature (auto)
+- Clenshaw-Curtis | Clenshaw–Curtis quadrature | Clenshaw-Curtis integration (auto)
 - Genz–Keister rule | Genz–Keister quadrature (auto)
 - Gauss–Patterson rules | Gauss–Patterson quadrature (auto)
 - Stroud cube rules (auto)
@@ -58,12 +58,12 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Niederreiter–Xing sequence (auto)
 - Kronecker sequence (auto)
 - Filon–Clenshaw–Curtis quadrature (auto)
-- Gauss–Hermite quadrature | Gauss-Hermite quadrature | Gauss–Hermite | Hermite quadrature (auto)
+- Gauss–Hermite quadrature | Gauss-Hermite quadrature | Gauss–Hermite | Hermite quadrature | Hermite-Gauss Quadrature (auto)
 - Gauss–Laguerre quadrature | Gauss-Laguerre quadrature | Gauss–Laguerre | Laguerre quadrature (auto)
 - Gauss–Kronrod | Gauss-Kronrod | Gauss–Kronrod quadrature | Kronrod (auto)
-- Simpson's 3/8 rule (auto)
+- Simpson's 3/8 rule | Simpson's three-eighths rule (auto)
 - Gauss–Chebyshev quadrature (auto)
-- Newton–Cotes formulas | Newton–Cotes quadrature | Newton–Cotes rules (auto)
+- Newton–Cotes formulas | Newton–Cotes quadrature | Newton–Cotes rules | Newton and Cotes formulas | Newton–Cotes formulae (auto)
 - Gregory's rule (auto)
 - Gauss–Jacobi quadrature | Gauss-Jacobi quadrature (auto)
 - Boole's rule (auto)

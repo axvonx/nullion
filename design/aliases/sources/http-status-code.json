@@ -1,0 +1,1579 @@
+{
+ "articles": {
+  "HTTP 301": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "On the World Wide Web, <b>HTTP 301</b>, or <b>301 Moved Permanently</b>, is the HTTP status code used for permanent redirecting. It means that links or records to this URL should be updated to the destination provided in the Location field of the server response. The 301 redirect is considered a best practice for upgrading users from HTTP to HTTPS.",
+   "missing": false,
+   "qid": "Q4119183",
+   "redirects": {},
+   "title": "HTTP 301",
+   "wikidata": [
+    "HTTP 301"
+   ]
+  },
+  "HTTP 302": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "This article lists standard and notable non-standard HTTP response status codes. Standardized codes are defined by IETF as documented in Request for Comments (RFC) publications and maintained by the IANA. Other, non-standard values are used by various servers. The descriptive text after the numeric code – the <i>reason phrase</i> – is shown here with typical value, but in practice, can be different or omitted.",
+   "missing": false,
+   "qid": "Q1123288",
+   "redirects": {
+    "100 Continue": [
+     "Redirects to embedded anchors"
+    ],
+    "101 Switching Protocols": [
+     "Redirects to embedded anchors"
+    ],
+    "102 Processing": [
+     "Redirects to embedded anchors"
+    ],
+    "103 Early Hints": [
+     "Redirects to list entries"
+    ],
+    "200 OK": [
+     "Redirects to embedded anchors"
+    ],
+    "200 error": [],
+    "201 Created": [
+     "Redirects to embedded anchors"
+    ],
+    "202 Accepted": [
+     "Redirects to embedded anchors"
+    ],
+    "203 Non-Authoritative Information": [
+     "Redirects to embedded anchors"
+    ],
+    "204 No Content": [
+     "Redirects to embedded anchors"
+    ],
+    "205 Reset Content": [
+     "Redirects to embedded anchors"
+    ],
+    "207 Multi-Status": [
+     "Redirects to embedded anchors"
+    ],
+    "208 Already Reported": [
+     "Redirects to list entries"
+    ],
+    "226 IM Used": [
+     "Redirects to list entries"
+    ],
+    "300 Multiple Choices": [
+     "Redirects to embedded anchors"
+    ],
+    "301 Moved Permanently": [],
+    "301 Redirects": [],
+    "301 error": [],
+    "301 redirect": [],
+    "302 Found": [],
+    "302 redirect": [],
+    "303 See Other": [],
+    "304 Not Modified": [
+     "Redirects to embedded anchors"
+    ],
+    "305 Use Proxy": [
+     "Redirects to embedded anchors"
+    ],
+    "306 Switch Proxy": [
+     "Redirects to embedded anchors"
+    ],
+    "307 Temporary Redirect": [
+     "Redirects to embedded anchors"
+    ],
+    "308 Permanent Redirect": [
+     "Redirects to list entries"
+    ],
+    "400 Bad Request": [
+     "Redirects to embedded anchors"
+    ],
+    "400 error": [],
+    "401 Unauthorized": [
+     "Redirects to embedded anchors"
+    ],
+    "401 error": [
+     "Redirects to sections"
+    ],
+    "402 Payment Required": [
+     "Redirects from related words"
+    ],
+    "403 (error code)": [
+     "Redirects from predictable disambiguation",
+     "Redirects from short names"
+    ],
+    "403 (error)": [
+     "Redirects from predictable disambiguation",
+     "Redirects from short names"
+    ],
+    "403 error": [],
+    "405 (HTTP status code)": [],
+    "405 Method Not Allowed": [
+     "Redirects to embedded anchors"
+    ],
+    "405 error": [],
+    "406 Not Acceptable": [
+     "Redirects to embedded anchors"
+    ],
+    "407 Proxy Authentication Required": [
+     "Redirects to embedded anchors"
+    ],
+    "408 Request Timeout": [
+     "Redirects to embedded anchors"
+    ],
+    "409 Conflict": [
+     "Redirects to embedded anchors"
+    ],
+    "410 Gone": [
+     "Redirects to embedded anchors"
+    ],
+    "410 error": [],
+    "411 Length Required": [
+     "Redirects to embedded anchors"
+    ],
+    "412 Precondition Failed": [
+     "Redirects to embedded anchors"
+    ],
+    "413 Payload Too Large": [
+     "Redirects to list entries"
+    ],
+    "413 Request Entity Too Large": [
+     "Redirects to embedded anchors"
+    ],
+    "414 Request-URI Too Long": [
+     "Redirects to embedded anchors"
+    ],
+    "414 URI Too Long": [
+     "Redirects to list entries"
+    ],
+    "415 Unsupported Media Type": [
+     "Redirects to embedded anchors"
+    ],
+    "416 Range Not Satisfiable": [
+     "Redirects to list entries"
+    ],
+    "417 Expectation Failed": [
+     "Redirects to embedded anchors"
+    ],
+    "421 Misdirected Request": [
+     "Redirects to list entries"
+    ],
+    "422 Unprocessable Entity": [
+     "Redirects to embedded anchors"
+    ],
+    "423 Locked": [
+     "Redirects to embedded anchors"
+    ],
+    "424 Failed Dependency": [
+     "Redirects to embedded anchors"
+    ],
+    "425 Too Early": [
+     "Redirects to list entries"
+    ],
+    "425 Unordered Collection": [
+     "Redirects to embedded anchors"
+    ],
+    "426 Upgrade Required": [
+     "Redirects to embedded anchors"
+    ],
+    "428 Precondition Required": [
+     "Redirects to list entries"
+    ],
+    "429 Too Many Requests": [
+     "Redirects to list entries"
+    ],
+    "431 Request Header Fields Too Large": [
+     "Redirects to list entries"
+    ],
+    "449 Retry With": [
+     "Redirects to embedded anchors"
+    ],
+    "500 ISE": [
+     "Redirects to embedded anchors"
+    ],
+    "500 Internal Server Error": [
+     "Redirects to embedded anchors"
+    ],
+    "500 error": [
+     "Redirects to sections"
+    ],
+    "500.shtml": [
+     "Redirects to sections"
+    ],
+    "501 Not Implemented": [
+     "Redirects to embedded anchors"
+    ],
+    "502 Bad Gateway": [
+     "Redirects from related words"
+    ],
+    "502 error": [],
+    "503 Service Unavailable": [
+     "Redirects to embedded anchors"
+    ],
+    "503 error": [
+     "Redirects to sections"
+    ],
+    "504 Gateway Timeout": [
+     "Redirects to embedded anchors"
+    ],
+    "504 error": [
+     "Redirects to sections"
+    ],
+    "505 HTTP Version Not Supported": [
+     "Redirects to embedded anchors"
+    ],
+    "506 Variant Also Negotiates": [
+     "Redirects to embedded anchors"
+    ],
+    "507 Insufficient Storage": [
+     "Redirects to embedded anchors"
+    ],
+    "508 Loop Detected": [
+     "Redirects to list entries"
+    ],
+    "509 Bandwidth Limit Exceeded": [
+     "Redirects to embedded anchors"
+    ],
+    "510 Not Extended": [
+     "Redirects to embedded anchors"
+    ],
+    "511 Network Authentication Required": [
+     "Redirects to list entries"
+    ],
+    "Access forbidden": [],
+    "Access forbidden!": [],
+    "Bad Gateway": [
+     "Redirects from alternative names"
+    ],
+    "Bad Request": [
+     "Redirects to sections"
+    ],
+    "Bad gateway": [],
+    "ERROR 502": [
+     "Redirects from miscapitalisations"
+    ],
+    "Error 401": [
+     "Redirects to sections"
+    ],
+    "Error 403": [
+     "Redirects from alternative names"
+    ],
+    "Error 410": [
+     "Redirects to sections"
+    ],
+    "Error 413": [
+     "Redirects to sections"
+    ],
+    "Error 500": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Error 503": [
+     "Redirects to sections"
+    ],
+    "Error 504": [
+     "Redirects to list entries"
+    ],
+    "Error 522": [],
+    "Error code 403": [],
+    "HTTP 100": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 101": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 102": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 103": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 200": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 201": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 202": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 203": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 204": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 205": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 206": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 207": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 208": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 226": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 300": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 302": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "HTTP 303": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "HTTP 304": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 305": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 306": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 307": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "HTTP 308": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 400": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 401": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 402": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 405": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 406": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 407": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 408": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 409": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "HTTP 410": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 411": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 412": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 413": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 414": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 415": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 416": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 417": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 421": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 422": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 423": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 424": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 425": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 426": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 428": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 429": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 431": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 449": [
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 500": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors",
+     "Redirects to sections"
+    ],
+    "HTTP 501": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 502": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 502 Bad Gateway": [
+     "Redirects from long names"
+    ],
+    "HTTP 503": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 504": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 505": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 506": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 507": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 508": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 509": [
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 510": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 511": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 520": [
+     "Redirects to list entries"
+    ],
+    "HTTP Error codes": [],
+    "HTTP Errors": [],
+    "HTTP Status": [],
+    "HTTP Status 500": [],
+    "HTTP client errors": [],
+    "HTTP code": [],
+    "HTTP codes": [],
+    "HTTP error": [],
+    "HTTP error 405": [],
+    "HTTP error code": [],
+    "HTTP error codes": [],
+    "HTTP errors": [],
+    "HTTP repnonse codes": [],
+    "HTTP response code": [],
+    "HTTP response codes": [],
+    "HTTP return codes": [],
+    "HTTP server codes": [],
+    "HTTP server errors": [],
+    "HTTP status": [],
+    "HTTP status codes": [
+     "Redirects from list topics"
+    ],
+    "HTTP statuses": [],
+    "HTTP success codes": [],
+    "Html error codes": [
+     "Redirects from incorrect names"
+    ],
+    "Http 502": [
+     "Redirects from miscapitalisations"
+    ],
+    "Http codes": [],
+    "Http error": [],
+    "Http error code": [],
+    "Http error codes": [],
+    "Http return codes": [],
+    "Http server codes": [],
+    "Http status code": [
+     "Redirects from list topics",
+     "Redirects from miscapitalisations"
+    ],
+    "Http status codes": [
+     "Redirects from list topics",
+     "Redirects from miscapitalisations"
+    ],
+    "Http status error codes": [],
+    "Http success codes": [],
+    "HyperText Transfer Protocol status code": [],
+    "Internal Server Error": [],
+    "Internal server error": [],
+    "List of HTTP error codes": [],
+    "List of HTTP response codes": [],
+    "List of http codes": [],
+    "List of http status codes": [
+     "Redirects from other capitalisations"
+    ],
+    "Moved Permanently": [],
+    "Payment Required": [],
+    "See Other": [],
+    "Service Unavailable": [],
+    "Web browser codes": [],
+    "Web error codes": [],
+    "Web server codes": []
+   },
+   "title": "List of HTTP status codes",
+   "wikidata": []
+  },
+  "HTTP 303": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "This article lists standard and notable non-standard HTTP response status codes. Standardized codes are defined by IETF as documented in Request for Comments (RFC) publications and maintained by the IANA. Other, non-standard values are used by various servers. The descriptive text after the numeric code – the <i>reason phrase</i> – is shown here with typical value, but in practice, can be different or omitted.",
+   "missing": false,
+   "qid": "Q1123288",
+   "redirects": {
+    "100 Continue": [
+     "Redirects to embedded anchors"
+    ],
+    "101 Switching Protocols": [
+     "Redirects to embedded anchors"
+    ],
+    "102 Processing": [
+     "Redirects to embedded anchors"
+    ],
+    "103 Early Hints": [
+     "Redirects to list entries"
+    ],
+    "200 OK": [
+     "Redirects to embedded anchors"
+    ],
+    "200 error": [],
+    "201 Created": [
+     "Redirects to embedded anchors"
+    ],
+    "202 Accepted": [
+     "Redirects to embedded anchors"
+    ],
+    "203 Non-Authoritative Information": [
+     "Redirects to embedded anchors"
+    ],
+    "204 No Content": [
+     "Redirects to embedded anchors"
+    ],
+    "205 Reset Content": [
+     "Redirects to embedded anchors"
+    ],
+    "207 Multi-Status": [
+     "Redirects to embedded anchors"
+    ],
+    "208 Already Reported": [
+     "Redirects to list entries"
+    ],
+    "226 IM Used": [
+     "Redirects to list entries"
+    ],
+    "300 Multiple Choices": [
+     "Redirects to embedded anchors"
+    ],
+    "301 Moved Permanently": [],
+    "301 Redirects": [],
+    "301 error": [],
+    "301 redirect": [],
+    "302 Found": [],
+    "302 redirect": [],
+    "303 See Other": [],
+    "304 Not Modified": [
+     "Redirects to embedded anchors"
+    ],
+    "305 Use Proxy": [
+     "Redirects to embedded anchors"
+    ],
+    "306 Switch Proxy": [
+     "Redirects to embedded anchors"
+    ],
+    "307 Temporary Redirect": [
+     "Redirects to embedded anchors"
+    ],
+    "308 Permanent Redirect": [
+     "Redirects to list entries"
+    ],
+    "400 Bad Request": [
+     "Redirects to embedded anchors"
+    ],
+    "400 error": [],
+    "401 Unauthorized": [
+     "Redirects to embedded anchors"
+    ],
+    "401 error": [
+     "Redirects to sections"
+    ],
+    "402 Payment Required": [
+     "Redirects from related words"
+    ],
+    "403 (error code)": [
+     "Redirects from predictable disambiguation",
+     "Redirects from short names"
+    ],
+    "403 (error)": [
+     "Redirects from predictable disambiguation",
+     "Redirects from short names"
+    ],
+    "403 error": [],
+    "405 (HTTP status code)": [],
+    "405 Method Not Allowed": [
+     "Redirects to embedded anchors"
+    ],
+    "405 error": [],
+    "406 Not Acceptable": [
+     "Redirects to embedded anchors"
+    ],
+    "407 Proxy Authentication Required": [
+     "Redirects to embedded anchors"
+    ],
+    "408 Request Timeout": [
+     "Redirects to embedded anchors"
+    ],
+    "409 Conflict": [
+     "Redirects to embedded anchors"
+    ],
+    "410 Gone": [
+     "Redirects to embedded anchors"
+    ],
+    "410 error": [],
+    "411 Length Required": [
+     "Redirects to embedded anchors"
+    ],
+    "412 Precondition Failed": [
+     "Redirects to embedded anchors"
+    ],
+    "413 Payload Too Large": [
+     "Redirects to list entries"
+    ],
+    "413 Request Entity Too Large": [
+     "Redirects to embedded anchors"
+    ],
+    "414 Request-URI Too Long": [
+     "Redirects to embedded anchors"
+    ],
+    "414 URI Too Long": [
+     "Redirects to list entries"
+    ],
+    "415 Unsupported Media Type": [
+     "Redirects to embedded anchors"
+    ],
+    "416 Range Not Satisfiable": [
+     "Redirects to list entries"
+    ],
+    "417 Expectation Failed": [
+     "Redirects to embedded anchors"
+    ],
+    "421 Misdirected Request": [
+     "Redirects to list entries"
+    ],
+    "422 Unprocessable Entity": [
+     "Redirects to embedded anchors"
+    ],
+    "423 Locked": [
+     "Redirects to embedded anchors"
+    ],
+    "424 Failed Dependency": [
+     "Redirects to embedded anchors"
+    ],
+    "425 Too Early": [
+     "Redirects to list entries"
+    ],
+    "425 Unordered Collection": [
+     "Redirects to embedded anchors"
+    ],
+    "426 Upgrade Required": [
+     "Redirects to embedded anchors"
+    ],
+    "428 Precondition Required": [
+     "Redirects to list entries"
+    ],
+    "429 Too Many Requests": [
+     "Redirects to list entries"
+    ],
+    "431 Request Header Fields Too Large": [
+     "Redirects to list entries"
+    ],
+    "449 Retry With": [
+     "Redirects to embedded anchors"
+    ],
+    "500 ISE": [
+     "Redirects to embedded anchors"
+    ],
+    "500 Internal Server Error": [
+     "Redirects to embedded anchors"
+    ],
+    "500 error": [
+     "Redirects to sections"
+    ],
+    "500.shtml": [
+     "Redirects to sections"
+    ],
+    "501 Not Implemented": [
+     "Redirects to embedded anchors"
+    ],
+    "502 Bad Gateway": [
+     "Redirects from related words"
+    ],
+    "502 error": [],
+    "503 Service Unavailable": [
+     "Redirects to embedded anchors"
+    ],
+    "503 error": [
+     "Redirects to sections"
+    ],
+    "504 Gateway Timeout": [
+     "Redirects to embedded anchors"
+    ],
+    "504 error": [
+     "Redirects to sections"
+    ],
+    "505 HTTP Version Not Supported": [
+     "Redirects to embedded anchors"
+    ],
+    "506 Variant Also Negotiates": [
+     "Redirects to embedded anchors"
+    ],
+    "507 Insufficient Storage": [
+     "Redirects to embedded anchors"
+    ],
+    "508 Loop Detected": [
+     "Redirects to list entries"
+    ],
+    "509 Bandwidth Limit Exceeded": [
+     "Redirects to embedded anchors"
+    ],
+    "510 Not Extended": [
+     "Redirects to embedded anchors"
+    ],
+    "511 Network Authentication Required": [
+     "Redirects to list entries"
+    ],
+    "Access forbidden": [],
+    "Access forbidden!": [],
+    "Bad Gateway": [
+     "Redirects from alternative names"
+    ],
+    "Bad Request": [
+     "Redirects to sections"
+    ],
+    "Bad gateway": [],
+    "ERROR 502": [
+     "Redirects from miscapitalisations"
+    ],
+    "Error 401": [
+     "Redirects to sections"
+    ],
+    "Error 403": [
+     "Redirects from alternative names"
+    ],
+    "Error 410": [
+     "Redirects to sections"
+    ],
+    "Error 413": [
+     "Redirects to sections"
+    ],
+    "Error 500": [
+     "Redirects to list entries",
+     "Redirects to sections"
+    ],
+    "Error 503": [
+     "Redirects to sections"
+    ],
+    "Error 504": [
+     "Redirects to list entries"
+    ],
+    "Error 522": [],
+    "Error code 403": [],
+    "HTTP 100": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 101": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 102": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 103": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 200": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 201": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 202": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 203": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 204": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 205": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 206": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 207": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 208": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 226": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 300": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 302": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "HTTP 303": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "HTTP 304": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 305": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 306": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 307": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "HTTP 308": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 400": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 401": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 402": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 405": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 406": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 407": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 408": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 409": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors",
+     "Redirects to list entries"
+    ],
+    "HTTP 410": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 411": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 412": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 413": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 414": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 415": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 416": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 417": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 421": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 422": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 423": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 424": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 425": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 426": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 428": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 429": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 431": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 449": [
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 500": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors",
+     "Redirects to sections"
+    ],
+    "HTTP 501": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 502": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 502 Bad Gateway": [
+     "Redirects from long names"
+    ],
+    "HTTP 503": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 504": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 505": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 506": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 507": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 508": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 509": [
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 510": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 511": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from codes",
+     "Redirects to embedded anchors"
+    ],
+    "HTTP 520": [
+     "Redirects to list entries"
+    ],
+    "HTTP Error codes": [],
+    "HTTP Errors": [],
+    "HTTP Status": [],
+    "HTTP Status 500": [],
+    "HTTP client errors": [],
+    "HTTP code": [],
+    "HTTP codes": [],
+    "HTTP error": [],
+    "HTTP error 405": [],
+    "HTTP error code": [],
+    "HTTP error codes": [],
+    "HTTP errors": [],
+    "HTTP repnonse codes": [],
+    "HTTP response code": [],
+    "HTTP response codes": [],
+    "HTTP return codes": [],
+    "HTTP server codes": [],
+    "HTTP server errors": [],
+    "HTTP status": [],
+    "HTTP status codes": [
+     "Redirects from list topics"
+    ],
+    "HTTP statuses": [],
+    "HTTP success codes": [],
+    "Html error codes": [
+     "Redirects from incorrect names"
+    ],
+    "Http 502": [
+     "Redirects from miscapitalisations"
+    ],
+    "Http codes": [],
+    "Http error": [],
+    "Http error code": [],
+    "Http error codes": [],
+    "Http return codes": [],
+    "Http server codes": [],
+    "Http status code": [
+     "Redirects from list topics",
+     "Redirects from miscapitalisations"
+    ],
+    "Http status codes": [
+     "Redirects from list topics",
+     "Redirects from miscapitalisations"
+    ],
+    "Http status error codes": [],
+    "Http success codes": [],
+    "HyperText Transfer Protocol status code": [],
+    "Internal Server Error": [],
+    "Internal server error": [],
+    "List of HTTP error codes": [],
+    "List of HTTP response codes": [],
+    "List of http codes": [],
+    "List of http status codes": [
+     "Redirects from other capitalisations"
+    ],
+    "Moved Permanently": [],
+    "Payment Required": [],
+    "See Other": [],
+    "Service Unavailable": [],
+    "Web browser codes": [],
+    "Web error codes": [],
+    "Web server codes": []
+   },
+   "title": "List of HTTP status codes",
+   "wikidata": []
+  },
+  "HTTP 403": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>HTTP 403</b> is an HTTP status code meaning access to the requested resource is forbidden. The server understood the request, but will not fulfill it, even if it was correct.",
+   "missing": false,
+   "qid": "Q1138586",
+   "redirects": {
+    "403 Error": [],
+    "403 Forbidden": [
+     "Redirects from related words"
+    ],
+    "403 forbidden": [
+     "Redirects from related words"
+    ],
+    "Forbidden you do not have permission to access on this server": []
+   },
+   "title": "HTTP 403",
+   "wikidata": [
+    "Forbidden"
+   ]
+  },
+  "HTTP 404": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In HTTP, the <b>404</b> HTTP status code indicates that a web client (i.e. browser) was able to communicate with a server, but the server could not provide the requested resource. The server may not have the resource or it may not wish to disclose whether it has the resource. The code is often associated with response reason <i>Not Found</i> and is often referred to as <i>page not found</i> or <i>file not found</i>.",
+   "missing": false,
+   "qid": "Q404",
+   "redirects": {
+    "404 (domain)": [],
+    "404 (error code)": [
+     "Redirects from predictable disambiguation",
+     "Redirects from short names"
+    ],
+    "404 (error message)": [],
+    "404 (error)": [
+     "Redirects from other disambiguation"
+    ],
+    "404 Error": [],
+    "404 File Not Found": [],
+    "404 HTTP status code": [
+     "Redirects from modifications"
+    ],
+    "404 Not Found": [],
+    "404 Object Not Found": [],
+    "404 Page Not Found": [],
+    "404 error": [],
+    "404 errors": [
+     "Redirects from alternative names"
+    ],
+    "404 not found": [],
+    "404 page": [
+     "Redirects to sections"
+    ],
+    "404.php": [
+     "Redirects from related words"
+    ],
+    "Custom error page": [],
+    "Custom error pages": [
+     "Redirects to sections"
+    ],
+    "ERROR 404": [],
+    "Error 404": [],
+    "Error404": [],
+    "Error404 PageNotFound": [],
+    "HTTP 404 Page not found": [
+     "Redirects from long names"
+    ],
+    "HTTP 404 page not found": [
+     "Redirects from long names"
+    ],
+    "HTTP/1.0 404 Object Not Found": [],
+    "HTTP404": [],
+    "Http 404": [
+     "Redirects from other capitalisations"
+    ],
+    "No result found": [],
+    "Not Found": [],
+    "Page Not Found": [],
+    "Page not found": [],
+    "Server not found": [
+     "Redirects from phrases"
+    ],
+    "Soft 404": [
+     "Redirects to sections"
+    ],
+    "Soft 404s": []
+   },
+   "title": "HTTP 404",
+   "wikidata": [
+    "404 response code",
+    "error 404",
+    "HTTP 404 Not Found",
+    "Not Found",
+    "404 error",
+    "404 code",
+    "404 response"
+   ]
+  },
+  "HTTP 451": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In HTTP, <b>HTTP 451 Unavailable For Legal Reasons</b> is a response status code that indicates that a request cannot be satisfied for legal reasons, such as a web page censored by a government. The code value refers to Ray Bradbury's 1953 dystopian novel <i>Fahrenheit 451</i>, in which books are outlawed. 451 provides more information than HTTP 403, which is often used for the same purpose. This status code is currently a proposed standard in RFC 7725, which updated the IANA HTTP Status Codes Registry to include 451.",
+   "missing": false,
+   "qid": "Q17055519",
+   "redirects": {
+    "451 Unavailable For Legal Reasons": [],
+    "451 error": [],
+    "Error 451": [],
+    "HTTP ERROR 451": [],
+    "Unavailable For Legal Reasons": [],
+    "Unavailable for Legal Reasons": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "HTTP 451",
+   "wikidata": [
+    "Unavailable For Legal Reasons",
+    "HTTP 451",
+    "HTTP 451 Unavailable For Legal Reasons",
+    "HTTP error 451",
+    "error 451"
+   ]
+  }
+ },
+ "names": {
+  "403 Error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 403"
+  },
+  "404 File Not Found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "404 Object Not Found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "404 Page Not Found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "404 error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "404 errors": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "404 response": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "404 response code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "451 error": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 451"
+  },
+  "Custom error page": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "Error404 PageNotFound": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "Forbidden you do not have permission to access on this server": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 403"
+  },
+  "HTTP 404 Not Found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HTTP 404 page not found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "HTTP 451 Unavailable For Legal Reasons": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HTTP error 451": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HTTP/1.0 404 Object Not Found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "I am a teapot": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "No result found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "Page Not Found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "Server not found": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from phrases"
+   ],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "Soft 404s": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "error 404": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 404"
+  },
+  "error 451": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP 451"
+  }
+ }
+}

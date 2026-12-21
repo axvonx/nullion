@@ -1,5 +1,115 @@
 {
  "articles": {
+  ".NET Reflector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>.NET Reflector</b> is a class browser, decompiler and static analyzer for software created with .NET Framework, originally written by Lutz Roeder. MSDN Magazine named it as one of the Ten Must-Have utilities for developers, and Scott Hanselman listed it as part of his \"Big Ten Life and Work-Changing Utilities\".",
+   "missing": false,
+   "qid": "Q158836",
+   "redirects": {
+    ".NET reflector": [
+     "Redirects from other capitalisations"
+    ],
+    "Lutz Roeder": []
+   },
+   "title": ".NET Reflector",
+   "wikidata": []
+  },
+  "Binary Ninja": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Binary Ninja</b> is a reverse-engineering platform developed by Vector 35 Inc. It allows users to disassemble a binary file and visualize the disassembly in both linear and graph-based views. The software performs automated, in-depth code analysis, generating information that helps to analyze a binary. It lifts assembly instructions into intermediate languages, generating decompiled code.",
+   "missing": false,
+   "qid": "Q97738360",
+   "redirects": {},
+   "title": "Binary Ninja",
+   "wikidata": [
+    "binja"
+   ]
+  },
+  "GNU Binutils": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>GNU Binary Utilities</b>, or <span><b>binutils</b></span>, is a collection of programming tools maintained by the GNU Project for working with executable code including assembly, linking and many other development operations.",
+   "missing": false,
+   "qid": "Q1144975",
+   "redirects": {
+    "Binutils": [],
+    "Elfedit": [],
+    "GNU Binary Utilities": [],
+    "GNU binary utils": [],
+    "GNU binutils": [
+     "Redirects from other capitalisations"
+    ],
+    "Libelf": [],
+    "Objcopy": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "GNU Binutils",
+   "wikidata": [
+    "binutils",
+    "GNU Binary Utilities",
+    "Binutils"
+   ]
+  },
+  "Ghidra": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ghidra</b> (<span></span> <i title=\"English pronunciation respelling\">GEE-druh</i>) is a free and open source reverse engineering tool developed by the National Security Agency (NSA) of the United States. The binaries were released at the RSA Conference in March 2019; the source code was published one month later on GitHub.",
+   "missing": false,
+   "qid": "Q61983083",
+   "redirects": {
+    "Ghidra (software)": [],
+    "Ghidra-sre.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Ghidra",
+   "wikidata": []
+  },
+  "IDA Pro": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Interactive Disassembler</b> (<b>IDA</b>) is a disassembler for computer software which generates assembly language source code from machine-executable code. It supports a variety of executable formats for different processors and operating systems. It can also be used as a debugger for Windows PE, Mac OS X Mach-O, and Linux ELF executables. A decompiler plug-in, which generates a high level, C source code-like representation of the analysed program, is available at extra cost.",
+   "missing": false,
+   "qid": "Q657224",
+   "redirects": {
+    "Hex-Rays": [],
+    "IDA Pro": [],
+    "Ida pro": []
+   },
+   "title": "Interactive Disassembler",
+   "wikidata": [
+    "IDA"
+   ]
+  },
+  "JEB decompiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JEB</b> is a disassembler and decompiler software for Android applications and native machine code. It decompiles Dalvik bytecode to Java source code, and x86, ARM, RISC-V, and other machine code to C source code. The assembly and source outputs are interactive and can be refactored. Users can also write their own scripts and plugins to extend JEB functionality.",
+   "missing": false,
+   "qid": "Q16973367",
+   "redirects": {
+    "JEB Decompiler": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "JEB decompiler",
+   "wikidata": []
+  },
+  "Mocha (decompiler)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mocha</b> is a Java decompiler, which allows programmers to translate a program's bytecode into source code.",
+   "missing": false,
+   "qid": "Q6887527",
+   "redirects": {
+    "Hanpeter van Vliet": []
+   },
+   "title": "Mocha (decompiler)",
+   "wikidata": []
+  },
   "OllyDbg": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -16,12 +126,61 @@
   }
  },
  "names": {
+  "BCV": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BCV"
+  },
+  "Bitdefender disassembler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hanpeter van Vliet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mocha (decompiler)"
+  },
+  "Lutz Roeder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": ".NET Reflector"
+  },
   "OllyDbg": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": "OllyDbg"
+  },
+  "REC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "REC"
+  },
+  "Red Gate Reflector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "libudis86": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

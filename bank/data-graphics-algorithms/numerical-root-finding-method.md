@@ -3,20 +3,20 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 > Any named iterative method for finding roots of scalar equations or polynomials.
 
 ## Off-by-one
-- Newton's method | Newton-Raphson method | Newton-Raphson | Newton's iteration (auto)
+- Newton's method | Newton-Raphson method | Newton-Raphson | Newton's iteration | Newton iteration | Newton-Raphson iteration | Raphson Method | Raphson's Method | The Raphson method | Newton's method for finding a root | Newton-Raphson formula | Newton iterations (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- bisection method | bisection | bisection algorithm | interval halving (auto)
+- bisection method | bisection | bisection algorithm | interval halving | binary search method | dichotomy method | Bisection search | Interval bisection | Method of bisection | Bolzano bisection (auto)
 - secant method | secant | secant iteration (auto)
-- fixed-point iteration | fixed-point method (auto)
+- fixed-point iteration | fixed-point method | Fixpoint iteration (auto)
 
 ## Memory leak
 - Quasi-Newton methods (auto)
 
 ## Race condition
-- Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin (auto)
+- Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin | Van Wijngaarden–Dekker–Brent method (auto)
 - Householder's methods (auto)
 
 ## Heisenbug
@@ -24,7 +24,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Lehmer–Schur algorithm | Lehmer–Schur method (auto)
 - Graeffe's method | Dandelin–Graeffe method | root-squaring method | Lobachevsky method | Lobachevsky (auto)
 - Bernoulli's method (auto)
-- Sidi's generalized secant method (auto)
+- Sidi's generalized secant method | Sidi's method (auto)
 - ITP method | Interpolate, Truncate and Project method (auto)
 - Wilf's global bisection algorithm (auto)
 - Schröder's method | Schroeder's method (auto)
@@ -43,16 +43,16 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Hansen–Sengupta method (auto)
 - Bus–Dekker method (auto)
 - Samanskii's method (auto)
-- false position method | Regula falsi | falsepos | false position | method of false position (auto)
+- false position method | Regula falsi | falsepos | false position | method of false position | method of false assumption | single false position method | method of single false position | method of single false assumption | Rule of false position (auto)
 - Ridders' method | Ridders' algorithm (auto)
 - Muller's method | Muller method | Muller's iteration | Mueller's method (auto)
 - Steffensen's method | Steffenson | Steffensen method | Steffensen's iteration (auto)
 - Illinois algorithm | Illinois method | modified regula falsi (auto)
 - Halley's method | Halley method | Halley's iteration (auto)
-- Aberth method | Ehrlich–Aberth method (auto)
+- Aberth method | Ehrlich–Aberth method | Aberth–Ehrlich method (auto)
 - Bairstow's method (auto)
-- quasi-Newton method | quasi-Newton (auto)
-- Newton's method for systems (auto)
+- quasi-Newton method | quasi-Newton | Variable metric methods | Variable metric method | Variable-metric (auto)
+- Newton's method for systems | Newton–Raphson method for systems (auto)
 - Chandrupatla's method (auto)
 - Broyden's method | broyden (auto)
 - Powell's dogleg method | dogleg | Powell's hybrid method (auto)
@@ -61,7 +61,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Anderson acceleration | Anderson mixing (auto)
 - TOMS 748 | Algorithm 748 | ACM TOMS 748 (auto)
 - Chebyshev's method (auto)
-- Aitken's delta-squared process | Aitken's Δ² process | Aitken acceleration (auto)
+- Aitken's delta-squared process | Aitken's Δ² process | Aitken acceleration | Aitken extrapolation | Aitken delta-squared process | Aitken process | Aitken method | Aitken's method (auto)
 - Ostrowski's method (auto)
 - Anderson–Björck method (auto)
 - Dekker's method (auto)
@@ -69,7 +69,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Halley's method for systems (auto)
 - Laguerre's method (auto)
 - Durand–Kerner method | Weierstrass method | Weierstrass–Durand–Kerner method (auto)
-- Jenkins–Traub algorithm | Jenkins-Traub (auto)
+- Jenkins–Traub algorithm | Jenkins-Traub | Jenkins–Traub algorithm for polynomial zeros (auto)
 - Pegasus method | Pegasus algorithm (auto)
 - Dandelin–Gräffe method (auto)
 - Bailey's method (auto)

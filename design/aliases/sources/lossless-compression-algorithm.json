@@ -1,0 +1,2888 @@
+{
+ "articles": {
+  "842 (compression algorithm)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>842</b>, <b>8-4-2</b>, or <b>EFT</b> is a lossless data compression algorithm. It is a variation on Lempel–Ziv compression with a limited dictionary length. With typical data, 842 gives 80 to 90 percent of the compression of LZ77 with much faster throughput and less memory use. Hardware implementations also provide minimal use of energy and minimal chip area.",
+   "missing": false,
+   "qid": "Q107675502",
+   "redirects": {},
+   "title": "842 (compression algorithm)",
+   "wikidata": [
+    "EFT",
+    "8-4-2"
+   ]
+  },
+  "AZ64": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AZ64</b> or <b>AZ64 Encoding</b> is a data compression algorithm proprietary to Amazon Web Services.",
+   "missing": false,
+   "qid": "Q85739073",
+   "redirects": {},
+   "title": "AZ64",
+   "wikidata": []
+  },
+  "Adaptive Huffman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Adaptive Huffman coding</b> (also called <b>Dynamic Huffman coding</b>) is an adaptive coding technique based on Huffman coding. It permits building the code as the symbols are being transmitted, having no initial knowledge of source distribution, that allows one-pass encoding and adaptation to changing conditions in data.",
+   "missing": false,
+   "qid": "Q4680707",
+   "redirects": {
+    "Adaptive Hufman coding": [],
+    "Adaptive huffman coding": [
+     "Redirects from other capitalisations"
+    ],
+    "Algorithm FGK": [],
+    "Algorithm V": [],
+    "Dynamic Huffman coding": [],
+    "FGK algorithm": [],
+    "Vitter algorithm": [],
+    "Vitter's algorithm": []
+   },
+   "title": "Adaptive Huffman coding",
+   "wikidata": []
+  },
+  "Algorithm BSTW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Algorithm BSTW</b> is a data compression algorithm, named after its designers, Bentley, Sleator, Tarjan and Wei in 1986. BSTW is a dictionary-based algorithm that uses a move-to-front transform to keep recently seen dictionary entries at the front of the dictionary. Dictionary references are then encoded using any of a number of encoding methods, usually Elias delta coding or Elias gamma coding.",
+   "missing": false,
+   "qid": "Q4724353",
+   "redirects": {
+    "BSTW": []
+   },
+   "title": "Algorithm BSTW",
+   "wikidata": []
+  },
+  "Arithmetic coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Arithmetic coding</b> (<b>AC</b>) is a form of entropy coding used in lossless data compression. Normally, a string of characters is represented using a fixed number of bits per character, as in the ASCII code. When a string is converted to arithmetic encoding, frequently used characters will be stored with fewer bits and less-frequently occurring characters will be stored with more bits, resulting in fewer bits used in total. Arithmetic coding differs from other forms of entropy encoding, such as Huffman coding, in that rather than separating the input into component symbols and replacing each with a code, arithmetic coding encodes the entire message into a single number, an arbitrary-precision fraction <i>q</i>, where <span>0.0 ≤ <i>q</i> &lt; 1.0</span>.",
+   "missing": false,
+   "qid": "Q2651",
+   "redirects": {
+    "Adaptive arithmetic coding": [
+     "Redirects to sections"
+    ],
+    "Arithmetic Coding": [
+     "Redirects from other capitalisations"
+    ],
+    "Arithmetic code": [],
+    "Arithmetic coder": [],
+    "Arithmetic encoder": [],
+    "Arithmetic encoding": [],
+    "Data compression/Arithmetic coding": [
+     "Redirects with old history"
+    ]
+   },
+   "title": "Arithmetic coding",
+   "wikidata": []
+  },
+  "Asymmetric numeral systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Asymmetric numeral systems</b> (<b>ANS</b>) is a family of entropy encoding methods introduced by Jarosław (Jarek) Duda from Jagiellonian University, used in data compression since 2014 due to improved performance compared to previous methods. ANS combines the compression ratio of arithmetic coding (which uses a nearly accurate probability distribution), with a processing cost similar to that of Huffman coding. In the tabled ANS (tANS) variant, this is achieved by constructing a finite-state machine to operate on a large alphabet without using multiplication.",
+   "missing": false,
+   "qid": "Q28132900",
+   "redirects": {
+    "Asymmetric Numeral Systems": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Asymmetric numeral system": [
+     "Redirects from moves"
+    ],
+    "Finite State Entropy": [
+     "Redirects from more specific names"
+    ],
+    "Finite-state entropy": []
+   },
+   "title": "Asymmetric numeral systems",
+   "wikidata": [
+    "ANS",
+    "TANS"
+   ]
+  },
+  "Binary Ordered Compression for Unicode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Binary Ordered Compression for Unicode</b> (<b>BOCU</b>) is a MIME-compatible Unicode compression scheme. BOCU-1 combines the wide applicability of UTF-8 with the compactness of Standard Compression Scheme for Unicode (SCSU). This Unicode encoding is designed to be useful for compressing short strings, and maintains code point order. BOCU-1 is specified in a Unicode Technical Note.",
+   "missing": false,
+   "qid": "Q2903897",
+   "redirects": {
+    "BOCU": [],
+    "BOCU-1": [
+     "Redirects to related topics"
+    ],
+    "Binary ordered compression for unicode": [
+     "Redirects from other capitalisations"
+    ],
+    "CsBOCU-1": [],
+    "CsBOCU1": []
+   },
+   "title": "Binary Ordered Compression for Unicode",
+   "wikidata": [
+    "BOCU",
+    "BOCU-1"
+   ]
+  },
+  "Brotli": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Brotli</b> (<span></span> <i title=\"English pronunciation respelling\"><span>BROT</span>-lee</i>; from Alemannic German: <i lang=\"gsw\">Brötli</i> <span lang=\"gsw-Latn-fonipa\">[ˈb̥røːtli]</span>) is a lossless data compression algorithm developed by Jyrki Alakuijala and Zoltán Szabadka. It uses a combination of the general-purpose LZ77 lossless compression algorithm, Huffman coding and 2nd-order context modelling. \nBrotli is primarily used by web servers and content delivery networks to compress HTTP content, making internet websites load faster. As successor to gzip, it is supported by all major web browsers and has become increasingly popular, as it provides better compression than gzip.",
+   "missing": false,
+   "qid": "Q18205644",
+   "redirects": {
+    "Brotli Compressed Data Format": [],
+    "Brotli Compression": [
+     "Redirects from more specific names"
+    ],
+    "Brotli compression": [
+     "Redirects from more specific names"
+    ],
+    "Brotly": [
+     "Redirects from alternative spellings"
+    ],
+    "Large window brotli": [],
+    "Large-window brotli": [],
+    "Zoltán Szabadka": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Brotli",
+   "wikidata": []
+  },
+  "Burrows–Wheeler transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Burrows–Wheeler transform</b> (<b>BWT</b>) rearranges a character string into runs of similar characters, in a manner that can be reversed to recover the original string. Since compression techniques such as move-to-front transform and run-length encoding are more effective when such runs are present, the BWT can be used as a preparatory step to improve the efficiency of a compression algorithm, and is used this way in software such as bzip2. The  algorithm can be implemented efficiently using a suffix array thus reaching linear time complexity.",
+   "missing": false,
+   "qid": "Q2806",
+   "redirects": {
+    "BSLDCA": [],
+    "BW transform": [],
+    "BWT transform": [],
+    "Block sorting": [],
+    "Block-sorting Lossless Data Compression Algorithm": [],
+    "Block-sorting compression": [],
+    "Burroughs-Wheeler transform": [
+     "Redirects from misspellings"
+    ],
+    "Burrows-Wheeler": [],
+    "Burrows-Wheeler Transform": [
+     "Redirects from other capitalisations"
+    ],
+    "Burrows-Wheeler transform": [
+     "Redirects from modifications"
+    ],
+    "Burrows-wheeler": []
+   },
+   "title": "Burrows–Wheeler transform",
+   "wikidata": [
+    "block-sorting compression",
+    "BWT"
+   ]
+  },
+  "Byte-pair encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>byte-pair encoding</b> (<b>BPE</b>), or <b>digram coding</b>, is an algorithm, first described in 1994 by Philip Gage, for encoding strings of text into smaller strings by creating and using a translation table. A slightly modified version of the algorithm is used in large language model tokenizers.",
+   "missing": false,
+   "qid": "Q860962",
+   "redirects": {
+    "BPEs": [],
+    "Byte Pair Encoding": [],
+    "Byte pair compression": [],
+    "Byte pair encoding": [
+     "Redirects from moves"
+    ],
+    "Digram coding": [],
+    "Dual tile encoding": []
+   },
+   "title": "Byte-pair encoding",
+   "wikidata": [
+    "BPE"
+   ]
+  },
+  "Bzip2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>bzip2</b> is a file format and a file compression program. The program uses the Burrows–Wheeler algorithm to compress and decompress a single file using the bzip2 file format. <b>libbzip2</b> is a lossless data compression software library used by the bzip2 program.",
+   "missing": false,
+   "qid": "Q283563",
+   "redirects": {
+    ".bz2": [
+     "Redirects from file extensions"
+    ],
+    "BZ2": [
+     "Redirects from abbreviations"
+    ],
+    "BZIP2": [
+     "Redirects from other capitalisations"
+    ],
+    "BZip2": [
+     "Redirects from other capitalisations"
+    ],
+    "Bunzip": [],
+    "Bunzip2": [],
+    "Bz2": [],
+    "Bz2 (file format)": [],
+    "Bzip": [
+     "Redirects from former names"
+    ],
+    "Bzip2 (algorithm)": [],
+    "Bzip2 (file format)": [],
+    "Bzip2 file format": [],
+    "Libbzip2": []
+   },
+   "title": "Bzip2",
+   "wikidata": []
+  },
+  "Canonical Huffman code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and information theory, a <b>canonical Huffman code</b> is a particular type of Huffman code with unique properties which allow it to be described in a very compact manner. Rather than storing the structure of the code tree explicitly, canonical Huffman codes are ordered in such a way that it suffices to only store the lengths of the codewords, which reduces the overhead of the codebook.",
+   "missing": false,
+   "qid": "Q4885542",
+   "redirects": {
+    "Canonical Huffman coding": [],
+    "Canonical huffman code": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Canonical Huffman code",
+   "wikidata": []
+  },
+  "Chain code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>chain code</b> is a lossless compression based image segmentation method for binary images based upon tracing image contours. The basic principle of chain coding, like other contour codings, is to separately encode each connected component, or \"blob\", in the image.",
+   "missing": false,
+   "qid": "Q1453572",
+   "redirects": {},
+   "title": "Chain code",
+   "wikidata": []
+  },
+  "Context mixing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Context mixing</b> is a type of data compression algorithm in which the next-symbol predictions of two or more statistical models are combined to yield a prediction that is often more accurate than any of the individual predictions.  For example, one simple method (not necessarily the best) is to average the probabilities assigned by each model. The random forest is another method: it outputs the prediction that is the mode of the predictions output by individual models.  Combining models is an active area of research in machine learning.",
+   "missing": false,
+   "qid": "Q2708",
+   "redirects": {
+    "Context-mixing": []
+   },
+   "title": "Context mixing",
+   "wikidata": []
+  },
+  "Context tree weighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>context tree weighting method</b> (<b>CTW</b>) is a lossless compression and prediction algorithm by Willems, Shtarkov &amp; Tjalkens 1995. The CTW algorithm is among the very few such algorithms that offer both theoretical guarantees and good practical performance (see, e.g. Begleiter, El-Yaniv &amp; Yona 2004).\nThe CTW algorithm is an “ensemble method”, mixing the predictions of many underlying variable order Markov models, where each such model is constructed using zero-order conditional probability <i>estimators</i>.",
+   "missing": false,
+   "qid": "Q4036508",
+   "redirects": {
+    "Context Tree Weighting Method": [],
+    "Context Tree Weighting method": [],
+    "Context tree weighting method": []
+   },
+   "title": "Context tree weighting",
+   "wikidata": []
+  },
+  "Context-adaptive binary arithmetic coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Context-adaptive binary arithmetic coding</b> (<b>CABAC</b>) is a form of entropy encoding used in the H.264/MPEG-4 AVC and High Efficiency Video Coding (HEVC) standards. It is a lossless compression technique, although the video coding standards in which it is used are typically for lossy compression applications. CABAC is notable for providing much better compression than most other entropy encoding algorithms used in video encoding, and it is one of the key elements that provides the H.264/AVC encoding scheme with better compression capability than its predecessors.",
+   "missing": false,
+   "qid": "Q1128713",
+   "redirects": {
+    "CABAC": [
+     "Redirects from initialisms"
+    ],
+    "Context-based adaptive binary arithmetic coding": []
+   },
+   "title": "Context-adaptive binary arithmetic coding",
+   "wikidata": [
+    "CABAC"
+   ]
+  },
+  "Deflate": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Deflate</b> (stylized as <b>DEFLATE</b>) is a lossless data compression algorithm that uses a combination of LZ77 and Huffman coding. It was designed by Phil Katz, for version 2 of his PKZIP archiving tool. Deflate was later specified in Request for Comments (RFC) 1951 (1996).",
+   "missing": false,
+   "qid": "Q2712",
+   "redirects": {
+    "AdvDef": [],
+    "AdvPNG": [],
+    "Advancecomp": [
+     "Redirects from other capitalisations"
+    ],
+    "Advdef": [],
+    "Advpng": [],
+    "DEFLATE": [
+     "Redirects from moves"
+    ],
+    "DEFLATE (algorithm)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "DEFLATE compression algorithm": [],
+    "Data compression/Deflation": [
+     "Redirects with old history"
+    ],
+    "Deflate (compression)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Deflate stream": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Deflate64": [],
+    "Deflater": [],
+    "Deflation (data compression)": []
+   },
+   "title": "Deflate",
+   "wikidata": [
+    "Deflate",
+    "INFLATE",
+    "Flate",
+    "Deflate algorithm"
+   ]
+  },
+  "Delta encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Delta encoding</b> is a way of storing or transmitting data in the form of <i>differences</i> (deltas) between sequential data rather than complete files; more generally this is known as <b>data differencing</b>. Delta encoding is sometimes called <b>delta compression</b>, particularly where archival histories of changes are required (e.g., in revision control software).",
+   "missing": false,
+   "qid": "Q2799",
+   "redirects": {
+    "Bsdiff": [],
+    "Data differencing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Delta coding": [],
+    "Delta compression": [],
+    "Delta copying": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Delta processing": [],
+    "Difference (computer science)": [],
+    "Differential compression": [
+     "Redirects from alternative names"
+    ],
+    "In-file delta": []
+   },
+   "title": "Delta encoding",
+   "wikidata": [
+    "delta compression"
+   ]
+  },
+  "Dictionary coder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>dictionary coder</b>, also sometimes known as a <b>substitution coder</b>, is a class of lossless data compression algorithms which operate by searching for matches between the text to be compressed and a set of strings contained in a data structure (called the 'dictionary') maintained by the encoder. When the encoder finds such a match, it substitutes a reference to the string's position in the data structure.",
+   "missing": false,
+   "qid": "Q646363",
+   "redirects": {
+    "Compression dictionary": [
+     "Redirects from related words"
+    ],
+    "Dictionary coding": [
+     "Redirects from related words"
+    ],
+    "Dictionary compression": [
+     "Redirects from alternative names"
+    ],
+    "Dictionary encoding": [],
+    "Dictionary-based compression": [
+     "Redirects to related topics"
+    ],
+    "Huffword": [],
+    "Shared dictionary compression": []
+   },
+   "title": "Dictionary coder",
+   "wikidata": [
+    "substitution coder",
+    "disctionary-based compression",
+    "shared-dictionary coding",
+    "dictionary compression"
+   ]
+  },
+  "Dynamic Markov compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dynamic Markov compression</b> (<b>DMC</b>) is a lossless data compression algorithm developed by Gordon Cormack and Nigel Horspool.  It uses predictive arithmetic coding similar to prediction by partial matching (PPM), except that the input is predicted one bit at a time (rather than one byte at a time).  DMC has a good compression ratio and moderate speed, similar to PPM, but requires somewhat more memory and is not widely implemented.  Some recent implementations include the experimental compression programs hook by Nania Francesco Antonio, ocamyd by Frank Schwellinger, and as a submodel in paq8l by Matt Mahoney.  These are based on the 1993 implementation in C by Gordon Cormack.",
+   "missing": false,
+   "qid": "Q1588713",
+   "redirects": {
+    "Dynamic Markov Compression": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Dynamic Markov compression",
+   "wikidata": []
+  },
+  "Elias delta coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Elias δ code</b> or <b>Elias delta code</b> is a universal code encoding the positive integers developed by Peter Elias.",
+   "missing": false,
+   "qid": "Q2626",
+   "redirects": {
+    "Elias Delta coding": [
+     "Redirects from other capitalisations"
+    ],
+    "Elias delta code": [],
+    "Elias δ code": [
+     "Redirects to related topics"
+    ],
+    "Elias δ coding": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Elias delta coding",
+   "wikidata": [
+    "Elias δ coding"
+   ]
+  },
+  "Elias gamma coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Elias <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi></mstyle></mrow></math> code</b> or <b>Elias gamma code</b> is a universal code encoding positive integers developed by Peter Elias. It is used most commonly when coding integers whose upper bound cannot be determined beforehand.",
+   "missing": false,
+   "qid": "Q2611",
+   "redirects": {
+    "Elias Gamma coding": [
+     "Redirects from other capitalisations"
+    ],
+    "Elias gamma": [],
+    "Elias gamma code": [],
+    "Elias γ code": [
+     "Redirects to related topics"
+    ],
+    "Elias γ coding": [
+     "Redirects to related topics"
+    ],
+    "Gamma code": [],
+    "Gamma coding": []
+   },
+   "title": "Elias gamma coding",
+   "wikidata": [
+    "Elias γ coding"
+   ]
+  },
+  "Elias omega coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Elias ω coding</b> or <b>Elias omega coding</b> is a universal code encoding the positive integers developed by Peter Elias. Like Elias gamma coding and Elias delta coding, it works by prefixing the positive integer with a representation of its order of magnitude in a universal code. Unlike those other two codes, however, Elias omega recursively encodes that prefix; thus, they are sometimes known as <b>recursive Elias codes</b>.",
+   "missing": false,
+   "qid": "Q2629",
+   "redirects": {
+    "Elias Omega coding": [
+     "Redirects from other capitalisations"
+    ],
+    "Elias omega code": [],
+    "Elias ω code": [
+     "Redirects to related topics"
+    ],
+    "Elias ω coding": [
+     "Redirects to related topics"
+    ],
+    "Recursive Elias code": [
+     "Redirects to related topics"
+    ],
+    "Recursive Elias coding": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Elias omega coding",
+   "wikidata": [
+    "Elias ω coding"
+   ]
+  },
+  "Even–Rodeh coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Even–Rodeh code</b> is a universal code encoding the non-negative integers developed by Shimon Even and Michael Rodeh.",
+   "missing": false,
+   "qid": "Q2637",
+   "redirects": {
+    "Even-Rodeh coding": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Even–Rodeh coding",
+   "wikidata": [
+    "Even–Rodeh code"
+   ]
+  },
+  "Exponential-Golomb coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>exponential-Golomb code</b> (or just <b>Exp-Golomb code</b>)  is a type of universal code.  To encode any nonnegative integer <i>x</i> using the exp-Golomb code:",
+   "missing": false,
+   "qid": "Q2642",
+   "redirects": {
+    "Exp-Golomb": [],
+    "Exp-Golomb coding": [],
+    "Exponential Golomb code": []
+   },
+   "title": "Exponential-Golomb coding",
+   "wikidata": [
+    "Exp-Golomb code",
+    "Golomb"
+   ]
+  },
+  "FELICS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FELICS</b>, which stands for Fast Efficient &amp; Lossless Image Compression System, is a lossless image compression algorithm\nthat performs 5-times faster than the original lossless JPEG codec and achieves a similar compression ratio.",
+   "missing": false,
+   "qid": "Q3266271",
+   "redirects": {
+    "Fast Efficient & Lossless Image Compression System": []
+   },
+   "title": "FELICS",
+   "wikidata": []
+  },
+  "FFV1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FFV1</b> (short for <b>FF Video 1</b>) is a lossless intra-frame video coding format. FFV1 is particularly popular for its performance regarding speed and size, compared to other lossless preservation codecs, such as Motion JPEG 2000.",
+   "missing": false,
+   "qid": "Q579857",
+   "redirects": {},
+   "title": "FFV1",
+   "wikidata": [
+    "FF Video Codec 1"
+   ]
+  },
+  "Fibonacci coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and computing, <b>Fibonacci coding</b> is a universal code which encodes positive integers into binary code words. It is one example of representations of integers based on Fibonacci numbers. Each code word ends with \"11\" and contains no other instances of \"11\" before the end.",
+   "missing": false,
+   "qid": "Q2633",
+   "redirects": {
+    "Fibonacci code": [],
+    "Fibonacci encoding": [],
+    "Fibonacci representation": []
+   },
+   "title": "Fibonacci coding",
+   "wikidata": []
+  },
+  "Golomb coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Golomb coding</b> is a lossless data compression method using a family of data compression codes invented by Solomon W. Golomb in the 1960s.  Alphabets following a geometric distribution will have a Golomb code as an optimal prefix code, making Golomb coding highly suitable for situations in which the occurrence of small values in the input stream is significantly more likely than large values.",
+   "missing": false,
+   "qid": "Q2638",
+   "redirects": {
+    "Golomb Rice code": [],
+    "Golomb code": [],
+    "Golomb's code": [],
+    "Golomb-Rice code": [],
+    "Golomb-coded set": [],
+    "Rice code": [],
+    "Rice codes": [],
+    "Rice coding": []
+   },
+   "title": "Golomb coding",
+   "wikidata": []
+  },
+  "Grammar-based code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Grammar-based codes</b> or <b>grammar-based compression</b> are compression algorithms based on the idea of constructing a context-free grammar (CFG) for the string to be compressed. Examples include universal lossless data compression algorithms. To compress a data sequence <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">=</mo><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo stretchy=\"false\">⋯</mo><msub><mi>x</mi><mrow data-mjx-texclass=\"ORD\"><mi>n</mi></mrow></msub></mstyle></mrow></math>, a grammar-based code transforms <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> into a context-free grammar <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>.\nThe problem of finding a smallest grammar for an input sequence (smallest grammar problem) is known to be NP-hard, so many grammar-transform algorithms are proposed from theoretical and practical viewpoints.\nGenerally, the produced grammar <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> is further compressed by statistical encoders like arithmetic coding.",
+   "missing": false,
+   "qid": "Q5931329",
+   "redirects": {
+    "GLZA": [],
+    "Grammar-based codes": [
+     "Redirects from plurals"
+    ],
+    "Grammar-based compression": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Grammar-based code",
+   "wikidata": []
+  },
+  "Huffman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and information theory, a <b>Huffman code</b> is a particular type of optimal prefix code that is commonly used for lossless data compression. The process of finding or using such a code is <b>Huffman coding</b>, an algorithm developed by David A. Huffman while he was a Sc.D. student at MIT, and published in the 1952 paper \"A Method for the Construction of Minimum-Redundancy Codes\".",
+   "missing": false,
+   "qid": "Q2647",
+   "redirects": {
+    "Alphabetic Huffman coding": [
+     "Redirects to sections"
+    ],
+    "Alphabetic Huffman tree": [
+     "Redirects to sections"
+    ],
+    "Applications of Huffman coding": [
+     "Redirects to sections"
+    ],
+    "Coding tree": [],
+    "Data compression/Huffman coding": [
+     "Redirects with old history"
+    ],
+    "Fixed-length Huffman code": [
+     "Redirects to sections"
+    ],
+    "Hoffman coding": [],
+    "Hu-Tucker": [],
+    "Hu-Tucker coding": [
+     "Redirects to sections"
+    ],
+    "Huffman Code": [],
+    "Huffman Coding": [
+     "Redirects from other capitalisations"
+    ],
+    "Huffman Compression": [],
+    "Huffman Compression algorithm": [],
+    "Huffman Decoding": [],
+    "Huffman Encoding": [],
+    "Huffman algorithm": [],
+    "Huffman code": [],
+    "Huffman codes": [],
+    "Huffman encoding": [],
+    "Huffman tree": [],
+    "Huffman's algorithm": [],
+    "Huffman-Shannon-Fano coding": [],
+    "Huffmann code": [],
+    "Huffmann coding": [],
+    "Huffmann decoding": [
+     "Redirects to related topics"
+    ],
+    "Huffmann encoding": [],
+    "Huffman’s algorithm": [],
+    "Hufman coding": [],
+    "Hufman encoding": [],
+    "K-ary Huffman coding": [],
+    "K-ary Huffman encoding": [],
+    "K-ary Hufman encoding": [],
+    "Length-limited Huffman code": [
+     "Redirects to sections"
+    ],
+    "Length-limited Huffman coding": [
+     "Redirects to sections"
+    ],
+    "Limited-length Huffman code": [
+     "Redirects to sections"
+    ],
+    "Minimum variance Huffman code": [
+     "Redirects to sections"
+    ],
+    "Minimum variance Huffman coding": [
+     "Redirects to sections"
+    ],
+    "N-ary huffman": [
+     "Redirects to sections"
+    ],
+    "Static Huffman coding": []
+   },
+   "title": "Huffman coding",
+   "wikidata": []
+  },
+  "Huffyuv": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Huffyuv</b> (or <b>HuffYUV</b>) is a lossless video codec created by Ben Rudiak-Gould which is meant to replace uncompressed YCbCr as a video capture format. The codec can also compress in the RGB color space.",
+   "missing": false,
+   "qid": "Q175446",
+   "redirects": {
+    "HUFFYUV": [
+     "Redirects from other capitalisations"
+    ],
+    "HuffYUV": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Huffyuv",
+   "wikidata": []
+  },
+  "JBIG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JBIG</b> is an early lossless image compression standard from the Joint Bi-level Image Experts Group, standardized as ISO/IEC standard 11544 and as ITU-T recommendation T.82 in March 1993. It is widely implemented in fax machines. Now that the newer bi-level image compression standard JBIG2 has been released, JBIG is also known as <b>JBIG1</b>. JBIG was designed for compression of binary images, particularly for faxes, but can also be used on other images. In most situations JBIG offers between a 20% and 50% increase in compression efficiency over Fax Group 4 compression, and in some situations, it offers a 30-fold improvement.",
+   "missing": false,
+   "qid": "Q629039",
+   "redirects": {
+    ".jbg": [
+     "Redirects from file extensions"
+    ],
+    ".jbig": [
+     "Redirects from file extensions"
+    ],
+    "ISO/IEC 11544": [],
+    "ITU T.82": [
+     "Redirects from alternative names"
+    ],
+    "JBIG1": [
+     "Redirects from subtopics"
+    ],
+    "Jbig": [
+     "Redirects from other capitalisations"
+    ],
+    "Jbig1": [],
+    "T.82": [],
+    "T.85": []
+   },
+   "title": "JBIG",
+   "wikidata": [
+    "JBIG1",
+    ".jbg",
+    ".jbig",
+    ".bie",
+    "T.82"
+   ]
+  },
+  "JBIG2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JBIG2</b> is an image compression standard for bi-level images, developed by the Joint Bi-level Image Experts Group. It is suitable for both lossless and lossy compression.  According to a press release from the Group, in its lossless mode JBIG2 typically generates files 3–5 times smaller than Fax Group 4 and 2–4 times smaller than JBIG, the previous bi-level compression standard released by the Group. JBIG2 was published in 2000 as the international standard ITU T.88, and in 2001 as ISO/IEC 14492.",
+   "missing": false,
+   "qid": "Q1143961",
+   "redirects": {
+    "JBIG 2": [],
+    "Jbig 2": [],
+    "Jbig2": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "JBIG2",
+   "wikidata": [
+    ".jb2",
+    ".jbig2",
+    "T.88",
+    "JBIG2 bitmap"
+   ]
+  },
+  "JPEG XR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JPEG XR</b> (<b>JPEG extended range</b>) is an image compression standard for continuous tone photographic images, based on the <b>HD Photo</b> (formerly <b>Windows Media Photo</b>) specifications that Microsoft originally developed and patented. It supports both lossy and lossless compression, and is the preferred image format for Ecma-388 Open XML Paper Specification documents.",
+   "missing": false,
+   "qid": "Q1064039",
+   "redirects": {
+    ".JXR": [
+     "Redirects from file extensions"
+    ],
+    ".hdp": [
+     "Redirects from file extensions"
+    ],
+    ".jxr": [
+     "Redirects from file extensions"
+    ],
+    ".wdp": [
+     "Redirects from file extensions"
+    ],
+    "HD Photo": [
+     "Redirects from former names"
+    ],
+    "HD photo": [
+     "Redirects from other capitalisations"
+    ],
+    "Hd Photo": [
+     "Redirects from other capitalisations"
+    ],
+    "ISO 29199-2": [],
+    "ISO/IEC 29199-2": [],
+    "JPEG extended range": [
+     "Redirects to initialisms"
+    ],
+    "JPEG-XR": [
+     "Redirects from modifications"
+    ],
+    "JXR": [
+     "Redirects from abbreviations"
+    ],
+    "T.832": [],
+    "WMPhoto": [],
+    "Windows Media Photo": [],
+    "Wmphoto": []
+   },
+   "title": "JPEG XR",
+   "wikidata": [
+    ".jxr",
+    "JPEG extended range",
+    "JPEG XR bitmap",
+    "HD Photo"
+   ]
+  },
+  "LZ4 (compression algorithm)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LZ4</b> is a lossless data compression algorithm optimized for fast compression and decompression. It belongs to the LZ77 family of byte-oriented compression schemes.",
+   "missing": false,
+   "qid": "Q15624241",
+   "redirects": {
+    ".lz4": [],
+    "LZ4 compression": []
+   },
+   "title": "LZ4 (compression algorithm)",
+   "wikidata": []
+  },
+  "LZ77 and LZ78": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LZ77</b> and <b>LZ78</b> are the two lossless data compression algorithms published in papers by Abraham Lempel and Jacob Ziv in 1977 and 1978.\nThey are also known as <b>Lempel-Ziv 1</b> (LZ1) and <b>Lempel-Ziv 2</b> (LZ2) respectively. These two algorithms form the basis for many variations including LZW, LZSS, LZMA and others. Besides their academic influence, these algorithms formed the basis of several ubiquitous compression schemes, including the one used in GIF and the DEFLATE algorithm used in PNG and ZIP.",
+   "missing": false,
+   "qid": "Q22670963",
+   "redirects": {
+    "Data compression/LZ77 78": [
+     "Redirects with old history"
+    ],
+    "LZ compression": [],
+    "LZ'78": [
+     "Redirects to sections"
+    ],
+    "LZ-78": [],
+    "LZ1 (algorithm)": [
+     "Redirects to related topics"
+    ],
+    "LZ1 compression": [
+     "Redirects to related topics"
+    ],
+    "LZ2 (algorithm)": [
+     "Redirects to related topics"
+    ],
+    "LZ2 compression": [
+     "Redirects to related topics"
+    ],
+    "LZ77": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "LZ77 & LZ78": [
+     "Redirects from alternative spellings"
+    ],
+    "LZ77 (algorithm)": [
+     "Redirects to related topics"
+    ],
+    "LZ77 and LZ78 (algorithms)": [],
+    "LZ78": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "LZ78 (algorithm)": [
+     "Redirects to related topics"
+    ],
+    "LZ’78": [],
+    "Lempel Ziv": [],
+    "Lempel-Ziv": [],
+    "Lempel-Ziv 78": [],
+    "Lempel-Ziv coding": [],
+    "Lempel-Ziv compression": [
+     "Redirects from ASCII-only titles"
+    ],
+    "Lempel–Ziv": [],
+    "Lempel–Ziv coding": [],
+    "Lempel–Ziv compression": [],
+    "Limpel-Ziv": []
+   },
+   "title": "LZ77 and LZ78",
+   "wikidata": [
+    "Lempel–Ziv",
+    "Lempel–Ziv algorithm"
+   ]
+  },
+  "LZJB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jeff Bonwick</b> invented and led development of the ZFS file system, which was used in Oracle Corporation's ZFS storage products as well as startups including Nexenta, Delphix, Joyent, and Datto, Inc.  Bonwick is also the inventor of slab allocation,  which is used in many operating systems including MacOS and Linux, and the LZJB compression algorithm.",
+   "missing": false,
+   "qid": "Q6173377",
+   "redirects": {
+    "LZJB": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Jeff Bonwick",
+   "wikidata": []
+  },
+  "LZRW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lempel–Ziv Ross Williams</b> (<b>LZRW</b>) refers to variants of the LZ77 lossless data compression algorithms with an emphasis on improving compression speed through the use of hash tables and other techniques.  This family was explored by Ross Williams, who published a series of algorithms beginning with LZRW1 in 1991.",
+   "missing": false,
+   "qid": "Q6460499",
+   "redirects": {},
+   "title": "LZRW",
+   "wikidata": [
+    "Lempel–Ziv Ross Williams"
+   ]
+  },
+  "LZWL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LZWL</b> is a syllable-based variant of the Lempel-Ziv-Welch (LZW) compression algorithm, designed to work with syllables derived from any syllable decomposition algorithm. This approach allows LZWL to efficiently process both syllables and words, offering a nuanced method for data compression.",
+   "missing": false,
+   "qid": "Q6460507",
+   "redirects": {},
+   "title": "LZWL",
+   "wikidata": []
+  },
+  "LZX (algorithm)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LZX</b> is an LZ77 family compression algorithm, a slightly improved version of DEFLATE. It is also the name of a file archiver with the same name. Both were invented by Jonathan Forbes and Tomi Poutanen in the 1990s.",
+   "missing": false,
+   "qid": "Q1798510",
+   "redirects": {
+    "LZX (algorithm)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "LZX",
+   "wikidata": []
+  },
+  "Lagarith": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lagarith</b> is an open source lossless video codec written by Ben Greenwood. It is a fork of the code of HuffYUV and offers better compression at the cost of greatly reduced speed on uniprocessor systems. Lagarith was designed and written with a few aims in mind:",
+   "missing": false,
+   "qid": "Q1068276",
+   "redirects": {},
+   "title": "Lagarith",
+   "wikidata": [
+    "Ben Greenwood"
+   ]
+  },
+  "Lempel–Ziv–Markov chain algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LZMA</b> (<b>Lempel–Ziv–Markov chain algorithm</b>) is a lossless data compression algorithm developed since 1998 by Igor Pavlov, the developer of 7-Zip. It has been used in the 7z format of the 7-Zip archiver since 2001. This algorithm uses a dictionary compression scheme somewhat similar to the LZ77 algorithm published by Abraham Lempel and Jacob Ziv in 1977 and features a high compression ratio (generally higher than bzip2) and a variable compression-dictionary size (up to 4 GB), while still maintaining decompression speed similar to other commonly used compression algorithms.",
+   "missing": false,
+   "qid": "Q2733",
+   "redirects": {
+    ".lzma": [
+     "Redirects from file extensions"
+    ],
+    "LZHAM": [
+     "Redirects to sections"
+    ],
+    "LZMA (algorithm)": [],
+    "LZMA2": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Lempel--Ziv--Markov chain algorithm": [],
+    "Lempel-Ziv-Markov Algorithm": [],
+    "Lempel-Ziv-Markov algorithm": [],
+    "Lempel-Ziv-Markov chain algorithm": [
+     "Redirects from modifications"
+    ],
+    "Lempel-Ziv-Markov chain-Algorithm": [],
+    "Lempel-Ziv-Markov-Algorithm": [],
+    "Lempel–Ziv–Markov chain algorithm": [
+     "Redirects from moves"
+    ],
+    "Lzma": []
+   },
+   "title": "LZMA",
+   "wikidata": [
+    "LZMA",
+    "Lempel–Ziv–Markov algorithm"
+   ]
+  },
+  "Lempel–Ziv–Oberhumer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lempel–Ziv–Oberhumer</b> (<b>LZO</b>) is a lossless data compression algorithm that is focused on decompression speed. <b>lzop</b> is a free software file compression tool which implements the LZO algorithm and is licensed under the GPL. Aimed at being very fast, lzop produces files slightly larger than gzip while only requiring a tenth of the CPU use and only slightly higher memory utilization. lzop is one of the fastest compressors available, a close second to lz4.",
+   "missing": false,
+   "qid": "Q2682",
+   "redirects": {
+    "LZO compression": [],
+    "LZO-RLE": [
+     "Redirects from initialisms",
+     "Redirects with possibilities"
+    ],
+    "LZOP": [
+     "Redirects from other capitalisations"
+    ],
+    "Lempel-Ziv-Oberhumer": [
+     "Redirects from modifications"
+    ],
+    "Lzo": [
+     "Redirects from initialisms"
+    ],
+    "Lzop": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Lempel–Ziv–Oberhumer",
+   "wikidata": [
+    "LZO"
+   ]
+  },
+  "Lempel–Ziv–Storer–Szymanski": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lempel–Ziv–Storer–Szymanski</b> (<b>LZSS</b>) is a lossless data compression algorithm, a derivative of LZ77, that was created in 1982 by James A. Storer and Thomas Szymanski. LZSS was described in article \"Data compression via textual substitution\" published in <i>Journal of the ACM</i> (1982, pp. 928–951).",
+   "missing": false,
+   "qid": "Q2679",
+   "redirects": {
+    "LZSS": [
+     "Redirects from initialisms"
+    ],
+    "Lempel-Ziv-Storer-Szymanski": [
+     "Redirects from alternative hyphenations"
+    ]
+   },
+   "title": "Lempel–Ziv–Storer–Szymanski",
+   "wikidata": [
+    "LZSS"
+   ]
+  },
+  "Lempel–Ziv–Welch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lempel–Ziv–Welch</b> (<b>LZW</b>) is a universal lossless compression algorithm created by Abraham Lempel, Jacob Ziv, and Terry Welch. It was published by Welch in 1984 as an improvement to the LZ78 algorithm published by Lempel and Ziv in 1978. Claimed advantages include: simple to implement and the potential for high throughput in a hardware implementation.",
+   "missing": false,
+   "qid": "Q2681",
+   "redirects": {
+    "Data compression/LZW": [
+     "Redirects with old history"
+    ],
+    "LZW": [
+     "Redirects from abbreviations"
+    ],
+    "LZW (algorithm)": [],
+    "LZW Algorithm": [],
+    "LZW algorithm": [],
+    "LZW compression": [],
+    "LZW compression algorithm": [],
+    "Lempel Ziv Welch": [],
+    "Lempel-Ziv-Welch": [
+     "Redirects from modifications"
+    ],
+    "Lempel-Ziv-Welch algorithm": [
+     "Redirects from scientific names"
+    ],
+    "Lempel-Ziv-Welch data compression": [],
+    "Lzw": [],
+    "Ziv-Lempel-Welch": []
+   },
+   "title": "Lempel–Ziv–Welch",
+   "wikidata": [
+    "LZW",
+    "Lempel-Ziv-Welch",
+    "Lempel–Ziv–Welch algorithm",
+    "LZW algorithm"
+   ]
+  },
+  "Levenshtein coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Levenshtein coding</b> is a universal code encoding the non-negative integers developed by Vladimir Levenshtein.",
+   "missing": false,
+   "qid": "Q2635",
+   "redirects": {
+    "Levenstein coding": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "Levenshtein coding",
+   "wikidata": [
+    "Levenshtein coding"
+   ]
+  },
+  "Lossless JPEG": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lossless JPEG</b> is a 1993 addition to JPEG standard by the Joint Photographic Experts Group to enable lossless compression. However, the term may also be used to refer to all lossless compression schemes developed by the group, including JPEG 2000, JPEG LS, and JPEG XL.",
+   "missing": false,
+   "qid": "Q2190356",
+   "redirects": {
+    ".jls": [
+     "Redirects from file extensions"
+    ],
+    "JPEG LS": [
+     "Redirects to sections"
+    ],
+    "JPEG Lossless": [],
+    "JPEG Lossless Compression": [],
+    "JPEG-LS": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Jpeg-ls": []
+   },
+   "title": "Lossless JPEG",
+   "wikidata": [
+    "Lossless JPEG",
+    ".jls"
+   ]
+  },
+  "MSU Lossless Video Codec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>MSU Lossless Video Codec</b> is a video codec developed by the Graphics &amp; Media Lab Video Group of Moscow State University. It was designed to provide space-effective lossless video compression. As of 2007 MSU had the second-best compression ratio when compared to many other lossless video codecs, with the better result shown by YULS codec.",
+   "missing": false,
+   "qid": "Q4043483",
+   "redirects": {},
+   "title": "MSU Lossless Video Codec",
+   "wikidata": []
+  },
+  "Microsoft Point-to-Point Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft Point-to-Point Compression</b> (<b>MPPC</b>; described in RFC 2118) is a streaming data compression algorithm based on an implementation of Lempel–Ziv using a sliding window buffer. According to Hifn's IP statement, MPPC was patent-encumbered (last US patent granted on 1996-07-02).",
+   "missing": false,
+   "qid": "Q4043466",
+   "redirects": {
+    "MS MPPC": [
+     "Redirects from abbreviations"
+    ],
+    "MS Point-to-Point Compression": [
+     "Redirects from alternative names"
+    ],
+    "Microsoft MPPC": [
+     "Redirects from abbreviations"
+    ]
+   },
+   "title": "Microsoft Point-to-Point Compression",
+   "wikidata": []
+  },
+  "Modified Huffman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modified Huffman coding</b> is used in fax machines to encode black-on-white images (bitmaps). It combines the variable-length codes of Huffman coding with the coding of repetitive data in run-length encoding.",
+   "missing": false,
+   "qid": "Q6889382",
+   "redirects": {
+    "Modified Huffman": []
+   },
+   "title": "Modified Huffman coding",
+   "wikidata": []
+  },
+  "Modulo-N code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modulo-<i>N</i> code</b> is a lossy compression algorithm used to compress correlated data sources using modular arithmetic.",
+   "missing": false,
+   "qid": "Q6889806",
+   "redirects": {},
+   "title": "Modulo-N code",
+   "wikidata": []
+  },
+  "Move-to-front transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>move-to-front (MTF) transform</b> is an encoding of data (typically a stream of bytes) designed to improve the performance of entropy encoding techniques of compression.  When efficiently implemented, it is fast enough that its benefits usually justify including it as an extra step in data compression algorithm.",
+   "missing": false,
+   "qid": "Q2803",
+   "redirects": {
+    "MTF transform": [],
+    "Move to front": [],
+    "Move-to-front": [],
+    "Move-to-front coder": [],
+    "Move-to-front heuristic": []
+   },
+   "title": "Move-to-front transform",
+   "wikidata": [
+    "MTF"
+   ]
+  },
+  "Negafibonacci coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, <b>negafibonacci coding</b> is a universal code which encodes nonzero integers into binary code words. It is similar to Fibonacci coding, except that it allows both positive and negative integers to be represented. All codes end with \"11\" and have no \"11\" before the end.",
+   "missing": false,
+   "qid": "Q16254296",
+   "redirects": {
+    "NegaFibonacci coding": [
+     "Redirects from moves"
+    ],
+    "Negafibonacci": [],
+    "Negafibonacci representation": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Negafibonacci coding",
+   "wikidata": []
+  },
+  "PackBits": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>PackBits</b> is a fast, simple lossless compression scheme for run-length encoding of data.",
+   "missing": false,
+   "qid": "Q7122858",
+   "redirects": {
+    "PACKBITS": [],
+    "Packbits": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "PackBits",
+   "wikidata": [
+    "Apple Macintosh PackBits",
+    "Macintosh RLE"
+   ]
+  },
+  "Package-merge algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>package-merge algorithm</b> is an <i>O(nL)</i>-time algorithm for finding an optimal length-limited Huffman code for a given distribution on a given alphabet of size <i>n</i>, where no code word is longer than <i>L</i>.  It is a greedy algorithm, and a generalization of Huffman's original algorithm.  Package-merge works by reducing the code construction problem to the binary <i>coin collector's problem</i>.",
+   "missing": false,
+   "qid": "Q7122881",
+   "redirects": {
+    "Package-Merge algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Package-merge algorithm",
+   "wikidata": []
+  },
+  "Prediction by partial matching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Prediction by partial matching</b> (<b>PPM</b>) is an adaptive statistical data compression technique based on context modeling and prediction. PPM models use a set of previous symbols in the uncompressed symbol stream to predict the next symbol in the stream.  PPM algorithms can also be used to cluster data into predicted groupings in cluster analysis.",
+   "missing": false,
+   "qid": "Q2541",
+   "redirects": {
+    "PPM compression algorithm": [],
+    "PPM-D": [],
+    "PPMd": [
+     "Redirects from abbreviations"
+    ],
+    "Prediction by Partial Matching": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Prediction by partial matching",
+   "wikidata": [
+    "PPM"
+   ]
+  },
+  "Range coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Range coding</b> (or <b>range encoding</b>) is an entropy coding method defined by G. Nigel N. Martin in a 1979 paper, which effectively rediscovered the FIFO arithmetic code first introduced by Richard Clark Pasco in 1976. Given a stream of symbols and their probabilities, a range coder produces a space-efficient stream of bits to represent these symbols and, given the stream and the probabilities, a range decoder reverses the process.",
+   "missing": false,
+   "qid": "Q818947",
+   "redirects": {
+    "Range encoder": [],
+    "Range encoding": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Range coding",
+   "wikidata": [
+    "range encoding"
+   ]
+  },
+  "Re-Pair": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Re-Pair</b> (short for <b>recursive pairing</b>) is a grammar-based compression algorithm that, given an input text, builds a straight-line program, i.e. a context-free grammar generating a single string: the input text. In order to perform the compression in linear time, it consumes the amount of memory that is approximately five times the size of its input.",
+   "missing": false,
+   "qid": "Q85796184",
+   "redirects": {
+    "Recursive Pairing": []
+   },
+   "title": "Re-Pair",
+   "wikidata": []
+  },
+  "Run-length encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Run-length encoding</b> (<b>RLE</b>) is a form of lossless data compression in which <i>runs</i> of data (consecutive occurrences of the same data value) are stored as a single occurrence of that data value and a count of its consecutive occurrences, rather than as the original run. For example, a sequence of \"green green green green green\" in an image built up from colored dots could be shortened to \"green x 5\".",
+   "missing": false,
+   "qid": "Q2797",
+   "redirects": {
+    ".rle": [],
+    "RL Encoding": [],
+    "RLE Compression": [],
+    "Run length": [],
+    "Run length coding": [],
+    "Run length encoding": [],
+    "Run-length": [],
+    "Run-length coded": [],
+    "Run-length coding": [],
+    "T.45 (standard)": []
+   },
+   "title": "Run-length encoding",
+   "wikidata": [
+    "RLE"
+   ]
+  },
+  "SDCH": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SDCH</b> (<b>Shared Dictionary Compression for HTTP</b>), pronounced \"sandwich\", is a data compression algorithm created by Google, based on VCDIFF (RFC 3284).",
+   "missing": false,
+   "qid": "Q25099788",
+   "redirects": {
+    "Sdch": [
+     "Redirects from moves"
+    ],
+    "Shared Dictionary Compression Over HTTP": [],
+    "Shared Dictionary Compression for HTTP": []
+   },
+   "title": "SDCH",
+   "wikidata": [
+    "SDCH"
+   ]
+  },
+  "Sequitur algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sequitur</b> (or <b>Nevill-Manning–Witten algorithm</b>) is a recursive algorithm developed by Craig Nevill-Manning and Ian H. Witten in 1997 that infers a hierarchical structure (context-free grammar) from a sequence of discrete symbols. The algorithm operates in linear space and time. It can be used in data compression software applications.",
+   "missing": false,
+   "qid": "Q477535",
+   "redirects": {
+    "Nevill-Manning algorithm": [],
+    "SEQUITUR algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Sequiter algorithm": []
+   },
+   "title": "Sequitur algorithm",
+   "wikidata": []
+  },
+  "Set redundancy compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and information theory, <b>set redundancy compression</b> are methods of data compression that exploits redundancy between individual data groups of a set, usually a set of similar images.\nIt is wide used on medical and satellital images. The main methods are <b>min-max differential</b>, <b>min-max predictive</b> and <b>centroid method</b>.",
+   "missing": false,
+   "qid": "Q7456298",
+   "redirects": {},
+   "title": "Set redundancy compression",
+   "wikidata": []
+  },
+  "Shannon coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the field of data compression, <b>Shannon coding</b>, named after its creator, Claude Shannon, is a lossless data compression technique for constructing a prefix code based on a set of symbols and their probabilities (estimated or measured). It is suboptimal in the sense that it does not achieve the lowest possible expected code word length like Huffman coding does, and never better than but sometimes equal to the Shannon–Fano coding (Fano's method).",
+   "missing": false,
+   "qid": "Q11740845",
+   "redirects": {},
+   "title": "Shannon coding",
+   "wikidata": []
+  },
+  "Shannon–Fano coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the field of data compression, <b>Shannon–Fano coding</b>, named after Claude Shannon and Robert Fano, is one of two related techniques for constructing a prefix code based on a set of symbols and their probabilities (estimated or measured).",
+   "missing": false,
+   "qid": "Q2645",
+   "redirects": {
+    "Data compression/Shannon-Fano coding": [
+     "Redirects with old history"
+    ],
+    "Shannon-Fano code": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Shannon-Fano coding": [
+     "Redirects from modifications"
+    ],
+    "Shannon-fano": [],
+    "Shannon–Fano code": []
+   },
+   "title": "Shannon–Fano coding",
+   "wikidata": []
+  },
+  "Shannon–Fano–Elias coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In information theory, <b>Shannon–Fano–Elias coding</b> is a precursor to arithmetic coding, in which probabilities are used to determine codewords. It is named for Claude Shannon, Robert Fano, and Peter Elias.",
+   "missing": false,
+   "qid": "Q7489000",
+   "redirects": {
+    "Shannon-Fano-Elias coding": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Shannon–Fano–Elias coding",
+   "wikidata": []
+  },
+  "SheerVideo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SheerVideo</b> was a family of proprietary lossless video codecs developed by BitJazz Inc. The codecs enabled devices to play, capture, edit, and archive high-quality lossless videos in real time.",
+   "missing": false,
+   "qid": "Q267151",
+   "redirects": {},
+   "title": "SheerVideo",
+   "wikidata": []
+  },
+  "Snappy (compression)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Snappy</b> (previously known as <b>Zippy</b>) is a fast data compression and decompression library written in C++ by Google based on ideas from LZ77 and open-sourced in 2011. It does not aim for maximum compression, or compatibility with any other compression library; instead, it aims for very high speeds and reasonable compression. Compression speed is 250 MB/s and decompression speed is 500 MB/s using a single core of a circa 2011 \"Westmere\" 2.26 GHz Core i7 processor running in 64-bit mode. The compression ratio is 20–100% lower than gzip.",
+   "missing": false,
+   "qid": "Q3487131",
+   "redirects": {},
+   "title": "Snappy (compression)",
+   "wikidata": [
+    "Zippy",
+    "libsnappy"
+   ]
+  },
+  "Terse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TERSE</b> is an IBM archive file format that supports lossless compression. A TERSE file may contain a sequential data set, a partitioned data set (PDS), partitioned data set extended (PDSE), or a <i>large format dataset</i> (DSNTYPE=LARGE). Any record format (RECFM) is allowed as long as the record length is less than 32 K (64 K for RECFM=VBS). Records may contain printer control characters.",
+   "missing": false,
+   "qid": "Q28452000",
+   "redirects": {
+    "Terse (file format)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Terse",
+   "wikidata": [
+    ".trs"
+   ]
+  },
+  "Tunstall coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science and information theory, <b>Tunstall coding</b> is a form of entropy coding used for lossless data compression.",
+   "missing": false,
+   "qid": "Q7853376",
+   "redirects": {},
+   "title": "Tunstall coding",
+   "wikidata": []
+  },
+  "Unary coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unary coding</b>, or the unary numeral system, is an entropy encoding that represents a natural number, <span>n</span>, with <i><span>n</span></i> ones followed by a zero (if the term <i>natural number</i> is understood as <i>non-negative integer</i>) or with <span><i>n</i> - 1</span> ones followed by a zero (if the term <i>natural number</i> is understood as <i>strictly positive integer</i>). A unary number's code length would thus be <span><i>n</i> + 1</span> with that first definition, or <i><span>n</span></i> with that second definition. Unary code when vertical behaves like mercury in a thermometer that gets taller or shorter as <i>n</i> gets bigger or smaller, and so is sometimes called <b>thermometer code</b>. An alternative representation uses <i><span>n</span></i> or <span><i>n</i> - 1</span> zeros followed by a one, effectively swapping the ones and zeros, without loss of generality. For example, the first ten unary codes are:",
+   "missing": false,
+   "qid": "Q2606",
+   "redirects": {
+    "Thermometer code": [],
+    "Unary code": []
+   },
+   "title": "Unary coding",
+   "wikidata": [
+    "thermometer code"
+   ]
+  },
+  "Ut Video Codec Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>UT Video Codec Suite</b> is a fast, lossless video codec, developed by Takeshi Umezawa<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">梅澤 威志</span></span>, <span title=\"Hepburn transliteration\"><i lang=\"ja-Latn\">Umezawa Takeshi</i></span><span>)</span></span> and released under the free GNU General Public License. The algorithm of UT video is based on the Huffman code.",
+   "missing": false,
+   "qid": "Q2471879",
+   "redirects": {
+    "ULRA": [
+     "Redirects to related topics"
+    ],
+    "ULRG": [
+     "Redirects to related topics"
+    ],
+    "ULY0": [
+     "Redirects to related topics"
+    ],
+    "ULY2": [
+     "Redirects to related topics"
+    ],
+    "Ut video": [
+     "Redirects from alternative names"
+    ],
+    "Utvideo": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Ut Video Codec Suite",
+   "wikidata": [
+    "Ut Video"
+   ]
+  },
+  "YULS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>YULS</b> or <b>YUVsoft's Lossless Video Codec</b>, a lossless video codec developed by YUVsoft, was designed to produce highly compressed lossless video. YULS compares favorably, in terms of compression ratio, with other codecs.",
+   "missing": false,
+   "qid": "Q8046053",
+   "redirects": {},
+   "title": "YULS",
+   "wikidata": []
+  },
+  "ZPAQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ZPAQ</b> is an open source command line archiver for Windows and Linux. It uses a journaling or append-only format which can be rolled back to an earlier state to retrieve older versions of files and directories. It supports fast incremental update by adding only files whose last-modified date has changed since the previous update. It compresses using deduplication and several algorithms (LZ77, BWT, and context mixing) depending on the data type and the selected compression level. To preserve forward and backward compatibility between versions as the compression algorithm is improved, it stores the decompression algorithm in the archive. The ZPAQ source code includes a public domain API, <b>libzpaq</b>, which provides compression and decompression services to C++ applications. The format is believed to be unencumbered by patents.",
+   "missing": false,
+   "qid": "Q8063260",
+   "redirects": {
+    "Zpaq": []
+   },
+   "title": "ZPAQ",
+   "wikidata": []
+  },
+  "Zopfli": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zopfli</b> is a data compression library that performs deflate, gzip and zlib data encoding. It achieves higher compression ratios than mainstream Deflate and zlib implementations at the cost of being slower. Google first released Zopfli in February 2013 under the terms of Apache License 2.0. Google archived the project in October 2025.",
+   "missing": false,
+   "qid": "Q8074238",
+   "redirects": {},
+   "title": "Zopfli",
+   "wikidata": []
+  },
+  "Zstd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Zstandard</b> is a lossless data compression algorithm developed by Yann Collet at Facebook. <b>Zstd</b> is the corresponding reference implementation in C, released as open-source software on 31 August 2016.",
+   "missing": false,
+   "qid": "Q26737171",
+   "redirects": {
+    ".zst": [
+     "Redirects from file extensions"
+    ],
+    "Z standard": [],
+    "Zstandard": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Zstd",
+   "wikidata": [
+    "Zstd",
+    "RFC 8478",
+    "RFC 8878"
+   ]
+  }
+ },
+ "names": {
+  ".bie": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".jb2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  ".jbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  ".jls": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from file extensions"
+   ],
+   "redirect": true,
+   "to": "Lossless JPEG"
+  },
+  ".trs": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "APE": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ape (disambiguation)"
+  },
+  "AZ64 Encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adaptive Hufman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adaptive Huffman coding"
+  },
+  "AdvDef": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Deflate"
+  },
+  "Advpng": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Deflate"
+  },
+  "Algorithm FGK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adaptive Huffman coding"
+  },
+  "Algorithm V": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Adaptive Huffman coding"
+  },
+  "Apple Macintosh PackBits": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Arithmetic code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetic coding"
+  },
+  "Arithmetic coder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetic coding"
+  },
+  "Arithmetic encoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetic coding"
+  },
+  "Arithmetic encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arithmetic coding"
+  },
+  "BSLDCA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burrows–Wheeler transform"
+  },
+  "BW transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burrows–Wheeler transform"
+  },
+  "BWT transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burrows–Wheeler transform"
+  },
+  "Ben Greenwood": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ben Greenwood"
+  },
+  "Block sorting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burrows–Wheeler transform"
+  },
+  "Block-sorting Lossless Data Compression Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burrows–Wheeler transform"
+  },
+  "Brotli Compressed Data Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brotli"
+  },
+  "Brotli Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from more specific names"
+   ],
+   "redirect": true,
+   "to": "Brotli"
+  },
+  "Brotly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Brotli"
+  },
+  "Bsdiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Bunzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "Bunzip2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "Burrows-wheeler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burrows–Wheeler transform"
+  },
+  "Byte pair compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Byte-pair encoding"
+  },
+  "Bz2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "Bzip": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "Coding tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Context-based adaptive binary arithmetic coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Context-adaptive binary arithmetic coding"
+  },
+  "CsBOCU1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Binary Ordered Compression for Unicode"
+  },
+  "DST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Daylight saving time"
+  },
+  "Data compression/Arithmetic coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Arithmetic coding"
+  },
+  "Data compression/Deflation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Deflate"
+  },
+  "Data compression/Huffman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Data compression/LZW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Lempel–Ziv–Welch"
+  },
+  "Data compression/Shannon-Fano coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with old history"
+   ],
+   "redirect": true,
+   "to": "Shannon–Fano coding"
+  },
+  "Deflater": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Deflate"
+  },
+  "Deflation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Deflation"
+  },
+  "Delta coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Delta processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Dictionary encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dictionary coder"
+  },
+  "Difference": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Difference"
+  },
+  "Differential compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Dual tile encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Byte-pair encoding"
+  },
+  "EFT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "EFT"
+  },
+  "Elias delta code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elias delta coding"
+  },
+  "Elias gamma code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elias gamma coding"
+  },
+  "Elias omega code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elias omega coding"
+  },
+  "Elias γ code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Elias gamma coding"
+  },
+  "Elias γ coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Elias gamma coding"
+  },
+  "Elias δ code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Elias delta coding"
+  },
+  "Elias δ coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Elias delta coding"
+  },
+  "Elias ω coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Elias omega coding"
+  },
+  "Even–Rodeh code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Exp-Golomb code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Exp-Golomb coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exponential-Golomb coding"
+  },
+  "FF Video 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FF Video Codec 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fast Efficient & Lossless Image Compression System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "FELICS"
+  },
+  "Fibonacci code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fibonacci coding"
+  },
+  "Fibonacci encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fibonacci coding"
+  },
+  "Fibonacci representation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fibonacci coding"
+  },
+  "Flate": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Flate"
+  },
+  "Gamma code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elias gamma coding"
+  },
+  "Gamma coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elias gamma coding"
+  },
+  "Golomb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Golomb"
+  },
+  "Golomb code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Golomb coding"
+  },
+  "Golomb's code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Golomb coding"
+  },
+  "Golomb-Rice code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Golomb coding"
+  },
+  "Golomb-coded set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Golomb coding"
+  },
+  "Hoffman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Hu-Tucker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffman Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffman Decoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffman code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffman codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffman encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffman tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffman-Shannon-Fano coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffmann code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffmann coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffmann encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dictionary coder"
+  },
+  "Hufman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Hufman encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "IBM Terse": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "INFLATE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ISO 29199-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "ISO/IEC 11544": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "ISO/IEC 29199-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "ITU T.82": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "In-file delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "JBIG2 bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JPEG Lossless": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lossless JPEG"
+  },
+  "JPEG Lossless Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lossless JPEG"
+  },
+  "JPEG XR bitmap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JPEG extended range": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "JXL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "JXL"
+  },
+  "JXR": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "K-ary Huffman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "K-ary Huffman encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "K-ary Hufman encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "LZ4 compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "LZ4 (compression algorithm)"
+  },
+  "LZ5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LZO compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lempel–Ziv–Oberhumer"
+  },
+  "LZO-RLE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Lempel–Ziv–Oberhumer"
+  },
+  "LZW compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lempel–Ziv–Welch"
+  },
+  "Large-window brotli": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brotli"
+  },
+  "Lempel-Ziv Finite State Entropy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "LZFSE"
+  },
+  "Lempel-Ziv Prediction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lempel-Ziv-Welch data compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lempel–Ziv–Welch"
+  },
+  "Lempel–Ziv Ross Williams": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lempel–Ziv–Markov algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Levenstein coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Levenshtein coding"
+  },
+  "MS MPPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Microsoft Point-to-Point Compression"
+  },
+  "MS Point-to-Point Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Microsoft Point-to-Point Compression"
+  },
+  "MTF transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Move-to-front transform"
+  },
+  "Macintosh RLE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft MPPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Microsoft Point-to-Point Compression"
+  },
+  "Modified Huffman": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modified Huffman coding"
+  },
+  "Move to front": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Move-to-front transform"
+  },
+  "Move-to-front coder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Move-to-front transform"
+  },
+  "Move-to-front heuristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Move-to-front transform"
+  },
+  "Negafibonacci": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Negafibonacci coding"
+  },
+  "Nevill-Manning algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequitur algorithm"
+  },
+  "Nevill-Manning–Witten algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 1951": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 8478": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 8878": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RL Encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "RLE Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "Range encoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Range coding"
+  },
+  "Rice code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Golomb coding"
+  },
+  "Rice codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Golomb coding"
+  },
+  "Run length coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "Run-length": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "Run-length coded": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "SLS": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "SLS"
+  },
+  "Sequiter algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequitur algorithm"
+  },
+  "Shannon–Fano code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shannon–Fano coding"
+  },
+  "Shared Dictionary Compression for HTTP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SDCH"
+  },
+  "Shared dictionary compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dictionary coder"
+  },
+  "Static Huffman coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "T.45": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "T45"
+  },
+  "T.82": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "T.832": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "T.85": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JBIG"
+  },
+  "T.88": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Unary code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unary coding"
+  },
+  "VP8L": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebP"
+  },
+  "WMPhoto": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JPEG XR"
+  },
+  "YUVsoft's Lossless Video Codec": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Ziv-Lempel-Welch": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lempel–Ziv–Welch"
+  },
+  "block-sorting compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Burrows–Wheeler transform"
+  },
+  "centroid method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "data differencing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "dictionary compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Dictionary coder"
+  },
+  "digram coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Byte-pair encoding"
+  },
+  "disctionary-based compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "exponential-Golomb code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "grammar-based compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Grammar-based code"
+  },
+  "libbzip2": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bzip2"
+  },
+  "libsnappy": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "libzpaq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lzop": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Lempel–Ziv–Oberhumer"
+  },
+  "min-max differential": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "min-max predictive": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "move-to-front (MTF) transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "recursive Elias codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "recursive pairing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "shared-dictionary coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "substitution coder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "thermometer code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unary coding"
+  }
+ }
+}

@@ -1,0 +1,842 @@
+{
+ "articles": {
+  "CLMUL instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Carry-less Multiplication</b> (<b>CLMUL</b>) is an extension to the x86 instruction set used by microprocessors from Intel and AMD which was proposed by Intel in March 2008 and made available in the Intel Westmere processors announced in early 2010. Mathematically, the instruction implements multiplication of polynomials over the  finite field  GF(2) where the bitstring <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mo stretchy=\"false\">…</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>63</mn></mrow></msub></mstyle></mrow></math> represents the polynomial <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>1</mn></mrow></msub><mi>X</mi><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msub><msup><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow data-mjx-texclass=\"ORD\"><mn>63</mn></mrow></msub><msup><mi>X</mi><mrow data-mjx-texclass=\"ORD\"><mn>63</mn></mrow></msup></mstyle></mrow></math>. The CLMUL instruction also allows a more efficient implementation of the closely related multiplication of larger finite fields GF(2<sup><i>k</i></sup>) than the traditional instruction set.",
+   "missing": false,
+   "qid": "Q5012774",
+   "redirects": {
+    "CLMUL": [],
+    "PCLMULHQLQDQ": [],
+    "PCLMULLQLQDQ": [],
+    "PCLMULQDQ": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "CLMUL instruction set",
+   "wikidata": [
+    "Carry-less Multiplication"
+   ]
+  },
+  "CPUID": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the x86 architecture, the <b>CPUID</b> instruction (identified by a <code>CPUID</code> opcode) is a processor supplementary instruction (its name derived from \"CPU Identification\") allowing software to discover details of the processor. It was introduced by Intel in 1993 with the launch of the Pentium and late 486 processors.",
+   "missing": false,
+   "qid": "Q1024235",
+   "redirects": {
+    "AuthenticAMD": [
+     "Redirects to sections"
+    ],
+    "CPU flag (x86)": [],
+    "Cpuid": [
+     "Redirects from other capitalisations"
+    ],
+    "Genuineintel": [
+     "Redirects from miscapitalisations",
+     "Redirects to sections"
+    ],
+    "Indirect Branch Control": [
+     "Redirects to list entries",
+     "Redirects with possibilities"
+    ],
+    "Indirect Branch Control Extension": [
+     "Redirects from other capitalisations",
+     "Redirects to list entries",
+     "Redirects with possibilities"
+    ],
+    "Indirect Branch Prediction Barrier": [
+     "Redirects to list entries"
+    ],
+    "Indirect Branch Restricted Speculation": [
+     "Redirects to list entries"
+    ],
+    "Indirect branch control": [
+     "Redirects from other capitalisations",
+     "Redirects to list entries",
+     "Redirects with possibilities"
+    ],
+    "Indirect branch control extension": [
+     "Redirects from other capitalisations",
+     "Redirects to list entries",
+     "Redirects with possibilities"
+    ],
+    "Indirect branch prediction barrier": [
+     "Redirects to list entries"
+    ],
+    "Indirect branch restricted speculation": [
+     "Redirects to list entries"
+    ],
+    "STIBP": [
+     "Redirects to list entries"
+    ],
+    "Single Thread Indirect Branch Predictor": [
+     "Redirects to list entries"
+    ],
+    "Single thread indirect branch predictor": [
+     "Redirects to list entries"
+    ],
+    "Speculative Store Bypass Disable": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Speculative store bypass disable": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Ssbd": [
+     "Redirects from abbreviations",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "CPUID",
+   "wikidata": [
+    "CPU IDentification",
+    "CPUID instruction"
+   ]
+  },
+  "Control-flow integrity": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Control-flow integrity</b> (<b>CFI</b>) is a general term for computer security techniques that prevent a wide variety of malware attacks from redirecting the flow of execution (the control flow) of a program.",
+   "missing": false,
+   "qid": "Q27627868",
+   "redirects": {
+    "Control Flow Guard": [],
+    "Control flow integrity": [],
+    "Control-flow Enforcement Technology": [
+     "Redirects to related topics"
+    ],
+    "Control-flow enforcement technology": [
+     "Redirects to related topics"
+    ],
+    "Intel CET": [
+     "Redirects from abbreviations",
+     "Redirects to related topics"
+    ],
+    "Intel Control-flow Enforcement Technology": [
+     "Redirects to related topics"
+    ],
+    "Intel control-flow enforcement technology": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Control-flow integrity",
+   "wikidata": []
+  },
+  "FCMOV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FCMOV</b> is a floating point conditional move opcode of the Intel x86 architecture, first introduced in Pentium Pro processors. It copies the contents of one of the floating point stack register, depending on the contents of EFLAGS integer flag register, to the ST(0) (top of stack) register. There are 8 variants of the instruction selected by the condition codes that need be set for the instruction to perform the move.",
+   "missing": false,
+   "qid": "Q5424761",
+   "redirects": {
+    "Fcmov": []
+   },
+   "title": "FCMOV",
+   "wikidata": [
+    "floating point conditional move"
+   ]
+  },
+  "HLT (x86 instruction)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the x86 computer architecture, <b><code>HLT</code></b> (halt) is an assembly language instruction which suspends the central processing unit (CPU) until the next external interrupt is fired. Interrupts are signals sent by hardware devices to the CPU alerting it that an event occurred to which it should react. For example, hardware timers send interrupts to the CPU at regular intervals.",
+   "missing": false,
+   "qid": "Q4229140",
+   "redirects": {
+    "HLT instruction": []
+   },
+   "title": "HLT (x86 instruction)",
+   "wikidata": []
+  },
+  "INT (x86 instruction)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>INT</b> is an assembly language instruction for x86 processors that generates a software interrupt. It takes the interrupt number formatted as a byte value.",
+   "missing": false,
+   "qid": "Q4041439",
+   "redirects": {
+    "0xCC": [
+     "Redirects to sections"
+    ],
+    "0xcc": [
+     "Redirects to sections"
+    ],
+    "INT 3": [],
+    "INT3": [],
+    "Int 3": [],
+    "Int3": [],
+    "Interrupt 3": [],
+    "X86-int": []
+   },
+   "title": "INT (x86 instruction)",
+   "wikidata": []
+  },
+  "JMP (x86 instruction)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the x86 assembly language, the <b><code>JMP</code></b> instruction performs an unconditional jump. Such an instruction transfers the flow of execution by changing the program counter. There are a number of different opcodes that perform a jump; depending on whether the processor is in real mode or protected mode, and an override instruction is used, the instructions may take 16-bit, 32-bit, or segment:offset pointers.",
+   "missing": false,
+   "qid": "Q6108529",
+   "redirects": {
+    "X86-jmp": []
+   },
+   "title": "JMP (x86 instruction)",
+   "wikidata": []
+  },
+  "MOVAPD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The x86 instruction set has several times been extended with SIMD (Single instruction, multiple data) instruction set extensions. These extensions, starting from the MMX instruction set extension introduced with Pentium MMX in 1997, typically define sets of wide registers and instructions that subdivide these registers into fixed-size lanes and perform a computation for each lane in parallel.",
+   "missing": false,
+   "qid": "Q128579275",
+   "redirects": {
+    "MOVAPD": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "MOVDDUP": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "MOVHPD": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "SIMD instructions": [
+     "Redirects from moves"
+    ],
+    "X86 SIMD instruction listings": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "List of x86 SIMD instructions",
+   "wikidata": []
+  },
+  "MOVDDUP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The x86 instruction set has several times been extended with SIMD (Single instruction, multiple data) instruction set extensions. These extensions, starting from the MMX instruction set extension introduced with Pentium MMX in 1997, typically define sets of wide registers and instructions that subdivide these registers into fixed-size lanes and perform a computation for each lane in parallel.",
+   "missing": false,
+   "qid": "Q128579275",
+   "redirects": {
+    "MOVAPD": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "MOVDDUP": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "MOVHPD": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "SIMD instructions": [
+     "Redirects from moves"
+    ],
+    "X86 SIMD instruction listings": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "List of x86 SIMD instructions",
+   "wikidata": []
+  },
+  "MOVHPD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The x86 instruction set has several times been extended with SIMD (Single instruction, multiple data) instruction set extensions. These extensions, starting from the MMX instruction set extension introduced with Pentium MMX in 1997, typically define sets of wide registers and instructions that subdivide these registers into fixed-size lanes and perform a computation for each lane in parallel.",
+   "missing": false,
+   "qid": "Q128579275",
+   "redirects": {
+    "MOVAPD": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "MOVDDUP": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "MOVHPD": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "SIMD instructions": [
+     "Redirects from moves"
+    ],
+    "X86 SIMD instruction listings": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "List of x86 SIMD instructions",
+   "wikidata": []
+  },
+  "Memory barrier": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>memory barrier</b>, also known as a <b>membar</b>, <b>memory fence</b> or <b>fence instruction</b>, is a type of barrier instruction that causes a central processing unit (CPU) or compiler to enforce an ordering constraint on memory operations issued before and after the barrier instruction. This typically means that operations issued prior to the barrier are guaranteed to be performed before operations issued after the barrier.",
+   "missing": false,
+   "qid": "Q875051",
+   "redirects": {
+    "Enforce In-Order Execution of I/O": [
+     "Redirects from moves"
+    ],
+    "Enforce In-order Execution of I/O": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors",
+     "Redirects with history"
+    ],
+    "Fence instruction": [],
+    "Membar": [],
+    "Memory fence": []
+   },
+   "title": "Memory barrier",
+   "wikidata": [
+    "memory fence",
+    "membar"
+   ]
+  },
+  "NOP (code)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>NOP</b>, <b>no-op</b>, or <b>NOOP</b> (pronounced \"no op\"; short for <b>no operation</b>) is a machine language instruction and its assembly language mnemonic, programming language statement, or computer protocol command that does nothing.",
+   "missing": false,
+   "qid": "Q1791410",
+   "redirects": {
+    "0x90": [
+     "Redirects for convenience",
+     "Redirects from acronyms"
+    ],
+    "Do nothing instruction": [],
+    "NOOP (code)": [],
+    "No op": [],
+    "No operation": [
+     "Redirects from long names"
+    ],
+    "No-op": [
+     "Redirects from alternative names"
+    ],
+    "Null statement": [
+     "Redirects to sections"
+    ],
+    "Placeholder (Computer syntax)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "NOP (code)",
+   "wikidata": [
+    "no-op",
+    "NOOP",
+    "no operation"
+   ]
+  },
+  "System Management Mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>System Management Mode</b> (<b>SMM</b>, sometimes called <b>ring −2</b> in reference to protection rings) is an operating mode of x86 central processor units (CPUs) in which all normal execution, including the operating system, is suspended.  An alternate software system which usually resides in the computer's firmware, or a hardware-assisted debugger, is then executed with high privileges.",
+   "missing": false,
+   "qid": "Q1197124",
+   "redirects": {
+    "Ring -2": [
+     "Redirects from related words"
+    ],
+    "Ring −2": [
+     "Redirects to related topics"
+    ],
+    "SMRAM": [],
+    "System Management Interrupt": [],
+    "System Management Interrupts": [],
+    "System management interrupt": [],
+    "USB legacy support": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "System Management Mode",
+   "wikidata": [
+    "SMM",
+    "Ring −2",
+    "ring -2"
+   ]
+  },
+  "TEST (x86 instruction)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the x86 assembly language, the <code><b>TEST</b></code> instruction performs a bitwise AND on two operands. The flags <code>SF</code>, <code>ZF</code>, <code>PF</code> are modified while the numerical result of the AND is discarded. The <code>OF</code> and <code>CF</code> flags are set to <code>0</code>, while <code>AF</code> flag is undefined. There are 9 different opcodes for the TEST instruction depending on the type and size of the operands. It can test 8-bit, 16-bit, 32-bit, or 64-bit values. It can also test registers and memory against registers and immediate values.",
+   "missing": false,
+   "qid": "Q7670056",
+   "redirects": {},
+   "title": "TEST (x86 instruction)",
+   "wikidata": []
+  },
+  "X86 Bit manipulation instruction set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bit manipulation instructions sets</b> (<b>BMI sets</b>) are extensions to the x86 instruction set architecture for microprocessors from Intel and AMD.  The purpose of these instruction sets is to improve the speed of bit manipulation. All the instructions in these sets are non-SIMD and operate only on general-purpose registers.",
+   "missing": false,
+   "qid": "Q16987893",
+   "redirects": {
+    "Advanced Bit Manipulation": [],
+    "BMI2": []
+   },
+   "title": "X86 Bit manipulation instruction set",
+   "wikidata": [
+    "BMI set",
+    "BMI1",
+    "BMI1, and BMI2"
+   ]
+  }
+ },
+ "names": {
+  "0x90": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects for convenience",
+    "Redirects from acronyms"
+   ],
+   "redirect": true,
+   "to": "NOP (code)"
+  },
+  "AES decrypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AES decrypt last": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AES encrypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AES encrypt last": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AES inverse mix columns": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ASCII adjust after addition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CPU IDentification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CPU flag": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Do nothing instruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NOP (code)"
+  },
+  "Enforce In-Order Execution of I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Memory barrier"
+  },
+  "Load Kernel GS Base": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Parallel Bits Deposit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Parallel Bits Extract": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SETALC": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Store task register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Subtract with Borrow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Timed pause": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Trailing zero count": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Find first set"
+  },
+  "User level monitor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "X86-int": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "INT (x86 instruction)"
+  },
+  "X86-jmp": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "JMP (x86 instruction)"
+  },
+  "add packed double": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "add packed single": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "add scalar double": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "add scalar single": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "add with carry": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "adjust RPL": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "and not": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bit test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bit test and complement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bit test and reset": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bit test and set": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cache line demote": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cache line flush": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compare and exchange 8 bytes": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compare packed double": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compare packed single": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compare scalar single": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compare string": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "conditional move": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Predication (computer architecture)"
+  },
+  "convert byte to word": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "convert word to doubleword": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "count leading zeros": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Find first set"
+  },
+  "decimal adjust after addition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "decimal adjust after subtraction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "fence instruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Memory barrier"
+  },
+  "floating point add": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "floating point conditional move": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "floating point divide": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "interrupt return": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "load access rights": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "load global descriptor table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "load local descriptor table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "load machine status word": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "load segment limit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "load task register": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Load task register"
+  },
+  "membar": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Memory barrier"
+  },
+  "move string": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "move with zero extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "push all": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "push flags": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "virtual machine function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

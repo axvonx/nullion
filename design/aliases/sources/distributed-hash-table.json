@@ -1,0 +1,412 @@
+{
+ "articles": {
+  "Chord (peer-to-peer)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>Chord</b> is a protocol and algorithm for a peer-to-peer distributed hash table. A distributed hash table stores key-value pairs by assigning keys to different computers (known as \"nodes\"); a node will store the values for all the keys for which it is responsible. Chord specifies how keys are assigned to nodes, and how a node can discover the value for a given key by first locating the node responsible for that key.",
+   "missing": false,
+   "qid": "Q1076368",
+   "redirects": {
+    "Chord (DHT)": [],
+    "Chord (P2P)": [],
+    "Chord (distributed hash table)": [],
+    "Chord algorithm": [],
+    "Chord p2p": [],
+    "Chord peer-to-peer lookup service": [],
+    "Chord project": [],
+    "Chord protocol": []
+   },
+   "title": "Chord (peer-to-peer)",
+   "wikidata": []
+  },
+  "Consistent hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>consistent hashing</b> is a special kind of hashing technique such that when a hash table is resized, only <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mi>m</mi></mstyle></mrow></math> keys need to be remapped on average where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> is the number of keys and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> is the number of slots. Consistent hashing evenly distributes cache keys across shards, even if some of the shards crash or become unavailable. In contrast, in most traditional hash tables, a change in the number of array slots causes nearly all keys to be remapped because the mapping between the keys and the slots is defined by a modular operation.",
+   "missing": false,
+   "qid": "Q1757218",
+   "redirects": {
+    "Consistent hash": [],
+    "Hash ring": [],
+    "Hashring": [],
+    "Stable hashing": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Consistent hashing",
+   "wikidata": []
+  },
+  "Content-addressable network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>content-addressable network</b> (<b>CAN</b>) is a distributed, decentralized P2P infrastructure that provides hash table functionality on an Internet-like scale.  CAN was one of the original four distributed hash table proposals, introduced concurrently with Chord, Pastry, and Tapestry.",
+   "missing": false,
+   "qid": "Q3408069",
+   "redirects": {
+    "Content Addressable Network": [
+     "Redirects from other capitalisations"
+    ],
+    "Content addressable network": [
+     "Redirects from moves"
+    ],
+    "Content-addressable": []
+   },
+   "title": "Content-addressable network",
+   "wikidata": []
+  },
+  "Dynamo (storage system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dynamo</b> is a set of techniques that together can form a highly available key-value structured storage system or a distributed data store. It has properties of both databases and distributed hash tables (DHTs). It was created to help address some scalability issues that Amazon experienced during the holiday season of 2004.  By 2007, it was used in Amazon Web Services, such as its Simple Storage Service (S3).",
+   "missing": false,
+   "qid": "Q955854",
+   "redirects": {},
+   "title": "Dynamo (storage system)",
+   "wikidata": []
+  },
+  "Freenet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Hyphanet</b> (until mid-2023: <b>Freenet</b>) is a peer-to-peer platform for censorship-resistant, anonymous communication. It uses a decentralized distributed data store to keep and deliver information, and has a suite of free software for publishing and communicating on the Web without fear of censorship. Both Freenet and some of its associated tools were originally designed by Ian Clarke, who defined Freenet's goal as providing freedom of speech on the Internet with strong anonymity protection.",
+   "missing": false,
+   "qid": "Q540",
+   "redirects": {
+    "FUQID": [],
+    "Free Network Project": [],
+    "Free Network project": [],
+    "Free network project": [],
+    "FreeNet": [
+     "Redirects from other capitalisations"
+    ],
+    "Freedom network project": [],
+    "Freenet": [
+     "Redirects from moves"
+    ],
+    "Freenet Project": [],
+    "Freenet project": [],
+    "Freenet-China": [],
+    "Freesite": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "The Free Network Project": [],
+    "The Free Network project": [],
+    "The Free network project": [],
+    "The free network project": []
+   },
+   "title": "Hyphanet",
+   "wikidata": [
+    "FUQID",
+    "Freenet Utility for Queued Inserts and Downloads"
+   ]
+  },
+  "Kademlia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kademlia</b> is a distributed hash table for decentralized peer-to-peer computer networks designed by Petar Maymounkov and David Mazières in 2002. It specifies the structure of the network and the exchange of information through node lookups. Kademlia nodes communicate among themselves using UDP. A virtual or overlay network is formed by the participant nodes. Each node is identified by a number or <i>node ID</i>. The <i>node ID</i> serves not only as identification, but the Kademlia algorithm uses the <i>node ID</i> to locate values (usually file hashes or keywords).",
+   "missing": false,
+   "qid": "Q961691",
+   "redirects": {
+    "Kademelia": [],
+    "Kademia": [],
+    "Kademila": [],
+    "Kademlia P2P protocol": [],
+    "Kadmelia": [],
+    "Kadmilia": []
+   },
+   "title": "Kademlia",
+   "wikidata": []
+  },
+  "Koorde": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In peer-to-peer networks, <b>Koorde</b> is a distributed hash table (DHT) system based on the Chord DHT and the De Bruijn graph (De Bruijn sequence). Inheriting the simplicity of Chord, Koorde meets <span><i>O</i>(log <i>n</i>)</span> hops per node (where <span>n</span> is the number of nodes in the DHT), and <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mrow data-mjx-texclass=\"INNER\"><mo data-mjx-texclass=\"OPEN\">(</mo><mrow data-mjx-texclass=\"ORD\"><mfrac><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>log</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo data-mjx-texclass=\"CLOSE\">)</mo></mrow></mstyle></mrow></math>⁠</span> hops per lookup request with <span><i>O</i>(log <i>n</i>)</span> neighbors per node.",
+   "missing": false,
+   "qid": "Q6430747",
+   "redirects": {},
+   "title": "Koorde",
+   "wikidata": []
+  },
+  "Mainline DHT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mainline DHT</b> is the name given to the Kademlia-based distributed hash table (DHT) used by BitTorrent clients to find peers via the BitTorrent protocol. The idea of using a DHT for distributed tracking in BitTorrent was first implemented in Azureus 2.3.0.0 (now known as Vuze) in May 2005, from which it gained significant popularity. Unrelated but around the same time, BitTorrent, Inc. released a similar DHT into their client called Mainline DHT, and thus popularized the use of distributed tracking in the BitTorrent protocol. Measurement showed that by 2013, the concurrent number of users of Mainline DHT is from 16 million to 28 million, with intra-day changes of at least 10 million.",
+   "missing": false,
+   "qid": "Q17068178",
+   "redirects": {
+    "BitTorrent DHT": []
+   },
+   "title": "Mainline DHT",
+   "wikidata": []
+  },
+  "Pastry (DHT)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pastry</b> is an overlay network and routing network for the implementation of a distributed hash table (DHT) similar to Chord. The key–value pairs are stored in a redundant peer-to-peer network of connected Internet hosts. The protocol is bootstrapped by supplying it with the IP address of a peer already in the network and from then on via the routing table which is dynamically built and repaired. It is claimed that because of its redundant and decentralized nature there is no single point of failure and any single node can leave the network at any time without warning and with little or no chance of data loss. The protocol is also capable of using a routing metric supplied by an outside program, such as ping or traceroute, to determine the best routes to store in its routing table.",
+   "missing": false,
+   "qid": "Q733318",
+   "redirects": {},
+   "title": "Pastry (DHT)",
+   "wikidata": []
+  },
+  "Project Voldemort": {
+   "fetched": "2026-12-21",
+   "missing": true,
+   "title": "Project Voldemort"
+  },
+  "Rendezvous hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rendezvous </b>or <b>highest random weight (HRW) hashing</b> is an algorithm that allows clients to achieve distributed agreement on a set of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> options out of a possible set of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> options. A typical application is when clients need to agree on which sites (or proxies) objects are assigned to.",
+   "missing": false,
+   "qid": "Q17148857",
+   "redirects": {
+    "Highest random weight": [],
+    "Highest random weight hashing": []
+   },
+   "title": "Rendezvous hashing",
+   "wikidata": []
+  },
+  "Riak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Riak</b> (pronounced \"ree-ack\" ) is a distributed NoSQL key-value data store that offers high availability, fault tolerance, operational simplicity, and scalability. Riak moved to an entirely open-source project in August 2017, with many of the licensed Enterprise Edition features being incorporated. Riak implements the principles from Amazon's Dynamo paper with heavy influence from the CAP theorem. Written in Erlang, Riak has fault-tolerant data replication and automatic data distribution across the cluster for performance and resilience.",
+   "missing": false,
+   "qid": "Q2328712",
+   "redirects": {},
+   "title": "Riak",
+   "wikidata": [
+    "Basho Riak"
+   ]
+  },
+  "ScyllaDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ScyllaDB</b> is a source-available distributed NoSQL wide-column data store. It was designed to be compatible with Apache Cassandra while achieving significantly higher throughputs and lower latencies. It supports the same protocols as Cassandra (CQL) and the same file formats (SSTable), but is a completely rewritten implementation, using the C++20 language replacing Cassandra's Java, and the Seastar asynchronous programming library replacing classic Linux programming techniques such as threads, shared memory and mapped files. In addition to implementing Cassandra's protocols, ScyllaDB also implements the Amazon DynamoDB API.",
+   "missing": false,
+   "qid": "Q28957065",
+   "redirects": {
+    "Scylla (database)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "ScyllaDB",
+   "wikidata": [
+    "ScyllaDB"
+   ]
+  },
+  "Skip graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Skip graphs</b> are a kind of distributed data structure based on skip lists. \nThey were invented in 2003 by James Aspnes and Gauri Shah. \nA nearly identical data structure called SkipNet was independently invented by Nicholas Harvey, Michael Jones, Stefan Saroiu, Marvin Theimer and Alec Wolman, also in 2003.",
+   "missing": false,
+   "qid": "Q7535755",
+   "redirects": {},
+   "title": "Skip graph",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Bamboo": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bamboo"
+  },
+  "Basho Riak": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Chord p2p": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chord (peer-to-peer)"
+  },
+  "Chord peer-to-peer lookup service": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chord (peer-to-peer)"
+  },
+  "Chord project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chord (peer-to-peer)"
+  },
+  "Consistent hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Consistent hashing"
+  },
+  "Content-addressable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Content-addressable network"
+  },
+  "DSHT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Distributed hash table"
+  },
+  "HRW": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from abbreviations",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Human Rights Watch"
+  },
+  "Hash ring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Consistent hashing"
+  },
+  "Highest random weight": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rendezvous hashing"
+  },
+  "Kademelia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kademlia"
+  },
+  "Kademia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kademlia"
+  },
+  "Kademila": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kademlia"
+  },
+  "Kademlia P2P protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kademlia"
+  },
+  "Kadmelia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kademlia"
+  },
+  "Kadmilia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kademlia"
+  },
+  "PHT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PHT"
+  },
+  "Rendezvous": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Rendezvous"
+  },
+  "Riak KV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scylla": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Scylla"
+  },
+  "Secure Kademlia": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Stable hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Consistent hashing"
+  },
+  "Swift ring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "consistent hashing with bounded loads": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "eMule Kad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "highest random weight (HRW) hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "libketama": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

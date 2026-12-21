@@ -1,5 +1,936 @@
 {
  "articles": {
+  "ADFGVX cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>ADFGVX</b> cipher was a manually applied field cipher used by the Imperial German Army during World War I. It was used to transmit messages secretly using wireless telegraphy. ADFGVX was in fact an extension of an earlier cipher called <b>ADFGX</b> which was first used on 1 March 1918 on the German Western Front. ADFGVX was applied from 1 June 1918 on both the Western Front and Eastern Front.",
+   "missing": false,
+   "qid": "Q290299",
+   "redirects": {
+    "ADFGVX": [
+     "Redirects from short names"
+    ],
+    "ADFGVX Cipher": [],
+    "ADFGX": [
+     "Redirects to related topics"
+    ],
+    "ADFGX cipher": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ADFGVX cipher",
+   "wikidata": [
+    "ADFGVX",
+    "ADFGX cipher",
+    "ADFGX"
+   ]
+  },
+  "Affine cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>affine cipher</b> is a type of monoalphabetic substitution cipher, where each letter in an alphabet is mapped to its numeric equivalent, encrypted using a simple mathematical function, and converted back to a letter. The formula used means that each letter encrypts to one other letter, and back again, meaning the cipher is essentially a standard substitution cipher with a rule governing which letter goes to which. As such, it has the weaknesses of all substitution ciphers. Each letter is enciphered with the function <span>(<i>ax</i> + <i>b</i>) mod 26</span>, where <span>b</span> is the magnitude of the shift.",
+   "missing": false,
+   "qid": "Q382486",
+   "redirects": {
+    "Affine cypher": [],
+    "Affine encryption": []
+   },
+   "title": "Affine cipher",
+   "wikidata": []
+  },
+  "Alberti cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Alberti cipher</b>, created in 1467 by Italian architect Leon Battista Alberti, was one of the first polyalphabetic ciphers. In the opening pages of his treatise <i>De componendis cifris</i> he explained how his conversation with the papal secretary Leonardo Dati about a recently developed movable type printing press led to the development of his cipher wheel.",
+   "missing": false,
+   "qid": "Q2282737",
+   "redirects": {
+    "Alberti Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Alberti Cipher Disk": [
+     "Redirects from other capitalisations"
+    ],
+    "Alberti cipher disc": [],
+    "Alberti cipher disk": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Alberti encryption": [],
+    "Alberti table": []
+   },
+   "title": "Alberti cipher",
+   "wikidata": []
+  },
+  "Alphabetum Kaldeorum": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Alphabetum Kaldeorum</b> (\"alphabet of the Chaldeans\") is one of the best known ciphers of the Middle Ages. Its name refers to Chaldea, whose inhabitants during the medieval era were reputed to have mysterious and magical knowledge.",
+   "missing": false,
+   "qid": "Q731132",
+   "redirects": {},
+   "title": "Alphabetum Kaldeorum",
+   "wikidata": []
+  },
+  "Arnold Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Arnold Cipher</b> was a book cipher used by John André and Benedict Arnold during the negotiations that led to Arnold's failed attempt to surrender West Point to the British in 1780.",
+   "missing": false,
+   "qid": "Q4794996",
+   "redirects": {
+    "Arnold cipher": []
+   },
+   "title": "Arnold Cipher",
+   "wikidata": []
+  },
+  "Atbash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Atbash</b> (Hebrew: <span lang=\"he\" dir=\"rtl\">אתבש</span>; also transliterated <b>Atbaš</b>) is a monoalphabetic substitution cipher originally used to encrypt the Hebrew alphabet. It can be modified for use with any known writing system with a standard collating order.",
+   "missing": false,
+   "qid": "Q259563",
+   "redirects": {
+    "Atbach Cipher": [],
+    "Atbas": [],
+    "Atbash Cipher": [],
+    "Atbash cipher": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ],
+    "Atbash cypher": [],
+    "Atbaš": [
+     "Redirects from alternative spellings"
+    ],
+    "Atbaš cipher": [],
+    "Athbash": []
+   },
+   "title": "Atbash",
+   "wikidata": [
+    "Atbaš"
+   ]
+  },
+  "Autokey cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>autokey cipher</b> (also known as the <b>autoclave cipher</b>) is a cipher that incorporates the message (the plaintext) into the key. The key is generated from the message in some automated fashion, sometimes by selecting certain letters from the text or, more commonly, by adding a short <i>primer key</i> to the front of the message.",
+   "missing": false,
+   "qid": "Q1989639",
+   "redirects": {
+    "Autocipher": [],
+    "Autoclave cipher": [],
+    "Autoclave cypher": [],
+    "Autokey cypher": [
+     "Redirects from alternative spellings",
+     "Redirects with history"
+    ]
+   },
+   "title": "Autokey cipher",
+   "wikidata": []
+  },
+  "BID/60": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>BID/60</b>, also called <b>Singlet</b>, was a British encryption machine. It was used by the British intelligence services from around 1949 or 1950 onwards. The system is a rotor machine, and would appear to have used 10 rotors. There are some apparent similarities between this machine and the US / NATO KL-7 device.",
+   "missing": false,
+   "qid": "Q4835641",
+   "redirects": {
+    "BID 60": [
+     "Redirects from alternative spacings"
+    ]
+   },
+   "title": "BID/60",
+   "wikidata": [
+    "Singlet"
+   ]
+  },
+  "Bacon's cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bacon's cipher</b> or the <b>Baconian cipher</b> is a method of steganographic message encoding devised by Francis Bacon in 1605. In steganography, a message is concealed in the presentation of text, rather than its content. Baconian ciphers are categorized as both a substitution cipher (in plain code) and a concealment cipher (using the two typefaces).",
+   "missing": false,
+   "qid": "Q798585",
+   "redirects": {
+    "Bacon cipher": [],
+    "Bacon code": [
+     "Redirects from alternative names"
+    ],
+    "Bacon cypher": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Bacon's code": [
+     "Redirects from alternative names"
+    ],
+    "Bacon's cypher": [
+     "Redirects from alternative spellings"
+    ],
+    "Baconian Cipher": [],
+    "Baconian cipher": [],
+    "Baconian encryption": [],
+    "Baconion": [],
+    "Bi-literal cipher": []
+   },
+   "title": "Bacon's cipher",
+   "wikidata": [
+    "Baconian cipher"
+   ]
+  },
+  "Bazeries cylinder": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Jefferson disk</b>, also called the <b>Bazeries cylinder</b> or <b>wheel cypher</b>, is a cipher system commonly attributed to Thomas Jefferson that uses a set of wheels or disks, each with letters of the alphabet arranged around their edge in an order, which is different for each disk and is usually ordered randomly.",
+   "missing": false,
+   "qid": "Q1063471",
+   "redirects": {
+    "Bazeries Cylinder": [
+     "Redirects from alternative names"
+    ],
+    "Bazeries cylinder": [],
+    "Jefferson cylinder": [],
+    "Jefferson disc": [],
+    "Jefferson wheel": [],
+    "Jefferson-Bazeries cylinder": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Jefferson/Bazeries cylinder": [],
+    "Jefferson–Bazeries cylinder": [],
+    "Wheel cipher": [],
+    "Wheel cypher": []
+   },
+   "title": "Jefferson disk",
+   "wikidata": []
+  },
+  "Beaufort cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Beaufort cipher,</b> created by Sir Francis Beaufort, is a substitution cipher similar to the Vigenère cipher, with a slightly modified enciphering mechanism and tableau. Its most famous application was in a rotor-based cipher machine, the Hagelin M-209. The Beaufort cipher is based on the Beaufort square which is essentially the same as a Vigenère square but in reverse order starting with the letter \"Z\" in the first row, where the first row and the last column serve the same purpose.",
+   "missing": false,
+   "qid": "Q1064203",
+   "redirects": {
+    "Beaufort Cypher": [
+     "Redirects from alternative spellings",
+     "Redirects from miscapitalisations"
+    ],
+    "Beaufort cypher": [],
+    "Variant Beaufort": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Beaufort cipher",
+   "wikidata": []
+  },
+  "Bifid cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In classical cryptography, the <b>bifid cipher</b> is a cipher which combines the Polybius square with transposition, and uses fractionation to achieve diffusion. It was invented around 1901 by Felix Delastelle.",
+   "missing": false,
+   "qid": "Q794679",
+   "redirects": {},
+   "title": "Bifid cipher",
+   "wikidata": []
+  },
+  "Book cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>book cipher</b>  is a cipher in which each word or letter in the plaintext of a message is replaced by some code that locates it in another text, the key.",
+   "missing": false,
+   "qid": "Q997683",
+   "redirects": {
+    "Bible Cipher": [],
+    "Book code": [],
+    "Code book attack": [],
+    "Ottendorf Cipher": [],
+    "Ottendorf cipher": []
+   },
+   "title": "Book cipher",
+   "wikidata": []
+  },
+  "Cadix": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<i><b>Cadix</b></i> was a World War II clandestine  intelligence center at Uzès, in southern France, from September 1940 to 9 November 1942. During this period southern France was under the control of Vichy France and not occupied by Nazi Germany. At <i>Cadix</i>, the predominantly Polish team of cryptanalysts who had previously worked at <i>PC Bruno</i> was reassembled, and worked against German and other Axis ciphers, including the German Enigma machine cipher. <i>Cadix</i> shut down when Germany occupied southern France.",
+   "missing": false,
+   "qid": "Q5016506",
+   "redirects": {
+    "Polish intelligence Station 300": []
+   },
+   "title": "Cadix",
+   "wikidata": []
+  },
+  "Caesar cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>Caesar cipher</b> is one of the simplest and most widely known encryption techniques used in cryptography. It is a type of substitution cipher in which each letter in the plaintext is replaced by a letter some fixed number of positions along the alphabet. For example, with a left shift of 3, <span>D</span> would be replaced by <span>A</span>, <span>E</span> would become <span>B</span>, and so on. The method is named after Julius Caesar, who used it in his private correspondence.",
+   "missing": false,
+   "qid": "Q180943",
+   "redirects": {
+    "Caesar Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Caesar Code": [],
+    "Caesar Shift": [],
+    "Caesar code": [],
+    "Caesar cypher": [],
+    "Caesar encryption": [],
+    "Caesar method": [],
+    "Caesar shift": [],
+    "Caesar shift cipher": [],
+    "Caesar's Cipher": [],
+    "Caesar's cipher": [],
+    "Caesar's code": [],
+    "Caesar's method": [],
+    "Caesar-shift substitution cipher": [],
+    "Caesarean cipher": [
+     "Redirects from alternative spellings"
+    ],
+    "Caesarian cipher": [],
+    "Caesar’s cipher": [],
+    "Caeser cipher": [],
+    "Ceasar Cipher": [],
+    "Ceasar cypher": [
+     "Redirects from misspellings"
+    ],
+    "Ceasarian cipher": [],
+    "Ceaserian cipher": [],
+    "Cesar cipher": [
+     "Redirects from misspellings"
+    ],
+    "Cesarian cipher": [],
+    "Ceserian cipher": [],
+    "ROT3": [],
+    "Rotation cipher": [],
+    "Shift cipher": [],
+    "Shift cypher": []
+   },
+   "title": "Caesar cipher",
+   "wikidata": [
+    "Caesar's cipher",
+    "shift cipher",
+    "Caesar's code",
+    "Caesar shift"
+   ]
+  },
+  "Cardan grille": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Cardan grille</b> is a method of writing secret messages using a grid.",
+   "missing": false,
+   "qid": "Q225643",
+   "redirects": {
+    "Cardan grilles": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Cardan grille",
+   "wikidata": []
+  },
+  "Chaocipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Chaocipher</b> is a cipher method invented by John Francis Byrne in 1918 and described in his 1953 autobiographical <i>Silent Years</i>. He believed Chaocipher was simple, yet unbreakable. Byrne stated that the machine he used to encipher his messages could  be fitted into a cigar box. He offered cash rewards for anyone who could solve it.",
+   "missing": false,
+   "qid": "Q281598",
+   "redirects": {},
+   "title": "Chaocipher",
+   "wikidata": []
+  },
+  "Combined Cipher Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Combined Cipher Machine</b> (<b>CCM</b>) (or <b>Combined Cypher Machine</b>) was a common cipher machine system for securing Allied communications during World War II and, for a few years after, by NATO. The British Typex machine and the US ECM Mark II were both modified so that they were interoperable.",
+   "missing": false,
+   "qid": "Q5150847",
+   "redirects": {
+    "Combined Cypher Machine": []
+   },
+   "title": "Combined Cipher Machine",
+   "wikidata": [
+    "CCM"
+   ]
+  },
+  "Copiale cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Copiale cipher</b> is an encrypted manuscript created in the 1700s and consisting of 75,000 handwritten characters filling 105 pages in a bound volume. Undeciphered for more than 260 years, the document was decrypted in 2011 with computer assistance.  An international team consisting of Kevin Knight of the University of Southern California Information Sciences Institute and Viterbi School of Engineering, along with Beáta Megyesi and Christiane Schaefer of Uppsala University in Sweden, found the cipher to be an encrypted German text.  The manuscript is a homophonic cipher that uses a complex substitution code, including symbols and letters, for its text and spaces.",
+   "missing": false,
+   "qid": "Q592857",
+   "redirects": {
+    "Copiale": [],
+    "Copiale Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Occulist Order": [
+     "Redirects from misspellings"
+    ],
+    "Oculist (secret society)": [],
+    "Oculist Order": []
+   },
+   "title": "Copiale cipher",
+   "wikidata": []
+  },
+  "DRYAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>DRYAD Numeral Cipher/Authentication System (KTC 1400 D)</b> is a simple, paper cryptographic system employed by the U.S. military for authentication and for encryption of short, numerical messages. Each unit with a radio is given a set of matching DRYAD code sheets. A single sheet is valid for a limited time (e.g. 6 hours), called a <i>cryptoperiod</i>.",
+   "missing": false,
+   "qid": "Q5206083",
+   "redirects": {
+    "DRYAD (Cryptography)": []
+   },
+   "title": "DRYAD",
+   "wikidata": []
+  },
+  "Enigma machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Enigma machine</b> is a cipher device developed and used in the early- to mid-20th century to protect commercial, diplomatic, and military communication. It was employed extensively by Nazi Germany during World War II, in all branches of the German military. The Enigma machine was considered so secure that it was used to encipher the most top-secret messages.",
+   "missing": false,
+   "qid": "Q150758",
+   "redirects": {
+    "158,962,555,217,826,360,000": [],
+    "3-rotor Enigma": [
+     "Redirects to sections"
+    ],
+    "4-rotor Enigma": [
+     "Redirects to sections"
+    ],
+    "Commercial Enigma": [],
+    "Commercial Enigma machine": [],
+    "ENIGMA": [],
+    "Enigma (computer)": [],
+    "Enigma (machine)": [],
+    "Enigma D": [],
+    "Enigma G": [],
+    "Enigma I": [],
+    "Enigma Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Enigma Reflector": [],
+    "Enigma cipher": [],
+    "Enigma cipher machine": [],
+    "Enigma code": [],
+    "Enigma code machine": [],
+    "Enigma cryptography machine": [],
+    "Enigma cypher": [],
+    "Enigma cypher machine": [],
+    "Enigma device": [],
+    "Enigma encryption machine": [],
+    "Enigma message": [],
+    "Enigma plug board": [],
+    "Enigma procedures": [],
+    "Enigma-machine": [],
+    "Funkschlüssel C": [],
+    "German Enigma message procedures": [],
+    "Naval Engima": [],
+    "Naval Enigma machine, M3": [],
+    "Steckerbrett": [],
+    "The Enigma machine": [
+     "Redirects from modifications"
+    ],
+    "The enigma machine": [
+     "Redirects from modifications"
+    ],
+    "Wehrmacht Engima": []
+   },
+   "title": "Enigma machine",
+   "wikidata": [
+    "Enigma machine"
+   ]
+  },
+  "Fialka": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, <b>Fialka (M-125)</b> is the name of a Cold War-era Soviet cipher machine. A rotor machine, the device uses 10 rotors, each with 30 contacts along with mechanical pins to control stepping. It also makes use of a punched card mechanism. <i>Fialka</i> means \"violet\" in Russian. Information regarding the machine was quite scarce until c. 2005 because the device had been kept secret.",
+   "missing": false,
+   "qid": "Q1120856",
+   "redirects": {
+    "FIALKA": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Fialka",
+   "wikidata": [
+    "M-125"
+   ]
+  },
+  "Four-square cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>four-square cipher</b> is a manual symmetric encryption technique.  It was invented by the French cryptographer Felix Delastelle.",
+   "missing": false,
+   "qid": "Q220871",
+   "redirects": {
+    "Four square cipher": []
+   },
+   "title": "Four-square cipher",
+   "wikidata": []
+  },
+  "Great Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Great Cipher</b> (French: <i>Grand chiffre</i>) was a nomenclator cipher developed by the Rossignols, several generations of whom served the French monarchs as cryptographers. The Great Cipher was so named because of its excellence and because it was reputed to be unbreakable.",
+   "missing": false,
+   "qid": "Q1107344",
+   "redirects": {
+    "Grand Chiffre": [],
+    "Grand Cipher": [],
+    "Great Cipher of Louis XIV": [],
+    "Great Cypher": [],
+    "The Great Cipher": [],
+    "The Great Cypher": []
+   },
+   "title": "Great Cipher",
+   "wikidata": []
+  },
+  "HX-63": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>HX-63</b> was an advanced rotor machine designed by Crypto AG founder Boris Hagelin. Development of the device started in 1952 and lasted a decade. The machine had nine rotors, each with 41 contacts. There were 26 keyboard inputs and outputs, leaving 15 wires to \"loop back\" through the rotors via a different path. Moreover, each rotor wire could be selected from one of two paths. The movement of the rotors was irregular and controlled by switches. There were two plugboards with the machine; one to scramble the input, and one for the loop-back wires. The machine also used a technique called reinjection (also called reentry), which increased its security exponentially. The machine could be set up in around 10<sup>600</sup> different configurations.",
+   "missing": false,
+   "qid": "Q3125216",
+   "redirects": {},
+   "title": "HX-63",
+   "wikidata": []
+  },
+  "Hebern rotor machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Hebern Rotor Machine</b> was an electro-mechanical encryption machine built by combining the mechanical parts of a standard typewriter with the electrical parts of an electric typewriter, connecting the two through a scrambler. It is the first example (though just barely) of a class of machines known as rotor machines that would become the primary form of encryption during World War II and for some time after, and which included such famous examples as the German Enigma.",
+   "missing": false,
+   "qid": "Q3274389",
+   "redirects": {
+    "Hebern Rotor Machine": [
+     "Redirects from other capitalisations"
+    ],
+    "Hebern machine": [],
+    "Sphinx of the Wireless": []
+   },
+   "title": "Hebern rotor machine",
+   "wikidata": []
+  },
+  "Hill cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In classical cryptography, the <b>Hill cipher</b> is a polygraphic substitution cipher based on linear algebra. Invented by Lester S. Hill in 1929, it was the first polygraphic cipher in which it was practical (though barely) to operate on more than three symbols at once.",
+   "missing": false,
+   "qid": "Q2454939",
+   "redirects": {
+    "Hill cryptosystem": [],
+    "Matrix encryption": []
+   },
+   "title": "Hill cipher",
+   "wikidata": []
+  },
+  "Jefferson disk": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Jefferson disk</b>, also called the <b>Bazeries cylinder</b> or <b>wheel cypher</b>, is a cipher system commonly attributed to Thomas Jefferson that uses a set of wheels or disks, each with letters of the alphabet arranged around their edge in an order, which is different for each disk and is usually ordered randomly.",
+   "missing": false,
+   "qid": "Q1063471",
+   "redirects": {
+    "Bazeries Cylinder": [
+     "Redirects from alternative names"
+    ],
+    "Bazeries cylinder": [],
+    "Jefferson cylinder": [],
+    "Jefferson disc": [],
+    "Jefferson wheel": [],
+    "Jefferson-Bazeries cylinder": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Jefferson/Bazeries cylinder": [],
+    "Jefferson–Bazeries cylinder": [],
+    "Wheel cipher": [],
+    "Wheel cypher": []
+   },
+   "title": "Jefferson disk",
+   "wikidata": []
+  },
+  "KL-7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>TSEC/KL-7</b>, also known as <b>Adonis</b> was an off-line non-reciprocal rotor encryption machine. The KL-7 had rotors to encrypt the text, most of which moved in a complex pattern, controlled by notched rings. The non-moving rotor was fourth from the left of the stack. The KL-7 also encrypted the message indicator.",
+   "missing": false,
+   "qid": "Q2511509",
+   "redirects": {
+    "KL-47": [],
+    "KL7": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "KL-7",
+   "wikidata": [
+    "TSEC/KL-7",
+    "ADONIS",
+    "POLLUX",
+    "AFSAM-7"
+   ]
+  },
+  "Lacida": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Lacida</b>, also called <b>LCD</b>, was a Polish rotor cipher machine.  It was designed and produced before World War II by Poland's Cipher Bureau for prospective wartime use by Polish military higher commands. Lacida was also known as Crypto Machine during a TNMOC Virtual Talk.",
+   "missing": false,
+   "qid": "Q1957628",
+   "redirects": {},
+   "title": "Lacida",
+   "wikidata": [
+    "LCD"
+   ]
+  },
+  "Lorenz cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Lorenz SZ40</b>, <b>SZ42a,</b> and <b>SZ42b</b> were German rotor stream cipher machines used by the German Army during World War II.  They were developed by C. Lorenz AG in Berlin. The model name <i>SZ</i> is derived from <i>Schlüssel-Zusatz</i>, meaning <i>cipher attachment</i>. The machines implemented a Vernam stream cipher.",
+   "missing": false,
+   "qid": "Q695493",
+   "redirects": {
+    "Lorentz Cipher": [],
+    "Lorentz Cypher": [],
+    "Lorentz Machine": [],
+    "Lorenz Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Lorenz Machine": [],
+    "Lorenz S42": [],
+    "Lorenz SZ 40": [],
+    "Lorenz SZ 40/42": [],
+    "Lorenz SZ40/42": [],
+    "Lorenz SZ42": [],
+    "Lorenz cypher": [
+     "Redirects from British spelling"
+    ],
+    "Lorenz machine": [],
+    "SZ40": [],
+    "Schlusselzusatz 40": [],
+    "Tunny (code name)": [],
+    "Tunny (cryptography)": [],
+    "Tunny cipher": [],
+    "Tunny decrypts": []
+   },
+   "title": "Lorenz cipher",
+   "wikidata": [
+    "TUNNY"
+   ]
+  },
+  "M-209": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <b>M-209</b>, designated <b>CSP-1500</b> by the United States Navy (<b>C-38</b> by the manufacturer) is a portable, mechanical cipher machine used by the US military primarily in World War II, though it remained in active use through the Korean War. The M-209 was designed by Swedish cryptographer Boris Hagelin in response to a request for such a portable cipher machine, and was an improvement of an earlier machine, the C-36.",
+   "missing": false,
+   "qid": "Q628174",
+   "redirects": {
+    "C-38 (cipher machine)": [],
+    "CSP-1500": [],
+    "M209": [
+     "Redirects from incorrect hyphenation"
+    ]
+   },
+   "title": "M-209",
+   "wikidata": [
+    "CSP-1500",
+    "C-38",
+    "hagelin cipher machine",
+    "M209"
+   ]
+  },
+  "M-325": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the history of cryptography, <b>M-325</b>, also known as <b>SIGFOY</b>, was an American rotor machine designed by William F. Friedman and built in 1944. Between 1944 and 1946, more than 1,100 machines were deployed within the United States Foreign Service. Its use was discontinued in 1946 because of faults in operation. Friedman applied for a patent on the M-325 on 11 August 1944; it was and was granted on 17 March 1959 (US patent #2,877,565).",
+   "missing": false,
+   "qid": "Q605681",
+   "redirects": {
+    "M-325(T)": [],
+    "M325": [
+     "Redirects from modifications"
+    ],
+    "SIGFOY": []
+   },
+   "title": "M-325",
+   "wikidata": [
+    "SIGFOY"
+   ]
+  },
+  "M-94 (cipher machine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>M-94</b> was a piece of cryptographic equipment used by the United States Army, consisting of several lettered discs arranged as a cylinder. It was also employed by the US Navy, under the name <b>CSP 488</b>.",
+   "missing": false,
+   "qid": "Q6712030",
+   "redirects": {},
+   "title": "M-94 (cipher machine)",
+   "wikidata": []
+  },
+  "Mlecchita vikalpa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Mlecchita Vikalpa</b> is one of the 64 arts  listed in Vatsyayana's Kamasutra, translated into English as \"the art of understanding writing in cypher, and the writing of words in a peculiar way\". The list appears in Chapter 3 of Part I of Kamasutra and Mlecchita Vikalpa appears as the 44th item in the list.",
+   "missing": false,
+   "qid": "Q7917184",
+   "redirects": {
+    "Durbodha": [],
+    "Gudhayojya": [],
+    "Kama Sutra cipher": [],
+    "Kamasutra cipher": [],
+    "Mlecchita Vikalapa": [],
+    "Muladeviya": [],
+    "Vatsyayana cipher": [
+     "Redirects with history"
+    ]
+   },
+   "title": "Mlecchita vikalpa",
+   "wikidata": []
+  },
+  "NEMA (machine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the history of cryptography, the <b>NEMA (NEue MAschine)</b> (\"new machine\"), also designated the <b>T-D (Tasten-Druecker-Maschine)</b> (\"key-stroke machine\"), was a 10-wheel rotor machine designed by the Swiss Army during World War II as a replacement for their Enigma machines.",
+   "missing": false,
+   "qid": "Q504976",
+   "redirects": {
+    "NEMA (cipher)": [],
+    "NEMA cipher machine": [],
+    "NEMA machine": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "NEMA (machine)",
+   "wikidata": [
+    "NEue MAschine"
+   ]
+  },
+  "Nihilist cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the history of cryptography, the <b>Nihilist cipher</b> is a manually operated symmetric encryption cipher, originally used by Russian Nihilists in the 1880s to organize terrorism against the tsarist regime. The term is sometimes extended to several improved algorithms used much later for communication by the First Chief Directorate with its spies.",
+   "missing": false,
+   "qid": "Q1771226",
+   "redirects": {},
+   "title": "Nihilist cipher",
+   "wikidata": []
+  },
+  "Null cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>null cipher</b>, also known as <b>concealment cipher</b>, is an ancient form of encryption where the plaintext is mixed with a large amount of non-cipher material. Today it is regarded as a simple form of steganography, which can be used to hide ciphertext.",
+   "missing": false,
+   "qid": "Q7068952",
+   "redirects": {
+    "Null cypher": []
+   },
+   "title": "Null cipher",
+   "wikidata": [
+    "concealment cipher"
+   ]
+  },
+  "OMI cryptograph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>OMI cryptograph</b> was a rotor cipher machine produced and sold by Italian firm Ottico Meccanica Italiana (OMI) in Rome.",
+   "missing": false,
+   "qid": "Q7072726",
+   "redirects": {},
+   "title": "OMI cryptograph",
+   "wikidata": []
+  },
+  "One-time pad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>one-time pad</b> (<b>OTP</b>), also known as the <b>Vernam cipher</b>, is an encryption technique that cannot be cracked in cryptography. It requires the use of a single-use pre-shared key that is larger than or equal to the size of the message being sent. In this technique, a plaintext is paired with a random secret key (also referred to as a <i>one-time pad</i>). Then, each bit or character of the plaintext is encrypted by combining it with the corresponding bit or character from the pad using modular addition.",
+   "missing": false,
+   "qid": "Q150474",
+   "redirects": {
+    "Cipher pad": [],
+    "One Time Pad": [],
+    "One time Pad": [],
+    "One time code": [],
+    "One time key": [],
+    "One time pad": [
+     "Redirects from alternative hyphenations"
+    ],
+    "One time padding": [],
+    "One time pads": [],
+    "One-time pads": [],
+    "One-time system": [],
+    "One-time tape": [],
+    "OneTimePads": [
+     "Redirects with old history"
+    ],
+    "Onetime pad": [
+     "Redirects from modifications"
+    ],
+    "Vernam cipher": []
+   },
+   "title": "One-time pad",
+   "wikidata": [
+    "Vernam cypher",
+    "OTP",
+    "unconditionally Secure"
+   ]
+  },
+  "PC Bruno": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<i><b>PC Bruno</b></i> was a Polish–French–Republican Spanish signals–intelligence station near Paris during World War II, from October 1939 until June 1940. Its function was decryption of cipher messages, most notably German messages enciphered on the Enigma machine.",
+   "missing": false,
+   "qid": "Q3359619",
+   "redirects": {},
+   "title": "PC Bruno",
+   "wikidata": []
+  },
+  "Pigpen cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>pigpen cipher</b> (alternatively referred to as the <b>masonic cipher</b>, <b>Freemason's cipher</b>, <b>Rosicrucian cipher</b>, <b>Napoleon cipher</b>, and <b>tic-tac-toe cipher</b>) is a geometric simple substitution cipher, which exchanges letters for symbols which are fragments of a grid.  The example key shows one way the letters can be assigned to the grid.",
+   "missing": false,
+   "qid": "Q682772",
+   "redirects": {
+    "Elian Script": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Freemason's cipher": [],
+    "Mason cipher": [],
+    "Masonic cipher": [],
+    "Newark Cipher": [],
+    "Newark cipher": [],
+    "Pigpen Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Pigpen code": [],
+    "Pigpen cypher": [],
+    "Rosicrucian Cipher": [],
+    "Rosicrucian cipher": [],
+    "Templar cipher": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Pigpen cipher",
+   "wikidata": [
+    "Freemason's cipher",
+    "masonic cipher",
+    "Napoleon cipher",
+    "tic-tac-toe cipher",
+    "masonic cypher",
+    "Freemason's cypher",
+    "Napoleon cypher",
+    "tic-tac-toe cypher",
+    "pigpen cypher"
+   ]
+  },
+  "Playfair cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Playfair cipher</b> or <b>Playfair square</b> or <b>Wheatstone–Playfair cipher</b> is a manual symmetric encryption technique and was the first literal digram substitution cipher. The scheme was invented in 1854 by Charles Wheatstone, but bears the name of Lord Playfair for promoting its use.",
+   "missing": false,
+   "qid": "Q829915",
+   "redirects": {
+    "Playfair Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Playfair square": [],
+    "Playfir Cipher": [],
+    "Playfir cipher": []
+   },
+   "title": "Playfair cipher",
+   "wikidata": [
+    "Playfair system"
+   ]
+  },
+  "Poem code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>poem code</b> is a simple and insecure cryptographic method which was used during World War II by the British Special Operations Executive (SOE) to communicate with their agents in Nazi-occupied Europe.",
+   "missing": false,
+   "qid": "Q224990",
+   "redirects": {},
+   "title": "Poem code",
+   "wikidata": []
+  },
+  "Polyalphabetic cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>polyalphabetic cipher</b> is a substitution, using multiple substitution alphabets. The Vigenère cipher is probably the best-known example of a polyalphabetic cipher, though it is a simplified special case.  The Enigma machine is more complex but is still fundamentally a polyalphabetic substitution cipher.",
+   "missing": false,
+   "qid": "Q374230",
+   "redirects": {
+    "Multialphabetic cipher": [
+     "Redirects from alternative names"
+    ],
+    "Polyalphabetic Ciphers": [],
+    "Polyalphabetic ciphers": [],
+    "Polyalphabetic cypher": [],
+    "Polyalphabetic encryption": [],
+    "Polyalphabetic substitution": [],
+    "Polyalphabetic substitution cipher": []
+   },
+   "title": "Polyalphabetic cipher",
+   "wikidata": []
+  },
+  "Polybius square": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Polybius square</b>, also known as the <b>Polybius checkerboard</b>, is a device invented by the ancient Greeks Cleoxenus and Democleitus, and made famous by the historian and scholar Polybius. The device is used for fractionating plaintext characters so that they can be represented by a smaller set of symbols, which is useful for telegraphy, steganography, and cryptography. The device was originally used for fire signalling, allowing for the coded transmission of any message, not just a finite number of predetermined options as was the convention before.",
+   "missing": false,
+   "qid": "Q846324",
+   "redirects": {
+    "Greek number cipher": [],
+    "Polybius Square": [],
+    "Polybius checkerboard": [
+     "Redirects from alternative names"
+    ],
+    "Polybius cipher": []
+   },
+   "title": "Polybius square",
+   "wikidata": [
+    "Polybius checkerboard"
+   ]
+  },
+  "Rail fence cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>rail fence cipher</b> (also called a <b>zigzag cipher</b>) is a classical type of transposition cipher. It derives its name from the manner in which encryption is performed, in analogy to a fence built with horizontal rails.",
+   "missing": false,
+   "qid": "Q2357696",
+   "redirects": {
+    "Rail Fence Cipher": [
+     "Redirects from moves"
+    ],
+    "Rail fence": [],
+    "Rail-Fence Cipher": [],
+    "Railfence": [],
+    "Railfence cipher": [],
+    "Zigzag cipher": []
+   },
+   "title": "Rail fence cipher",
+   "wikidata": [
+    "zigzag cipher"
+   ]
+  },
+  "Rasterschlüssel 44": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Rasterschlüssel 44 </b> (abbr. RS 44) was a manual cipher system, used by the German Wehrmacht during the Second World War. The cipher was designed by the astronomer and sometime cryptographer Walter Fricke while working as a conscript in Section IIb of Group 2 of OKW/Chi and introduced in March 1944 and the Allied forces codebreakers had considerable difficulties in breaking it. Cryptanalysis, if successful, generally required a 40 letter crib (known plaintext) and some two weeks, making the tactical information outdated before it could be exploited. The combination of strength and ease of use made RS 44 an ideal hand cipher.",
+   "missing": false,
+   "qid": "Q1815501",
+   "redirects": {
+    "RS44": [],
+    "Rasterschlussel": [],
+    "Rasterschlussel 44": [
+     "Redirects from titles without diacritics"
+    ],
+    "Rasterschlüssel": [],
+    "Rs 44": [],
+    "Rs-44": []
+   },
+   "title": "Rasterschlüssel 44",
+   "wikidata": []
+  },
   "Reihenschieber": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -9,7 +940,1865 @@
    "redirects": {},
    "title": "Reihenschieber",
    "wikidata": []
+  },
+  "Reservehandverfahren": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b><span title=\"German-language text\"><i lang=\"de\">Reservehandverfahren (RHV)</i></span></b> (English: <span lang=\"en\">Reserve Hand Procedure</span>) was a German Naval World War II hand-cipher system used as a backup method when no working Enigma machine was available.",
+   "missing": false,
+   "qid": "Q7315296",
+   "redirects": {
+    "Reservehandfahren": [],
+    "Schluessel Henno": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schlussel Henno": [
+     "Redirects from titles without diacritics"
+    ],
+    "Schlüssel Henno": []
+   },
+   "title": "Reservehandverfahren",
+   "wikidata": []
+  },
+  "Rotor machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>rotor machine</b> is an electro-mechanical stream cipher device used for encrypting and decrypting messages. Rotor machines were the cryptographic state-of-the-art for much of the 20th century; they were in widespread use from the 1920s to the 1970s. The most famous example is the German Enigma machine, the output of which was deciphered by the Allies during World War II,  producing intelligence code-named <i>Ultra</i>.",
+   "missing": false,
+   "qid": "Q1751757",
+   "redirects": {
+    "List of rotor machines": [
+     "Redirects to sections"
+    ],
+    "Rotor cipher machine": [],
+    "Rotor cypher machine": [],
+    "Rotor machines": [
+     "Redirects from plurals"
+    ],
+    "Wired rotor": []
+   },
+   "title": "Rotor machine",
+   "wikidata": []
+  },
+  "Running key cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In classical cryptography, the <b>running key cipher</b> is a type of polyalphabetic substitution cipher in which a text, typically from a book, is used to provide a very long keystream.",
+   "missing": false,
+   "qid": "Q7380031",
+   "redirects": {
+    "Gromark cipher": [
+     "Redirects to sections"
+    ],
+    "Running key": [],
+    "Running key cypher": [],
+    "Running-key cipher": []
+   },
+   "title": "Running key cipher",
+   "wikidata": []
+  },
+  "SIGABA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the history of cryptography, the <b>ECM Mark II</b> was a cipher machine used by the United States for message encryption from World War II until the 1950s. The machine was also known as the <b>SIGABA</b> or <b>Converter M-134</b> by the Army, or <b>CSP-888/889</b> by the Navy, and a modified Navy version was termed the <b>CSP-2900</b>.",
+   "missing": false,
+   "qid": "Q1121818",
+   "redirects": {
+    "CSP-888": [],
+    "ECM Mark I": [],
+    "ECM Mark II": [],
+    "M-134-C": [],
+    "Sigaba": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SIGABA",
+   "wikidata": [
+    "Sigaba",
+    "ECM Mark II",
+    "Converter M-134",
+    "CSP-888/889",
+    "CSP-2900"
+   ]
+  },
+  "SIGCUM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SIGCUM</b>, also known as <b>Converter M-228</b>, was a rotor cipher machine used to encrypt teleprinter traffic by the United States Army. Hastily designed by William Friedman and Frank Rowlett, the system was put into service in January 1943 before any rigorous analysis of its security had taken place. SIGCUM was subsequently discovered to be insecure by Rowlett, and was immediately withdrawn from service. The machine was redesigned to improve its security, reintroduced into service by April 1943, and remained in use until the 1960s.",
+   "missing": false,
+   "qid": "Q7390319",
+   "redirects": {
+    "M-228": [],
+    "M-228-M": [],
+    "M228": [],
+    "SIGHUAD": []
+   },
+   "title": "SIGCUM",
+   "wikidata": []
+  },
+  "Schlüsselgerät 39": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b><i>Schlüsselgerät</i> 39</b> (<b>SG-39</b>) was an electrically operated rotor cipher machine, invented by the German Fritz Menzer during World War II. The device was the evolution of the Enigma rotors coupled with three Hagelin pin wheels to provide variable stepping of the rotors. All three wheels stepped once with each encipherment. Rotors stepped according to normal Enigma rules, except that an active pin at the reading station for a pin wheel prevented the coupled rotor from stepping. The cycle for a normal Enigma was 17,576 characters. When the <i>Schlüsselgerät</i> 39 was correctly configured, its cycle length was <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>2.7</mn><mi>x</mi><mn>1</mn><msup><mn>0</mn><mrow data-mjx-texclass=\"ORD\"><mn>8</mn></mrow></msup></mstyle></mrow></math> characters, which was more than 15,000 times longer than a standard Enigma. The <i>Schlüsselgerät</i> 39 was fully automatic, in that when a key was pressed, the plain and cipher letters were printed on separate paper tapes, divided into five-digit groups. The <i>Schlüsselgerät</i> 39 was abandoned by German forces in favour of the <i>Schlüsselgerät</i> 41.",
+   "missing": false,
+   "qid": "Q1643023",
+   "redirects": {},
+   "title": "Schlüsselgerät 39",
+   "wikidata": []
+  },
+  "Schlüsselgerät 41": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b><i>Schlüsselgerät</i> 41</b> (\"Cipher Machine 41\"), also known as the <b>SG-41</b> or <b>Hitler mill</b>, was a rotor cipher machine, first produced in 1941 in Nazi Germany, that was designed as a potential successor for the Enigma machine. It saw limited use by the <i>Abwehr</i> (German Army intelligence) towards the end of World War II.",
+   "missing": false,
+   "qid": "Q1632826",
+   "redirects": {
+    "SG-41": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Schlüsselgerät 41",
+   "wikidata": [
+    "SG‑41"
+   ]
+  },
+  "Scytale": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>scytale</b> (<span></span>; <span></span>; also transliterated <b>skytale</b>, Ancient Greek: <span lang=\"grc\">σκυτάλη</span> <i>skutálē</i> \"baton, cylinder\", also <span title=\"Ancient Greek (to 1453)-language text\"><span lang=\"grc\">σκύταλον</span></span> <i>skútalon</i>) is a tool used to perform a transposition cipher, consisting of a cylinder with a strip of parchment wound around it on which a message is written. The ancient Greeks, and the Spartans in particular, are said to have used this cipher to communicate during military campaigns.",
+   "missing": false,
+   "qid": "Q869360",
+   "redirects": {
+    "Skytale": []
+   },
+   "title": "Scytale",
+   "wikidata": []
+  },
+  "Shackle code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>shackle code</b> is a cryptographic system used in radio communications on the battle field by the US military, the Rhodesian Army, and the Canadian Army, among other English speaking militaries which might not distribute or require sophisticated one-time use pads.\nIt is specialized for the transmission of numerals.\nEach of the letters of the English alphabet was assigned a numeric value.\nA number could have several letters assigned.\nThe assignation was changed frequently and required the distribution of the codes to each party in advance.\nWhen a party wanted to communicate a number, it radioed \"SHACKLE\" and it spelled out each digit (or combination of digits) using a word starting with the letter.\nThe end of the number was marked by the word \"UNSHACKLE\".",
+   "missing": false,
+   "qid": "Q104861756",
+   "redirects": {},
+   "title": "Shackle code",
+   "wikidata": []
+  },
+  "Sheshach": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Sheshach</b> (Hebrew: <span lang=\"he\" dir=\"rtl\">ששך</span>), whose king is mentioned in the Hebrew Bible in Jeremiah 25:26, is supposed to be equivalent to Babel (Babylon), according to a secret mode of writing practiced among the Jews of unknown antiquity, which consisted in substituting the last letter of the Hebrew alphabet for the first, the next to last one for the second, and so on. Thus the letters sh, sh, ch become b, b, l (forming the word <i>Babel</i>). This code is called the Atbash Cipher and was utilized to decrypt.",
+   "missing": false,
+   "qid": "Q7495620",
+   "redirects": {},
+   "title": "Sheshach",
+   "wikidata": []
+  },
+  "Straddling checkerboard": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>straddling checkerboard</b> is a device for converting an alphanumeric plaintext into digits whilst simultaneously achieving fractionation (a simple form of information diffusion) and data compression relative to other schemes using digits. It also is known as a monôme-binôme cipher.",
+   "missing": false,
+   "qid": "Q85803619",
+   "redirects": {
+    "Straddling cipher": []
+   },
+   "title": "Straddling checkerboard",
+   "wikidata": []
+  },
+  "Substitution cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, a <b>substitution cipher</b> is a  method of encrypting that creates the ciphertext (its output) by replacing units of the plaintext (its input) in a defined manner, with the help of a key; the \"units\" may be single letters (the most common), pairs of letters, triplets of letters, mixtures of the above, and so forth. The receiver deciphers the text by performing the inverse substitution process to extract the original message.",
+   "missing": false,
+   "qid": "Q626500",
+   "redirects": {
+    "Cipher language": [],
+    "Homophonic cipher": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Homophonic substitution cipher": [],
+    "Keyed substitution cipher": [
+     "Redirects from subtopics"
+    ],
+    "Keyword cipher": [],
+    "Letter-substitution cipher": [],
+    "Monoalphabetic cipher": [],
+    "Monoalphabetic ciphers": [],
+    "Monoalphabetic substitution": [],
+    "Monoalphabetic substitution cipher": [],
+    "Nomenclator cipher": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Replacement cipher": [],
+    "Simple substitution": [],
+    "Simple substitution cipher": [],
+    "Substitution alphabet": [],
+    "Substitution ciphers": [
+     "Redirects from plurals"
+    ],
+    "Substitution cryptography": [],
+    "Substitution cypher": [],
+    "Substitutions ciphers": []
+   },
+   "title": "Substitution cipher",
+   "wikidata": []
+  },
+  "Tabula recta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In cryptography, the <i><b>tabula recta</b></i> (from Latin <i>tabula rēcta</i>) is a square table of alphabets, each row of which is made by shifting the previous one to the left. The term was invented by the German author and monk Johannes Trithemius in 1508, and used in his <b>Trithemius cipher</b>.",
+   "missing": false,
+   "qid": "Q3708937",
+   "redirects": {
+    "Cryptographic tableau": [],
+    "Trithemius cipher": [
+     "Redirects from merges"
+    ],
+    "Trithemius&s cipher": []
+   },
+   "title": "Tabula recta",
+   "wikidata": []
+  },
+  "Tap code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <i>tap code</i>, sometimes called the <b>knock code</b>, is a way to encode text messages on a letter-by-letter basis in a very simple way. The message is transmitted using a series of tap sounds, hence its name.",
+   "missing": false,
+   "qid": "Q7684384",
+   "redirects": {
+    "Knock code": [],
+    "Quadratic alphabet code": [],
+    "Smitty Harris": [],
+    "Tap Code": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Tap code",
+   "wikidata": []
+  },
+  "The Alphabet Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>\"The Alphabet Cipher\"</b> was a brief study published by Lewis Carroll in 1868, describing how to use the alphabet to send encrypted codes. It was one of four ciphers he invented between 1858 and 1868, and one of two polyalphabetic ciphers he devised during that period and used to write letters to his friends.",
+   "missing": false,
+   "qid": "Q7713222",
+   "redirects": {
+    "Alphabet Cipher": []
+   },
+   "title": "The Alphabet Cipher",
+   "wikidata": []
+  },
+  "Theban alphabet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Theban alphabet</b>, also known as the <b>witches' alphabet</b>, is a writing system, specifically a substitution cipher of the Latin script, that was used by early modern occultists and is popular in the Wicca movement.",
+   "missing": false,
+   "qid": "Q1779961",
+   "redirects": {
+    "Theban (alphabet)": [
+     "Redirects from other disambiguation"
+    ],
+    "Theban script": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Witch's alphabet": [
+     "Redirects from alternative names"
+    ],
+    "Witches' alphabet": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Theban alphabet",
+   "wikidata": [
+    "Honorian alphabet",
+    "Runes of Honorius",
+    "witches' alphabet",
+    "Theban script"
+   ]
+  },
+  "Trifid cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>trifid cipher</b> is a classical cipher invented by Félix Delastelle and described in 1902. Extending the principles of Delastelle's earlier bifid cipher, it combines the techniques of fractionation and transposition to achieve a certain amount of confusion and diffusion: each letter of the ciphertext depends on three letters of the plaintext and up to three letters of the key.",
+   "missing": false,
+   "qid": "Q2100701",
+   "redirects": {},
+   "title": "Trifid cipher",
+   "wikidata": []
+  },
+  "Two-square cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Two-square cipher</b>, also called <b>double Playfair</b>, is a manual symmetric encryption technique. It was developed to ease the cumbersome nature of the large encryption/decryption matrix used in the four-square cipher while still being slightly stronger than the single-square Playfair cipher.",
+   "missing": false,
+   "qid": "Q1124307",
+   "redirects": {
+    "Double Playfair": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Two-square cipher",
+   "wikidata": [
+    "double Playfair"
+   ]
+  },
+  "Type A Cipher Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the history of cryptography, <span title=\"Hepburn transliteration\"><i lang=\"ja-Latn\"><b>91-shiki ōbun injiki</b></i></span><span> (<span title=\"Japanese-language text\"><span lang=\"ja\">九一式欧文印字機</span></span>; \"System 91 Typewriter for European Characters\")</span> or <i>Angōki Taipu-A</i><span> (<span title=\"Japanese-language text\"><span lang=\"ja\">暗号機 タイプA</span></span>; <b>Type A Cipher Machine</b>)</span>, codenamed <b>Red</b> by the United States, was a diplomatic cryptographic machine used by the Japanese Foreign Office before and during World War II. A relatively simple device, it was quickly broken by western cryptographers. The Red cipher was succeeded by the Type B \"Purple\" machine<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">九七式印字機</span></span>, <span title=\"Hepburn transliteration\"><i lang=\"ja-Latn\">97-shiki ōbun injiki</i></span>; \"System 97 Typewriter for European Characters\")</span> which used some of the same principles. Parallel usage of the two systems assisted in the breaking of the Purple system.",
+   "missing": false,
+   "qid": "Q7303601",
+   "redirects": {
+    "91-shiki injiki": [],
+    "RED (cipher machine)": [
+     "Redirects from other capitalisations"
+    ],
+    "Red (Cipher Machine)": [],
+    "Red (cipher machine)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Type A Cipher Machine",
+   "wikidata": [
+    "91-shiki ohbun-injiki",
+    "System 91 Printing Machine",
+    "Type A Cipher Machine"
+   ]
+  },
+  "Type B Cipher Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The \"<b>System 97 Typewriter for European Characters</b>\"<span> (<span title=\"Japanese-language text\"><span lang=\"ja\">九七式欧文印字機</span></span>, <span title=\"Hepburn transliteration\"><i lang=\"ja-Latn\">kyūnana-shiki ōbun injiki</i></span><span>)</span></span> or \"<b>Type B Cipher Machine</b>\", codenamed <b>Purple</b> by the United States, was an encryption machine used by the Japanese Foreign Office from February 1939 to the end of World War II. It replaced the Type A Red machine to encrypt the most sensitive diplomatic traffic.",
+   "missing": false,
+   "qid": "Q1197850",
+   "redirects": {
+    "97-shiki ō-bun injiki": [],
+    "97-shiki ōbun": [],
+    "97-shiki ōbun injiki": [],
+    "97-shiki-o-bun": [],
+    "97-shiki-obun": [],
+    "97-shiki-ō-bun": [],
+    "Japanese \"Purple\" cypher": [],
+    "Japanese Purple cypher": [],
+    "PURPLE": [
+     "Redirects mentioned in hatnotes"
+    ],
+    "PURPLE machine": [],
+    "Purple (Cipher Machine)": [],
+    "Purple (cipher machine)": [
+     "Redirects from moves"
+    ],
+    "Purple (cipher)": [],
+    "Purple (cryptography)": [],
+    "Purple cipher": [],
+    "Purple cipher machine": [],
+    "Purple code": [],
+    "Purple cypher": [],
+    "Purple machine": [],
+    "Type 97 cypher machine": []
+   },
+   "title": "Type B Cipher Machine",
+   "wikidata": []
+  },
+  "Typex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Typex</b> (also spelled <i><b>Type X</b></i> or <i><b>TypeX</b></i>) was the primary cipher machine used by the British military during World War II, and into the early Cold War. Based on the commercial Enigma, it was significantly enhanced to increase its security, providing robust encrypted military and government communications from 1937 throughout the late 1950s. New Zealand and other Commonwealth countries continued to use Typex until the early 1970s.",
+   "missing": false,
+   "qid": "Q635774",
+   "redirects": {
+    "TypeX": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Typex",
+   "wikidata": [
+    "Type X",
+    "TypeX"
+   ]
+  },
+  "Vigenère cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Vigenère cipher</b> (<span>French pronunciation:</span> <span lang=\"fr-Latn-fonipa\">[viʒnɛːʁ]</span>) is a method of encrypting alphabetic text where each letter of the plaintext is encoded with a different Caesar cipher, whose increment is determined by the corresponding letter of another text, the key. In a Caesar cipher, each letter of the alphabet is shifted along some number of places. In a Caesar cipher of shift 3, <code>a</code> would become <code>D</code>, <code>b</code> would become <code>E</code>, <code>y</code> would become <code>B</code> and so on. The Vigenère cipher has several Caesar ciphers in sequence with different shift values.",
+   "missing": false,
+   "qid": "Q55516",
+   "redirects": {
+    "Bellaso cipher": [],
+    "Bellaso's cipher": [],
+    "Gronsfeld cipher": [],
+    "Kappa test": [],
+    "Le chifffre indechiffrable": [],
+    "Le chiffre indechiffrable": [
+     "Redirects from titles without diacritics"
+    ],
+    "Le chiffre indéchiffrable": [],
+    "The unbreakable cypher": [],
+    "Vigenere Cipher": [],
+    "Vigenere Table": [],
+    "Vigenere cipher": [
+     "Redirects from titles without diacritics"
+    ],
+    "Vigenere ciphers": [
+     "Redirects from titles without diacritics"
+    ],
+    "Vigenere cypher": [
+     "Redirects from titles without diacritics"
+    ],
+    "Vigenere encryption": [],
+    "Vigenere square": [
+     "Redirects from titles without diacritics"
+    ],
+    "Vigenere table": [],
+    "Vigenère Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Vigenère Table": [],
+    "Vigenère ciphers": [],
+    "Vigenère cypher": [],
+    "Vigenère square": [],
+    "Vigenère table": [],
+    "Vigenère's cipher": [],
+    "Vigenére cipher": [],
+    "Vignere cipher": []
+   },
+   "title": "Vigenère cipher",
+   "wikidata": [
+    "Vigenere cipher"
+   ]
+  },
+  "Wadsworth's cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wadsworth's cipher</b>, or  <b>Wheatstone's cipher</b>, was a cipher invented by Decius Wadsworth, a Colonel in the United States Army Ordnance Corps. In 1817, he developed a progressive cipher system based on a 1790 design by Thomas Jefferson, establishing a method that was continuously improved upon and used until the end of World War II.",
+   "missing": false,
+   "qid": "Q7959329",
+   "redirects": {},
+   "title": "Wadsworth's cipher",
+   "wikidata": []
+  },
+  "Wahlwort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Wahlwort</b> (<i>nonsense word</i> or filler) is a cryptographic term used particularly in connection with the Wehrmacht, which used wahlworts on their Enigma rotor machine in the encryption of their communication in World War II. The term describes a randomly selected word which was inserted at the beginning or end of the radiogram plaintext. The wahlwort was intended to hinder the enemy's cryptanalysis and prevent the decryption of the ciphertext.",
+   "missing": false,
+   "qid": "Q56299006",
+   "redirects": {
+    "Wahlworts": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Wahlwort",
+   "wikidata": []
   }
  },
- "names": {}
+ "names": {
+  "158,962,555,217,826,360,000": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "4-square cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "91-shiki injiki": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Type A Cipher Machine"
+  },
+  "91-shiki ohbun-injiki": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "91-shiki ōbun injiki": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ADONIS": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from acronyms",
+    "Redirects from merges",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "ESO 3.6 m Telescope"
+  },
+  "Affine cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Affine cipher"
+  },
+  "Affine encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Affine cipher"
+  },
+  "Alberti encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alberti cipher"
+  },
+  "Alberti table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Alberti cipher"
+  },
+  "Atbach Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Atbash"
+  },
+  "Atbash cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Atbash"
+  },
+  "Atbaš": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Atbash"
+  },
+  "Atbaš cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Atbash"
+  },
+  "Athbash": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Atbash"
+  },
+  "Autocipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Autokey cipher"
+  },
+  "Autoclave cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Autokey cipher"
+  },
+  "Autokey cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Autokey cipher"
+  },
+  "Bacon code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bacon's cipher"
+  },
+  "Bacon cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Bacon's cipher"
+  },
+  "Bacon's code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Bacon's cipher"
+  },
+  "Bacon's cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Bacon's cipher"
+  },
+  "Baconian encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bacon's cipher"
+  },
+  "Baconion": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bacon's cipher"
+  },
+  "Beaufort cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beaufort cipher"
+  },
+  "Bellaso cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Bellaso's cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Bi-literal cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bacon's cipher"
+  },
+  "Bible Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Book cipher"
+  },
+  "Byrne cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CSP-888": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SIGABA"
+  },
+  "Caesar cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Caesar encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Caesar's code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Caesar-shift substitution cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Caesarean cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Caesarian cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Caeser cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Ceasar Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Ceasarian cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Ceaserian cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Cesarian cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Ceserian cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Cipher language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Substitution cipher"
+  },
+  "Cipher pad": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "Code book attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Book cipher"
+  },
+  "Combined Cypher Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Combined Cipher Machine"
+  },
+  "Commercial Enigma machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Converter M-134": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Converter M-228": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cryptographic tableau": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tabula recta"
+  },
+  "DRYAD Numeral Cipher/Authentication System": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Double columnar transposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Durbodha": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mlecchita vikalpa"
+  },
+  "Enigma Reflector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma cipher machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma code machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma cryptography machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma cypher machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma device": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma encryption machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma message": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma plug board": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Enigma procedures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Freemason's cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Funkschlüssel C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "German Enigma message procedures": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Grand Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Great Cipher"
+  },
+  "Great Cipher of Louis XIV": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Great Cipher"
+  },
+  "Great Cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Great Cipher"
+  },
+  "Greek number cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polybius square"
+  },
+  "Gudhayojya": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mlecchita vikalpa"
+  },
+  "Hagelin BC-38": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hagelin BC-543": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hagelin C-35": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hagelin CD-55": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hagelin HC-9": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hill cryptosystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hill cipher"
+  },
+  "Hitler mill": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Honorian alphabet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Honorian letters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kamasutra cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mlecchita vikalpa"
+  },
+  "Kappa test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "LCD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Liquid-crystal display"
+  },
+  "Le chifffre indechiffrable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Le chiffre indéchiffrable": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Letter-substitution cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Substitution cipher"
+  },
+  "Lorentz Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorentz Cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorentz Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorenz S42": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Lorenz cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "M-125": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "M-125 (Michigan highway)"
+  },
+  "M-134": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative hyphenations",
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "M134 (disambiguation)"
+  },
+  "M-134-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SIGABA"
+  },
+  "M-228": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SIGCUM"
+  },
+  "M-228-M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SIGCUM"
+  },
+  "Mason cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pigpen cipher"
+  },
+  "Matrix encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hill cipher"
+  },
+  "Mlecchita Vikalapa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mlecchita vikalpa"
+  },
+  "Muladeviya": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mlecchita vikalpa"
+  },
+  "Multialphabetic cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Polyalphabetic cipher"
+  },
+  "NEMA cipher machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "NEMA (machine)"
+  },
+  "NEue MAschine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Napoleon cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Napoleon cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Naval Engima": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Naval Enigma machine, M3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Newark cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pigpen cipher"
+  },
+  "Nomenclator cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Substitution cipher"
+  },
+  "Null cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Null cipher"
+  },
+  "Oculist": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ophthalmology"
+  },
+  "Oculist Order": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Copiale cipher"
+  },
+  "One time code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "One time key": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "One time padding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "One-time system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "One-time pad"
+  },
+  "Ottendorf cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Book cipher"
+  },
+  "POLLUX": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pigpen code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pigpen cipher"
+  },
+  "Playfair square": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Playfair cipher"
+  },
+  "Playfair system": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Playfir cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Playfair cipher"
+  },
+  "Polish intelligence Station 300": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cadix"
+  },
+  "Polyalphabetic cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polyalphabetic cipher"
+  },
+  "Polyalphabetic encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polyalphabetic cipher"
+  },
+  "Polyalphabetic substitution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polyalphabetic cipher"
+  },
+  "Polyalphabetic substitution cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polyalphabetic cipher"
+  },
+  "Project X": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Project X"
+  },
+  "Quadratic alphabet code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tap code"
+  },
+  "ROT3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Rasterschlussel": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rasterschlüssel 44"
+  },
+  "Red": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Red"
+  },
+  "Red machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Replacement cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Substitution cipher"
+  },
+  "Reservehandfahren": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reservehandverfahren"
+  },
+  "Rosicrucian cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pigpen cipher"
+  },
+  "Rotation cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Rotor cipher machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rotor machine"
+  },
+  "Rotor cypher machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rotor machine"
+  },
+  "Rs 44": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rasterschlüssel 44"
+  },
+  "Runes of Honorius": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Runic cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Running key cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Running key cipher"
+  },
+  "SIGFOY": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "M-325"
+  },
+  "SIGHUAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SIGCUM"
+  },
+  "SZ40": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "SZ42a": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SZ42b": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Schluessel Henno": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Reservehandverfahren"
+  },
+  "Schlusselzusatz 40": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Schlüssel Henno": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reservehandverfahren"
+  },
+  "Shark": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Shark"
+  },
+  "Shift cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Caesar cipher"
+  },
+  "Singlet": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Singlet"
+  },
+  "Smitty Harris": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tap code"
+  },
+  "Sphinx of the Wireless": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hebern rotor machine"
+  },
+  "Steckerbrett": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Straddling cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Straddling checkerboard"
+  },
+  "Substitution alphabet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Substitution cipher"
+  },
+  "Substitution cryptography": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Substitution cipher"
+  },
+  "Substitution cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Substitution cipher"
+  },
+  "System 91 Printing Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TSEC/KL-7": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "The Great Cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Great Cipher"
+  },
+  "The unbreakable cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Theban script": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Theban alphabet"
+  },
+  "Tirpitz": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tirpitz"
+  },
+  "Tunny decrypts": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lorenz cipher"
+  },
+  "Type 97": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Type 97"
+  },
+  "Type 97 cipher machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vatsyayana cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Mlecchita vikalpa"
+  },
+  "Vernam cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vigenere cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Vigenere encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Vigenere table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Vigenère square": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Vignere cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vigenère cipher"
+  },
+  "Wehrmacht Engima": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Enigma machine"
+  },
+  "Wheatstone's cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Wired rotor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rotor machine"
+  },
+  "Witch's alphabet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Theban alphabet"
+  },
+  "autoclave cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Autokey cipher"
+  },
+  "concealment cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "double Playfair": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Two-square cipher"
+  },
+  "knock code": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tap code"
+  },
+  "masonic cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pigpen cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pigpen cipher"
+  },
+  "tic-tac-toe cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tic-tac-toe cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "unconditionally Secure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "witches' alphabet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Theban alphabet"
+  }
+ }
 }

@@ -3,7 +3,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 > Any named garbage collection algorithm or collector scheme described in the GC literature or a runtime's documentation, such as mark-sweep, copying, or incremental collection.
 
 ## Off-by-one
-- reference counting | refcounting | RC | Refcount (auto)
+- reference counting | refcounting | RC | Refcount | Reference count (auto)
 
 ## Works on my machine
 - Epsilon GC | Epsilon | Epsilon Garbage Collector | no-op GC
@@ -24,11 +24,11 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - ZGC | Z Garbage Collector (auto)
   note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
 - Mark-compact algorithm (auto)
-- Automatic Reference Counting (auto)
+- Automatic Reference Counting | ARC (auto)
 
 ## Memory leak
-- Boehm GC | Boehm-Demers-Weiser | Boehm (auto)
-- Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector (auto)
+- Boehm GC | Boehm-Demers-Weiser | Boehm | Boehm collector | libgc (auto)
+- Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector | CMS collector (auto)
 - Tracing garbage collection | Tracing GC (auto)
 
 ## Race condition
@@ -37,7 +37,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Baker's real-time copying collection (auto)
 - One-bit reference counting (auto)
 - Boehm–Demers–Weiser garbage collector | Boehm garbage collector (auto)
-- Garbage-First (G1) collector | Garbage-first collector (auto)
+- Garbage-First (G1) collector | Garbage-first collector | G1 collector (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
@@ -52,7 +52,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Appel collector (auto)
 - Beltway (auto)
 - snapshot-at-the-beginning | SATB (auto)
-- Brooks forwarding pointer (auto)
+- Brooks forwarding pointer | Brooks pointer (auto)
 - mostly parallel GC (auto)
 - RC Immix (auto)
 - Ulterior reference counting | URC (auto)
@@ -62,11 +62,11 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - tri-color marking | tri-color abstraction (auto)
 - Orinoco | V8 Orinoco (auto)
 - generational ZGC (auto)
-- Metronome (auto)
+- Metronome | IBM Metronome (auto)
 - C4 | Pauseless GC | Continuously Concurrent Compacting Collector (auto)
 - deferred reference counting | DRC (auto)
 - LXR | Low-Latency, High-Throughput Garbage Collector (auto)
-- Appel-Ellis-Li real-time concurrent collection (auto)
+- Appel-Ellis-Li real-time concurrent collection | Appel-Ellis-Li collector (auto)
 - Bartlett's mostly-copying collection | Bartlett's conservative-compacting collection | mostly-copying GC (auto)
 - Goldberg's tagless garbage collection | Goldberg's tagless collection (auto)
 

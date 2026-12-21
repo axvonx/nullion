@@ -1,0 +1,553 @@
+{
+ "articles": {
+  "Backward Euler method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis and scientific computing, the <b>backward Euler method</b> (or <b>implicit Euler method</b>) is one of the most basic numerical methods for the solution of ordinary differential equations. It is similar to the (standard) Euler method, but differs in that it is an implicit method. The backward Euler method has error of order one in time.",
+   "missing": false,
+   "qid": "Q2736820",
+   "redirects": {
+    "Euler backward method": [],
+    "Euler's backward method": [],
+    "Implicit Euler method": []
+   },
+   "title": "Backward Euler method",
+   "wikidata": [
+    "Euler backward method",
+    "backward Euler's method",
+    "implicit Euler method"
+   ]
+  },
+  "Backward differentiation formula": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>backward differentiation formula</b> (<b>BDF</b>) is a family of implicit methods for the numerical integration of ordinary differential equations. They are linear multistep methods that, for a given function and time, approximate the derivative of that function using information from already computed time points, thereby increasing the accuracy of the approximation. These methods are especially used for the solution of stiff differential equations. The methods were first introduced by Charles F. Curtiss and Joseph O. Hirschfelder in 1952. In 1967 the field was formalized by C. William Gear in a seminal paper based on his earlier unpublished work.",
+   "missing": false,
+   "qid": "Q795746",
+   "redirects": {
+    "Backward Differentiation Formula": [
+     "Redirects from other capitalisations"
+    ],
+    "Gear solver": []
+   },
+   "title": "Backward differentiation formula",
+   "wikidata": [
+    "Backward differentiation formula; BDF"
+   ]
+  },
+  "Bulirsch–Stoer algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>Bulirsch–Stoer algorithm</b> is a method for the numerical solution of ordinary differential equations which combines three powerful ideas: Richardson extrapolation, the use of rational function extrapolation in Richardson-type applications, and the modified midpoint method, to obtain numerical solutions to ordinary differential equations (ODEs) with high accuracy and comparatively little computational effort. It is named after Roland Bulirsch and Josef Stoer. It is sometimes called the <b>Gragg–Bulirsch–Stoer (GBS) algorithm</b> because of the importance of a result about the error function of the modified midpoint method, due to William B. Gragg.",
+   "missing": false,
+   "qid": "Q4996463",
+   "redirects": {
+    "Bulirsch-Stoer": [],
+    "Bulirsch-Stoer Algorithm": [],
+    "Bulirsch-Stoer algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Bulirsch–Stoer algorithm",
+   "wikidata": []
+  },
+  "Dormand–Prince method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>Dormand–Prince</b> (<b>RKDP</b>) <b>method</b> or <b>DOPRI method</b>, is an embedded method for solving ordinary differential equations (ODE). The method is a member of the Runge–Kutta family of ODE solvers. More specifically, it uses six function evaluations to calculate fourth- and fifth-order accurate solutions. The difference between these solutions is then taken to be the error of the (fourth-order) solution. This error estimate is very convenient for adaptive stepsize integration algorithms. Other similar integration methods are Fehlberg (RKF) and Cash–Karp (RKCK).",
+   "missing": false,
+   "qid": "Q5298067",
+   "redirects": {
+    "DOPRI method": [],
+    "Dormand Prince": [],
+    "Dormand price": [],
+    "Dormand-Price": [],
+    "Dormand-Prince": [],
+    "Dormand-Prince method": [
+     "Redirects from modifications"
+    ],
+    "Dormand–Prince": []
+   },
+   "title": "Dormand–Prince method",
+   "wikidata": [
+    "DOPRI method",
+    "RKDP method",
+    "Dormand-Prince method"
+   ]
+  },
+  "Euler method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and computational science, the <b>Euler method</b> (also called the <b>forward Euler method</b>) is a first-order numerical procedure for solving ordinary differential equations (ODEs) with a given initial value. It is the most basic explicit method for numerical integration of ordinary differential equations and is the simplest Runge–Kutta method. The Euler method is named after Leonhard Euler, who first proposed it in his book <i>Institutionum calculi integralis</i> (published 1768–1770).",
+   "missing": false,
+   "qid": "Q868454",
+   "redirects": {
+    "Euler Method": [
+     "Redirects from other capitalisations"
+    ],
+    "Euler approximation": [],
+    "Euler approximations": [],
+    "Euler forward method": [],
+    "Euler integration": [],
+    "Euler scheme": [],
+    "Euler's Method": [],
+    "Euler's forward method": [],
+    "Euler's method": [],
+    "Eulerian method": [],
+    "Eulers Method": [],
+    "Eulers method": [
+     "Redirects from misspellings"
+    ],
+    "Eulers' Method": [],
+    "Explicit Euler": [],
+    "Forward Euler method": [],
+    "The Euler Method": []
+   },
+   "title": "Euler method",
+   "wikidata": [
+    "forward Euler method",
+    "Euler's method"
+   ]
+  },
+  "Heun's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics and computational science, <b>Heun's method</b> may refer to the <b>improved</b> or <b>modified Euler's method</b> (that is, the <b>explicit trapezoidal rule</b>), or a similar two-stage Runge–Kutta method. It is named after Karl Heun and is a numerical procedure for solving ordinary differential equations (ODEs) with a given initial value. Both variants can be seen as extensions of the Euler method into two-stage second-order Runge–Kutta methods.",
+   "missing": false,
+   "qid": "Q1531998",
+   "redirects": {
+    "Explicit trapezoidal method": [],
+    "Explicit trapezoidal rule": [],
+    "Heun method": [
+     "Redirects from misspellings"
+    ],
+    "Improved Euler's Method": [],
+    "Modified Euler method": [],
+    "Modified Euler's method": []
+   },
+   "title": "Heun's method",
+   "wikidata": [
+    "explicit trapezoid rule",
+    "improved Euler's method",
+    "modified Euler's method"
+   ]
+  },
+  "Midpoint method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, a branch of applied mathematics, the <b>midpoint method</b> is a one-step method for numerically solving the differential equation,",
+   "missing": false,
+   "qid": "Q17103851",
+   "redirects": {
+    "Explicit midpoint method": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Implicit midpoint method": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Midpoint method",
+   "wikidata": [
+    "modified Euler method"
+   ]
+  },
+  "Runge–Kutta–Fehlberg method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>Runge–Kutta–Fehlberg method</b> (or <b>Fehlberg method</b>) is an algorithm in numerical analysis for the numerical solution of ordinary differential equations. It was developed by the German mathematician Erwin Fehlberg and is based on the large class of Runge–Kutta methods.",
+   "missing": false,
+   "qid": "Q7379856",
+   "redirects": {
+    "Fehlberg": [],
+    "Fehlberg Method": [],
+    "RKF45": [],
+    "Runge-Kutta-Fehlberg Method": [],
+    "Runge-Kutta-Fehlberg method": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Runge–Kutta–Fehlberg method",
+   "wikidata": [
+    "Fehlberg method"
+   ]
+  },
+  "Shooting method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In numerical analysis, the <b>shooting method</b> is a method for solving a boundary value problem by reducing it to an initial value problem. It involves finding solutions to the initial value problem for different initial conditions until one finds the solution that also satisfies the boundary conditions of the boundary value problem. In layman's terms, one \"shoots\" out trajectories in different directions from one boundary until one finds the trajectory that \"hits\" the other boundary condition.",
+   "missing": false,
+   "qid": "Q1749769",
+   "redirects": {
+    "Illustration of the shooting method": []
+   },
+   "title": "Shooting method",
+   "wikidata": []
+  },
+  "Symplectic integrator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, a <b>symplectic integrator</b> (<b>SI</b>) is a numerical integration scheme for Hamiltonian systems. Symplectic integrators form the subclass of geometric integrators which, by definition, are canonical transformations. They are widely used in nonlinear dynamics, molecular dynamics, discrete element methods, accelerator physics, plasma physics, quantum physics, and celestial mechanics.",
+   "missing": false,
+   "qid": "Q7661847",
+   "redirects": {
+    "Symplectic algorithm": [],
+    "Symplectic algorithms": [],
+    "Symplectic integrater": [],
+    "Symplectic integration": []
+   },
+   "title": "Symplectic integrator",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Additive Runge-Kutta implicit-explicit": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Backward differentiation formula; BDF": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DP5": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "HRK (gene)"
+  },
+  "DiffEq": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DifferentialEquations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Dormand-Price": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dormand–Prince method"
+  },
+  "Dormand-Prince 8(5,3)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Euler approximation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler method"
+  },
+  "Euler approximations": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler method"
+  },
+  "Euler forward method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler method"
+  },
+  "Euler integration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler method"
+  },
+  "Euler's forward method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler method"
+  },
+  "Eulerian method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Euler method"
+  },
+  "Exponential Time Differencing Runge-Kutta fourth order": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Exponential Time Differencing Runge-Kutta second order": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Exponential Time Differencing Runge-Kutta third order": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FIRK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GILobattoIIIA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GLM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "GLM"
+  },
+  "Gragg–Bulirsch–Stoer (GBS) algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IMEX Runge-Kutta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Illustration of the shooting method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shooting method"
+  },
+  "LMM": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "LMM"
+  },
+  "Livermore Solver for Ordinary Differential Equations with automatic method switching": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Local linearisation method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Milne-Simpson method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NSFD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NSFD scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PERK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RESPA": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Real Estate Settlement Procedures Act"
+  },
+  "RKC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Rkc"
+  },
+  "RKDP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RKDP method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Runge-Kutta-Chebyshev": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSP Runge-Kutta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Strang-Marchuk splitting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Taylor method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Variable-coefficient Ordinary Differential Equation solver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "classical RK4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "explicit trapezoid rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "exponential RK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "exponential time differencing RK4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "fourth-order Runge-Kutta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "implicit trapezoidal method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "improved": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Improved"
+  },
+  "low-storage RK": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "modified Euler's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Heun's method"
+  },
+  "strong stability preserving Runge-Kutta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "variable-coefficient ODE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

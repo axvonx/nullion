@@ -1,5 +1,400 @@
 {
  "articles": {
+  "Arm DDT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Linaro DDT</b> is a commercial C, C++ and Fortran 90 debugger. It is widely used for debugging parallel Message Passing Interface (MPI) and threaded (pthread or OpenMP) programs, including those running on clusters of Linux machines.",
+   "missing": false,
+   "qid": "Q4732682",
+   "redirects": {
+    "Allinea DDT": [
+     "Redirects from moves"
+    ],
+    "Allinea Distributed Debugging Tool": [
+     "Redirects from moves"
+    ],
+    "Streamline Distributed Debugging Tool": []
+   },
+   "title": "Arm DDT",
+   "wikidata": []
+  },
+  "CA/EZTEST": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CA-EZTEST</b> was a CICS interactive test/debug software package distributed by Computer Associates and originally called EZTEST/CICS, produced by Capex Corporation of Phoenix, Arizona with assistance from Ken Dakin from England.",
+   "missing": false,
+   "qid": "Q5008463",
+   "redirects": {
+    "EZTEST": []
+   },
+   "title": "CA/EZTEST",
+   "wikidata": []
+  },
+  "CodeView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>CodeView</b> is a standalone debugger created by David Norris at Microsoft in 1985 as part of its development toolset. It originally shipped with Microsoft C 4.0 and later. It also shipped with Visual Basic for MS-DOS, Microsoft BASIC PDS, and a number of other Microsoft language products. It was one of the first debuggers for MS-DOS to be full-screen oriented, rather than line-oriented (as Microsoft's predecessors DEBUG and SYMDEB or Digital Research's SID).",
+   "missing": false,
+   "qid": "Q2081953",
+   "redirects": {
+    "Codeview": [
+     "Redirects from other capitalisations"
+    ],
+    "MS CodeView": [
+     "Redirects from alternative names"
+    ],
+    "MS Codeview": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft CodeView": [
+     "Redirects from alternative names"
+    ],
+    "Microsoft Codeview": [
+     "Redirects from other capitalisations"
+    ],
+    "Microsoft SYMDEB": [
+     "Redirects to related topics"
+    ],
+    "SYMDEB": [
+     "Redirects to related topics"
+    ],
+    "Symdeb": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "CodeView",
+   "wikidata": []
+  },
+  "Data Display Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Data Display Debugger</b> (GNU DDD) is a graphical user interface (using the Motif toolkit) for command-line debuggers such as GDB, DBX, JDB, HP Wildebeest Debugger, XDB, the Perl debugger, the Bash debugger, the Python debugger, and the GNU Make debugger. DDD is part of the GNU Project and distributed as free software under the GNU General Public License.",
+   "missing": false,
+   "qid": "Q1172206",
+   "redirects": {
+    "GNU DDD": []
+   },
+   "title": "Data Display Debugger",
+   "wikidata": [
+    "ddd",
+    "GNU DDD"
+   ]
+  },
+  "Dbx (debugger)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>dbx</b> is a source-level debugger found primarily on Solaris, AIX, IRIX, Tru64 UNIX, Linux and BSD operating systems. It provides symbolic debugging for programs written in C, C++, Fortran, Pascal and Java. Useful features include stepping through programs one source line or machine instruction at a time. In addition to simply viewing operation of the program, variables can be manipulated and a wide range of expressions can be evaluated and displayed.",
+   "missing": false,
+   "qid": "Q1940512",
+   "redirects": {
+    "Dbx debugger": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Dbx (debugger)",
+   "wikidata": []
+  },
+  "Debug (command)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The line-oriented debugger <b><code>DEBUG.EXE</code></b> is an external command in MS-DOS and compatible operating systems, OS/2, and 16 and 32-bit versions of Windows.",
+   "missing": false,
+   "qid": "Q818830",
+   "redirects": {
+    "86-DOS DEBUG": [
+     "Redirects to related topics"
+    ],
+    "DEBUG": [],
+    "DEBUG (DOS Command)": [],
+    "DEBUG (DOS command)": [
+     "Redirects from alternative names"
+    ],
+    "DEBUG (command)": [
+     "Redirects from other capitalisations"
+    ],
+    "DEBUG.COM": [
+     "Redirects from filenames"
+    ],
+    "DEBUG.EXE": [
+     "Redirects from filenames"
+    ],
+    "DR-DOS DEBUG": [
+     "Redirects to related topics"
+    ],
+    "Dos debug": [],
+    "FreeDOS DEBUG": [
+     "Redirects to related topics"
+    ],
+    "MS-DOS DEBUG": [
+     "Redirects to related topics"
+    ],
+    "Novell DOS DEBUG": [
+     "Redirects to related topics"
+    ],
+    "OpenDOS DEBUG": [
+     "Redirects to related topics"
+    ],
+    "PC DOS DEBUG": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Debug (command)",
+   "wikidata": [
+    "DEBUG",
+    "Debug"
+   ]
+  },
+  "Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>debugger</b> is software for executing a computer program in an environment that allows for  programming-level inspection and control. A debugger is often used to debug, but can be used for other goals including  testing. Common features of a debugger include stepping through code line-by-line, breaking into the program's flow of control, managing breakpoints, and reporting and modifying memory.",
+   "missing": false,
+   "qid": "Q193231",
+   "redirects": {
+    "Backwards debugger": [],
+    "Backwards debugging": [],
+    "Debugger (computer)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Debugger front end": [
+     "Redirects from merges"
+    ],
+    "Debugger front-end": [
+     "Redirects from merges"
+    ],
+    "Debugger frontend": [
+     "Redirects to related topics"
+    ],
+    "Debuggers": [],
+    "Debugging tool": [],
+    "GNU Debugger front end": [
+     "Redirects from merges"
+    ],
+    "GNU Debugger front-end": [],
+    "Hardware support for debugging": [
+     "Redirects to sections"
+    ],
+    "Historical debugger": [],
+    "Historical debugging": [],
+    "Omniscient Debugger": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Reverse debugger": [],
+    "Reverse debugging": [],
+    "Source-level debugger": [],
+    "Symbolic debugger": []
+   },
+   "title": "Debugger",
+   "wikidata": [
+    "debug",
+    "backtracer",
+    "backtrace",
+    "debugging tool",
+    "interactive debugger"
+   ]
+  },
+  "Dr. Watson (debugger)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dr. Watson</b> is an application debugger included with the Microsoft Windows operating system.  It may be named <code>drwatson.exe</code>, <code>drwtsn32.exe</code> or <code>dwwin.exe</code>, depending on the version of Windows.",
+   "missing": false,
+   "qid": "Q1254095",
+   "redirects": {
+    "Doctor Watson (debugger)": [],
+    "Dr. Watson (software)": [],
+    "Dr.watson post mortem debugger": [],
+    "Dr.watson postmortem debugger": [],
+    "Drwatson": [],
+    "Drwatson.exe": [
+     "Redirects from alternative names"
+    ],
+    "Drwtsn32": [
+     "Redirects from alternative names"
+    ],
+    "Drwtsn32.exe": [],
+    "Dw.exe": [],
+    "Dwwin": [
+     "Redirects from alternative names"
+    ],
+    "Dwwin.exe": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Dr. Watson (debugger)",
+   "wikidata": []
+  },
+  "Dynamic Debugging Technique": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Dynamic Debugging Technique</b> (<b>DDT</b>) is a series of debugger programs originally developed for Digital Equipment Corporation (DEC) hardware, initially known as <b>DEC Debugging Tape</b> because it was distributed on paper tape. The name is a pun on the insecticide DDT, which \"kills bugs\".",
+   "missing": false,
+   "qid": "Q5318964",
+   "redirects": {
+    "CP/M DDT": [
+     "Redirects to related topics"
+    ],
+    "DDT (CP/M command)": [
+     "Redirects to related topics"
+    ],
+    "DDT (CP/M)": [
+     "Redirects to related topics"
+    ],
+    "DDT (Digital Research)": [
+     "Redirects from trademarks",
+     "Redirects to related topics"
+    ],
+    "DDT (Novell)": [
+     "Redirects from trademarks",
+     "Redirects to related topics"
+    ],
+    "DDT (command)": [
+     "Redirects to related topics"
+    ],
+    "DDT (debuggers)": [],
+    "DDT (family of debuggers)": [],
+    "DDT-68K": [
+     "Redirects from trademarks",
+     "Redirects to related topics"
+    ],
+    "DDT-86": [
+     "Redirects from trademarks",
+     "Redirects to related topics"
+    ],
+    "DDT86.CMD": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Dynamic Debugging Tool": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Dynamic debugging technique": [
+     "Redirects from moves"
+    ],
+    "Dynamic debugging tool": [
+     "Redirects to related topics"
+    ],
+    "HACTRN": [],
+    "Hactrn": [],
+    "PWORD": [],
+    "The HACTRN": [],
+    "Tracing Debugging Technique": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Tracing debugging technique": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Dynamic Debugging Technique",
+   "wikidata": [
+    "DEC Debugging Tape",
+    "Dynamic debugging tool"
+   ]
+  },
+  "Firebug (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Firebug</b> is a discontinued free and open-source web browser extension for Mozilla Firefox that facilitated the live debugging, editing, and monitoring of any website's CSS, HTML, DOM, XHR, and JavaScript.",
+   "missing": false,
+   "qid": "Q1321700",
+   "redirects": {
+    "Firebug (Firefox extension)": [],
+    "Firebug (web development)": [],
+    "FlashFirebug": []
+   },
+   "title": "Firebug (software)",
+   "wikidata": []
+  },
+  "FusionDebug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>FusionDebug</b> an interactive step debugger for CFML, compatible with Adobe ColdFusion, Railo and Lucee. It enables developers to step through code line-by-line, step into, over or out of code to better understand how code is running.",
+   "missing": false,
+   "qid": "Q5510246",
+   "redirects": {},
+   "title": "FusionDebug",
+   "wikidata": []
+  },
+  "GNU Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>GNU Debugger</b> (<b>GDB</b>) is a portable debugger that runs on many Unix-like systems and works for many programming languages, including Ada, Assembly, C, C++, D, Fortran, Haskell, Go, Objective-C, OpenCL C, Modula-2, Pascal, Rust, and partially others. It detects problems in a program while letting it run and allows users to examine program variables and machine registers.",
+   "missing": false,
+   "qid": "Q464113",
+   "redirects": {
+    "GDB": [
+     "Redirects from initialisms"
+    ],
+    "GDB debugger": [],
+    "GNU Symbolic Debugger": [],
+    "Gdb": [
+     "Redirects from initialisms"
+    ],
+    "Gdb (debugger)": [],
+    "Gdbtui": []
+   },
+   "title": "GNU Debugger",
+   "wikidata": [
+    "gdb"
+   ]
+  },
+  "Gdbserver": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>gdbserver</b> is a computer program that makes it possible to remotely debug other programs. Running on the same system as the program to be debugged, it allows the GNU Debugger to connect from another system; that is, only the executable to be debugged needs to be resident on the target system (\"target\"), while the source code and a copy of the binary file to be debugged reside on the developer's local computer (\"host\"). The connection can be either TCP or a serial line.",
+   "missing": false,
+   "qid": "Q3100011",
+   "redirects": {},
+   "title": "Gdbserver",
+   "wikidata": []
+  },
+  "Genesi Pegasos": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pegasos</b> is a discontinued brand of computer systems produced by Genesi USA, Inc., and designed by their research and design partner bplan GmbH based in Frankfurt, Germany. It is a MicroATX motherboard powered by a PowerPC 750CXe or PowerPC 7447 microprocessor, featuring three PCI slots, one AGP slot, two Ethernet ports (10/100/1000 &amp; 10/100), USB, DDR, AC'97 sound, and FireWire. Like the PowerPC Macintosh counterparts, it boots via Open Firmware.",
+   "missing": false,
+   "qid": "Q2067286",
+   "redirects": {
+    "IKARUS (debugger)": [],
+    "Pegasos II": [
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "PegasosPPC": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Genesi Pegasos",
+   "wikidata": []
+  },
+  "Intel Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Intel Debugger</b> (<b>IDB</b>) was developed by Intel and provided support (at various levels depending on compiler product) for debugging programs written in C, C++, and Fortran (77, 90 and 95). It provided a choice of command-line and Java-based graphical user interface (GUI) on the Linux Eclipse platform. The Intel Debugger was a component of a number of Intel software products, such as Intel Parallel Studio and their C++ and Fortran compiler products; it supported parallel architectures including MPI, OpenMP, and Pthreads.",
+   "missing": false,
+   "qid": "Q6043465",
+   "redirects": {},
+   "title": "Intel Debugger",
+   "wikidata": []
+  },
+  "Jasik Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Jasik Debugger</b> (or more correctly, <b>The Debugger</b> from Jasik Designs), was a debugger tool for the classic Mac OS. Pitched as a much more powerful alternative to Macsbug, it was a popular choice among professional Mac developers until the advent of more advanced source-level debuggers such as that built into Metrowerks Codewarrior. This debugger first appeared in the late 1980s and was usually referred as MacNosy.",
+   "missing": false,
+   "qid": "Q6161551",
+   "redirects": {
+    "Jasik debugger": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Jasik Debugger",
+   "wikidata": []
+  },
   "Java Platform Debugger Architecture": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -16,6 +411,114 @@
    "title": "Java Platform Debugger Architecture",
    "wikidata": []
   },
+  "Jinx Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Jinx</b> was a concurrency debugger that deterministically controlled the interleaving of workloads across processor cores, focusing on shared memory interactions. Using this deterministic approach, Jinx aimed to increase the frequency of occurrence of elusive shared memory bugs, sometimes called Heisenbugs.  Jinx is no longer available. Corensic, the company that was developing Jinx, was bought by F5 Networks and the Jinx project was cancelled.",
+   "missing": false,
+   "qid": "Q6202857",
+   "redirects": {},
+   "title": "Jinx Debugger",
+   "wikidata": []
+  },
+  "KGDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>KGDB</b> is a debugger for the Linux kernel and the kernels of NetBSD and FreeBSD. It requires two machines that are connected via a serial connection. The serial connection may either be an RS-232 interface using a null modem cable, or via the UDP/IP networking protocol (KGDB over Ethernet, KGDBoE). The target machine (the one being debugged) runs the patched kernel and the other (host) machine runs gdb. The GDB remote protocol is used between the two machines.",
+   "missing": false,
+   "qid": "Q841815",
+   "redirects": {
+    "Kgdb": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "KGDB",
+   "wikidata": []
+  },
+  "LLDB (debugger)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>LLDB</b> is the debugger created by Chris Lattner as a component of the LLVM project. It is built as a set of reusable components which extensively use existing libraries from LLVM, such as the Clang expression parser and LLVM disassembler. LLDB is free and open-source software under the University of Illinois/NCSA Open Source License, a BSD-style permissive software license. Since v9.0.0, it was relicensed to the Apache License 2.0 with LLVM Exceptions.",
+   "missing": false,
+   "qid": "Q3206079",
+   "redirects": {},
+   "title": "LLDB (debugger)",
+   "wikidata": []
+  },
+  "MacsBug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MacsBug</b> (originally <b>MACSbug</b>) is a low-level (assembly language/machine-level) debugger for the classic Mac OS operating system. MacsBug is an acronym for <i><b>M</b>otorola <b>A</b>dvanced <b>C</b>omputer <b>S</b>ystems De<b>bug</b>ger</i>, as opposed to <i>Macintosh debugger</i> (The Motorola 68000 Microprocessor is imprinted with the MACSS acronym). The original version was developed by Motorola as a general debugger for its 68000 systems.\n— it was ported to the Mac as a programmer's tool early in the project's development.",
+   "missing": false,
+   "qid": "Q3275036",
+   "redirects": {
+    "Macsbug": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MacsBug",
+   "wikidata": []
+  },
+  "Microsoft Script Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Microsoft Script Debugger</b> is relatively minimal debugger for Windows Script Host-supported scripting languages, such as VBScript and JScript. Its user interface allows the user to set breakpoints and/or step through execution of script code line by line, and examine values of variables and properties after any step. In effect, it provides a way for developers to see script code behavior as it runs, thus eliminating much of the guess-work when things do not quite work as intended.",
+   "missing": false,
+   "qid": "Q6840212",
+   "redirects": {},
+   "title": "Microsoft Script Debugger",
+   "wikidata": []
+  },
+  "Modular Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>modular debugger</b> (<b>mdb</b>) is an extensible, low-level debugger developed by Sun Microsystems for the Solaris 7 operating system. It is now open sourced, under the Common Development and Distribution License (CDDL).",
+   "missing": false,
+   "qid": "Q6889691",
+   "redirects": {},
+   "title": "Modular Debugger",
+   "wikidata": []
+  },
+  "OllyDbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>OllyDbg</b> (named after its author, Oleh Yuschuk) is an x86 debugger that emphasizes binary code analysis, which is useful when source code is not available. It traces registers, recognizes procedures, API calls, switches, tables, constants and strings, as well as locates routines from object files and libraries. It has a user friendly interface, and its functionality can be extended by third-party plugins. Version 1.10 is the final 1.x release. Version 2.0 was released in June 2010, and OllyDbg has been rewritten from the ground up in this release. Although the current version of OllyDbg cannot disassemble binaries compiled for 64-bit processors, a 64-bit version of the debugger has been promised. As of April 2022 the development of the project has been frozen and an incomplete 64-bit version can be downloaded from the website.",
+   "missing": false,
+   "qid": "Q1141018",
+   "redirects": {
+    "Ollydbg": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OllyDbg",
+   "wikidata": []
+  },
+  "On-line Debugging Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>On-line Debugging Tool</b> (<b>ODT</b>) is a family of several debugger programs developed for Digital Equipment Corporation (DEC) hardware. Various operating systems including OS/8, RT-11, RSX-11, and RSTS/E implement ODT, as did the firmware console of all of the LSI-11-family processors including the 11/03, 11/23/24, 11/53, 11/73, and 11/83/84.",
+   "missing": false,
+   "qid": "Q7090838",
+   "redirects": {
+    "Octal Debugging Technique": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "On-line Debugging Tool",
+   "wikidata": [
+    "ODT"
+   ]
+  },
+  "Opera Dragonfly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Opera Dragonfly</b> is a web development tool that was integrated into the Opera web browser from Opera versions 9.5 through 12.18, similar to Firebug and development tools built into Mozilla Firefox and Google Chrome.",
+   "missing": false,
+   "qid": "Q7096589",
+   "redirects": {},
+   "title": "Opera Dragonfly",
+   "wikidata": []
+  },
   "Radare2": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -29,9 +532,283 @@
    "wikidata": [
     "r2"
    ]
+  },
+  "Remedy Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Remedy debugger</b> was the first embedded system level debugger in the world. It offered many features that users take for granted today in the days when having a source level debugger was a luxury. Some of these features include:",
+   "missing": false,
+   "qid": "Q7311616",
+   "redirects": {},
+   "title": "Remedy Debugger",
+   "wikidata": []
+  },
+  "RenderDoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RenderDoc</b> is a free and open source frame debugger that can be used to analyze single frames generated by other software programs such as games. It can provide in-depth analysis of single frames from any application that uses Vulkan, D3D11, OpenGL &amp; OpenGL ES, or D3D12. RenderDoc also allows the user to manipulate a captured frame to inspect different things such as pipeline stage, commands, texture maps, models, assets, and more. Furthermore, it is able to capture assets outside the view of the game's camera and supports analyzing frame rendering costs on the graphics processing unit.",
+   "missing": false,
+   "qid": "Q55631421",
+   "redirects": {},
+   "title": "RenderDoc",
+   "wikidata": []
+  },
+  "Rr (debugging)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>rr</b> is a debugging tool for Linux designed to record and replay program execution. During the replay phase, rr provides an enhanced gdb debugging experience that supports reverse execution.",
+   "missing": false,
+   "qid": "Q25205572",
+   "redirects": {
+    "RR (debugging)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Rr (debugging)",
+   "wikidata": [
+    "rr-debugger"
+   ]
+  },
+  "SIMMON": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SIMMON</b> (<i>Simulation Monitor</i>) was a proprietary software testing system developed in the late 1960s in the IBM Product Test Laboratory, then at Poughkeepsie, New York It was designed for the then-new line of System/360 computers as a vehicle for testing the software that IBM was developing for that architecture. SIMMON was first described at the IBM <i>SimSymp 1968</i> symposium, held at Rye, New York.",
+   "missing": false,
+   "qid": "Q7390395",
+   "redirects": {},
+   "title": "SIMMON",
+   "wikidata": []
+  },
+  "Simics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Simics</b> is a full-system simulator, or virtual platform, that runs unmodified production software, including operating systems and firmware, on a software model of the target hardware. Development began in 1991 at the Swedish Institute of Computer Science (SICS), where it was written by Peter S. Magnusson as a simulator for multiprocessor architecture research. In 1998 the SICS simulation group founded Virtutech to develop it commercially, and the product was launched in June of that year; the 2002 paper describing it in <i>IEEE Computer</i> called Simics the first commercial full-system simulator. Virtutech was acquired by Intel in 2010. Simics is developed by Intel, which has offered a free public release since 2021, and is sold commercially by Wind River Systems, formerly an Intel subsidiary.",
+   "missing": false,
+   "qid": "Q979811",
+   "redirects": {},
+   "title": "Simics",
+   "wikidata": []
+  },
+  "Turbo Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Turbo Debugger</b> (<b>TD</b>) is a machine-level debugger for DOS executables, intended mainly for debugging Borland Turbo Pascal—and later Turbo C—programs, sold by Borland. It is a full-screen debugger displaying both Turbo Pascal or Turbo C source and corresponding assembly-language instructions, with powerful capabilities for setting breakpoints, watching the execution of instructions, monitoring machine registers, etc. Turbo Debugger can be used for programs not generated by Borland compilers, but without showing source statements; it is by no means the only debugger available for non-Borland executables, and not a significant general-purpose debugger.",
+   "missing": false,
+   "qid": "Q4945739",
+   "redirects": {
+    "TD.EXE": [
+     "Redirects from filenames"
+    ],
+    "TD286": [
+     "Redirects to related topics"
+    ],
+    "TD286.EXE": [
+     "Redirects from filenames"
+    ],
+    "TD386": [
+     "Redirects to related topics"
+    ],
+    "TD386.EXE": [
+     "Redirects from filenames"
+    ],
+    "TDH386.SYS": [
+     "Redirects from filenames"
+    ],
+    "TDW.EXE": [
+     "Redirects from filenames"
+    ],
+    "Turbo Debugger": [],
+    "Turbo Profiler": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Borland Turbo Debugger",
+   "wikidata": [
+    "Turbo Debugger",
+    "TD"
+   ]
+  },
+  "Ups (debugger)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ups</b> is an open source source-level debugger developed in the late 1980s for Unix and Unix-like systems, originally developed at the University of Kent by Mark Russell.  It supports C and C++, and Fortran on some platforms.  The last beta release was in 2003.",
+   "missing": false,
+   "qid": "Q7899230",
+   "redirects": {},
+   "title": "Ups (debugger)",
+   "wikidata": []
+  },
+  "WinDbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WinDbg</b> is a multipurpose debugger for the Microsoft Windows computer operating system, distributed by Microsoft. It can be used to debug user mode applications, device drivers, and the operating system itself in kernel mode.",
+   "missing": false,
+   "qid": "Q1055099",
+   "redirects": {
+    "WinDBG": [
+     "Redirects from other capitalisations"
+    ],
+    "Windbg": [
+     "Redirects from other capitalisations"
+    ],
+    "Windows Dbg": []
+   },
+   "title": "WinDbg",
+   "wikidata": []
+  },
+  "X64dbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>x64dbg</b> is a free and open-source debugging software available on Windows-based systems. It is used to analyze 64-bit executable files, while its counterpart, x32dbg, is used to analyze 32-bit executable files. Debugging is a process of looking into executable files translated into low-level assembly code, allowing the user of the debugger to see what is going on inside of an application; even if it is not open source. This is called reverse engineering. It is very similar and often interchangeable with other debugging software. x64dbg is one of the most popular debugging software programs.",
+   "missing": false,
+   "qid": "Q129567481",
+   "redirects": {},
+   "title": "X64dbg",
+   "wikidata": []
+  },
+  "Xdebug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Xdebug</b> is a PHP extension which provides debugging and profiling capabilities. It uses the DBGp debugging protocol.",
+   "missing": false,
+   "qid": "Q2588925",
+   "redirects": {
+    "XDebug": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Xdebug",
+   "wikidata": []
   }
  },
  "names": {
+  "Allinea Distributed Debugging Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Arm DDT"
+  },
+  "DEC Debugging Tape": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Distributed Debugging Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Doctor Watson": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dr. Watson"
+  },
+  "Dos debug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Debug (command)"
+  },
+  "Dr.watson postmortem debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dr. Watson (debugger)"
+  },
+  "Dragonfly": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dragonfly"
+  },
+  "Drwatson.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Dr. Watson (debugger)"
+  },
+  "Drwtsn32.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dr. Watson (debugger)"
+  },
+  "Dw.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dr. Watson (debugger)"
+  },
+  "Dwwin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Dr. Watson (debugger)"
+  },
+  "Dwwin.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Dr. Watson (debugger)"
+  },
+  "FlashFirebug": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firebug (software)"
+  },
+  "GDB Enhanced Features": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU DDD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data Display Debugger"
+  },
+  "GNU Symbolic Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Debugger"
+  },
+  "HACTRN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic Debugging Technique"
+  },
   "JVMDI": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -53,12 +830,109 @@
    "redirect": false,
    "to": "Java Platform Debugger Architecture"
   },
+  "Kernel Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Linaro DDT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MS CodeView": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "CodeView"
+  },
+  "Octal Debugging Technique": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "On-line Debugging Tool"
+  },
+  "PWORD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic Debugging Technique"
+  },
   "Radare": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "Radare2"
+  },
+  "Streamline Distributed Debugging Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Arm DDT"
+  },
+  "Symbolic Absolute Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Symbolic Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "The Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "The HACTRN": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic Debugging Technique"
+  },
+  "Turbo Profiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Borland Turbo Debugger"
+  },
+  "Wind River Simics": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Dbg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "WinDbg"
   },
   "radare": {
    "disambiguation": false,

@@ -4,7 +4,7 @@ id: routing-protocol · domain: os-systems · status: approved
 
 ## Off-by-one
 - RIP | Routing Information Protocol | RIPv2 | RIPv1 | routing info protocol (auto)
-- OSPF | Open Shortest Path First | OSPFv2 | OSPF routing (auto)
+- OSPF | Open Shortest Path First | OSPFv2 | OSPF routing | OSPFIGP (auto)
 
 ## Works on my machine
 - B.A.T.M.A.N. | BATMAN | Better Approach To Mobile Adhoc Networking
@@ -12,13 +12,13 @@ id: routing-protocol · domain: os-systems · status: approved
 
 ## Null pointer exception
 - BGP | Border Gateway Protocol | BGP-4 (auto)
-- IS-IS | Intermediate System to Intermediate System (auto)
+- IS-IS | Intermediate System to Intermediate System | ISO 10589 | Intermediate System to Intermediate System Intra-domain Routing Protocol (auto)
 - EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP | EIGRP routing (auto)
 - OSPFv3 (auto)
 
 ## Memory leak
 - CTP (auto)
-- SCION (auto)
+- SCION | Scalability Control and Isolation On Next-Generation Networks (auto)
 
 ## Race condition
 - ADMR | Adaptive Demand-driven Multicast Routing (auto)
@@ -30,10 +30,10 @@ id: routing-protocol · domain: os-systems · status: approved
 - LANMAR | Landmark Ad Hoc Routing (auto)
 - PARO | Power-Aware Routing Optimization (auto)
 - RDMAR | Relative Distance Micro-discovery Ad hoc Routing (auto)
-- PIM-SSM (auto)
+- PIM-SSM | PIM Source-Specific Multicast (auto)
 - AMRoute (auto)
 - GeoGRID (auto)
-- LISP | Locator/Identifier Separation Protocol (auto)
+- LISP | Locator/Identifier Separation Protocol | Locator/ID Separation Protocol (auto)
 
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
@@ -50,15 +50,15 @@ id: routing-protocol · domain: os-systems · status: approved
 - Narada | Narada multicast protocol (auto)
 - ODMRP | On-Demand Multicast Routing Protocol (auto)
 - On Demand Routing | ODR (auto)
-- Order One Network Protocol | ONP (auto)
+- Order One Network Protocol | ONP | OrderOne MANET Routing Protocol (auto)
 - Multipath On-demand Routing (auto)
 - Scalable Source Routing | SSR (auto)
 - TBRPF | Topology dissemination based on reverse-path forwarding (auto)
-- Vehicular Reactive Routing | Vehicular Reactive Routing protocol (auto)
+- Vehicular Reactive Routing | Vehicular Reactive Routing protocol | VRR (auto)
 - Wireless Routing Protocol | WRP (auto)
 - ZHLS-GF (auto)
 - DECnet Phase IV routing | DECnet Phase IV (auto)
-- IPX RIP (auto)
+- IPX RIP | NetWare RIP (auto)
 - HWMP | Hybrid Wireless Mesh Protocol (auto)
 - Etch | Etch (protocol) (auto)
 - XNS RIP (auto)
@@ -67,11 +67,11 @@ id: routing-protocol · domain: os-systems · status: approved
 - ISO-IGRP (auto)
 - IDPR | Inter-Domain Policy Routing (auto)
 - CBT | Core Based Trees (auto)
-- BIDIR-PIM (auto)
+- BIDIR-PIM | Bidirectional PIM (auto)
 - AODVv2 (auto)
 - LAR | Location-Aided Routing (auto)
 - CGSR | Clusterhead Gateway Switch Routing (auto)
-- MAODV (auto)
+- MAODV | Multicast AODV (auto)
 - GEAR | Geographic and Energy Aware Routing (auto)
 - ZHLS | Zone-based Hierarchical Link State (auto)
 - IGRP | Interior Gateway Routing Protocol (auto)
@@ -83,15 +83,15 @@ id: routing-protocol · domain: os-systems · status: approved
 - PIM | Protocol-Independent Multicast (auto)
 - RIPng | RIP next generation | RIP for IPv6 (auto)
 - MP-BGP | Multiprotocol BGP (auto)
-- OLSR | Optimized Link State Routing Protocol | Optimized Link State Routing (auto)
+- OLSR | Optimized Link State Routing Protocol | Optimized Link State Routing | OSLR (auto)
 - DVMRP | Distance Vector Multicast Routing Protocol (auto)
 - ZRP | Zone Routing Protocol (auto)
 - TORA | Temporally ordered routing algorithm (auto)
 - GPSR | Greedy Perimeter Stateless Routing | Greedy Perimeter Stateless Routing in Wireless Networks (auto)
 - EGP | Exterior Gateway Protocol (auto)
-- MOSPF (auto)
+- MOSPF | Multicast OSPF (auto)
 - IDRP | Inter-Domain Routing Protocol (auto)
-- PIM-DM (auto)
+- PIM-DM | Protocol Independent Multicast Dense Mode (auto)
 - MSDP | Multicast Source Discovery Protocol (auto)
 - PNNI | Private Network-to-Network Interface (auto)
 - NLSP | NetWare Link Services Protocol (auto)
@@ -99,7 +99,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - directed diffusion (auto)
 - SRv6 | Segment Routing over IPv6 (auto)
 - SR-MPLS | Segment Routing over MPLS | Segment Routing (auto)
-- OLSRv2 (auto)
+- OLSRv2 | Optimized Link State Routing Protocol version 2 | OLSR version 2 (auto)
 - DYMO | Dynamic MANET On-demand (auto)
 - Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
 - RTMP | Routing Table Maintenance Protocol (auto)
@@ -112,7 +112,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - FSPF | Fabric Shortest Path First (auto)
 - GGP | Gateway-to-Gateway Protocol (auto)
 - Netsukuku (auto)
-- PAROLI (auto)
+- PAROLI | parallel optical link (auto)
 - MeshCore (auto)
 
 ## Bit Flip

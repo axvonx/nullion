@@ -1,0 +1,656 @@
+{
+ "articles": {
+  "Aria (storage engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Aria</b> is a storage engine for the MariaDB and MySQL relational database management systems. Its goal is to make a crash-safe alternative to MyISAM. It is not transactional.",
+   "missing": false,
+   "qid": "Q3622487",
+   "redirects": {
+    "Maria (storage engine)": [],
+    "Mysql maria": []
+   },
+   "title": "Aria (storage engine)",
+   "wikidata": [
+    "Maria storage engine"
+   ]
+  },
+  "Berkeley DB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Berkeley DB</b> (<b>BDB</b>) is an embedded database software library for key–value data, historically significant in open-source software. Berkeley DB is written in C, with API bindings for many other programming languages. BDB stores arbitrary key–data pairs as byte arrays and supports multiple data items for a single key. Berkeley DB is not a relational database, although it has database features, including database transactions, multiversion concurrency control and write-ahead logging. BDB runs on a wide variety of operating systems, including most Unix-like and Windows systems, and real-time operating systems.",
+   "missing": false,
+   "qid": "Q820854",
+   "redirects": {
+    "Berkdb": [],
+    "Berkeley DB XML": [],
+    "Berkeley Database": [],
+    "Berkeley Database License": [],
+    "Berkeley db": [
+     "Redirects from other capitalisations"
+    ],
+    "BerkeleyDB": [],
+    "BerkleyDB": [],
+    "Db3": [],
+    "Db4": [],
+    "Libdb": [],
+    "Oracle Berkeley DB": []
+   },
+   "title": "Berkeley DB",
+   "wikidata": [
+    "BDB"
+   ]
+  },
+  "Bitcask": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bitcask</b> is an Erlang application that provides an API for storing and retrieving key/value data into a log-structured hash table.",
+   "missing": false,
+   "qid": "Q17085719",
+   "redirects": {},
+   "title": "Bitcask",
+   "wikidata": []
+  },
+  "Btrieve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Btrieve</b> is a transactional database (navigational database) software product. It is based on Indexed Sequential Access Method (ISAM), which is a way of storing data for fast retrieval. There have been several versions of the product for DOS, Linux, older versions of Microsoft Windows, 32-bit IBM OS/2 and for Novell NetWare.",
+   "missing": false,
+   "qid": "Q2557643",
+   "redirects": {
+    "Btreive": [],
+    "Btrieve Technologies, Inc.": [],
+    "SoftCraft": [
+     "Redirects to related topics"
+    ],
+    "Softcraft": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "Xtrieve": []
+   },
+   "title": "Btrieve",
+   "wikidata": []
+  },
+  "DuckDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DuckDB</b> is an open-source column-oriented relational database management system (RDBMS).  It is designed to provide high performance on complex queries against large databases in embedded configuration, such as combining tables with hundreds of columns and billions of rows. Unlike other embedded databases (for example, SQLite) DuckDB is not focused on transactional (OLTP) applications and instead is specialized for online analytical processing (OLAP) workloads. The project has over 6 million downloads per month.",
+   "missing": false,
+   "qid": "Q111343643",
+   "redirects": {
+    "Duck DB": []
+   },
+   "title": "DuckDB",
+   "wikidata": []
+  },
+  "Extensible Storage Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Extensible Storage Engine</b> (<b>ESE</b>), also known as <b>JET Blue</b>, is an ISAM (indexed sequential access method) data storage technology from Microsoft. ESE is the core of Microsoft Exchange Server, Active Directory, and Windows Search. It is also used by a number of Windows components including Windows Update client and Help and Support Center. Its purpose is to allow applications to store and retrieve data via indexed and sequential access.",
+   "missing": false,
+   "qid": "Q3062518",
+   "redirects": {
+    "ESENT": [],
+    "JET Blue": [],
+    "Microsoft JET Blue": []
+   },
+   "title": "Extensible Storage Engine",
+   "wikidata": []
+  },
+  "Falcon (storage engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Falcon</b> is a discontinued transactional storage engine being developed for the MySQL relational database management system. Development was stopped after Oracle purchased MySQL.  It was based on the Netfrastructure database engine.  Falcon was designed to take advantage of Sun's ZFS file system.",
+   "missing": false,
+   "qid": "Q5431726",
+   "redirects": {
+    "Falcon storage engine": [
+     "Redirects from modifications"
+    ],
+    "Mysql falcon": []
+   },
+   "title": "Falcon (storage engine)",
+   "wikidata": []
+  },
+  "GNU dbm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, a <b>DBM</b> is a library and file format providing fast, single-keyed access to data. A key–value database from the original Unix, <i>dbm</i> is an early example of a NoSQL system.",
+   "missing": false,
+   "qid": "Q961733",
+   "redirects": {
+    "DBM (Computing)": [
+     "Redirects from moves"
+    ],
+    "GNU dbm": [],
+    "Gdbm": [
+     "Redirects to sections"
+    ],
+    "Ndbm": [],
+    "Sdbm": [],
+    "Trivial Database": [],
+    "Trivial Database Manager": []
+   },
+   "title": "DBM (computing)",
+   "wikidata": [
+    "Database Manager",
+    "UNIX dbm"
+   ]
+  },
+  "InnoDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>InnoDB</b> is a storage engine for the database management systems MySQL and MariaDB. Since the release of MySQL 5.5.5 in 2010, it replaced MyISAM as MySQL's default table type. It provides the standard ACID-compliant transaction features, along with foreign key support (declarative referential integrity).  It is included as standard in most binaries distributed by MySQL AB, the exception being some OEM versions.",
+   "missing": false,
+   "qid": "Q838388",
+   "redirects": {
+    ".ibd": [],
+    "INNODB": [
+     "Redirects from other capitalisations"
+    ],
+    "Ibdata1": [],
+    "Inno DB": [],
+    "Inno db": [],
+    "InnoDb": [
+     "Redirects from other capitalisations"
+    ],
+    "Innobase Oy": [],
+    "Innodb": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "InnoDB",
+   "wikidata": []
+  },
+  "Kyoto Cabinet": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tkrzw</b> is a library of routines for managing key–value databases.",
+   "missing": false,
+   "qid": "Q11110864",
+   "redirects": {
+    "Kyoto Cabinet": [
+     "Redirects from moves"
+    ],
+    "QDBM": [],
+    "Qdbm": [],
+    "Tokyo Cabinet": [],
+    "Tokyo Cabinet and Kyoto Cabinet": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Tkrzw",
+   "wikidata": [
+    "Tokyo Cabinet",
+    "Kyoto Cabinet"
+   ]
+  },
+  "LevelDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>LevelDB</b> is an open-source on-disk key-value store written by Google fellows Jeffrey Dean and Sanjay Ghemawat. Inspired by Bigtable, LevelDB source code is hosted on GitHub under the New BSD License and has been ported to a variety of Unix-based systems, macOS, Windows, and Android.",
+   "missing": false,
+   "qid": "Q630473",
+   "redirects": {
+    "Leveldb": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "LevelDB",
+   "wikidata": []
+  },
+  "Lightning Memory-Mapped Database": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lightning Memory-Mapped Database</b> (<b>LMDB</b>) is an embedded transactional database in the form of a key-value store. LMDB is written in C with API bindings for several programming languages. LMDB stores arbitrary key/data pairs as byte arrays, has a range-based search capability, supports multiple data items for a single key and has a special mode for appending records (MDB_APPEND) without checking for consistency. LMDB is not a relational database, it is strictly a key-value store like Berkeley DB and DBM.",
+   "missing": false,
+   "qid": "Q20725152",
+   "redirects": {
+    "LMDB": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Lightning Memory-Mapped Database",
+   "wikidata": [
+    "LMDB"
+   ]
+  },
+  "Memory (storage engine)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MEMORY</b> is a storage engine for MySQL and MariaDB relational database management systems, developed by Oracle and MariaDB. Before MySQL 4.1 it was called Heap.",
+   "missing": false,
+   "qid": "Q3854510",
+   "redirects": {
+    "MEMORY (storage engine)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Memory (storage engine)",
+   "wikidata": []
+  },
+  "Microsoft Jet Database Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Access Database Engine</b> (also <b>Office Access Connectivity Engine</b> or <b>ACE</b> and formerly <b>Microsoft Jet Database Engine</b>, <i>Microsoft JET Engine</i> or simply <i>Jet</i>) is a database engine on which several Microsoft products have been built. The first version of Jet was developed in 1992, consisting of three modules which could be used to manipulate a database.",
+   "missing": false,
+   "qid": "Q1931612",
+   "redirects": {
+    "Access Connectivity Engine": [],
+    "JET Database Engine": [],
+    "JET Red": [],
+    "Jet (database)": [],
+    "Jet Database Engine": [],
+    "Jet Red": [],
+    "Jet database": [],
+    "Joint Engine Technology": [],
+    "Microsoft Jet": [],
+    "Microsoft Jet Database Engine": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Access Database Engine",
+   "wikidata": [
+    "Cirrus Database Engine",
+    "Access Connectivity Engine",
+    "JET Database Engine",
+    "ACE Database Engine"
+   ]
+  },
+  "MyISAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MyISAM</b> was the default storage engine for the MySQL relational database management system versions prior to 5.5 released in December 2009. It is based on the older ISAM code, but it has many useful extensions.",
+   "missing": false,
+   "qid": "Q917941",
+   "redirects": {
+    ".frm": [],
+    ".myd": [],
+    ".myi": [],
+    "MyISAM Engine": [],
+    "MyIsam": [
+     "Redirects from other capitalisations"
+    ],
+    "Myisam": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MyISAM",
+   "wikidata": []
+  },
+  "MyRocks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MyRocks</b> is open-source software developed at Facebook in order to use MySQL features with RocksDB implementations.  It is based on Oracle MySQL 5.6.",
+   "missing": false,
+   "qid": "Q28450153",
+   "redirects": {},
+   "title": "MyRocks",
+   "wikidata": []
+  },
+  "NDB Cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>MySQL Cluster</b>, also known as MySQL NDB Cluster, is a technology providing shared-nothing clustering and auto-sharding for the MySQL database management system. It is designed to provide high availability and high throughput with low latency, while allowing for near linear scalability. MySQL Cluster is implemented through the NDB or NDBCLUSTER storage engine for MySQL (\"NDB\" stands for <b>N</b>etwork <b>D</b>ata<b>b</b>ase).",
+   "missing": false,
+   "qid": "Q1493683",
+   "redirects": {
+    "MySQL cluster": [
+     "Redirects from miscapitalisations"
+    ],
+    "Mysql cluster": [
+     "Redirects from other capitalisations"
+    ],
+    "NDB Cluster": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Ndb Cluster": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MySQL Cluster",
+   "wikidata": [
+    "NDB"
+   ]
+  },
+  "RocksDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>RocksDB</b> is a high performance embedded database for key–value data. It is a fork of Google's LevelDB optimized to exploit multi-core processors (CPUs), and make efficient use of fast storage, such as solid-state drives (SSD), for input/output (I/O) bound workloads. It is based on a log-structured merge-tree (LSM tree) data structure. It is written in C++ and provides official language bindings for C++, C, and Java. Many third-party language bindings exist. RocksDB is free and open-source software, released originally under a BSD 3-clause license. However, in July 2017 the project was migrated to a dual license of both Apache 2.0 and GPLv2 license. This change helped its adoption in Apache Software Foundation's projects after blacklist of the previous BSD+Patents license clause.",
+   "missing": false,
+   "qid": "Q22908356",
+   "redirects": {},
+   "title": "RocksDB",
+   "wikidata": []
+  },
+  "SQLite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>SQLite</b> (<span></span> \"S-Q-L-ite\", <span></span> \"sequel-ite\") is a free and open-source relational database engine written in the C programming language. It is not a standalone application; rather, it is a library that software developers embed in their applications. As such, it belongs to the family of embedded databases. According to its developers, SQLite is the most widely deployed database engine, as it is used by several of the top web browsers, operating systems, mobile phones, and other embedded systems.",
+   "missing": false,
+   "qid": "Q319417",
+   "redirects": {
+    ".sqlite": [],
+    "SQL Lite": [],
+    "SQLITE": [
+     "Redirects from other capitalisations"
+    ],
+    "SQLLite": [],
+    "SQLLite DB": [],
+    "SQLite Manager": [],
+    "SQLite3": [],
+    "SQLite4": [],
+    "SQLlite": [
+     "Redirects from misspellings"
+    ],
+    "SQlite": [
+     "Redirects from miscapitalisations"
+    ],
+    "SqlLite": [],
+    "Sqlite": [
+     "Redirects from other capitalisations"
+    ],
+    "Sqlite3": [],
+    "Sqllite": []
+   },
+   "title": "SQLite",
+   "wikidata": [
+    "sqlite3",
+    "sqlite.org"
+   ]
+  },
+  "TokuDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>TokuDB</b> is an open-source, high-performance storage engine for MySQL and MariaDB. It achieves this by using a fractal tree index.  It is scalable, ACID and MVCC compliant, provides indexing-based query improvements, offers online schema modifications, and reduces replication lag for both hard disk drives and flash memory.",
+   "missing": false,
+   "qid": "Q3813425",
+   "redirects": {
+    "Tokutek": []
+   },
+   "title": "TokuDB",
+   "wikidata": []
+  },
+  "WiredTiger": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>WiredTiger</b> is a NoSQL, open source extensible platform for data management. It is released under version 2 or 3 of the GNU General Public License. WiredTiger uses multiversion concurrency control (MVCC) architecture.",
+   "missing": false,
+   "qid": "Q28455218",
+   "redirects": {
+    "Wiredtiger": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "WiredTiger",
+   "wikidata": []
+  },
+  "XtraDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Percona XtraDB</b> is a storage engine for the MariaDB and Percona Server databases, and is intended as a drop-in replacement to InnoDB, which is the default engine in MySQL.",
+   "missing": false,
+   "qid": "Q4021858",
+   "redirects": {
+    "Percona XtraDB": [],
+    "Xtra DB": [],
+    "Xtradb": []
+   },
+   "title": "XtraDB",
+   "wikidata": []
+  }
+ },
+ "names": {
+  ".frm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MyISAM"
+  },
+  ".ibd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "InnoDB"
+  },
+  ".myd": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MyISAM"
+  },
+  ".myi": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "MyISAM"
+  },
+  "BDB JE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Berkdb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley DB"
+  },
+  "Berkeley DB JE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Berkeley DB XML": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley DB"
+  },
+  "BerkleyDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley DB"
+  },
+  "Bolt": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Bolt"
+  },
+  "Btreive": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Btrieve"
+  },
+  "Db3": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley DB"
+  },
+  "Db4": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley DB"
+  },
+  "HEAP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Heap"
+  },
+  "Ibdata1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "InnoDB"
+  },
+  "JET Blue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extensible Storage Engine"
+  },
+  "Jet Database Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Access Database Engine"
+  },
+  "MDB": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MDB"
+  },
+  "MariaDB Aria": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft JET Blue": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extensible Storage Engine"
+  },
+  "MongoDB MMAPv1": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MySQL Cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "MySQL Cluster"
+  },
+  "Mysql falcon": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Falcon (storage engine)"
+  },
+  "Mysql maria": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Aria (storage engine)"
+  },
+  "Open Query Graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle Berkeley DB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley DB"
+  },
+  "Pervasive Btrieve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SQLLite": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQLite"
+  },
+  "SQLLite DB": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQLite"
+  },
+  "SQLite Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQLite"
+  },
+  "Time-Structured Merge tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tokutek": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "TokuDB"
+  },
+  "Xtrieve": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Btrieve"
+  },
+  "libdb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Berkeley DB"
+  },
+  "tinycdb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cdb (software)"
+  }
+ }
+}

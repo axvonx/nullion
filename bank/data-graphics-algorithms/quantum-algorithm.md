@@ -4,29 +4,29 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - Shor's algorithm | Shor | Shor's | Shor algorithm | Shor's factoring algorithm (auto)
-- Grover's algorithm | Grover | Grover's | Grover algorithm | Grover's search algorithm (auto)
+- Grover's algorithm | Grover | Grover's | Grover algorithm | Grover's search algorithm | quantum search algorithm | Grover database search algorithm | Grover search algorithm (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
 - quantum Fourier transform | QFT (auto)
 - Hamiltonian simulation (auto)
-- Quantum annealing (auto)
+- Quantum annealing | Quantum annealer (auto)
 
 ## Memory leak
 - Boson Sampling (auto)
 - Hadamard test (auto)
-- Hidden subgroup problem | Hidden subgroup (auto)
+- Hidden subgroup problem | Hidden subgroup | HSP (auto)
 - Quantum walk | quantum random walk (auto)
 - Solovay–Kitaev algorithm | Solovay–Kitaev (auto)
 - Quantum Convolutional Neural Network | quantum convolutional | QCNN (auto)
-- Adiabatic quantum optimization (auto)
+- Adiabatic quantum optimization | AQO (auto)
 
 ## Race condition
 - Adiabatic quantum computation | AQC (auto)
 - Element distinctness | Element distinctness problem (auto)
 - HOMFLY polynomial estimation | HOMFLY polynomials (auto)
-- Hidden linear function problem (auto)
+- Hidden linear function problem | HLF | 2D hidden linear function problem (auto)
 - Hidden matching (auto)
 - Jones polynomial approximation | Jones polynomials (auto)
 - QGAN | Quantum Generative Adversarial Networks | Quantum GAN (auto)
@@ -38,13 +38,13 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Quantum Imaginary-Time Evolution | QITE Q. Imaginary-Time Evolution (auto)
 - Quantum Semi-Definite Programming | QSDP Q. Semi-Definite Programming (auto)
 - Algorithmic cooling (auto)
-- Abelian hidden subgroup problem (auto)
+- Abelian hidden subgroup problem | Abelian HSP (auto)
 - Adiabatic Algorithms (auto)
 
 ## Heisenbug
 - Ambainis element distinctness algorithm (auto)
 - Childs–Goldstone spatial search (auto)
-- Magniez–Santha–Szegedy algorithm (auto)
+- Magniez–Santha–Szegedy algorithm | MSS algorithm (auto)
 - variational quantum factoring | VQF (auto)
 - variational quantum imaginary time evolution | VarQITE (auto)
 - ADAPT-VQE (auto)
@@ -58,7 +58,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Ekerå–Håstad algorithm | Ekerå–Håstad (auto)
 - Rodeo algorithm (auto)
 - robust phase estimation | RPE (auto)
-- Grover adaptive search (auto)
+- Grover adaptive search | GAS (auto)
 - Szegedy quantum walk (auto)
 - qDRIFT | Quantum stochastic drift protocol (auto)
 - qubitization (auto)
@@ -73,7 +73,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Childs–Kothari–Somma algorithm | CKS algorithm (auto)
 - quantum phase estimation | Quantum phase estimation algorithm | QPE | phase estimation (auto)
 - Simon's algorithm | Simon's problem | Simon | Simon's | Simon algorithm (auto)
-- HHL | HHL algorithm | Harrow–Hassidim–Lloyd algorithm (auto)
+- HHL | HHL algorithm | Harrow–Hassidim–Lloyd algorithm | Quantum algorithm for linear systems of equations (auto)
 - quantum approximate optimization algorithm | QAOA | quantum approximate optimization (auto)
 - Deutsch's algorithm (auto)
 - quantum counting | Quantum counting algorithm | BHT algorithm (auto)

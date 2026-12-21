@@ -28,7 +28,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - turbulence | turbulence noise (auto)
 - OpenSimplex2 (auto)
 - ridged multifractal | ridged | ridged noise | RidgedMulti | Heterogeneous terrain multifractal (auto)
-- diamond-square algorithm | diamond-square (auto)
+- diamond-square algorithm | diamond-square | random midpoint displacement fractal | cloud fractal | plasma fractal (auto)
 - ping-pong noise | pingpong (auto)
 - billow noise | billow (auto)
 - value cubic noise | value cubic (auto)
@@ -49,7 +49,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Jenkins hash noise (auto)
 - spectral noise synthesis (auto)
 - psrdnoise | psrdnoise2D (auto)
-- Weierstrass–Mandelbrot function | Weierstrass-Mandelbrot (auto)
+- Weierstrass–Mandelbrot function | Weierstrass-Mandelbrot | W-M function (auto)
   note: It descends from Weierstrass's 1872 function, the first published example of a function continuous everywhere but differentiable nowhere, which Hermite greeted with 'fright and horror'.
 
 ## Bit Flip

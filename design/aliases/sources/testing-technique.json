@@ -1,5 +1,1604 @@
 {
  "articles": {
+  "A/B testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>A/B testing</b> (also known as <b>bucket testing</b>, <b>split-run testing</b> or <b>split testing</b>) is a user-experience research method. A/B tests consist of a randomized experiment that usually involves two variants (A and B), although the concept can be also extended to multiple variants of the same variable. It includes application of statistical hypothesis testing or \"two-sample hypothesis testing\" as used in the field of statistics. A/B testing is employed to compare multiple versions of a single variable, for example by testing a subject's response to variant A against variant B, and to determine which of the variants is more effective.",
+   "missing": false,
+   "qid": "Q1810071",
+   "redirects": {
+    "A b test": [],
+    "A or B testing": [],
+    "A-B testing": [
+     "Redirects from alternative hyphenations",
+     "Redirects from moves"
+    ],
+    "A-b test": [],
+    "A/B Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "A/B test": [],
+    "A/B tests": [],
+    "A/b experiments": [],
+    "A/b test": [],
+    "A/b testing": [],
+    "A/b tests": [],
+    "AB test": [],
+    "AB testing": [],
+    "AB tests": [],
+    "Ab test": [],
+    "Ab testing": [],
+    "Ab tests": [],
+    "A–B testing": [
+     "Redirects from alternative punctuations"
+    ],
+    "Multivariant testing": [],
+    "Split test": [],
+    "Split testing": [
+     "Redirects from alternative names"
+    ],
+    "Split tests": []
+   },
+   "title": "A/B testing",
+   "wikidata": [
+    "A-B testing",
+    "A/B test"
+   ]
+  },
+  "API testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>API testing</b> is a type of software testing that involves testing application programming interfaces (APIs) directly and as part of integration testing to determine if they meet expectations for functionality, reliability, performance, and security. Since APIs lack a GUI, API testing is performed at the message layer. API testing is now considered critical for automating testing because APIs serve as the primary interface to application logic and because GUI tests are difficult to maintain with the short release cycles and frequent changes commonly used with Agile software development and DevOps.",
+   "missing": false,
+   "qid": "Q25303630",
+   "redirects": {
+    "API Testing": [],
+    "Api testing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "API testing",
+   "wikidata": []
+  },
+  "Acceptance test-driven development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Acceptance test–driven development</b> (<b>ATDD</b>) is a development methodology based on communication between the business customers, the developers, and the testers. ATDD encompasses many of the same practices as specification by example (SBE), behavior-driven development (BDD), example-driven development (EDD), and support-driven development also called story test–driven development (SDD). All these processes aid developers and testers in understanding the customer's needs before implementation and allow customers to be able to converse in their own domain language.",
+   "missing": false,
+   "qid": "Q16001539",
+   "redirects": {
+    "ATDD": [
+     "Redirects from initialisms"
+    ],
+    "ATTD": [],
+    "Acceptance test–driven development": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Acceptance test-driven development",
+   "wikidata": []
+  },
+  "Acceptance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In engineering and its various subdisciplines, <b>acceptance testing</b> is a test conducted to determine if the requirements of a specification or contract are met. It may involve chemical tests, physical tests, or performance tests.",
+   "missing": false,
+   "qid": "Q322514",
+   "redirects": {
+    "Acceptance Test": [],
+    "Acceptance Tests": [],
+    "Acceptance criteria": [
+     "Redirects from subtopics"
+    ],
+    "Acceptance criterion": [
+     "Redirects to subtopics"
+    ],
+    "Acceptance test": [],
+    "Acceptance tests": [],
+    "Factory acceptance test": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Factory acceptance testing": [],
+    "List of acceptance-testing frameworks": [
+     "Redirects to sections"
+    ],
+    "Site acceptance test": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "User Acceptance Testing": [
+     "Redirects to sections"
+    ],
+    "User acceptance test": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "User acceptance testing": [
+     "Redirects to sections"
+    ],
+    "Validation test": []
+   },
+   "title": "Acceptance testing",
+   "wikidata": []
+  },
+  "Ad hoc testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Ad hoc testing</b> is a commonly used term for planned software testing that is performed without initial test case documentation; however, ad hoc testing can also be applied to other scientific research and quality control efforts. Ad hoc tests are useful for adding additional confidence to a resulting product or process, as well as quickly spotting important defects or inefficiencies, but they have some disadvantages, such as having inherent uncertainties in their performance and not being as useful without proper documentation post-execution and -completion. Occasionally, ad hoc testing is compared to exploratory testing as being less rigorous, though others argue that ad hoc testing still has value as \"improvised testing that deals well with verifying a specific subject.\"",
+   "missing": false,
+   "qid": "Q3822001",
+   "redirects": {},
+   "title": "Ad hoc testing",
+   "wikidata": []
+  },
+  "Agile testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Agile testing</b> is a software testing practice that follows the principles of agile software development. Agile testing involves all members of a cross-functional agile team, with special expertise contributed by testers, to ensure delivering the business value desired by the customer at frequent intervals, working at a sustainable pace. Specification by example is used to capture examples of desired and undesired behavior and guide coding.",
+   "missing": false,
+   "qid": "Q7012116",
+   "redirects": {
+    "Agile Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Extreme quality assurance": [],
+    "Xqa": []
+   },
+   "title": "Agile testing",
+   "wikidata": []
+  },
+  "All-pairs testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>all-pairs testing</b> or <b>pairwise testing</b> is a combinatorial method of software testing that, for <i>each pair</i> of input parameters to a system (typically, a software algorithm), tests all possible discrete combinations of those parameters. Using carefully chosen test vectors, this can be done much faster than an exhaustive search of all combinations of all parameters by \"parallelizing\" the tests of parameter pairs.",
+   "missing": false,
+   "qid": "Q1749668",
+   "redirects": {
+    "All-pair testing": [],
+    "Combinatorial Interaction Testing": []
+   },
+   "title": "All-pairs testing",
+   "wikidata": [
+    "pairwise testing"
+   ]
+  },
+  "Augmented reality-based testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Augmented reality-based testing</b> (ARBT) is a test method that combines augmented reality and software testing to enhance testing by inserting an additional dimension into the testers field of view. For example, a tester wearing a head-mounted display (HMD) or Augmented reality contact lenses  that places images of both the physical world and registered virtual graphical objects over the user's view of the world can detect virtual labels on areas of a system to clarify test operating instructions for a tester who is performing tests on a complex system.",
+   "missing": false,
+   "qid": "Q4820446",
+   "redirects": {
+    "Augmented Reality-based testing": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Augmented reality-based testing",
+   "wikidata": []
+  },
+  "Basis path testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, <b>basis path testing</b>, or <b>structured testing</b>, is a white box method for designing test cases. The method analyzes the control-flow graph of a program to find a set of linearly independent paths of execution. The method normally uses McCabe cyclomatic complexity to determine the number of  linearly independent paths and then generates test cases for each path thus obtained. Basis path testing guarantees complete branch coverage (all edges of the control-flow graph), but achieves that without covering all possible paths of the control-flow graph –  the latter is usually too costly. Basis path testing has been widely used and studied.",
+   "missing": false,
+   "qid": "Q4867572",
+   "redirects": {},
+   "title": "Basis path testing",
+   "wikidata": [
+    "structured testing"
+   ]
+  },
+  "Bebugging": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bebugging</b>  (or <b>fault seeding</b> or <b>error seeding</b>) is a popular software engineering technique used in the 1970s to measure test coverage. Known bugs are randomly added to a program's source code and the software tester is tasked to find them. The percentage of the known bugs not found gives an indication of the real bugs that remain.",
+   "missing": false,
+   "qid": "Q4878446",
+   "redirects": {},
+   "title": "Bebugging",
+   "wikidata": []
+  },
+  "Behavior-driven development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Behavior-driven development</b> (<b>BDD</b>) is an agile software development method centered around collaboration between business and IT professionals that have a stake in finding a solution for a complex problem. The core objective is to achieve a shared understanding of the problem.",
+   "missing": false,
+   "qid": "Q814447",
+   "redirects": {
+    "Behavior Driven Development": [],
+    "Behavior driven development": [],
+    "Behavior-Driven Development": [],
+    "Behaviour driven development": [],
+    "Behaviour-driven development": [],
+    "Cbehave": [],
+    "Specflow": []
+   },
+   "title": "Behavior-driven development",
+   "wikidata": [
+    "BDD",
+    "Behaviour Driven Development",
+    "behaviour-driven development"
+   ]
+  },
+  "Black-box testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Black-box testing,</b> sometimes referred to as <b>specification-based testing</b>, is a method of software testing that examines the functionality of an application without peering into its internal structures or workings. This method of testing can be applied virtually to every level of software testing: unit, integration, system and acceptance. Black-box testing is also used as a method in penetration testing, where an ethical hacker simulates an external hacking or cyber warfare attack with no knowledge of the system being attacked.",
+   "missing": false,
+   "qid": "Q879969",
+   "redirects": {
+    "Black box test": [],
+    "Black box testing": [],
+    "Black-box test": [],
+    "Blackbox testing": [
+     "Redirects from modifications"
+    ],
+    "Block box testing": [],
+    "Open-box testing": [],
+    "Test coverage": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Black-box testing",
+   "wikidata": []
+  },
+  "Boundary-value analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Boundary-value analysis</b> is a software testing technique in which tests are designed to include representatives of boundary values in a range. The idea comes from the boundary. Given that there is a set of test vectors to test the system, a topology can be defined on that set. Those inputs which belong to the same equivalence class as defined by the equivalence partitioning theory would constitute the basis. Given that the basis sets are neighbors, there would exist a boundary between them. The test vectors on either side of the boundary are called boundary values. In practice, this would require that the test vectors can be ordered, and that the individual parameters follows some kind of order (either partial order or total order).",
+   "missing": false,
+   "qid": "Q2109237",
+   "redirects": {
+    "Boundary Value Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Boundary value analysis": []
+   },
+   "title": "Boundary-value analysis",
+   "wikidata": []
+  },
+  "Canary release": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>feature toggle</b> in software development provides an alternative to maintaining multiple feature branches in source code. A condition within the code enables or disables a feature during runtime. In agile settings the toggle is used in production, to switch on the feature on demand, for some or all the users. Thus, feature toggles do make it easier to release often. Advanced roll out strategies such as canary roll out and A/B testing are easier to handle.",
+   "missing": false,
+   "qid": "Q5439690",
+   "redirects": {
+    "Canary release": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Conditional feature": [],
+    "Feature flag": [],
+    "Feature flags": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Feature flipper": [],
+    "Feature gate": [],
+    "Feature switch": [],
+    "Feature toggles": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Feature toggle",
+   "wikidata": [
+    "feature flipper",
+    "feature flagging"
+   ]
+  },
+  "Change impact analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Change impact analysis</b> (<b>IA</b>) or <b>impact analysis</b> is the analysis of changes within a deployed product or application and their potential consequences.",
+   "missing": false,
+   "qid": "Q5071844",
+   "redirects": {
+    "Test impact analysis": []
+   },
+   "title": "Change impact analysis",
+   "wikidata": [
+    "impact analysis"
+   ]
+  },
+  "Chaos engineering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Chaos engineering</b> is the discipline of experimenting on a system in order to build confidence in the system's capability to withstand turbulent conditions in production.",
+   "missing": false,
+   "qid": "Q42531584",
+   "redirects": {
+    "Chaos Engineering": [
+     "Redirects from moves"
+    ],
+    "Chaos Monkey": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects to sections"
+    ],
+    "Chaos engineer": [],
+    "Chaos monkey": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Simian Army": []
+   },
+   "title": "Chaos engineering",
+   "wikidata": [
+    "Chaos Monkey"
+   ]
+  },
+  "Characterization test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming, a <b>characterization test</b> (also known as <b>Golden Master Testing</b>) is a means to describe (characterize) the <b>actual</b> behavior of an existing piece of software, and therefore protect existing behavior of legacy code against unintended changes via automated testing.  This term was coined by Michael Feathers.",
+   "missing": false,
+   "qid": "Q5073782",
+   "redirects": {
+    "Characterization Test": [
+     "Redirects from other capitalisations"
+    ],
+    "Characterization Tests": [],
+    "Golden Master Testing": [],
+    "Golden Master test": [],
+    "Historical oracle": []
+   },
+   "title": "Characterization test",
+   "wikidata": [
+    "Golden Master Testing"
+   ]
+  },
+  "Compatibility testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Compatibility testing</b> is a part of non-functional testing conducted on application software to ensure the application's compatibility with different computing environment.",
+   "missing": false,
+   "qid": "Q4456475",
+   "redirects": {},
+   "title": "Compatibility testing",
+   "wikidata": []
+  },
+  "Component-based usability testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Component-based usability testing</b> (<b>CBUT</b>) is a testing approach which aims at empirically testing the usability of an interaction component. The latter is defined as an elementary unit of an interactive system, on which behavior-based evaluation is possible. For this, a component needs to have an independent, and by the user perceivable and controllable state, such as a radio button, a slider or a whole word processor application. The CBUT approach can be regarded as part of component-based software engineering branch of software engineering.",
+   "missing": false,
+   "qid": "Q5156686",
+   "redirects": {
+    "Component-Based Usability Testing": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Component-based usability testing",
+   "wikidata": []
+  },
+  "Concolic testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Concolic testing</b> (a portmanteau of <i>concrete</i> and <i>symbolic</i>, also known as <b>dynamic symbolic execution</b>) is a hybrid software verification technique that performs symbolic execution, a classical technique that treats program variables as symbolic variables, along a <i>concrete execution</i> (testing on particular inputs) path. Symbolic execution is used in conjunction with an automated theorem prover or constraint solver based on constraint logic programming to generate new concrete inputs (test cases) with the aim of maximizing code coverage. Its main focus is finding bugs in real-world software, rather than demonstrating program correctness.",
+   "missing": false,
+   "qid": "Q5158734",
+   "redirects": {
+    "Concolic": [],
+    "Concolic execution": [],
+    "Dynamic symbolic execution": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Concolic testing",
+   "wikidata": []
+  },
+  "Concurrent testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Research and literature on <b>concurrency testing</b> and <b>concurrent testing</b> typically focuses on testing software and systems that use concurrent computing. The purpose is, as with most software testing, to understand the behaviour and performance of a software system that uses concurrent computing, particularly assessing the stability of a system or application during normal activity.",
+   "missing": false,
+   "qid": "Q16950840",
+   "redirects": {},
+   "title": "Concurrent testing",
+   "wikidata": []
+  },
+  "Conformance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Conformance testing</b> and also known as <b>compliance testing</b> or <b>type testing</b>, is testing or other activities that determine whether a process, product, or service complies with the requirements of a specification, technical standard, contract, or regulation. It is an element of the more general <b>conformity assessment</b>.",
+   "missing": false,
+   "qid": "Q4072285",
+   "redirects": {
+    "Compliance testing": [],
+    "Conformance test": [],
+    "Conformity assessment": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Type testing": []
+   },
+   "title": "Conformance testing",
+   "wikidata": []
+  },
+  "Continuous test-driven development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Continuous test-driven development</b> (<b>CTDD</b>) is a software development practice that extends test-driven development (TDD) by means of automatic test execution in the background, sometimes called continuous testing.",
+   "missing": false,
+   "qid": "Q17130595",
+   "redirects": {},
+   "title": "Continuous test-driven development",
+   "wikidata": []
+  },
+  "Continuous testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Continuous testing</b> is the process of executing automated tests as part of the software delivery pipeline to obtain immediate feedback on the business risks associated with a software release candidate. Continuous testing was originally proposed as a way of reducing waiting time for feedback to developers by introducing development environment-triggered tests as well as more traditional developer/tester-triggered tests.",
+   "missing": false,
+   "qid": "Q22073956",
+   "redirects": {},
+   "title": "Continuous testing",
+   "wikidata": []
+  },
+  "Crowdsourced testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Crowdsourced testing</b> is an emerging trend in software testing which exploits the benefits, effectiveness, and efficiency of crowdsourcing and the cloud platform. It differs from traditional testing methods in that the testing is carried out by a number of different testers from different places, and not by hired consultants and professionals. The software is put to test under diverse realistic platforms which makes it more reliable, cost-effective, and can be fast. In addition, crowdsource testing can allow for remote usability testing because specific target groups can be recruited through the crowd.",
+   "missing": false,
+   "qid": "Q1141710",
+   "redirects": {
+    "Crowd Testing": [
+     "Redirects from alternative names"
+    ],
+    "Crowdsource testing": [
+     "Redirects from moves"
+    ],
+    "Crowdtesting": []
+   },
+   "title": "Crowdsourced testing",
+   "wikidata": []
+  },
+  "Data-driven testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Data-driven testing</b> (DDT), also known as <b>table-driven testing</b> or <b>parameterized testing</b>, is a software testing technique that uses a table of data that directs test execution by encoding input, expected output and test-environment settings. One advantage of DDT over other testing techniques is relative ease to cover an additional test case for the system under test by adding a line to a table instead of having to modify test source code.",
+   "missing": false,
+   "qid": "Q5227098",
+   "redirects": {
+    "Data-Driven Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Parameterized test": [],
+    "Parameterized testing": [],
+    "Table-driven testing": []
+   },
+   "title": "Data-driven testing",
+   "wikidata": [
+    "data driven testing"
+   ]
+  },
+  "Decision table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In business process modeling, <b>decision tables</b> are tabular representations for specifying which actions to perform depending on given conditions. Similar concepts are known as control table or state-transition table in software engineering and other fields, where they are usually defined as the transpose of decision tables.",
+   "missing": false,
+   "qid": "Q747762",
+   "redirects": {
+    "Balanced Decision Table": [],
+    "Balanced decision table": [],
+    "Decision tables": [],
+    "Table-driven": []
+   },
+   "title": "Decision table",
+   "wikidata": []
+  },
+  "Decision-to-decision path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>decision-to-decision path</b>, or <b>DD-path</b>, is a path of execution (usually through a flow graph representing a program, such as a flow chart) between two decisions. More recent versions of the concept also include the decisions themselves in their own DD-paths.",
+   "missing": false,
+   "qid": "Q5249208",
+   "redirects": {
+    "DD path": [],
+    "DD-Path": [],
+    "DD-path": [],
+    "Decision to decision path": []
+   },
+   "title": "Decision-to-decision path",
+   "wikidata": []
+  },
+  "Differential testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Differential testing</b>, also known as <b>differential fuzzing</b>, is a software testing technique that detect bugs, by providing the same input to a series of similar applications (or to different implementations of the same application), and observing differences in their execution. Differential testing complements traditional software testing because it is well-suited to find semantic or logic bugs that do not exhibit explicit erroneous behaviors like crashes or assertion failures. Differential testing is also called back-to-back testing.",
+   "missing": false,
+   "qid": "Q48996418",
+   "redirects": {
+    "Differential Testing/Fuzzing": [
+     "Redirects from moves"
+    ],
+    "Differential fuzzing": []
+   },
+   "title": "Differential testing",
+   "wikidata": []
+  },
+  "Documentation testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Documentation testing</b> is part of the non-functional testing of a product. It may be a type of black-box testing that ensures that documentation about how to use the system matches with what the system does, providing proof that system changes and improvements have been documented.",
+   "missing": false,
+   "qid": "Q28458414",
+   "redirects": {},
+   "title": "Documentation testing",
+   "wikidata": []
+  },
+  "Domain testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Domain testing</b> is a software testing technique that involves selecting a small number of realistic test cases from a nearly infinite group of candidate test cases. It is one of the most widely practiced software testing techniques. Domain knowledge plays a very critical role while testing domain-specific work.",
+   "missing": false,
+   "qid": "Q5289833",
+   "redirects": {
+    "Domain Testing": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Domain testing",
+   "wikidata": []
+  },
+  "Dynamic testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software development, <b>dynamic testing</b> (or <b>dynamic analysis</b>) is examining the runtime response from a software system to particular input (test case).",
+   "missing": false,
+   "qid": "Q442770",
+   "redirects": {},
+   "title": "Dynamic testing",
+   "wikidata": [
+    "dynamic testing procedure"
+   ]
+  },
+  "Elementary comparison testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Elementary comparison testing</b> (<b>ECT</b>) is a white-box, control-flow, test-design methodology used in software development. The purpose of ECT is to enable detailed testing of complex software. Software code or pseudocode is tested to assess the proper handling of all decision outcomes. As with multiple-condition coverage and basis path testing, coverage of all independent and isolated conditions is accomplished through modified condition/decision coverage (MC/DC). Isolated conditions are aggregated into connected situations creating formal test cases. The independence of a condition is shown by changing the condition value in isolation. Each relevant condition value is covered by test cases.",
+   "missing": false,
+   "qid": "Q56291684",
+   "redirects": {
+    "Elementary Comparison Testing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Elementary comparison testing",
+   "wikidata": []
+  },
+  "End-to-end testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>System testing</b>, a.k.a. <b>end-to-end</b> (<b>E2E</b>) <b>testing</b>, is testing conducted on a complete software system.",
+   "missing": false,
+   "qid": "Q1199682",
+   "redirects": {
+    "End to end testing": [],
+    "End-to-end test": [],
+    "End-to-end testing": [],
+    "End-to-end tests": [
+     "Redirects from plurals"
+    ],
+    "System Test": [],
+    "System functional testing": [],
+    "System test": [],
+    "Systems test": []
+   },
+   "title": "System testing",
+   "wikidata": []
+  },
+  "Equivalence partitioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Equivalence partitioning</b> or <b>equivalence class partitioning</b> (<b>ECP</b>) is a software testing technique that divides the input data of a software unit into partitions of equivalent data from which test cases can be derived. In principle, test cases are designed to cover each partition at least once. This technique tries to define test cases that uncover classes of errors, thereby reducing the total number of test cases that must be developed. An advantage of this approach is reduction in the time required for testing software due to lesser number of test cases.",
+   "missing": false,
+   "qid": "Q256190",
+   "redirects": {
+    "Equivalence Partitioning": [
+     "Redirects from other capitalisations"
+    ],
+    "Equivalence class partitioning": [
+     "Redirects from alternative names"
+    ],
+    "Equivalence partioning": [],
+    "Equivalence partition": []
+   },
+   "title": "Equivalence partitioning",
+   "wikidata": []
+  },
+  "Error guessing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software testing, <b>error guessing</b> is a test method in which test cases used to find bugs in programs are established based on experience in prior testing. The scope of test cases usually rely on the software tester involved, who uses experience and intuition to determine what situations commonly cause software failure, or may cause errors to appear. Typical errors include divide by zero, null pointers, or invalid parameters.",
+   "missing": false,
+   "qid": "Q13586734",
+   "redirects": {},
+   "title": "Error guessing",
+   "wikidata": []
+  },
+  "Exploratory testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Exploratory testing</b> is an approach to software testing that is concisely described as simultaneous learning, test design and test execution. Cem Kaner, who coined the term in 1984, defines exploratory testing as \"a style of software testing that emphasizes the personal freedom and responsibility of the individual tester to continually optimize the quality of his/her work by treating test-related learning, test design, test execution, and test result interpretation as mutually supportive activities that run in parallel throughout the project.\"",
+   "missing": false,
+   "qid": "Q5421362",
+   "redirects": {
+    "Exploratory test": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Exploratory testing",
+   "wikidata": []
+  },
+  "Fault injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>fault injection</b> is a testing technique for understanding how computing systems behave when stressed in unusual ways. This can be achieved using physical- or software-based means, or using a hybrid approach. Widely studied physical fault injections include the application of high voltages, extreme temperatures and electromagnetic pulses on electronic components, such as computer memory and central processing units. By exposing components to conditions beyond their intended operating limits, computing systems can be coerced into mis-executing instructions and corrupting critical data.",
+   "missing": false,
+   "qid": "Q2041312",
+   "redirects": {},
+   "title": "Fault injection",
+   "wikidata": []
+  },
+  "Fault tree analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Fault tree analysis</b> (<b>FTA</b>) is a type of failure analysis in which an undesired state of a system is examined. This analysis method is mainly used in safety engineering and reliability engineering to understand how systems can fail, to identify the best ways to reduce risk and to determine (or get a feeling for) event rates of a safety accident or a particular system level (functional) failure. FTA is used in the aerospace, nuclear power, chemical and process, pharmaceutical, petrochemical and other high-hazard industries; but is also used in fields as diverse as risk factor identification relating to social service system failure. FTA is also used in software engineering for debugging purposes and is closely related to cause-elimination technique used to detect bugs.",
+   "missing": false,
+   "qid": "Q428453",
+   "redirects": {
+    "Event trees": [],
+    "Failure tree": [],
+    "Fault Tree Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Fault and event tree": [],
+    "Fault and event tree analysis": [],
+    "Fault and event trees": [],
+    "Fault tree": [],
+    "Fault tree diagram": [],
+    "Fault trees": []
+   },
+   "title": "Fault tree analysis",
+   "wikidata": [
+    "FTA"
+   ]
+  },
+  "Functional testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software development, <b>functional testing</b> is a form of software testing that verifies whether a system meets its functional requirements.",
+   "missing": false,
+   "qid": "Q4493432",
+   "redirects": {
+    "Functional Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Functional test": [
+     "Redirects from related words"
+    ],
+    "Functional tests": []
+   },
+   "title": "Functional testing",
+   "wikidata": []
+  },
+  "Fuzzing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In programming and software development, <b>fuzzing</b> or <b>fuzz testing</b> is an automated software testing technique that involves providing invalid, unexpected, or random data as inputs to a computer program. The program is then monitored for exceptions such as crashes, failing built-in code assertions, or potential memory leaks. Typically, fuzzers are used to test programs that take structured inputs. This structure is specified, such as in a file format or protocol and distinguishes valid from invalid input. An effective fuzzer generates semi-valid inputs that are \"valid enough\" in that they are not directly rejected by the parser, but do create unexpected behaviors deeper in the program and are \"invalid enough\" to expose corner cases that have not been properly dealt with.",
+   "missing": false,
+   "qid": "Q1189053",
+   "redirects": {
+    "Data-fuzzing": [],
+    "Fuzz test": [],
+    "Fuzz tested": [],
+    "Fuzz tester": [],
+    "Fuzz testers": [],
+    "Fuzz testing": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Fuzz tests": [],
+    "Fuzz-testing": [],
+    "Fuzzer": [
+     "Redirects from related words"
+    ],
+    "Fuzzers": [],
+    "Fuzzing test": [],
+    "Fuzzing tool": [
+     "Redirects to related topics"
+    ],
+    "Fuzztesting": [],
+    "Test case reduction": []
+   },
+   "title": "Fuzzing",
+   "wikidata": [
+    "fuzz testing",
+    "FUZZ",
+    "software fuzzing"
+   ]
+  },
+  "Graphical user interface testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software engineering, <b>graphical user interface testing</b> is the process of testing a product's graphical user interface (GUI) to ensure it meets its specifications.  This is normally done through the use of a variety of test cases.",
+   "missing": false,
+   "qid": "Q5597182",
+   "redirects": {
+    "GUI Testing": [],
+    "GUI software testing": [],
+    "GUI testing": [],
+    "GUI testing tool": []
+   },
+   "title": "Graphical user interface testing",
+   "wikidata": [
+    "UI testing"
+   ]
+  },
+  "Gray-box testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gray-box testing</b> is a software testing method used to search for defects due to improper structure or application usage, where the tester has partial knowledge of the internal structure of the software. It is a combination of white-box testing, where the tester has broad access to the internal structure of the application, and black-box testing, where tester is unaware of the structure.",
+   "missing": false,
+   "qid": "Q1546142",
+   "redirects": {
+    "Gray Box Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Gray box testing": [],
+    "Graybox testing": [
+     "Redirects from modifications"
+    ],
+    "Grey Box Testing": [
+     "Redirects from alternative spellings"
+    ],
+    "Grey box testing": [
+     "Redirects from alternative spellings"
+    ],
+    "Grey-box testing": [
+     "Redirects from British spelling"
+    ],
+    "Greybox testing": [
+     "Redirects from alternative spellings"
+    ],
+    "Robotium": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Gray-box testing",
+   "wikidata": []
+  },
+  "Happy path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In the context of software or information modeling, a <b>happy path</b> (sometimes called <b>happy flow</b>) is a default scenario featuring no exceptional or error conditions. For example, the happy path for a function validating credit card numbers would be where none of the validation rules raise an error, thus letting execution continue successfully to the end, generating a positive response.",
+   "missing": false,
+   "qid": "Q5653192",
+   "redirects": {
+    "Happy flow": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Happy path",
+   "wikidata": [
+    "happy day scenario",
+    "golden path",
+    "test path",
+    "happy flow"
+   ]
+  },
+  "Installation testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Installation testing</b> is a type of software testing that verifies that users can successfully install and set up software in its intended environments (e.g., operating systems, computer hardware). Most software systems have installation procedures that are needed before they can be used for their main purpose. Installation testing focuses on these procedures and whether they're sufficient for achieving an installed, usable software system. Procedures of this kind may involve full or partial upgrades, and install/uninstall processes.",
+   "missing": false,
+   "qid": "Q16690155",
+   "redirects": {},
+   "title": "Installation testing",
+   "wikidata": []
+  },
+  "Integration testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Integration testing</b> is a form of software testing in which multiple software components, modules, or services are tested together to verify they work as expected when combined. The focus is on testing the interactions and data exchange between integrated parts, rather than testing components in isolation.",
+   "missing": false,
+   "qid": "Q782466",
+   "redirects": {
+    "Bottom-UP testing": [],
+    "Component integration testing": [],
+    "I&T": [],
+    "Integration & testing": [],
+    "Integration Test Bed": [],
+    "Integration and testing": [],
+    "Integration test": [],
+    "Integration tests": []
+   },
+   "title": "Integration testing",
+   "wikidata": [
+    "integration and testing"
+   ]
+  },
+  "Keyword-driven testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Keyword-driven testing</b>, also known as <b>action word based testing</b> (not to be confused with <b>action driven testing</b>), is a software testing methodology suitable for both manual and automated testing. This method separates the documentation of test cases – including both the data and functionality to use – from the prescription of the way the test cases are executed. As a result, it separates the test creation process into two distinct stages: a design and development stage, and an execution stage. The design substage covers the requirement analysis and assessment and the data analysis, definition, and population.",
+   "missing": false,
+   "qid": "Q1675637",
+   "redirects": {
+    "Keyword driven testing": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Keyword-driven testing",
+   "wikidata": [
+    "table-driven testing",
+    "action word based testing"
+   ]
+  },
+  "Lightweight software test automation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lightweight software test automation</b> is the process of creating and using relatively short and simple computer programs, called lightweight test harnesses, designed to test a software system. Lightweight test automation harnesses are not tied to a particular programming language but are most often implemented with the Java, Perl, Visual Basic .NET, and C# programming languages. Lightweight test automation harnesses are generally four pages of source code or less, and are generally written in four hours or less. Lightweight test automation is often associated with Agile software development methodology.",
+   "missing": false,
+   "qid": "Q6546621",
+   "redirects": {
+    "Lightweight Software Test Automation": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Lightweight software test automation",
+   "wikidata": []
+  },
+  "Load testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Load testing</b> is the process of putting demand on a structure or system and measuring its response.",
+   "missing": false,
+   "qid": "Q117100867",
+   "redirects": {
+    "Load and performance test tools": [],
+    "Load test": [],
+    "Load tester": [],
+    "Point-Load test": []
+   },
+   "title": "Load testing",
+   "wikidata": []
+  },
+  "Manual testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Manual testing</b> requires a tester to play the role of an end user, whereby they use most of the application's features to ensure correct behavior and lack of defects. To guarantee completeness of testing, the tester often follows a written test plan that leads them through a set of important test cases.",
+   "missing": false,
+   "qid": "Q6752328",
+   "redirects": {
+    "Manual Testing": []
+   },
+   "title": "Manual testing",
+   "wikidata": [
+    "manual software testing"
+   ]
+  },
+  "Metamorphic testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Metamorphic testing</b> (MT) is a property-based software testing technique, which can be an effective approach for addressing the test oracle problem and test case generation problem.  The test oracle problem is the difficulty of determining the expected outcomes of selected test cases or to determine whether the actual outputs agree with the expected outcomes.",
+   "missing": false,
+   "qid": "Q6823025",
+   "redirects": {},
+   "title": "Metamorphic testing",
+   "wikidata": []
+  },
+  "Model checking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>model checking</b> or <b>property checking</b> is a method for checking whether a finite-state model of a system meets a given specification (also known as correctness). This is typically associated with hardware or software systems, where the specification contains liveness requirements (such as avoidance of livelock) as well as safety requirements (such as avoidance of states representing a system crash).",
+   "missing": false,
+   "qid": "Q1569697",
+   "redirects": {
+    "Model checker": [],
+    "Model checkers": [],
+    "Model-checker": [],
+    "Model-checking": [],
+    "Modelchecking": [],
+    "Property checking": [
+     "Redirects from related words"
+    ],
+    "Symbolic Model Verification": [],
+    "Symbolic model checking": [
+     "Redirects to sections"
+    ],
+    "Symbolic model verification": [
+     "Redirects to sections"
+    ],
+    "Temporal Logic in Finite-State Verification": [
+     "Redirects from other capitalisations"
+    ],
+    "Temporal logic in finite-state verification": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Model checking",
+   "wikidata": []
+  },
+  "Model-based testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>model-based testing</b> is an approach to testing that leverages model-based design for designing and possibly executing tests. As shown in the diagram on the right, a model can represent the desired behavior of a system under test (SUT). Or a model can represent testing strategies and environments.",
+   "missing": false,
+   "qid": "Q1399743",
+   "redirects": {
+    "Model based testing": [],
+    "Model driven testing": [],
+    "Model-Driven Testing": [],
+    "Model-based testing tools": [],
+    "Model-driven testing": []
+   },
+   "title": "Model-based testing",
+   "wikidata": [
+    "model-driven testing"
+   ]
+  },
+  "Modified condition/decision coverage": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modified condition/decision coverage</b> (<b>MC/DC</b>) is a code coverage criterion used in software testing.",
+   "missing": false,
+   "qid": "Q2139093",
+   "redirects": {
+    "MC/DC": [],
+    "MCDC testing": [],
+    "Modified Condition/Decision Coverage": [
+     "Redirects from other capitalisations"
+    ],
+    "RC/DC": [
+     "Redirects to sections"
+    ],
+    "Reinforced condition/decision coverage": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Modified condition/decision coverage",
+   "wikidata": [
+    "MC/DC"
+   ]
+  },
+  "Modularity-driven testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Modularity-driven testing</b> is a term used in the testing of software. The test script modularity framework requires the creation of small, independent scripts that represent modules, sections, and functions of the application-under-test. These small scripts are then used in a hierarchical fashion to construct larger tests, realizing a particular test case.",
+   "missing": false,
+   "qid": "Q6889746",
+   "redirects": {},
+   "title": "Modularity-driven testing",
+   "wikidata": []
+  },
+  "Monkey testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software testing, <b>monkey testing</b> is a technique where the user tests the application or system by providing random inputs and checking the behavior or seeing whether the application or system will crash. Monkey testing is usually implemented as random, automated unit tests.",
+   "missing": false,
+   "qid": "Q25303607",
+   "redirects": {
+    "Monkey test": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Monkey testing",
+   "wikidata": [
+    "Monkey test"
+   ]
+  },
+  "Negative testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Negative testing</b> is a method of testing an application or system to improve the likelihood that an application works as intended/specified and can handle unexpected input and user behavior. Invalid data is inserted to compare the output against the given input. Negative testing is also known as failure testing or error path testing. When performing negative testing exceptions are expected. This shows that the application is able to handle improper user behavior. Users input values that do not work in the system to test its ability to handle incorrect values or system failure.",
+   "missing": false,
+   "qid": "Q1558505",
+   "redirects": {
+    "Negative Testing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Negative testing",
+   "wikidata": []
+  },
+  "Non-functional testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Non-functional testing</b> is testing software for its non-functional requirements: the way a system operates, rather than specific behaviors of that system.\n This is in contrast to functional testing, which tests against functional requirements that describe the functions of a system and its components.",
+   "missing": false,
+   "qid": "Q7048920",
+   "redirects": {
+    "Non-functional tests": []
+   },
+   "title": "Non-functional testing",
+   "wikidata": []
+  },
+  "Operational acceptance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Operational acceptance testing</b> (<b>OAT</b>) is  used to conduct operational readiness (pre-release) of a product, service, or system as part of a quality management system. OAT is a common type of non-functional software testing, used mainly in software development and software maintenance projects. This type of testing focuses on the operational readiness of the system to be supported or to become part of the production environment. Hence, it is also known as <b>operational readiness testing</b> (<b>ORT</b>) or <b>operations readiness and assurance testing</b> (<b>OR&amp;A</b>). Functional testing within OAT is limited to those tests which are required to verify the <i>non-functional</i> aspects of the system.",
+   "missing": false,
+   "qid": "Q7097765",
+   "redirects": {
+    "Operational Acceptance Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Operational Acceptance Testing (OAT)": []
+   },
+   "title": "Operational acceptance testing",
+   "wikidata": [
+    "OAT"
+   ]
+  },
+  "Orthogonal array": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, an <b>orthogonal array</b> (more specifically, a <b>fixed-level orthogonal array</b>) is a table (\"array\") whose entries come from a fixed finite set of symbols (for example, {1,2,...,<i>v</i>}), arranged in such a way that there is an integer <i>t</i> so that for every selection of <i>t</i> columns of the table, all ordered <i>t</i>-tuples of the symbols, formed by taking the entries in each row restricted to these columns, appear the same number of times. The number <i>t</i> is called the <i>strength</i> of the orthogonal array. Here are two examples:",
+   "missing": false,
+   "qid": "Q2031860",
+   "redirects": {
+    "Hyper-Graeco-Latin square design": [
+     "Redirects from merges"
+    ],
+    "Orthogonal Array": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Orthogonal array",
+   "wikidata": []
+  },
+  "Pair testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pair testing</b> is a software development technique in which two team members work together at one keyboard to test the software application.  One does the testing and the other analyzes or reviews the testing.  This can be done between one tester and developer or business analyst or between two testers with both participants taking turns at driving the keyboard.",
+   "missing": false,
+   "qid": "Q7125125",
+   "redirects": {
+    "Pair Testing": [
+     "Redirects from miscapitalisations"
+    ]
+   },
+   "title": "Pair testing",
+   "wikidata": []
+  },
+  "Penetration test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>penetration test</b>, colloquially known as a <b>pentest</b>, is an authorized simulated cyberattack on a computer system, performed live to evaluate the security of the system. The test is performed to identify weaknesses (or vulnerabilities), including the potential for unauthorized parties to gain access to the system's features and data, as well as strengths, enabling a full risk assessment to be completed.",
+   "missing": false,
+   "qid": "Q1501923",
+   "redirects": {
+    "Application Penetration Testing": [],
+    "Attack and Penetration Testing": [],
+    "Automated penetration testing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Black box penetration testing": [],
+    "Ethical hack": [
+     "Redirects from merges"
+    ],
+    "External Penetration Testing": [
+     "Redirects from moves"
+    ],
+    "External penetration testing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Flaw hypotheses": [
+     "Redirects from related words"
+    ],
+    "Flaw hypothesis methodology": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Network penetration": [],
+    "Pen test": [
+     "Redirects from short names"
+    ],
+    "Pen tester": [
+     "Redirects from abbreviations"
+    ],
+    "Pen testing": [],
+    "Pen testing software": [
+     "Redirects from short names"
+    ],
+    "Pen-testing": [],
+    "Penetration Tester": [],
+    "Penetration Testing": [],
+    "Penetration test software": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Penetration tester": [
+     "Redirects from common nouns"
+    ],
+    "Penetration testers": [],
+    "Penetration testing": [
+     "Redirects from gerunds"
+    ],
+    "Penetration testing software": [
+     "Redirects from gerunds"
+    ],
+    "Pentest": [
+     "Redirects from abbreviations"
+    ],
+    "Pentester": [],
+    "Pentesters": [],
+    "Pentesting": [],
+    "ShinoBOT": [],
+    "Web application penetration testing": []
+   },
+   "title": "Penetration test",
+   "wikidata": [
+    "pen test",
+    "pentest",
+    "ethical hack",
+    "pentesting"
+   ]
+  },
+  "Playtesting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>playtest</b> is the process by which a game designer tests a new game for bugs and design flaws before releasing it to market. Playtests can be run \"open\", \"closed\", \"beta\", or otherwise, and are very common with board games, collectible card games, puzzle hunts, role-playing games, and video games, for which they have become an established part of the quality control process. An individual involved in testing a game is referred to as a <b>playtester</b>.",
+   "missing": false,
+   "qid": "Q7203549",
+   "redirects": {
+    "Play test": [
+     "Redirects from modifications"
+    ],
+    "Play-test": [],
+    "Play-testing": [],
+    "Player testing": [
+     "Redirects to related topics"
+    ],
+    "Playtested": [],
+    "Playtester": [],
+    "Playtesters": [],
+    "Playtesting": [],
+    "Playtests": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Playtest",
+   "wikidata": [
+    "play test",
+    "playtesting",
+    "play-testing"
+   ]
+  },
+  "Portability testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Portability testing</b> is the process of determining the degree of ease or difficulty to which a software component or application can be effectively and efficiently transferred from one hardware, software or other operational or usage environment to another. The test results, defined by the individual needs of the system, are some measurement of how easily the component or application will be to integrate into the environment and these results will then be compared to the software system's non-functional requirement of portability for correctness. The levels of correctness are usually measured by the cost to adapt the software to the new environment compared to the cost of redevelopment.",
+   "missing": false,
+   "qid": "Q7231330",
+   "redirects": {},
+   "title": "Portability testing",
+   "wikidata": []
+  },
+  "Pseudolocalization": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pseudolocalization</b> (or <b>pseudo-localization</b>) is a software testing method used for testing internationalization aspects of software. Instead of translating the text of the software into a foreign language, as in the process of localization, the textual elements of an application are replaced with an altered version of the original language. For example, instead of \"Account Settings\", the text may be altered to display as \"!!!Ǎ¢ƈôΰлţ §℮τţĭπꞡş !!!\".",
+   "missing": false,
+   "qid": "Q7254933",
+   "redirects": {
+    "Pseudo localization": [],
+    "Pseudo translation": [],
+    "Pseudo-localisation": [
+     "Redirects from British spelling",
+     "Redirects from alternative hyphenations"
+    ],
+    "Pseudo-localization": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Pseudo-translation": [
+     "Redirects from related words"
+    ],
+    "Pseudolocalisation": [
+     "Redirects from British spelling"
+    ]
+   },
+   "title": "Pseudolocalization",
+   "wikidata": []
+  },
+  "QuickCheck": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>QuickCheck</b> is a software library, a combinator library, originally written in the programming language Haskell, designed to assist in software testing by generating test cases for test suites – an approach known as property testing.",
+   "missing": false,
+   "qid": "Q2886113",
+   "redirects": {
+    "Quick check": [],
+    "Quickcheck": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "QuickCheck",
+   "wikidata": []
+  },
+  "Random testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Random testing</b> is a black-box software testing technique where programs are tested by generating random, independent inputs. Results of the output are compared against software specifications to verify that the test output is pass or fail. In case of absence of specifications the exceptions of the language are used which means if an exception arises during test execution then it means there is a fault in the program, it is also used as a way to avoid biased testing.",
+   "missing": false,
+   "qid": "Q17146789",
+   "redirects": {
+    "Random Testing": []
+   },
+   "title": "Random testing",
+   "wikidata": [
+    "property testing  (random testing)",
+    "PBT (property-based testing, random testing)",
+    "property-based testing (random testing)"
+   ]
+  },
+  "Recovery testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software testing, <b>recovery testing</b> is the activity of testing how well an application is able to recover from crashes, hardware failures and other similar problems.",
+   "missing": false,
+   "qid": "Q7303026",
+   "redirects": {
+    "Failover Testing": []
+   },
+   "title": "Recovery testing",
+   "wikidata": []
+  },
+  "Regression testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Regression testing</b> (rarely, <i>non-regression testing</i>) is re-running functional and non-functional tests to ensure that previously developed and tested software still performs as expected after a change. If not, that would be called a <i>regression</i>.",
+   "missing": false,
+   "qid": "Q917415",
+   "redirects": {
+    "Non-Regression testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Non-regression testing": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Reg Test": [
+     "Redirects from short names"
+    ],
+    "Reg test": [
+     "Redirects from short names"
+    ],
+    "RegTest": [
+     "Redirects from short names"
+    ],
+    "Regression Test": [],
+    "Regression Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Regression test": [],
+    "Regression tests": [],
+    "Regtest": [
+     "Redirects from short names"
+    ],
+    "Treegression": [],
+    "Xrt programming": []
+   },
+   "title": "Regression testing",
+   "wikidata": []
+  },
+  "Risk-based testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Risk-based testing</b> (RBT) is a type of software testing that functions as an organizational principle used to prioritize the tests of features and functions in software, based on the risk of failure, the function of their importance and likelihood or impact of failure. In theory, there are an infinite number of possible tests. Risk-based testing uses risk (re-)assessments to steer all phases of the test process, i.e., test planning, test design, test implementation, test execution and test evaluation. This includes for instance, ranking of tests, and subtests, for functionality; test techniques such as boundary-value analysis, all-pairs testing and state transition tables aim to find the areas most likely to be defective.",
+   "missing": false,
+   "qid": "Q7336207",
+   "redirects": {
+    "Risk based testing": [],
+    "Risk-based Testing": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Risk-based testing",
+   "wikidata": []
+  },
+  "Robustness testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Robustness testing</b> is any quality assurance methodology focused on testing the robustness of software. Robustness testing has also been used to describe the process of verifying the robustness (i.e. correctness) of test cases in a test process. ANSI and IEEE have defined robustness as the degree to which a system or component can function correctly in the presence of invalid inputs or stressful environmental conditions.",
+   "missing": false,
+   "qid": "Q7353550",
+   "redirects": {},
+   "title": "Robustness testing",
+   "wikidata": []
+  },
+  "Runtime predictive analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Runtime predictive analysis</b> (or <b>predictive analysis</b>) is a runtime verification technique in computer science for detecting property violations in program executions inferred from an observed execution. An important class of predictive analysis methods has been developed for detecting concurrency errors (such as data races) in concurrent programs, where a runtime monitor is used to predict errors which did not happen in the observed run, but can happen in an alternative execution of the same program. The predictive capability comes from the fact that the analysis is performed on an abstract model extracted online from the observed execution, which admits a class of executions beyond the observed one.",
+   "missing": false,
+   "qid": "Q96403130",
+   "redirects": {},
+   "title": "Runtime predictive analysis",
+   "wikidata": []
+  },
+  "Sanity check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>sanity check</b> or <b>sanity test</b> is a basic test to quickly evaluate whether a claim or the result of a calculation can possibly be true. It is a simple check to see if the produced material is rational (that the material's creator was thinking rationally, applying sanity). The point of a sanity test is to rule out certain classes of obviously false results, not to catch every possible error. A rule-of-thumb or back-of-the-envelope calculation may be checked to perform the test. The advantage of performing an initial sanity test is that of speedily evaluating basic function.",
+   "missing": false,
+   "qid": "Q1419522",
+   "redirects": {
+    "Sanity checking": [],
+    "Sanity test": [],
+    "Sanity testing": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Sanity-checking": []
+   },
+   "title": "Sanity check",
+   "wikidata": [
+    "sanity testing",
+    "sanity test",
+    "reality check"
+   ]
+  },
+  "Scalability testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scalability testing</b> is the testing of a software application to measure its capability to scale up or scale out in terms of any of its non-functional capability.",
+   "missing": false,
+   "qid": "Q10986558",
+   "redirects": {},
+   "title": "Scalability testing",
+   "wikidata": []
+  },
+  "Scenario testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scenario testing</b> is a software testing activity that uses scenarios: hypothetical stories to help the tester work through a complex problem or test system. The ideal scenario test is a credible, complex, compelling or motivating story; the outcome of which is easy to evaluate. These tests are usually different from test cases in that test cases are single steps whereas scenarios cover a number of steps.",
+   "missing": false,
+   "qid": "Q3532236",
+   "redirects": {
+    "Scenario test": [
+     "Redirects from moves"
+    ],
+    "Test scenario": []
+   },
+   "title": "Scenario testing",
+   "wikidata": []
+  },
+  "Security testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Security testing</b> is a process intended to detect flaws in the security mechanisms of an information system and as such help enable it to protect data and maintain functionality as intended. Due to the logical limitations of security testing, passing the security testing process is not an indication that no flaws exist or that the system adequately satisfies the security requirements.",
+   "missing": false,
+   "qid": "Q13424265",
+   "redirects": {
+    "Security Testing": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Security testing",
+   "wikidata": []
+  },
+  "Session-based testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Session-based testing</b> is a software test method that aims to combine accountability and exploratory testing to provide rapid defect discovery, creative on-the-fly test design, management control and metrics reporting. The method can also be used in conjunction with scenario testing. Session-based testing was developed in 2000 by Jonathan and James Marcus Bach.",
+   "missing": false,
+   "qid": "Q7456124",
+   "redirects": {
+    "Session-based test": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Session-based testing",
+   "wikidata": []
+  },
+  "Shift-left testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Shift-left testing</b> is an approach to software testing and system testing in which testing is performed earlier in the lifecycle (i.e. moved left on the project timeline). It is the first half of the maxim \"test early and often\". It was coined by Larry Smith in 2001.",
+   "missing": false,
+   "qid": "Q25111322",
+   "redirects": {
+    "Shift left testing": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Shift-left testing",
+   "wikidata": [
+    "Shift left"
+   ]
+  },
+  "Smoke testing (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer programming and software testing, <b>smoke testing</b> (also <b>confidence testing</b>, <b>sanity testing</b>, <b>build verification test</b> (<b>BVT</b>) and <b>build acceptance test</b>) is preliminary testing or sanity testing to reveal simple failures severe enough to, for example, reject a prospective software release. Smoke tests are a subset of test cases that cover the most important functionality of a component or system, used to aid assessment of whether main functions of the software appear to work correctly. When used to determine if a computer program should be subjected to further, more fine-grained testing, a smoke test may be called a <b>pretest</b> or an <b>intake test</b>. Alternatively, it is a set of tests run on each new build of a product to verify that the build is testable before the build is released into the hands of the test team. In the DevOps paradigm, use of a build verification test step is one hallmark of the continuous integration maturity stage.",
+   "missing": false,
+   "qid": "Q17143088",
+   "redirects": {
+    "Build Verification Test": [
+     "Redirects from other capitalisations"
+    ],
+    "Build verification test": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Intake test": []
+   },
+   "title": "Smoke testing (software)",
+   "wikidata": [
+    "confidence testing",
+    "build verification test",
+    "build acceptance test",
+    "sanity test",
+    "sanity check"
+   ]
+  },
+  "Soak testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Soak testing</b> is a type of system testing with a typical production load, over a continuous availability period, to validate system behavior under production use.",
+   "missing": false,
+   "qid": "Q16965930",
+   "redirects": {
+    "Endurance testing": [],
+    "Soak test": []
+   },
+   "title": "Soak testing",
+   "wikidata": [
+    "endurance testing"
+   ]
+  },
+  "Software performance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In software quality assurance, <b>performance testing</b> is in general a testing practice performed to determine how a system performs in terms of responsiveness and stability under a particular workload. It can also serve to investigate, measure, validate or verify other quality attributes of the system, such as scalability, reliability and resource usage.",
+   "missing": false,
+   "qid": "Q1982529",
+   "redirects": {
+    "Computer performance measurement": []
+   },
+   "title": "Software performance testing",
+   "wikidata": []
+  },
+  "Software reliability testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Software reliability testing</b> is a field of software-testing that relates to testing a software's ability to function, given environmental conditions, for a  particular amount of time. Software reliability testing helps discover many problems in the software design and functionality.",
+   "missing": false,
+   "qid": "Q7554226",
+   "redirects": {
+    "Feature test": [],
+    "Software Reliability Testing": [],
+    "Testing reliability": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Software reliability testing",
+   "wikidata": []
+  },
+  "Specification by example": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Specification by example</b> (<b>SBE</b>) is a collaborative approach to defining requirements and business-oriented functional tests for software products based on capturing and illustrating requirements using realistic examples instead of abstract statements. It is applied in the context of agile software development methods, in particular behavior-driven development. This approach is particularly successful for managing requirements and functional tests on large-scale projects of significant domain and organisational complexity.",
+   "missing": false,
+   "qid": "Q7575011",
+   "redirects": {},
+   "title": "Specification by example",
+   "wikidata": [
+    "SBE",
+    "example-driven development"
+   ]
+  },
+  "Stress testing (computing)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>stress testing</b> (sometimes called <b>torture testing</b>) can be applied to either hardware or software. It is used to determine the maximum capability of a computer system and is often used for purposes such as scaling for production use and ensuring reliability and stability. Stress tests typically involve running a large amount of resource-intensive processes until the system either crashes or nearly does so.",
+   "missing": false,
+   "qid": "Q1683320",
+   "redirects": {
+    "Breaking stress": [],
+    "Stress-test": [],
+    "Stress-testing": [],
+    "Torture test": [],
+    "Torture testing": [],
+    "Torture-test": []
+   },
+   "title": "Stress testing (computing)",
+   "wikidata": [
+    "stress testing (computing)"
+   ]
+  },
+  "Stress testing (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stress testing</b> is a software testing activity that determines the robustness of software by testing beyond the limits of normal operation. Stress testing is particularly important for \"mission critical\" software, but is used for all types of software. Stress tests commonly put a greater emphasis on robustness, availability, and error handling under a heavy load, than on what would be considered correct behavior under normal circumstances.",
+   "missing": false,
+   "qid": "Q1936882",
+   "redirects": {
+    "Software stress test": [],
+    "Software stress testing": [],
+    "Stress test (software)": []
+   },
+   "title": "Stress testing (software)",
+   "wikidata": []
+  },
+  "Symbolic execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>symbolic execution </b>(also <b>symbolic evaluation</b> or <b>symbex</b>) is a means of analyzing a program to determine what inputs cause each part of a program to execute.  An interpreter follows the program, assuming symbolic values for inputs rather than obtaining actual inputs as normal execution of the program would.  It thus arrives at expressions in terms of those symbols for expressions and variables in the program, and constraints in terms of those symbols for the possible outcomes of each conditional branch. Finally, the possible inputs that trigger a branch can be determined by solving the constraints.",
+   "missing": false,
+   "qid": "Q7661178",
+   "redirects": {
+    "Symbolic evaluation": []
+   },
+   "title": "Symbolic execution",
+   "wikidata": []
+  },
+  "System testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>System testing</b>, a.k.a. <b>end-to-end</b> (<b>E2E</b>) <b>testing</b>, is testing conducted on a complete software system.",
+   "missing": false,
+   "qid": "Q1199682",
+   "redirects": {
+    "End to end testing": [],
+    "End-to-end test": [],
+    "End-to-end testing": [],
+    "End-to-end tests": [
+     "Redirects from plurals"
+    ],
+    "System Test": [],
+    "System functional testing": [],
+    "System test": [],
+    "Systems test": []
+   },
+   "title": "System testing",
+   "wikidata": []
+  },
+  "Test Template Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Test Template Framework</b> (<b>TTF</b>) is a model-based testing (MBT) framework proposed by Phil Stocks and David Carrington for the purpose of software testing. Although the TTF was meant to be notation-independent, the original presentation was made using the Z formal notation. It is one of the few MBT frameworks approaching unit testing.",
+   "missing": false,
+   "qid": "Q7705733",
+   "redirects": {},
+   "title": "Test Template Framework",
+   "wikidata": []
+  },
+  "Test-driven development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Test-driven development</b> (<b>TDD</b>) is a way to write source code that involves writing an automated unit-level test case that fails, then writing just enough code to make the test pass, then refactoring both the test code and the production code, then repeating with another new test case.",
+   "missing": false,
+   "qid": "Q950250",
+   "redirects": {
+    "Red-green-refactor": [],
+    "Test Driven Development": [],
+    "Test driven": [],
+    "Test driven development": [],
+    "Test first": [],
+    "Test-Driven Development": [
+     "Redirects from other capitalisations"
+    ],
+    "Test-First Programming": [],
+    "Test-first": [
+     "Redirects from alternative names"
+    ],
+    "Test-first development": [],
+    "Test-first programming": [],
+    "Test-oriented design": [],
+    "Testing and refactoring": []
+   },
+   "title": "Test-driven development",
+   "wikidata": [
+    "TDD"
+   ]
+  },
   "Think-aloud protocol": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -17,9 +1616,941 @@
    },
    "title": "Think aloud protocol",
    "wikidata": []
+  },
+  "Unit testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Unit testing</b>, also known as <b>component</b> or <b>module testing</b>, is a form of software testing by which isolated source code is tested to validate expected behavior.",
+   "missing": false,
+   "qid": "Q907375",
+   "redirects": {
+    "Automated unit testing": [],
+    "Component test": [],
+    "Component testing": [
+     "Redirects from alternative names"
+    ],
+    "Parameterized unit testing": [],
+    "Parametrized Unit Testing": [],
+    "Software test engineering": [],
+    "Testing framework": [],
+    "Unit Test": [],
+    "Unit Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Unit Testing framework": [],
+    "Unit test": [],
+    "Unit testing framework": [],
+    "Unit tests": [],
+    "Unit-testing": [],
+    "UnitTesting": []
+   },
+   "title": "Unit testing",
+   "wikidata": []
+  },
+  "Usability testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Usability testing</b> is a technique used in user-centered interaction design to evaluate a product by testing it on users. This can be seen as an irreplaceable usability practice, since it gives direct input on how real users use the system. It is more concerned with the design intuitiveness of the product and tested with users who have no prior exposure to it. Such testing is paramount to the success of an end product as a fully functioning application that creates confusion amongst its users will not last for long. This is in contrast with usability inspection methods where experts use different methods to evaluate a user interface without involving users.",
+   "missing": false,
+   "qid": "Q667421",
+   "redirects": {
+    "Guerrilla usability": [],
+    "Hallway testing": [
+     "Redirects from merges"
+    ],
+    "Hallway usability testing": [],
+    "UI Testing": [],
+    "UX testing": [],
+    "Usability Testing": [
+     "Redirects from other capitalisations"
+    ],
+    "Usability study": [],
+    "Usability test": [],
+    "Usability tests": [],
+    "User study": [],
+    "User test": [],
+    "User testing": []
+   },
+   "title": "Usability testing",
+   "wikidata": [
+    "user testing"
+   ]
+  },
+  "Volume testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Volume testing</b> belongs to the group of non-functional tests, which are a group of tests often misunderstood and/or used interchangeably. Volume testing refers to testing a software application with a certain amount of data to assert the system performance with a certain amount of data in the database. Volume testing is regarded by some as a type of capacity testing, and is often deemed necessary as other types of tests normally don't use large amounts of data, but rather typically use small amounts of data. It is the only type of test which checks the ability of a system to handle large pools of data. For example, the test can be used to stress the database to its maximum limit. While the amount can, in generic terms, be the database size, it could also be the size of an interface file that is the subject of volume testing. For example, if one wants to volume test an application with a specific database size, the database will be expanded to that size and the application's performance will then be tested on it. Another example could be when there is a requirement for the application to interact with an interface file (could be any file such as .dat, .xml); this interaction could be reading and/or writing on to/from the file. A sample file of an intended size can then be created and used to test the application's functionality in order to test the performance.",
+   "missing": false,
+   "qid": "Q6504752",
+   "redirects": {},
+   "title": "Volume testing",
+   "wikidata": []
+  },
+  "White-box testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>White-box testing</b> (also known as <b>clear box testing</b>, <b>glass box testing</b>, <b>transparent box testing</b>, and <b>structural testing</b>) is a method of software testing that tests internal structures or workings of an application, as opposed to its functionality (i.e. black-box testing). In white-box testing, an internal perspective of the system is used to design test cases. The tester chooses inputs to exercise paths through the code and determine the expected outputs. This is analogous to testing nodes in a circuit, e.g. in-circuit testing (ICT).",
+   "missing": false,
+   "qid": "Q1066228",
+   "redirects": {
+    "Clear box testing": [],
+    "Glass box testing": [],
+    "Glass-box testing": [],
+    "White box test": [
+     "Redirects from alternative names"
+    ],
+    "White box testing": [],
+    "Whitebox testing": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "White-box testing",
+   "wikidata": [
+    "white box testing"
+   ]
   }
  },
  "names": {
+  "A or B testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A/B testing"
+  },
+  "A/b experiments": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A/B testing"
+  },
+  "ART": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ART"
+  },
+  "ATTD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Acceptance test-driven development"
+  },
+  "Acceptance Test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Acceptance testing"
+  },
+  "Acceptance tests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Acceptance testing"
+  },
+  "All-pair testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "All-pairs testing"
+  },
+  "Application Penetration Testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Attack and Penetration Testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Automated unit testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "BVT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "BVT"
+  },
+  "Balanced decision table": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision table"
+  },
+  "Black box penetration testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Black box test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Black-box testing"
+  },
+  "Block box testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Black-box testing"
+  },
+  "Bottom-UP testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integration testing"
+  },
+  "Breaking stress": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stress testing (computing)"
+  },
+  "CBUT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "CBUT-DT"
+  },
+  "CIT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "CIT"
+  },
+  "CTDD": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cbehave": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Behavior-driven development"
+  },
+  "Chaos Monkey": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from moves",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Chaos engineering"
+  },
+  "Chaos engineer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chaos engineering"
+  },
+  "Component integration testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integration testing"
+  },
+  "Component test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "Component testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "Computer performance measurement": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software performance testing"
+  },
+  "Concolic": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Concolic testing"
+  },
+  "Conformance test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conformance testing"
+  },
+  "Crowdsource testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Crowdsourced testing"
+  },
+  "DD-path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision-to-decision path"
+  },
+  "Data-fuzzing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "Differential Testing/Fuzzing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Differential testing"
+  },
+  "ECP": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ECP"
+  },
+  "ECT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ECT"
+  },
+  "Equivalence partioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Equivalence partitioning"
+  },
+  "Equivalence partition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Equivalence partitioning"
+  },
+  "Event trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "External penetration testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Extreme quality assurance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Agile testing"
+  },
+  "FUZZ": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Factory acceptance test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Acceptance testing"
+  },
+  "Factory acceptance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Acceptance testing"
+  },
+  "Failover Testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Recovery testing"
+  },
+  "Failure tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "Fault and event tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "Fault and event tree analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "Fault and event trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "Fault tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "Fault tree diagram": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "Fault trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fault tree analysis"
+  },
+  "Feature test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software reliability testing"
+  },
+  "Flaw hypothesis methodology": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Functional tests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Functional testing"
+  },
+  "Fuzz test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "Fuzz tested": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "Fuzz tester": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "Fuzz testers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "Fuzz tests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "Fuzzers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "GUI software testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Graphical user interface testing"
+  },
+  "Golden Master test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Characterization test"
+  },
+  "Guerrilla usability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "Hallway testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "Hallway usability testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "Historical oracle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Characterization test"
+  },
+  "Integration Test Bed": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integration testing"
+  },
+  "Load and performance test tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Load testing"
+  },
+  "Load test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Load testing"
+  },
+  "Load tester": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Load testing"
+  },
+  "MCDC testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Modified condition/decision coverage"
+  },
+  "Model checker": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model checking"
+  },
+  "Model checkers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model checking"
+  },
+  "Monkey test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Monkey testing"
+  },
+  "Multivariant testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A/B testing"
+  },
+  "Network penetration": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Non-functional tests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Non-functional testing"
+  },
+  "Non-regression testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Regression testing"
+  },
+  "OAT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Oat (disambiguation)"
+  },
+  "OR&A": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Operations readiness and assurance"
+  },
+  "ORT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ort"
+  },
+  "Open-box testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Black-box testing"
+  },
+  "Parameterized test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data-driven testing"
+  },
+  "Parameterized unit testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "Parametrized Unit Testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "Pen testing software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Penetration tester": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from common nouns"
+   ],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Penetration testers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Penetration testing software": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from gerunds"
+   ],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Pentester": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Pentesters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Playtested": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Playtest"
+  },
+  "Playtesters": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Playtest"
+  },
+  "Point-Load test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Load testing"
+  },
+  "Pseudo translation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pseudolocalization"
+  },
+  "Pseudolocalisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Pseudolocalization"
+  },
+  "RBT": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "RBT"
+  },
+  "Red-green-refactor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Test-driven development"
+  },
+  "Regtest": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Regression testing"
+  },
+  "Robotium": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Gray-box testing"
+  },
+  "Scenario test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Scenario testing"
+  },
+  "Session-based test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Session-based testing"
+  },
+  "Shift left": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Logical shift"
+  },
+  "ShinoBOT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "Simian Army": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chaos engineering"
+  },
+  "Site acceptance test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Acceptance testing"
+  },
+  "Software stress test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stress testing (software)"
+  },
+  "Software stress testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stress testing (software)"
+  },
+  "Software test engineering": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "Specflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Behavior-driven development"
+  },
+  "Split test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A/B testing"
+  },
+  "Split tests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "A/B testing"
+  },
+  "Symbolic Model Verification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model checking"
+  },
   "TAP": {
    "disambiguation": true,
    "fetched": "2026-12-19",
@@ -30,6 +2561,20 @@
    "redirect": true,
    "to": "Tap"
   },
+  "TTF": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "TTF"
+  },
+  "Table-driven": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Decision table"
+  },
   "Talk aloud protocol": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -37,12 +2582,530 @@
    "redirect": true,
    "to": "Think aloud protocol"
   },
+  "Temporal logic in finite-state verification": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Model checking"
+  },
+  "Test case reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fuzzing"
+  },
+  "Test driven": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Test-driven development"
+  },
+  "Test first": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Test-driven development"
+  },
+  "Test impact analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Change impact analysis"
+  },
+  "Test scenario": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scenario testing"
+  },
+  "Test-first programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Test-driven development"
+  },
+  "Test-oriented design": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Test-driven development"
+  },
+  "Testing and refactoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Test-driven development"
+  },
+  "Testing framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "Testing reliability": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Software reliability testing"
+  },
   "Think aloud procedure": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": true,
    "to": "Think aloud protocol"
+  },
+  "Torture test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stress testing (computing)"
+  },
+  "Treegression": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Regression testing"
+  },
+  "UX testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "Unit Testing framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Unit testing"
+  },
+  "Usability study": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "Usability test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "Usability tests": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "User study": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "User test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
+  },
+  "Validation test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Acceptance testing"
+  },
+  "Web application penetration testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "White box test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "White-box testing"
+  },
+  "Xqa": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Agile testing"
+  },
+  "Xrt programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Regression testing"
+  },
+  "action driven testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "action word based testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bucket testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hotelling's T-squared distribution"
+  },
+  "build acceptance test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "build verification test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Smoke testing (software)"
+  },
+  "characterisation test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "characterisation testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compliance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conformance testing"
+  },
+  "concolic execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Concolic testing"
+  },
+  "confidence testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "conformity assessment": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Conformance testing"
+  },
+  "crowd testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "differential fuzzing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Differential testing"
+  },
+  "dynamic analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dynamic scoring"
+  },
+  "dynamic symbolic execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Concolic testing"
+  },
+  "dynamic testing procedure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ethical hack": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Penetration test"
+  },
+  "example-driven development": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "fault seeding": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "golden path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gorilla testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "happy day scenario": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "happy flow": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Happy path"
+  },
+  "impact analysis": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Impact analysis"
+  },
+  "input-output conformance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "intake test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Smoke testing (software)"
+  },
+  "integration and testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Integration testing"
+  },
+  "interop testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "manual software testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "model-driven testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model-based testing"
+  },
+  "operational readiness testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "operations readiness and assurance testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "parameterized testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data-driven testing"
+  },
+  "playtester": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Playtest"
+  },
+  "playtesting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Playtest"
+  },
+  "predictive analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "property checking": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Model checking"
+  },
+  "sanity check": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Sanity check"
+  },
+  "sanity test": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sanity check"
+  },
+  "software fuzzing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "specification-based testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "split-run testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "static analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Static analysis"
+  },
+  "symbex": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "symbolic evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Symbolic execution"
+  },
+  "test path": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "think aloud protocol": {
    "disambiguation": false,
@@ -58,12 +3121,40 @@
    "redirect": false,
    "to": null
   },
+  "think-aloud testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "thinking aloud": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "transparent box testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "type testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Conformance testing"
+  },
+  "user testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Usability testing"
   }
  }
 }

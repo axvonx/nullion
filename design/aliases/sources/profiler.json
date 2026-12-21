@@ -1,0 +1,737 @@
+{
+ "articles": {
+  "AMD CodeAnalyst": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "AMD <b>CodeAnalyst</b> is a GUI-based code profiler for x86 and x86-64-based machines. CodeAnalyst has similar look and feel on both Linux and Microsoft Windows platforms. CodeAnalyst uses specific hardware profiling techniques which are designed to work with AMD processors, as well as a timer-based profiling technique which does not require specific hardware support; this allows a subset of profiling features to work on non-AMD processors, such as Intel processors.",
+   "missing": false,
+   "qid": "Q4036355",
+   "redirects": {
+    "CodeAnalyst": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "AMD CodeAnalyst",
+   "wikidata": []
+  },
+  "AQtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>AQtime</b> is a performance profiler and memory/resource debugging toolset developed by SmartBear Software. It is integrated into Microsoft Visual Studio, Visual Studio Test Projects, and Embarcadero RAD Studio, which allows analyzing the application without leaving the development environment.",
+   "missing": false,
+   "qid": "Q4033051",
+   "redirects": {},
+   "title": "AQtime",
+   "wikidata": []
+  },
+  "AddressSanitizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>code sanitizer</b> is a programming tool that detects bugs in the form of undefined or suspicious behavior by a compiler inserting instrumentation code at runtime. \nSanitizers have evolved over several decades to detect memory errors in unsafe programming languages, beginning with early pointer and array access checks in 1994 and type-safe retrofitting in 2005, followed by a significant expansion into sophisticated spatial and temporal memory safety tools between 2009 and 2019. As of 2024, the most popular sanitizer is ASan, originally designed by Google. It is integrated into most mainstream compilers due to its relatively small memory and performance overhead.",
+   "missing": false,
+   "qid": "Q116965187",
+   "redirects": {
+    "ASan": [
+     "Redirects from acronyms"
+    ],
+    "Address Sanitizer": [],
+    "AddressSanitizer": [
+     "Redirects from moves"
+    ],
+    "KASAN": [
+     "Redirects from acronyms",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "KASan": [
+     "Redirects from acronyms",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "KernelAddressSanitizer": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Code sanitizer",
+   "wikidata": []
+  },
+  "Arm MAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Arm MAP</b>, is an application profiler produced by Allinea Software now part of Arm. of Warwick, United Kingdom, for profiling the performance of C, C++, Fortran 90 and Python software. It is widely used for its multithreaded and multiprocess capabilities such as profiling parallel Message Passing Interface (MPI) or OpenMP  applications, including those running on clusters of Linux machines, and for scalar (sequential) code.",
+   "missing": false,
+   "qid": "Q18351380",
+   "redirects": {
+    "Allinea MAP": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Arm MAP",
+   "wikidata": []
+  },
+  "Blackfire Profiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Blackfire Profiler</b> is a tool that instruments PHP applications to gather data about consumed server resources like memory, CPU time, and I/O operations. Blackfire is also a SaaS service to visualize any callgrind-compatible profile.",
+   "missing": false,
+   "qid": "Q25312823",
+   "redirects": {},
+   "title": "Blackfire Profiler",
+   "wikidata": []
+  },
+  "DTrace": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DTrace</b> is a comprehensive dynamic tracing framework originally created by Sun Microsystems for troubleshooting kernel and application problems on production systems in real time. \nOriginally developed for Solaris, it has since been released under the free Common Development and Distribution License (CDDL) in OpenSolaris and its descendant illumos, and has been ported to several other Unix-like systems.  Windows Server systems from Windows Server 2025 will have DTrace as part of the system.",
+   "missing": false,
+   "qid": "Q1155967",
+   "redirects": {
+    "D programming language (Sun)": [],
+    "DTRACE": [
+     "Redirects from other capitalisations"
+    ],
+    "Dtrace": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DTrace",
+   "wikidata": [
+    "DTrace"
+   ]
+  },
+  "DynamoRIO": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>DynamoRIO</b> is a BSD-licensed dynamic binary instrumentation framework for the development of dynamic program analysis tools. DynamoRIO targets user space applications under the Android, Linux, and Windows operating systems running on the AArch32, IA-32, and x86-64 instruction set architectures.",
+   "missing": false,
+   "qid": "Q5319098",
+   "redirects": {
+    "Dr. Memory": [],
+    "Drmemory": [],
+    "Dynamo project": []
+   },
+   "title": "DynamoRIO",
+   "wikidata": []
+  },
+  "Electric Fence": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Electric Fence</b> (or <b>eFence</b>) is a memory debugger written by Bruce Perens.  It consists of a library which programmers can link into their code to override the C standard library memory management functions.  eFence triggers a program crash when the memory error occurs, so a debugger can be used to inspect the code that caused the error.",
+   "missing": false,
+   "qid": "Q2372398",
+   "redirects": {
+    "Efence": []
+   },
+   "title": "Electric Fence",
+   "wikidata": []
+  },
+  "Flame graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>flame graph</b> is a software profiling visualization technique that allows for the rapid identification of hot spots in computer programs from stack trace data.",
+   "missing": false,
+   "qid": "Q139449385",
+   "redirects": {
+    "Flame chart": [],
+    "Flame graphs": []
+   },
+   "title": "Flame graph",
+   "wikidata": []
+  },
+  "Gprof": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gprof</b> is a performance analysis tool for Unix applications. It used a hybrid of instrumentation and sampling and was created as an extended version of the older \"prof\" tool. Unlike prof, gprof is capable of limited call graph collecting and printing.",
+   "missing": false,
+   "qid": "Q3112910",
+   "redirects": {},
+   "title": "Gprof",
+   "wikidata": [
+    "gprof",
+    "Gprof"
+   ]
+  },
+  "Instruments (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Instruments</b> (formerly <b>Xray</b>) is an application performance analyzer and visualizer by Apple Inc., integrated in Xcode 3.0 and later versions of Xcode. It is built on top of the DTrace tracing framework from OpenSolaris, which was ported to Mac OS X v10.5 and which is available in all following versions of macOS.",
+   "missing": false,
+   "qid": "Q1665302",
+   "redirects": {
+    "Instruments (application)": [
+     "Redirects from moves"
+    ],
+    "Xray (application)": []
+   },
+   "title": "Instruments (software)",
+   "wikidata": [
+    "Xray"
+   ]
+  },
+  "Intel Parallel Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "Intel <b>Parallel Studio XE</b> was a software development product developed by Intel that facilitated native code development on Windows, macOS and Linux in C++ and Fortran for parallel computing. Parallel programming enables software programs to take advantage of multi-core processors from Intel and other processor vendors.",
+   "missing": false,
+   "qid": "Q4041460",
+   "redirects": {
+    "Intel Distribution for Python": [],
+    "Intel Parallel Studio XE": [],
+    "Parallel Studio": []
+   },
+   "title": "Intel Parallel Studio",
+   "wikidata": []
+  },
+  "JProfiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>JProfiler</b> is a commercially licensed Java profiling tool developed by ej-technologies GmbH, targeted at Java EE and Java SE applications.",
+   "missing": false,
+   "qid": "Q6108786",
+   "redirects": {},
+   "title": "JProfiler",
+   "wikidata": []
+  },
+  "Jemalloc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>C dynamic memory allocation</b> refers to performing manual memory management for dynamic memory allocation in the C programming language via a group of functions in the C standard library, mainly <code>malloc()</code>, <code>realloc()</code>, <code>calloc()</code>, <code>aligned_alloc()</code> and <code>free()</code>.",
+   "missing": false,
+   "qid": "Q1050390",
+   "redirects": {
+    "Aligned alloc": [],
+    "Alloc.h": [],
+    "C memory management": [],
+    "Calloc": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Dlmalloc": [
+     "Redirects to sections"
+    ],
+    "Double free": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Farmalloc": [],
+    "Free (programming)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Free()": [],
+    "Jemalloc": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Malloc": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from abbreviations",
+     "Redirects from moves",
+     "Redirects from technical names"
+    ],
+    "OpenBSD's malloc": [
+     "Redirects to sections"
+    ],
+    "Ptmalloc": [
+     "Redirects to sections"
+    ],
+    "Realloc": [],
+    "Std::aligned alloc": [],
+    "Std::calloc": [],
+    "Std::free": [],
+    "Std::malloc": [],
+    "Std::realloc": [],
+    "Tcmalloc": [
+     "Redirects to sections"
+    ],
+    "Thread-caching malloc": [
+     "Redirects to sections"
+    ],
+    "Thread-caching memory allocator": [
+     "Redirects to sections"
+    ],
+    "Valloc": []
+   },
+   "title": "C dynamic memory allocation",
+   "wikidata": [
+    "malloc",
+    "realloc",
+    "calloc",
+    "malloc(3)",
+    "malloc(9)"
+   ]
+  },
+  "KCachegrind": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Valgrind</b> (<span></span>) is a programming tool for memory debugging, memory leak detection, and profiling.",
+   "missing": false,
+   "qid": "Q924041",
+   "redirects": {
+    "Callgrind": [
+     "Redirects to sections"
+    ],
+    "KCacheGrind": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "KCachegrind": [
+     "Redirects to related topics"
+    ],
+    "Kcachegrind": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "MemCheck": [],
+    "Memcheck": []
+   },
+   "title": "Valgrind",
+   "wikidata": []
+  },
+  "List of performance analysis tools": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "This is a list of <b>performance analysis tools</b> for use in software development.",
+   "missing": false,
+   "qid": "Q6633298",
+   "redirects": {
+    "Electric Software, Inc.": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "GlowCode": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "List of performance analysis tool": []
+   },
+   "title": "List of performance analysis tools",
+   "wikidata": []
+  },
+  "OProfile": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>OProfile</b> is a system-wide statistical profiling tool for Linux. John Levon wrote it in 2001 for Linux kernel version 2.4 after his M.Sc. project; it consists of a kernel module, a user-space daemon and several user-space tools.",
+   "missing": false,
+   "qid": "Q3347685",
+   "redirects": {
+    "Oprofile": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "OProfile",
+   "wikidata": []
+  },
+  "Perf (Linux)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>perf</b> (sometimes called <b>perf_events</b> or <b>perf tools</b>, originally <b>Performance Counters for Linux</b>, <b>PCL</b>) is a performance analyzing tool in Linux, available from Linux kernel version 2.6.31 in 2009. Userspace controlling utility, named <code>perf</code>, is accessed from the command line and provides a number of subcommands; it is capable of statistical profiling of the entire system (both kernel and userland code).",
+   "missing": false,
+   "qid": "Q7167927",
+   "redirects": {
+    "Performance Counters for Linux": [],
+    "Running average power limit": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Perf (Linux)",
+   "wikidata": []
+  },
+  "Performance Analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Performance Analyzer</b> is a commercial utility software for software performance analysis for x86 or SPARC machines. It has both a graphical user interface and a command line interface. It is available for both Linux and Solaris operating systems. It can profile C, C++, and Java.",
+   "missing": false,
+   "qid": "Q18387706",
+   "redirects": {},
+   "title": "Performance Analyzer",
+   "wikidata": []
+  },
+  "Performance Application Programming Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>Performance Application Programming Interface (PAPI)</b> is a portable interface (in the form of a library) to  hardware performance counters on modern microprocessors. It is being widely used to collect low level performance metrics (e.g. instruction counts, clock cycles, cache misses) of computer systems running UNIX/Linux operating systems.",
+   "missing": false,
+   "qid": "Q3375336",
+   "redirects": {},
+   "title": "Performance Application Programming Interface",
+   "wikidata": [
+    "PAPI"
+   ]
+  },
+  "Pin (computer program)": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pin</b> is a platform for creating analysis tools. A pin tool comprises instrumentation, analysis and callback routines. Instrumentation routines are called when code that has not yet been recompiled is about to be run, and enable the insertion of analysis routines. Analysis routines are called when the code associated with them is run. Callback routines are only called when specific conditions are met, or when a certain event has occurred. Pin provides an extensive application programming interface (API) for instrumentation at different abstraction levels, from one instruction to an entire binary module. It also supports callbacks for many events such as library loads, system calls, signals/exceptions and thread creation events.",
+   "missing": false,
+   "qid": "Q7194748",
+   "redirects": {
+    "Pin (Computer Program)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Pin (computer program)",
+   "wikidata": []
+  },
+  "Plumbr": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Plumbr</b> was an Estonian software product company founded in late 2011 that developed performance monitoring software. The Plumbr product was built on top of a proprietary algorithm that automatically detected the root causes of performance issues by interpreting application performance data. In October 2020, Plumbr was acquired by Splunk.",
+   "missing": false,
+   "qid": "Q18636588",
+   "redirects": {},
+   "title": "Plumbr",
+   "wikidata": []
+  },
+  "Scalasca": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Scalasca</b> is a free and open-source software for measurement, analysis, and optimization of parallel program performance. It is licensed under the BSD-style license.",
+   "missing": false,
+   "qid": "Q25106543",
+   "redirects": {},
+   "title": "Scalasca",
+   "wikidata": []
+  },
+  "SystemTap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, <b>SystemTap</b> (<span><b>stap</b></span>) is a scripting language and tool for dynamically instrumenting running production Linux-based operating systems. System administrators can use SystemTap to extract, filter and summarize data in order to enable diagnosis of complex performance or functional problems.",
+   "missing": false,
+   "qid": "Q4050522",
+   "redirects": {
+    "Systemtap": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SystemTap",
+   "wikidata": []
+  },
+  "VTune": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VTune Profiler</b> (formerly <b>VTune Amplifier</b>) is a performance analysis tool for x86-based machines running Linux or Microsoft Windows operating systems. Many features work on both Intel and AMD hardware, but the advanced hardware-based sampling features require an Intel-manufactured CPU.",
+   "missing": false,
+   "qid": "Q4052567",
+   "redirects": {
+    "Intel VTune Amplifier": [],
+    "VTune Amplifier": [
+     "Redirects from former names"
+    ],
+    "Vtune": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "VTune",
+   "wikidata": [
+    "Intel VTune Amplifier"
+   ]
+  },
+  "Valgrind": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Valgrind</b> (<span></span>) is a programming tool for memory debugging, memory leak detection, and profiling.",
+   "missing": false,
+   "qid": "Q924041",
+   "redirects": {
+    "Callgrind": [
+     "Redirects to sections"
+    ],
+    "KCacheGrind": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "KCachegrind": [
+     "Redirects to related topics"
+    ],
+    "Kcachegrind": [
+     "Redirects from other capitalisations",
+     "Redirects to related topics"
+    ],
+    "MemCheck": [],
+    "Memcheck": []
+   },
+   "title": "Valgrind",
+   "wikidata": []
+  },
+  "Vampir": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>vampire</b> is a mythical creature with a human-like appearance that subsists by feeding on the vital essence (usually the blood) of humans. In European folklore, vampires are undead humanoid creatures that visit loved ones and cause mischief or deaths in the neighbourhoods they inhabited while they were alive. They wear shrouds and are often described as bloated and of ruddy or dark countenance, contrasting with the modern gaunt, pale vampire which dates from the early 19th century.",
+   "missing": false,
+   "qid": "Q46721",
+   "redirects": {
+    "18th-century vampire controversy": [
+     "Redirects to sections"
+    ],
+    "Becoming a Vampire": [],
+    "Broucolaques": [],
+    "History of Vampire lore": [],
+    "History of Vampirism": [],
+    "History of vampire lore": [],
+    "Killing a vampire": [],
+    "Origins of vampire beliefs": [
+     "Redirects from merges"
+    ],
+    "Theoretical origins of vampires": [],
+    "Vampiers": [],
+    "Vampir": [],
+    "Vampire fangs": [],
+    "Vampire legends": [],
+    "Vampire signs": [],
+    "Vampire types": [],
+    "Vampires": [
+     "Redirects from plurals"
+    ],
+    "Vampiress": [],
+    "Vampiric": [],
+    "Vampirical": [],
+    "Vampirism": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from related words",
+     "Redirects with history"
+    ],
+    "Vampirist": [
+     "Redirects from related words"
+    ],
+    "Vampirists": [],
+    "Vampirologist": [],
+    "Vampirology": [
+     "Redirects from related words"
+    ],
+    "Vampiros": [],
+    "Vampyre": [
+     "Redirects from misspellings"
+    ],
+    "Vampyres": [],
+    "Wampir": [],
+    "Wapierz": [
+     "Redirects from titles without diacritics"
+    ],
+    "Wąpierz": [],
+    "🧛": [
+     "Redirects from Unicode characters",
+     "Redirects from emoji"
+    ],
+    "🧛‍♀️": [
+     "Redirects from emoji"
+    ],
+    "🧛‍♂️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏻": [
+     "Redirects from emoji"
+    ],
+    "🧛🏻‍♀️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏻‍♂️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏼": [
+     "Redirects from emoji"
+    ],
+    "🧛🏼‍♀️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏼‍♂️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏽": [
+     "Redirects from emoji"
+    ],
+    "🧛🏽‍♀️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏽‍♂️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏾": [
+     "Redirects from emoji"
+    ],
+    "🧛🏾‍♀️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏾‍♂️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏿": [
+     "Redirects from emoji"
+    ],
+    "🧛🏿‍♀️": [
+     "Redirects from emoji"
+    ],
+    "🧛🏿‍♂️": [
+     "Redirects from emoji"
+    ]
+   },
+   "title": "Vampire",
+   "wikidata": [
+    "vampyre"
+   ]
+  },
+  "VisualVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>VisualVM</b> is a tool that provides a visual interface for viewing detailed information about Java applications while they are running on a Java Virtual Machine (JVM). VisualVM organizes JVM data that is retrieved by the Java Development Kit (JDK) tools and presents the information in a way that allows data on multiple Java applications to be quickly viewed—both local applications and applications that are running on remote hosts. Programmers can also capture data about the JVM software and save the data to the local system, and then view the data later or share it with others. VisualVM is built on the NetBeans Platform; its architecture is modular and easy to extend with plugins.",
+   "missing": false,
+   "qid": "Q7936520",
+   "redirects": {
+    "Java VisualVM": []
+   },
+   "title": "VisualVM",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Apple Instruments": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "D programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from modifications"
+   ],
+   "redirect": true,
+   "to": "D (programming language)"
+  },
+  "Dr. Memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DynamoRIO"
+  },
+  "Dynamo project": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "DynamoRIO"
+  },
+  "Flame chart": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flame graph"
+  },
+  "Intel Distribution for Python": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel Parallel Studio"
+  },
+  "Java VisualVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "VisualVM"
+  },
+  "Linux Trace Toolkit next generation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle Developer Studio Performance Analyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PCL": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PCL"
+  },
+  "Parallel Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel Parallel Studio"
+  },
+  "Parallel Studio XE": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Performance Counters for Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perf (Linux)"
+  },
+  "PurifyPlus": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "PurifyPlus"
+  },
+  "Torch Profiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Valgrind Cachegrind": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Valgrind Callgrind": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Valgrind Massif": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Valgrind Memcheck": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Xray": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative hyphenations"
+   ],
+   "redirect": true,
+   "to": "X-ray"
+  },
+  "perf_events": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

@@ -1,0 +1,742 @@
+{
+ "articles": {
+  "Adaptive heap sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>adaptive heap sort</b> is a comparison-based sorting algorithm of the adaptive sort family. It is a variant of heap sort that performs better when the data contains existing order. Published by Christos Levcopoulos and Ola Petersson in 1992, the algorithm utilizes a new measure of presortedness, <i>Osc,</i>  as the number of oscillations. Instead of putting all the data into the heap as the traditional heap sort did, adaptive heap sort only takes part of the data into the heap so that the run time will reduce significantly when the presortedness of the data is high.",
+   "missing": false,
+   "qid": "Q4680746",
+   "redirects": {
+    "Adaptive heapsort": []
+   },
+   "title": "Adaptive heap sort",
+   "wikidata": []
+  },
+  "American flag sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "An <b>American flag sort</b> is an efficient, in-place variant of radix sort that distributes items into buckets.  Non-comparative sorting algorithms such as radix sort and American flag sort are typically used to sort large objects such as strings, for which comparison is not a unit-time operation.\nAmerican flag sort iterates through the bits of the objects, considering several bits of each object at a time.  For each set of bits, American flag sort makes two passes through the array of objects: first to count the number of objects that will fall in each bin, and second to place each object in its bucket.  This works especially well when sorting a byte at a time, using 256 buckets. With some optimizations, it is twice as fast as quicksort for large sets of strings.",
+   "missing": false,
+   "qid": "Q4745457",
+   "redirects": {},
+   "title": "American flag sort",
+   "wikidata": []
+  },
+  "Batcher odd–even mergesort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Batcher's odd–even mergesort</b>\nis a generic construction devised by Ken Batcher for sorting networks of size O(<i>n</i> (log <i>n</i>)<sup>2</sup>) and depth O((log <i>n</i>)<sup>2</sup>), where <i>n</i> is the number of items to be sorted. Although it is not asymptotically optimal, Knuth concluded in 1998, with respect to the AKS network that \"Batcher's method is much better, unless <i>n</i> exceeds the total memory capacity of all computers on earth!\"",
+   "missing": false,
+   "qid": "Q4868734",
+   "redirects": {
+    "Batcher odd-even mergesort": [
+     "Redirects from modifications"
+    ],
+    "Batcher's odd-even merge": [],
+    "Odd-Even Mergesort": [
+     "Redirects from other capitalisations"
+    ],
+    "Odd-even merge sort": [],
+    "Odd-even mergesort": []
+   },
+   "title": "Batcher odd–even mergesort",
+   "wikidata": []
+  },
+  "Bead sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Bead sort</b>, also called <b>gravity sort</b>, is a natural sorting algorithm, developed by Joshua J. Arulanandham, Cristian S. Calude and Michael J. Dinneen in 2002, and published in <i>The Bulletin of the European Association for Theoretical Computer Science</i>. Both digital and analog hardware implementations of bead sort can achieve a sorting time of <i>O</i>(<i>n</i>); however, the implementation of this algorithm tends to be significantly slower in software and can only be used to sort lists of positive integers. Also, it would seem that even in the best case, the algorithm requires <i>O</i>(<i>n<sup>2</sup></i>) space.",
+   "missing": false,
+   "qid": "Q1082955",
+   "redirects": {
+    "Abacus sort": [],
+    "Bead Sort": [
+     "Redirects from other capitalisations"
+    ],
+    "Bead-sort": [],
+    "Gravity sort": []
+   },
+   "title": "Bead sort",
+   "wikidata": [
+    "beadsort"
+   ]
+  },
+  "Block sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Block sort</b>, or <b>block merge sort</b>, is a sorting algorithm combining at least two merge operations with an insertion sort to arrive at <span><i>O</i>(<i>n</i> log <i>n</i>)</span> (see Big O notation) in-place stable sorting time. It gets its name from the observation that merging two sorted lists, <span>A</span> and <span>B</span>, is equivalent to breaking <span>A</span> into evenly sized <i>blocks</i>, inserting each <span>A</span> block into <span>B</span> under special rules, and merging <span>AB</span> pairs.",
+   "missing": false,
+   "qid": "Q17019833",
+   "redirects": {
+    "Block Sort": [
+     "Redirects from moves"
+    ],
+    "Block merge sort": [
+     "Redirects from alternative names"
+    ],
+    "WikiSort": [],
+    "Wikisort": []
+   },
+   "title": "Block sort",
+   "wikidata": []
+  },
+  "Burstsort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Burstsort</b> and its variants are cache-efficient algorithms for sorting strings.  They are variants of the traditional radix sort but faster for large data sets of common strings, first published in 2003, with some optimizing versions published in later years.",
+   "missing": false,
+   "qid": "Q5000665",
+   "redirects": {},
+   "title": "Burstsort",
+   "wikidata": []
+  },
+  "Cascade merge sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cascade merge sort</b> is similar to the polyphase merge sort but uses a simpler distribution.  The merge is slower than a polyphase merge when there are fewer than six files, but faster when there are more than six.",
+   "missing": false,
+   "qid": "Q5048185",
+   "redirects": {
+    "Cascade merge": []
+   },
+   "title": "Cascade merge sort",
+   "wikidata": []
+  },
+  "Cubesort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cubesort</b> is a parallel sorting algorithm that builds a self-balancing multi-dimensional array from the keys to be sorted. As the axes are of similar length the structure resembles a cube. After each key is inserted the cube can be rapidly converted to an array.",
+   "missing": false,
+   "qid": "Q18349415",
+   "redirects": {},
+   "title": "Cubesort",
+   "wikidata": []
+  },
+  "Cycle sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cycle sort</b> is an in-place, unstable sorting algorithm, a comparison sort that is theoretically optimal in terms of the total number of writes to the original array. It is based on the idea that the permutation to be sorted can be factored into cycles, which can individually be rotated to give a sorted result.",
+   "missing": false,
+   "qid": "Q5198176",
+   "redirects": {},
+   "title": "Cycle sort",
+   "wikidata": []
+  },
+  "Flashsort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Flashsort</b> is a distribution sorting algorithm showing linear computational complexity <span><i>O</i>(<i>n</i>)</span> for uniformly distributed data sets and relatively little additional memory requirement. The original work was published in 1998 by Karl-Dietrich Neubert.",
+   "missing": false,
+   "qid": "Q1370778",
+   "redirects": {},
+   "title": "Flashsort",
+   "wikidata": []
+  },
+  "Funnelsort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Funnelsort</b> is a comparison-based sorting algorithm. It is similar to mergesort, but it is a cache-oblivious algorithm, designed for a setting where the number of elements to sort is too large to fit in a cache where operations are done. It was introduced by Matteo Frigo, Charles Leiserson, Harald Prokop, and Sridhar Ramachandran in 1999 in the context of the cache oblivious model.",
+   "missing": false,
+   "qid": "Q17090479",
+   "redirects": {
+    "Funnel sort": [],
+    "Lazy funnelsort": []
+   },
+   "title": "Funnelsort",
+   "wikidata": []
+  },
+  "Gnome sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Gnome sort</b> (nicknamed <b>stupid sort</b>) is a variation of the insertion sort sorting algorithm that does not use nested loops. Gnome sort was known for a long time and used without naming it explicitly. It was then popularized by Iranian computer scientist Hamid Sarbazi-Azad (professor of Computer Science and Engineering at Sharif University of Technology) in 2000. The sort was first called <i>stupid sort</i> (not to be confused with bogosort), and then later described by Dick Grune and named <i>gnome sort</i>.",
+   "missing": false,
+   "qid": "Q936797",
+   "redirects": {},
+   "title": "Gnome sort",
+   "wikidata": [
+    "stupid sort"
+   ]
+  },
+  "Interpolation sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Interpolation sort</b> (or histogram sort) is a sorting algorithm that uses an interpolation formula to divide and conquer. It is a variant of bucket sort. Data is assigned to buckets using an interpolation function:<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mtext>Interpolation</mtext></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">⌊</mo><mrow data-mjx-texclass=\"ORD\"><mfrac><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>x</mi><mo stretchy=\"false\">−</mo><mrow data-mjx-texclass=\"ORD\"><mtext>min</mtext></mrow></mrow></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mtext>max</mtext></mrow><mo stretchy=\"false\">−</mo><mrow data-mjx-texclass=\"ORD\"><mtext>min</mtext></mrow></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">×</mo><mo stretchy=\"false\">(</mo><mrow data-mjx-texclass=\"ORD\"><mtext>ArraySize</mtext></mrow><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⌋</mo></mstyle></mrow></math>where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mtext>min</mtext></mrow></mstyle></mrow></math> and <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mtext>max</mtext></mrow></mstyle></mrow></math> are the minimum and maximum values within the array, and the floor function is used. This function returns an array index to where element <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> can be repositioned.",
+   "missing": false,
+   "qid": "Q11078256",
+   "redirects": {},
+   "title": "Interpolation sort",
+   "wikidata": []
+  },
+  "Kirkpatrick–Reisch sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Kirkpatrick–Reisch sorting</b> is a fast sorting algorithm for items with limited-size integer keys. It is notable for having an asymptotic time complexity that is better than radix sort.",
+   "missing": false,
+   "qid": "Q96386046",
+   "redirects": {
+    "Kirkpatrick-Reisch algorithm": [],
+    "Kirkpatrick-Reisch sort": [
+     "Redirects from moves"
+    ],
+    "Kirkpatrick-Reisch sorting": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Kirkpatrick–Reisch sort",
+   "wikidata": [
+    "Kirkpatrick-Reisch sort"
+   ]
+  },
+  "Merge-insertion sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>merge-insertion sort</b> or the <b>Ford–Johnson algorithm</b> is a comparison sorting algorithm published in 1959 by L. R. Ford Jr. and Selmer M. Johnson. It uses fewer comparisons in the worst case than the best previously known algorithms, binary insertion sort and merge sort, and for 20 years it was the sorting algorithm with the fewest known comparisons. Although not of practical significance, it remains of theoretical interest in connection with the problem of sorting with a minimum number of comparisons. The same algorithm may have also been independently discovered by Stanisław Trybuła and Czen Ping.",
+   "missing": false,
+   "qid": "Q56277713",
+   "redirects": {
+    "Ford-Johnson algorithm": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Ford–Johnson algorithm": [],
+    "Merge-insert sort": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Merge-insertion sort",
+   "wikidata": [
+    "merge insertion",
+    "Ford–Johnson algorithm"
+   ]
+  },
+  "Multi-key quicksort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Multi-key quicksort</b>, also known as <b>three-way radix quicksort</b>, is an algorithm for sorting strings. This hybrid of quicksort and radix sort was originally suggested by P. Shackleton, as reported in one of C. A. R. Hoare's seminal papers on quicksort; its modern incarnation was developed by Jon Bentley and Robert Sedgewick in the mid-1990s. The algorithm is designed to exploit the property that in many problems, strings tend to have shared prefixes.",
+   "missing": false,
+   "qid": "Q25303858",
+   "redirects": {
+    "Three-way radix quicksort": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Multi-key quicksort",
+   "wikidata": [
+    "three-way radix quicksort",
+    "multikey quicksort"
+   ]
+  },
+  "Odd–even sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computing, an <b>odd–even sort</b> or <b>odd–even transposition sort</b> (also known as <b>brick sort</b> or <b>parity sort</b>) is a relatively simple sorting algorithm, developed originally for use on parallel processors with local interconnections.\nIt is a comparison sort related to bubble sort, with which it shares many characteristics.\nIt functions by comparing all odd/even indexed pairs of adjacent elements in the list and swapping pairs that are in the wrong order (where the first is larger than the second).\nThe next step repeats this for even/odd indexed pairs (of adjacent elements). Then it alternates between odd/even and even/odd steps until the list is sorted.",
+   "missing": false,
+   "qid": "Q578580",
+   "redirects": {
+    "Brick sort": [
+     "Redirects from alternative names"
+    ],
+    "Odd even sort": [],
+    "Odd-even sort": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Odd–even sort",
+   "wikidata": [
+    "odd–even transposition sort",
+    "brick sort",
+    "parity sort"
+   ]
+  },
+  "Oscillating merge sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Oscillating merge sort</b> or <b>oscillating sort</b> is a variation of merge sort used with tape drives that can read backwards.  Instead of doing a complete distribution as is done in a tape merge, the distribution of the input and the merging of runs are interspersed.  The oscillating merge sort does not waste rewind time or have tape drives sit idle as in the conventional tape merge.",
+   "missing": false,
+   "qid": "Q7106409",
+   "redirects": {
+    "Oscillating sort": []
+   },
+   "title": "Oscillating merge sort",
+   "wikidata": [
+    "oscillating sort"
+   ]
+  },
+  "Pairwise sorting network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>pairwise sorting network</b> is a sorting network discovered and published by Ian Parberry in 1992 in <i>Parallel Processing Letters</i>. The pairwise sorting network has the same size (number of comparators) and depth as the odd–even mergesort network. At the time of publication, the network was one of several known networks with a depth of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>log</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. It requires <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mn>4</mn><mo stretchy=\"false\">+</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math> comparators and has depth <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q16999731",
+   "redirects": {},
+   "title": "Pairwise sorting network",
+   "wikidata": []
+  },
+  "Pancake sorting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pancake sorting</b> is the mathematical problem of sorting a disordered stack of pancakes in order of size when a spatula can be inserted at any point in the stack and used to flip all pancakes above it.  A <i>pancake number</i> is the minimum number of flips required for a given number of pancakes. In this form, the problem was first discussed by American geometer Jacob E. Goodman. A variant of the problem is concerned with <i>burnt</i> pancakes, where each pancake has a burnt side and all pancakes must, in addition, end up with the burnt side on the bottom.",
+   "missing": false,
+   "qid": "Q2736589",
+   "redirects": {
+    "Burnt pancake problem": [],
+    "Pancake number": [],
+    "Pancake numbers": [],
+    "Pancake problem": [],
+    "Pancake sort": [],
+    "Pancake sorting problem": []
+   },
+   "title": "Pancake sorting",
+   "wikidata": []
+  },
+  "Patience sorting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>patience sorting</b> is a sorting algorithm inspired by, and named after, the card game patience. A variant of the algorithm efficiently computes the length of a longest increasing subsequence in a given array.",
+   "missing": false,
+   "qid": "Q3480255",
+   "redirects": {
+    "Patience sort": []
+   },
+   "title": "Patience sorting",
+   "wikidata": []
+  },
+  "Pigeonhole sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Pigeonhole sorting</b> is a sorting algorithm that is suitable for sorting lists of elements where the number <i>n</i> of elements and the length <i>N</i> of the range of possible key values are approximately the same. It requires O(<i>n</i> + <i>N</i>) time.  It is similar to counting sort, but differs in that it \"moves items twice: once to the bucket array and again to the final destination [whereas] counting sort builds an auxiliary array then uses the array to compute each item's final destination and move the item there.\"",
+   "missing": false,
+   "qid": "Q3235843",
+   "redirects": {},
+   "title": "Pigeonhole sort",
+   "wikidata": []
+  },
+  "Polyphase merge sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>polyphase merge sort</b> is a variation of a bottom-up merge sort that sorts a list using an initial uneven distribution of sub-lists (runs), primarily used for external sorting, and is more efficient than an ordinary merge sort when there are fewer than eight external working files (such as a tape drive or a file on a hard drive). A polyphase merge sort is not a stable sort.",
+   "missing": false,
+   "qid": "Q7226739",
+   "redirects": {},
+   "title": "Polyphase merge sort",
+   "wikidata": []
+  },
+  "Powersort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Powersort</b> is an adaptive sorting algorithm designed to optimally exploit existing order in the input data with minimal overhead. Powersort is the default list-sorting algorithm in CPython since version 3.11\nand is also used in NumPy, PyPy, AssemblyScript,, Apple's WebKit, and Google's V8 JavaScript engine, which is used in Google Chrome and Node.js.\nPowersort belongs to the family of merge sort algorithms. More specifically, Powersort builds on Timsort; it is a drop-in replacement for Timsort's suboptimal heuristic merge policy.  Unlike Timsort, Powersort is derived from first principles (see connection to nearly optimal binary search trees) and offers strong performance guarantees.",
+   "missing": false,
+   "qid": "Q136399159",
+   "redirects": {
+    "Power sort": [
+     "Redirects from alternative spacings"
+    ]
+   },
+   "title": "Powersort",
+   "wikidata": []
+  },
+  "Proportion extend sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Proportion extend sort</b> (abbreviated as <b>PESort</b>) is an in-place, comparison-based sorting algorithm which attempts to improve on the performance, particularly the worst-case performance, of quicksort.",
+   "missing": false,
+   "qid": "Q104843517",
+   "redirects": {},
+   "title": "Proportion extend sort",
+   "wikidata": []
+  },
+  "Proxmap sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>ProxmapSort</b>, or <b>Proxmap sort</b>, is a sorting algorithm that works by partitioning an array of data items, or keys, into a number of \"subarrays\" (termed buckets, in similar sorts). The name is short for computing a \"proximity map,\" which indicates for each key K the beginning of a subarray where K will reside in the final sorted order. Keys are placed into each subarray using insertion sort. If keys are \"well distributed\" among the subarrays, sorting occurs in linear time. The computational complexity estimates involve the number of subarrays and the proximity mapping function, the \"map key,\" used. It is a form of bucket and radix sort.",
+   "missing": false,
+   "qid": "Q7252882",
+   "redirects": {},
+   "title": "Proxmap sort",
+   "wikidata": []
+  },
+  "Quantum sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>quantum sort</b> is any sorting algorithm that runs on a quantum computer. Any comparison-based quantum sorting algorithm would take at least <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> steps, which is already achievable by classical algorithms. Thus, for this task, quantum computers are no better than classical ones, and should be disregarded when it comes to time complexity. However, in space-bounded sorts, quantum algorithms outperform their classical counterparts.",
+   "missing": false,
+   "qid": "Q7269097",
+   "redirects": {},
+   "title": "Quantum sort",
+   "wikidata": []
+  },
+  "Samplesort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Samplesort</b> is a sorting algorithm that is a divide and conquer algorithm often used in parallel processing systems. Conventional divide and conquer sorting algorithms partitions the array into sub-intervals or buckets. The buckets are then sorted individually and then concatenated together. However, if the array is non-uniformly distributed, the performance of these sorting algorithms can be significantly throttled. Samplesort addresses this issue by selecting a sample of size <span>s</span> from the <span>n</span>-element sequence, and determining the range of the buckets by sorting the sample and choosing <span><i>p</i>−1 &lt; <i>s</i></span> elements from the result. These elements (called splitters) then divide the array into <span>p</span> approximately equal-sized buckets. Samplesort is described in the 1970 paper, \"Samplesort: A Sampling Approach to Minimal Storage Tree Sorting\", by W. D. Frazer and A. C. McKellar.",
+   "missing": false,
+   "qid": "Q182425",
+   "redirects": {
+    "Sample sort": []
+   },
+   "title": "Samplesort",
+   "wikidata": []
+  },
+  "Slowsort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Slowsort</b> is a sorting algorithm. It is of humorous nature and not useful for practical applications. It is a <i>reluctant algorithm</i> based on the principle of <i>multiply and surrender</i> (a parody formed by taking the opposites of <i>divide and conquer</i>). It was published in 1984 by Andrei Broder and Jorge Stolfi in their paper \"Pessimal Algorithms and Simplexity Analysis\" (a parody of <i>optimal algorithms</i> and <i>complexity analysis</i>).",
+   "missing": false,
+   "qid": "Q1408601",
+   "redirects": {
+    "Slow sort": []
+   },
+   "title": "Slowsort",
+   "wikidata": []
+  },
+  "Sorting network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>comparator networks</b> are abstract devices built up of a fixed number of \"wires\", carrying values, and comparator modules that connect pairs of wires, swapping the values on the wires if they are not in a desired order. Such networks are typically designed to perform sorting on fixed numbers of values, in which case they are called <b>sorting networks</b>.",
+   "missing": false,
+   "qid": "Q646477",
+   "redirects": {
+    "AKS network": [],
+    "AKS sorting network": [],
+    "Ajtai-Komlós-Szemerédi sorting network": [],
+    "Comparison network": [],
+    "Sort network": [],
+    "Sorting net": [],
+    "Sorting networks": []
+   },
+   "title": "Sorting network",
+   "wikidata": []
+  },
+  "Splaysort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>splaysort</b> is an adaptive comparison sorting algorithm based on the splay tree data structure.",
+   "missing": false,
+   "qid": "Q15890559",
+   "redirects": {},
+   "title": "Splaysort",
+   "wikidata": []
+  },
+  "Spreadsort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Spreadsort</b> is a sorting algorithm invented by Steven J. Ross in 2002. It combines concepts from distribution-based sorts, such as radix sort and bucket sort, with partitioning concepts from comparison sorts such as quicksort and mergesort. In experimental results it was shown to be highly efficient, often outperforming traditional algorithms such as quicksort, particularly on distributions exhibiting structure and string sorting. There is an open-source implementation with performance analysis and benchmarks, and HTML documentation\n.",
+   "missing": false,
+   "qid": "Q7580303",
+   "redirects": {},
+   "title": "Spreadsort",
+   "wikidata": []
+  },
+  "Stooge sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Stooge sort</b> is a recursive sorting algorithm. It is notable for its exceptionally poor time complexity of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>log</mi><mo>⁡</mo><mn>3</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mi>log</mi><mo>⁡</mo><mn>1.5</mn></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> = <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mi>2.7095...</mi></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\nThe algorithm's running time is thus slower compared to reasonable sorting algorithms, and is slower than bubble sort, a canonical example of a fairly inefficient sort. It is, however, more efficient than Slowsort. The name comes from The Three Stooges.",
+   "missing": false,
+   "qid": "Q1754846",
+   "redirects": {
+    "Stoogesort": []
+   },
+   "title": "Stooge sort",
+   "wikidata": [
+    "stoogesort"
+   ]
+  },
+  "Strand sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Strand sort</b> is a recursive sorting algorithm that sorts items of a list into increasing order. It has <span><i>O</i>(<i>n</i><sup>2</sup>)</span> worst-case time complexity, which occurs when the input list is reverse sorted. It has a best-case time complexity of <span><i>O</i>(<i>n</i>)</span>, which occurs when the input is already sorted.",
+   "missing": false,
+   "qid": "Q4808297",
+   "redirects": {
+    "Strand Sort": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Strand sort",
+   "wikidata": []
+  },
+  "Tournament sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Tournament sort</b> is a sorting algorithm.  It improves upon the naive selection sort by using a priority queue to find the next element in the sort.  In the naive selection sort, it takes O(<i>n</i>) operations to select the next element of <i>n</i> elements; in a tournament sort, it takes O(log <i>n</i>) operations (after building the initial tournament in O(<i>n</i>)).  Tournament sort is a variation of heapsort.",
+   "missing": false,
+   "qid": "Q7829328",
+   "redirects": {},
+   "title": "Tournament sort",
+   "wikidata": []
+  },
+  "Tree sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "A <b>tree sort</b> is a sort algorithm that builds a binary search tree from the elements to be sorted, and then traverses the tree (in-order) so that the elements come out in sorted order. Its typical use is sorting elements online: after each insertion, the set of elements seen so far is available in sorted order.",
+   "missing": false,
+   "qid": "Q863521",
+   "redirects": {
+    "Binary Sort": [],
+    "Binary tree sort": [
+     "Redirects from long names"
+    ],
+    "Treesort": []
+   },
+   "title": "Tree sort",
+   "wikidata": [
+    "Treesort"
+   ]
+  },
+  "Weak heap": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>weak heap</b> is a data structure for priority queues, combining features of the binary heap and binomial heap.  It can be stored in an array as an implicit binary tree like a binary heap, and has the efficiency guarantees of binomial heaps.",
+   "missing": false,
+   "qid": "Q25304407",
+   "redirects": {
+    "Weak Heap": [
+     "Redirects from moves"
+    ],
+    "Weak-heap": [
+     "Redirects from alternative spellings"
+    ],
+    "Weak-heap sort": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Weak heap",
+   "wikidata": []
+  },
+  "X + Y sorting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b><i>X</i> + <i>Y</i> sorting</b> is the problem of sorting pairs of numbers by their sums. Applications of the problem include transit fare minimisation, VLSI design, and sparse polynomial multiplication. As with comparison sorting and integer sorting more generally, algorithms for this problem can be based only on comparisons of these sums, or on other operations that work only when the inputs are small integers.",
+   "missing": false,
+   "qid": "Q18395653",
+   "redirects": {
+    "X+Y problem": [],
+    "X+Y sorting": []
+   },
+   "title": "X + Y sorting",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "3-way radix quicksort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AKS network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sorting network"
+  },
+  "AKS sorting network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sorting network"
+  },
+  "Abacus sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bead sort"
+  },
+  "Ajtai-Komlós-Szemerédi sorting network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sorting network"
+  },
+  "Batcher sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bitonic sorter"
+  },
+  "Batcher's odd-even merge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Batcher odd–even mergesort"
+  },
+  "Batcher's odd–even mergesort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Binary Sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tree sort"
+  },
+  "Burnt pancake problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pancake sorting"
+  },
+  "Cascade merge": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cascade merge sort"
+  },
+  "Comparison network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sorting network"
+  },
+  "Ford–Johnson sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kirkpatrick-Reisch algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kirkpatrick–Reisch sort"
+  },
+  "Kirkpatrick–Reisch sorting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lazy funnelsort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Funnelsort"
+  },
+  "Merge-insert sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Merge-insertion sort"
+  },
+  "Odd-even merge sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Batcher odd–even mergesort"
+  },
+  "PESort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pancake number": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pancake sorting"
+  },
+  "Pancake numbers": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pancake sorting"
+  },
+  "Pancake problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pancake sorting"
+  },
+  "Pigeonhole sorting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sort network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sorting network"
+  },
+  "Sorting net": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sorting network"
+  },
+  "Wikisort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Block sort"
+  },
+  "X+Y problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "X + Y sorting"
+  },
+  "comparator network": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "comparator networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pairwise sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "partition-exchange sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quicksort"
+  }
+ }
+}

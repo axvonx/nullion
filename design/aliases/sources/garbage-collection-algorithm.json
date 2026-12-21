@@ -1,5 +1,43 @@
 {
  "articles": {
+  "Boehm garbage collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>Boehm–Demers–Weiser garbage collector</b>, often simply known as the <b>Boehm GC</b> or <b>Boehm collector</b>, is a conservative garbage collector for C and C++ developed by Hans Boehm, Alan Demers, and Mark Weiser.",
+   "missing": false,
+   "qid": "Q864900",
+   "redirects": {
+    "Boehm GC": [],
+    "Boehm collector": [],
+    "Boehm-GC": [],
+    "Boehmgc": [],
+    "Hans-Juergen Boehm": [
+     "Redirects with possibilities"
+    ],
+    "Libgc": []
+   },
+   "title": "Boehm garbage collector",
+   "wikidata": [
+    "libgc",
+    "gc",
+    "Boehm GC",
+    "bdwgc"
+   ]
+  },
+  "Cheney's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Cheney's algorithm</b>, first described in a 1970 ACM paper by C.J. Cheney, is a stop and copy method of tracing garbage collection in computer software systems. In this scheme, the heap is divided into two equal halves, only one of which is in use at any one time. Garbage collection is performed by copying live objects from one semispace (the from-space) to the other (the to-space), which then becomes the new heap. The entire old heap is then discarded in one piece. It is an improvement on the previous stop-and-copy technique.",
+   "missing": false,
+   "qid": "Q5091169",
+   "redirects": {
+    "Cheney algorithm": [],
+    "Copy Garbage Collection Algorithm": [],
+    "Stop and Copy Garbage Collection Algorithm": []
+   },
+   "title": "Cheney's algorithm",
+   "wikidata": []
+  },
   "Concurrent mark sweep collector": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -26,12 +64,115 @@
    },
    "title": "Garbage-first collector",
    "wikidata": []
+  },
+  "Lamport's bakery algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "<b>Lamport's bakery algorithm</b> is a computer algorithm devised by computer scientist Leslie Lamport, as part of his long study of the formal correctness of concurrent systems, which is intended to improve the safety in the usage of shared resources among multiple threads by means of mutual exclusion.",
+   "missing": false,
+   "qid": "Q2632524",
+   "redirects": {
+    "Baker's algorithm": [],
+    "Bakery algorithm": [],
+    "Lamport Bakery algorithm": [],
+    "Lamport bakery algorithm": [],
+    "Lamport's Bakery algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Lamport's algorithm": []
+   },
+   "title": "Lamport's bakery algorithm",
+   "wikidata": [
+    "bakery algorithm",
+    "Lamport's algorithm"
+   ]
+  },
+  "Mark–compact algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, a <b>mark–compact algorithm</b> is a type of garbage collection algorithm used to reclaim unreachable memory. Mark–compact algorithms can be regarded as a combination of the mark–sweep algorithm and Cheney's copying algorithm. First, reachable objects are marked, then a compacting step relocates the reachable (marked) objects towards the beginning of the heap area. Compacting garbage collection is used by modern JVMs, Microsoft's Common Language Runtime and by the Glasgow Haskell Compiler.",
+   "missing": false,
+   "qid": "Q603745",
+   "redirects": {
+    "Mark-compact algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Mark–compact algorithm",
+   "wikidata": []
+  },
+  "Reference counting": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In computer science, <b>reference counting</b> is a programming technique of storing the number of references, pointers, or handles to a resource, such as an object, a block of memory, disk space, and others.",
+   "missing": false,
+   "qid": "Q1352761",
+   "redirects": {
+    "Refcount": [],
+    "Refcounting": [],
+    "Reference count": [],
+    "Reference cycle": [],
+    "Reference graph": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Reference counting",
+   "wikidata": []
   }
  },
  "names": {
+  "ARC": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "ARC"
+  },
+  "Appel-Ellis-Li collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Baker's copying collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Baker's real-time copying": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Boehm collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boehm garbage collector"
+  },
+  "Brooks pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CMS GC": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CMS collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -43,12 +184,28 @@
    "redirect": false,
    "to": null
   },
+  "Copy Garbage Collection Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cheney's algorithm"
+  },
   "G1 collector": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Hans-Juergen Boehm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Boehm garbage collector"
   },
   "HotSpot CMS": {
    "disambiguation": false,
@@ -57,12 +214,54 @@
    "redirect": false,
    "to": null
   },
+  "IBM Metronome": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lisp 2 mark-compact": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Morris sliding compaction": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Reference count": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reference counting"
+  },
+  "Reference cycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reference counting"
+  },
   "concurrent collector": {
    "disambiguation": false,
    "fetched": "2026-12-19",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "libgc": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Boehm garbage collector"
   }
  }
 }

@@ -1,0 +1,794 @@
+{
+ "articles": {
+  "Error function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>error function</b> (also called the <b>Gauss error function</b>), often denoted by <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>𝐞</mi><mi>𝐫</mi><mi>𝐟</mi></mrow></mrow></mstyle></mrow></math>, is the function\n<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\" data-mjx-texclass=\"OP\">erf</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow data-mjx-texclass=\"ORD\"><mfrac><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><msqrt><mi>π</mi></msqrt></mrow></mrow></mfrac></mrow><msubsup><mo stretchy=\"false\">∫</mo><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow><mrow data-mjx-texclass=\"ORD\"><mi>z</mi></mrow></msubsup><msup><mi>e</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mo stretchy=\"false\">−</mo><msup><mi>t</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup></mrow></mrow></msup><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>t</mi><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\nThe integral here is a complex contour integral which is path-independent because <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>exp</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><msup><mi>t</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is holomorphic on the whole complex plane <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mi>ℂ</mi></mrow></mstyle></mrow></math>. In many applications, the function argument is a real number, in which case the function value is also real.",
+   "missing": false,
+   "qid": "Q579262",
+   "redirects": {
+    "Cerfc": [
+     "Redirects from abbreviations"
+    ],
+    "Complementary error function": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "ERFC": [
+     "Redirects from abbreviations"
+    ],
+    "Erf function": [],
+    "Erf(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Erfc": [
+     "Redirects from abbreviations"
+    ],
+    "Erfc(x)": [],
+    "Erfcx": [],
+    "Erfcx(x)": [],
+    "Erfi": [],
+    "Erfi(x)": [],
+    "Error Function": [
+     "Redirects from other capitalisations"
+    ],
+    "Function of Laplace": [],
+    "Gauss error function": [],
+    "Gaussian Error Function": [],
+    "Gaussian error function": [
+     "Redirects from alternative names"
+    ],
+    "Ierfc": [],
+    "Imaginary error function": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "InvERF": [],
+    "Inverse error function": [],
+    "Numerical approximations of the error function": [],
+    "Probability integral": []
+   },
+   "title": "Error function",
+   "wikidata": [
+    "Gauss error function",
+    "erf"
+   ]
+  },
+  "Greatest common divisor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>greatest common divisor</b> (<b>GCD</b>), also known as <b>greatest common factor (GCF)</b>, of two or more integers, which are not all zero, is the largest positive integer that divides each of the integers. For two integers <span><i>x</i></span>, <span><i>y</i></span>, the greatest common divisor of <span><i>x</i></span> and <span><i>y</i></span> is denoted <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>gcd</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. For example, the GCD of 8 and 12 is 4, that is, <span>gcd(8, 12) = 4</span>.",
+   "missing": false,
+   "qid": "Q131752",
+   "redirects": {
+    "B Q Over M": [],
+    "Common Factor": [],
+    "Common divisor": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Common factor": [],
+    "Greatest Common Divisor": [
+     "Redirects from other capitalisations"
+    ],
+    "Greatest Common Factor": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "Greatest common denominator": [
+     "Redirects from incorrect names",
+     "Redirects to embedded anchors",
+     "Redirects with short description"
+    ],
+    "Greatest common division": [],
+    "Greatest common divisors": [],
+    "Greatest common factor": [
+     "Redirects from alternative names"
+    ],
+    "Greatest common measure": [
+     "Redirects from alternative names"
+    ],
+    "Highest common denominator": [],
+    "Highest common divisor": [],
+    "Highest common factor": [],
+    "NWD (mathematics)": [],
+    "Q B Over M": []
+   },
+   "title": "Greatest common divisor",
+   "wikidata": [
+    "highest common factor",
+    "G.C.D.",
+    "H.C.F.",
+    "HCF",
+    "GCD",
+    "greatest common factor",
+    "highest common measure",
+    "highest common divisor",
+    "greatest common denominator"
+   ]
+  },
+  "Kronecker delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, the <b>Kronecker delta</b> (named after Leopold Kronecker), is a function of two variables, usually non-negative integers. The function is 1 if the variables are equal, and 0 otherwise:\n<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>δ</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>i</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow data-mjx-texclass=\"ORD\"><mo data-mjx-texclass=\"OPEN\">{</mo><mtable><mtr><mtd class=\"mwe-math-columnalign-l\"><mn>0</mn></mtd><mtd class=\"mwe-math-columnalign-l\"><mrow data-mjx-texclass=\"ORD\"><mtext>if </mtext></mrow><mi>i</mi><mo stretchy=\"false\">≠</mo><mi>j</mi><mo>,</mo></mtd></mtr><mtr><mtd class=\"mwe-math-columnalign-l\"><mn>1</mn></mtd><mtd class=\"mwe-math-columnalign-l\"><mrow data-mjx-texclass=\"ORD\"><mtext>if </mtext></mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mi>j</mi><mo stretchy=\"false\">.</mo></mtd></mtr></mtable><mo data-mwe-fence=\"true\" stretchy=\"true\" symmetric=\"true\" data-mjx-texclass=\"CLOSE\"></mo></mrow></mstyle></mrow></math>\nor with use of Iverson brackets:\n<math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>δ</mi><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>i</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mi>j</mi><mo stretchy=\"false\">]</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\nFor example, <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>δ</mi><mrow data-mjx-texclass=\"ORD\"><mn>12</mn></mrow></msub><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math> because <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo stretchy=\"false\">≠</mo><mn>2</mn></mstyle></mrow></math>, whereas <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>δ</mi><mrow data-mjx-texclass=\"ORD\"><mn>33</mn></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math> because <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>3</mn><mo stretchy=\"false\">=</mo><mn>3</mn></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q192826",
+   "redirects": {
+    "Generalized Kronecker delta": [
+     "Redirects to sections"
+    ],
+    "Generalized Kronecker delta function": [
+     "Redirects to sections"
+    ],
+    "Kroenecker Delta Function": [],
+    "Kroenecker delta": [],
+    "Kroenecker delta function": [],
+    "Kronecker comb": [],
+    "Kronecker delta function": [],
+    "Kronecker delta symbol": [],
+    "Kronecker tensor": [],
+    "Kronecker's delta": [],
+    "Kroneker delta": [
+     "Redirects from misspellings"
+    ],
+    "Kronekker delta": [],
+    "Kronicker delta": [
+     "Redirects from misspellings"
+    ],
+    "Multi-index Kronecker delta": [],
+    "Substitution tensor": []
+   },
+   "title": "Kronecker delta",
+   "wikidata": [
+    "Kronecker delta symbol"
+   ]
+  },
+  "Natural logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "The <b>natural logarithm</b> of a number is its logarithm to the base of the mathematical constant <span>e</span>, which is an irrational and transcendental number approximately equal to <span><span><span data-sort-value=\"7000271800000000000♠\"></span>2.718</span></span>. The natural logarithm of <span>x</span> is generally written as <span>ln <i>x</i></span>, <span>log<sub><i>e</i></sub> <i>x</i></span>,  or sometimes, if the base <span>e</span> is implicit, simply <span>log <i>x</i></span>. Parentheses are sometimes added for clarity, giving <span>ln(<i>x</i>)</span>, <span>log<sub><i>e</i></sub>(<i>x</i>)</span>, or <span>log(<i>x</i>)</span>. This is done particularly when the argument to the logarithm is not a single symbol, so as to prevent ambiguity.",
+   "missing": false,
+   "qid": "Q204037",
+   "redirects": {
+    "Base e": [
+     "Redirects from alternative names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Base e logarithm": [
+     "Redirects to related topics"
+    ],
+    "Base-e logarithm": [
+     "Redirects to related topics"
+    ],
+    "Integrating the derivative of the logarithm of a function": [],
+    "LN(1+X)": [
+     "Redirects to related topics"
+    ],
+    "LN1+X": [
+     "Redirects to related topics"
+    ],
+    "Ln (math)": [],
+    "Ln x": [
+     "Redirects from mathematical expressions"
+    ],
+    "Ln(1 + x)": [
+     "Redirects to related topics"
+    ],
+    "Ln(1+x)": [
+     "Redirects to related topics"
+    ],
+    "Ln(x + 1)": [
+     "Redirects to related topics"
+    ],
+    "Ln(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Ln(x+1)": [
+     "Redirects to related topics"
+    ],
+    "Ln+1": [
+     "Redirects to related topics"
+    ],
+    "Ln1p": [
+     "Redirects to related topics"
+    ],
+    "Ln1p(x)": [
+     "Redirects to related topics"
+    ],
+    "Lnp1": [
+     "Redirects from more specific names",
+     "Redirects from short names",
+     "Redirects to embedded anchors"
+    ],
+    "Lnp1(x)": [
+     "Redirects to related topics"
+    ],
+    "Log natural": [],
+    "Log1p": [
+     "Redirects to related topics"
+    ],
+    "Log1p(x)": [
+     "Redirects to related topics"
+    ],
+    "Logarithm of the base e": [
+     "Redirects to related topics"
+    ],
+    "Logarithmus naturalis": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Logh (function)": [
+     "Redirects from alternative names"
+    ],
+    "Logh (mathematics)": [
+     "Redirects from alternative names"
+    ],
+    "Naperian logarithm": [],
+    "Naperian system of logarithms": [
+     "Redirects to related topics"
+    ],
+    "Napier's logarithm": [],
+    "Natural Log": [],
+    "Natural Logarithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Natural log": [
+     "Redirects from short names"
+    ],
+    "Natural logarithm integral condition": [],
+    "Natural logarithm near 1": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm near one": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus 1": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus 1 function": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus one": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus one function": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithms": [],
+    "Natural system of logarithms": [
+     "Redirects to related topics"
+    ],
+    "㏑": [
+     "Redirects from Unicode characters",
+     "Redirects from mathematical expressions",
+     "Redirects from symbols"
+    ]
+   },
+   "title": "Natural logarithm",
+   "wikidata": [
+    "ln x",
+    "natural logarithm function",
+    "natural logarithmic function",
+    "natural log",
+    "natural lg",
+    "ln(x)",
+    "Napierian logarithm",
+    "Naperian logarithm",
+    "logarithmus naturalis",
+    "hyperbolic logarithm",
+    "base-e logarithm",
+    "logarithm base e",
+    "log base e"
+   ]
+  },
+  "Square root": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "lead": "In mathematics, a <b>square root</b> of a number <span>x</span> is a number <span>y</span> such that <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mi>x</mi></mstyle></mrow></math>; in other words, a number <span>y</span> whose <i>square</i> (the result of multiplying the number by itself, or <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">⋅</mo><mi>y</mi></mstyle></mrow></math>) is <span>x</span>. For example, 4 and −4 are square roots of 16 because <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>4</mn><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>4</mn><msup><mo stretchy=\"false\">)</mo><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mn>16</mn></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q134237",
+   "redirects": {
+    "Complex square root": [],
+    "Double radicals": [],
+    "List of square roots": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Power 1/2": [],
+    "Principal square root": [],
+    "Principle square root": [],
+    "SQRT": [
+     "Redirects from other capitalisations"
+    ],
+    "Second root": [
+     "Redirects from alternative names"
+    ],
+    "Sq root": [
+     "Redirects from abbreviations"
+    ],
+    "Sqrt": [
+     "Redirects from abbreviations"
+    ],
+    "Sqrt()": [
+     "Redirects from mathematical expressions"
+    ],
+    "Sqrt(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Square Root": [
+     "Redirects from other capitalisations"
+    ],
+    "Square root function": [],
+    "Square root of": [],
+    "Square root of 0": [],
+    "Square root of integers": [
+     "Redirects to related topics"
+    ],
+    "Square roots": [
+     "Redirects from plurals",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Square route": [
+     "Redirects from misspellings"
+    ],
+    "Square-root": [
+     "Redirects from alternative hyphenations"
+    ],
+    "SquareRoot": [
+     "Redirects with old history"
+    ],
+    "^0.5": []
+   },
+   "title": "Square root",
+   "wikidata": [
+    "2nd root",
+    "second root",
+    "square root function",
+    "second root function",
+    "2nd root function"
+   ]
+  }
+ },
+ "names": {
+  "B Q Over M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "Base e": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "COSECANT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Common Factor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "Common divisor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "Greatest common division": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "Greatest common measure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "H.C.F.": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Highest common denominator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "Integrating the derivative of the logarithm of a function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "Kroenecker Delta Function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "Kroenecker delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "Kronecker comb": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "Kronecker delta symbol": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "Kronecker tensor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "Kronecker's delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "Kronekker delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "Log natural": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "Logh": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Logh"
+  },
+  "Multi-index Kronecker delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "NWD": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "NWD"
+  },
+  "Naperian logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "Napier's logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "Napierian logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Napierian logarithm"
+  },
+  "Natural logarithm integral condition": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "Q B Over M": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "R squared": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Coefficient of determination"
+  },
+  "SECANT": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Substitution tensor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Kronecker delta"
+  },
+  "absolute value": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Absolute value"
+  },
+  "arccos": {
+   "disambiguation": true,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Arccos"
+  },
+  "arcsin": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from mathematical expressions",
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "Inverse trigonometric functions"
+  },
+  "arctan": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from mathematical expressions",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Inverse trigonometric functions"
+  },
+  "base-e logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "complementary error function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Error function"
+  },
+  "double declining balance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "exclusive or": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Exclusive or"
+  },
+  "fixed declining balance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "future value": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Future value"
+  },
+  "greatest common denominator": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from incorrect names",
+    "Redirects to embedded anchors",
+    "Redirects with short description"
+   ],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "greatest common factor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "highest common divisor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "highest common factor": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greatest common divisor"
+  },
+  "highest common measure": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "hyperbolic logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Hyperbolic sector"
+  },
+  "internal rate of return": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Internal rate of return"
+  },
+  "log base e": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "logarithm base e": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "logarithmus naturalis": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from Latin-language terms",
+    "Redirects to English-language terms"
+   ],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "modified internal rate of return": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Modified internal rate of return"
+  },
+  "natural lg": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "natural log": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Natural logarithm"
+  },
+  "natural logarithmic function": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "net present value": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Net present value"
+  },
+  "present value": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Present value"
+  },
+  "real time data": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "square root": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": "Square root"
+  },
+  "straight line depreciation": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "variable declining balance": {
+   "disambiguation": false,
+   "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}
