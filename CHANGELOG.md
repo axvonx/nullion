@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.27.0-alpha — 2026-12-21
+
 - A category can let players drop leading words (`lead:` line in its bank file): "Name a Windows version" now takes "Vista", "95", "3.5" and "NT 4.0" without "Windows" (owner playtest: "3.5" was rejected). A prompt's trailing bracket of examples is no longer read as its noun. (minor)
 
 ## 0.26.3-alpha — 2026-12-20
