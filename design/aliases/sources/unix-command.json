@@ -1,0 +1,28 @@
+{
+ "articles": {
+  "True and false (commands)": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b><code>true</code></b> and <b><code>false</code></b> are shell commands that exit immediately with exit status 0 or 1, respectively. As a script sets its process exit status to the value of the last command it runs, these commands can be used to set the exit status of a script run. All Unix shells interpret an exit status of zero as success and non-zero (usually) as failure, so <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">true</code> sets success and <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">false</code> sets failure.",
+   "missing": false,
+   "qid": "Q1743703",
+   "redirects": {
+    "/bin/true": [],
+    "False (Unix)": [],
+    "True (Unix)": [],
+    "True and false (Unix)": []
+   },
+   "title": "True and false (commands)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "/bin/true": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "True and false (commands)"
+  }
+ }
+}

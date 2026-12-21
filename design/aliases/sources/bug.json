@@ -1,0 +1,2941 @@
+{
+ "articles": {
+  "Arithmetic underflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The term <b>arithmetic underflow</b> (also <b>floating-point underflow</b>, or just <b>underflow</b>) is a condition in a computer program where the result of a calculation is a number of more precise absolute value than the computer can actually represent in memory on its central processing unit (CPU).",
+   "missing": false,
+   "qid": "Q669129",
+   "redirects": {
+    "Underflow": []
+   },
+   "title": "Arithmetic underflow",
+   "wikidata": [
+    "underflow"
+   ]
+  },
+  "Assertion (software development)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, specifically when using the imperative programming paradigm, an <b>assertion</b> is a predicate (a Boolean-valued function over the state space, usually expressed as a logical proposition using the variables of a program) connected to a point in the program, that always should evaluate to true at that point in code execution. Assertions can help a programmer read the code, help a compiler compile it, or help the program detect its own defects.",
+   "missing": false,
+   "qid": "Q741248",
+   "redirects": {
+    "Assertion (computing)": [],
+    "Assertion (programming)": [],
+    "Assertion Code": [],
+    "Assertion failure": [],
+    "Static assertion": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Assertion (software development)",
+   "wikidata": [
+    "assertion statement"
+   ]
+  },
+  "Billion laughs attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer security, a <b>billion laughs attack</b> is a type of denial-of-service attack (DoS attack) which is aimed at parsers of XML documents.",
+   "missing": false,
+   "qid": "Q3570419",
+   "redirects": {
+    "Billion laughs": [
+     "Redirects from moves"
+    ],
+    "Exponential entity expansion attack": [
+     "Redirects from alternative names"
+    ],
+    "Quadratic blowup": [
+     "Redirects to sections"
+    ],
+    "XML bomb": [
+     "Redirects from alternative names"
+    ],
+    "YAML bomb": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Billion laughs attack",
+   "wikidata": [
+    "XML entity expansion",
+    "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')"
+   ]
+  },
+  "Bounds checking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, <b>bounds checking</b> is any method of detecting whether a variable is within some bounds before it is used. It is usually used to ensure that a number fits into a given type (range checking), or that a variable being used as an array index is within the bounds of the array (index checking). A failed bounds check usually results in the generation of some sort of exception signal.",
+   "missing": false,
+   "qid": "Q1099515",
+   "redirects": {
+    "Array bounds checking": [],
+    "Bounds check": [],
+    "Index checking": [],
+    "Range check": []
+   },
+   "title": "Bounds checking",
+   "wikidata": []
+  },
+  "Buffer over-read": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer security and programming, an <b>out-of-bounds read</b> is a software anomaly where a program, while reading data from a buffer, reads outside of the buffer's boundary from adjacent memory. This is a special case of violation of memory safety and is a form of data confidentiality violation (see CIA triad). A <b>buffer over-read</b> and <b>buffer under-read</b> are special cases of out-of-bounds reads.",
+   "missing": false,
+   "qid": "Q16848739",
+   "redirects": {
+    "Buffer over-read": [
+     "Redirects from moves"
+    ],
+    "Buffer overread": []
+   },
+   "title": "Out-of-bounds read",
+   "wikidata": [
+    "CWE-125"
+   ]
+  },
+  "Buffer overflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In programming and application security, a <b>buffer overflow</b> or <b>buffer overrun</b> is a bug whereby a program writes data to a buffer beyond the buffer's allocated memory, overwriting adjacent memory locations.",
+   "missing": false,
+   "qid": "Q19423",
+   "redirects": {
+    "Buffer Overflow": [
+     "Redirects from other capitalisations"
+    ],
+    "Buffer overflow attack": [],
+    "Buffer overflows": [
+     "Redirects from plurals"
+    ],
+    "Buffer overrun": [],
+    "Buffer overruns": [],
+    "Buffer-overrun": [],
+    "DLL trampolining": [
+     "Redirects to related topics"
+    ],
+    "Out-of-bounds write": [],
+    "Pointer protection": [],
+    "Stack smash": [
+     "Redirects from related words"
+    ],
+    "Xrun": []
+   },
+   "title": "Buffer overflow",
+   "wikidata": [
+    "buffer overrun",
+    "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+    "BOF"
+   ]
+  },
+  "Clickjacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Clickjacking</b> (classified as a <b>user interface redress attack</b> or <b>UI redressing</b>) is a malicious technique of tricking a user into clicking on something different from what the user perceives, thus potentially revealing confidential information or allowing others to take control of their computer while clicking on seemingly innocuous objects, including web pages.",
+   "missing": false,
+   "qid": "Q163231",
+   "redirects": {
+    "Click-jacking": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Clickjack": [
+     "Redirects from verbs"
+    ],
+    "Clickjacked": [
+     "Redirects from related words"
+    ],
+    "Cursor spoofing": [
+     "Redirects to sections"
+    ],
+    "Cursor-jacking": [],
+    "Cursorjacking": [],
+    "Likejacking": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "MouseJacking": [],
+    "Mousejacking": [],
+    "Social Jacking": [
+     "Redirects from other capitalisations"
+    ],
+    "Social jacking": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Taphacking": [],
+    "Tapjacking": [
+     "Redirects from synonyms"
+    ],
+    "UI redress attack": [
+     "Redirects to subtopics"
+    ],
+    "UI redressing": [
+     "Redirects to subtopics"
+    ]
+   },
+   "title": "Clickjacking",
+   "wikidata": [
+    "tapjacking",
+    "Improper Restriction of Rendered UI Layers or Frames"
+   ]
+  },
+  "Code injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Code injection</b> is a computer security exploit where a program fails to correctly process external data, such as user input, causing it to interpret the data as executable commands. An attacker using this method \"injects\" code into the program while it is running. Successful exploitation of a code injection vulnerability can result in data breaches, access to restricted or critical computer systems, and the spread of malware.",
+   "missing": false,
+   "qid": "Q2920753",
+   "redirects": {
+    "Command injection": [
+     "Redirects from alternative names"
+    ],
+    "Eval injection": [],
+    "Injection attack": [],
+    "Injection flaw": [],
+    "Injection flaws": [],
+    "Script injection": [
+     "Redirects to related topics"
+    ],
+    "Shell injection": []
+   },
+   "title": "Code injection",
+   "wikidata": [
+    "code injection attack",
+    "code injection vulnerability"
+   ]
+  },
+  "Confused deputy problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In information security, a <b>confused deputy</b> is a computer program that is tricked by another program (with fewer privileges or less rights) into misusing its authority on the system. It is a specific type of privilege escalation. The <b>confused deputy problem</b> is often cited as an example of why capability-based security is important.",
+   "missing": false,
+   "qid": "Q5160310",
+   "redirects": {
+    "Confused Deputy": [],
+    "Confused Deputy Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Confused deputy": []
+   },
+   "title": "Confused deputy problem",
+   "wikidata": [
+    "Unintended Proxy or Intermediary ('Confused Deputy')"
+   ]
+  },
+  "Cross-site scripting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Cross-site scripting</b> (<b>XSS</b>) is a type of security vulnerability that can be found in some web applications. XSS attacks enable attackers to inject client-side scripts into web pages viewed by other users. A cross-site scripting vulnerability may be used by attackers to bypass access controls such as the same-origin policy. XSS effects vary in range from petty nuisance to significant security risk, depending on the sensitivity of the data handled by the vulnerable site and the nature of any security mitigation implemented by the site's owner network.",
+   "missing": false,
+   "qid": "Q371199",
+   "redirects": {
+    "CSS attack": [],
+    "Cross Site Scripting": [],
+    "Cross Zone Scripting": [],
+    "Cross site scripting": [],
+    "Cross-Site Scripting": [
+     "Redirects from other capitalisations"
+    ],
+    "Cross-site Scripting": [
+     "Redirects from other capitalisations"
+    ],
+    "Cross-site scripting attack": [],
+    "Cross-zone scripting": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Persistent XSS": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Reflected DOM Injection": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Reflected XSS": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Stored XSS": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "UXSS": [],
+    "UXSS attack": [],
+    "Universal XSS": [],
+    "Universal cross-site scripting": [],
+    "X-site scripting": [],
+    "XSS": [
+     "Redirects from initialisms"
+    ],
+    "XSS attack": [],
+    "XSS vulnerability": [
+     "Redirects to related topics"
+    ],
+    "XXS": [],
+    "Xss": [
+     "Redirects from initialisms",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Cross-site scripting",
+   "wikidata": [
+    "cross site scripting",
+    "HTML injection",
+    "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+   ]
+  },
+  "Cupertino effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Cupertino effect</b> occurs when a spell checker erroneously replaces correctly spelled words that are not in its dictionary.",
+   "missing": false,
+   "qid": "Q828300",
+   "redirects": {
+    "Auto incorrect": [],
+    "Auto-incorrect": [],
+    "Autoincorrect": [],
+    "Cupertino Effect": [
+     "Redirects from other capitalisations"
+    ],
+    "Muttonhead Quail": []
+   },
+   "title": "Cupertino effect",
+   "wikidata": []
+  },
+  "DLL hijacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Dynamic-link library</b> (<b>DLL</b>) is Microsoft's implementation of the shared library concept in the Microsoft Windows and OS/2 operating systems. These libraries usually have the file extension <code>DLL</code>, <code>OCX</code> (for libraries containing ActiveX controls), or <code>DRV</code> (for legacy system drivers).\nThe file formats for DLLs are the same as for Windows EXE files – that is, Portable Executable (PE) for 32-bit and 64-bit Windows, and New Executable (NE) for 16-bit Windows. As with EXEs, DLLs can contain code, data, and resources, in any combination.",
+   "missing": false,
+   "qid": "Q380319",
+   "redirects": {
+    ".DLL": [
+     "Redirects from file extensions",
+     "Redirects from other capitalisations"
+    ],
+    ".dll": [
+     "Redirects from file extensions"
+    ],
+    ".dll extension": [],
+    "DLL file": [],
+    "DLL hijacking": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "DLL spoofing": [],
+    "Declspec": [],
+    "Dll files": [],
+    "Dllexport": [],
+    "Dllimport": [],
+    "Dynamic Link Libraries": [],
+    "Dynamic Link Library": [],
+    "Dynamic link library": [],
+    "Dynamic-Link Libraries": [],
+    "Dynamic-Link Library": [
+     "Redirects from other capitalisations"
+    ],
+    "Dynamic-link libraries": [],
+    "Dynamically Linked Library": [],
+    "Dynamically linked library": [],
+    "Microsoft Dynamic Link Library": [],
+    "RUNDLL": [
+     "Redirects to sections"
+    ],
+    "RUNDLL.EXE": [
+     "Redirects to sections"
+    ],
+    "RUNDLL32": [
+     "Redirects to sections"
+    ],
+    "RUNDLL32.EXE": [
+     "Redirects to sections"
+    ],
+    "Rundll": [
+     "Redirects to sections"
+    ],
+    "Rundll.exe": [
+     "Redirects to sections"
+    ],
+    "Rundll32": [
+     "Redirects to sections"
+    ],
+    "Rundll32.exe": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Dynamic-link library",
+   "wikidata": [
+    "DLL",
+    "Dynamic-link_library",
+    "dynamic link library"
+   ]
+  },
+  "Dangling pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Dangling pointers</b> and <b>wild pointers</b> in computer programming are pointers that do not point to a valid object of the appropriate type. These are special cases of memory safety violations. More generally, <b>dangling references</b> and <b>wild references</b> are references that do not resolve to a valid destination.",
+   "missing": false,
+   "qid": "Q1642293",
+   "redirects": {
+    "Dangling Reference": [],
+    "Dangling pointers": [
+     "Redirects from plurals"
+    ],
+    "Dangling reference": [
+     "Redirects with history"
+    ],
+    "Use After Free": [],
+    "Use after free": [
+     "Redirects from alternative names"
+    ],
+    "Use-after-free": [
+     "Redirects from alternative names"
+    ],
+    "Wild pointer": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Wild reference": []
+   },
+   "title": "Dangling pointer",
+   "wikidata": [
+    "wild pointer",
+    "Use After Free",
+    "Expired Pointer Dereference",
+    "dangling references",
+    "use-after-free"
+   ]
+  },
+  "Directory traversal attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>directory traversal</b>, <b>path traversal</b>, or <b>dot-dot-slash</b> attack exploits insufficient security validation or sanitization of user-supplied file names, such that characters representing \"traverse to parent directory\" are passed through to the operating system's file system API. An affected application can be exploited to gain unauthorized access to the file system.",
+   "missing": false,
+   "qid": "Q442856",
+   "redirects": {
+    "Directory traversal": [],
+    "Directory traversal attack": [
+     "Redirects from moves"
+    ],
+    "Dot dot slash": [
+     "Redirects from alternative names"
+    ],
+    "Dot dot slash attack": [
+     "Redirects from alternative names"
+    ],
+    "Path traversal": [],
+    "Path traversal vulnerability": []
+   },
+   "title": "Path traversal attack",
+   "wikidata": [
+    "Directory traversal",
+    "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+   ]
+  },
+  "Division by zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In mathematics, division where the divisor (denominator) is zero is a problematic special case. Using fraction notation, the general example can be written as <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mfrac><mrow data-mjx-texclass=\"ORD\"><mi>a</mi></mrow><mrow data-mjx-texclass=\"ORD\"><mn>0</mn></mrow></mfrac></mrow></mstyle></mrow></mstyle></mrow></math>⁠</span>, where <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math>⁠</span> is the dividend (numerator).",
+   "missing": false,
+   "qid": "Q848539",
+   "redirects": {
+    "/0": [],
+    "1/0": [
+     "Redirects from more specific names"
+    ],
+    "1÷0": [],
+    "A/0": [],
+    "Cannot divide by zero": [],
+    "Divide 0": [],
+    "Divide By Zero": [],
+    "Divide by 0": [],
+    "Divide by 0 Error": [],
+    "Divide by 0 error": [],
+    "Divide by Zero": [],
+    "Divide by zero": [
+     "Redirects from other capitalisations"
+    ],
+    "Divide by zero error": [],
+    "Divide with zero": [],
+    "Divide-by-zero": [],
+    "Divided by 0": [
+     "Redirects from alternative names"
+    ],
+    "Divided by 0 error": [
+     "Redirects from alternative names"
+    ],
+    "Divided by Zero": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Divided by zero": [
+     "Redirects from other capitalisations"
+    ],
+    "Dividing by 0": [],
+    "Dividing by zero": [],
+    "Division By Zero": [
+     "Redirects from other capitalisations"
+    ],
+    "Division by 0": [],
+    "Division by Zero": [
+     "Redirects from other capitalisations"
+    ],
+    "Division by zero error": [],
+    "One Over Zero": [],
+    "One over Zero": [],
+    "X/0": [],
+    "X÷0": [],
+    "Zero denominator": [],
+    "Zero division": [],
+    "÷ 0": [],
+    "÷0": []
+   },
+   "title": "Division by zero",
+   "wikidata": [
+    "division by 0",
+    "divide by zero",
+    "dividing by zero",
+    "x/0"
+   ]
+  },
+  "Double-checked locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software engineering, <b>double-checked locking</b> (also known as \"double-checked locking optimization\") is a software design pattern used to reduce the overhead of acquiring a lock by testing the locking criterion (the \"lock hint\") before acquiring the lock.  Locking occurs only if the locking criterion check indicates that locking is required.",
+   "missing": false,
+   "qid": "Q2712542",
+   "redirects": {
+    "Double check locking": [],
+    "Double checked locking": [],
+    "Double checked locking pattern": [],
+    "Double-checked locking optimisation": [],
+    "Double-checked locking optimization": []
+   },
+   "title": "Double-checked locking",
+   "wikidata": [
+    "double-checked locking optimization"
+   ]
+  },
+  "Downgrade attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>downgrade attack</b>, also called a <b>bidding-down attack,</b> or <b>version rollback attack</b>, is a form of cryptographic attack on a computer system or communications protocol that makes it abandon a high-quality mode of operation (e.g. an encrypted connection) in favor of an older, lower-quality mode of operation (e.g. cleartext) that is typically provided for backward compatibility with older systems. An example of such a flaw was found in OpenSSL that allowed the attacker to negotiate the use of a lower version of TLS between the client and server. This is one of the most common types of downgrade attacks.",
+   "missing": false,
+   "qid": "Q20707942",
+   "redirects": {
+    "Blockchain rollback attack": [
+     "Redirects with possibilities"
+    ],
+    "Downgrade attacks": [
+     "Redirects from plurals"
+    ],
+    "Protocol downgrade attack": [
+     "Redirects from alternative names"
+    ],
+    "Protocol rollback attacks": [],
+    "Rollback attack": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Version rollback attack": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Downgrade attack",
+   "wikidata": []
+  },
+  "Eval": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In some programming languages, <b><code>eval</code></b>, short for evaluate, is a function which evaluates a string as though it were an expression in the language, and returns a result; in others, it executes multiple lines of code as though they had been included instead of the line including the <code>eval</code>. The input to <code>eval</code> is not necessarily a string; it may be structured representation of code, such as an abstract syntax tree (like Lisp forms), or of special type such as <code>code</code> (as in Python). The analog for a statement is exec, which executes a string (or code in other format) as if it were a statement; in some languages, such as Python, both are present, while in other languages only one of either <code>eval</code> or <code>exec</code> is.",
+   "missing": false,
+   "qid": "Q940058",
+   "redirects": {
+    "Eval()": [],
+    "Evaluation (computer science)": [
+     "Redirects with possibilities"
+    ],
+    "Evaluation of a function": [],
+    "Evaluation operator": []
+   },
+   "title": "Eval",
+   "wikidata": []
+  },
+  "Exception handling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing and computer programming, <b>exception handling</b> is the process of responding to the occurrence of <i>exceptions</i> – anomalous or exceptional conditions requiring special processing – during the execution of a program. In general, an exception breaks the normal flow of execution and executes a pre-registered <i>exception handler</i>; the details of how this is done depend on whether it is a hardware or software exception and how the software exception is implemented.",
+   "missing": false,
+   "qid": "Q471748",
+   "redirects": {
+    "Error handler": [],
+    "Error handling": [],
+    "Error handling testing": [],
+    "Error reporting": [],
+    "Error trapping": [],
+    "Exception (computer science)": [],
+    "Exception (computing)": [],
+    "Exception condition": [],
+    "Exception handler": [
+     "Redirects from related words"
+    ],
+    "Exception mechanism": [],
+    "Exceptions handling": [],
+    "Hardware exception": [],
+    "Run time exception": [],
+    "Runtime exception": [],
+    "Unchecked exception": [],
+    "Unhandled Exception": [],
+    "Unhandled Exceptions": [],
+    "Unhandled exception": [],
+    "Unhandled exceptions": []
+   },
+   "title": "Exception handling",
+   "wikidata": [
+    "error handling"
+   ]
+  },
+  "Fandango on core": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Fandango on core</b> is a computer programming term for the effects of a pointer running out of bounds, often leading to a core dump, or failures in other seemingly unrelated processes. In extreme situations, <i>fandango on core</i> may lead to the overwriting of operating system code, possibly causing data loss or system crashes. The advent of protected memory means that while a program cannot overwrite the memory of other programs, a loose pointer can still cause strange behaviour within the application.",
+   "missing": false,
+   "qid": "Q5433725",
+   "redirects": {},
+   "title": "Fandango on core",
+   "wikidata": []
+  },
+  "File inclusion vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>File Inclusion Vulnerability</b> is a type of web vulnerability that is most commonly found to affect web applications that rely on a scripting run time. This issue is caused when an application builds a path to executable code using an attacker-controlled variable in a way that allows the attacker to control which file is executed at run time.  A file include vulnerability is distinct from a generic directory traversal attack, in that directory traversal is a way of gaining unauthorized file system access, and a file inclusion vulnerability subverts how an application loads code for execution.  Successful exploitation of a file inclusion vulnerability will result in remote code execution on the web server that runs the affected web application. An attacker can use remote code execution to create a web shell on the web server, which can be used for website defacement.",
+   "missing": false,
+   "qid": "Q2143161",
+   "redirects": {
+    "Include vulnerability": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Local File Inclusion": [],
+    "Local file include": [],
+    "Remote File Inclusion": [
+     "Redirects from other capitalisations"
+    ],
+    "Remote file inclusion": []
+   },
+   "title": "File inclusion vulnerability",
+   "wikidata": [
+    "RIF",
+    "file inclusion vulnerability"
+   ]
+  },
+  "Fragile binary interface problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>fragile binary interface problem</b> or <b>FBI</b> is a shortcoming of certain object-oriented programming language compilers, in which internal changes to an underlying class library can cause descendant libraries or programs to cease working. It is an example of software brittleness.",
+   "missing": false,
+   "qid": "Q5477665",
+   "redirects": {
+    "Fragile Binary Interface Problem": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Fragile binary interface problem",
+   "wikidata": [
+    "FBI"
+   ]
+  },
+  "GPS week number rollover": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>GPS week number rollover</b> is a phenomenon that happens every 1,024 weeks, or about 19.6 years. The Global Positioning System (GPS) message broadcasts a date which includes a week number counter stored in only ten binary digits, whose range is therefore 0–1,023, in the legacy NAV (L1) message format. After 1,023, an integer overflow causes the internal value to roll over, changing to zero again. Software that is not coded to anticipate the rollover to zero may stop working or could be moved back in time by a multiple of approximately 20 years. GPS is not only used for positioning, but also for accurate time. Time is used to accurately synchronize payment operations, broadcasters, and mobile operators.",
+   "missing": false,
+   "qid": "Q62060882",
+   "redirects": {
+    "GPS Week Number Rollover": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "GPS Week Number Rollover 2019": [
+     "Redirects from moves"
+    ],
+    "GPS week": [
+     "Redirects from moves"
+    ],
+    "GPS week number": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "WNRO": []
+   },
+   "title": "GPS week number rollover",
+   "wikidata": [
+    "GPS rollover 2019",
+    "GPS rollover",
+    "GPS rollover 1999",
+    "Global Positioning System week number rollover",
+    "GPS rollover 2038"
+   ]
+  },
+  "HTTP request smuggling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>HTTP request smuggling</b> (<b>HRS</b>) is a security exploit on the HTTP protocol that takes advantage of an inconsistency between the interpretation of <code>Content-Length</code> and <code>Transfer-Encoding</code> headers between HTTP server implementations in a HTTP proxy server chain. HRS was first discovered in 2005 by Linhart et al.",
+   "missing": false,
+   "qid": "Q96380193",
+   "redirects": {
+    "CL.TE attack": [],
+    "CLTE attack": [],
+    "HTTP Request Smuggling": [],
+    "TE.CL attack": [],
+    "TE.TE attack": [],
+    "TECL attack": [],
+    "TETE attack": []
+   },
+   "title": "HTTP request smuggling",
+   "wikidata": [
+    "HRM",
+    "CWE-444"
+   ]
+  },
+  "HTTP response splitting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>HTTP response splitting</b> is a form of web application vulnerability, resulting from the failure of the application or its environment to properly sanitize input values. It can be used to perform cross-site scripting attacks, cross-user defacement, web cache poisoning, and similar exploits.",
+   "missing": false,
+   "qid": "Q627797",
+   "redirects": {
+    "CRLF attack": [],
+    "HTTP Response splitting": [
+     "Redirects from other capitalisations"
+    ],
+    "Http response splitting": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "HTTP response splitting",
+   "wikidata": [
+    "CWE-113"
+   ]
+  },
+  "Handle leak": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>handle leak</b> is a type of software bug that occurs when a computer program asks for a handle to a resource but does not free the handle when it is no longer used.  If this occurs frequently or repeatedly over an extended period of time, a large number of handles may be marked in-use and thus unavailable, causing performance problems or a crash.",
+   "missing": false,
+   "qid": "Q5647463",
+   "redirects": {},
+   "title": "Handle leak",
+   "wikidata": []
+  },
+  "Heap overflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>heap overflow</b>, <b>heap overrun</b>, or <b>heap smashing</b> is a type of buffer overflow that occurs in the heap data area. Heap overflows are exploitable in a different manner to that of stack-based overflows. Memory on the heap is dynamically allocated at runtime and typically contains program data. Exploitation is performed by corrupting this data in specific ways to cause the application to overwrite internal structures such as linked list pointers. The canonical heap overflow technique overwrites dynamic memory allocation linkage (such as <code>malloc</code> metadata) and uses the resulting pointer exchange to overwrite a program function pointer.",
+   "missing": false,
+   "qid": "Q775289",
+   "redirects": {
+    "Heap Overflow": [
+     "Redirects from other capitalisations"
+    ],
+    "Heap exploit": [],
+    "Heap exploitation": [],
+    "Heap overrun": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Heap overflow",
+   "wikidata": [
+    "CWE-122"
+   ]
+  },
+  "Information leakage": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Information leakage</b> happens whenever a system that is designed to be closed to an eavesdropper reveals some information to unauthorized parties nonetheless. In other words, information leakage occurs when secret information correlates with, or can be correlated with, observable information. For example, when designing an encrypted instant messaging network, a network engineer without the capacity to crack encryption codes could see when messages are transmitted, even if they could not read them.",
+   "missing": false,
+   "qid": "Q2775060",
+   "redirects": {
+    "Information Leakage": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Information leakage",
+   "wikidata": [
+    "info leak"
+   ]
+  },
+  "Insecure direct object reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Insecure direct object reference</b> (<b>IDOR</b>) is a type of access control vulnerability in digital security.",
+   "missing": false,
+   "qid": "Q104792366",
+   "redirects": {
+    "IDOR": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Insecure direct object reference",
+   "wikidata": [
+    "URL hacking",
+    "IDOR",
+    "Horizontal Authorization",
+    "CWE-639"
+   ]
+  },
+  "Japanese calendar era bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Japanese calendar era bug</b> is a possible computer bug related to the change of the Japanese era name.",
+   "missing": false,
+   "qid": "Q63286472",
+   "redirects": {},
+   "title": "Japanese calendar era bug",
+   "wikidata": []
+  },
+  "LDAP injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer security, <b>LDAP injection</b> is a code injection technique used to exploit web applications which could reveal sensitive user information or modify information represented in the LDAP (Lightweight Directory Access Protocol) data stores. LDAP injection exploits a security vulnerability in an application by manipulating input parameters passed to internal search, add or modify functions. When an application fails to properly sanitize user input, it is possible for an attacker to modify an LDAP statement.",
+   "missing": false,
+   "qid": "Q28456473",
+   "redirects": {},
+   "title": "LDAP injection",
+   "wikidata": [
+    "Lightweight Directory Access Protocol injection",
+    "CWE-90"
+   ]
+  },
+  "Lapsed listener problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, the <b>lapsed listener problem</b> is a common source of memory leaks for object-oriented programming languages, among the most common ones for garbage collected languages.",
+   "missing": false,
+   "qid": "Q6488391",
+   "redirects": {},
+   "title": "Lapsed listener problem",
+   "wikidata": []
+  },
+  "Leap year problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>leap year problem</b> (also known as the <b>leap year bug</b> or the <b>leap day bug</b>) is a problem for both digital (computer-related) and analog documentation and data storage situations which results from errors in the calculation of which years are leap years, or from manipulating dates without regard to the difference between leap years and common years.",
+   "missing": false,
+   "qid": "Q6509946",
+   "redirects": {
+    "29 February 1900": [],
+    "February 29, 1900": [],
+    "Leap day bug": [],
+    "Leap year bug": [
+     "Redirects from alternative names",
+     "Redirects from moves"
+    ],
+    "Y2.1K": []
+   },
+   "title": "Leap year problem",
+   "wikidata": [
+    "leap year problem"
+   ]
+  },
+  "Logic error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>logic error</b>  is a bug or formal fallacy in a program that causes it to operate incorrectly, but not to terminate abnormally (or crash). A logic error produces unintended or undesired output or other behaviour, although it may not immediately be recognized as such.",
+   "missing": false,
+   "qid": "Q1441803",
+   "redirects": {
+    "Semantic error": [
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Logic error",
+   "wikidata": [
+    "semantic error",
+    "logic bug"
+   ]
+  },
+  "Mass assignment vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Mass assignment</b> (otherwise known as <b>Autobinding</b> in Spring MVC and ASP NET MVC, or <b>Object injection</b> in PHP) is a computer vulnerability where an active record pattern in a web application is abused to modify data items that the user should not normally be allowed to access such as password, granted permissions, or administrator status. Mass assignment as a vulnerability was first demonstrated in 2012 by developer Egor Homakov against Github, which used the Rails web application framework.",
+   "missing": false,
+   "qid": "Q6784017",
+   "redirects": {
+    "Mass assignment": [],
+    "Mass-assignment vulnerability": []
+   },
+   "title": "Mass assignment vulnerability",
+   "wikidata": []
+  },
+  "Memory corruption": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Memory corruption</b> occurs in a computer program when the contents of a memory location are modified due to programmatic behavior that exceeds the intention of the original programmer or program/language constructs; this is termed as violation of memory safety. The most likely causes of memory corruption are programming errors (software bugs). When the corrupted memory contents are used later in that program, it leads either to program crash or to strange and bizarre program behavior. Nearly 10% of application crashes on Windows systems are due to heap corruption.",
+   "missing": false,
+   "qid": "Q2910881",
+   "redirects": {
+    "Computer memory hacking": [],
+    "Heap corruption": []
+   },
+   "title": "Memory corruption",
+   "wikidata": [
+    "Out-of-bounds Write"
+   ]
+  },
+  "Mojibake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Mojibake</b> (Japanese: <span lang=\"ja\">文字化け</span>; <span>IPA:</span> <span lang=\"ja-Latn-fonipa\">[mo.(d)ʑi.ba.ke]</span>, 'character transformation') is the garbled or gibberish text that is the result of text being decoded using an unintended character encoding. The result is a systematic replacement of symbols with completely unrelated ones, often from a different writing system.",
+   "missing": false,
+   "qid": "Q152869",
+   "redirects": {
+    "Broken character": [],
+    "Broken characters": [],
+    "Buchstabensalat": [
+     "Redirects to sections"
+    ],
+    "Cavespeak": [],
+    "Garbage character": [
+     "Redirects from alternative names",
+     "Redirects to plurals"
+    ],
+    "Garbage characters": [
+     "Redirects from English-language terms",
+     "Redirects from merges",
+     "Redirects to Japanese-language terms"
+    ],
+    "Krakozyabry": [],
+    "Krokozyabry": [],
+    "Krähenfüße": [],
+    "Luan Ma": [
+     "Redirects to sections"
+    ],
+    "Luan ma": [
+     "Redirects to sections"
+    ],
+    "Luanma": [
+     "Redirects to sections"
+    ],
+    "Luàn mǎ": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms",
+     "Redirects to sections"
+    ],
+    "Luànmǎ": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms",
+     "Redirects to sections"
+    ],
+    "Maimunica": [],
+    "Maymunitsa": [],
+    "Mojobake": [],
+    "Mozibake": [],
+    "Sinit": [],
+    "Âœ": [],
+    "Â€™": [
+     "Redirects from mojibake",
+     "Redirects to sections"
+    ],
+    "Æ-‡å—åŒ-ã‘": [
+     "Redirects from alternative hyphenations",
+     "Redirects from incorrect names"
+    ],
+    "Æ–‡å—åŒ–ã‘": [
+     "Redirects from incorrect names"
+    ],
+    "Кракозя́бры": [
+     "Redirects from Russian-language terms",
+     "Redirects to undetermined-language terms"
+    ],
+    "中文亂碼": [
+     "Redirects from Chinese-language terms",
+     "Redirects to sections",
+     "Redirects to undetermined-language terms"
+    ],
+    "亂碼": [
+     "Redirects from Chinese-language terms",
+     "Redirects to sections",
+     "Redirects to undetermined-language terms"
+    ],
+    "文字化け": [
+     "Redirects from Japanese-language terms",
+     "Redirects to undetermined-language terms"
+    ]
+   },
+   "title": "Mojibake",
+   "wikidata": []
+  },
+  "Null-terminated string": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>null-terminated string</b> is a character string stored as an array containing the characters and terminated with a <i>null character</i> (a character with an internal value of zero, called \"NUL\" in this article, not same as the glyph zero). Alternative names are <i>C string</i>, which refers to the C programming language and <b>ASCIIZ</b> (although C can use encodings other than ASCII).",
+   "missing": false,
+   "qid": "Q9357437",
+   "redirects": {
+    "0-terminated string": [
+     "Redirects from alternative names"
+    ],
+    "ASCIIZ": [
+     "Redirects from alternative names"
+    ],
+    "ASCIZ": [],
+    "CString": [],
+    "NUL terminated string": [],
+    "NUL-terminated string": [],
+    "Nul terminated string": [],
+    "Nul-terminated string": [],
+    "Null terminated string": [
+     "Redirects from alternative spacings"
+    ],
+    "Null terminated strings": [],
+    "O-terminated string": [
+     "Redirects from misspellings"
+    ],
+    "Strcat s": [],
+    "Strcpy s": [
+     "Redirects to sections"
+    ],
+    "Strcpy()": [
+     "Redirects to sections"
+    ],
+    "Strerr": [
+     "Redirects to sections"
+    ],
+    "Strncmp()": [
+     "Redirects to sections"
+    ],
+    "Zero terminated string": [
+     "Redirects from incorrect names"
+    ],
+    "Zero-terminated string": [
+     "Redirects from incorrect names"
+    ]
+   },
+   "title": "Null-terminated string",
+   "wikidata": [
+    "C-style string",
+    "0-terminated string",
+    "C string",
+    "NUL-terminated string"
+   ]
+  },
+  "Prompt injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Prompt injection</b> is a cybersecurity exploit and an attack vector in which innocuous-looking inputs (i.e. prompts) are designed to cause unintended behavior in machine learning models, particularly large language models (LLMs). The attack takes advantage of the model's inability to distinguish between developer-defined prompts and user inputs to bypass safeguards and influence model behaviour. While LLMs are designed to follow trusted instructions, they can be manipulated into carrying out unintended responses through carefully crafted inputs.",
+   "missing": false,
+   "qid": "Q116737628",
+   "redirects": {
+    "AI jailbreak": [
+     "Redirects to related topics"
+    ],
+    "AI jailbreaking": [
+     "Redirects to related topics"
+    ],
+    "Ignore all previous instructions": [
+     "Redirects from related words"
+    ],
+    "Indirect prompt injection": [
+     "Redirects from subtopics"
+    ],
+    "Jailbreaking (AI)": [
+     "Redirects from more specific names"
+    ],
+    "Jailbreaking (artificial intelligence)": [
+     "Redirects from more specific names"
+    ],
+    "Prompt injection attack": [
+     "Redirects from more specific names"
+    ]
+   },
+   "title": "Prompt injection",
+   "wikidata": []
+  },
+  "ReDoS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>regular expression denial of service</b> (<b>ReDoS</b>)\nis an algorithmic complexity attack that produces a denial-of-service by providing a regular expression (regex) and/or an input that takes a long time to evaluate. The attack exploits the fact that many regular expression implementations have super-linear worst-case complexity; on certain regex-input pairs, the time taken can grow polynomially or exponentially in relation to the input size. An attacker can thus cause a program to spend substantial time by providing a specially crafted regular expression and/or input. The program will then slow down or become unresponsive.",
+   "missing": false,
+   "qid": "Q7300006",
+   "redirects": {
+    "Catastrophic backtracking": [],
+    "Evil regex": [],
+    "Redos": [
+     "Redirects from miscapitalisations"
+    ],
+    "Regular expression Denial of Service": [],
+    "Regular expression Denial of Service - ReDoS": [],
+    "Regular expression Denial of Service – ReDoS": [],
+    "Regular expression denial of service": []
+   },
+   "title": "ReDoS",
+   "wikidata": [
+    "Regular expression denial of service",
+    "Inefficient Regular Expression Complexity"
+   ]
+  },
+  "Resource exhaustion attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Resource exhaustion attacks</b> are computer security exploits that crash, hang, or otherwise interfere with the targeted program or system. They are a form of denial-of-service attack but are different from <i>distributed</i> denial-of-service attacks, which involve overwhelming a network host such as a web server with requests from many locations.",
+   "missing": false,
+   "qid": "Q22908283",
+   "redirects": {
+    "Resource exhaustion": []
+   },
+   "title": "Resource exhaustion attack",
+   "wikidata": [
+    "uncontrolled resource consumption",
+    "CWE-400: Uncontrolled Resource Consumption"
+   ]
+  },
+  "Resource leak": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, a <b>resource leak</b> is a particular type of resource consumption by a computer program where the program does not release resources it has acquired.  This condition is normally the result of a bug in a program. Typical resource leaks include memory leak and handle leak, particularly file handle leaks, though memory is often considered separately from other resources.",
+   "missing": false,
+   "qid": "Q7315829",
+   "redirects": {},
+   "title": "Resource leak",
+   "wikidata": [
+    "Transmission of Private Resources into a New Sphere ('Resource Leak')"
+   ]
+  },
+  "Round-off error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, a <b>roundoff error</b>, also called <b>rounding error</b>, is the difference between the result produced by a given algorithm using exact arithmetic and the result produced by the same algorithm using finite-precision, rounded arithmetic. Rounding errors are due to inexactness in the representation of real numbers and the arithmetic operations done with them. This is a form of quantization error. When using approximation equations or algorithms, especially when using finitely many digits to represent real numbers (which in theory have infinitely many digits), one of the goals of numerical analysis is to estimate computation errors. Computation errors, also called numerical errors, include both truncation errors and roundoff errors.",
+   "missing": false,
+   "qid": "Q2145211",
+   "redirects": {
+    "Round off": [],
+    "Round-off": [],
+    "Round-off errors": [],
+    "Rounding error": [
+     "Redirects from alternative names"
+    ],
+    "Rounding errors": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Roundoff error": []
+   },
+   "title": "Round-off error",
+   "wikidata": [
+    "rounding error",
+    "roundoff error"
+   ]
+  },
+  "SQL injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>SQL injection</b> is a code injection technique used to attack data-driven applications, in which malicious SQL statements are inserted into an entry field for execution (e.g. to dump the database contents to the attacker). SQL injection must exploit a security vulnerability in an application's software, for example, when user input is either incorrectly filtered for string literal escape characters embedded in SQL statements or user input is not strongly typed and unexpectedly executed. SQL injection is mostly known as an attack vector for websites but can be used to attack any type of SQL database.",
+   "missing": false,
+   "qid": "Q506059",
+   "redirects": {
+    "' or 1==1--": [],
+    "'OR''='": [],
+    "Blind SQL injection": [],
+    "Bobby Tables": [],
+    "Bobby Tables attack": [],
+    "Bobby tables": [],
+    "Countermeasures against SQL injection attacks": [
+     "Redirects to sections"
+    ],
+    "Little Bobby Tables": [],
+    "Little Bobby Tables attack": [],
+    "MySQL Injection": [],
+    "MySql Injection": [],
+    "Parametrized query": [],
+    "Robert'); DROP TABLE Students;--": [],
+    "SQL Injection": [
+     "Redirects from other capitalisations"
+    ],
+    "SQL Injections": [],
+    "SQL inject": [],
+    "SQL injection attack": [],
+    "SQL insertion attack": [],
+    "SQLI": [
+     "Redirects from abbreviations"
+    ],
+    "SQLIA": [],
+    "Sql injection": [
+     "Redirects from miscapitalisations"
+    ],
+    "Sql injection attack": [
+     "Redirects from other capitalisations"
+    ],
+    "Sql injections": [],
+    "Sql insertion attack": [],
+    "Structured Query Language injection": [
+     "Redirects to acronyms"
+    ]
+   },
+   "title": "SQL injection",
+   "wikidata": [
+    "SQLI",
+    "SQL injections"
+   ]
+  },
+  "Scunthorpe problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Scunthorpe problem</b> is the unintentional blocking of online content by a spam filter, search engine or wordfilter because the text contains a string (or substring) of letters that appear to have an obscene or otherwise unacceptable meaning. Names, abbreviations, and technical terms are most often cited as being affected by the issue.",
+   "missing": false,
+   "qid": "Q3406240",
+   "redirects": {
+    "Buttbuttinate": [
+     "Redirects from misspellings",
+     "Redirects to sections"
+    ],
+    "Buttbuttination": [
+     "Redirects from misspellings",
+     "Redirects to sections"
+    ],
+    "Clbuttic": [
+     "Redirects from misspellings",
+     "Redirects from related words",
+     "Redirects to embedded anchors"
+    ],
+    "Clbuttic Mistake": [],
+    "Clbuttic effect": [],
+    "Clbuttic mistake": [],
+    "Clbuttic problem": [
+     "Redirects from subtopics"
+    ],
+    "Medireview": [
+     "Redirects from related words",
+     "Redirects from subtopics",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Rudy Homosexual": [
+     "Redirects to sections"
+    ],
+    "S****horpe problem": [],
+    "S....horpe problem": [],
+    "Sc***horpe problem": [],
+    "Sc**thorpe problem": [],
+    "Scoonthorpe Problem": [],
+    "Scun-thorpe problem": [],
+    "Scunthorpe Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Scunthorpe effect": [],
+    "Scunthorpe test": [],
+    "The Scunthorpe problem": [],
+    "Tyson Homosexual": [
+     "Redirects from incorrect names",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Scunthorpe problem",
+   "wikidata": []
+  },
+  "Server-side request forgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Server-side request forgery</b> (<b>SSRF</b>) is a computer security vulnerability that enables an attacker to send requests from a vulnerable server to internal or external systems or the server itself. The vulnerability arises when server functionality can be manipulated to access or modify resources that are otherwise inaccessible. SSRF is listed among the most critical API security risks and is recognized as one of the most serious software weaknesses.",
+   "missing": false,
+   "qid": "Q56064107",
+   "redirects": {},
+   "title": "Server-side request forgery",
+   "wikidata": [
+    "SSRF"
+   ]
+  },
+  "Sign extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Sign extension</b> (sometimes abbreviated as <b>sext</b>, particularly in mnemonics) is the operation, in computer arithmetic, of increasing the number of bits of a binary number while preserving the number's sign (positive/negative) and value. This is done by appending digits to the most significant side of the number, following a procedure dependent on the particular signed number representation used.",
+   "missing": false,
+   "qid": "Q3273602",
+   "redirects": {
+    "Sign propagation": [],
+    "Sign-extend": [],
+    "Sign-extended": [],
+    "Sign-extension": [],
+    "Zero extension": [
+     "Redirects to sections"
+    ],
+    "Zext": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Sign extension",
+   "wikidata": []
+  },
+  "Soft error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In electronics and computing, a <b>soft error</b> is a type of error where a signal or datum is wrong. Errors may be caused by a defect, usually understood either to be a mistake in design or construction, or a broken component. A soft error is also a signal or datum which is wrong, but is not assumed to imply such a mistake or breakage. After observing a soft error, there is no implication that the system is any less reliable than before.  One cause of soft errors is single event upsets from cosmic rays.",
+   "missing": false,
+   "qid": "Q1658917",
+   "redirects": {
+    "Chip-level soft error": [
+     "Redirects to related topics"
+    ],
+    "Cosmic ray memory errors": [
+     "Redirects to sections",
+     "Redirects to subtopics",
+     "Redirects with possibilities"
+    ],
+    "Critical charge": [
+     "Redirects to sections"
+    ],
+    "Soft Error Rate": [],
+    "Soft error rate": [],
+    "System-level soft error": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Soft error",
+   "wikidata": []
+  },
+  "Software rot": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Software rot</b> (<b>bit rot</b>, <b>code rot</b>, <b>software erosion</b>, <b>software decay</b>, or <b>software entropy</b>) is the degradation, deterioration, or loss of the use or performance of software over time.",
+   "missing": false,
+   "qid": "Q2996135",
+   "redirects": {
+    "Code rot": [],
+    "Coderot": [],
+    "Software Entropy": [
+     "Redirects from other capitalisations"
+    ],
+    "Software decay": [],
+    "Software entrop": [],
+    "Software entropy": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Software erosion": []
+   },
+   "title": "Software rot",
+   "wikidata": [
+    "bit rot",
+    "code rot",
+    "software erosion",
+    "software decay",
+    "Software degradation"
+   ]
+  },
+  "Sorcerer's Apprentice syndrome": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Sorcerer's Apprentice syndrome</b> (<b>SAS</b>) is a network protocol flaw in the original versions of TFTP. It was named after Goethe's 1797 poem \"Der Zauberlehrling\" (popularized in the US by the \"Sorcerer's Apprentice\" segment of the 1940 animated film <i>Fantasia</i>), because the details of its operation closely resemble the disaster that befalls the sorcerer's apprentice: the problem resulted in an ever-growing replication of every packet in the transfer.",
+   "missing": false,
+   "qid": "Q7563355",
+   "redirects": {
+    "Sorcerer's Apprentice Syndrome": [
+     "Redirects from other capitalisations"
+    ],
+    "Sorcerer's Apprentice mode": [],
+    "Sorcerers Apprentice mode": [],
+    "Sorcerers apprentice mode": []
+   },
+   "title": "Sorcerer's Apprentice syndrome",
+   "wikidata": [
+    "SAS"
+   ]
+  },
+  "Stack buffer overflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software, a <b>stack buffer overflow</b> or <b>stack buffer overrun</b> occurs when a program writes to a memory address on the program's call stack outside of the intended data structure, which is usually a fixed-length buffer.\nStack buffer overflow bugs are caused when a program writes more data to a buffer located on the stack than what is actually allocated for that buffer. This almost always results in corruption of adjacent data on the stack, and in cases where the overflow was triggered by mistake, will often cause the program to crash or operate incorrectly. Stack buffer overflow is a type of the more general programming malfunction known as buffer overflow (or buffer overrun). Overfilling a buffer on the stack is more likely to derail program execution than overfilling a buffer on the heap because the stack contains the return addresses for all active function calls.",
+   "missing": false,
+   "qid": "Q1343128",
+   "redirects": {
+    "Smashing the stack": [],
+    "Stack based buffer overflow": [],
+    "Stack buffer overflows": [],
+    "Stack buffer overrun": [
+     "Redirects to related topics"
+    ],
+    "Stack canaries": [
+     "Redirects from plurals",
+     "Redirects to related topics"
+    ],
+    "Stack canary": [],
+    "Stack overflow exploit": [],
+    "Stack smashing": []
+   },
+   "title": "Stack buffer overflow",
+   "wikidata": [
+    "Stack-based Buffer Overflow",
+    "stack buffer overrun"
+   ]
+  },
+  "Stale pointer bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>stale pointer bug</b>, otherwise known as an <b>aliasing bug</b>, is a class of subtle programming errors that can arise in code that does dynamic memory allocation, especially via the malloc function or equivalent.",
+   "missing": false,
+   "qid": "Q7597225",
+   "redirects": {
+    "Aliasing bug": [],
+    "Stale pointer": []
+   },
+   "title": "Stale pointer bug",
+   "wikidata": [
+    "aliasing bug"
+   ]
+  },
+  "Syntax error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>syntax error</b> is a mismatch in the syntax of data input to a computer system that requires a specific syntax. For source code in a programming language, a compiler detects syntax errors before the software is run (at compile-time), whereas an interpreter detects syntax errors at run-time. A syntax error can occur based on syntax rules other than those defined by a programming language. For example, typing an invalid equation into a calculator (an interpreter) is a syntax error.",
+   "missing": false,
+   "qid": "Q1195374",
+   "redirects": {
+    "Parse error": [],
+    "Style error": [],
+    "Syntax Error": [],
+    "Syntax errors": [],
+    "SyntaxError: Invalid syntax": []
+   },
+   "title": "Syntax error",
+   "wikidata": []
+  },
+  "Tabnabbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Tabnabbing</b> is a computer exploit and phishing attack, which persuades users to submit their login details and passwords to popular websites by impersonating those sites and convincing the user that the site is genuine. The attack's name was coined in early 2010 by Aza Raskin, a security researcher and design expert. The attack takes advantage of user trust and inattention to detail in regard to tabs, and the ability of browsers to navigate across a page's origin in inactive tabs a long time after the page is loaded. Tabnabbing is different from most phishing attacks in that the user no longer remembers that a certain tab was the result of a link unrelated to the login page, because the fake login page is loaded in one of the long-lived open tabs in their browser.",
+   "missing": false,
+   "qid": "Q1136330",
+   "redirects": {
+    "Tabjacking": [],
+    "Tabnapping": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Tabnabbing",
+   "wikidata": [
+    "Use of Web Link to Untrusted Target with window.opener Access",
+    "CWE-1022"
+   ]
+  },
+  "Truncation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In mathematics and computer science, <b>truncation</b> is limiting the number of digits right of the decimal point.",
+   "missing": false,
+   "qid": "Q1080547",
+   "redirects": {
+    "Trunc": [],
+    "Trunc (command)": [],
+    "Truncate": [],
+    "Truncated": [
+     "Redirects from adjectives",
+     "Redirects from ambiguous terms",
+     "Redirects from verbs"
+    ],
+    "Truncating": [
+     "Redirects from gerunds"
+    ]
+   },
+   "title": "Truncation",
+   "wikidata": [
+    "trunc"
+   ]
+  },
+  "Uncontrolled format string": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Uncontrolled format string</b> is a type of code injection vulnerability discovered around 1989 that can be used in security exploits. Originally thought harmless, format string exploits can be used to crash a program or to execute harmful code. The problem stems from the use of unchecked user input as the format string parameter in certain C functions that perform formatting, such as <code>printf()</code>. A malicious user may use the <code>%s</code> and <code>%x</code> format tokens, among others, to print data from the call stack or possibly other locations in memory. One may also write arbitrary data to arbitrary locations using the <code>%n</code> format token, which commands <code>printf()</code> and similar functions to write the number of bytes formatted to an address stored on the stack.",
+   "missing": false,
+   "qid": "Q1133472",
+   "redirects": {
+    "Format string attack": [],
+    "Format string attacks": [
+     "Redirects from plurals"
+    ],
+    "Format string bug": [],
+    "Format string exploit": [],
+    "Format string vulnerabilities": [],
+    "Format string vulnerability": []
+   },
+   "title": "Uncontrolled format string",
+   "wikidata": [
+    "uncontrolled format string"
+   ]
+  },
+  "Uninitialized variable": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, an <b>uninitialized variable</b> is a variable that is declared but is not set to a definite known value before it is used. It will have <i>some</i> value, but not a predictable one. As such, it is a programming error and a common source of bugs in software.",
+   "missing": false,
+   "qid": "Q2912653",
+   "redirects": {
+    "Uninitialised memory": [
+     "Redirects to related topics"
+    ],
+    "Uninitialised variable": [
+     "Redirects to related topics"
+    ],
+    "Uninitialized memory": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Uninitialized variable",
+   "wikidata": []
+  },
+  "XML external entity attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>XML External Entity attack</b>, or simply <b>XXE attack</b>, is a type of attack against an application that parses XML input. This attack occurs when XML input containing a reference to an external entity is processed by a weakly configured XML parser. This attack may lead to the disclosure of confidential data, DoS attacks, server-side request forgery, port scanning from the perspective of the machine where the parser is located, and other system impacts.",
+   "missing": false,
+   "qid": "Q16947775",
+   "redirects": {
+    "XXE": [],
+    "XXE attack": [],
+    "XXE injection": []
+   },
+   "title": "XML external entity attack",
+   "wikidata": [
+    "XML External Entity, XXE",
+    "XXE attack"
+   ]
+  },
+  "Year 2000 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Year 2000 problem</b> (<b>Y2K</b>) was the potential for computer errors on the Gregorian calendar related to the formatting and storage of calendar data for dates in and after the year 2000. Many programs represented four-digit years with only the final two digits, e.g. 1985 as 85, making the year 2000 indistinguishable from 1900. This was believed to have the potential to bring down worldwide infrastructures for computer-reliant industries.",
+   "missing": false,
+   "qid": "Q218941",
+   "redirects": {
+    "19100": [],
+    "19:0": [],
+    "2000 time problem": [],
+    "2000 virus": [],
+    "Century date change": [],
+    "Decennium bug": [],
+    "January 1, 2000": [
+     "Redirects from dates",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Millenium Bug": [],
+    "Millenium bug": [
+     "Redirects from misspellings"
+    ],
+    "Millennium Bug": [],
+    "Millennium bug": [],
+    "Millennium computer bug": [],
+    "Y2.01K": [],
+    "Y2.01k": [],
+    "Y2K Bug": [],
+    "Y2K Problem": [],
+    "Y2K bug": [],
+    "Y2K bugfix": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Y2K compliant": [],
+    "Y2K computer bug": [],
+    "Y2K error": [],
+    "Y2K glitch": [],
+    "Y2K paranoia": [],
+    "Y2K problem": [
+     "Redirects from short names"
+    ],
+    "Y2K scare": [],
+    "Y2K+10": [],
+    "Y2K+10 bug": [],
+    "Y2K-Bug": [],
+    "Y2k bug": [],
+    "Y2k problem": [
+     "Redirects from abbreviations"
+    ],
+    "Y2k scare": [],
+    "Year 2,000 problem": [],
+    "Year 2000 Information and Readiness Disclosure Act": [],
+    "Year 2000 Problem": [
+     "Redirects from other capitalisations"
+    ],
+    "Year 2000 bug": [],
+    "Year 2010 problem": [],
+    "Ytwok": []
+   },
+   "title": "Year 2000 problem",
+   "wikidata": [
+    "Millennium bug",
+    "Y2K bug",
+    "Y2K problem",
+    "Year 2000 bug",
+    "Y2K"
+   ]
+  }
+ },
+ "names": {
+  "19100": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "19:0": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "2000 time problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "2000 virus": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "29 February 1900": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
+  },
+  "Auto incorrect": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cupertino effect"
+  },
+  "Blind SQL injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Bobby Tables": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Bobby Tables attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Broken character": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Broken characters": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "CLTE attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP request smuggling"
+  },
+  "CRLF attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP response splitting"
+  },
+  "CSS attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "CWE-1022": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CWE-113": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CWE-122": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CWE-400: Uncontrolled Resource Consumption": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CWE-444": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CWE-639": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CWE-90": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cannot divide by zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Cavespeak": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Century date change": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Clbuttic Mistake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "Clbuttic effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "Clickjack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from verbs"
+   ],
+   "redirect": true,
+   "to": "Clickjacking"
+  },
+  "Computer memory hacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Memory corruption"
+  },
+  "Cross Zone Scripting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "Cursorjacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clickjacking"
+  },
+  "Dangling reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Dangling pointer"
+  },
+  "Decennium bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Divide 0": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Divide by 0": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Divide by 0 error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Divide by zero error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Divide with zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Divided by 0": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Divided by 0 error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Divided by Zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Dividing by 0": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Division by zero error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Dot dot slash attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Path traversal attack"
+  },
+  "Double check locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-checked locking"
+  },
+  "Double checked locking pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-checked locking"
+  },
+  "Double-checked locking optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-checked locking"
+  },
+  "Evil regex": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ReDoS"
+  },
+  "Exponential entity expansion attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Billion laughs attack"
+  },
+  "FBI": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from initialisms",
+    "Redirects from moves",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Federal Bureau of Investigation"
+  },
+  "February 29, 1900": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
+  },
+  "GPS rollover": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GPS rollover 1999": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GPS rollover 2019": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GPS rollover 2038": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GPS week": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "GPS week number rollover"
+  },
+  "GPS week number": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "GPS week number rollover"
+  },
+  "Garbage character": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects to plurals"
+   ],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Garbage characters": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from English-language terms",
+    "Redirects from merges",
+    "Redirects to Japanese-language terms"
+   ],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Global Positioning System week number rollover": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HRM": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "HRM"
+  },
+  "HRS": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "HRS"
+  },
+  "Heap corruption": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Memory corruption"
+  },
+  "Heap exploit": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Heap overflow"
+  },
+  "Heap exploitation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Heap overflow"
+  },
+  "Horizontal Authorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Improper Limitation of a Pathname to a Restricted Directory": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Improper Neutralization of Input During Web Page Generation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Improper Restriction of Recursive Entity References in DTDs": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Improper Restriction of Rendered UI Layers or Frames": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Injection attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code injection"
+  },
+  "Injection flaw": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code injection"
+  },
+  "Injection flaws": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Code injection"
+  },
+  "Jailbreaking": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from gerunds"
+   ],
+   "redirect": true,
+   "to": "Jailbreak (disambiguation)"
+  },
+  "January 1, 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from dates",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Krakozyabry": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Krokozyabry": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Krähenfüße": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Lightweight Directory Access Protocol injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Little Bobby Tables": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Little Bobby Tables attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Maimunica": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Maymunitsa": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Millenium Bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Millennium computer bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Mojobake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Mousejacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clickjacking"
+  },
+  "Mozibake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Muttonhead Quail": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cupertino effect"
+  },
+  "OOB write": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Object injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "One over Zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Parametrized query": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Parse error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Syntax error"
+  },
+  "Path traversal vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Path traversal attack"
+  },
+  "Regular expression Denial of Service - ReDoS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ReDoS"
+  },
+  "Robert'); DROP TABLE Students;--": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Round-off": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Round-off error"
+  },
+  "Round-off errors": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Round-off error"
+  },
+  "S****horpe problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "S....horpe problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "SAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SAS"
+  },
+  "SQL inject": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "SQLIA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Sc***horpe problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "Sc**thorpe problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "Scoonthorpe Problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "Scunthorpe effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scunthorpe problem"
+  },
+  "Sinit": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "Smashing the stack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stack buffer overflow"
+  },
+  "Social jacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Clickjacking"
+  },
+  "Software degradation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Software entrop": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software rot"
+  },
+  "Sorcerers apprentice mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sorcerer's Apprentice syndrome"
+  },
+  "Sql insertion attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Stack canary": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stack buffer overflow"
+  },
+  "Stack overflow exploit": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stack buffer overflow"
+  },
+  "Stack smashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stack buffer overflow"
+  },
+  "Structured Query Language injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "SQL injection"
+  },
+  "Style error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Syntax error"
+  },
+  "SyntaxError: Invalid syntax": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Syntax error"
+  },
+  "TE.TE attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP request smuggling"
+  },
+  "TECL attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HTTP request smuggling"
+  },
+  "Taphacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clickjacking"
+  },
+  "Transmission of Private Resources into a New Sphere": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UI redressing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to subtopics"
+   ],
+   "redirect": true,
+   "to": "Clickjacking"
+  },
+  "URL hacking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UXSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "UXSS attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "Unintended Proxy or Intermediary": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Universal XSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "Universal cross-site scripting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "Use of Web Link to Untrusted Target with window.opener Access": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WNRO": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GPS week number rollover"
+  },
+  "Wild reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dangling pointer"
+  },
+  "X-site scripting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "XML External Entity, XXE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "XML entity expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "XXE injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "XML external entity attack"
+  },
+  "XXS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-site scripting"
+  },
+  "Y2.01k": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2.1K": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
+  },
+  "Y2K compliant": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K computer bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K glitch": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K paranoia": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K+10": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2K+10 bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Y2k scare": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Year 2000 Information and Readiness Disclosure Act": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Year 2010 problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Ytwok": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Year 2000 problem"
+  },
+  "Zero denominator": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "Zero division": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "aliasing bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Stale pointer bug"
+  },
+  "arithmetic underflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Arithmetic underflow"
+  },
+  "code injection vulnerability": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "code rot": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software rot"
+  },
+  "dangling references": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "deadly embrace": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Deadly Embrace"
+  },
+  "dividing by zero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "division by 0": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Division by zero"
+  },
+  "dot-dot-slash": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "double-checked locking optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Double-checked locking"
+  },
+  "fd leak": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "heap overrun": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Heap overflow"
+  },
+  "heap smashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "insecure deserialization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "leap day bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Leap year problem"
+  },
+  "logic bug": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "or 1==1--": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "regular expression denial of service": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ReDoS"
+  },
+  "reverse tabnabbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "semantic error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Logic error"
+  },
+  "software decay": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software rot"
+  },
+  "software entropy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Software rot"
+  },
+  "software erosion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Software rot"
+  },
+  "stack buffer overrun": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Stack buffer overflow"
+  },
+  "terminal escape injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "typographical error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Typographical error"
+  },
+  "unhandled exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Exception handling"
+  },
+  "uninitialised variable": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Uninitialized variable"
+  },
+  "user interface redress attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "wild references": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "z-buffer fighting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Кракозя́бры": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from Russian-language terms",
+    "Redirects to undetermined-language terms"
+   ],
+   "redirect": true,
+   "to": "Mojibake"
+  },
+  "文字化け": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from Japanese-language terms",
+    "Redirects to undetermined-language terms"
+   ],
+   "redirect": true,
+   "to": "Mojibake"
+  }
+ }
+}

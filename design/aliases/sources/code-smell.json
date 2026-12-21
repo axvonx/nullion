@@ -1,0 +1,1163 @@
+{
+ "articles": {
+  "Abstraction inversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, <b>abstraction inversion</b> is an anti-pattern arising when users of a construct need functions implemented within it but not exposed by its interface. The result is that the users re-implement the required functions in terms of the interface, which in its turn uses the internal implementation of the same functions. This may result in implementing lower-level features in terms of higher-level ones, thus the term 'abstraction inversion'.",
+   "missing": false,
+   "qid": "Q678806",
+   "redirects": {},
+   "title": "Abstraction inversion",
+   "wikidata": []
+  },
+  "Action at a distance (computer programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Action at a distance</b> is an anti-pattern in computer science in which behavior in one part of a program varies wildly based on difficult or impossible to identify operations in another part of the program.",
+   "missing": false,
+   "qid": "Q3631502",
+   "redirects": {
+    "Action at a distance (computer science)": [],
+    "Action at a distance pattern": [],
+    "Action at distance (computer science)": []
+   },
+   "title": "Action at a distance (computer programming)",
+   "wikidata": []
+  },
+  "Analysis paralysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Analysis paralysis</b> (or <b>paralysis by analysis</b>) is a state of an individual or a group in which excessive analysis of a situation causes forward motion or decision-making to become paralyzed, meaning that no solution or course of action is decided upon within a natural time frame. It is one of the results caused by overanalyzing or overthinking a situation. A situation may be deemed too complicated and a decision is never made, or made much too late, due to anxiety that a potentially larger problem may arise. A person may desire a perfect solution but may fear making a decision that could result in error while on the way to a better solution. Equally, a person may hold that a superior solution is a short step away and stall in its endless pursuit with no concept of diminishing returns. On the opposite end of the time spectrum is the phrase <b>extinct by instinct</b>, which is making a fatal decision based on hasty judgment or a gut reaction.",
+   "missing": false,
+   "qid": "Q4751112",
+   "redirects": {
+    "Extinct by instinct": [
+     "Redirects from related words"
+    ],
+    "Hamlet syndrome": [],
+    "Over-think": [],
+    "Over-thinking": [],
+    "Overthink": [],
+    "Overthinker": [
+     "Redirects from common nouns"
+    ],
+    "Overthinking": [],
+    "Paralysis by analysis": [
+     "Redirects from synonyms"
+    ],
+    "Paralysis of analysis": [
+     "Redirects from alternative names"
+    ],
+    "Thinking too much": []
+   },
+   "title": "Analysis paralysis",
+   "wikidata": [
+    "paralysis by analysis",
+    "overthinking"
+   ]
+  },
+  "Anemic domain model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>anemic domain model</b> is described as a programming anti-pattern where the domain objects contain little or no business logic like validations, calculations, rules, and so forth. The business logic is thus baked into the architecture of the program itself, making refactoring and maintenance more difficult and time-consuming.",
+   "missing": false,
+   "qid": "Q4761652",
+   "redirects": {
+    "Anemic Domain Model": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Anemic domain model",
+   "wikidata": []
+  },
+  "Big ball of mud": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Spaghetti code</b> is computer source code with convoluted control flow, with statements directing program execution without structure, instead resembling cooked spaghetti, twisted and tangled.\nThe code tends to be hard to understand or maintain.",
+   "missing": false,
+   "qid": "Q1047561",
+   "redirects": {
+    "Big Ball of Mud": [
+     "Redirects to sections"
+    ],
+    "Big ball of mud": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Lasagna code": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Lasagne code": [],
+    "Ravioli code": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Spagetti code": [],
+    "Spaghetti coder": [
+     "Redirects from related words"
+    ],
+    "Spaghetti programming": [],
+    "Spaghetti-code": []
+   },
+   "title": "Spaghetti code",
+   "wikidata": [
+    "spaghetti program"
+   ]
+  },
+  "Boat anchor (metaphor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In amateur radio and computing, a <b>boat anchor</b> or <b>boatanchor</b> is something obsolete, useless, and cumbersome – so-called because metaphorically its only productive use is to be thrown into the water as a boat mooring. Terms such as <b>brick</b>,<b> doorstop</b>, and <b>paperweight</b> are similar.",
+   "missing": false,
+   "qid": "Q4931503",
+   "redirects": {
+    "Boat anchor (computer science)": [],
+    "Boatanchor": []
+   },
+   "title": "Boat anchor (metaphor)",
+   "wikidata": []
+  },
+  "Busy waiting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science and software engineering, <b>busy-waiting</b>, <b>busy-looping</b> or <b>spinning</b> is a technique in which a process repeatedly checks to see if a condition is true, such as whether keyboard input or a lock is available. Spinning can also be used to generate an arbitrary time delay, a technique that was necessary on systems that lacked a method of waiting a specific length of time. Processor speeds vary greatly from computer to computer, especially as some processors are designed to dynamically adjust speed based on current workload. Consequently, spinning as a time-delay technique can produce inconsistent or even unpredictable results on different systems unless code is included to determine the time a processor takes to execute a \"do nothing\" loop, or the looping code explicitly checks a real-time clock.",
+   "missing": false,
+   "qid": "Q423003",
+   "redirects": {
+    "Busy loop": [],
+    "Busy spin": [],
+    "Busy wait": [],
+    "Busy wait loop": [],
+    "Busy wait loops": [],
+    "Busy-loop": [],
+    "Busy-wait": [],
+    "Busy-wait loop": [],
+    "Busy-wait loops": [],
+    "Busy-waiting": []
+   },
+   "title": "Busy waiting",
+   "wikidata": [
+    "busy-wait",
+    "busy loop",
+    "busy looping",
+    "spinning"
+   ]
+  },
+  "Call super": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Call super</b> is a code smell or anti-pattern of some object-oriented programming languages. Call super is a design pattern in which a particular class stipulates that in a derived subclass, the user is required to override a method and call back the overridden function itself at a particular point. The overridden method may be intentionally incomplete, and reliant on the overriding method to augment its functionality in a prescribed manner. However, the fact that the language itself may not be able to enforce all conditions prescribed on this call is what makes this an anti-pattern.",
+   "missing": false,
+   "qid": "Q5021671",
+   "redirects": {
+    "CallSuper": []
+   },
+   "title": "Call super",
+   "wikidata": []
+  },
+  "Cargo cult programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Cargo cult programming</b> is a style of computer programming characterized by the ritual inclusion of code or program structures that serve no real purpose. Cargo cult programming is symptomatic of a programmer not understanding either a bug they were attempting to solve or the apparent solution (compare shotgun debugging, deep magic). The term <i>cargo cult programmer</i> may apply when anyone inexperienced with the problem at hand copies some program code from one place to another with little understanding of how it works or whether it is required.",
+   "missing": false,
+   "qid": "Q1027351",
+   "redirects": {
+    "Cargo Cult Programming": [],
+    "Cargo cult software engineering": [],
+    "Cargo-cult programming": []
+   },
+   "title": "Cargo cult programming",
+   "wikidata": []
+  },
+  "Constant interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In the Java programming language, the <b>constant interface</b> pattern describes the use of an interface solely to define constants, and having classes implement that interface in order to achieve convenient syntactic access to those constants. Inside an interface, a field is implicitly of <code class=\"mw-highlight mw-highlight-lang-java mw-content-ltr\" dir=\"ltr\"><span>public</span></code> access, <code class=\"mw-highlight mw-highlight-lang-java mw-content-ltr\" dir=\"ltr\"><span>static</span></code>, and <code class=\"mw-highlight mw-highlight-lang-java mw-content-ltr\" dir=\"ltr\"><span>final</span></code> (un-reassignable).",
+   "missing": false,
+   "qid": "Q5163653",
+   "redirects": {},
+   "title": "Constant interface",
+   "wikidata": []
+  },
+  "Continuous obsolescence": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Continuous obsolescence</b> or <b>perpetual revolution</b> is a phenomenon where industry trends, or other items that do not immediately correspond to technical needs, mandate a continual readaptation of a system. Such work does not increase the usefulness of the system, but is required for the system to continue fulfilling its functions.",
+   "missing": false,
+   "qid": "Q5165496",
+   "redirects": {},
+   "title": "Continuous obsolescence",
+   "wikidata": []
+  },
+  "Database-as-IPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, <b>Database-as-IPC</b> may be considered an anti-pattern where a disk persisted table in a database is used as the message queue store for routine inter-process communication (IPC) or subscribed data processing. If database performance is of concern, alternatives include sockets, network socket, or message queue.",
+   "missing": false,
+   "qid": "Q5227377",
+   "redirects": {},
+   "title": "Database-as-IPC",
+   "wikidata": []
+  },
+  "Dead code": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The term <b>dead code</b> has multiple definitions. Some use the term to refer to code (i.e. instructions in memory) which can never be executed at run-time.\nIn some areas of computer programming, <b>dead code</b> is a section in the source code of a program which is executed but whose result is never used in any other computation. The execution of dead code wastes computation time and memory.",
+   "missing": false,
+   "qid": "Q1770035",
+   "redirects": {
+    "Dead Code": [
+     "Redirects from other capitalisations"
+    ],
+    "Useless code": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Dead code",
+   "wikidata": [
+    "DCE",
+    "Dead Code"
+   ]
+  },
+  "Error hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, <b>error hiding</b> (or <b>error swallowing</b>) is the practice of catching an error or exception, and then continuing without logging, processing, or reporting the error to other parts of the software. Handling errors in this manner is considered bad practice and an anti-pattern in computer programming. In languages with exception handling support, this practice is called <b>exception swallowing</b>.",
+   "missing": false,
+   "qid": "Q5395713",
+   "redirects": {
+    "Exception swallowing": []
+   },
+   "title": "Error hiding",
+   "wikidata": [
+    "error swallowing",
+    "exception hiding",
+    "exception swallowing",
+    "swallowing an error",
+    "swallowing an exception"
+   ]
+  },
+  "Global variable": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>global variable</b> is a variable with global scope, meaning that it is visible (hence accessible) throughout the program, unless shadowed. The set of all global variables is known as the <i>global environment</i> or <i>global state</i>. In compiled languages, global variables are generally static variables, whose extent (lifetime) is the entire runtime of the program, though in interpreted languages (including command-line interpreters), global variables are generally dynamically allocated when declared, since they are not known ahead of time.",
+   "missing": false,
+   "qid": "Q1143344",
+   "redirects": {
+    "Common data": [],
+    "Comparison of programming languages (global variables)": [
+     "Redirects to sections"
+    ],
+    "Global environment": [],
+    "Global state (computing)": [],
+    "Global variables": [],
+    "Superglobals": []
+   },
+   "title": "Global variable",
+   "wikidata": [
+    "variable with global scope"
+   ]
+  },
+  "God object": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In object-oriented programming, a <b>god object</b> (sometimes also called an <b>omniscient</b> or <b>all-knowing object</b>) is an object that references a large number of distinct types, has too many unrelated or uncategorized methods, or some combination of both. The god object is an example of an anti-pattern and a code smell.",
+   "missing": false,
+   "qid": "Q1533624",
+   "redirects": {
+    "AECB (computing)": [],
+    "God class": [],
+    "God file": [],
+    "Monotheistic Object": []
+   },
+   "title": "God object",
+   "wikidata": []
+  },
+  "Golden hammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>law of the instrument</b>, <b>law of the hammer</b>, <b>Maslow's hammer</b>, or <b>golden hammer</b> is a cognitive bias that involves an over-reliance on a familiar tool. Abraham Maslow wrote in 1966, \"it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail.\"",
+   "missing": false,
+   "qid": "Q182490",
+   "redirects": {
+    "Birmingham screwdriver": [
+     "Redirects from colloquial names"
+    ],
+    "Golden Hammer": [
+     "Redirects from alternative names",
+     "Redirects from other capitalisations"
+    ],
+    "Golden hammer": [
+     "Redirects from alternative names"
+    ],
+    "Golden hammers": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "If all you have is a hammer, everything looks like a nail": [],
+    "Law of the hammer": [
+     "Redirects from alternative names"
+    ],
+    "Man with a hammer": [
+     "Redirects from related words"
+    ],
+    "Man-with-a-hammer syndrome": [
+     "Redirects from alternative names"
+    ],
+    "Maslow's hammer": [
+     "Redirects from eponyms"
+    ]
+   },
+   "title": "Law of the instrument",
+   "wikidata": [
+    "law of the hammer",
+    "Baruch's Observation",
+    "Maslow's hammer",
+    "Maslow's gavel",
+    "golden hammer"
+   ]
+  },
+  "Hard coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Hard coding</b> is the software development practice of embedding data directly into the source code of a program or other executable object, as opposed to obtaining the data from external sources or generating it at runtime.",
+   "missing": false,
+   "qid": "Q2111125",
+   "redirects": {
+    "Hard code": [],
+    "Hard coded": [
+     "Redirects from adjectives"
+    ],
+    "Hard coded value": [],
+    "Hard coded values": [],
+    "Hard-coded": [
+     "Redirects from adjectives"
+    ],
+    "Hard-coded value": [],
+    "Hard-coded values": [],
+    "Hard-coding": [
+     "Redirects from alternative spellings"
+    ],
+    "Hardcode": [],
+    "Hardcoded": [
+     "Redirects from adjectives",
+     "Redirects from verbs"
+    ],
+    "Hardcoded value": [],
+    "Hardcoded values": [],
+    "Hardcoding": [],
+    "Soft coding": [
+     "Redirects from antonyms",
+     "Redirects to sections"
+    ],
+    "Softcoding": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Hard coding",
+   "wikidata": [
+    "hardcoding",
+    "hard-coding",
+    "hard-coded",
+    "hard coded",
+    "hard code"
+   ]
+  },
+  "Inner-platform effect": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>inner-platform effect</b> is the tendency of software architects to create a system so customizable as to become a replica, and often a poor replica, of the software development platform they are using. This is generally inefficient and such systems are often considered to be examples of an anti-pattern.",
+   "missing": false,
+   "qid": "Q6035312",
+   "redirects": {
+    "Inner platform": [],
+    "Inner platform effect": [],
+    "Inner-Platform Effect": [
+     "Redirects from other capitalisations"
+    ],
+    "The Inner-Platform Effect": []
+   },
+   "title": "Inner-platform effect",
+   "wikidata": []
+  },
+  "Interface bloat": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Interface bloat</b> is a phenomenon in software design where an interface incorporates too many (often unnecessary) operations or elements, causing issues such as difficulty navigating and usability.",
+   "missing": false,
+   "qid": "Q6046285",
+   "redirects": {},
+   "title": "Interface bloat",
+   "wikidata": [
+    "fat interfaces"
+   ]
+  },
+  "Lava flow (programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming jargon, <b>lava flow</b> is an anti-pattern that occurs when computer source code written under sub-optimal conditions is deployed into a production environment and subsequently expanded upon while still in a developmental state. The term derives from the natural occurrence of lava which, once cooled, solidifies into rock that is difficult to remove. Similarly, such code becomes difficult to refactor or replace due to dependencies that arise over time, necessitating the maintenance of backward compatibility with the original, incomplete design.",
+   "missing": false,
+   "qid": "Q6502226",
+   "redirects": {},
+   "title": "Lava flow (programming)",
+   "wikidata": []
+  },
+  "Magic number (programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>magic number</b> or <b>magic constant</b> is a numeric literal in source code whose meaning is unclear to the reader. The term is also used outside of programming to refer to a number whose meaning is not obvious without additional knowledge — for example, some file formats are identified by an embedded magic number in the file <span role=\"note\">(see list of file signatures</span>). Also, a number that is relatively uniquely associated with a particular concept, such as a universally unique identifier, might be classified as a magic number.",
+   "missing": false,
+   "qid": "Q284099",
+   "redirects": {
+    "0xA5A5A5A5": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xABABABAB": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xABADBABE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xABADCAFE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xBAADF00D": [
+     "Redirects from merges"
+    ],
+    "0xC0DEDBAD": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xCACACACA": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xCAFEBABE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xCCCCCCCC": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xCDCDCDCD": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xCEFAEDFE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xDDDDDDDD": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xDEADBABE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xDEADBEEF": [
+     "Redirects from merges",
+     "Redirects from moves",
+     "Redirects to list entries"
+    ],
+    "0xDEADC0DE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xDEADCACA": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xDEADDADA": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xDEADDEAD": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xDEADF00D": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xEBEBEBEB": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xFACADE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xFADEDEAD": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xFDFDFDFD": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xFEE1DEAD": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xFEEDBABE": [
+     "Redirects from merges"
+    ],
+    "0xFEEDFACE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xFEEEFEEE": [
+     "Redirects from merges",
+     "Redirects to embedded anchors"
+    ],
+    "0xdeadbeef": [
+     "Redirects to list entries"
+    ],
+    "0xdeadc0de": [
+     "Redirects to embedded anchors"
+    ],
+    "3735928559": [
+     "Redirects from numerals"
+    ],
+    "CAFEBABE": [
+     "Redirects from related words",
+     "Redirects to embedded anchors"
+    ],
+    "DEADC0DE": [
+     "Redirects to embedded anchors"
+    ],
+    "Deadc0de": [
+     "Redirects to embedded anchors"
+    ],
+    "FEEEFEEE": [
+     "Redirects to embedded anchors"
+    ],
+    "Feeefeee": [
+     "Redirects to embedded anchors"
+    ],
+    "Magic byte": [],
+    "Magic debug values": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Magic number (programming)",
+   "wikidata": [
+    "file format identification pattern",
+    "file signature",
+    "file format signature",
+    "format signature"
+   ]
+  },
+  "Magic pushbutton": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>magic pushbutton</b> is a common anti-pattern in graphical user interfaces.",
+   "missing": false,
+   "qid": "Q4274006",
+   "redirects": {},
+   "title": "Magic pushbutton",
+   "wikidata": []
+  },
+  "Magic string": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>magic string</b> is an input that a programmer believes will never come externally and which activates otherwise hidden functionality. A user of this program would likely provide input that gives an expected response in most situations. However, if the user does in fact innocently (unintentionally) provide the pre-defined input, invoking the internal functionality, the program response is often quite unexpected to the user (thus appearing \"magical\").",
+   "missing": false,
+   "qid": "Q10374365",
+   "redirects": {
+    "Magic string (programming)": []
+   },
+   "title": "Magic string",
+   "wikidata": []
+  },
+  "Mock trainwreck": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, the term <b>Mock Trainwreck</b> refers to the difficulty of mocking a deeply nested model structure. Mocking is the creation of mock objects which can be used to mimic the behavior of real objects, often because it is hard to test with the real objects.  A trainwreck is multiple levels of method calls (called a chain), which each return objects upon which new methods can be called.  Deeply nested models go against the Law of Demeter because the property's property must be accessed. The Law of Demeter, also known as the <b>principle of least knowledge</b>, is a design guideline to promote loose coupling of data structures that are not closely related, and thus should probably not be coupled together.  In addition, this level of coupling can be considered an inappropriate intimacy code smell.",
+   "missing": false,
+   "qid": "Q30590746",
+   "redirects": {},
+   "title": "Mock trainwreck",
+   "wikidata": []
+  },
+  "Object orgy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, an <b>object orgy</b> is a situation in which objects are insufficiently encapsulated via information hiding, allowing unrestricted access to their internals. This is a common failure (or anti-pattern) in object-oriented design or object-oriented programming, and it can lead to increased maintenance needs and problems, and even unmaintainable complexity.",
+   "missing": false,
+   "qid": "Q7075062",
+   "redirects": {},
+   "title": "Object orgy",
+   "wikidata": []
+  },
+  "Poltergeist (computer programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>poltergeist</b> (or <b>gypsy wagon</b>) is a short-lived, typically stateless object used to perform initialization or to invoke methods in another, more permanent class. It is considered an anti-pattern. The original definition is by Michael Akroyd at the 1996 Object World West Conference:",
+   "missing": false,
+   "qid": "Q7226038",
+   "redirects": {
+    "Poltergeist (computer science)": []
+   },
+   "title": "Poltergeist (computer programming)",
+   "wikidata": [
+    "gypsy wagon"
+   ]
+  },
+  "Reinventing the wheel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "To <b>reinvent the wheel</b> is to attempt to duplicate—most likely with inferior results—a basic method that has already previously been created or optimized by others.  The inspiration for this idiomatic metaphor is that the wheel is an ancient archetype of human ingenuity (one so profound that it continues to underlie much of modern technology).  As it has already been invented and is not considered to have any inherent flaws, an attempt to reinvent it would add no value to it and be a waste of time, diverting the investigator's resources from possibly more worthy goals.",
+   "missing": false,
+   "qid": "Q2738807",
+   "redirects": {
+    "Inventing the wheel": [],
+    "Re-inventing the wheel": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Re-invention of the wheel": [],
+    "Reinvent the wheel": [],
+    "Reinventing the Square Wheel": [
+     "Redirects from other capitalisations"
+    ],
+    "Reinventing the Wheel": [],
+    "Reinventing the square wheel": [],
+    "Reinvention of the wheel": []
+   },
+   "title": "Reinventing the wheel",
+   "wikidata": []
+  },
+  "Sequential coupling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In object-oriented programming, <b>sequential coupling</b> (also known as <b>temporal coupling</b>) is a form of  coupling where a class requires its methods to be called in a particular sequence.  This may be an anti-pattern, depending on context.",
+   "missing": false,
+   "qid": "Q7452503",
+   "redirects": {
+    "Sequential Coupling": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Sequential coupling",
+   "wikidata": []
+  },
+  "Shotgun surgery": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software development, <b>shotgun surgery</b> is an anti-pattern which occurs when a developer adds features to an application codebase in multiple places, rather than implementing the desired functionality in a single place to make it reusable.",
+   "missing": false,
+   "qid": "Q7502519",
+   "redirects": {},
+   "title": "Shotgun surgery",
+   "wikidata": []
+  },
+  "Spaghetti code": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Spaghetti code</b> is computer source code with convoluted control flow, with statements directing program execution without structure, instead resembling cooked spaghetti, twisted and tangled.\nThe code tends to be hard to understand or maintain.",
+   "missing": false,
+   "qid": "Q1047561",
+   "redirects": {
+    "Big Ball of Mud": [
+     "Redirects to sections"
+    ],
+    "Big ball of mud": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Lasagna code": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Lasagne code": [],
+    "Ravioli code": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Spagetti code": [],
+    "Spaghetti coder": [
+     "Redirects from related words"
+    ],
+    "Spaghetti programming": [],
+    "Spaghetti-code": []
+   },
+   "title": "Spaghetti code",
+   "wikidata": [
+    "spaghetti program"
+   ]
+  },
+  "Stovepipe system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In engineering and computing, <b>\"stovepipe system\"</b> is a pejorative term for a system that has the potential to share data or functionality with other systems but which does not do so. The term evokes the image of stovepipes rising above buildings, each functioning individually. A simple example of a stovepipe system is one that implements its own user IDs and passwords, instead of relying on a common user ID and password shared with other systems.",
+   "missing": false,
+   "qid": "Q7620639",
+   "redirects": {},
+   "title": "Stovepipe system",
+   "wikidata": [
+    "data silo"
+   ]
+  },
+  "Yo-yo problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software development, the <b>yo-yo problem</b> is an anti-pattern that occurs when a programmer has to read and understand a program whose inheritance graph is so long and complicated that the programmer has to keep flipping between many different class definitions in order to follow the control flow of the program.  It is most often seen in the context of object-oriented programming. The term comes from comparing the bouncing attention of the programmer to the up-down movement of a toy yo-yo. Taenzer, Ganti, and Podar described the problem by name, explaining: \"Often we get the feeling of riding a yoyo when we try to understand one of these message trees.\"",
+   "missing": false,
+   "qid": "Q8054108",
+   "redirects": {},
+   "title": "Yo-yo problem",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "0xBAADF00D": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Magic number (programming)"
+  },
+  "0xFEEDBABE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Magic number (programming)"
+  },
+  "3735928559": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from numerals"
+   ],
+   "redirect": true,
+   "to": "Magic number (programming)"
+  },
+  "AECB": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "AECB"
+  },
+  "Action at a distance pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Action at a distance (computer programming)"
+  },
+  "Action at distance": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Action at a distance"
+  },
+  "Baruch's Observation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Birmingham screwdriver": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from colloquial names"
+   ],
+   "redirect": true,
+   "to": "Law of the instrument"
+  },
+  "Busy spin": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Busy waiting"
+  },
+  "Busy-wait loop": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Busy waiting"
+  },
+  "Busy-wait loops": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Busy waiting"
+  },
+  "Cargo cult software engineering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cargo cult programming"
+  },
+  "DCE": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "DCE"
+  },
+  "God file": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "God object"
+  },
+  "Hamlet syndrome": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Analysis paralysis"
+  },
+  "Hard coded values": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hard coding"
+  },
+  "Hardcoded value": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hard coding"
+  },
+  "If all you have is a hammer, everything looks like a nail": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Law of the instrument"
+  },
+  "Inner platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inner-platform effect"
+  },
+  "Inventing the wheel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinventing the wheel"
+  },
+  "Magic byte": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Magic number (programming)"
+  },
+  "Man-with-a-hammer syndrome": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Law of the instrument"
+  },
+  "Maslow's gavel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Maslow's hammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from eponyms"
+   ],
+   "redirect": true,
+   "to": "Law of the instrument"
+  },
+  "Monotheistic Object": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "God object"
+  },
+  "Overthink": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Analysis paralysis"
+  },
+  "Overthinker": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from common nouns"
+   ],
+   "redirect": true,
+   "to": "Analysis paralysis"
+  },
+  "Paralysis of analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Analysis paralysis"
+  },
+  "Reinvention of the wheel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reinventing the wheel"
+  },
+  "Softcoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Hard coding"
+  },
+  "Spagetti code": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spaghetti code"
+  },
+  "Spaghetti programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Spaghetti code"
+  },
+  "Thinking too much": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Analysis paralysis"
+  },
+  "all-knowing object": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ball of mud": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "busy loop": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Busy waiting"
+  },
+  "busy-looping": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "busy-wait": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Busy waiting"
+  },
+  "data silo": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Information silo"
+  },
+  "error swallowing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "exception hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "exception swallowing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Error hiding"
+  },
+  "extinct by instinct": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Analysis paralysis"
+  },
+  "file format identification pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "file format signature": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "file signature": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "File signature"
+  },
+  "format signature": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gypsy wagon": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Vardo (Romani wagon)"
+  },
+  "hard-coded": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from adjectives"
+   ],
+   "redirect": true,
+   "to": "Hard coding"
+  },
+  "law of the hammer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Law of the instrument"
+  },
+  "magic constant": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Magic constant"
+  },
+  "overthinking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Analysis paralysis"
+  },
+  "perpetual revolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Permanent revolution"
+  },
+  "premature optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Program optimization"
+  },
+  "principle of least knowledge": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Law of Demeter"
+  },
+  "spaghetti SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "spaghetti program": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "swallowing an error": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "swallowing an exception": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

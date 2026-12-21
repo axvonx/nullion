@@ -4,7 +4,7 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 
 ## Off-by-one
 - LRU | Least Recently Used | lru_cache (auto)
-- FIFO | First In First Out (auto)
+- FIFO | First In First Out | FIFO queuing | FCFS (auto)
 
 ## Works on my machine
 
@@ -34,14 +34,14 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - BRRIP | Bimodal RRIP (auto)
 - DRRIP | Dynamic RRIP (auto)
 - FBR | Frequency-Based Replacement (auto)
-- GClock (auto)
+- GClock | Generalized CLOCK (auto)
 - CACHEUS (auto)
 - LRB | Learning Relaxed Belady (auto)
 - ACME | Adaptive Caching using Multiple Experts (auto)
-- EELRU (auto)
+- EELRU | Early Eviction LRU (auto)
 - S3-FIFO (auto)
 - BIP | Bimodal Insertion Policy (auto)
-- LIP (auto)
+- LIP | LRU Insertion Policy (auto)
 - PDP | Protecting Distance based Policy (auto)
 - SDBP | Sampling Dead Block Prediction (auto)
 - SHiP | Signature-based Hit Predictor (auto)

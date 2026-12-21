@@ -1,0 +1,2035 @@
+{
+ "articles": {
+  "Action–domain–responder": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Action–domain–responder</b> (<b>ADR</b>) is a software architectural pattern that was proposed by Paul M. Jones as a refinement of Model–view–controller (MVC) that is better suited for web applications. ADR was devised to match the request-response flow of HTTP communications more closely than MVC, which was originally designed for desktop software applications. Similar to MVC, the pattern is divided into three parts.",
+   "missing": false,
+   "qid": "Q30682515",
+   "redirects": {
+    "Action-Domain-Responder": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Action-domain-responder": [
+     "Redirects from modifications"
+    ],
+    "Action–Domain–Responder": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Action–domain–responder",
+   "wikidata": []
+  },
+  "Actor model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>actor model</b> in computer science is a mathematical model of concurrent computation that treats an <i>actor</i> as the basic building block of concurrent computation. In response to a message it receives, an actor can: make local decisions, create more actors, send more messages, and determine how to respond to the next message received. Actors may modify their own private state, but can only affect each other indirectly through messaging (removing the need for lock-based synchronization).",
+   "missing": false,
+   "qid": "Q344524",
+   "redirects": {
+    "Actor (computer science)": [],
+    "Actor (programming)": [],
+    "Actor model (computer science)": [],
+    "Actor modeling": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Actor paradigm": [
+     "Redirects from alternative names"
+    ],
+    "Actor system": [],
+    "ActorFoundry": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Actors (concurrency)": [],
+    "List of actor programming languages": [
+     "Redirects with possibilities"
+    ],
+    "Unbounded nondeterminism controversy": []
+   },
+   "title": "Actor model",
+   "wikidata": []
+  },
+  "Blackboard system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>blackboard system</b> is an artificial intelligence approach based on the blackboard architectural model, where a common knowledge base, the \"blackboard\", is iteratively updated by a diverse group of specialist knowledge sources, starting with a problem specification and ending with a solution.  Each knowledge source updates the blackboard with a partial solution when its internal constraints match the blackboard state.  In this way, the specialists work together to solve the problem.  The blackboard model was originally designed as a way to handle complex, ill-defined problems, where the solution is the sum of its parts.",
+   "missing": false,
+   "qid": "Q1753023",
+   "redirects": {
+    "Blackboard (computing)": [],
+    "Blackboard Metaphor": [],
+    "Blackboard metaphor": [],
+    "Blackboard model": []
+   },
+   "title": "Blackboard system",
+   "wikidata": []
+  },
+  "Broker pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>broker pattern</b> is an architectural pattern that can be used to structure distributed software systems with decoupled components that interact by remote procedure calls. A broker component is responsible for coordinating communication, such as forwarding requests, as well as transmitting results and exceptions.",
+   "missing": false,
+   "qid": "Q3645255",
+   "redirects": {
+    "Broker Pattern": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Broker pattern",
+   "wikidata": [
+    "broker"
+   ]
+  },
+  "Client–server model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>client–server model</b> is a form of messaging pattern in a distributed application structure that partitions tasks or workloads between the providers of a resource or service, called servers, and service requesters, called clients. Often clients and servers communicate over a computer network on separate hardware, but both client and server may be on the same device. A server host  runs one or more server programs, which share their resources with clients. A client usually does not share its computing resources, but it requests content or service from a server and may share its own content as part of the request. Clients, therefore, initiate communication sessions with servers, which await incoming requests.\nExamples of computer applications that use the client–server model are email, network printing, and the World Wide Web.",
+   "missing": false,
+   "qid": "Q146813",
+   "redirects": {
+    "2-tier": [],
+    "2-tier architecture": [],
+    "Client server": [],
+    "Client server architecture": [],
+    "Client server communication": [],
+    "Client side": [],
+    "Client-Server": [
+     "Redirects from other capitalisations"
+    ],
+    "Client-Server Architecture": [],
+    "Client-Server Model": [],
+    "Client-Side": [],
+    "Client-server": [
+     "Redirects from short names"
+    ],
+    "Client-server architecture": [],
+    "Client-server communication": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Client-server computing": [],
+    "Client-server model": [
+     "Redirects from modifications"
+    ],
+    "Client-server programming": [],
+    "Client-server protocol": [],
+    "Client-server system": [],
+    "Client-side": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects with possibilities"
+    ],
+    "Client/Server Architecture": [],
+    "Client/server": [],
+    "Client/server architecture": [],
+    "Client/server computing": [],
+    "Client/server environment": [],
+    "Client/server network": [],
+    "Client/server principle": [],
+    "Client/server protocol": [],
+    "Clientside": [
+     "Redirects from modifications"
+    ],
+    "Client–server": [
+     "Redirects from short names"
+    ],
+    "Client–server architecture": [],
+    "Client–server communication": [],
+    "Client–server computing": [],
+    "Server side": [],
+    "Server-Side": [
+     "Redirects from other capitalisations"
+    ],
+    "Server-client architecture": [],
+    "Server-client model": [],
+    "Server-side": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects with possibilities"
+    ],
+    "Serverside": [
+     "Redirects from modifications"
+    ],
+    "Server–client architecture": []
+   },
+   "title": "Client–server model",
+   "wikidata": [
+    "client-server relationship",
+    "C/S",
+    "Online Systems",
+    "client–server model",
+    "client/server",
+    "client–server architecture",
+    "client–server"
+   ]
+  },
+  "Command Query Responsibility Segregation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In modern enterprise systems, increasing architectural complexity has introduced significant challenges related to scalability, maintainability, and runtime performance. Implementations of <b>Command Query Responsibility Segregation</b> (<b>CQRS</b>) and event-driven designs frequently integrate core business logic with cross-cutting concerns such as logging, retry policies, and audit propagation. This combination can lead to tightly coupled components, reducing modularity and complicating long-term evolution.",
+   "missing": false,
+   "qid": "Q17346887",
+   "redirects": {
+    "CQRS": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Command Query Responsibility Segregation",
+   "wikidata": [
+    "CQRS"
+   ]
+  },
+  "Data, context and interaction": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Data, context, and interaction</b> (<b>DCI</b>) is a paradigm used in computer software to program systems of communicating objects. Its goals are:",
+   "missing": false,
+   "qid": "Q1172196",
+   "redirects": {
+    "Data, Context and Interaction": [
+     "Redirects from other capitalisations"
+    ],
+    "Data, Context, and Interaction": [
+     "Redirects from modifications"
+    ],
+    "Data, context and interaction (software paradigm)": []
+   },
+   "title": "Data, context and interaction",
+   "wikidata": [
+    "data, context, and interaction"
+   ]
+  },
+  "Entity component system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Entity component system</b> (<b>ECS</b>) is a software architectural pattern following a data-oriented architectural style. It is most associated with video game development for the representation of game world objects, and is often characterized by the use of structures of arrays to improve runtime performance.",
+   "missing": false,
+   "qid": "Q17089065",
+   "redirects": {
+    "Entity-component-system": [
+     "Redirects from ASCII-only titles",
+     "Redirects from alternative hyphenations"
+    ],
+    "Entity–component–system": [
+     "Redirects from moves"
+    ],
+    "Unique Entity ID": [],
+    "Unique Entity Identifier": []
+   },
+   "title": "Entity component system",
+   "wikidata": [
+    "ECS",
+    "entity–component–system"
+   ]
+  },
+  "Entity–control–boundary": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>entity–control–boundary</b> (<b>ECB</b>), or <b>entity–boundary–control</b> (<b>EBC</b>), or <b>boundary–control–entity</b> (<b>BCE</b>) is an architectural pattern used in use-case–driven object-oriented programming that structures the classes composing high-level object-oriented source code according to their responsibilities in the use-case realization.",
+   "missing": false,
+   "qid": "Q66439480",
+   "redirects": {
+    "Boundary-control-entity": [],
+    "Entity-boundary-control": [],
+    "Entity-control-boundary": [
+     "Redirects from moves"
+    ],
+    "Robustness diagram": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Entity–control–boundary",
+   "wikidata": [
+    "entity-boundary-control",
+    "boundary-control-entity"
+   ]
+  },
+  "Event-driven architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Event-driven architecture</b> (<b>EDA</b>) is a software architecture paradigm concerning the production and detection of events. Event-driven architectures are evolutionary in nature and provide a high degree of fault tolerance, performance, and scalability. However, they are complex and inherently challenging to test. EDAs are good for complex and dynamic workloads.",
+   "missing": false,
+   "qid": "Q991296",
+   "redirects": {
+    "Enterprise Driven Architecture": [],
+    "Enterprise-driven architecture": [],
+    "Event Driven Architecture": [],
+    "Event driven architecture": []
+   },
+   "title": "Event-driven architecture",
+   "wikidata": [
+    "EDA",
+    "message-driven architecture"
+   ]
+  },
+  "Front controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>front controller</b> software design pattern is listed in several pattern catalogs and is related to the design of web applications. It is \"a controller that handles all requests for a website,\" which is a useful structure for web application developers to achieve flexibility and reuse without code redundancy.",
+   "missing": false,
+   "qid": "Q910165",
+   "redirects": {
+    "Front Controller Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Front Controller pattern": [
+     "Redirects from moves"
+    ],
+    "Front controller pattern": [
+     "Redirects from moves"
+    ],
+    "FrontController": []
+   },
+   "title": "Front controller",
+   "wikidata": [
+    "front controller pattern"
+   ]
+  },
+  "Hexagonal architecture (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>hexagonal architecture</b>, or <b>ports and adapters architecture</b>, is an architectural style used in software design. It aims at creating loosely coupled application components that can be easily connected to their software environment by means of ports and adapters. This makes components exchangeable at any level and facilitates test automation.",
+   "missing": false,
+   "qid": "Q66403655",
+   "redirects": {
+    "Hexagonal Architecture": [],
+    "Hexagonal architecture (software)": [
+     "Redirects from moves"
+    ],
+    "Ports and adapters architecture": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Hexagonal architecture",
+   "wikidata": []
+  },
+  "Hierarchical model–view–controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Hierarchical model–view–controller</b> (<b>HMVC</b>) is a software architectural pattern, a variation of model–view–controller (MVC) similar to presentation–abstraction–control (PAC), that was published in 2000 in an article in JavaWorld Magazine. The authors were apparently unaware of PAC, which was published 13 years earlier.",
+   "missing": false,
+   "qid": "Q4040281",
+   "redirects": {
+    "HMVC": [],
+    "Hierarchical model-view-controller": []
+   },
+   "title": "Hierarchical model–view–controller",
+   "wikidata": [
+    "Hierarchical-Model-View-Controller"
+   ]
+  },
+  "Inbox and outbox pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>inbox pattern</b> and <b>outbox pattern</b> are two related patterns used by applications to persist data (usually in a database) to be used for operations with guaranteed delivery. The inbox and outbox concepts are used in the ActivityPub protocol and in email.",
+   "missing": false,
+   "qid": "Q118874670",
+   "redirects": {},
+   "title": "Inbox and outbox pattern",
+   "wikidata": []
+  },
+  "LCHH architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Loader–Content–Handler–Handler</b> (<b>LCHH</b>) is a web programming architecture that is closely modeled after the HTTP request-response cycle and the 3-tier web structure.",
+   "missing": false,
+   "qid": "Q25345969",
+   "redirects": {
+    "LCHH Architecture": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "LCHH architecture",
+   "wikidata": []
+  },
+  "Lambda architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Lambda architecture</b> is a data-processing architecture designed to handle massive quantities of data by taking advantage of both batch and stream-processing methods. This approach to architecture attempts to balance latency, throughput, and fault-tolerance by using batch processing to provide comprehensive and accurate views of batch data, while simultaneously using real-time stream processing to provide views of online data. The two view outputs may be joined before presentation. The rise of lambda architecture is correlated with the growth of big data, real-time analytics, and the drive to mitigate the latencies of map-reduce.",
+   "missing": false,
+   "qid": "Q18215922",
+   "redirects": {
+    "Kappa architecture": []
+   },
+   "title": "Lambda architecture",
+   "wikidata": []
+  },
+  "Message bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Message-oriented middleware</b> (<b>MOM</b>) is software or hardware infrastructure supporting sending and receiving messages between distributed systems. Message-oriented middleware is in contrast to streaming-oriented middleware where data is communicated as a sequence of bytes with no explicit message boundaries. Note that streaming protocols are almost always built above protocols using discrete messages such as frames (Ethernet), datagrams (UDP), packets (IP), cells (ATM), et al.",
+   "missing": false,
+   "qid": "Q1092177",
+   "redirects": {
+    "Asynchronous messaging": [],
+    "Message Bus": [],
+    "Message Oriented Middleware": [],
+    "Message bus": [],
+    "Message oriented middleware": [],
+    "Messagebus": []
+   },
+   "title": "Message-oriented middleware",
+   "wikidata": [
+    "MOM",
+    "Message oriented middleware"
+   ]
+  },
+  "Micro frontend": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>micro frontend</b> is an architectural pattern for web development, where independently developed frontends are composed into a greater whole. It is analogous to a microservices approach but for client-side single-page applications written in JavaScript. It is a solution to de-composition and routing for multiple front-end applications.",
+   "missing": false,
+   "qid": "Q115088990",
+   "redirects": {
+    "Micro Frontend": [
+     "Redirects from moves"
+    ],
+    "Micro-frontend": [
+     "Redirects from moves"
+    ],
+    "Microfrontend": [
+     "Redirects from moves"
+    ],
+    "Module Federation": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Micro frontend",
+   "wikidata": []
+  },
+  "Microservices": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software engineering, a <b>microservice</b> architecture is an architectural pattern that organizes an application into a collection of loosely coupled, fine-grained services that communicate through lightweight protocols. This pattern allows teams to develop, deploy, and scale services independently, improving modularity, scalability, and adaptability. However, it introduces additional complexity, particularly in managing distributed systems and inter-service communication, making the initial implementation more challenging compared to a monolithic architecture.",
+   "missing": false,
+   "qid": "Q18344624",
+   "redirects": {
+    "Cell-based architecture": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Microservice": [
+     "Redirects to plurals"
+    ],
+    "Microservice architecture": [],
+    "Microservices architecture": [],
+    "Nanoservice": [
+     "Redirects to sections"
+    ],
+    "Nanoservices": []
+   },
+   "title": "Microservices",
+   "wikidata": [
+    "microservice architecture",
+    "Microservices"
+   ]
+  },
+  "Model–view–adapter": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Model–view–adapter</b> (<b>MVA</b>) or <b>mediating-controller MVC</b> is a software architectural pattern and multitier architecture. In complex computer applications that present large amounts of data to users, developers often wish to separate data (model) and user interface (view) concerns so that changes to the user interface will not affect data handling and that the data can be reorganized without changing the user interface. MVA and traditional MVC both attempt to solve this same problem, but with two different styles of solution. Traditional MVC arranges model (e.g., data structures and storage), view (e.g., user interface), and controller (e.g., business logic) in a triangle, with model, view, and controller as vertices, so that some information flows between the model and views outside of the controller's direct control. The model–view–adapter solves this rather differently from the model–view–controller by arranging model, adapter or mediating controller and view linearly without any connections whatsoever directly between model and view.",
+   "missing": false,
+   "qid": "Q6888441",
+   "redirects": {
+    "Model-view-adapter": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Model–view–adapter",
+   "wikidata": [
+    "mediating-controller MVC"
+   ]
+  },
+  "Model–view–controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Model–view–controller</b> (<b>MVC</b>) is a software architectural pattern commonly used for developing user interfaces that divides the related program logic into three interconnected elements. These elements are:",
+   "missing": false,
+   "qid": "Q44860",
+   "redirects": {
+    "Controller (MVC)": [
+     "Redirects to sections"
+    ],
+    "MVC Design Pattern": [
+     "Redirects from modifications"
+    ],
+    "MVC Pattern": [
+     "Redirects from modifications"
+    ],
+    "MVC architecture": [],
+    "MVC controller": [
+     "Redirects to sections"
+    ],
+    "MVC framework": [
+     "Redirects from subtopics"
+    ],
+    "MVC model": [
+     "Redirects to sections"
+    ],
+    "MVC view": [
+     "Redirects to sections"
+    ],
+    "Model (MVC)": [
+     "Redirects to sections"
+    ],
+    "Model View Controller": [
+     "Redirects from modifications"
+    ],
+    "Model view controller": [
+     "Redirects from alternative spacings"
+    ],
+    "Model view controller triad": [
+     "Redirects from long names"
+    ],
+    "Model, view, controller": [],
+    "Model-Template-View": [
+     "Redirects from modifications"
+    ],
+    "Model-View-Controller": [
+     "Redirects from modifications"
+    ],
+    "Model-View-Controller paradigm": [],
+    "Model-template-view": [],
+    "Model-view": [
+     "Redirects from incomplete names"
+    ],
+    "Model-view controller": [
+     "Redirects from modifications"
+    ],
+    "Model-view-controller": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Model-view-controller design pattern": [
+     "Redirects from long names"
+    ],
+    "Model-view-controller/": [
+     "Redirects from modifications"
+    ],
+    "Model/View/Controller": [
+     "Redirects from modifications"
+    ],
+    "Model–View–Controller": [
+     "Redirects from other capitalisations"
+    ],
+    "View (MVC)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Model–view–controller",
+   "wikidata": [
+    "model-view-controller"
+   ]
+  },
+  "Model–view–presenter": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Model–view–presenter</b> (<b>MVP</b>) is a derivation of the model–view–controller (MVC) architectural pattern, and is used mostly for building user interfaces.",
+   "missing": false,
+   "qid": "Q944207",
+   "redirects": {
+    "MVP Pattern": [],
+    "Model View Presenter": [],
+    "Model-View-Presenter": [],
+    "Model-view-presenter": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Model–view–presenter",
+   "wikidata": [
+    "MVP"
+   ]
+  },
+  "Model–view–viewmodel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Model–view–viewmodel</b> (<b>MVVM</b>) is a layer architecture design in computer software that facilitates the separation of the development of a graphical user interface (GUI; the <i>view</i>)—be it via a markup language or GUI code—from the development of the business logic or back-end logic (the <i>model</i>) such that the view is not dependent upon any specific model platform.",
+   "missing": false,
+   "qid": "Q1247905",
+   "redirects": {
+    "MVVM": [
+     "Redirects from initialisms"
+    ],
+    "Model View ViewModel": [
+     "Redirects from moves"
+    ],
+    "Model View ViewModel (MVVM)": [],
+    "Model view viewmodel": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "Model-View-ViewModel": [],
+    "Model-view-binder": [],
+    "Model-view-viewmodel": [],
+    "Model–View–ViewModel": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Model–view–viewmodel",
+   "wikidata": [
+    "MVVM",
+    "Model View ViewModel",
+    "model–view–binder"
+   ]
+  },
+  "Multitier architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software engineering, <b>multitier architecture</b> (often referred to as <b><i>n</i>-tier architecture</b> or <b>layered architecture</b>) is a client–server architecture in which various levels of software architecture are physically separated. The most common use of multitier architecture is the <b>three-tier architecture</b>, which separates presentation, application processing and data management functions, such as in the case of Cisco's hierarchical internetworking model. Other tiers of separation may include the service layer, business layer, data access layer, and persistence layer.",
+   "missing": false,
+   "qid": "Q1052721",
+   "redirects": {
+    "3 tier": [],
+    "3 tier (computing)": [],
+    "3 tier architecture": [],
+    "3 tier architecture (computing)": [],
+    "3-tier": [],
+    "3-tier (computing)": [],
+    "3-tier architecture": [],
+    "3-tier architecture (computing)": [],
+    "3-tiered application": [],
+    "4-tier": [],
+    "Common layers in an information system logical architecture": [],
+    "Middle tier": [],
+    "Multi-tier": [],
+    "Multi-tier application": [],
+    "Multi-tier architecture": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Multilayered architecture": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Multitier": [],
+    "Multitier application": [],
+    "N tier": [],
+    "N tier (computing)": [],
+    "N tier architecture": [],
+    "N tier architecture (computing)": [],
+    "N-tier": [],
+    "N-tier (computing)": [],
+    "N-tier architecture": [],
+    "N-tier architecture (computing)": [],
+    "Three Layer Architecture": [],
+    "Three Layer architecture": [],
+    "Three layer": [],
+    "Three layer architecture": [],
+    "Three tier": [],
+    "Three tier (computing)": [],
+    "Three tier architecture": [],
+    "Three tier architecture (computing)": [],
+    "Three-layer": [],
+    "Three-tier": [],
+    "Three-tier (computing)": [],
+    "Three-tier architecture": [
+     "Redirects to sections"
+    ],
+    "Three-tier architecture (computing)": [],
+    "Three-tiered application": [],
+    "Tier (computing)": []
+   },
+   "title": "Multitier architecture",
+   "wikidata": [
+    "n-tier architecture",
+    "multilayered architecture"
+   ]
+  },
+  "Peer-to-peer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Peer-to-peer</b> (<b>P2P</b>) computing or networking is a distributed computing or networking architecture in which participants share part of their own resources, such as processing power, storage, or network capacity. These resources are made directly available to other peers without reliance on intermediary entities, and participants act as both resource provider and resource requesters.",
+   "missing": false,
+   "qid": "Q161410",
+   "redirects": {
+    "Applications of peer-to-peer networks": [
+     "Redirects to sections"
+    ],
+    "CoopNet": [],
+    "CoopNet content distribution system": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "P2P Network": [],
+    "P2P economic system": [],
+    "P2P network": [],
+    "P2P networks": [],
+    "P2P services": [],
+    "P2p networks": [],
+    "P2p services": [],
+    "P2pecommerce": [],
+    "Peer (Networking)": [],
+    "Peer (networking)": [],
+    "Peer 2 peer": [],
+    "Peer network": [],
+    "Peer to Peer": [],
+    "Peer to peer": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Peer to peer as a meme": [],
+    "Peer to peer network": [],
+    "Peer-to Peer": [],
+    "Peer-to-Peer": [
+     "Redirects from other capitalisations"
+    ],
+    "Peer-to-Peer (meme)": [
+     "Redirects from other capitalisations"
+    ],
+    "Peer-to-Peer Streaming Systems and Incentive Mechanisms": [],
+    "Peer-to-peer (computing)": [],
+    "Peer-to-peer (meme)": [],
+    "Peer-to-peer (network architecture)": [],
+    "Peer-to-peer communication": [],
+    "Peer-to-peer communications": [],
+    "Peer-to-peer computing": [],
+    "Peer-to-peer economics": [],
+    "Peer-to-peer model": [
+     "Redirects from long names"
+    ],
+    "Peer-to-peer network": [
+     "Redirects from long names"
+    ],
+    "Peer-to-peer networking": [],
+    "Peer-to-peer networks": [],
+    "Peer-to-peer protocol": [],
+    "Peer2peer": [],
+    "Peer‑to‑peer economics": [],
+    "Political implications of peer-to-peer networks": [
+     "Redirects to sections"
+    ],
+    "Social impact of peer-to-peer networks": [
+     "Redirects to sections"
+    ],
+    "Social peer to peer processes": [],
+    "Social peer-to-peer processes": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Structured peer-to-peer network": [
+     "Redirects to sections"
+    ],
+    "Unstructured peer-to-peer network": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Peer-to-peer",
+   "wikidata": [
+    "peer-to-peer (P2P) network",
+    "peer to peer",
+    "P2P",
+    "peer-to-peer model",
+    "peer-to-peer architecture",
+    "peer to peer network",
+    "peer-to-peer network"
+   ]
+  },
+  "Pipeline (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<br/>\nIn software engineering, a <b>pipeline</b> consists of a chain of processing elements (processes, threads, coroutines, functions, <i>etc.</i>), arranged so that the output of each element is the input of the next. The concept is analogous to a physical pipeline. Usually some amount of buffering is provided between consecutive elements. The information that flows in these pipelines is often a stream of records, bytes, or bits, and the elements of a pipeline may be called filters. This is also called the <b>pipe(s) and filters</b> design pattern which is monolithic. Its advantages are simplicity and low cost while its disadvantages are lack of elasticity, fault tolerance and scalability. Connecting elements into a pipeline is analogous to function composition.",
+   "missing": false,
+   "qid": "Q2165493",
+   "redirects": {
+    "Filters and pipes": [],
+    "Pipe (computer science)": [],
+    "Pipe and Filter Architecture": [],
+    "Pipe and filter": [],
+    "Pipe and filter architecture": [],
+    "Pipe and filters": [],
+    "Pipe-and-filter": [],
+    "Pipeline Programming": [
+     "Redirects from other capitalisations"
+    ],
+    "Pipeline programming": [],
+    "Pipes (computing)": [],
+    "Pipes and Filters": [],
+    "Pipes and filters": []
+   },
+   "title": "Pipeline (software)",
+   "wikidata": [
+    "pipes and filters design pattern",
+    "pipeline"
+   ]
+  },
+  "Presentation-abstraction-control": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Presentation–abstraction–control</b> (<b>PAC</b>) is a software architectural pattern. It is an interaction-oriented software architecture, and is somewhat similar to model–view–controller (MVC) in that it separates an interactive system into three types of components responsible for specific aspects of the application's functionality. The <b>abstraction</b> component retrieves and processes the data, the <b>presentation</b> component formats the visual and audio presentation of data, and the <b>control</b> component handles things such as the flow of control and communication between the other two components.",
+   "missing": false,
+   "qid": "Q655553",
+   "redirects": {
+    "Hierarchical Model-View-Controller": [],
+    "Hierarchical Model-view-controller": [],
+    "Hierarchical-Model-View-Controller": [],
+    "Hierarchical-model-view-controller": [],
+    "PAC*": [],
+    "PAC-Amodeus": [],
+    "Presentation Abstraction Control": [],
+    "Presentation-Abstraction-Control": [
+     "Redirects from other capitalisations"
+    ],
+    "Presentation-abstraction-control": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Presentation–abstraction–control",
+   "wikidata": []
+  },
+  "Proactor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Proactor</b> is a software design pattern for event handling in which long running activities are running in an asynchronous part. A <i>completion handler</i> is called after the asynchronous part has terminated. \nThe proactor pattern can be considered to be an asynchronous variant of the synchronous reactor pattern.",
+   "missing": false,
+   "qid": "Q142948",
+   "redirects": {
+    "Proactor (design pattern)": [],
+    "Proactor design pattern": []
+   },
+   "title": "Proactor pattern",
+   "wikidata": []
+  },
+  "Publish–subscribe pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software architecture, the <b>publish–subscribe pattern</b> (<b>pub/sub</b>) is a messaging pattern in which message senders, called <b>publishers</b>, categorize messages into classes (or <i>topics</i>), and send them without needing to know which components will receive them. Message recipients, called <b>subscribers</b>, express interest in one or more classes and only receive messages in those classes, without needing to know the identity of the publishers.",
+   "missing": false,
+   "qid": "Q1071360",
+   "redirects": {
+    "Pub sub": [],
+    "Pub/sub": [],
+    "PubSub": [],
+    "Publish & subscribe": [
+     "Redirects from alternative names"
+    ],
+    "Publish and Subscribe": [],
+    "Publish and subscribe": [
+     "Redirects from alternative names"
+    ],
+    "Publish and subscribe messaging": [
+     "Redirects from alternative names"
+    ],
+    "Publish subscribe": [],
+    "Publish-subscribe": [
+     "Redirects from modifications"
+    ],
+    "Publish-subscribe pattern": [
+     "Redirects from modifications"
+    ],
+    "Publish/subscribe": [],
+    "Publish–subscribe": [],
+    "Pubsub": []
+   },
+   "title": "Publish–subscribe pattern",
+   "wikidata": [
+    "publish/subscribe",
+    "publish and subscribe",
+    "pub/sub",
+    "pubsub",
+    "publish-subscribe pattern"
+   ]
+  },
+  "REST": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>REST</b> (<b>Representational State Transfer</b>) is a software architectural style that was created to describe the design and guide the development of the architecture for the World Wide Web. REST defines a set of constraints for how the architecture of a distributed, Internet-scale hypermedia system, such as the Web, should behave. The REST architectural style emphasizes uniform interfaces, independent deployment of components, the scalability of interactions between them, and creating a layered architecture to promote caching to reduce user-perceived latency, enforce security, and encapsulate legacy systems.",
+   "missing": false,
+   "qid": "Q749568",
+   "redirects": {
+    "Examples of Representational State Transfer": [
+     "Redirects from merges"
+    ],
+    "Examples of representational state transfer": [
+     "Redirects from other capitalisations"
+    ],
+    "REST API": [],
+    "REST Architecture": [],
+    "REST interface": [],
+    "REST-SST": [],
+    "RESTFul": [],
+    "RESTafarian": [],
+    "RESTful": [],
+    "RESTful API": [
+     "Redirects from short names",
+     "Redirects to technical names"
+    ],
+    "RESTful web service": [],
+    "RESTfully": [],
+    "Representational State Transfer": [
+     "Redirects from other capitalisations"
+    ],
+    "Representational state transfer": [
+     "Redirects from moves"
+    ],
+    "Rest interface": [
+     "Redirects from moves"
+    ],
+    "Restful": [],
+    "Restful application": [],
+    "Restful interface": [],
+    "Restful web service": []
+   },
+   "title": "REST",
+   "wikidata": []
+  },
+  "Reactor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>reactor</b> software design pattern is an event handling strategy that can respond to many potential service requests concurrently. The pattern's key component is an event loop, running in a <i>single</i> thread or process, which demultiplexes incoming requests and dispatches them to the correct request handler.",
+   "missing": false,
+   "qid": "Q1122024",
+   "redirects": {
+    "Multireactor (design pattern)": [],
+    "Multireactor design pattern": [],
+    "Multireactor pattern": [],
+    "Reactor (design pattern)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Reactor design pattern": []
+   },
+   "title": "Reactor pattern",
+   "wikidata": []
+  },
+  "Serverless computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Serverless computing</b> is \"a cloud service category where the customer can use different cloud capability types without the customer having to provision, deploy and manage either hardware or software resources, other than providing customer application code or providing customer data. Serverless computing represents a form of virtualized computing\", according to ISO/IEC 22123-2. Serverless computing is a broad ecosystem that includes the cloud provider, function as a service (FaaS), managed services, tools, frameworks, engineers, stakeholders, and other interconnected elements.",
+   "missing": false,
+   "qid": "Q3958022",
+   "redirects": {
+    "Serverless": [
+     "Redirects from adjectives"
+    ],
+    "Serverless architecture": []
+   },
+   "title": "Serverless computing",
+   "wikidata": [
+    "serverless",
+    "function as a service",
+    "FaaS"
+   ]
+  },
+  "Service-oriented architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software engineering, <b>service-oriented architecture</b> (<b>SOA</b>) is an architectural style that focuses on discrete services instead of a monolithic design. SOA is a good choice for system integration. By consequence, it is also applied in the field of software design where services are provided to the other components by application components, through a communication protocol over a network. A service is a discrete unit of functionality that can be accessed remotely and acted upon and updated independently, such as retrieving a credit card statement online. SOA is also intended to be independent of vendors, products and technologies.",
+   "missing": false,
+   "qid": "Q220644",
+   "redirects": {
+    "Broker (service-oriented architecture)": [],
+    "Endpoint computing": [],
+    "SOA Lifecycle": [],
+    "SOA environment": [],
+    "Service Orientated Architecture": [],
+    "Service Oriented Architecture": [],
+    "Service Oriented Architectures": [],
+    "Service Oriented Computing": [],
+    "Service broker": [],
+    "Service orientated architecture": [],
+    "Service oriented architecture": [],
+    "Service-Orientated Architecture": [],
+    "Service-Oriented Architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "Service-Oriented Architecture Types": [],
+    "Service-orientated architecture": [],
+    "Service-oriented Architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "Service-oriented architecture implementation framework": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Service-oriented architecture types": [],
+    "Service-oriented architectures": [],
+    "Service-oriented business application": [],
+    "Soba (computing)": []
+   },
+   "title": "Service-oriented architecture",
+   "wikidata": [
+    "SOA"
+   ]
+  },
+  "Shard (database architecture)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>database shard</b>, or simply a <b>shard</b>, is a horizontal partition of data within a database or search engine. Each shard may be held on a separate database server instance in order to spread across multiple servers.",
+   "missing": false,
+   "qid": "Q13424607",
+   "redirects": {
+    "Database shard": [],
+    "Database sharding": [],
+    "Shard (data)": [
+     "Redirects from short names"
+    ],
+    "Shard (database)": [
+     "Redirects from alternative names"
+    ],
+    "Sharding": [
+     "Redirects from gerunds"
+    ],
+    "Sharding (blockchain)": []
+   },
+   "title": "Shard (database architecture)",
+   "wikidata": [
+    "database shard"
+   ]
+  },
+  "Shared-disk architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>shared-disk architecture</b> (SD) is a distributed computing architecture in which the nodes share same disk devices but each node has its own private memory. The disks have active nodes which all share memory in case of any failures. In this architecture, the disks are accessible from all the cluster nodes. This architecture has quick adaptability to the changing workloads. It uses robust optimization techniques. Multiple processors can access all disks directly via intercommunication network and every processor has local memory.",
+   "missing": false,
+   "qid": "Q7489545",
+   "redirects": {
+    "Shared disk architecture": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Shared-disk architecture",
+   "wikidata": []
+  },
+  "Shared-nothing architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>shared-nothing architecture</b> (<b>SN</b>) is a distributed computing architecture in which each update request is satisfied by a single node (processor/memory/storage unit) in a computer cluster. The intent is to eliminate contention among nodes. Nodes do not share (independently access) the same memory or storage.",
+   "missing": false,
+   "qid": "Q1734086",
+   "redirects": {
+    "Shared nothing": [],
+    "Shared nothing architecture": [
+     "Redirects from moves"
+    ],
+    "Shared nothing cluster": [
+     "Redirects from related words"
+    ],
+    "Shared-nothing": [],
+    "Shared-nothing system": []
+   },
+   "title": "Shared-nothing architecture",
+   "wikidata": [
+    "shared nothing architecture"
+   ]
+  }
+ },
+ "names": {
+  "2-tier": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "3-tier": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "3-tier architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "3-tiered application": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "4-tier": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "ADR": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "ADR"
+  },
+  "Actor": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Actor"
+  },
+  "Actor modeling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Actor paradigm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Actor system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Actors": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Actor"
+  },
+  "BCE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from related words",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Common Era"
+  },
+  "Blackboard metaphor": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackboard system"
+  },
+  "Blackboard model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blackboard system"
+  },
+  "Client server communication": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Client-server computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Client-server programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Client-server system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Client-side": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Client/server environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Client/server network": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Client/server principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Common layers in an information system logical architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "CoopNet": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "DDM": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "DDM"
+  },
+  "EBC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "EBC"
+  },
+  "ECST": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Elm architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Endpoint computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Enterprise-driven architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Event-driven architecture"
+  },
+  "Examples of Representational State Transfer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "REST"
+  },
+  "FaaS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Function as a service"
+  },
+  "Filters and pipes": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pipeline (software)"
+  },
+  "GemFire": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kappa": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Kappa"
+  },
+  "LCHH": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lambda": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Lambda"
+  },
+  "List of actor programming languages": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Loader–Content–Handler–Handler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MVA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "MVA"
+  },
+  "MVC architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Middle tier": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "Model view controller triad": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Model-View-Controller paradigm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Model-template-view": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Model-view": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from incomplete names"
+   ],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Model-view-controller design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Model–view–controller"
+  },
+  "Module Federation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Micro frontend"
+  },
+  "Multi-tier application": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "Multireactor": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multireactor design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reactor pattern"
+  },
+  "Multireactor pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reactor pattern"
+  },
+  "Multitier": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "Nanoservices": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microservices"
+  },
+  "Online Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sierra Entertainment"
+  },
+  "P2P economic system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "P2P network": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "P2P networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "P2p services": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "P2pecommerce": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "PAC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "PAC"
+  },
+  "PAC*": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Presentation–abstraction–control"
+  },
+  "PAC-Amodeus": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Presentation–abstraction–control"
+  },
+  "Peer": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Peer"
+  },
+  "Peer 2 peer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer network": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer to peer as a meme": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer-to-Peer Streaming Systems and Incentive Mechanisms": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer-to-peer communication": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer-to-peer communications": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer-to-peer computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer-to-peer economics": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer-to-peer networking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Peer-to-peer networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "Pipe": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pipe"
+  },
+  "Pipe and Filter Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pipeline (software)"
+  },
+  "Pipeline programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pipeline (software)"
+  },
+  "Pipes": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from ambiguous terms",
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Pipe"
+  },
+  "Prevayler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Prevayler"
+  },
+  "Proactor design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Proactor pattern"
+  },
+  "Publish and subscribe messaging": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Publish–subscribe pattern"
+  },
+  "REST API": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "REST Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "REST interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "REST-SST": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "RESTafarian": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "RESTful API": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from short names",
+    "Redirects to technical names"
+   ],
+   "redirect": true,
+   "to": "REST"
+  },
+  "RESTfully": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "Reactor design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reactor pattern"
+  },
+  "Restful": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "Restful application": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "Restful interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "Restful web service": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "REST"
+  },
+  "SBA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SBA"
+  },
+  "SOA Lifecycle": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "SOA environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Server-client architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Server-client model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Server-side": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Client–server model"
+  },
+  "Service Oriented Computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Service broker": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Service-orientated architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Service-oriented architecture implementation framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Service-oriented architecture types": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Service-oriented business application": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Service-oriented architecture"
+  },
+  "Shared-nothing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shared-nothing architecture"
+  },
+  "Shared-nothing system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Shared-nothing architecture"
+  },
+  "Soba": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Soba"
+  },
+  "Social peer-to-peer processes": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "TTA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "TTA"
+  },
+  "Three-layer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "Three-tier": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "Three-tiered application": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "Tier": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tier"
+  },
+  "Unbounded nondeterminism controversy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Actor model"
+  },
+  "Unique Entity ID": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity component system"
+  },
+  "Unique Entity Identifier": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Entity component system"
+  },
+  "boundary–control–entity": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "client-server relationship": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "entity–boundary–control": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "function as a service": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Function as a service"
+  },
+  "inbox pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lazy loading": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Lazy loading"
+  },
+  "mediating-controller MVC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "message-driven architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "model–view–binder": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "multilayered architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Multitier architecture"
+  },
+  "peer to peer network": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "peer-to-peer (P2P) network": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "peer-to-peer architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "peer-to-peer model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Peer-to-peer"
+  },
+  "pipes and filters design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ports and adapters architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Hexagonal architecture"
+  },
+  "publish and subscribe": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Publish–subscribe pattern"
+  },
+  "publishers": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Publishing"
+  },
+  "serverless": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from adjectives"
+   ],
+   "redirect": true,
+   "to": "Serverless computing"
+  },
+  "subscribers": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Subscription business model"
+  }
+ }
+}

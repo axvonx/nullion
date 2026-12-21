@@ -1,0 +1,1140 @@
+{
+ "articles": {
+  "Affinity propagation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In statistics and data mining, <b>affinity propagation</b> (AP) is a clustering algorithm based on the concept of \"message passing\" between data points.\nUnlike clustering algorithms such as <span>k</span>-means or <span>k</span>-medoids, affinity propagation does not require the number of clusters to be determined or estimated before running the algorithm. Similar to <span>k</span>-medoids, affinity propagation finds \"exemplars,\" members of the input set that are representative of clusters.",
+   "missing": false,
+   "qid": "Q3407504",
+   "redirects": {},
+   "title": "Affinity propagation",
+   "wikidata": [
+    "AP"
+   ]
+  },
+  "BFR algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>BFR algorithm</b>, named after its inventors Bradley, Fayyad and Reina, is a variant of k-means algorithm that is designed to cluster data in a high-dimensional Euclidean space. It makes a very strong assumption about the shape of clusters: they must be normally distributed about a centroid. The mean and standard deviation for a cluster may differ for different dimensions, but the dimensions must be independent. In other words, the data must take the shape of axis-aligned ellipses.",
+   "missing": false,
+   "qid": "Q55604616",
+   "redirects": {},
+   "title": "BFR algorithm",
+   "wikidata": []
+  },
+  "Biclustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Biclustering</b>, <b>block clustering</b>, <b>co-clustering or two-mode clustering</b> is a data mining technique which allows simultaneous clustering of the rows and columns of a matrix.\nThe term was first introduced by Boris Mirkin to name a technique introduced many years earlier, in 1972, by John A. Hartigan.",
+   "missing": false,
+   "qid": "Q2976575",
+   "redirects": {
+    "Bi-clustering": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Bicluster": [],
+    "Biclustering algorithms": [
+     "Redirects to sections"
+    ],
+    "Co-clustering": [],
+    "Coclustering": [],
+    "Two-mode clustering": []
+   },
+   "title": "Biclustering",
+   "wikidata": [
+    "co-clustering"
+   ]
+  },
+  "Brown clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Brown clustering</b> is a hard hierarchical agglomerative clustering problem based on distributional information proposed by Peter Brown, William A. Brown, Vincent Della Pietra, Peter V. de Souza, Jennifer Lai, and Robert Mercer. The method, which is based on bigram language models, is typically applied to text, grouping words into clusters that are assumed to be semantically related by virtue of their having been embedded in similar contexts.",
+   "missing": false,
+   "qid": "Q17003931",
+   "redirects": {
+    "Brown algorithm": [],
+    "Class-based language model": []
+   },
+   "title": "Brown clustering",
+   "wikidata": []
+  },
+  "CURE algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CURE</b> (Clustering Using REpresentatives) is an efficient data clustering algorithm for large databases. Compared with K-means clustering it is more robust to outliers and able to identify clusters having non-spherical shapes and size variances.",
+   "missing": false,
+   "qid": "Q5014717",
+   "redirects": {
+    "CURE data clustering algorithm": [
+     "Redirects from moves"
+    ],
+    "Cure data clustering": []
+   },
+   "title": "CURE algorithm",
+   "wikidata": []
+  },
+  "Canopy clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>canopy clustering algorithm</b> is an unsupervised pre-clustering algorithm introduced by Andrew McCallum, Kamal Nigam and Lyle Ungar in 2000. It is often used as preprocessing step for the K-means algorithm or the hierarchical clustering algorithm. It is intended to speed up clustering operations on large data sets, where using another algorithm directly may be impractical due to the size of the data set.",
+   "missing": false,
+   "qid": "Q5033439",
+   "redirects": {
+    "Canopy Clustering Algorithm": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Canopy clustering algorithm",
+   "wikidata": []
+  },
+  "Chinese Whispers (clustering method)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Chinese whispers</b> is a clustering algorithm used in network science named after the whispering game also known as Telephone. The algorithm identifies communities of nodes or links in a given network. It was designed by Chris Biemann and Sven Teresniak in 2005. The name comes from the fact that the process can be modeled as a separation of communities where the nodes send the same type of information to each other.",
+   "missing": false,
+   "qid": "Q25212700",
+   "redirects": {
+    "Chinese Whispers (clustering method)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Chinese whispers (clustering method)",
+   "wikidata": []
+  },
+  "Cluster-weighted modeling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In data mining, <b>cluster-weighted modeling (CWM)</b> is an algorithm-based approach to non-linear prediction of outputs (dependent variables) from inputs (independent variables) based on density estimation using a set of models (clusters) that are each notionally appropriate in a sub-region of the input space. The overall approach works in jointly input-output space and an initial version was proposed by Neil Gershenfeld.",
+   "missing": false,
+   "qid": "Q5136674",
+   "redirects": {},
+   "title": "Cluster-weighted modeling",
+   "wikidata": []
+  },
+  "Cobweb (clustering)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>COBWEB</b> is an incremental system for hierarchical conceptual clustering. COBWEB was invented by Professor Douglas H. Fisher, currently at Vanderbilt University.",
+   "missing": false,
+   "qid": "Q5139036",
+   "redirects": {},
+   "title": "Cobweb (clustering)",
+   "wikidata": []
+  },
+  "Complete-linkage clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Complete-linkage clustering</b> is one of several methods of agglomerative hierarchical clustering. At the beginning of the process, each element is in a cluster of its own. The clusters are then sequentially combined on the basis of the maximum difference between any two elements in candidate clusters into larger clusters until all elements end up being in the same cluster. The method is also known as <b>farthest neighbour clustering</b>. As with any agglomerative or divisive clustering method, the result can be visualized as a dendrogram, which shows the sequence of cluster fusion and the distance at which each fusion took place.",
+   "missing": false,
+   "qid": "Q5156437",
+   "redirects": {
+    "Complete linkage clustering": []
+   },
+   "title": "Complete-linkage clustering",
+   "wikidata": []
+  },
+  "Consensus clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Consensus clustering</b> is a method of aggregating (potentially conflicting) results from multiple clustering algorithms. Also called <b>cluster ensembles</b> or aggregation of clustering (or partitions), it refers to the situation in which a number of different (input) clusterings have been obtained for a particular dataset and it is desired to find a single (consensus) clustering which is a better fit in some sense than the existing clusterings. Consensus clustering is thus the problem of reconciling clustering information about the same data set coming from different sources or from different runs of the same algorithm. When cast as an optimization problem, consensus clustering is known as median partition, and has been shown to be NP-complete, even when the number of input clusterings is three. Consensus clustering for unsupervised learning is analogous to ensemble learning in supervised learning.",
+   "missing": false,
+   "qid": "Q5162841",
+   "redirects": {
+    "Consensus Clustering": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Consensus clustering",
+   "wikidata": []
+  },
+  "Correlation clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "Clustering is the problem of partitioning data points into groups based on similarity or dissimilarity. <b>Correlation clustering</b> is a clustering framework in which a set of objects is partitioned into clusters based on pairwise similarity and dissimilarity information, without requiring the number of clusters to be specified in advance.",
+   "missing": false,
+   "qid": "Q5172845",
+   "redirects": {
+    "Algorithms for correlation clustering": [
+     "Redirects to sections"
+    ],
+    "Correlation cluster": []
+   },
+   "title": "Correlation clustering",
+   "wikidata": []
+  },
+  "DBSCAN": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Density-based spatial clustering of applications with noise</b> (<b>DBSCAN</b>) is a data clustering algorithm proposed by Martin Ester, Hans-Peter Kriegel, Jörg Sander, and Xiaowei Xu in 1996.\nIt is a density-based clustering algorithm that does not assume a fixed parametric model for the clusters, such as Gaussian blobs, and it does not require the number of clusters to be specified in advance. Given a set of points in some space, it groups together points that are closely packed (points with many nearby neighbors), and marks as outliers points that lie alone in low-density regions (those whose nearest neighbors are too far away).\nDBSCAN is one of the most commonly used and cited clustering algorithms.",
+   "missing": false,
+   "qid": "Q1114630",
+   "redirects": {
+    "Dbscan": [
+     "Redirects from other capitalisations"
+    ],
+    "Density Based Spatial Clustering of Applications with Noise": [],
+    "HDBSCAN": []
+   },
+   "title": "DBSCAN",
+   "wikidata": [
+    "Density-based spatial clustering of applications with noise"
+   ]
+  },
+  "Expectation–maximization algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In statistics, an <b>expectation–maximization</b> (<b>EM</b>) <b>algorithm</b> is an iterative method to find (local) maximum likelihood or maximum a posteriori (MAP) estimates of parameters in statistical models, where the model depends on unobserved latent variables. The EM iteration alternates between performing an expectation (E) step, which creates a function for the expectation of the log-likelihood evaluated using the current estimate for the parameters, and a maximization (M) step, which computes parameters maximizing the expected log-likelihood found on the <span>E</span> step. These parameter-estimates are then used to determine the distribution of the latent variables in the next E step. It can be used, for example, to estimate a mixture of gaussians, or to solve the multiple linear regression problem.",
+   "missing": false,
+   "qid": "Q1275153",
+   "redirects": {
+    "EM Algorithm": [],
+    "EM algorithm": [],
+    "EM clustering": [],
+    "EM-algorithm": [],
+    "Em algorithm": [],
+    "Expectation Maximisation": [],
+    "Expectation Maximization": [],
+    "Expectation maximisation": [],
+    "Expectation maximization": [],
+    "Expectation maximization algorithm": [],
+    "Expectation maximization method": [],
+    "Expectation maximization principle": [],
+    "Expectation-Maximization": [],
+    "Expectation-Maximization Clustering": [],
+    "Expectation-maximisation": [
+     "Redirects from short names"
+    ],
+    "Expectation-maximisation algorithm": [],
+    "Expectation-maximization": [
+     "Redirects from moves"
+    ],
+    "Expectation-maximization algorithm": [
+     "Redirects from modifications"
+    ],
+    "Expectation-maximization method": [
+     "Redirects from moves"
+    ],
+    "Expectation–maximization": [],
+    "Expectation–maximization method": []
+   },
+   "title": "Expectation–maximization algorithm",
+   "wikidata": [
+    "EM algorithm",
+    "expectation maximization"
+   ]
+  },
+  "FLAME clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Fuzzy clustering by Local Approximation of MEmberships (FLAME)</b> is a data clustering algorithm that defines clusters in the dense parts of a dataset and performs cluster assignment solely based on the neighborhood relationships among objects. The key feature of this algorithm is that the neighborhood relationships among neighboring objects in the feature space are used to constrain the memberships of neighboring objects in the fuzzy membership space.",
+   "missing": false,
+   "qid": "Q5426511",
+   "redirects": {
+    "FLAME Clustering": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "FLAME clustering",
+   "wikidata": []
+  },
+  "Farthest-first traversal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computational geometry, the <b>farthest-first traversal</b> of a compact metric space is a sequence of points in the space, where the first point is selected arbitrarily and each successive point is as far as possible from the set of previously-selected points. The same concept can also be applied to a finite set of geometric points, by restricting the selected points to belong to the set or equivalently by considering the finite metric space generated by these points. For a finite metric space or finite set of geometric points, the resulting sequence forms a permutation of the points, also known as the <b>greedy permutation</b>.",
+   "missing": false,
+   "qid": "Q25052826",
+   "redirects": {},
+   "title": "Farthest-first traversal",
+   "wikidata": []
+  },
+  "Fuzzy clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Fuzzy clustering</b> (also referred to as <b>soft clustering</b> or <b>soft <i>k</i>-means</b>) is a form of clustering in which each data point can belong to more than one cluster.",
+   "missing": false,
+   "qid": "Q5511111",
+   "redirects": {
+    "Applications of fuzzy clustering": [
+     "Redirects to sections"
+    ],
+    "FCM algorithm": [
+     "Redirects to sections"
+    ],
+    "Fuzzy C-means clustering": [
+     "Redirects to sections"
+    ],
+    "Soft K-means": []
+   },
+   "title": "Fuzzy clustering",
+   "wikidata": []
+  },
+  "HCS clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Highly Connected Subgraphs (HCS) clustering algorithm</b> (also known as the <b>HCS algorithm</b>, and other names such as <b>Highly Connected Clusters/Components/Kernels</b>) is an algorithm based on graph connectivity for cluster analysis. It works by representing the similarity data in a similarity graph, and then finding all the highly connected subgraphs. It does not make any prior assumptions on the number of the clusters. This algorithm was published by Erez Hartuv and Ron Shamir in 2000.",
+   "missing": false,
+   "qid": "Q17091469",
+   "redirects": {},
+   "title": "HCS clustering algorithm",
+   "wikidata": []
+  },
+  "Hierarchical clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In data mining and statistics, <b>hierarchical clustering</b> (also called <b>hierarchical cluster analysis</b> or <b>HCA</b>) is a method of cluster analysis that seeks to build a hierarchy of clusters. Strategies for hierarchical clustering generally fall into two categories:",
+   "missing": false,
+   "qid": "Q1277447",
+   "redirects": {
+    "Agglomerative clustering": [],
+    "Agglomerative hierarchical clustering": [],
+    "Divisive clustering": [],
+    "Hierarchical Cluster Analysis": [],
+    "Hierarchical Clustering": [
+     "Redirects from other capitalisations"
+    ],
+    "Hierarchical agglomerative clustering": [],
+    "Hierarchical cluster analysis": [],
+    "SLINK": []
+   },
+   "title": "Hierarchical clustering",
+   "wikidata": [
+    "HCA",
+    "hierarchical cluster analysis"
+   ]
+  },
+  "Information bottleneck method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>information bottleneck method</b> is a technique in information theory introduced by Naftali Tishby, Fernando C. Pereira, and William Bialek. It is designed for finding the best tradeoff between accuracy and complexity (compression) when summarizing (e.g. clustering) a random variable <b>X</b>, given a joint probability distribution <b>p(X,Y)</b> between <b>X</b> and an observed relevant variable <b>Y</b> - and self-described as providing <i>\"a surprisingly rich framework for discussing a variety of problems in signal processing and learning\"</i>.",
+   "missing": false,
+   "qid": "Q6031013",
+   "redirects": {},
+   "title": "Information bottleneck method",
+   "wikidata": []
+  },
+  "Jenks natural breaks optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Jenks optimization method</b>, also called the <b>Jenks natural breaks classification method</b>, is a data clustering method designed to determine the best arrangement of values into different classes. This is done by seeking to minimize each class's average square deviation from the class mean, while maximizing each class's deviation from the means of the other classes. In other words, the method seeks to reduce the variance within classes and maximize the variance between classes.",
+   "missing": false,
+   "qid": "Q284968",
+   "redirects": {
+    "Jenks Natural Breaks Optimization": [
+     "Redirects from other capitalisations"
+    ],
+    "Jenks optimization": [],
+    "Jenks optimization method": []
+   },
+   "title": "Jenks natural breaks optimization",
+   "wikidata": []
+  },
+  "K q-flats": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In data mining and machine learning, <span>k</span> <span>q</span>-flats algorithm is an iterative method which aims to partition <span>m</span> observations into <span>k</span> clusters where each cluster is close to a <span>q</span>-flat, where <span>q</span> is a given integer.",
+   "missing": false,
+   "qid": "Q6343029",
+   "redirects": {},
+   "title": "K q-flats",
+   "wikidata": []
+  },
+  "K-means clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b><i>k</i>-means clustering</b> is a method of vector quantization, originally from signal processing, that aims to partition <i>n</i> observations into <i>k</i> clusters in which each observation belongs to the cluster with the nearest mean (cluster centers or cluster centroid). This results in a partitioning of the data space into Voronoi cells. <i>k</i>-means clustering minimizes within-cluster variances (squared Euclidean distances), but not regular Euclidean distances, which would be the more difficult Weber problem: the mean optimizes squared errors, whereas only the geometric median minimizes Euclidean distances. For instance, better Euclidean solutions can be found using <i>k</i>-medians and <i>k</i>-medoids.",
+   "missing": false,
+   "qid": "Q310401",
+   "redirects": {
+    "Algorithms for k-means clustering": [
+     "Redirects to sections"
+    ],
+    "Applications of k-means clustering": [
+     "Redirects to sections"
+    ],
+    "Cluster seeking": [],
+    "K means": [],
+    "K-Means": [],
+    "K-Means Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "K-Means algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "K-means": [
+     "Redirects from short names"
+    ],
+    "K-means Clustering": [
+     "Redirects from other capitalisations"
+    ],
+    "K-means algorithm": [],
+    "K-means clustering algorithm": [],
+    "Kmeans": []
+   },
+   "title": "K-means clustering",
+   "wikidata": []
+  },
+  "K-means++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<br/>\nIn data mining and machine learning fields, <b><i>k</i>-means++</b> is an algorithm for choosing the initial values/centroids (or \"seeds\") for the <i>k</i>-means clustering algorithm.  It was proposed in 2007 by David Arthur and Sergei Vassilvitskii, as an approximation algorithm for the NP-hard <i>k</i>-means problem—a way of avoiding the sometimes poor clusterings found by the standard <i>k</i>-means algorithm. It is similar to the first of three seeding methods proposed, in  independent work, in 2006 by Rafail Ostrovsky, Yuval Rabani, Leonard Schulman and Chaitanya Swamy. (The distribution of the first seed is different.)",
+   "missing": false,
+   "qid": "Q13414807",
+   "redirects": {
+    "Kmeans++": []
+   },
+   "title": "K-means++",
+   "wikidata": []
+  },
+  "K-medians clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>K-medians clustering</b> is a partitioning technique used in cluster analysis. It groups data into <i>k</i> clusters by minimizing the sum of distances—typically using the Manhattan (L1) distance—between data points and the median of their assigned clusters. This method is especially robust to outliers and is well-suited for discrete or categorical data. It is a generalization of the geometric median or 1-median algorithm, defined for a single cluster. <i>k</i>-medians is a variation of <i>k</i>-means clustering where instead of calculating the mean for each cluster to determine its centroid, one instead calculates the median. This has the effect of minimizing error over all clusters with respect to the 1-norm distance metric, as opposed to the squared 2-norm distance metric (which <i>k</i>-means does).",
+   "missing": false,
+   "qid": "Q4041956",
+   "redirects": {
+    "K-Medians": [],
+    "K-median": [],
+    "K-median problem": [],
+    "K-medians": []
+   },
+   "title": "K-medians clustering",
+   "wikidata": []
+  },
+  "K-medoids": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b><span><var>k</var></span>-medoids</b> method is used in unsupervised learning. It is a classical partitioning technique of clustering that splits a data set of <span><var>n</var></span> objects into <span><var>k</var></span> clusters, where the <span><var>k</var></span> number of clusters is assumed to be known <i>a priori</i> (which implies that the programmer must specify k before the execution of a <span><var>k</var></span>-medoids algorithm). The \"goodness\" of the given value of <span><var>k</var></span> can be assessed with methods such as the silhouette method. The name of the clustering method was coined by Leonard Kaufman and Peter J. Rousseeuw with their PAM (Partitioning Around Medoids) algorithm.",
+   "missing": false,
+   "qid": "Q3191282",
+   "redirects": {
+    "K-medoid": [],
+    "K-medoids clustering": [],
+    "Partitioning Around Medoids": [],
+    "Partitioning around medoids": []
+   },
+   "title": "K-medoids",
+   "wikidata": [
+    "PAM"
+   ]
+  },
+  "KHOPCA clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>KHOPCA</b> is an adaptive clustering algorithm originally developed for dynamic networks. KHOPCA (<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math>-hop clustering algorithm) provides a fully distributed and localized approach to group elements such as nodes in a network according to their distance from each other. KHOPCA  operates proactively through a simple set of rules that defines clusters, which are optimal with respect to the applied distance function.",
+   "missing": false,
+   "qid": "Q25345162",
+   "redirects": {
+    "KHOPCA": [
+     "Redirects from moves"
+    ],
+    "KHOPCA Clustering Algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "KHOPCA clustering algorithm",
+   "wikidata": []
+  },
+  "Latent class model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In statistics, a <b>latent class model</b> (<b>LCM</b>) is a model for clustering multivariate discrete data. It assumes that the data arise from a mixture of discrete distributions, within each of which the variables are independent. It is called a latent class model because the class to which each data point belongs is unobserved (or latent).",
+   "missing": false,
+   "qid": "Q1806878",
+   "redirects": {
+    "Constrained Latent Class Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Constrained latent class analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Latent Class Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Latent Class Modeling": [],
+    "Latent class analysis": [],
+    "Latent class modeling": [],
+    "Latent class models": [],
+    "Structural Latent Class Analysis": [
+     "Redirects from other capitalisations"
+    ],
+    "Structural latent class analysis": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Latent class model",
+   "wikidata": [
+    "latent class analysis",
+    "LCM",
+    "LCA"
+   ]
+  },
+  "Leiden algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Leiden algorithm</b> is a community detection algorithm developed by Traag <i>et al</i> \n at Leiden University. It was developed as a modification of the \nLouvain method. Like the Louvain method, the Leiden algorithm attempts to optimize modularity in extracting communities from networks; however, it addresses key issues present in the Louvain method, namely poorly connected communities and the resolution limit of modularity.",
+   "missing": false,
+   "qid": "Q124759181",
+   "redirects": {},
+   "title": "Leiden algorithm",
+   "wikidata": []
+  },
+  "Linde–Buzo–Gray algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Linde–Buzo–Gray algorithm</b> (named after its creators Yoseph Linde, Andrés Buzo and Robert M. Gray, who designed it in 1980) is an iterative vector quantization algorithm to improve a small set of vectors (codebook) to represent a larger set of vectors (training set), such that it will be locally optimal. It combines Lloyd's Algorithm with a splitting technique in which larger codebooks are built from smaller codebooks by splitting each code vector in two. The core idea of the algorithm is that by splitting the codebook such that all code vectors from the previous codebook are present, the new codebook must be as good as the previous one or better.",
+   "missing": false,
+   "qid": "Q6552455",
+   "redirects": {
+    "Andrés Buzo": [
+     "Redirects from people"
+    ],
+    "Generalized Lloyd Algorithm": [],
+    "Generalized Lloyd algorithm": [],
+    "LBG algorithm": [],
+    "Linde-Buzo-Gray Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Linde-Buzo-Gray algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Linde–Buzo–Gray algorithm",
+   "wikidata": []
+  },
+  "Low-energy adaptive clustering hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Low-energy adaptive clustering hierarchy (\"LEACH\")</b> is a TDMA-based MAC protocol which is integrated with clustering and a simple routing protocol in wireless sensor networks (WSNs). The goal of LEACH is to lower the energy consumption required to create and maintain clusters in order to improve the life time of a wireless sensor network.",
+   "missing": false,
+   "qid": "Q6692849",
+   "redirects": {
+    "Low Energy Adaptive Clustering Hierarchy": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Low-energy adaptive clustering hierarchy",
+   "wikidata": []
+  },
+  "Mean shift": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Mean shift</b> is a non-parametric feature-space mathematical analysis technique for locating the maxima of a density function, a so-called mode-seeking algorithm. Application domains include cluster analysis in computer vision and image processing.",
+   "missing": false,
+   "qid": "Q6803557",
+   "redirects": {
+    "Mean-shift": [
+     "Redirects from moves"
+    ],
+    "Mean-shift algorithm": [],
+    "Mean-shift clustering": []
+   },
+   "title": "Mean shift",
+   "wikidata": []
+  },
+  "Nearest-neighbor chain algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In the theory of cluster analysis, the <b>nearest-neighbor chain algorithm</b> is an algorithm that can speed up several methods for agglomerative hierarchical clustering. These are methods that take a collection of points as input, and create a hierarchy of clusters of points by repeatedly merging pairs of smaller clusters to form larger clusters. The clustering methods that the nearest-neighbor chain algorithm can be used for include Ward's method, complete-linkage clustering, and single-linkage clustering; these all work by repeatedly merging the closest two clusters but use different definitions of the distance between clusters. The cluster distances for which the nearest-neighbor chain algorithm works are called <i>reducible</i> and are characterized by a simple inequality among certain cluster distances.",
+   "missing": false,
+   "qid": "Q17162702",
+   "redirects": {},
+   "title": "Nearest-neighbor chain algorithm",
+   "wikidata": [
+    "nearest neighbor chain algorithm"
+   ]
+  },
+  "Neighbor joining": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In bioinformatics, <b>neighbor joining</b> is a bottom-up (agglomerative) clustering method for the creation of phylogenetic trees, created by Naruya Saitou and Masatoshi Nei in 1987. Usually based on DNA or protein sequence data, the algorithm requires knowledge of the distance between each pair of taxa (e.g., species or sequences) to create the phylogenetic tree.",
+   "missing": false,
+   "qid": "Q1935806",
+   "redirects": {
+    "Neighbor-Joining": [
+     "Redirects from other capitalisations"
+    ],
+    "Neighbor-joining": [],
+    "Neighbour joining": [
+     "Redirects from British spelling"
+    ],
+    "Neighbour joining phylogram": [],
+    "Neighbour-joining": [],
+    "Neighbour-joining phylogram": []
+   },
+   "title": "Neighbor joining",
+   "wikidata": []
+  },
+  "Neural gas": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Neural gas</b> is an artificial neural network, inspired by the self-organizing map and introduced in 1991 by Thomas Martinetz and Klaus Schulten. The neural gas is a simple algorithm for finding optimal data representations based on feature vectors. The algorithm was coined \"neural gas\" because of the dynamics of the feature vectors during the adaptation process, which distribute themselves like a gas within the data space. It is applied where data compression or vector quantization is an issue, for example speech recognition, image processing or pattern recognition. As a robustly converging alternative to the k-means clustering it is also used for cluster analysis.",
+   "missing": false,
+   "qid": "Q1981169",
+   "redirects": {
+    "Neural Gas": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Neural gas",
+   "wikidata": []
+  },
+  "OPTICS algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Ordering points to identify the clustering structure</b> (<b>OPTICS</b>) is an algorithm for finding density-based clusters in spatial data. It was presented in 1999 by Mihael Ankerst, Markus M. Breunig, Hans-Peter Kriegel and Jörg Sander.\nIts basic idea is similar to DBSCAN, but it addresses one of DBSCAN's major weaknesses: the problem of detecting meaningful clusters in data of varying density. To do so, the points of the database are (linearly) ordered such that spatially closest points become neighbors in the ordering. Additionally, a special distance is stored for each point that represents the density that must be accepted for a cluster so that both points belong to the same cluster. This is represented as a dendrogram.",
+   "missing": false,
+   "qid": "Q2007847",
+   "redirects": {
+    "OPTICS": []
+   },
+   "title": "OPTICS algorithm",
+   "wikidata": []
+  },
+  "Quantum clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Quantum Clustering</b> (QC) is a class of data-clustering algorithms that use conceptual and mathematical tools from quantum mechanics.  QC belongs to the family of density-based clustering algorithms, where clusters are defined by regions of higher density of data points.",
+   "missing": false,
+   "qid": "Q48999235",
+   "redirects": {},
+   "title": "Quantum clustering",
+   "wikidata": []
+  },
+  "SLINK": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In data mining and statistics, <b>hierarchical clustering</b> (also called <b>hierarchical cluster analysis</b> or <b>HCA</b>) is a method of cluster analysis that seeks to build a hierarchy of clusters. Strategies for hierarchical clustering generally fall into two categories:",
+   "missing": false,
+   "qid": "Q1277447",
+   "redirects": {
+    "Agglomerative clustering": [],
+    "Agglomerative hierarchical clustering": [],
+    "Divisive clustering": [],
+    "Hierarchical Cluster Analysis": [],
+    "Hierarchical Clustering": [
+     "Redirects from other capitalisations"
+    ],
+    "Hierarchical agglomerative clustering": [],
+    "Hierarchical cluster analysis": [],
+    "SLINK": []
+   },
+   "title": "Hierarchical clustering",
+   "wikidata": [
+    "HCA",
+    "hierarchical cluster analysis"
+   ]
+  },
+  "SUBCLU": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>SUBCLU</b> is an algorithm for clustering high-dimensional data by Karin Kailing, Hans-Peter Kriegel and Peer Kröger. It is a subspace clustering algorithm that builds on the density-based clustering algorithm DBSCAN. SUBCLU can find clusters in axis-parallel subspaces, and uses a bottom-up, greedy strategy to remain efficient.",
+   "missing": false,
+   "qid": "Q7394939",
+   "redirects": {},
+   "title": "SUBCLU",
+   "wikidata": []
+  },
+  "Self-organizing map": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>self-organizing map</b> (<b>SOM</b>) or <b>self-organizing feature map</b> (<b>SOFM</b>) is an unsupervised machine learning technique used to produce a low-dimensional (typically two-dimensional) representation of a higher-dimensional data set while preserving the topological structure of the data. For example, a data set with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> variables measured in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> observations could be represented as clusters of observations with similar values for the variables. These clusters then could be visualized as a two-dimensional \"map\" such that observations in proximal clusters have more similar values than observations in distal clusters. This can make high-dimensional data easier to visualize and analyze.",
+   "missing": false,
+   "qid": "Q1136838",
+   "redirects": {
+    "Kohonen": [],
+    "Kohonen map": [],
+    "Kohonen maps": [],
+    "Kohonen network": [],
+    "SOFM": [],
+    "Self Organising Map": [],
+    "Self Organizing Map": [],
+    "Self organising map": [],
+    "Self organizing map": [],
+    "Self organizing maps": [],
+    "Self-Organizing Map": [
+     "Redirects from other capitalisations"
+    ],
+    "Self-organising map": [
+     "Redirects from British spelling"
+    ],
+    "Self-organising maps": [],
+    "Self-organizing feature map": [],
+    "Self-organizing nets": [],
+    "Time adaptive self-organizing map": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Self-organizing map",
+   "wikidata": [
+    "SOM",
+    "self-organizing feature map",
+    "SOFM",
+    "Kohonen map",
+    "Kohonen network"
+   ]
+  },
+  "Single-linkage clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In statistics, <b>single-linkage clustering</b> is one of several methods of hierarchical clustering. It is based on grouping clusters in bottom-up fashion (agglomerative clustering), at each step combining two clusters that contain the closest pair of elements not yet belonging to the same cluster as each other.",
+   "missing": false,
+   "qid": "Q7523744",
+   "redirects": {
+    "Nearest neighbor cluster": [
+     "Redirects from alternative names"
+    ],
+    "Nearest neighbor clustering": [],
+    "Nearest neighbour cluster": [
+     "Redirects from alternative names"
+    ],
+    "Nearest neighbour clustering": [],
+    "Single linkage clustering": []
+   },
+   "title": "Single-linkage clustering",
+   "wikidata": []
+  },
+  "Spectral clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In multivariate statistics, <b>spectral clustering</b> techniques make use of the spectrum (eigenvalues) of the similarity matrix of the data to perform dimensionality reduction before clustering in fewer dimensions. The similarity matrix is provided as an input and consists of a quantitative assessment of the relative similarity of each pair of points in the dataset.",
+   "missing": false,
+   "qid": "Q2976589",
+   "redirects": {},
+   "title": "Spectral clustering",
+   "wikidata": []
+  },
+  "Suffix tree clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Suffix Tree Clustering</b>, often abbreviated as STC is an approach for clustering that uses suffix trees. A suffix tree cluster keeps track of all n-grams of any given length to be inserted into a set word string, while simultaneously allowing differing strings to be inserted incrementally in a linear order. This has the advantage of ensuring that a large number of clusters can be handled sequentially. However, a potential disadvantage may be that it also increases the number of possible documents that need to be looked through when handling large sets of data. Suffix tree clusters can either be decompositional or agglomerative in nature, depending on the type of data being handled.",
+   "missing": false,
+   "qid": "Q19599740",
+   "redirects": {
+    "Suffix Tree Clustering": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Suffix tree clustering",
+   "wikidata": []
+  },
+  "UCLUST": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>UCLUST</b>\nis an algorithm designed to cluster nucleotide or amino-acid sequences into clusters based on sequence similarity. The algorithm was published in 2010 and implemented in a program also named UCLUST. The algorithm is described by the author as following two simple clustering criteria, in regard to the requested similarity threshold T. The first criterion states that any given cluster's centroid sequence will have a similarity smaller than T to any other clusters' centroid sequence. The second criterion states that each member sequence in a given cluster will have similarity to the cluster's centroid sequence that is equal or greater than T.",
+   "missing": false,
+   "qid": "Q21161163",
+   "redirects": {},
+   "title": "UCLUST",
+   "wikidata": []
+  },
+  "UPGMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>UPGMA</b> (<b>unweighted pair group method with arithmetic mean</b>) is a simple agglomerative (bottom-up) hierarchical clustering method. It also has a weighted variant, WPGMA, and they are generally attributed to Sokal and Michener.",
+   "missing": false,
+   "qid": "Q1779497",
+   "redirects": {
+    "Unweighted Pair Group Method with Arithmetic mean": []
+   },
+   "title": "UPGMA",
+   "wikidata": [
+    "Unweighted Pair Group Method with Arithmetic Mean"
+   ]
+  },
+  "WACA clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>WACA</b> is a clustering algorithm for dynamic networks. WACA (Weighted Application-aware Clustering Algorithm) uses a heuristic weight function for self-organized cluster creation. The election of clusterheads is based on local network information only.",
+   "missing": false,
+   "qid": "Q28324898",
+   "redirects": {},
+   "title": "WACA clustering algorithm",
+   "wikidata": []
+  },
+  "WPGMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>WPGMA</b> (<b>W</b>eighted <b>P</b>air <b>G</b>roup <b>M</b>ethod with <b>A</b>rithmetic Mean) is a simple agglomerative (bottom-up) hierarchical clustering method, generally attributed to Sokal and Michener.",
+   "missing": false,
+   "qid": "Q28058996",
+   "redirects": {},
+   "title": "WPGMA",
+   "wikidata": [
+    "Weighted Pair Group Method with Arithmetic Mean"
+   ]
+  },
+  "Ward's method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In statistics, <b>Ward's method</b> is a criterion applied in hierarchical cluster analysis. <b>Ward's minimum variance method</b> is a special case of the objective function approach originally presented by Joe H. Ward, Jr. Ward suggested a general agglomerative hierarchical clustering procedure, where the criterion for choosing the pair of clusters to merge at each step is based on the optimal value of an objective function. This objective function could be \"any function that reflects the investigator's purpose.\" Many of the standard clustering procedures are contained in this very general class. To illustrate the procedure, Ward used the example where the objective function is the error sum of squares, and this example is known as <i>Ward's method</i> or more precisely <i>Ward's minimum variance method</i>.",
+   "missing": false,
+   "qid": "Q3333621",
+   "redirects": {},
+   "title": "Ward's method",
+   "wikidata": []
+  },
+  "X-means clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "Determining the number of clusters in a data set, a quantity often labelled <i>k</i> as in the <i>k</i>-means algorithm, is a frequent problem in data clustering, and is a distinct issue from the process of actually solving the clustering problem.",
+   "missing": false,
+   "qid": "Q5265701",
+   "redirects": {
+    "Gap statistic": [],
+    "How many clusters": [],
+    "X-means clustering": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Determining the number of clusters in a data set",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "AGNES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Bicluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Biclustering"
+  },
+  "Brown algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brown clustering"
+  },
+  "CURE data clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "CURE algorithm"
+  },
+  "CWM": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Cwm"
+  },
+  "Class-based language model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Brown clustering"
+  },
+  "Cluster seeking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "K-means clustering"
+  },
+  "Correlation cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Correlation clustering"
+  },
+  "Cure data clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CURE algorithm"
+  },
+  "Expectation maximization principle": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Expectation–maximization algorithm"
+  },
+  "Expectation-Maximization Clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Expectation–maximization algorithm"
+  },
+  "Expectation-maximisation algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Expectation–maximization algorithm"
+  },
+  "Fuzzy clustering by Local Approximation of MEmberships": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fuzzy k-means": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNG": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "GNG"
+  },
+  "Gonzalez algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HAC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "HAC"
+  },
+  "HCA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "HCA"
+  },
+  "Highly Connected Clusters/Components/Kernels": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Highly Connected Subgraphs (HCS) clustering algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IB method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jenks natural breaks classification method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Jenks optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jenks natural breaks optimization"
+  },
+  "Jenks optimization method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Jenks natural breaks optimization"
+  },
+  "K-median problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "K-medians clustering"
+  },
+  "K-medoids clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "K-medoids"
+  },
+  "Kohonen": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "LCA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "LCA"
+  },
+  "Mean-shift clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mean shift"
+  },
+  "Nearest neighbor cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Single-linkage clustering"
+  },
+  "Nearest neighbor clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Single-linkage clustering"
+  },
+  "Nearest neighbour cluster": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Single-linkage clustering"
+  },
+  "Nearest neighbour clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Single-linkage clustering"
+  },
+  "Neighbour joining phylogram": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Neighbor joining"
+  },
+  "Neighbour-joining": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Neighbor joining"
+  },
+  "SOFM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "Self-organizing nets": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "Two-mode clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Biclustering"
+  },
+  "Ward's minimum variance method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Weighted Pair Group Method with Arithmetic Mean": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "block clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cluster ensembles": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "co-clustering or two-mode clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "farthest neighbour clustering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "greedy permutation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "hierarchical cluster analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierarchical clustering"
+  },
+  "self-organizing feature map": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Self-organizing map"
+  },
+  "unweighted pair group method with arithmetic mean": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

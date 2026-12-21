@@ -3,7 +3,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 > a profile defined in the Bluetooth SIG profile specifications, identified by its name or abbreviation.
 
 ## Off-by-one
-- HID | Human Interface Device | Human Interface Device Profile | HID Profile (auto)
+- HID | Human Interface Device | Human Interface Device Profile | HID Profile | HID device (auto)
 - FTP | File Transfer | File Transfer Profile | FTP Profile (auto)
 
 ## Works on my machine
@@ -21,10 +21,10 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - FAX | Fax Profile (auto)
-- 3D Synchronization Profile (auto)
-- Cycling Power Profile (auto)
+- 3D Synchronization Profile | 3DSP (auto)
+- Cycling Power Profile | CPP (auto)
 - Fitness Machine Profile (auto)
-- Insulin Delivery Profile (auto)
+- Insulin Delivery Profile | IDP (auto)
 - Internet Protocol Support Profile | IPSP (auto)
 - Microphone Control Profile (auto)
 - Weight Scale Profile (auto)
@@ -32,16 +32,16 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 ## Race condition
 - Asset Tracking Profile (auto)
 - Coordinated Set Identification Profile (auto)
-- Device Time Profile (auto)
-- Generic Health Sensor Profile (auto)
-- Global Navigation Satellite System Profile (auto)
-- Industrial Measurement Device Profile (auto)
+- Device Time Profile | DTP (auto)
+- Generic Health Sensor Profile | GHSP (auto)
+- Global Navigation Satellite System Profile | GNSS Profile (auto)
+- Industrial Measurement Device Profile | IMDP (auto)
 - Media Control Profile (auto)
 - Object Transfer Profile | OTP (auto)
-- Physical Activity Monitor Profile (auto)
+- Physical Activity Monitor Profile | PAMP (auto)
 - Ranging Profile (auto)
 - Reconnection Configuration Profile (auto)
-- Multi-Profile Specification (auto)
+- Multi-Profile Specification | MPS (auto)
 - Mesh Profile | Bluetooth Mesh Profile (auto)
 
 ## Heisenbug
@@ -80,7 +80,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - PLXP | Pulse Oximeter Profile (auto)
 - ESP | Environmental Sensing Profile (auto)
 - CGMP | Continuous Glucose Monitoring Profile (auto)
-- GMAP (auto)
+- GMAP | Gaming Audio Profile (auto)
 - MCP (auto)
 - MICP (auto)
 - HDP | Health Device Profile | Health Device (auto)
@@ -89,16 +89,16 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - WSP (auto)
 - BPP | Basic Printing Profile | Basic Printing (auto)
 - CSIP (auto)
-- Automation IO Profile (auto)
+- Automation IO Profile | AIOP (auto)
 - Basic Lightness Controller NLC Profile (auto)
 - Basic Scene Selector NLC Profile (auto)
-- Electronic Shelf Label Profile | Bluetooth® Electronic Shelf Labels (auto)
-- Calendar, Tasks and Notes Profile (auto)
-- Mesh Configuration Database Profile (auto)
-- Tire Pressure Monitoring System Profile (auto)
+- Electronic Shelf Label Profile | Bluetooth® Electronic Shelf Labels | ESL (auto)
+- Calendar, Tasks and Notes Profile | CTN | CTN Profile (auto)
+- Mesh Configuration Database Profile | MCDP (auto)
+- Tire Pressure Monitoring System Profile | TPMS | TPMS Profile (auto)
 - Voice Assistant Profile (auto)
 - HVAC Integration NLC Profile (auto)
-- Extended Service Discovery Profile (auto)
+- Extended Service Discovery Profile | ESDP (auto)
 - Networked Lighting Control Profile | Bluetooth® Networked Lighting Control (auto)
 - IrMC Synchronization Profile | IrMC (auto)
 

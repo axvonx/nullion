@@ -1,0 +1,51 @@
+{
+ "articles": {
+  "Quartz Composer": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Quartz Composer</b> is a node graph system provided as part of the Xcode development environment in macOS for processing and rendering graphical data. It is capable of making sophisticated animations for keynote or presentations and creating animated screensavers.",
+   "missing": false,
+   "qid": "Q609180",
+   "redirects": {
+    "Quartz composer": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Quartz Composer",
+   "wikidata": []
+  },
+  "RDF query language": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "An <b>RDF query language</b> is a computer language, specifically a query language for databases, able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.",
+   "missing": false,
+   "qid": "Q6138701",
+   "redirects": {
+    "RDF query languages": [
+     "Redirects from plurals"
+    ],
+    "RDQL": []
+   },
+   "title": "RDF query language",
+   "wikidata": [
+    "RDF query languages"
+   ]
+  }
+ },
+ "names": {
+  "Apple Quartz Composer": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RDQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "RDF query language"
+  }
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "articles": {
+  "Delta encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Delta encoding</b> is a way of storing or transmitting data in the form of <i>differences</i> (deltas) between sequential data rather than complete files; more generally this is known as <b>data differencing</b>. Delta encoding is sometimes called <b>delta compression</b>, particularly where archival histories of changes are required (e.g., in revision control software).",
+   "missing": false,
+   "qid": "Q2799",
+   "redirects": {
+    "Bsdiff": [],
+    "Data differencing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Delta coding": [],
+    "Delta compression": [],
+    "Delta copying": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Delta processing": [],
+    "Difference (computer science)": [],
+    "Differential compression": [
+     "Redirects from alternative names"
+    ],
+    "In-file delta": []
+   },
+   "title": "Delta encoding",
+   "wikidata": [
+    "delta compression"
+   ]
+  },
+  "Dictionary coder": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>dictionary coder</b>, also sometimes known as a <b>substitution coder</b>, is a class of lossless data compression algorithms which operate by searching for matches between the text to be compressed and a set of strings contained in a data structure (called the 'dictionary') maintained by the encoder. When the encoder finds such a match, it substitutes a reference to the string's position in the data structure.",
+   "missing": false,
+   "qid": "Q646363",
+   "redirects": {
+    "Compression dictionary": [
+     "Redirects from related words"
+    ],
+    "Dictionary coding": [
+     "Redirects from related words"
+    ],
+    "Dictionary compression": [
+     "Redirects from alternative names"
+    ],
+    "Dictionary encoding": [],
+    "Dictionary-based compression": [
+     "Redirects to related topics"
+    ],
+    "Huffword": [],
+    "Shared dictionary compression": []
+   },
+   "title": "Dictionary coder",
+   "wikidata": [
+    "substitution coder",
+    "disctionary-based compression",
+    "shared-dictionary coding",
+    "dictionary compression"
+   ]
+  },
+  "Frame of reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In physics and astronomy, a <b>frame of reference</b> (or <b>reference frame</b>) is an abstract coordinate system, whose origin, orientation, and scale have been specified in physical space. It is based on a set of <b>reference points</b>, defined as geometric points whose position is identified both mathematically (with numerical coordinate values) and physically (signaled by conventional markers).\nAn important special case is that of an <i>inertial reference frame</i> where the laws of physics are clearer.",
+   "missing": false,
+   "qid": "Q184876",
+   "redirects": {
+    "Fixed coordinate system": [],
+    "Frame dependent": [],
+    "Frame of Reference": [
+     "Redirects from other capitalisations"
+    ],
+    "Frames of reference": [
+     "Redirects from plurals"
+    ],
+    "Observational frame of reference": [],
+    "Observational reference frame": [],
+    "Observer's reference frame": [],
+    "Reference Frame": [],
+    "Reference frame": [],
+    "Reference frame (physics)": [],
+    "Reference frames": [],
+    "Reference point (physics)": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Reference system": [],
+    "Relative reference": [],
+    "Spacetime coordinates": [],
+    "System of reference": []
+   },
+   "title": "Frame of reference",
+   "wikidata": [
+    "reference frame",
+    "reference system"
+   ]
+  },
+  "Run-length encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Run-length encoding</b> (<b>RLE</b>) is a form of lossless data compression in which <i>runs</i> of data (consecutive occurrences of the same data value) are stored as a single occurrence of that data value and a count of its consecutive occurrences, rather than as the original run. For example, a sequence of \"green green green green green\" in an image built up from colored dots could be shortened to \"green x 5\".",
+   "missing": false,
+   "qid": "Q2797",
+   "redirects": {
+    ".rle": [],
+    "RL Encoding": [],
+    "RLE Compression": [],
+    "Run length": [],
+    "Run length coding": [],
+    "Run length encoding": [],
+    "Run-length": [],
+    "Run-length coded": [],
+    "Run-length coding": [],
+    "T.45 (standard)": []
+   },
+   "title": "Run-length encoding",
+   "wikidata": [
+    "RLE"
+   ]
+  },
+  "Variable-length quantity": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>variable-length integer</b> is a variable-length encoded representation of an integer value using a sequence of bytes. The number of bytes that is needed depends on the value being represented, with larger magnitudes using more bytes than smaller ones. A variable-length integer has no inherent bound on the range of values that can be expressed, unless such a bound is imposed in a particular application. Such schemes have been in use in applications at least since the 1983 specification of the MIDI file format. Variations exist for representing signed and unsigned integers.",
+   "missing": false,
+   "qid": "Q7915686",
+   "redirects": {
+    "EncInt": [
+     "Redirects to related topics"
+    ],
+    "Uintva": [
+     "Redirects to related topics"
+    ],
+    "Uintvar": [],
+    "VB (variable-length quantity)": [
+     "Redirects to related topics"
+    ],
+    "VByte": [
+     "Redirects to related topics"
+    ],
+    "VInt": [
+     "Redirects to related topics"
+    ],
+    "VLQ": [],
+    "Variable Byte": [
+     "Redirects to related topics"
+    ],
+    "Variable byte": [
+     "Redirects to related topics"
+    ],
+    "Variable length unsigned integer": [],
+    "Variable-length quantity": [
+     "Redirects from moves"
+    ],
+    "Varint": [],
+    "ZigZag encoding": [
+     "Redirects to sections"
+    ],
+    "Zigzag encoding": []
+   },
+   "title": "Variable-length integer",
+   "wikidata": [
+    "VLQ",
+    "variable length quantity",
+    "variable-length integer",
+    "variable length integer",
+    "variable length unsigned integer",
+    "varint"
+   ]
+  }
+ },
+ "names": {
+  "Bsdiff": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Delta processing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Difference": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Difference"
+  },
+  "Differential compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Fixed coordinate system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "Frame dependent": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "Gorilla compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Huffman encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Huffman coding"
+  },
+  "Huffword": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dictionary coder"
+  },
+  "In-file delta": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "Observational frame of reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "Observational reference frame": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "Observer's reference frame": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "REE": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ree"
+  },
+  "RL Encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "RLE Compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "Reference frames": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "Reference point": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Reference point"
+  },
+  "Relative reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "Rice encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Run length coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "Run-length": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "Run-length coded": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Run-length encoding"
+  },
+  "Shared dictionary compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dictionary coder"
+  },
+  "Spacetime coordinates": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "System of reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "T.45": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "T45"
+  },
+  "data differencing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Delta encoding"
+  },
+  "disctionary-based compression": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "reference frame": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "reference points": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "reference system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Frame of reference"
+  },
+  "shared-dictionary coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "substitution coder": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "varint": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Variable-length integer"
+  }
+ }
+}

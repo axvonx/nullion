@@ -1,0 +1,2087 @@
+{
+ "articles": {
+  "3-Way": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>3-Way</b> is a block cipher designed in 1994 by Joan Daemen. It is closely related to BaseKing; the two are variants of the same general cipher technique.",
+   "missing": false,
+   "qid": "Q223123",
+   "redirects": {
+    "3-WAY": [
+     "Redirects from other capitalisations"
+    ],
+    "3-Way (cipher)": [],
+    "3-way": [
+     "Redirects from other capitalisations"
+    ],
+    "3-way (cipher)": [],
+    "3Way": [
+     "Redirects from modifications"
+    ],
+    "3way Logistics": []
+   },
+   "title": "3-Way",
+   "wikidata": []
+  },
+  "ARIA (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>ARIA</b> is a block cipher designed in 2003 by a large group of South Korean researchers. In 2004, the Korean Agency for Technology and Standards selected it as a standard cryptographic technique.",
+   "missing": false,
+   "qid": "Q840633",
+   "redirects": {},
+   "title": "ARIA (cipher)",
+   "wikidata": []
+  },
+  "Adiantum (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Adiantum</b> is a cipher composition for disk encryption. It uses a new cipher construction called HBSH (hash, block cipher, stream cipher, hash), specifically choosing NH, 256-bit Advanced Encryption Standard (AES-256), (X)ChaCha12/ChaCha20, Poly1305 for the four elements. The version in Linux kernel preferentially uses XChaCha12, <code class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" style=\"\" dir=\"ltr\">xchacha12,aes-adiantum</code>.",
+   "missing": false,
+   "qid": "Q60772781",
+   "redirects": {
+    "HPolyC": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Adiantum (cipher)",
+   "wikidata": []
+  },
+  "Advanced Encryption Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Advanced Encryption Standard</b> (<b>AES</b>), occasionally still referred to by its original name, <b>Rijndael</b> (<span>Dutch pronunciation:</span> <span lang=\"nl-Latn-fonipa\">[ˈrɛindaːl]</span>, <i title=\"English pronunciation respelling\"><span>RAIN</span>-dahl</i>), is a specification for the encryption of electronic data established by the US National Institute of Standards and Technology (NIST). The most recent incarnation of the Advanced Encryption Standard was adopted in 2001.",
+   "missing": false,
+   "qid": "Q190746",
+   "redirects": {
+    "AES (cipher)": [],
+    "AES 128": [],
+    "AES 192": [],
+    "AES 256": [],
+    "AES 256-bit": [
+     "Redirects from subtopics"
+    ],
+    "AES Key": [],
+    "AES block cipher": [],
+    "AES cipher": [],
+    "AES encryption": [],
+    "AES-128": [
+     "Redirects from alternative names"
+    ],
+    "AES-192": [
+     "Redirects from alternative names"
+    ],
+    "AES-256": [
+     "Redirects from subtopics"
+    ],
+    "AES128": [],
+    "AES192": [],
+    "AES256": [],
+    "Advanced Encryption System": [],
+    "Advanced Encryption Technology": [],
+    "Advanced encryption standard": [],
+    "Aes 128": [],
+    "Aes 192": [],
+    "Aes 256": [],
+    "Aes-128": [],
+    "Aes-192": [],
+    "Aes-256": [],
+    "Aes128": [],
+    "Aes192": [],
+    "Aes256": [],
+    "FIPS 197": [],
+    "Rijndael": [
+     "Redirects from alternative names",
+     "Redirects from merges"
+    ],
+    "Rijndael algorithm": [],
+    "Rijndael cipher": [],
+    "Rijndael encryption algorithm": [],
+    "Rjindael": []
+   },
+   "title": "Advanced Encryption Standard",
+   "wikidata": [
+    "Rijndael",
+    "AES",
+    "AES-256",
+    "AES-128",
+    "AES-192"
+   ]
+  },
+  "Akelarre (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Akelarre</b> is a block cipher proposed in 1996, combining the basic design of IDEA with ideas from RC5. It was shown to be susceptible to a ciphertext-only attack in 1997.",
+   "missing": false,
+   "qid": "Q2326939",
+   "redirects": {
+    "Ake98": []
+   },
+   "title": "Akelarre (cipher)",
+   "wikidata": []
+  },
+  "Anubis (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Anubis</b> is a block cipher designed by Vincent Rijmen and Paulo S. L. M. Barreto as an entrant in the NESSIE project, a former research program initiated by the European Commission in 2000 for the identification of new cryptographic algorithms. Although the cipher has not been included in the final NESSIE portfolio, its design is considered very strong, and no attacks have been found by 2004 after the project had been concluded. The cipher is not patented and has been released by the designers for free public use.",
+   "missing": false,
+   "qid": "Q474108",
+   "redirects": {
+    "Anubis (Cipher)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Anubis (cipher)",
+   "wikidata": []
+  },
+  "BATON": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>BATON</b> is a Type 1 block cipher in use since at least 1995 by the United States government to secure classified information.",
+   "missing": false,
+   "qid": "Q3631710",
+   "redirects": {},
+   "title": "BATON",
+   "wikidata": []
+  },
+  "BaseKing": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In cryptography, <b>BaseKing</b> is a block cipher designed in 1994 by Joan Daemen. It is very closely related to 3-Way, as the two are variants of the same general cipher technique.",
+   "missing": false,
+   "qid": "Q3635532",
+   "redirects": {},
+   "title": "BaseKing",
+   "wikidata": []
+  },
+  "BassOmatic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>BassOmatic</b> is the symmetric-key cipher designed by Phil Zimmermann as part of his email encryption software PGP (in the first release, version 1.0). Comments in the source code indicate that he had been designing the cipher since as early as 1988, but it was not publicly released until 1991. After Eli Biham pointed out to him several serious weaknesses in the BassOmatic algorithm over lunch at the 1991 CRYPTO conference, Zimmermann replaced it with IDEA in subsequent versions of PGP.",
+   "missing": false,
+   "qid": "Q926394",
+   "redirects": {},
+   "title": "BassOmatic",
+   "wikidata": []
+  },
+  "Blowfish (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Blowfish</b> is a symmetric-key block cipher, designed in 1993 by Bruce Schneier and included in many cipher suites and encryption products. Blowfish provides a good encryption rate in software, and no effective cryptanalysis of it has been found to date for smaller files. It is recommended Blowfish should not be used to encrypt files larger than 4GB in size, in which case Twofish should be used instead.",
+   "missing": false,
+   "qid": "Q815853",
+   "redirects": {
+    "Blowfish (cypher)": [],
+    "Blowfish (encryption)": [],
+    "Blowfish cipher": [
+     "Redirects from modifications"
+    ],
+    "Blowfish encryption algorithm": [],
+    "Blowfish key": [],
+    "Blowfish2": []
+   },
+   "title": "Blowfish (cipher)",
+   "wikidata": [
+    "Blowy"
+   ]
+  },
+  "CAST-128": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>CAST-128</b> (alternatively <b>CAST5</b>) is a symmetric-key block cipher used in a number of products, notably as the default cipher in some versions of GPG and PGP. It has also been approved for Government of Canada use by the Communications Security Establishment. The algorithm was created in 1996 by Carlisle Adams and Stafford Tavares using the <b>CAST</b> design procedure.",
+   "missing": false,
+   "qid": "Q53735",
+   "redirects": {
+    "CAST-5": [],
+    "CAST5": []
+   },
+   "title": "CAST-128",
+   "wikidata": [
+    "CAST128",
+    "CAST5",
+    "CAST"
+   ]
+  },
+  "CAST-256": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>CAST-256</b> (or <b>CAST6</b>) is a symmetric-key block cipher published in June 1998. It was submitted as a candidate for the Advanced Encryption Standard (AES); however, it was not among the five AES finalists. It is an extension of an earlier cipher, CAST-128; both were designed according to the \"CAST\" design methodology invented by Carlisle Adams and Stafford Tavares. Howard Heys and Michael Wiener also contributed to the design.",
+   "missing": false,
+   "qid": "Q1022875",
+   "redirects": {
+    "CAST6": []
+   },
+   "title": "CAST-256",
+   "wikidata": []
+  },
+  "CIKS-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>CIKS-1</b> is a block cipher designed in 2002 by A.A. Moldovyan and N.A. Moldovyan. Like its predecessor, Spectr-H64, it relies heavily on permutations of bits, so is better suited to implementation in hardware than in software.",
+   "missing": false,
+   "qid": "Q3648731",
+   "redirects": {
+    "CIKS1": [
+     "Redirects from modifications"
+    ],
+    "Ciks-1": [
+     "Redirects from other capitalisations"
+    ],
+    "Ciks1": []
+   },
+   "title": "CIKS-1",
+   "wikidata": []
+  },
+  "CIPHERUNICORN-A": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>CIPHERUNICORN-A</b> is a block cipher created by NEC in 2000.  It was among the cryptographic techniques recommended for Japanese government use by CRYPTREC in 2003. However, it has been dropped to \"candidate\" level by the CRYPTREC revision of 2013.",
+   "missing": false,
+   "qid": "Q3648747",
+   "redirects": {},
+   "title": "CIPHERUNICORN-A",
+   "wikidata": []
+  },
+  "CIPHERUNICORN-E": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>CIPHERUNICORN-E</b> is a block cipher created by NEC in 1998. It was among the cryptographic techniques recommended for Japanese government use by CRYPTREC in 2003. However, it has been dropped to \"candidate\" level by the CRYPTREC revision of 2013.",
+   "missing": false,
+   "qid": "Q3648745",
+   "redirects": {},
+   "title": "CIPHERUNICORN-E",
+   "wikidata": []
+  },
+  "CLEFIA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CLEFIA</b> is a proprietary block cipher algorithm, developed by Sony. Its name is derived from the French word <i>clef</i>, meaning \"key\". The block size is 128-bits, and the key size can be 128-bit, 192-bit or 256-bits. It is intended to be used in DRM systems.  It is among the cryptographic techniques recommended candidate for Japanese government use by CRYPTREC revision in 2013.",
+   "missing": false,
+   "qid": "Q978814",
+   "redirects": {
+    "Clefia": [
+     "Redirects from other capitalisations"
+    ],
+    "Sony CLEFIA": [],
+    "Sony Clefia": []
+   },
+   "title": "CLEFIA",
+   "wikidata": []
+  },
+  "COCONUT98": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In cryptography, <b>COCONUT98 (Cipher Organized with Cute Operations and N-Universal Transformation)</b> is a block cipher designed by Serge Vaudenay in 1998. It was one of the first concrete applications of Vaudenay's decorrelation theory, designed to be provably secure against differential cryptanalysis, linear cryptanalysis, and even certain types of undiscovered cryptanalytic attacks.",
+   "missing": false,
+   "qid": "Q3648824",
+   "redirects": {},
+   "title": "COCONUT98",
+   "wikidata": []
+  },
+  "CRYPTON": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>CRYPTON</b> is a symmetric block cipher submitted as a candidate for the Advanced Encryption Standard (AES). It is very efficient in hardware implementations and was designed by Chae Hoon Lim of Future Systems Inc.",
+   "missing": false,
+   "qid": "Q3648911",
+   "redirects": {
+    "CRYPTON (cipher)": [],
+    "Crypton (cipher)": []
+   },
+   "title": "CRYPTON",
+   "wikidata": []
+  },
+  "CS-Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>CS-Cipher</b> (for <i>Chiffrement Symétrique</i>) is a block cipher invented by Jacques Stern and Serge Vaudenay in 1998. It was submitted to the NESSIE project, but was not selected.",
+   "missing": false,
+   "qid": "Q1609474",
+   "redirects": {},
+   "title": "CS-Cipher",
+   "wikidata": []
+  },
+  "Camellia (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Camellia</b> is a symmetric key block cipher with a block size of 128 bits and key sizes of 128, 192 and 256 bits. It was jointly developed by Mitsubishi Electric and NTT of Japan. The cipher has been approved for use by the ISO/IEC, the European Union's NESSIE project and the Japanese CRYPTREC project. The cipher has security levels and processing abilities comparable to the Advanced Encryption Standard.",
+   "missing": false,
+   "qid": "Q1028476",
+   "redirects": {
+    "Camellia-128": [],
+    "Camellia-192": [],
+    "Camellia-256": []
+   },
+   "title": "Camellia (cipher)",
+   "wikidata": []
+  },
+  "Cellular Message Encryption Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>Cellular Message Encryption Algorithm</b> (<b>CMEA</b>) is a block cipher which was used for securing mobile phones in the United States. CMEA is one of four cryptographic primitives specified in a Telecommunications Industry Association (TIA) standard, and is designed to encrypt the control channel, rather than the voice data. In 1997, a group of cryptographers published attacks on the cipher showing it had several weaknesses which give it a trivial effective strength of a 24-bit to 32-bit cipher.\nSome accusations were made that the NSA had pressured the original designers into crippling CMEA, but the NSA has denied any role in the design or selection of the algorithm. The ECMEA and SCEMA ciphers are derived from CMEA.",
+   "missing": false,
+   "qid": "Q338574",
+   "redirects": {
+    "CMEA (cipher)": []
+   },
+   "title": "Cellular Message Encryption Algorithm",
+   "wikidata": [
+    "CMEA"
+   ]
+  },
+  "Chiasmus (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Chiasmus</b> is a secret German government block cipher that was leaked by reverse engineering. It became notorious for its dilettante use in the BSI's software GSTOOL, which used it in insecure Electronic Codebook (ECB) mode and generated the key with a pseudo random number generator initialized to the current system time, which means an effective key length that can easily be broken by brute force. The BSI tried to prevent the publication of these findings with legal threats.",
+   "missing": false,
+   "qid": "Q1071695",
+   "redirects": {},
+   "title": "Chiasmus (cipher)",
+   "wikidata": []
+  },
+  "Crab (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Crab</b> is a block cipher proposed by Burt Kaliski and Matt Robshaw at the first Fast Software Encryption workshop in 1993. Not really intended for use, Crab was developed to demonstrate how ideas from hash functions could be used to create a fast cipher.",
+   "missing": false,
+   "qid": "Q3696410",
+   "redirects": {},
+   "title": "Crab (cipher)",
+   "wikidata": []
+  },
+  "DEAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>DEAL</b> (<b>Data Encryption Algorithm with Larger blocks</b>) is a symmetric block cipher derived from the Data Encryption Standard (DES). Its design was presented by Lars Knudsen at the SAC conference in 1997, and submitted as a proposal to the AES contest in 1998 by Richard Outerbridge.",
+   "missing": false,
+   "qid": "Q284899",
+   "redirects": {},
+   "title": "DEAL",
+   "wikidata": []
+  },
+  "DES-X": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>DES-X</b> (or <b>DESX</b>) is a variant on the DES (Data Encryption Standard) symmetric-key block cipher intended to increase the complexity of a brute-force attack. The technique used to increase the complexity is called <i>key whitening</i>.",
+   "missing": false,
+   "qid": "Q2454245",
+   "redirects": {
+    "DESX": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "DES-X",
+   "wikidata": [
+    "DESX"
+   ]
+  },
+  "DFC (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>DFC</b> (<b>Decorrelated Fast Cipher</b>) is a symmetric block cipher which was\ncreated in 1998 by a group of researchers from École Normale Supérieure, CNRS, and France Télécom (including Jacques Stern and Serge Vaudenay) and submitted to the AES competition.",
+   "missing": false,
+   "qid": "Q4036876",
+   "redirects": {
+    "Decorrelated Fast Cipher": []
+   },
+   "title": "DFC (cipher)",
+   "wikidata": []
+  },
+  "Data Encryption Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Data Encryption Standard</b> (<b>DES</b> <span></span>) is a symmetric-key algorithm for the encryption of digital data. Although its short key length of 56 bits makes it too insecure for modern applications, it has been highly influential in the advancement of cryptography.",
+   "missing": false,
+   "qid": "Q135035",
+   "redirects": {
+    "DES (cryptography)": [],
+    "Data Encryption Algorithm": [],
+    "Data encryption standard": [
+     "Redirects from other capitalisations"
+    ],
+    "DataEncryptionStandard": [
+     "Redirects with old history"
+    ],
+    "Single DES": []
+   },
+   "title": "Data Encryption Standard",
+   "wikidata": [
+    "DES",
+    "DEA",
+    "Data Encryption Algorithm"
+   ]
+  },
+  "E2 (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>E2</b> is a symmetric block cipher which was created in 1998 by NTT and submitted to the AES competition.",
+   "missing": false,
+   "qid": "Q3045761",
+   "redirects": {},
+   "title": "E2 (cipher)",
+   "wikidata": [
+    "E2"
+   ]
+  },
+  "EnRUPT": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>EnRUPT</b> is a block cipher and a family of cryptographic algorithms based on XXTEA.\nEnRUPT hash function was submitted to SHA-3 competition but it wasn't selected to the second round.",
+   "missing": false,
+   "qid": "Q4038037",
+   "redirects": {},
+   "title": "EnRUPT",
+   "wikidata": []
+  },
+  "FEA-M": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>FEA-M (Fast Encryption Algorithm for Multimedia)</b> is a block cipher developed in 2001 by X. Yi, C. H. Tan, C. K. Siew, and M. R. Syed.",
+   "missing": false,
+   "qid": "Q5425305",
+   "redirects": {},
+   "title": "FEA-M",
+   "wikidata": [
+    "Fast Encryption Algorithm for Multimedia"
+   ]
+  },
+  "FEAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>FEAL</b> (the <b>Fast data Encipherment Algorithm</b>) is a block cipher proposed as an alternative to the Data Encryption Standard (DES), and designed to be much faster in software. The Feistel based algorithm was first published in 1987 by Akihiro Shimizu and Shoji Miyaguchi from NTT. The cipher is susceptible to various forms of cryptanalysis, and has acted as a catalyst in the discovery of differential and linear cryptanalysis.",
+   "missing": false,
+   "qid": "Q1388053",
+   "redirects": {},
+   "title": "FEAL",
+   "wikidata": [
+    "Fast Data Encipherment Algorithm"
+   ]
+  },
+  "FROG": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>FROG</b> is a block cipher authored by \nGeorgoudis, Leroux and Chaves. The algorithm can work with any block size between 8 and 128 bytes, and supports key sizes between 5 and 125 bytes. The algorithm consists of 8 rounds and has a very complicated key schedule.",
+   "missing": false,
+   "qid": "Q3063412",
+   "redirects": {},
+   "title": "FROG",
+   "wikidata": []
+  },
+  "GDES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>Generalized DES Scheme</b> (<b>GDES</b> or <b>G-DES</b>) is a variant of the DES symmetric-key block cipher designed with the intention of speeding up the encryption process while improving its security. The scheme was proposed by Ingrid Schaumuller-Bichl in 1981.",
+   "missing": false,
+   "qid": "Q2327219",
+   "redirects": {
+    "G-DES": []
+   },
+   "title": "GDES",
+   "wikidata": [
+    "G-DES"
+   ]
+  },
+  "GOST (block cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>GOST block cipher</b> (<b>Magma</b>), defined in the standard <b>GOST 28147-89</b>, is a Soviet and Russian government standard symmetric key block cipher with a block size of 64 bits. The original standard, published in 1989, did not give the cipher any name, but the most recent revision of the standard, <b>GOST R 34.12-2015</b>, specifies that it may be referred to as Magma. The GOST hash function is based on this cipher. The new standard also specifies a new 128-bit block cipher called Kuznyechik.",
+   "missing": false,
+   "qid": "Q2507783",
+   "redirects": {
+    "GOST 28147-89": [],
+    "GOST block cipher": [
+     "Redirects from modifications"
+    ],
+    "GOST89": []
+   },
+   "title": "GOST (block cipher)",
+   "wikidata": [
+    "Magma",
+    "GOST",
+    "GOST block cipher"
+   ]
+  },
+  "Grand Cru (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Grand Cru</b> is a block cipher invented in 2000 by Johan Borst. It was submitted to the NESSIE project, but was not selected.",
+   "missing": false,
+   "qid": "Q4039650",
+   "redirects": {
+    "GRAND CRU": [],
+    "Grand cru (cipher)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Grand Cru (cipher)",
+   "wikidata": []
+  },
+  "Hasty Pudding cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Hasty Pudding cipher</b> (<b>HPC</b>) is a variable-block-size block cipher designed by Richard Schroeppel, which was an unsuccessful candidate in the competition for selecting the U.S. Advanced Encryption Standard (AES).  It has a number of unusual properties for a block cipher: its input block size and key length are variable, and it includes an additional input parameter called the \"spice\" for use as a secondary, non-secret key.  The Hasty Pudding cipher was the only AES candidate designed exclusively by U.S. cryptographers.",
+   "missing": false,
+   "qid": "Q4040285",
+   "redirects": {
+    "HPC (cipher)": [],
+    "Hasty Pudding (cipher)": [],
+    "Hasty Pudding Cipher": [
+     "Redirects from other capitalisations"
+    ],
+    "Hasty pudding cipher": []
+   },
+   "title": "Hasty Pudding cipher",
+   "wikidata": []
+  },
+  "Hierocrypt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Hierocrypt-L1</b> and <b>Hierocrypt-3</b> are block ciphers created by\nToshiba in 2000. They were submitted to the NESSIE project, but were not selected. Both\nalgorithms were among the cryptographic techniques recommended for Japanese government use by CRYPTREC in 2003, however,  both have been dropped to \"candidate\" by CRYPTREC revision in 2013.",
+   "missing": false,
+   "qid": "Q4040651",
+   "redirects": {
+    "Hierocrypt-3": [],
+    "Hierocrypt-L1": []
+   },
+   "title": "Hierocrypt",
+   "wikidata": []
+  },
+  "ICE (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>ICE</b> (<i><b>I</b>nformation <b>C</b>oncealment <b>E</b>ngine</i>) is a symmetric-key block cipher published by Matthew Kwan in 1997. The algorithm is similar in structure to DES, but with the addition of a key-dependent bit permutation in the round function. The key-dependent bit permutation is implemented efficiently in software. The ICE algorithm is not subject to patents, and the source code has been placed into the public domain.",
+   "missing": false,
+   "qid": "Q1636024",
+   "redirects": {
+    "ICE cipher": [
+     "Redirects from modifications"
+    ],
+    "Information Concealment Engine": []
+   },
+   "title": "ICE (cipher)",
+   "wikidata": [
+    "Information Concealment Engine"
+   ]
+  },
+  "IDEA NXT": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>IDEA NXT</b> algorithm (previously known as <b>FOX</b>) is a block cipher designed by Pascal Junod and Serge Vaudenay of EPFL (Lausanne, Switzerland). It was conceived between 2001 and 2003.  The project was originally named FOX and was published in 2003. In May 2005, it was announced by MediaCrypt under the name <b>IDEA NXT</b>. IDEA NXT is the successor to the International Data Encryption Algorithm (IDEA) and also uses the Lai–Massey scheme. MediaCrypt AG holds patents on elements of IDEA and IDEA NXT. The cipher is specified in two configurations: NXT64 (with block of 64 bits, key of 128 bits, 16 rounds) and NXT128 (with block of 128 bits, key of 256 bits, 16 rounds).",
+   "missing": false,
+   "qid": "Q1389431",
+   "redirects": {
+    "FOX (cipher)": [],
+    "Fox (cipher)": [],
+    "Idea NXT": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "IDEA NXT",
+   "wikidata": []
+  },
+  "Intel Cascade Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>Intel Cascaded Cipher</b> is a high bandwidth block cipher, used as an optional component of the Output Content Protection DRM scheme of the Microsoft Windows Vista operating system. The cipher is based on Advanced Encryption Standard (AES) operating in counter mode, used for generating keys, and a 3-round version of Serpent for encrypting actual content.",
+   "missing": false,
+   "qid": "Q6043447",
+   "redirects": {},
+   "title": "Intel Cascade Cipher",
+   "wikidata": []
+  },
+  "International Data Encryption Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>International Data Encryption Algorithm</b> (<b>IDEA</b>), originally called <b>Improved Proposed Encryption Standard</b> (<b>IPES</b>), is a symmetric-key block cipher designed by James Massey of ETH Zurich and Xuejia Lai and was first described in 1991. The algorithm was intended as a replacement for the Data Encryption Standard (DES). IDEA is a minor revision of an earlier cipher, the Proposed Encryption Standard (PES).",
+   "missing": false,
+   "qid": "Q848204",
+   "redirects": {
+    "IDEA (cipher)": [],
+    "IDEA cipher": [],
+    "IDEA cypher": [],
+    "IDEA encryption algorithm": [],
+    "IPES cipher": [],
+    "Idea encryption": [],
+    "Improved Proposed Encryption Standard": [],
+    "PES (cipher)": [],
+    "Proposed Encryption Standard": []
+   },
+   "title": "International Data Encryption Algorithm",
+   "wikidata": [
+    "IDEA",
+    "Improved Proposed Encryption Standard",
+    "IPES"
+   ]
+  },
+  "Iraqi block cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>Iraqi block cipher</b> was a block cipher published in C source code form by anonymous FTP upload around July 1999, and widely distributed on Usenet. It is a five round unbalanced Feistel cipher operating on a 256 bit block with a 160 bit key.",
+   "missing": false,
+   "qid": "Q3801848",
+   "redirects": {
+    "Iraqi Block Cipher": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Iraqi block cipher",
+   "wikidata": []
+  },
+  "KASUMI": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>KASUMI</b> is a block cipher used in UMTS, GSM, and GPRS mobile communications systems.\nIn UMTS, KASUMI is used in the confidentiality (<i>f8</i>) and integrity algorithms (<i>f9</i>) with names UEA1 and UIA1, respectively.\nIn GSM, KASUMI is used in the <b>A5/3</b> and <b>A5/4</b> key stream generator and in GPRS in the <b>GEA3</b> and <b>GEA4</b> key stream generator.",
+   "missing": false,
+   "qid": "Q1718415",
+   "redirects": {
+    "A5/3": [],
+    "KASUMI (block cipher)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "KASUMI cipher": [],
+    "Kasumi (cipher)": []
+   },
+   "title": "KASUMI",
+   "wikidata": []
+  },
+  "KHAZAD": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>KHAZAD</b> is a block cipher designed by Paulo S. L. M. Barreto together with Vincent Rijmen, one of the designers of the Advanced Encryption Standard (Rijndael). KHAZAD is named after Khazad-dûm, the fictional dwarven realm in the writings of J. R. R. Tolkien (see also Khazad). KHAZAD was presented at the first NESSIE workshop in 2000, and, after some small changes, was selected as a finalist in the project.",
+   "missing": false,
+   "qid": "Q1110200",
+   "redirects": {
+    "KHAZAD (cipher)": [],
+    "Khazad (cipher)": []
+   },
+   "title": "KHAZAD",
+   "wikidata": []
+  },
+  "KN-Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>KN-Cipher</b> is a block cipher created by Kaisa Nyberg and Lars Knudsen in 1995. One of the first ciphers designed to be provably secure against ordinary differential cryptanalysis, KN-Cipher was later broken using higher order differential cryptanalysis.",
+   "missing": false,
+   "qid": "Q6334123",
+   "redirects": {},
+   "title": "KN-Cipher",
+   "wikidata": []
+  },
+  "Kalyna (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Kalyna</b> (Ukrainian: Калина, Viburnum opulus) is a symmetric block cipher. It supports block sizes of 128, 256 or 512 bits; the key length is either equal to or double the block size.",
+   "missing": false,
+   "qid": "Q29045264",
+   "redirects": {},
+   "title": "Kalyna (cipher)",
+   "wikidata": [
+    "Калина",
+    "DSTU 7624:2014"
+   ]
+  },
+  "KeeLoq": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>KeeLoq</b> is a proprietary hardware-dedicated block cipher that uses a non-linear feedback shift register (NLFSR).  The uni-directional command transfer protocol was designed by Frederick Bruwer of Nanoteq (Pty) Ltd., the cryptographic algorithm was created by Gideon Kuhn at the University of Pretoria, and the silicon implementation was by Willem Smit at Nanoteq (Pty) Ltd (South Africa) in the mid-1980s. KeeLoq was sold to Microchip Technology Inc in 1995 for $10 million. It is used in 'hopping code' encoders and decoders such as NTQ105/106/115/125D/129D, HCS101/2XX/3XX/4XX/5XX and MCS31X2. KeeLoq has been used in many remote keyless entry systems by such companies like Chrysler, Daewoo, Fiat, Ford, GM, Honda, Mercedes-Benz, Toyota, Volvo, Volkswagen Group, Clifford, Shurlok, and Jaguar.",
+   "missing": false,
+   "qid": "Q1737729",
+   "redirects": {
+    "Keeloq": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "KeeLoq",
+   "wikidata": [
+    "KEELOQ"
+   ]
+  },
+  "Khufu and Khafre": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Khufu</b> and <b>Khafre</b> are two block ciphers designed by Ralph Merkle in 1989 while working at Xerox's Palo Alto Research Center. Along with Snefru, a cryptographic hash function, the ciphers were named after the Egyptian Pharaohs Khufu, Khafre and Sneferu.",
+   "missing": false,
+   "qid": "Q2329462",
+   "redirects": {
+    "Khafre (cipher)": [],
+    "Khufu (cipher)": []
+   },
+   "title": "Khufu and Khafre",
+   "wikidata": []
+  },
+  "Kuznyechik": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<span title=\"Russian-language text\"><i lang=\"ru-Latn\"><b>Kuznyechik</b></i></span> (Russian for 'Grasshopper'; Cyrillic script: Кузнечик) is a symmetric block cipher. It has a block size of 128 bits and key length of 256 bits. It is defined in the National Standard of the Russian Federation <b>GOST R 34.12-2015</b> and also in RFC 7801. It has received scrutiny for the structure of its S-boxes, which the authors claim were randomly generated.",
+   "missing": false,
+   "qid": "Q21655497",
+   "redirects": {
+    "GOST R 34.12-2015": [],
+    "Grasshopper (block cipher)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Kuznyechik",
+   "wikidata": []
+  },
+  "LEA (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Lightweight Encryption Algorithm</b> (also known as <b>LEA</b>) is a 128-bit block cipher developed by South Korea in 2013 to provide confidentiality in high-speed environments such as big data and cloud computing, as well as lightweight environments such as IoT devices and mobile devices. LEA has three different key lengths: 128, 192, and 256 bits. LEA encrypts data about 1.5 to 2 times faster than AES, the most widely used block cipher in various software environments.",
+   "missing": false,
+   "qid": "Q96416915",
+   "redirects": {
+    "Lightweight Encryption Algorithm": []
+   },
+   "title": "LEA (cipher)",
+   "wikidata": []
+  },
+  "LOKI": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>LOKI89</b> and <b>LOKI91</b> are symmetric-key block ciphers designed as possible replacements for the Data Encryption Standard (DES). The ciphers were developed based on a body of work analysing DES, and are very similar to DES in structure. The <b>LOKI</b> algorithms were named for Loki, the god of mischief in Norse mythology.",
+   "missing": false,
+   "qid": "Q378566",
+   "redirects": {
+    "LOKI89": [],
+    "LOKI91": []
+   },
+   "title": "LOKI",
+   "wikidata": []
+  },
+  "LOKI97": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>LOKI97</b> is a block cipher which was a candidate in the Advanced Encryption Standard competition. It is a member of the LOKI family of ciphers, with earlier instances being LOKI89 and LOKI91. LOKI97 was designed by Lawrie Brown, assisted by Jennifer Seberry and Josef Pieprzyk.",
+   "missing": false,
+   "qid": "Q1648054",
+   "redirects": {},
+   "title": "LOKI97",
+   "wikidata": []
+  },
+  "Ladder-DES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Ladder-DES</b> is a block cipher designed in 1994 by Terry Ritter. It is a 4-round Feistel cipher with a block size of 128 bits, using DES as the round function. It has no actual key schedule, so the total key size is 4×56=224 bits.",
+   "missing": false,
+   "qid": "Q6469303",
+   "redirects": {},
+   "title": "Ladder-DES",
+   "wikidata": []
+  },
+  "Lucifer (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Lucifer</b> was the name given to several of the earliest civilian block ciphers, developed by Horst Feistel and his colleagues at IBM.  Lucifer was a direct precursor to the Data Encryption Standard.  One version, alternatively named <b>DTD-1</b>, saw commercial use in the 1970s for electronic banking.",
+   "missing": false,
+   "qid": "Q1343482",
+   "redirects": {
+    "\"Lucifer\" algorithm": [],
+    "Lucifer cipher": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Lucifer (cipher)",
+   "wikidata": []
+  },
+  "M6 (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>M6</b> is a block cipher proposed by Hitachi in 1997 for use in the IEEE 1394 FireWire standard. The design allows some freedom in choosing a few of the cipher's operations, so M6 is considered a family of ciphers. Due to export controls, M6 has not been fully published; nevertheless, a partial description of the algorithm based on a draft standard is given by Kelsey, et al. in their cryptanalysis of this family of ciphers.",
+   "missing": false,
+   "qid": "Q6713909",
+   "redirects": {},
+   "title": "M6 (cipher)",
+   "wikidata": []
+  },
+  "M8 (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>M8</b> is a block cipher designed by Hitachi in 1999. It is a modification of Hitachi's earlier M6 algorithm, designed for greater security and high performance in both hardware and 32-bit software implementations. M8 was registered by Hitachi in March 1999 as ISO/IEC 9979-0020.",
+   "missing": false,
+   "qid": "Q6713956",
+   "redirects": {},
+   "title": "M8 (cipher)",
+   "wikidata": []
+  },
+  "MAGENTA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>MAGENTA</b> is a symmetric key block cipher developed by Michael Jacobson Jr. and Klaus Huber for Deutsche Telekom. The name MAGENTA is an acronym for <b>Multifunctional Algorithm for General-purpose Encryption and Network Telecommunication Applications</b>. (The color magenta is also part of the corporate identity of Deutsche Telekom.) The cipher was submitted to the Advanced Encryption Standard process, but did not advance beyond the first round; cryptographic weaknesses were discovered and it was found to be one of the slower ciphers submitted.",
+   "missing": false,
+   "qid": "Q548973",
+   "redirects": {
+    "MAGENTA (cipher)": []
+   },
+   "title": "MAGENTA",
+   "wikidata": []
+  },
+  "MARS (cryptography)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>MARS</b> is a block cipher that was IBM's submission to the Advanced Encryption Standard process. MARS was selected as an AES finalist in August 1999, after the AES2 conference in March 1999, where it was voted as the fifth and last finalist algorithm.",
+   "missing": false,
+   "qid": "Q1881198",
+   "redirects": {
+    "MARS (cryptography)": [
+     "Redirects from moves"
+    ],
+    "MARS cipher": [],
+    "Mars (cipher)": []
+   },
+   "title": "MARS (cipher)",
+   "wikidata": []
+  },
+  "MESH (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>MESH</b> is a block cipher designed in 2002 by Jorge Nakahara, Jr., Vincent Rijmen, Bart Preneel, and Joos Vandewalle. MESH is based directly on IDEA and uses the same basic operations.",
+   "missing": false,
+   "qid": "Q3272892",
+   "redirects": {},
+   "title": "MESH (cipher)",
+   "wikidata": []
+  },
+  "MISTY1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>MISTY1</b> (or <b>MISTY-1</b>) is a block cipher designed in 1995 by Mitsuru Matsui and others for Mitsubishi Electric.",
+   "missing": false,
+   "qid": "Q4043435",
+   "redirects": {
+    "MISTY": [],
+    "MISTY 1": [],
+    "MISTY-1": [],
+    "Misty 1": [],
+    "Misty-1": [],
+    "Misty1": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MISTY1",
+   "wikidata": [
+    "MISTY-1"
+   ]
+  },
+  "MMB (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>MMB</b> (<b>Modular Multiplication-based Block cipher</b>) is a block cipher designed by Joan Daemen as an improved replacement for the IDEA cipher. Modular multiplication is the central element in the design. Weaknesses in the key schedule were identified by Eli Biham, and this, together with the cipher's not having been designed to resist linear cryptanalysis, meant that other designs were pursued instead, such as 3-Way.",
+   "missing": false,
+   "qid": "Q2894267",
+   "redirects": {},
+   "title": "MMB (cipher)",
+   "wikidata": []
+  },
+  "MULTI2": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>MULTI2</b> is a block cipher, developed by Hitachi in 1988. Designed for general-purpose cryptography, its current use is encryption of high-definition television broadcasts in Japan.",
+   "missing": false,
+   "qid": "Q3273310",
+   "redirects": {},
+   "title": "MULTI2",
+   "wikidata": []
+  },
+  "MacGuffin (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>MacGuffin</b> is a block cipher created in 1994 by Bruce Schneier and Matt Blaze at a Fast Software Encryption workshop. It was intended as a catalyst for analysis of a new cipher structure, known as Generalized Unbalanced Feistel Networks (GUFNs). The cryptanalysis proceeded very quickly, so quickly that the cipher was broken at the same workshop by Vincent Rijmen and Bart Preneel.",
+   "missing": false,
+   "qid": "Q11127451",
+   "redirects": {},
+   "title": "MacGuffin (cipher)",
+   "wikidata": []
+  },
+  "Madryga": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Madryga</b> is a block cipher published in 1984 by W. E. Madryga. It was designed to be easy and efficient for implementation in software. Serious weaknesses have since been found in the algorithm, but it was one of the first encryption algorithms to make use of data-dependent rotations, later used in other ciphers, such as RC5 and RC6.",
+   "missing": false,
+   "qid": "Q2075709",
+   "redirects": {},
+   "title": "Madryga",
+   "wikidata": []
+  },
+  "Mercy (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Mercy</b> is a tweakable block cipher designed by Paul Crowley for disk encryption.",
+   "missing": false,
+   "qid": "Q17082481",
+   "redirects": {},
+   "title": "Mercy (cipher)",
+   "wikidata": []
+  },
+  "MultiSwap": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>MultiSwap</b> is a block cipher/MAC created by Microsoft in 1999 as part of its Windows Media DRM service (WMDRM). Microsoft's internal name for the algorithm is not publicly known; it was dubbed MultiSwap in a 2001 report on WMDRM under the pseudonym \"Beale Screamer\".",
+   "missing": false,
+   "qid": "Q6934537",
+   "redirects": {},
+   "title": "MultiSwap",
+   "wikidata": []
+  },
+  "NOEKEON": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>NOEKEON</b> <span></span> is a family of two block ciphers designed by Joan Daemen, Michaël Peeters, Gilles Van Assche and Vincent Rijmen and submitted to the NESSIE project in September 2000.  The two ciphers are \"direct mode\" NOEKEON, to be used for maximum efficiency where related-key attacks are not possible, and \"indirect mode\" NOEKEON where they are.",
+   "missing": false,
+   "qid": "Q6954867",
+   "redirects": {
+    "Noekeon": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NOEKEON",
+   "wikidata": []
+  },
+  "NUSH": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>NUSH</b> is a block cipher invented by Anatoly Lebedev and Alexey Volchkov for the Russian company LAN Crypto. It was submitted to the NESSIE project, but was not selected.",
+   "missing": false,
+   "qid": "Q4045002",
+   "redirects": {},
+   "title": "NUSH",
+   "wikidata": []
+  },
+  "New Data Seal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>New Data Seal (NDS)</b> is a block cipher that was designed at IBM in 1975, based on the Lucifer algorithm that became DES.",
+   "missing": false,
+   "qid": "Q17082957",
+   "redirects": {},
+   "title": "New Data Seal",
+   "wikidata": []
+  },
+  "NewDES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>NewDES</b> is a symmetric key block cipher. It was created in 1984–1985 by Robert Scott as a potential DES replacement.",
+   "missing": false,
+   "qid": "Q2735449",
+   "redirects": {},
+   "title": "NewDES",
+   "wikidata": []
+  },
+  "Nimbus (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Nimbus</b> is a block cipher invented by Alexis Machado in 2000. It was submitted to the NESSIE project, but was not selected.",
+   "missing": false,
+   "qid": "Q7037633",
+   "redirects": {},
+   "title": "Nimbus (cipher)",
+   "wikidata": []
+  },
+  "PRESENT": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PRESENT</b> is a lightweight block cipher, developed by Orange Labs (France), Ruhr University Bochum (Germany) and the Technical University of Denmark in 2007. PRESENT was designed by Andrey Bogdanov, Lars R. Knudsen, Gregor Leander, Christof Paar, Axel Poschmann, Matthew J. B. Robshaw, Yannick Seurin, and  C. Vikkelsoe. The algorithm is notable for its compact size (about 3 times smaller than AES).",
+   "missing": false,
+   "qid": "Q4047327",
+   "redirects": {
+    "PRESENT (cipher)": [
+     "Redirects from moves"
+    ],
+    "Present (cipher)": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PRESENT",
+   "wikidata": []
+  },
+  "QARMA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>QARMA</b> (from <b>Q</b>ualcomm <b>ARM</b> <b>A</b>uthenticator) is a lightweight tweakable block cipher primarily known for its use in the ARMv8 architecture for protection of software as a cryptographic hash for the Pointer Authentication Code. The cipher was proposed by Roberto Avanzi in 2016. Two versions of QARMA are defined: QARMA-64 (64-bit block size with a 128-bit encryption key) and QARMA-128 (128-bit block size with a 256-bit key). The design of the QARMA was influenced by PRINCE and MANTIS. The cipher is intended for fully-unrolled hardware implementations with low latency (like memory encryption). Unlike the XTS mode, the address can be directly used as a tweak and does not need to be whitened with the block encryption first.",
+   "missing": false,
+   "qid": "Q112939364",
+   "redirects": {},
+   "title": "QARMA",
+   "wikidata": []
+  },
+  "RC2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In cryptography, <b>RC2</b> (also known as <b>ARC2</b>) is a symmetric-key block cipher designed by Ron Rivest in 1987.  \"RC\" stands for \"Ron's Code\" (see also RC2, RC5 and RC6), but generally called simply RC2. Other ciphers designed by Ron Rivest include RC4, RC5, and RC6.",
+   "missing": false,
+   "qid": "Q1753382",
+   "redirects": {
+    "RC2 (cipher)": []
+   },
+   "title": "RC2",
+   "wikidata": [
+    "ARC2"
+   ]
+  },
+  "RC5": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>RC5</b> is a symmetric-key block cipher notable for its simplicity. Designed by Ronald Rivest in 1994, According to Ron Rivest, <i>RC</i> stands for \"Ron's Code\" but its documentation gives only RC5 as its name. The Advanced Encryption Standard (AES) candidate RC6 was based on RC5.",
+   "missing": false,
+   "qid": "Q1349650",
+   "redirects": {
+    "RC5 cipher": [],
+    "RC5 encryption algorithm": []
+   },
+   "title": "RC5",
+   "wikidata": []
+  },
+  "RC6": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>RC6</b> is a symmetric key block cipher derived from RC5. It was designed by Ron Rivest, Matt Robshaw, Ray Sidney, and Yiqun Lisa Yin to meet the requirements of the Advanced Encryption Standard (AES) competition. The algorithm was one of the five finalists, and also was submitted to the NESSIE and CRYPTREC projects. It was a proprietary algorithm, patented by RSA Security. According to Ron Rivest, the RC stands for <i>Ron's Code</i>, but the RC documentation says simply RC6.",
+   "missing": false,
+   "qid": "Q1356939",
+   "redirects": {
+    "RC6 cipher": [],
+    "RC6 encryption algorithm": []
+   },
+   "title": "RC6",
+   "wikidata": []
+  },
+  "REDOC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>REDOC II</b> and <b>REDOC III</b> are block ciphers designed by cryptographer Michael Wood for Cryptech Inc and are optimised for use in software. Both REDOC ciphers are patented.",
+   "missing": false,
+   "qid": "Q2028197",
+   "redirects": {
+    "REDOC II": [],
+    "REDOC III": [],
+    "REDOC-II": [],
+    "REDOC-III": []
+   },
+   "title": "REDOC",
+   "wikidata": []
+  },
+  "Red Pike (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Red Pike</b> is a classified United Kingdom government encryption algorithm, proposed for use by the National Health Service by GCHQ, but designed for a \"broad range of applications in the British government\". Little is publicly known about Red Pike, except that it is a block cipher with a 64-bit block size and 64-bit key length.  According to the academic study of the cipher cited below and quoted in a paper by Ross Anderson and Markus Kuhn, it \"uses the same basic operations as RC5\" (add, XOR, and left shift) and \"has no look-up tables, virtually no key schedule and requires only five lines of code\"; \"the influence of each key bit quickly cascades\" and \"each encryption involves of the order of 100 operations\". 64 bits of key entropy are not considered secure anymore.",
+   "missing": false,
+   "qid": "Q615772",
+   "redirects": {
+    "Thames Bridge (cryptography)": []
+   },
+   "title": "Red Pike (cipher)",
+   "wikidata": []
+  },
+  "S-1 block cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>S-1 block cipher</b> was a block cipher posted in source code form on Usenet on 11 August 1995. Although incorrect security markings immediately indicated a hoax, there were several features of the code which suggested it might be leaked source code for the Skipjack cipher, which was still classified at the time.",
+   "missing": false,
+   "qid": "Q727476",
+   "redirects": {
+    "S-1 block cipher (hoax)": [
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "S-1 block cipher",
+   "wikidata": []
+  },
+  "SAVILLE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>SAVILLE</b> is a classified NSA Type 1 encryption algorithm, developed in the late 1960s, jointly by the Government Communications Headquarters (GCHQ) in the UK and the National Security Agency (NSA) in the US. It is used broadly, often for voice encryption, and implemented in many encryption devices.",
+   "missing": false,
+   "qid": "Q2205067",
+   "redirects": {
+    "Saville (cipher)": []
+   },
+   "title": "SAVILLE",
+   "wikidata": []
+  },
+  "SC2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>SC2000</b> is a block cipher invented by a research group at Fujitsu Labs. It was submitted to the NESSIE project, but was not selected. It was among the cryptographic techniques recommended for Japanese government use by CRYPTREC in 2003; however, it was dropped to \"candidate\" by CRYPTREC revision in 2013.",
+   "missing": false,
+   "qid": "Q3459272",
+   "redirects": {},
+   "title": "SC2000",
+   "wikidata": []
+  },
+  "SEED": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>SEED</b> is a block cipher developed by the Korea Information Security Agency (KISA). It is used broadly throughout South Korean industry, but seldom found elsewhere. It gained popularity in Korea because 40-bit encryption was not considered strong enough, so the Korea Information Security Agency developed its own standard. However, this decision has historically limited the competition of web browsers in Korea, as no major SSL libraries or web browsers supported the SEED algorithm, requiring users to use an ActiveX control in Internet Explorer for secure web sites.",
+   "missing": false,
+   "qid": "Q1061548",
+   "redirects": {
+    "SEED (cipher)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ]
+   },
+   "title": "SEED",
+   "wikidata": []
+  },
+  "SHACAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>SHACAL-1</b> (originally simply <b>SHACAL</b>) is a 160-bit block cipher based on SHA-1, and supports keys from 128-bit to 512-bit. <b>SHACAL-2</b> is a 256-bit block cipher based upon the larger hash function SHA-256.",
+   "missing": false,
+   "qid": "Q474055",
+   "redirects": {
+    "SHACAL-1": [],
+    "SHACAL-2": [],
+    "SHACAL1": [],
+    "SHACAL2": [],
+    "Shacal": [
+     "Redirects from other capitalisations"
+    ],
+    "Shacal-1": [],
+    "Shacal-2": [],
+    "Shacal1": [],
+    "Shacal2": []
+   },
+   "title": "SHACAL",
+   "wikidata": [
+    "SHACAL-1",
+    "SHACAL-2"
+   ]
+  },
+  "SHARK": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>SHARK</b> is a block cipher identified as one of the predecessors of Rijndael (the Advanced Encryption Standard).",
+   "missing": false,
+   "qid": "Q2658354",
+   "redirects": {
+    "SHARK (cipher)": [],
+    "Shark (cipher)": []
+   },
+   "title": "SHARK",
+   "wikidata": []
+  },
+  "SM4 (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>ShāngMì 4</b> (<b>SM4, 商密4</b>) (formerly <b>SMS4</b>) is a block cipher, standardised for commercial cryptography in China. It is used in the Chinese National Standard for Wireless LAN WAPI (WLAN Authentication and Privacy Infrastructure), and with Transport Layer Security.",
+   "missing": false,
+   "qid": "Q1333561",
+   "redirects": {
+    "SM4 (cryptography)": [],
+    "SM4 Algorithm": [
+     "Redirects from moves"
+    ],
+    "SM4 algorithm": [
+     "Redirects from moves"
+    ],
+    "SMS4": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SM4 (cipher)",
+   "wikidata": [
+    "SMS4",
+    "SM4"
+   ]
+  },
+  "SXAL/MBAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>SXAL</b> (substitution xor algorithm, sometimes called <b>SXAL8</b>) is a block cipher designed in 1993 by Yokohama-based Laurel Intelligent Systems. It is normally used in a special mode of operation called <b>MBAL</b> (multi-block algorithm). SXAL/MBAL has been used for encryption in a number of Japanese PC cards and smart cards.",
+   "missing": false,
+   "qid": "Q7395234",
+   "redirects": {
+    "MBAL": [],
+    "SXAL": [],
+    "SXAL8": [],
+    "SXAL8/MBAL": []
+   },
+   "title": "SXAL/MBAL",
+   "wikidata": [
+    "Substitution Xor ALgorithm / Multi Block ALgorithm",
+    "Substitution Xor ALgorithm",
+    "Multi Block ALgorithm",
+    "SXAL",
+    "MBAL"
+   ]
+  },
+  "Secure and Fast Encryption Routine": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>SAFER</b> (<b>Secure and Fast Encryption Routine</b>) is the name of a family of block ciphers designed primarily by James Massey (one of the designers of IDEA) on behalf of Cylink Corporation. Its first variant was published in 1993, and other variants were published until about 2000. The early  <b>SAFER K</b> and <b>SAFER SK</b> designs share the same encryption function, but differ in the number of rounds and the key schedule. More recent versions – <b>SAFER+</b> and <b>SAFER++</b> – were submitted as candidates to the AES process in 1998 and the NESSIE project in 2000, respectively. All of the algorithms in the SAFER family are unpatented and available for unrestricted use.",
+   "missing": false,
+   "qid": "Q2601463",
+   "redirects": {
+    "SAFER SK": [],
+    "SAFER plus": [],
+    "SAFER plus plus": [],
+    "SAFER+": [],
+    "SAFER++": [],
+    "Secure And Fast Encryption Routine": []
+   },
+   "title": "Secure and Fast Encryption Routine",
+   "wikidata": [
+    "Secure And Fast Encryption Routine"
+   ]
+  },
+  "Serpent (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Serpent</b> is a symmetric key block cipher that was a finalist in the Advanced Encryption Standard (AES) contest, in which it ranked second to Rijndael. Serpent was designed by Ross Anderson, Eli Biham, and Lars Knudsen.",
+   "missing": false,
+   "qid": "Q1501904",
+   "redirects": {
+    "Serpent encryption algorithm": []
+   },
+   "title": "Serpent (cipher)",
+   "wikidata": []
+  },
+  "Simon (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Simon</b> is a family of lightweight block ciphers publicly released by the National Security Agency (NSA) in June 2013. Simon has been optimized for performance in hardware implementations, while its sister algorithm, Speck, has been optimized for software implementations.",
+   "missing": false,
+   "qid": "Q17084394",
+   "redirects": {
+    "Simon (Cipher)": []
+   },
+   "title": "Simon (cipher)",
+   "wikidata": []
+  },
+  "Skipjack (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Skipjack</b> is a block cipher — an algorithm for encryption — developed by the United States National Security Agency (NSA). Initially a classified encryption algorithm, it was developed for use in the controversial Clipper chip. In 1998, the algorithm was declassified.",
+   "missing": false,
+   "qid": "Q1422306",
+   "redirects": {
+    "Skipjack algorithm": [],
+    "Skipjack cypher": [],
+    "Skipjack encryption algorithm": []
+   },
+   "title": "Skipjack (cipher)",
+   "wikidata": [
+    "Skipjack"
+   ]
+  },
+  "Speck (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Speck</b> is part of a family of lightweight block ciphers publicly released by the National Security Agency (NSA) in June 2013. Speck has been optimized for performance in software implementations, while its sister algorithm, Simon, has been optimized for hardware implementations. Speck is an add–rotate–xor (ARX) cipher.",
+   "missing": false,
+   "qid": "Q17084934",
+   "redirects": {
+    "Speck (Cipher)": []
+   },
+   "title": "Speck (cipher)",
+   "wikidata": []
+  },
+  "Spectr-H64": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Spectr-H64</b> is a block cipher designed in 2001 by N. D. Goots, A. A. Moldovyan and N. A. Moldovyan. It relies heavily on the permutation of individual bits, so  is much better suited to implementation in hardware than in software.",
+   "missing": false,
+   "qid": "Q7575152",
+   "redirects": {},
+   "title": "Spectr-H64",
+   "wikidata": []
+  },
+  "Square (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Square</b> (sometimes written <b>S<small>QUARE</small></b>) is a block cipher invented by Joan Daemen and Vincent Rijmen. The design, published in 1997, is a forerunner to Rijndael, which has been adopted as the Advanced Encryption Standard. Square was introduced together with a new form of cryptanalysis discovered by Lars Knudsen, called the \"Square attack\".",
+   "missing": false,
+   "qid": "Q2755328",
+   "redirects": {},
+   "title": "Square (cipher)",
+   "wikidata": []
+  },
+  "Threefish": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Threefish</b> is a symmetric-key tweakable block cipher designed as part of the Skein hash function, an entry in the NIST hash function competition. Threefish uses no S-boxes or other table lookups in order to avoid cache timing attacks; its nonlinearity comes from alternating additions with exclusive ORs.  In that respect, it is similar to Salsa20, TEA, and the SHA-3 candidates CubeHash and BLAKE.",
+   "missing": false,
+   "qid": "Q4051445",
+   "redirects": {},
+   "title": "Threefish",
+   "wikidata": []
+  },
+  "Tiny Encryption Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, the <b>Tiny Encryption Algorithm</b> (<b>TEA</b>) is a block cipher notable for its simplicity of description and implementation, typically a few lines of code. It was designed by David Wheeler and Roger Needham of the Cambridge Computer Laboratory; it was first  presented at the Fast Software Encryption workshop in Leuven in 1994, and first published in the proceedings of that workshop.",
+   "missing": false,
+   "qid": "Q1595597",
+   "redirects": {
+    "TEA (cipher)": [],
+    "TEA3": []
+   },
+   "title": "Tiny Encryption Algorithm",
+   "wikidata": [
+    "TEA"
+   ]
+  },
+  "Treyfer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Treyfer</b> is a block cipher/MAC designed in 1997 by Gideon Yuval. Aimed at smart card applications, the algorithm is extremely simple and compact; it can be implemented in just 29 bytes of 8051 machine code.",
+   "missing": false,
+   "qid": "Q7839625",
+   "redirects": {},
+   "title": "Treyfer",
+   "wikidata": []
+  },
+  "Triple DES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Triple DES</b> (<b>3DES</b> or <b>TDES</b>), officially the <b>Triple Data Encryption Algorithm</b> (<b>TDEA</b> or <b>Triple DEA</b>), is a symmetric-key block cipher, which applies the Data Encryption Standard (DES) cipher algorithm three times to each data block. At the time of its development, the 56-bit key size of DES was increasingly considered inadequate against newer cryptanalysis techniques, and rapid growth in computer performance, as predicted by Moore's law, made brute-force attacks increasingly possible and practical. Triple DES increases the effective key size to 112 bits. A CVE released in 2016, <i>CVE-2016-2183</i>, disclosed a major security vulnerability in the DES and 3DES encryption algorithms. This CVE, combined with the inadequate key size of 3DES, led to NIST deprecating 3DES in 2019 and disallowing all uses (except processing already encrypted data) by the end of 2023. It has been replaced with the more secure, more robust Advanced Encryption Standard, the AES.",
+   "missing": false,
+   "qid": "Q134983",
+   "redirects": {
+    "3-DES": [
+     "Redirects from alternative hyphenations",
+     "Redirects from numerals"
+    ],
+    "3DES": [],
+    "3DES-EDE": [],
+    "3des": [],
+    "DES-EDE": [],
+    "DESede": [],
+    "Des3": [],
+    "Double DES": [],
+    "Sweet32": [],
+    "TDEA": [],
+    "TDES": [],
+    "Triple DEA": [],
+    "Triple Data Encryption Algorithm": [],
+    "Triple Data Encryption Standard": [],
+    "Triple des": [
+     "Redirects from other capitalisations"
+    ],
+    "Triple-DES": [
+     "Redirects from modifications"
+    ],
+    "TripleDES": []
+   },
+   "title": "Triple DES",
+   "wikidata": [
+    "3DES",
+    "Triple Data Encryption Standard",
+    "TDEA",
+    "Triple DEA",
+    "Triple Data Encryption Algorithm",
+    "TripleDES"
+   ]
+  },
+  "Twofish": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Twofish</b> is a symmetric key block cipher with a block size of 128 bits and key sizes up to 256 bits. It was one of the five finalists of the Advanced Encryption Standard contest, but it was not selected for standardization. Twofish is related to the earlier block cipher Blowfish.",
+   "missing": false,
+   "qid": "Q747320",
+   "redirects": {
+    "TwoFish": [
+     "Redirects from other capitalisations"
+    ],
+    "Twofish (cipher)": [],
+    "Twofish encryption algorithm": []
+   },
+   "title": "Twofish",
+   "wikidata": []
+  },
+  "UES (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>UES</b> (<b>Universal Encryption Standard</b>) is a block cipher designed in 1999 by Helena Handschuh and Serge Vaudenay. They proposed it as a transitional step, to prepare for the completion of the AES process.",
+   "missing": false,
+   "qid": "Q7864434",
+   "redirects": {
+    "Universal Encryption Standard": []
+   },
+   "title": "UES (cipher)",
+   "wikidata": []
+  },
+  "XTEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>XTEA</b> (<b>eXtended TEA</b>) is a block cipher designed to correct weaknesses in TEA. The cipher's designers were David Wheeler and Roger Needham of the Cambridge Computer Laboratory, and the algorithm was presented in an unpublished technical report in 1997 (Needham and Wheeler, 1997). It is not subject to any patents.",
+   "missing": false,
+   "qid": "Q1384945",
+   "redirects": {
+    "BTEA": [],
+    "Block TEA": []
+   },
+   "title": "XTEA",
+   "wikidata": [
+    "eXtended TEA"
+   ]
+  },
+  "XXTEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Corrected Block TEA</b> (often referred to as <b>XXTEA</b>) is a block cipher designed to correct weaknesses in the original Block TEA.",
+   "missing": false,
+   "qid": "Q4021631",
+   "redirects": {
+    "Corrected BTEA": [],
+    "Corrected Block TEA": []
+   },
+   "title": "XXTEA",
+   "wikidata": []
+  },
+  "Zodiac (cipher)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In cryptography, <b>Zodiac</b> is a block cipher designed in 2000 by Chang-Hyi Lee for the Korean firm SoftForum.",
+   "missing": false,
+   "qid": "Q8073224",
+   "redirects": {
+    "Zodiac cipher": []
+   },
+   "title": "Zodiac (cipher)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "3DES-EDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "3way Logistics": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "3-Way"
+  },
+  "A5/4": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "AES Key": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Encryption Standard"
+  },
+  "AES encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Encryption Standard"
+  },
+  "ARM": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Arm (disambiguation)"
+  },
+  "Advanced Encryption System": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Encryption Standard"
+  },
+  "Advanced Encryption Technology": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Encryption Standard"
+  },
+  "Ake98": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Akelarre (cipher)"
+  },
+  "BTEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "XTEA"
+  },
+  "BaseKing": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "BaseKing"
+  },
+  "Blowfish encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blowfish (cipher)"
+  },
+  "Blowfish key": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blowfish (cipher)"
+  },
+  "Blowy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CAST": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "CAST"
+  },
+  "Corrected BTEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "XXTEA"
+  },
+  "DEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Drug Enforcement Administration"
+  },
+  "DES-EDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "DSTU 7624": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DSTU 7624:2014": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DTD-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Data Encryption Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data Encryption Standard"
+  },
+  "Data Encryption Algorithm with Larger Blocks": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Decorrelated Fast Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "DFC (cipher)"
+  },
+  "Des3": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "Double DES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "FIPS 197": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Encryption Standard"
+  },
+  "Fast Encryption Algorithm for Multimedia": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GEA3": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GEA4": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GM/T 0002-2012": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generalized DES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generalized DES Scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grasshopper": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Grasshopper"
+  },
+  "HPC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "HPC"
+  },
+  "Hierocrypt-L1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hierocrypt"
+  },
+  "High Security and Lightweight": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IDEA cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "International Data Encryption Algorithm"
+  },
+  "IDEA encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "International Data Encryption Algorithm"
+  },
+  "IPES": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Ipes"
+  },
+  "IPES cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "International Data Encryption Algorithm"
+  },
+  "Idea encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "International Data Encryption Algorithm"
+  },
+  "Improved Proposed Encryption Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "International Data Encryption Algorithm"
+  },
+  "Information Concealment Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ICE (cipher)"
+  },
+  "Intel Cascaded Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "KS X 1213": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Lightweight Encryption Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "LEA (cipher)"
+  },
+  "MBAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SXAL/MBAL"
+  },
+  "MISTY": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "MISTY1"
+  },
+  "Modular Multiplication-based Block Cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multi Block ALgorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Multifunctional Algorithm for General-purpose Encryption and Network Telecommunication Applications": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NDS": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "NDS"
+  },
+  "PES": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "PES"
+  },
+  "Proposed Encryption Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "International Data Encryption Algorithm"
+  },
+  "RC5 encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC5"
+  },
+  "RC6 encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "RC6"
+  },
+  "Rijndael encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Encryption Standard"
+  },
+  "Rjindael": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Advanced Encryption Standard"
+  },
+  "SAFER K": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SAFER SK": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Secure and Fast Encryption Routine"
+  },
+  "SAFER plus plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Secure and Fast Encryption Routine"
+  },
+  "SM4, 商密4": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SXAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SXAL/MBAL"
+  },
+  "SXAL8": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SXAL/MBAL"
+  },
+  "SXAL8/MBAL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SXAL/MBAL"
+  },
+  "Secure Cipher 2000": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Serpent encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Serpent (cipher)"
+  },
+  "ShāngMì 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Single DES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Data Encryption Standard"
+  },
+  "Skipjack cypher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skipjack (cipher)"
+  },
+  "Skipjack encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Skipjack (cipher)"
+  },
+  "Sony Clefia": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CLEFIA"
+  },
+  "Substitution Xor ALgorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Substitution Xor ALgorithm / Multi Block ALgorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sweet32": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "TDES": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "Thames Bridge": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Thames Bridge"
+  },
+  "Threefish-1024": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Threefish-256": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Threefish-512": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Triple DEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "Triple Data Encryption Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "Triple Data Encryption Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Triple DES"
+  },
+  "Twofish encryption algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Twofish"
+  },
+  "UEA1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Unified Encryption Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Universal Encryption Standard": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "UES (cipher)"
+  },
+  "bcrypt cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Калина": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

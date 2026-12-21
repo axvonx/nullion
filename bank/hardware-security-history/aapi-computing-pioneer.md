@@ -3,12 +3,12 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 > A real Asian American or Pacific Islander person notable in computing (An Wang, Fei-Fei Li, Jerry Yang), as Wikipedia classifies them.
 
 ## Off-by-one
-- Jensen Huang | Jen-Hsun Huang | Huang Jensen (auto)
+- Jensen Huang | Jen-Hsun Huang | Huang Jensen | Jen-Hsun | Jensen | Jen-hsun Jensen Huang | Huang Jen Hsun | Huang Renxun | N̂g Jîn-hun | 黃仁勳 | 黄仁勋 (auto)
 - Jerry Yang | Yang Jerry | Jerry Chih-Yuan Yang (auto)
 - Satya Nadella | Nadella Satya | Nadella | Satya Narayana Nadella (auto)
 
 ## Null pointer exception
-- Steve Chen | Chen Steve (auto)
+- Steve Chen | Chen Steve | Steven Shih Chen | 陳士駿 | 陈士骏 | Chén Shìjùn (auto)
 - Amit Singhal | Singhal Amit (auto)
 - Sabeer Bhatia | Bhatia Sabeer (auto)
 - Theodore Ts'o | Ted Ts'o | Tytso (auto)
@@ -75,7 +75,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Keshab K. Parhi | Parhi (auto)
 - Keshav K Pingali (auto)
 - King-Sun Fu | K. S. Fu (auto)
-- Ming C. Lin (auto)
+- Ming C. Lin | Ming Chieh Lin | Ming Lin | M. C. Lin (auto)
 - Paul Tseng (auto)
 - V. S. Subrahmanian (auto)
 - Vijay Vazirani (auto)

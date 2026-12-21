@@ -1,0 +1,64 @@
+{
+ "articles": {
+  "Fractional Brownian motion": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In probability theory, <b>fractional Brownian motion</b> (<b>fBm</b>), also called a <b>fractal Brownian motion</b>, is a generalization of Brownian motion.  Unlike classical Brownian motion, the increments of fBm need not be independent.  fBm is a continuous-time Gaussian process <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>B</mi><mrow data-mjx-texclass=\"ORD\"><mi>H</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> on <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy=\"false\">]</mo></mstyle></mrow></math>, that starts at zero, has expectation zero for all <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mi>T</mi><mo stretchy=\"false\">]</mo></mstyle></mrow></math>, and has the following covariance function:",
+   "missing": false,
+   "qid": "Q1143293",
+   "redirects": {
+    "Fractional Brownian motion of order n": [
+     "Redirects from merges"
+    ],
+    "Fractional Gaussian noise": [],
+    "Fractional brownian motion": [
+     "Redirects from other capitalisations"
+    ],
+    "Fractional brownian motion of order n": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Fractional Brownian motion",
+   "wikidata": []
+  },
+  "Weierstrass–Mandelbrot function": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>Weierstrass–Mandelbrot function</b> (often abbreviated <b>W-M function</b> and sometimes referred to as Weierstrass–Mandelbrot Noise) is a generalization of the classical Weierstrass function, extended to higher dimensions to model natural fractal phenomena. It is frequently used in terrain generation, particularly in simulated environments for robotics and autonomous vehicle testing. Unlike its 1D counterpart, the W-M function in multiple dimensions displays directionality, anisotropy, and multifractality, making it suitable for simulations of physically realistic surfaces.",
+   "missing": false,
+   "qid": "Q135682307",
+   "redirects": {
+    "Weierstrass-Mandelbrot function": []
+   },
+   "title": "Weierstrass–Mandelbrot function",
+   "wikidata": [
+    "W-M function"
+   ]
+  }
+ },
+ "names": {
+  "Fractional Brownian motion of order n": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Fractional Brownian motion"
+  },
+  "Fractional Gaussian noise": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fractional Brownian motion"
+  },
+  "W-M function": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

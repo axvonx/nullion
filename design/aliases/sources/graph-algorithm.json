@@ -1,0 +1,86 @@
+{
+ "articles": {
+  "Breadth-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In computer science, <b>breadth-first search</b> (<b>BFS</b>) is an algorithm for searching a tree data structure for a node that satisfies a given property. It starts at the tree root and explores all nodes at the present depth prior to moving on to the nodes at the next depth level. Extra memory, usually a queue, is needed to keep track of the child nodes that were encountered but not yet explored.",
+   "missing": false,
+   "qid": "Q325904",
+   "redirects": {
+    "Applications of breadth-first search": [
+     "Redirects to sections"
+    ],
+    "BFS algorithm": [],
+    "Breadth first recursion": [],
+    "Breadth first search": [],
+    "Breadth-First Search": [
+     "Redirects from other capitalisations"
+    ],
+    "Breadth-first": [],
+    "Breadth-first traversal": [],
+    "Breath first search": [
+     "Redirects from misspellings"
+    ],
+    "Breath-first search": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Breadth-first search",
+   "wikidata": [
+    "BFS",
+    "breadth first search"
+   ]
+  },
+  "Label propagation algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Label propagation</b> is a semi-supervised algorithm in machine learning that assigns labels to previously unlabeled data points. At the start of the algorithm, a (generally small) subset of the data points have labels (or classifications). These labels are propagated to the unlabeled points throughout the course of the algorithm.",
+   "missing": false,
+   "qid": "Q25111428",
+   "redirects": {
+    "Label Propagation Algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Label propagation algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Breadth first recursion": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Breadth-first search"
+  },
+  "Breadth-first": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Breadth-first search"
+  },
+  "Breadth-first traversal": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Breadth-first search"
+  },
+  "LPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "LPA"
+  },
+  "breadth-first search": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Breadth-first search"
+  }
+ }
+}

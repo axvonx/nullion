@@ -1,0 +1,44 @@
+{
+ "articles": {
+  "Device mapper": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>device mapper</b> is a framework provided by the Linux kernel for mapping physical block devices onto higher-level <i>virtual block devices</i>.  It forms the foundation of the logical volume manager (LVM), software RAIDs and dm-crypt disk encryption, and offers additional features such as file system snapshots.",
+   "missing": false,
+   "qid": "Q1206778",
+   "redirects": {
+    "Device Mapper": [
+     "Redirects from other capitalisations"
+    ],
+    "Device-Mapper": [],
+    "Device-mapper": [],
+    "Dm-log-writes": [
+     "Redirects to sections"
+    ],
+    "Dm-verity": [
+     "Redirects to sections"
+    ],
+    "Dmsetup": [],
+    "Linux DM": [],
+    "Linux dm": [],
+    "Virtual block device": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Device mapper",
+   "wikidata": [
+    "Dmraid",
+    "DM"
+   ]
+  }
+ },
+ "names": {
+  "kmpathd": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

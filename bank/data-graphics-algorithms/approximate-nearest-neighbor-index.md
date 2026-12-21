@@ -4,26 +4,26 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 
 ## Off-by-one
 - FAISS | Facebook AI Similarity Search | faiss library (auto)
-- KD-tree (auto)
+- KD-tree | K d-tree, k -dimensional tree (auto)
 
 ## Works on my machine
 - Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy
   note: Approximate Nearest Neighbors Oh Yeah: Spotify's random-projection forest. picked for the acronym, admit it.
 
 ## Null pointer exception
-- ball tree (auto)
+- ball tree | metric tree (auto)
 - hnswlib (auto)
 - FLANN | Fast Library for Approximate Nearest Neighbors (auto)
 - NSW | Navigable Small World (auto)
 - NGT | Neighborhood Graph and Tree (auto)
-- HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index | Lucene kNN | HNSWFlat (auto)
-- LSH | locality-sensitive hashing | IndexLSH | IndexLSH and its relationship with cell-probe methods | Binary LSH | Binary LSH codes (auto)
+- HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index | Lucene kNN | HNSWFlat | Hierarchical NSW | HNSW graph (auto)
+- LSH | locality-sensitive hashing | IndexLSH | IndexLSH and its relationship with cell-probe methods | Binary LSH | Binary LSH codes | Locality preserving hashing | Locality-sensitive hash (auto)
 - MinHash | minwise hashing (auto)
 
 ## Memory leak
 - SPTAG | Space Partition Tree And Graph (auto)
 - IVF-SQ | IVF and scalar quantizer (auto)
-- Voyager (auto)
+- Voyager | Spotify Voyager (auto)
 - cuVS | RAPIDS cuVS (auto)
 - JVector (auto)
 - Best-Bin-First | BBF (auto)
@@ -41,9 +41,9 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - Residual Quantization | Indexes based on a residual quantizer (auto)
 - LEANN (auto)
 - LeanVec (auto)
-- MRPT (auto)
+- MRPT | multiple random projection trees (auto)
 - N2 | TOROS N2 (auto)
-- NGT-ONNG (auto)
+- NGT-ONNG | ONNG (auto)
 - NGT-PANNG (auto)
 - NearPy (auto)
 - SW-graph (auto)
@@ -63,7 +63,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - spectral hashing (auto)
 - NN-Descent | nearest neighbor descent (auto)
 - SPANN (auto)
-- FANNG (auto)
+- FANNG | Fast Approximate Nearest Neighbor Graph (auto)
 - FALCONN | FAst Lookups Of Cosine and Other Nearest Neighbors (auto)
 - FreshDiskANN (auto)
 - NeuralLSH (auto)
@@ -81,15 +81,15 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - IVF-PQ | FAISS IVFPQfs | IVFADC+R | IVFPQR | Inverted file with PQ refinement (auto)
 - vp-tree | vantage point tree (auto)
 - KD-tree forest (auto)
-- OPQ (auto)
+- OPQ | Optimized Product Quantization (auto)
 - cross-polytope LSH (auto)
 - hierarchical k-means tree (auto)
-- inverted multi-index (auto)
+- inverted multi-index | IMI (auto)
 - IVF-Flat (auto)
 - ScaNN | Scalable Nearest Neighbors (auto)
 - Vamana (auto)
 - E2LSH (auto)
-- multi-probe LSH (auto)
+- multi-probe LSH | MPLSH (auto)
 - anisotropic quantization | anisotropic vector quantization | AVQ (auto)
 - random projection trees | RP trees (auto)
 - HNSW+PQ (auto)
@@ -114,7 +114,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - EMVB | Efficient Multi-vector Dense Retrieval with Bit Vectors (auto)
 - Multiscale Quantization | Multiscale quantization for fast similarity search (auto)
 - PilotANN (auto)
-- Projective Clustering Product Quantization (auto)
+- Projective Clustering Product Quantization | PCPQ (auto)
 - VQLite (auto)
 
 ## Bit Flip

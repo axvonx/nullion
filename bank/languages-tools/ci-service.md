@@ -3,7 +3,7 @@ id: ci-service · domain: languages-tools · status: approved
 > Any named hosted or self-hosted system that automatically builds and tests code on each change.
 
 ## Off-by-one
-- GitHub Actions | GitHub Actions CI | GH Actions (auto)
+- GitHub Actions | GitHub Actions CI | GH Actions | GHA (auto)
 - Jenkins | Jenkins CI | Jenkins server (auto)
 
 ## Null pointer exception
@@ -19,13 +19,13 @@ id: ci-service · domain: languages-tools · status: approved
 - Semaphore CI | Semaphore | Semaphore CE (auto)
 - Google Cloud Build | Cloud Build (auto)
 - Bitrise (auto)
-- Codeship (auto)
+- Codeship | CloudBees CodeShip (auto)
 - Buildbot (auto)
 - Buildkite (auto)
 - Drone | Drone CI | Drone.io (auto)
 - Cirrus CI (auto)
 - Snap CI (auto)
-- Azure DevOps | VSTS | Visual Studio Team Services (auto)
+- Azure DevOps | VSTS | Visual Studio Team Services | ADO (auto)
 
 ## Memory leak
 - Xcode Cloud (auto)
@@ -57,7 +57,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Magnum CI (auto)
 - Probo.CI (auto)
 - Scrutinizer CI | Scrutinizer (auto)
-- Expo Application Services (auto)
+- Expo Application Services | EAS (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
@@ -67,12 +67,12 @@ id: ci-service · domain: languages-tools · status: approved
 - Strider CI | Strider CD | Strider (auto)
 - Agola | Agola CI (auto)
 - Prow (auto)
-- builds.sr.ht | sourcehut builds (auto)
+- builds.sr.ht | sourcehut builds | SourceHut CI (auto)
 - Solano CI | Solano (auto)
 - Shippable (auto)
 - Buddy | Buddy Works (auto)
 - Pulse | Zutubi Pulse (auto)
-- Apache Gump (auto)
+- Apache Gump | Gump (auto)
 - Bitten (auto)
 - Brigade (auto)
 - Nevercode (auto)
@@ -83,14 +83,14 @@ id: ci-service · domain: languages-tools · status: approved
 - Dagger (auto)
 - Appcircle (auto)
 - Hydra (auto)
-- AnthillPro (auto)
+- AnthillPro | UrbanCode (auto)
 - Continua CI | Continua (auto)
 - Jaypore CI | Jaypore (auto)
 - LayerCI (auto)
 - continuousphp (auto)
 - NimbleCI | Nimbleci.com (auto)
 - Capawesome Cloud (auto)
-- IBM Rational Team Concert | RTC Jazz (auto)
+- IBM Rational Team Concert | RTC Jazz | RTC (auto)
 - Crow CI (auto)
 - OpenMake Meister | OpenMake Software Meister (auto)
 - RWX (auto)

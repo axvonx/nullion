@@ -1,0 +1,169 @@
+{
+ "articles": {
+  "Adaptive replacement cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Adaptive Replacement Cache</b> (<b>ARC</b>) is a page replacement algorithm with \nbetter performance than LRU (least recently used). This is accomplished by keeping track of both frequently used and recently used pages plus a recent eviction history for both. The algorithm was developed at the IBM Almaden Research Center. In 2006, IBM was granted a patent for the adaptive replacement cache policy.",
+   "missing": false,
+   "qid": "Q3322437",
+   "redirects": {
+    "Adaptive Replacement Cache": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Adaptive replacement cache",
+   "wikidata": []
+  },
+  "Cache replacement policies": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>cache replacement policies</b> (also known as <b>cache replacement algorithms</b> or <b>cache algorithms</b>) are optimizing instructions or algorithms which a computer program or hardware-maintained structure can utilize to manage a cache of information. Caching improves performance by keeping recent or often-used data items in memory locations which are faster, or computationally cheaper to access, than normal memory stores. When the cache is full, the algorithm must choose which items to discard to make room for new data.",
+   "missing": false,
+   "qid": "Q13404475",
+   "redirects": {
+    "Belady's Min": [],
+    "Bélády's Min": [],
+    "Cache Replacement Policies": [
+     "Redirects from moves"
+    ],
+    "Cache algorithm": [],
+    "Cache algorithms": [
+     "Redirects from moves"
+    ],
+    "Cache replacement": [],
+    "Cache replacement algorithm": [],
+    "Cache replacement policy": [],
+    "Caching algorithm": [],
+    "LRU algorithm": [],
+    "LRU cache": [
+     "Redirects to embedded anchors"
+    ],
+    "Least Recently Used": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "Least recently used": [
+     "Redirects to sections"
+    ],
+    "Least-recently used": [
+     "Redirects to embedded anchors"
+    ],
+    "MRU cache": []
+   },
+   "title": "Cache replacement policies",
+   "wikidata": [
+    "caching algorithms"
+   ]
+  },
+  "FIFO (computing and electronics)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing and in systems theory, <b>first in, first out</b> (the first in is the first out), acronymized as <b>FIFO</b>, is a method for organizing the manipulation of a data structure (often, specifically a data buffer) where the oldest (first) entry, or \"head\" of the queue, is processed first.",
+   "missing": false,
+   "qid": "Q515636",
+   "redirects": {
+    "FCFS (computing)": [],
+    "FIFO (computing)": [
+     "Redirects from moves"
+    ],
+    "FIFO queuing": [],
+    "First in, first out (computing)": []
+   },
+   "title": "FIFO (computing and electronics)",
+   "wikidata": [
+    "first in, first out"
+   ]
+  },
+  "Least frequently used": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Least Frequently Used</b> (<b>LFU</b>) is a type of cache replacement policy used to manage memory within a computer. The standard characteristics of this method involve the system keeping track of the number of times a block is referenced in memory. When the cache is full and requires more room the system will purge the item with the lowest reference frequency.",
+   "missing": false,
+   "qid": "Q1810751",
+   "redirects": {
+    "Least Frequently Used": [
+     "Redirects from other capitalisations"
+    ],
+    "Least-Frequently Used": [],
+    "Least-frequently used": []
+   },
+   "title": "Least frequently used",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Belady's optimal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Early Eviction LRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FCFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Queueing theory"
+  },
+  "FIFO queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "FIFO (computing and electronics)"
+  },
+  "Generalized CLOCK": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LRU Insertion Policy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MIN": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Min"
+  },
+  "OPT": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "OPT"
+  },
+  "PLRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Pseudo-LRU"
+  }
+ }
+}

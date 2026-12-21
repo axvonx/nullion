@@ -1,0 +1,23 @@
+{
+ "articles": {
+  "Instantaneously trained neural networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Instantaneously trained neural networks</b> are feedforward artificial neural networks that create a new hidden neuron node for each novel training sample. The weights to this hidden neuron separate out not only this training sample but others that are near it, thus providing generalization. This separation is done using the nearest hyperplane that can be written down instantaneously. In the two most important implementations the neighborhood of generalization either varies with the training sample (CC1 network) or remains constant (CC4 network). These networks use unary coding for an effective representation of the data sets.",
+   "missing": false,
+   "qid": "Q16254383",
+   "redirects": {},
+   "title": "Instantaneously trained neural networks",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Instantaneously trained neural networks": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Instantaneously trained neural networks"
+  }
+ }
+}

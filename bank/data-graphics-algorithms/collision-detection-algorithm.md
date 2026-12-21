@@ -3,21 +3,21 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 > Any named algorithm for testing or computing intersection or distance between two convex or polygonal shapes or meshes.
 
 ## Off-by-one
-- separating axis theorem | SAT (auto)
-- quadtree (auto)
+- separating axis theorem | SAT | separating axis test (auto)
+- quadtree | Quaternary tree | Quadtree decomposition (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- AABB tree | dynamic AABB tree | BB tree | bounding volume hierarchy | BVH | bounding box tree | bvh tree | bounding volume tree (auto)
-- binary space partitioning | BSP | BSP tree (auto)
+- AABB tree | dynamic AABB tree | BB tree | bounding volume hierarchy | BVH | bounding box tree | bvh tree | bounding volume tree | DBVT (auto)
+- binary space partitioning | BSP | BSP tree | Binary Space Partition | Binary space partition tree (auto)
 - spatial hash | spatial hashing | spatial hash grid | hash grid (auto)
 - sweep and prune | sort and sweep | SaP (auto)
 - k-d tree | k-dimensional tree (auto)
 - uniform grid | spatial grid | grid broad phase | uniform spatial grid (auto)
 - swept AABB | swept AABB test (auto)
 - OBB tree | oriented bounding box tree | oriented bounding box hierarchy (auto)
-- octree | oct tree | octree collision (auto)
+- octree | oct tree | octree collision | Octal tree (auto)
 
 ## Memory leak
 - cell list | linked cell method (auto)
@@ -30,16 +30,16 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 ## Heisenbug
 - Lin–Canny | Lin-Canny closest features | Lin-Canny | Lin-Canny Closest Features Algorithm (auto)
 - V-Clip (auto)
-- RAPID (auto)
+- RAPID | Robust and Accurate Polygon Interference Detection (auto)
 - loose octree (auto)
-- I-COLLIDE (auto)
+- I-COLLIDE | Interactive and Exact Collision Detection (auto)
 - linear quadtree (auto)
 - Johnson's distance subalgorithm | Johnson's distance algorithm (auto)
 - Guigue–Devillers triangle test (auto)
 - Chung–Wang (auto)
 - kinetic AABB tree (auto)
 - XenoCollide (auto)
-- SWIFT (auto)
+- SWIFT | Speedy Walking via Improved Feature Testing (auto)
 - CULLIDE (auto)
 - V-COLLIDE (auto)
 - DEEP (auto)
@@ -49,7 +49,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Chazelle–Dobkin (auto)
 - expanding polytope algorithm | EPA (auto)
 - Möller triangle–triangle intersection test | Moller triangle-triangle test | Möller triangle-triangle intersection test (auto)
-- conservative advancement | Time of impact (auto)
+- conservative advancement | Time of impact | TOI (auto)
 - Minkowski portal refinement | MPR (auto)
 - sphere tree (auto)
 - bounding interval hierarchy | BIH (auto)

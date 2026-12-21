@@ -1,0 +1,162 @@
+{
+ "articles": {
+  "Multiprotocol Label Switching": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Multiprotocol Label Switching</b> (<b>MPLS</b>) is a routing technique in telecommunications networks that directs data from one node to the next based on labels rather than network addresses. Whereas network addresses identify endpoints, MPLS labels identify established paths between endpoints. MPLS can encapsulate packets of various network protocols and supports a range of access technologies, including T1/E1, ATM, Frame Relay, and DSL.",
+   "missing": false,
+   "qid": "Q677023",
+   "redirects": {
+    "ELSR": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Edge LSR": [
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Edge label switch router": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "IP/MPLS": [],
+    "Label Edge Router": [
+     "Redirects from other capitalisations"
+    ],
+    "Label Switch Router": [
+     "Redirects from other capitalisations",
+     "Redirects to sections"
+    ],
+    "Label Switched Path": [
+     "Redirects to sections"
+    ],
+    "Label Switching Router": [],
+    "Label edge router": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Label switch router": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Label switched path": [
+     "Redirects to sections"
+    ],
+    "Label switching router": [],
+    "Label-switched path": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Layer 2.5": [],
+    "MPLS": [
+     "Redirects from initialisms",
+     "Redirects mentioned in hatnotes"
+    ],
+    "MPLS label-switched path": [
+     "Redirects to sections"
+    ],
+    "Mofrr": [],
+    "Multi Protocol Label Switching": [],
+    "Multi protocol label switching": [],
+    "Multi-Protocol Label Switching": [],
+    "Multi-protocol Label Switching": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Multi-protocol label switching": [],
+    "Multiprotocol label switching": [
+     "Redirects from other capitalisations"
+    ],
+    "Tag switching": [],
+    "Transit router": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Multiprotocol Label Switching",
+   "wikidata": [
+    "MLPS",
+    "Multi-protocol label switching",
+    "MPLS"
+   ]
+  },
+  "Transcendent memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Transcedent memory</b> is a Linux kernel feature representing a class of memory that is of unknown and dynamically variable size, addressable only indirectly by the kernel, configured either as persistent or as \"ephemeral\" (meaning it will be around for a while, but might disappear without warning), and is still fast enough to be synchronously accessible.",
+   "missing": false,
+   "qid": "Q21041447",
+   "redirects": {
+    "Transcendental memory": []
+   },
+   "title": "Transcendent memory",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "IP/MPLS": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiprotocol Label Switching"
+  },
+  "Label Switching Router": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiprotocol Label Switching"
+  },
+  "Layer 2.5": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiprotocol Label Switching"
+  },
+  "MLPS": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "MLPS"
+  },
+  "MPLS": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Multiprotocol Label Switching"
+  },
+  "Mofrr": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiprotocol Label Switching"
+  },
+  "Tag switching": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multiprotocol Label Switching"
+  },
+  "Transcedent memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Transcendental memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transcendent memory"
+  }
+ }
+}

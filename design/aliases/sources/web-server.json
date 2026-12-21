@@ -1,0 +1,41 @@
+{
+ "articles": {
+  "IBM WebSphere Application Server Community Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>WebSphere Application Server Community Edition</b> (WASCE) was a free-of-charge, certified Java EE 6 application server for building and managing Java applications. Until September 30, 2016, it was IBM's supported distribution of Apache Geronimo that used Tomcat for servlet container and Axis 2 for web services. Another difference from Apache Geronimo is that WASCE came with Db2 and Informix database drivers, better XML parser libraries (XML4J and XLXP) and contained the latest patches from unreleased upstream versions.\nOver 30 WASCE developers were committers in the Apache Geronimo project.",
+   "missing": false,
+   "qid": "Q5969135",
+   "redirects": {
+    "Gluecode": []
+   },
+   "title": "IBM WebSphere Application Server Community Edition",
+   "wikidata": [
+    "WASCE"
+   ]
+  }
+ },
+ "names": {
+  "Gluecode": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "IBM WebSphere Application Server Community Edition"
+  },
+  "WebSphere Application Server Community Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "WebSphere Community Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

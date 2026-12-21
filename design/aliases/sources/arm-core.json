@@ -1,0 +1,1880 @@
+{
+ "articles": {
+  "ARM Cortex-A12": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A12</b> is a 32-bit processor core licensed by ARM Holdings implementing the ARMv7-A architecture.  It provides up to 4 cache-coherent cores.  The Cortex-A12 is a successor to the Cortex-A9.",
+   "missing": false,
+   "qid": "Q13420222",
+   "redirects": {
+    "Cortex-A12": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ARM Cortex-A12",
+   "wikidata": []
+  },
+  "ARM Cortex-A15": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A15 MPCore</b> is a 32-bit processor core licensed by ARM Holdings implementing the ARMv7-A architecture.  It is a multicore processor with out-of-order superscalar pipeline running at up to 2.5 GHz.",
+   "missing": false,
+   "qid": "Q2819371",
+   "redirects": {
+    "ARM Cortex-A15 MPCore": [
+     "Redirects from moves"
+    ],
+    "Cortex A15": [],
+    "Cortex a-15": [],
+    "Cortex-A15": [],
+    "Cortex-A15 MPCore": []
+   },
+   "title": "ARM Cortex-A15",
+   "wikidata": []
+  },
+  "ARM Cortex-A17": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A17</b> is a 32-bit processor core implementing the ARMv7-A architecture, licensed by ARM Holdings.  Providing up to four cache-coherent cores, it serves as the successor to the Cortex-A9 and replaces the previous ARM Cortex-A12 specifications.  ARM claims that the Cortex-A17 core provides 60% higher performance than the Cortex-A9 core, while reducing the power consumption by 20% under the same workload.",
+   "missing": false,
+   "qid": "Q16525020",
+   "redirects": {
+    "ARM Cortex-A17 MPCore": [],
+    "Cortex-A17": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ARM Cortex-A17",
+   "wikidata": []
+  },
+  "ARM Cortex-A53": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, the <b>Cortex-A53</b> is a CPU microarchitecture of the ARMv8-A family, designed and licensed by Arm Holdings as a semiconductor intellectual property core (SIP core). It is a 64-bit, in-order, speculative superscalar core, based on the Aarch64 instruction set architecture (ISA), and supports both symmetric and heterogeneous multiprocessing (HMP), such as via a big.LITTLE configuration. It was one of the earliest 64-bit designs marketed by Arm, being released along its larger sibling, the Cortex-A57, in 2012.",
+   "missing": false,
+   "qid": "Q23045352",
+   "redirects": {
+    "ARM Cortex A53": [],
+    "Cortex-A53": []
+   },
+   "title": "ARM Cortex-A53",
+   "wikidata": [
+    "Cortex-A53",
+    "ARM Cortex A53",
+    "Cortex A53"
+   ]
+  },
+  "ARM Cortex-A55": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A55</b> is a central processing unit implementing the ARMv8.2-A 64-bit instruction set designed by ARM Holdings' Cambridge design centre. The Cortex-A55 is a two-wide decode in-order superscalar pipeline.",
+   "missing": false,
+   "qid": "Q39052875",
+   "redirects": {
+    "Cortex-A55": []
+   },
+   "title": "ARM Cortex-A55",
+   "wikidata": [
+    "Cortex-A55"
+   ]
+  },
+  "ARM Cortex-A57": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, the <b>Cortex-A57</b> is a CPU microarchitecture of the ARMv8-A family, designed and licensed by Arm Holdings as a semiconductor intellectual property core (SIP core). It is a 64-bit out-of-order core based on the Aarch64 instruction set architecture (ISA), and supports both symmetric and heterogeneous multiprocessing (HMP), such as via a big.LITTLE configuration. It was one of the earliest 64-bit designs marketed by Arm, being released in 2012 along the smaller Cortex-A53 core.",
+   "missing": false,
+   "qid": "Q17112311",
+   "redirects": {
+    "Cortex-A57": []
+   },
+   "title": "ARM Cortex-A57",
+   "wikidata": [
+    "Cortex-A57",
+    "ARM Cortex A57",
+    "Cortex A57",
+    "ARM Cortex-A57 MPCore"
+   ]
+  },
+  "ARM Cortex-A7": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A7 MPCore</b> is a 32-bit microprocessor core licensed by ARM Holdings implementing the ARMv7-A architecture announced in 2011.",
+   "missing": false,
+   "qid": "Q2819372",
+   "redirects": {
+    "ARM Cortex-A7 MPCore": [
+     "Redirects from moves"
+    ],
+    "Cortex A7": [],
+    "Cortex-A7": []
+   },
+   "title": "ARM Cortex-A7",
+   "wikidata": [
+    "ARM Cortex-A7 MPCore"
+   ]
+  },
+  "ARM Cortex-A72": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A72</b> is a central processing unit implementing the ARMv8-A 64-bit instruction set designed by ARM Holdings' Austin design centre. The Cortex-A72 is a 3-way decode out-of-order superscalar pipeline.  It is available as SIP core to licensees, and its design makes it suitable for integration with other SIP cores (e.g. GPU, display controller, DSP, image processor, etc.) into one die constituting a system on a chip (SoC). The Cortex-A72 was announced in 2015 to serve as the successor of the Cortex-A57, and was designed to use 20% less power or offer 90% greater performance.",
+   "missing": false,
+   "qid": "Q19606482",
+   "redirects": {
+    "Cortex-A72": []
+   },
+   "title": "ARM Cortex-A72",
+   "wikidata": [
+    "Cortex-A72"
+   ]
+  },
+  "ARM Cortex-A76": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A76</b> is a central processing unit (CPU) core implementing the 64-bit ARMv8.2-A architecture, designed by Arm Holdings' design center in Austin, Texas. Compared to its predecessor, the Cortex-A75, ARM claimed performance improvements of up to 25% in integer operations and 35% in floating-point operations.",
+   "missing": false,
+   "qid": "Q55099448",
+   "redirects": {
+    "Cortex-A76": []
+   },
+   "title": "ARM Cortex-A76",
+   "wikidata": [
+    "Cortex-A76"
+   ]
+  },
+  "ARM Cortex-A78": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A78</b> is a central processing unit implementing the ARMv8.2-A 64-bit instruction set <span>designed by ARM Ltd.'s Austin centre.</span>",
+   "missing": false,
+   "qid": "Q96417539",
+   "redirects": {
+    "Cortex-A78": []
+   },
+   "title": "ARM Cortex-A78",
+   "wikidata": [
+    "Cortex-A78"
+   ]
+  },
+  "ARM Cortex-A8": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A8</b> is a 32-bit processor core licensed by ARM Holdings implementing the ARMv7-A architecture.",
+   "missing": false,
+   "qid": "Q4653852",
+   "redirects": {
+    "ARM Cortex A8": [],
+    "Cortex A8": [],
+    "Cortex-A8": []
+   },
+   "title": "ARM Cortex-A8",
+   "wikidata": [
+    "Cortex-A8"
+   ]
+  },
+  "ARM Cortex-A9": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-A9 MPCore</b> is a 32-bit multi-core processor that provides up to 4 cache-coherent cores, each implementing the ARM v7 architecture instruction set. It was introduced in 2007.",
+   "missing": false,
+   "qid": "Q1997451",
+   "redirects": {
+    "ARM Cortex A9": [],
+    "ARM Cortex-A9 MPCore": [
+     "Redirects from moves"
+    ],
+    "Cortex A9": [],
+    "Cortex-A9": [
+     "Redirects from incomplete names"
+    ],
+    "Cortex-A9 MPCore": [],
+    "S5P4418": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ARM Cortex-A9",
+   "wikidata": [
+    "Cortex-A9",
+    "Cortex™-A9",
+    "ARM Cortex-A9 core",
+    "Multi-core processor"
+   ]
+  },
+  "ARM Cortex-M0": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-M</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Limited.  These cores are optimized for low-cost and energy-efficient integrated circuits, which have been embedded in tens of billions of consumer devices.  Though they are most often the main component of microcontroller chips, sometimes they are embedded inside other types of chips too.  The Cortex-M family consists of Cortex-M0, Cortex-M0+, Cortex-M1, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, Cortex-M33, Cortex-M35P, Cortex-M42, Cortex-M52, Cortex-M55, Cortex-M85.  A floating-point unit (FPU) option is available for Cortex-M4 / M7 / M33 / M35P / M52 / M55 / M85 cores, and when included in the silicon these cores are sometimes known as \"Cortex-MxF\", where 'x' is the core variant.",
+   "missing": false,
+   "qid": "Q296760",
+   "redirects": {
+    "ARM Cortex-M0": [],
+    "ARM Cortex-M0+": [],
+    "ARM Cortex-M1": [],
+    "ARM Cortex-M23": [],
+    "ARM Cortex-M3": [],
+    "ARM Cortex-M33": [],
+    "ARM Cortex-M33F": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M4": [],
+    "ARM Cortex-M4F": [],
+    "ARM Cortex-M52": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M7": [],
+    "ARM Cortex-M7 processor": [],
+    "ARM Cortex-M7F": [],
+    "ARM Cortex-M85": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Bit Band": [
+     "Redirects to related topics"
+    ],
+    "Bit Band Region": [
+     "Redirects to related topics"
+    ],
+    "Bit band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bitband": [
+     "Redirects to related topics"
+    ],
+    "Bitband region": [
+     "Redirects to related topics"
+    ],
+    "Bitbanding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cortex-M": [],
+    "Cortex-M0": [],
+    "Cortex-M0+": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M1": [],
+    "Cortex-M23": [
+     "Redirects to sections"
+    ],
+    "Cortex-M3": [],
+    "Cortex-M33": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M33F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "Cortex-M4": [],
+    "Cortex-M4F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "Cortex-M7": [],
+    "Cortex-M7F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M85": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "ARM Cortex-M",
+   "wikidata": []
+  },
+  "ARM Cortex-M0+": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-M</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Limited.  These cores are optimized for low-cost and energy-efficient integrated circuits, which have been embedded in tens of billions of consumer devices.  Though they are most often the main component of microcontroller chips, sometimes they are embedded inside other types of chips too.  The Cortex-M family consists of Cortex-M0, Cortex-M0+, Cortex-M1, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, Cortex-M33, Cortex-M35P, Cortex-M42, Cortex-M52, Cortex-M55, Cortex-M85.  A floating-point unit (FPU) option is available for Cortex-M4 / M7 / M33 / M35P / M52 / M55 / M85 cores, and when included in the silicon these cores are sometimes known as \"Cortex-MxF\", where 'x' is the core variant.",
+   "missing": false,
+   "qid": "Q296760",
+   "redirects": {
+    "ARM Cortex-M0": [],
+    "ARM Cortex-M0+": [],
+    "ARM Cortex-M1": [],
+    "ARM Cortex-M23": [],
+    "ARM Cortex-M3": [],
+    "ARM Cortex-M33": [],
+    "ARM Cortex-M33F": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M4": [],
+    "ARM Cortex-M4F": [],
+    "ARM Cortex-M52": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M7": [],
+    "ARM Cortex-M7 processor": [],
+    "ARM Cortex-M7F": [],
+    "ARM Cortex-M85": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Bit Band": [
+     "Redirects to related topics"
+    ],
+    "Bit Band Region": [
+     "Redirects to related topics"
+    ],
+    "Bit band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bitband": [
+     "Redirects to related topics"
+    ],
+    "Bitband region": [
+     "Redirects to related topics"
+    ],
+    "Bitbanding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cortex-M": [],
+    "Cortex-M0": [],
+    "Cortex-M0+": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M1": [],
+    "Cortex-M23": [
+     "Redirects to sections"
+    ],
+    "Cortex-M3": [],
+    "Cortex-M33": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M33F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "Cortex-M4": [],
+    "Cortex-M4F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "Cortex-M7": [],
+    "Cortex-M7F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M85": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "ARM Cortex-M",
+   "wikidata": []
+  },
+  "ARM Cortex-M3": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-M</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Limited.  These cores are optimized for low-cost and energy-efficient integrated circuits, which have been embedded in tens of billions of consumer devices.  Though they are most often the main component of microcontroller chips, sometimes they are embedded inside other types of chips too.  The Cortex-M family consists of Cortex-M0, Cortex-M0+, Cortex-M1, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, Cortex-M33, Cortex-M35P, Cortex-M42, Cortex-M52, Cortex-M55, Cortex-M85.  A floating-point unit (FPU) option is available for Cortex-M4 / M7 / M33 / M35P / M52 / M55 / M85 cores, and when included in the silicon these cores are sometimes known as \"Cortex-MxF\", where 'x' is the core variant.",
+   "missing": false,
+   "qid": "Q296760",
+   "redirects": {
+    "ARM Cortex-M0": [],
+    "ARM Cortex-M0+": [],
+    "ARM Cortex-M1": [],
+    "ARM Cortex-M23": [],
+    "ARM Cortex-M3": [],
+    "ARM Cortex-M33": [],
+    "ARM Cortex-M33F": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M4": [],
+    "ARM Cortex-M4F": [],
+    "ARM Cortex-M52": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M7": [],
+    "ARM Cortex-M7 processor": [],
+    "ARM Cortex-M7F": [],
+    "ARM Cortex-M85": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Bit Band": [
+     "Redirects to related topics"
+    ],
+    "Bit Band Region": [
+     "Redirects to related topics"
+    ],
+    "Bit band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bitband": [
+     "Redirects to related topics"
+    ],
+    "Bitband region": [
+     "Redirects to related topics"
+    ],
+    "Bitbanding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cortex-M": [],
+    "Cortex-M0": [],
+    "Cortex-M0+": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M1": [],
+    "Cortex-M23": [
+     "Redirects to sections"
+    ],
+    "Cortex-M3": [],
+    "Cortex-M33": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M33F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "Cortex-M4": [],
+    "Cortex-M4F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "Cortex-M7": [],
+    "Cortex-M7F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M85": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "ARM Cortex-M",
+   "wikidata": []
+  },
+  "ARM Cortex-M4": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-M</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Limited.  These cores are optimized for low-cost and energy-efficient integrated circuits, which have been embedded in tens of billions of consumer devices.  Though they are most often the main component of microcontroller chips, sometimes they are embedded inside other types of chips too.  The Cortex-M family consists of Cortex-M0, Cortex-M0+, Cortex-M1, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, Cortex-M33, Cortex-M35P, Cortex-M42, Cortex-M52, Cortex-M55, Cortex-M85.  A floating-point unit (FPU) option is available for Cortex-M4 / M7 / M33 / M35P / M52 / M55 / M85 cores, and when included in the silicon these cores are sometimes known as \"Cortex-MxF\", where 'x' is the core variant.",
+   "missing": false,
+   "qid": "Q296760",
+   "redirects": {
+    "ARM Cortex-M0": [],
+    "ARM Cortex-M0+": [],
+    "ARM Cortex-M1": [],
+    "ARM Cortex-M23": [],
+    "ARM Cortex-M3": [],
+    "ARM Cortex-M33": [],
+    "ARM Cortex-M33F": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M4": [],
+    "ARM Cortex-M4F": [],
+    "ARM Cortex-M52": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M7": [],
+    "ARM Cortex-M7 processor": [],
+    "ARM Cortex-M7F": [],
+    "ARM Cortex-M85": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Bit Band": [
+     "Redirects to related topics"
+    ],
+    "Bit Band Region": [
+     "Redirects to related topics"
+    ],
+    "Bit band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bitband": [
+     "Redirects to related topics"
+    ],
+    "Bitband region": [
+     "Redirects to related topics"
+    ],
+    "Bitbanding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cortex-M": [],
+    "Cortex-M0": [],
+    "Cortex-M0+": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M1": [],
+    "Cortex-M23": [
+     "Redirects to sections"
+    ],
+    "Cortex-M3": [],
+    "Cortex-M33": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M33F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "Cortex-M4": [],
+    "Cortex-M4F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "Cortex-M7": [],
+    "Cortex-M7F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M85": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "ARM Cortex-M",
+   "wikidata": []
+  },
+  "ARM Cortex-M7": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-M</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Limited.  These cores are optimized for low-cost and energy-efficient integrated circuits, which have been embedded in tens of billions of consumer devices.  Though they are most often the main component of microcontroller chips, sometimes they are embedded inside other types of chips too.  The Cortex-M family consists of Cortex-M0, Cortex-M0+, Cortex-M1, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, Cortex-M33, Cortex-M35P, Cortex-M42, Cortex-M52, Cortex-M55, Cortex-M85.  A floating-point unit (FPU) option is available for Cortex-M4 / M7 / M33 / M35P / M52 / M55 / M85 cores, and when included in the silicon these cores are sometimes known as \"Cortex-MxF\", where 'x' is the core variant.",
+   "missing": false,
+   "qid": "Q296760",
+   "redirects": {
+    "ARM Cortex-M0": [],
+    "ARM Cortex-M0+": [],
+    "ARM Cortex-M1": [],
+    "ARM Cortex-M23": [],
+    "ARM Cortex-M3": [],
+    "ARM Cortex-M33": [],
+    "ARM Cortex-M33F": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M4": [],
+    "ARM Cortex-M4F": [],
+    "ARM Cortex-M52": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-M7": [],
+    "ARM Cortex-M7 processor": [],
+    "ARM Cortex-M7F": [],
+    "ARM Cortex-M85": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M": [
+     "Redirects to sections"
+    ],
+    "ARMv6-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M": [
+     "Redirects to sections"
+    ],
+    "ARMv7E-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8-M architecture": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M": [
+     "Redirects to sections"
+    ],
+    "ARMv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M": [
+     "Redirects to sections"
+    ],
+    "Armv8.1-M architecture": [
+     "Redirects to sections"
+    ],
+    "Bit Band": [
+     "Redirects to related topics"
+    ],
+    "Bit Band Region": [
+     "Redirects to related topics"
+    ],
+    "Bit band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-band region": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bit-banding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Bitband": [
+     "Redirects to related topics"
+    ],
+    "Bitband region": [
+     "Redirects to related topics"
+    ],
+    "Bitbanding": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Cortex-M": [],
+    "Cortex-M0": [],
+    "Cortex-M0+": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M1": [],
+    "Cortex-M23": [
+     "Redirects to sections"
+    ],
+    "Cortex-M3": [],
+    "Cortex-M33": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M33F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M35P": [
+     "Redirects to sections"
+    ],
+    "Cortex-M4": [],
+    "Cortex-M4F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M55": [
+     "Redirects to sections"
+    ],
+    "Cortex-M7": [],
+    "Cortex-M7F": [
+     "Redirects to related topics"
+    ],
+    "Cortex-M85": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "ARM Cortex-M",
+   "wikidata": []
+  },
+  "ARM Cortex-X1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>ARM Cortex-X1</b> is a central processing unit implementing the ARMv8.2-A 64-bit instruction set designed by ARM Holdings' Austin design centre as part of ARM's Cortex-X Custom (CXC) program.",
+   "missing": false,
+   "qid": "Q96417540",
+   "redirects": {
+    "Cortex-X1": []
+   },
+   "title": "ARM Cortex-X1",
+   "wikidata": [
+    "Cortex-X1"
+   ]
+  },
+  "ARM architecture family": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>ARM</b> (stylised in lowercase as <b>arm</b>) is a family of RISC instruction set architectures for computer processors. Arm Holdings develops the instruction set architecture and licenses it to other companies, who build the physical devices that use the instruction set. It also designs and licenses cores that implement these instruction set architectures.",
+   "missing": false,
+   "qid": "Q16980",
+   "redirects": {
+    "A32 (instruction set)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "A64 (instruction set)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "AArch32": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM (architecture)": [
+     "Redirects from moves"
+    ],
+    "ARM (processor)": [],
+    "ARM 610": [],
+    "ARM Advanced SIMD": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM Architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "ARM CPU": [],
+    "ARM CoreSight": [
+     "Redirects to sections"
+    ],
+    "ARM Cortex-A32": [
+     "Redirects with possibilities"
+    ],
+    "ARM Cortex-A35": [
+     "Redirects with possibilities"
+    ],
+    "ARM Cortex-A53 MPCore": [],
+    "ARM NEON": [],
+    "ARM Thumb": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "ARM TrustZone": [
+     "Redirects to sections"
+    ],
+    "ARM architecture": [
+     "Redirects from moves",
+     "Redirects from short names"
+    ],
+    "ARM architectures": [],
+    "ARM chip": [],
+    "ARM chips": [],
+    "ARM family": [],
+    "ARM hardfloat": [],
+    "ARM hardfp": [],
+    "ARM instruction set": [],
+    "ARM instruction sets": [],
+    "ARM microprocessor": [
+     "Redirects from synonyms"
+    ],
+    "ARM port": [],
+    "ARM processor": [],
+    "ARM processors": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "ARM-64": [
+     "Redirects to embedded anchors"
+    ],
+    "ARM32": [
+     "Redirects to sections"
+    ],
+    "ARM610": [],
+    "ARM8-A": [
+     "Redirects to sections"
+    ],
+    "ARMel": [],
+    "ARMhf": [],
+    "ARMv4T": [
+     "Redirects to related topics"
+    ],
+    "ARMv4T architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv5": [
+     "Redirects to related topics"
+    ],
+    "ARMv5 architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv6": [
+     "Redirects to sections"
+    ],
+    "ARMv7": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves",
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "ARMv7 architecture": [
+     "Redirects to related topics"
+    ],
+    "ARMv7-A": [
+     "Redirects to sections"
+    ],
+    "ARMv8": [
+     "Redirects from moves"
+    ],
+    "ARMv8-A": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "ARMv8-R": [],
+    "ARMv8.0": [
+     "Redirects to sections"
+    ],
+    "ARMv9": [
+     "Redirects to sections"
+    ],
+    "ASIMD": [
+     "Redirects to sections"
+    ],
+    "Acorn RISC Machine": [],
+    "Acorn Risc Machine": [
+     "Redirects to initialisms"
+    ],
+    "Advanced RISC Machine": [],
+    "Arm architecture": [
+     "Redirects from other capitalisations"
+    ],
+    "Arm architecture family": [
+     "Redirects from moves"
+    ],
+    "Arm instruction set": [],
+    "Arm port": [],
+    "Armhf": [
+     "Redirects to embedded anchors"
+    ],
+    "Armv6l": [],
+    "Armv7": [
+     "Redirects from moves",
+     "Redirects to sections"
+    ],
+    "Armv8": [
+     "Redirects to sections"
+    ],
+    "Armv8-A": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Armv8-A SVE": [
+     "Redirects from moves"
+    ],
+    "CPSR register": [],
+    "CoreSight": [
+     "Redirects to sections"
+    ],
+    "Cortex-A32": [
+     "Redirects to related topics"
+    ],
+    "Cortex-A35": [
+     "Redirects with possibilities"
+    ],
+    "Generic Interrupt Controller": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "Hard float": [],
+    "Hardfloat": [],
+    "Hardfp": [],
+    "History of the ARM architecture": [
+     "Redirects to sections"
+    ],
+    "Jazelle RCT": [],
+    "LPAE": [
+     "Redirects with possibilities"
+    ],
+    "Large Physical Address Extension": [
+     "Redirects with possibilities"
+    ],
+    "Large Physical Address Extensions": [
+     "Redirects from moves",
+     "Redirects from plurals",
+     "Redirects to embedded anchors"
+    ],
+    "NEON (instruction set)": [
+     "Redirects to embedded anchors"
+    ],
+    "Neon (instruction set)": [
+     "Redirects to sections"
+    ],
+    "Neon instructions": [],
+    "Non-secure world": [
+     "Redirects to sections"
+    ],
+    "Secure world": [
+     "Redirects to sections"
+    ],
+    "Thumb code": [],
+    "Thumb-2": [],
+    "TrustZone": [
+     "Redirects to sections"
+    ],
+    "Unified Assembly Language": [
+     "Redirects to sections"
+    ],
+    "VFP (instruction set)": [
+     "Redirects to embedded anchors"
+    ],
+    "VFP3-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv1": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv2": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-D32": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv3-F16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4-D16": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv4-D32": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "VFPv5-D16-M": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Vector Floating Point": [],
+    "X86-ARM": []
+   },
+   "title": "ARM architecture family",
+   "wikidata": [
+    "Advanced RISC Machine"
+   ]
+  },
+  "ARM11": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>ARM11</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Holdings. The ARM11 core family consists of ARM1136J(F)-S, ARM1156T2(F)-S, ARM1176JZ(F)-S, and ARM11MPCore.  Since ARM11 cores were released from <b>2002 to 2005</b>, and no longer recommended for new IC designs, newer alternatives are ARM Cortex-A and ARM Cortex-R cores.",
+   "missing": false,
+   "qid": "Q3601138",
+   "redirects": {
+    "ARM 11": [],
+    "ARM11 MPCore": [],
+    "ARM1136": [
+     "Redirects to sections"
+    ],
+    "ARM1156": [
+     "Redirects to sections"
+    ],
+    "ARM1176": [
+     "Redirects to sections"
+    ],
+    "ARM11MPcore": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "ARM11",
+   "wikidata": [
+    "ARM1176JZF-S"
+   ]
+  },
+  "ARM7": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>ARM7</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Holdings for microcontroller use. The ARM7 core family consists of ARM700, ARM710, ARM7DI, ARM710a, ARM720T, ARM740T, ARM710T, ARM7TDMI, ARM7TDMI-S, ARM7EJ-S. The ARM7TDMI and ARM7TDMI-S were the most popular cores of the family.  ARM7 cores were released from 1993 to 2001 and no longer recommended for new IC designs; newer alternatives are ARM Cortex-M cores.",
+   "missing": false,
+   "qid": "Q628336",
+   "redirects": {
+    "ARM v7": [
+     "Redirects from alternative names"
+    ],
+    "ARM7500": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "ARM7EJ": [
+     "Redirects to related topics"
+    ],
+    "ARM7T": [
+     "Redirects to related topics"
+    ],
+    "ARM7TDMI": [
+     "Redirects to related topics"
+    ],
+    "LPC2106": []
+   },
+   "title": "ARM7",
+   "wikidata": []
+  },
+  "ARM9": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>ARM9</b> is a group of 32-bit RISC ARM processor cores licensed by ARM Holdings for microcontroller use.  The ARM9 core family consists of ARM9TDMI, ARM940T, ARM9E-S, ARM966E-S, ARM920T, ARM922T, ARM946E-S, ARM9EJ-S, ARM926EJ-S, ARM968E-S, ARM996HS.  ARM9 cores were released from <b>1998</b> to <b>2006</b>, and no longer recommended for new IC designs; newer alternatives are ARM Cortex-M cores.",
+   "missing": false,
+   "qid": "Q433285",
+   "redirects": {
+    "ARM 9": [],
+    "ARM920T": [
+     "Redirects to related topics"
+    ],
+    "ARM922T": [
+     "Redirects to related topics"
+    ],
+    "ARM926EJ": [
+     "Redirects to related topics"
+    ],
+    "ARM926EJ-S": [
+     "Redirects to related topics"
+    ],
+    "ARM940T": [
+     "Redirects to related topics"
+    ],
+    "ARM946E": [
+     "Redirects to related topics"
+    ],
+    "ARM946E-S": [
+     "Redirects to related topics"
+    ],
+    "ARM966E": [
+     "Redirects to related topics"
+    ],
+    "ARM966E-S": [
+     "Redirects to related topics"
+    ],
+    "ARM968E": [
+     "Redirects to related topics"
+    ],
+    "ARM968E-S": [
+     "Redirects to related topics"
+    ],
+    "ARM996HS": [
+     "Redirects to related topics"
+    ],
+    "ARM9E": [
+     "Redirects to related topics"
+    ],
+    "ARM9E-S": [
+     "Redirects to related topics"
+    ],
+    "ARM9EJ": [
+     "Redirects to related topics"
+    ],
+    "ARM9EJ-S": [
+     "Redirects to related topics"
+    ],
+    "ARM9T": [
+     "Redirects to related topics"
+    ],
+    "ARM9TDMI": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "ARM9",
+   "wikidata": [
+    "ARM926EJ",
+    "ARM920T",
+    "ARM926EJ-S"
+   ]
+  },
+  "Apple M1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Apple M1</b> is a series of ARM-based system-on-a-chip (SoC) designed by Apple Inc., launched in 2020. It is part of the Apple silicon series, as a central processing unit (CPU) and graphics processing unit (GPU), used for its Mac desktops and notebooks and iPad Pro and iPad Air tablets. The M1 chip initiated Apple's third change to the instruction set architecture used by Macintosh computers, switching from Intel to Apple silicon fourteen years after they switched from PowerPC to Intel, and twenty-six years after their transition from the Motorola 68000 series to PowerPC. At the time of its introduction in 2020, Apple said that the M1 had \"the world's fastest CPU core in low power silicon\" and the world's best CPU performance per watt. Its successor, Apple M2, was announced on June 6, 2022, at its Worldwide Developers Conference (WWDC).",
+   "missing": false,
+   "qid": "Q101439988",
+   "redirects": {
+    "Apple M1 Max": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from moves"
+    ],
+    "Apple M1 Max and Pro": [],
+    "Apple M1 Pro": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Apple M1 Pro and M1 Max": [
+     "Redirects from moves"
+    ],
+    "Apple M1 Pro, M1 Max, and M1 Ultra": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Apple M1 Products": [
+     "Redirects to sections"
+    ],
+    "Apple M1 Ultra": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Apple M1 products": [
+     "Redirects to sections"
+    ],
+    "Apple M1racles": [
+     "Redirects to sections"
+    ],
+    "Apple m1": [],
+    "Apple m1 chip": [],
+    "Apple m1 cpu": [
+     "Redirects from related words"
+    ],
+    "Apple m1 processor": [
+     "Redirects from long names"
+    ],
+    "Apple m1 security problems": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Apple m1 soc": [
+     "Redirects from related words",
+     "Redirects from subtopics"
+    ],
+    "Apple silicon m1 pro": [
+     "Redirects from related words",
+     "Redirects from subtopics"
+    ],
+    "CVE-2021-30747": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "CVE-2022-32947": [
+     "Redirects from Common Vulnerabilities and Exposures",
+     "Redirects to sections"
+    ],
+    "M1 (Apple)": [
+     "Redirects to related topics"
+    ],
+    "M1 (CPU)": [],
+    "M1 (SoC)": [],
+    "M1 (system on a chip)": [],
+    "M1 Augury": [
+     "Redirects to sections"
+    ],
+    "M1 Max": [],
+    "M1 Pro": [
+     "Redirects from short names"
+    ],
+    "M1 Ultra": [
+     "Redirects from subtopics"
+    ],
+    "M1 augury vulnerability": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1 chip": [
+     "Redirects from alternative names"
+    ],
+    "M1 chip problems": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1 chip products": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1 power bricking": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1 power delivery bricking": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1 pro cpu": [
+     "Redirects from related words",
+     "Redirects from subtopics"
+    ],
+    "M1 processor": [
+     "Redirects from alternative names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "M1 security issues": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1 security problems": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1 security vulnerabilities": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "M1racles": [
+     "Redirects from modifications"
+    ],
+    "M1racles vulnerability": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Apple M1",
+   "wikidata": [
+    "M1 chip",
+    "M1 SoCsex"
+   ]
+  },
+  "Krait (processor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Qualcomm Krait</b> is an ARM-based central processing unit included in the Snapdragon S4 and earlier models of Snapdragon 400/600/800 series SoCs. It was introduced in 2012 as a successor to the Scorpion CPU and although it has architectural similarities, Krait is not a Cortex-A15 core, but it was designed in-house. In 2015, Krait was superseded by the 64-bit Kryo architecture, introduced in Snapdragon 820 SoC.",
+   "missing": false,
+   "qid": "Q3813277",
+   "redirects": {
+    "Krait (CPU)": [
+     "Redirects from moves"
+    ],
+    "Krait CPU": [
+     "Redirects from modifications"
+    ],
+    "Qualcomm Krait": []
+   },
+   "title": "Krait (processor)",
+   "wikidata": [
+    "Krait CPU"
+   ]
+  },
+  "Kryo": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Qualcomm Kryo</b> is a series of custom or semi-custom ARM-based CPUs included in the Snapdragon line of SoCs.",
+   "missing": false,
+   "qid": "Q23017087",
+   "redirects": {
+    "Kryo (microarchitecture)": [
+     "Redirects from moves"
+    ],
+    "Kryo 485": []
+   },
+   "title": "Kryo",
+   "wikidata": []
+  },
+  "Oryon": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Oryon</b> is a series of custom CPU cores implementing the ARM architecture featuring a microarchitecture designed by Qualcomm. It is used on the <i>Snapdragon X series, Snapdragon Ride Elite, Snapdragon Cockpit Elite,</i> and <i>Snapdragon 8</i> systems on chips, first released in June 2024.",
+   "missing": false,
+   "qid": "Q127424937",
+   "redirects": {
+    "Qualcomm Oryon": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Oryon",
+   "wikidata": []
+  },
+  "Project Denver": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Project Denver</b> is the codename of a central processing unit designed by Nvidia that implements the ARMv8-A 64/32-bit instruction sets using a combination of simple hardware decoder and software-based binary translation (dynamic recompilation) where \"Denver's binary translation layer runs in software, at a lower level than the operating system, and stores commonly accessed, already optimized code sequences in a 128 MB cache stored in main memory\". Denver is a very wide in-order superscalar pipeline. Its design makes it suitable for integration with other SIPs cores (e.g. GPU, display controller, DSP, image processor, etc.) into one die constituting a system on a chip (SoC).",
+   "missing": false,
+   "qid": "Q7249061",
+   "redirects": {
+    "Nvidia Carmel": []
+   },
+   "title": "Project Denver",
+   "wikidata": []
+  },
+  "Scorpion (processor)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Scorpion</b> is a central processing unit (CPU) core designed by Qualcomm for use in their Snapdragon mobile systems on chips (SoCs). It was released in 2008. It was designed in-house, but has many architectural similarities with the ARM Cortex-A8 and Cortex-A9 CPU cores.",
+   "missing": false,
+   "qid": "Q7435388",
+   "redirects": {
+    "Qualcomm Scorpion": [],
+    "Scorpion (CPU)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Scorpion (processor)",
+   "wikidata": [
+    "Scorpion CPU",
+    "Qualcomm Scorpion"
+   ]
+  },
+  "StrongARM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>StrongARM</b> is a family of computer microprocessors developed by Digital Equipment Corporation and manufactured from the mid 1990s which implemented the ARM v4 instruction set architecture. It was acquired by Intel in 1997 from DEC's Digital Semiconductor division as part of a settlement of a lawsuit between the two companies over patent infringement. Intel continued to manufacture it before replacing it with a StrongARM-derived ARM-based architecture called XScale in the early 2000s.",
+   "missing": false,
+   "qid": "Q296778",
+   "redirects": {
+    "DEC StrongARM": [
+     "Redirects from brand names",
+     "Redirects from long names"
+    ],
+    "Peripheral Pin Controller": [
+     "Redirects from other capitalisations"
+    ],
+    "Peripheral pin controller": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SA-110": [],
+    "SA-1100": [],
+    "SA-1110": [],
+    "SA-1500": [],
+    "StrongARM latch": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "StrongARM",
+   "wikidata": [
+    "SA-110",
+    "SA-1100",
+    "SA-1110",
+    "SA-1500"
+   ]
+  },
+  "XScale": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>XScale</b> is a microarchitecture for central processing units initially designed by Intel implementing the ARM v5 instruction set. XScale comprises several distinct families: IXP, IXC, IOP, PXA and CE (see more below), with some later models designed as system-on-a-chip (SoC). Intel sold the PXA family to Marvell Technology Group in June 2006. Marvell then extended the brand to include processors with other microarchitectures, like Arm's Cortex.",
+   "missing": false,
+   "qid": "Q133493",
+   "redirects": {
+    "82430MX": [],
+    "IXP425": [],
+    "Intel XScale": [],
+    "Intel Xscale": [],
+    "Manitoba (computer chip)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Marvell XScale": [],
+    "Mobile Triton": [],
+    "PXA250": [],
+    "PXA255": [],
+    "PXA27x": [],
+    "X-Scale": [],
+    "X-scale": [
+     "Redirects from incorrect hyphenation"
+    ],
+    "XScale Processor": [],
+    "Xscale": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "XScale",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "1998": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "1998"
+  },
+  "2006": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "2006"
+  },
+  "82430MX": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  },
+  "A12": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "A12"
+  },
+  "A32": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "A32"
+  },
+  "A34": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "A34"
+  },
+  "ARM Cortex-A15 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ARM Cortex-A15"
+  },
+  "ARM Cortex-A17 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM Cortex-A17"
+  },
+  "ARM Cortex-A57 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ARM Cortex-A7 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ARM Cortex-A7"
+  },
+  "ARM Cortex-A9 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ARM Cortex-A9"
+  },
+  "ARM v7": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "ARM7"
+  },
+  "ARM926EJ": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "ARM9"
+  },
+  "CM4": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "CM4"
+  },
+  "Cortex-A15 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM Cortex-A15"
+  },
+  "Cortex-A9 MPCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM Cortex-A9"
+  },
+  "Cortex™-A9": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DEC StrongARM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from brand names",
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "StrongARM"
+  },
+  "IXP425": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  },
+  "Krait CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from modifications"
+   ],
+   "redirect": true,
+   "to": "Krait (processor)"
+  },
+  "LPC2106": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "ARM7"
+  },
+  "M35P": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "M52": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "M52"
+  },
+  "Marvell XScale": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  },
+  "Mobile Triton": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  },
+  "Multi-core processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Multi-core processor"
+  },
+  "Nvidia Denver 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PXA250": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  },
+  "PXA255": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  },
+  "PXA27x": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  },
+  "Peripheral pin controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "StrongARM"
+  },
+  "R82": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "R82"
+  },
+  "SA-1110": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "StrongARM"
+  },
+  "SA-1500": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "StrongARM"
+  },
+  "XScale Processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "XScale"
+  }
+ }
+}

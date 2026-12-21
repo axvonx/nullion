@@ -1,0 +1,107 @@
+{
+ "articles": {
+  "Cardinal tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "A <b>cardinal tree</b> (or trie) of degree <i>k</i>, by analogy with cardinal numbers and by opposition with ordinal trees, is a rooted tree in which each node has <var style=\"padding-right: 1px;\">k</var> positions for an edge to a child. Each node has up to <var style=\"padding-right: 1px;\">k</var> children and each child of a given node is labeled by a unique integer from the set {1, 2, . . . , k}. For instance, a binary tree is a cardinal tree of degree 2.",
+   "missing": false,
+   "qid": "Q55080210",
+   "redirects": {
+    "Cardinal Tree": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Cardinal tree",
+   "wikidata": []
+  },
+  "Finger search tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In computer science, <b>finger search trees</b> are a type of binary search tree that keeps pointers to interior nodes, called <i>fingers</i>.  The fingers speed up searches, insertions, and deletions for elements close to the fingers, giving amortized O(log n) lookups, and amortized O(1) insertions and deletions. It should not be confused with a finger tree nor a splay tree, although both can be used to implement finger search trees.",
+   "missing": false,
+   "qid": "Q5450242",
+   "redirects": {},
+   "title": "Finger search tree",
+   "wikidata": []
+  },
+  "Incidence matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In mathematics, an <b>incidence matrix</b> is a logical matrix that shows the relationship between two classes of objects, usually called an incidence relation. If the first class is <i>X</i> and the second is <i>Y</i>, the matrix has one row for each element of <i>X</i> and one column for each mapping from <i>X</i> to <i>Y</i>. The entry in row <i>x</i> and column <i>y</i> is 1 if the vertex <i>x</i> is part of (called <i>incident</i> in this context) the mapping that corresponds to <i>y</i>, and 0 if it is not. There are variations; see below.",
+   "missing": false,
+   "qid": "Q939272",
+   "redirects": {
+    "Oriented incidence matrix": [],
+    "Unoriented incidence matrix": []
+   },
+   "title": "Incidence matrix",
+   "wikidata": []
+  },
+  "Ternary search tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In computer science, a <b>ternary search tree</b> is a type of trie (sometimes called a <i>prefix tree</i>) where nodes are arranged in a manner similar to a binary search tree, but with up to three children rather than the binary tree's limit of two. Like other prefix trees, a ternary search tree can be used as an associative map structure with the ability for incremental string search. However, ternary search trees are more space efficient compared to standard prefix trees, at the cost of speed. Common applications for ternary search trees include spell-checking and auto-completion.",
+   "missing": false,
+   "qid": "Q2859802",
+   "redirects": {
+    "Ternary search trie": [],
+    "Ternary search tries": []
+   },
+   "title": "Ternary search tree",
+   "wikidata": [
+    "TST"
+   ]
+  }
+ },
+ "names": {
+  "Oriented incidence matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Incidence matrix"
+  },
+  "TST": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "TST"
+  },
+  "Ternary search trie": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary search tree"
+  },
+  "Ternary search tries": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary search tree"
+  },
+  "Unoriented incidence matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Incidence matrix"
+  },
+  "cardinal tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Cardinal tree"
+  },
+  "ternary search trie": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ternary search tree"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "articles": {
+  "Two-phase locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In databases and transaction processing, <b>two-phase locking</b> (<b>2PL</b>) is a pessimistic concurrency control method that guarantees conflict-serializability. It is also the name of the resulting set of database transaction schedules (histories). The protocol uses locks, applied by a transaction to data, which may block (interpreted as signals to stop) other transactions from accessing the same data during the transaction's life.",
+   "missing": false,
+   "qid": "Q2290484",
+   "redirects": {
+    "2 phase locking": [],
+    "C2pl": [],
+    "Conservative two-phase locking": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Non-strict two-phase locking": [],
+    "Rigorous two-phase locking": [],
+    "Rigorousness (databases)": [],
+    "Strict 2PL": [],
+    "Strict Two-Phase Locking": [
+     "Redirects from other capitalisations"
+    ],
+    "Strict two-phase locking": [],
+    "Strong strict two-phase locking": [],
+    "Two phase locking": []
+   },
+   "title": "Two-phase locking",
+   "wikidata": [
+    "2PL"
+   ]
+  }
+ },
+ "names": {
+  "Non-strict two-phase locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Two-phase locking"
+  },
+  "Rigorousness": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "two-phase locking": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Two-phase locking"
+  }
+ }
+}

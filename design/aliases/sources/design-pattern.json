@@ -1,0 +1,74 @@
+{
+ "articles": {
+  "Facade pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>facade pattern</b> (also spelled <i>façade</i>) is a software design pattern commonly used in object-oriented programming. Analogous to a façade in architecture, it is an object that serves as a front-facing interface masking more complex underlying or structural code. A facade can:",
+   "missing": false,
+   "qid": "Q428170",
+   "redirects": {
+    "Design Pattern - Facade": [],
+    "Facade Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Façade pattern": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Facade pattern",
+   "wikidata": [
+    "façade pattern"
+   ]
+  },
+  "Inbox and outbox pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>inbox pattern</b> and <b>outbox pattern</b> are two related patterns used by applications to persist data (usually in a database) to be used for operations with guaranteed delivery. The inbox and outbox concepts are used in the ActivityPub protocol and in email.",
+   "missing": false,
+   "qid": "Q118874670",
+   "redirects": {},
+   "title": "Inbox and outbox pattern",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Design Pattern - Facade": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Facade pattern"
+  },
+  "Outbox pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "facade": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Façade"
+  },
+  "inbox pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "outbox pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

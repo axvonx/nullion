@@ -1,0 +1,515 @@
+{
+ "articles": {
+  "Bentley–Ottmann algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computational geometry, the <b>Bentley–Ottmann algorithm</b> is a sweep line algorithm for listing all <i>crossings</i> in a set of line segments, i.e. it finds the <i>intersection points</i> (or, simply, <i>intersections</i>) of line segments. It extends the Shamos–Hoey algorithm, a similar previous algorithm for testing whether or not a set of line segments has any crossings. For an input consisting of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> line segments with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> crossings (or intersections), the Bentley–Ottmann algorithm takes time <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow data-mjx-texclass=\"ORD\"><mi data-mjx-variant=\"-tex-calligraphic\">𝒪</mi></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">+</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. In cases where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">=</mo><mrow data-mjx-texclass=\"ORD\"><mi data-mjx-variant=\"-tex-calligraphic\">ℴ</mi></mrow><mrow data-mjx-texclass=\"INNER\"><mo data-mjx-texclass=\"OPEN\">(</mo><mrow data-mjx-texclass=\"ORD\"><mfrac><mrow data-mjx-texclass=\"ORD\"><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup></mrow><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow></mrow></mfrac></mrow><mo data-mjx-texclass=\"CLOSE\">)</mo></mrow></mstyle></mrow></math>, this is an improvement on a naïve algorithm that tests every pair of segments, which takes <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Θ</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q4060664",
+   "redirects": {
+    "Bentley-Ottmann algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Bentley–Ottmann algorithm",
+   "wikidata": []
+  },
+  "Binary space partitioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>binary space partitioning</b> (<b>BSP</b>) is a method for space partitioning which recursively subdivides a Euclidean space into two convex sets by using hyperplanes as partitions. This process of subdividing gives rise to a representation of objects within the space in the form of a tree data structure known as a <b>BSP tree</b>.",
+   "missing": false,
+   "qid": "Q863513",
+   "redirects": {
+    "BSP tree": [],
+    "BSP trees": [],
+    "BSP-tree": [],
+    "Binary Space Partition": [],
+    "Binary Space Partitioning": [
+     "Redirects from other capitalisations"
+    ],
+    "Binary space partition": [],
+    "Binary space partition tree": [],
+    "Bsp tree": []
+   },
+   "title": "Binary space partitioning",
+   "wikidata": [
+    "BSP"
+   ]
+  },
+  "Bounding interval hierarchy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>bounding interval hierarchy</b> (<b>BIH</b>) is a partitioning data structure similar to that of bounding volume hierarchies or kd-trees. Bounding interval hierarchies can be used in high performance (or real-time) ray tracing and may be especially useful for dynamic scenes.",
+   "missing": false,
+   "qid": "Q4949996",
+   "redirects": {
+    "Bounding Interval Hierarchy": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Bounding interval hierarchy",
+   "wikidata": [
+    "hierarchy of bounding interval",
+    "BIH"
+   ]
+  },
+  "Bounding volume": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer graphics and computational geometry, a <b>bounding volume</b> (or <b>bounding region</b>) for a set of objects is a closed region that completely contains the union of the objects in the set. Bounding volumes are used to improve the efficiency of geometrical operations, such as by using simple regions, having simpler ways to test for overlap.",
+   "missing": false,
+   "qid": "Q1434060",
+   "redirects": {
+    "Beveled bounding box": [],
+    "Bevelled bounding box": [],
+    "Bounding cylinder": [],
+    "Bounding primitive": [
+     "Redirects to related topics"
+    ],
+    "Bounding region": [],
+    "Bounding slab": [
+     "Redirects to embedded anchors"
+    ],
+    "Bounding volumes": [],
+    "Discrete oriented polyhedron": [],
+    "Discrete oriented polytope": [],
+    "K-DOP": []
+   },
+   "title": "Bounding volume",
+   "wikidata": [
+    "bounding box"
+   ]
+  },
+  "Gilbert–Johnson–Keerthi distance algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Gilbert–Johnson–Keerthi distance algorithm</b> is a method of determining the minimum distance between two convex sets, first published by Elmer G. Gilbert, Daniel W. Johnson, and S. Sathiya Keerthi in 1988.  Unlike many other distance algorithms, it does not require that the geometry data be stored in any specific format, but instead relies solely on a support function to iteratively generate closer simplices to the correct answer using the <i>configuration space obstacle</i> (CSO) of two convex shapes, more commonly known as the Minkowski difference.",
+   "missing": false,
+   "qid": "Q4060668",
+   "redirects": {
+    "GJK": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "GJK algorithm": [],
+    "Gilbert-Johnson-Keerthi distance algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Gilbert–Johnson–Keerthi distance algorithm",
+   "wikidata": []
+  },
+  "Grid (spatial index)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In the context of a spatial index, a <b>grid</b> or <b>mesh</b> is a regular tessellation of a manifold or 2-D surface that divides it into a series of contiguous cells, which can then be assigned unique identifiers and used for spatial indexing purposes. A wide variety of such grids have been proposed or are currently in use, including grids based on \"square\" or \"rectangular\" cells, triangular grids or meshes, hexagonal grids, and grids based on diamond-shaped cells. A \"global grid\" is a kind of grid that covers the entire surface of the globe.",
+   "missing": false,
+   "qid": "Q2020720",
+   "redirects": {
+    "Spatial grid": []
+   },
+   "title": "Grid (spatial index)",
+   "wikidata": [
+    "mesh"
+   ]
+  },
+  "Interval tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, an <b>interval tree</b> is a tree data structure to hold intervals. Specifically, it allows one to efficiently find all intervals that overlap with any given interval or point. It is often used for windowing queries, for instance, to find all roads on a computerized map inside a rectangular viewport, or to find all visible elements inside a three-dimensional scene. A similar data structure is the segment tree.",
+   "missing": false,
+   "qid": "Q6057306",
+   "redirects": {},
+   "title": "Interval tree",
+   "wikidata": []
+  },
+  "K-d tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, a <b><i>k</i>-d tree</b> (short for <i>k-dimensional tree</i>) is a space-partitioning data structure for organizing points in a <i>k</i>-dimensional space. K-dimensional is that which concerns exactly k orthogonal axes or a space of any number of dimensions. <i>k</i>-d trees are a useful data structure for several applications, such as:",
+   "missing": false,
+   "qid": "Q309949",
+   "redirects": {
+    "Extended k-d tree": [],
+    "KD tree": [
+     "Redirects from alternative spellings"
+    ],
+    "Kd tree": [
+     "Redirects from modifications"
+    ],
+    "Kd-tree": [],
+    "Kd-trie": [
+     "Redirects from merges"
+    ],
+    "Kdtree": []
+   },
+   "title": "K-d tree",
+   "wikidata": [
+    "K d-tree, k -dimensional tree",
+    "kd-tree"
+   ]
+  },
+  "Linear octree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>linear octree</b> is an octree that is represented by a linear array instead of a tree data structure.",
+   "missing": false,
+   "qid": "Q16910706",
+   "redirects": {
+    "Linear octrees": []
+   },
+   "title": "Linear octree",
+   "wikidata": []
+  },
+  "Minkowski Portal Refinement": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Minkowski Portal Refinement</b> collision detection algorithm is a technique for determining whether two convex shapes overlap.",
+   "missing": false,
+   "qid": "Q6867860",
+   "redirects": {
+    "XenoCollide": []
+   },
+   "title": "Minkowski Portal Refinement",
+   "wikidata": []
+  },
+  "Octree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "An <b>octree</b> is a tree data structure in which each internal node has exactly eight children. Octrees are most often used to partition a three-dimensional space by recursively subdividing it into eight octants. Octrees are the three-dimensional analog of quadtrees. The word is derived from <i>oct</i> (Greek root meaning \"eight\") + <i>tree</i>. Octrees are often used in 3D graphics and 3D game engines.",
+   "missing": false,
+   "qid": "Q1143237",
+   "redirects": {
+    "Oct tree": [],
+    "Oct-tree": [],
+    "Octal tree": [],
+    "Octrees": [
+     "Redirects from plurals"
+    ],
+    "Octtree": []
+   },
+   "title": "Octree",
+   "wikidata": []
+  },
+  "Quadtree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>quadtree</b> is a tree data structure in which each internal node has exactly four children. Quadtrees are the two-dimensional analog of octrees and are most often used to partition a two-dimensional space by recursively subdividing it into four quadrants or regions. The data associated with a leaf cell varies by application, but the leaf cell represents a \"unit of interesting spatial information\".",
+   "missing": false,
+   "qid": "Q934791",
+   "redirects": {
+    "Point Region QuadTree": [],
+    "Quad tree": [],
+    "Quad-tree": [],
+    "Quadtree decomposition": [],
+    "Quadtrees": [
+     "Redirects from plurals"
+    ],
+    "Quaternary tree": [],
+    "Scale-free multifractal weighted planar stochastic lattice (WPSL)": [],
+    "T-pyramid": [],
+    "Weighted planar stochastic lattice": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Weighted planar stochastic lattice (WPSL)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Quadtree",
+   "wikidata": []
+  },
+  "Separating axis theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In geometry, the <b>hyperplane separation theorem</b> is a theorem about disjoint convex sets in <i>n</i>-dimensional Euclidean space. There are several rather similar versions. In one version of the theorem, if both these sets are closed and at least one of them is compact, then there is a hyperplane in between them and even two parallel hyperplanes in between them separated by a gap. In another version, if both disjoint convex sets are open, then there is a hyperplane in between them, but not necessarily any gap.  An axis which is orthogonal to a separating hyperplane is a <b>separating axis</b>, because the orthogonal projections of the convex bodies onto the axis are disjoint.",
+   "missing": false,
+   "qid": "Q6795830",
+   "redirects": {
+    "Maximum-margin hyperplane": [
+     "Redirects from merges"
+    ],
+    "Separating Axis Theorem": [
+     "Redirects from other capitalisations"
+    ],
+    "Separating axis": [],
+    "Separating axis theorem": [],
+    "Separating hyperplane theorem": [],
+    "Separating line theorem": [],
+    "Separating plane theorem": []
+   },
+   "title": "Hyperplane separation theorem",
+   "wikidata": [
+    "Minkowski's theorem"
+   ]
+  },
+  "Spatial hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "This is a glossary of terms relating to computer graphics.",
+   "missing": false,
+   "qid": "Q25106492",
+   "redirects": {
+    "3D paint tool": [],
+    "3D scene": [],
+    "3d camera coordinate system": [],
+    "3d world coordinate system": [],
+    "4×4 matrix": [],
+    "7e3": [],
+    "AZDO": [],
+    "Analytic model": [],
+    "Array textures": [],
+    "Baking (computer graphics)": [],
+    "Bit depth (computer graphics)": [],
+    "Blend operation": [],
+    "Clip window": [],
+    "Color resolution": [],
+    "Command buffer": [],
+    "Command list": [],
+    "Deformation lattice": [
+     "Redirects to sections"
+    ],
+    "Edge vector": [],
+    "Extent (computer graphics)": [
+     "Redirects with history"
+    ],
+    "Fixed function unit": [
+     "Redirects from moves"
+    ],
+    "Fixed function units": [],
+    "Fixed-function pipeline": [],
+    "Fixed-function unit": [],
+    "Forward rendering": [],
+    "G-buffer": [],
+    "Geometry (computer graphics)": [],
+    "Grid cell indices": [],
+    "Image generator": [],
+    "Incremental error algorithm": [],
+    "Index buffer": [],
+    "Intersection test": [],
+    "Linear Dodge": [],
+    "Lumel": [],
+    "Modelling primitive (computer graphics)": [],
+    "Occlusion queries": [],
+    "Outcodes (computer graphics)": [],
+    "Physically correct rendering": [],
+    "Planar image format": [],
+    "Point sprites": [],
+    "Predicated rendering": [],
+    "Premultiplied by alpha": [],
+    "RGB color value": [
+     "Redirects to sections"
+    ],
+    "RGB color values": [
+     "Redirects to sections"
+    ],
+    "RGB image": [
+     "Redirects to sections"
+    ],
+    "RGB888": [],
+    "Recursive subdivision": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors"
+    ],
+    "Render Target": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Render mapping": [],
+    "Render target": [],
+    "Render to texture": [],
+    "Rendering API": [],
+    "Rendering primitive": [],
+    "Rendering resource": [],
+    "Repeating texture": [],
+    "Repeating textures": [],
+    "Screen-space": [],
+    "Shadow buffer": [],
+    "Sliver triangle": [],
+    "Spatial hashing": [],
+    "Specular exponent": [],
+    "Surface normal vector": [],
+    "Swizzled texture": [
+     "Redirects to sections"
+    ],
+    "Test for overlap": [],
+    "Texture buffers": [],
+    "Texture cache": [],
+    "Texture sampling": [],
+    "Texture sampling unit": [],
+    "Tiled forward rendering": [],
+    "Transform feedback": [],
+    "Triangle primitive": [],
+    "Triangle setup": [
+     "Redirects to list entries"
+    ],
+    "Triangle setup engine": [],
+    "Trivial accept": [],
+    "Trivial reject": [],
+    "Trivial rejection": [],
+    "Trivially accepted": [],
+    "UV coordinate": [],
+    "Unified memory": [],
+    "Vector maths libraries": [],
+    "Vector maths library": [],
+    "Vertex Buffer": [],
+    "Vertex buffer": [],
+    "Vertex buffers": [],
+    "Vertex cache": [],
+    "Vertex weighting": [],
+    "View vector": [],
+    "Weight map": [],
+    "Weight maps": [],
+    "Wireframe rendering": []
+   },
+   "title": "Glossary of computer graphics",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Binary Space Partition": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Binary space partitioning"
+  },
+  "Binary space partition tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Binary space partitioning"
+  },
+  "Box2D dynamic tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DBVT": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Extended k-d tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "K-d tree"
+  },
+  "Interactive and Exact Collision Detection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "K d-tree, k -dimensional tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kd-trie": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "K-d tree"
+  },
+  "Octal tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Octree"
+  },
+  "Point Region QuadTree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadtree"
+  },
+  "Quadtree decomposition": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadtree"
+  },
+  "Quaternary tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadtree"
+  },
+  "Robust and Accurate Polygon Interference Detection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scale-free multifractal weighted planar stochastic lattice": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Speedy Walking via Improved Feature Testing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "T-pyramid": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quadtree"
+  },
+  "TOI": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Toi"
+  },
+  "Weighted planar stochastic lattice": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Quadtree"
+  },
+  "hierarchy of bounding interval": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "separating axis test": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

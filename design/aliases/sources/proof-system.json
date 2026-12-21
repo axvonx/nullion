@@ -1,0 +1,32 @@
+{
+ "articles": {
+  "KeY": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>KeY</b> is a formal verification tool for Java programs. It accepts specifications written in the Java Modeling Language to Java source files. These are transformed into theorems of dynamic logic and then compared against program semantics that are likewise defined in terms of dynamic logic. KeY is significantly powerful in that it supports both interactive (i.e. by hand) and fully automated correctness proofs. Failed proof attempts can be used for a more efficient debugging or verification-based testing. There have been several extensions to KeY in order to apply it to the verification of C programs or hybrid systems. KeY is jointly developed by Karlsruhe Institute of Technology, Germany; Technische Universität Darmstadt, Germany; and Chalmers University of Technology in Gothenburg, Sweden and is licensed under the GPL.",
+   "missing": false,
+   "qid": "Q6382043",
+   "redirects": {
+    "KeY System": []
+   },
+   "title": "KeY",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "KeY": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "KeY"
+  },
+  "KeY prover": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

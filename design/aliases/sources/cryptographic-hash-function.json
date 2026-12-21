@@ -1,0 +1,44 @@
+{
+ "articles": {
+  "MDC-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In cryptography, <b>MDC-2</b> (<b>Modification Detection Code 2</b>, sometimes called Meyer–Schilling, standardized in ISO 10118-2) is a cryptographic hash function. MDC-2 is a hash function based on a block cipher with a proof of security in the ideal-cipher model. The length of the output hash depends on the underlying block cipher used.",
+   "missing": false,
+   "qid": "Q3841252",
+   "redirects": {
+    "MDC2": [
+     "Redirects from modifications"
+    ],
+    "Meyer-Schilling": []
+   },
+   "title": "MDC-2",
+   "wikidata": [
+    "MDC2"
+   ]
+  }
+ },
+ "names": {
+  "Manipulation Detection Code 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Meyer-Schilling": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "MDC-2"
+  },
+  "Modification Detection Code 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

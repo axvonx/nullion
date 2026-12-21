@@ -1,0 +1,1649 @@
+{
+ "articles": {
+  "Automatic parallelization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Automatic parallelization</b>, also <b>auto-parallelization</b> or <b>autoparallelization</b>, is a compiler optimization in which a compiler or other software tool transforms sequential program code so that some of its operations can execute in parallel. The generated program may use multiple processor cores or hardware threads, vector instructions, or other forms of parallel execution.",
+   "missing": false,
+   "qid": "Q2323839",
+   "redirects": {
+    "Auto parallelisation": [
+     "Redirects to related topics"
+    ],
+    "Auto parallelization": [
+     "Redirects to related topics"
+    ],
+    "Auto-parallelisation": [
+     "Redirects to related topics"
+    ],
+    "Auto-parallelization": [],
+    "Automatic parallelisation": [
+     "Redirects to related topics"
+    ],
+    "Automatic parallelizing": [],
+    "Autoparallelisation": [
+     "Redirects to related topics"
+    ],
+    "Autoparallelization": [],
+    "Irregular algorithm": [],
+    "Parallelizing": [],
+    "Parallelizing compiler": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Automatic parallelization",
+   "wikidata": []
+  },
+  "Automatic vectorization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Automatic vectorization</b>, in parallel computing, is a special case of automatic parallelization, where a computer program is converted from a scalar implementation, which processes a single pair of operands at a time, to a vector implementation, which processes one operation on multiple pairs of operands at once. For example, modern conventional computers, including specialized supercomputers, typically have vector operations that simultaneously perform operations such as the following four additions (via SIMD or SPMD hardware):",
+   "missing": false,
+   "qid": "Q16529632",
+   "redirects": {
+    "Auto-vectorization": [
+     "Redirects from alternative names"
+    ],
+    "Vectorizing compiler": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Automatic vectorization",
+   "wikidata": [
+    "auto-vectorization",
+    "autovectorisation",
+    "autovectorization",
+    "auto-vectorisation",
+    "Automatic Vectorisation"
+   ]
+  },
+  "Bounds-checking elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>bounds-checking elimination</b> is a compiler optimization useful in programming languages or runtime systems that enforce bounds checking, the practice of checking every index into an array to verify that the index is within the defined valid range of indexes. Its goal is to detect which of these indexing operations do not need to be validated at runtime, and eliminating those checks.",
+   "missing": false,
+   "qid": "Q4950005",
+   "redirects": {
+    "ABCREM": [],
+    "Array Bound Checks Removal": [],
+    "Bounds checking elimination": []
+   },
+   "title": "Bounds-checking elimination",
+   "wikidata": []
+  },
+  "Branch predication": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer architecture, <b>predication</b> is a feature that provides an alternative to conditional transfer of control, as implemented by conditional branch machine instructions. Predication works by having conditional (<i>predicated</i>) non-branch instructions associated with a <i>predicate</i>, a Boolean value used by the instruction to control whether the instruction is allowed to modify the architectural state or not.  If the predicate specified in the instruction is true, the instruction modifies the architectural state; otherwise, the architectural state is unchanged.  For example, a predicated move instruction (a conditional move) will only modify the destination if the predicate is true.  Thus, instead of using a conditional branch to select an instruction or a sequence of instructions to execute based on the predicate that controls whether the branch occurs, the instructions to be executed are associated with that predicate, so that they will be executed, or not executed, based on whether that predicate is true or false.",
+   "missing": false,
+   "qid": "Q4956394",
+   "redirects": {
+    "Branch Predication": [],
+    "Branch predication": [
+     "Redirects from moves"
+    ],
+    "CMOV": [],
+    "Conditional move": [],
+    "Conditional moves": [],
+    "Predicated instruction": [
+     "Redirects from common nouns"
+    ]
+   },
+   "title": "Predication (computer architecture)",
+   "wikidata": []
+  },
+  "Common subexpression elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler theory, <b>common subexpression elimination</b> (<b>CSE</b>) is a compiler optimization that searches for instances of identical expressions (i.e., they all evaluate to the same value), and analyzes whether it is worthwhile replacing them with a single variable holding the computed value.",
+   "missing": false,
+   "qid": "Q93593",
+   "redirects": {
+    "Common subexpression": [],
+    "Common subexpression evaluation": [],
+    "Elimination of common sub expressions": [],
+    "Global common subexpression elimination": []
+   },
+   "title": "Common subexpression elimination",
+   "wikidata": [
+    "CSE"
+   ]
+  },
+  "Compile-time function execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>compile-time function execution</b> (or <b>compile-time function evaluation</b>, or <b>general constant expressions</b>) is the ability of a compiler, that would normally compile a function to machine code and execute it at run time, to execute the function at compile time. This is possible if the arguments to the function are known at compile time, and the function does not make any reference to or attempt to modify any global state (i.e. it is a pure function).",
+   "missing": false,
+   "qid": "Q5156374",
+   "redirects": {
+    "Compile time execution": [
+     "Redirects from alternative names"
+    ],
+    "Compile time function evaluation": [],
+    "Compile time function execution": [
+     "Redirects from misspellings"
+    ],
+    "Compile-time execution": [
+     "Redirects from alternative names"
+    ],
+    "Compile-time function evaluation": [],
+    "Compiletime execution": [
+     "Redirects from alternative names",
+     "Redirects from misspellings"
+    ],
+    "General constant expressions": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Compile-time function execution",
+   "wikidata": [
+    "compile time function execution",
+    "compile time function evaluation"
+   ]
+  },
+  "Constant folding": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Constant folding</b> are related compiler optimizations used by many modern compilers that evaluate expressions whose values are known at compile time and replaces them with the computed result. For example, an expression such as <code>2 * 3</code> can be replaced by <code>6</code> before the program is run.",
+   "missing": false,
+   "qid": "Q2342581",
+   "redirects": {
+    "Constant Folding": [
+     "Redirects from other capitalisations"
+    ],
+    "Constant propagation": []
+   },
+   "title": "Constant folding",
+   "wikidata": [
+    "constant propagation"
+   ]
+  },
+  "Copy elision": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In C++ computer programming, <b>copy elision</b> refers to a compiler optimization technique that eliminates unnecessary copying of objects.",
+   "missing": false,
+   "qid": "Q5169174",
+   "redirects": {
+    "Elision (programming)": [],
+    "NRVO": [
+     "Redirects to related topics"
+    ],
+    "Named return value optimization": [
+     "Redirects to related topics"
+    ],
+    "Return value optimization": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Copy elision",
+   "wikidata": []
+  },
+  "Copy propagation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler theory, <b>copy propagation</b> is the process of replacing the occurrences of targets of direct assignments with their values.  A direct assignment is an instruction of the form <code>x = y</code>, which simply assigns the value of <code>y</code> to <code>x</code>.",
+   "missing": false,
+   "qid": "Q3693235",
+   "redirects": {},
+   "title": "Copy propagation",
+   "wikidata": []
+  },
+  "Dead store": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>dead store</b> is a local variable that is assigned a value but is read by no following instruction. Dead stores waste processor time and memory, and may be detected through the use of static program analysis, and removed by an optimizing compiler.",
+   "missing": false,
+   "qid": "Q3207945",
+   "redirects": {
+    "Dead assignment": [
+     "Redirects from alternative names"
+    ],
+    "Dead store elimination": [
+     "Redirects to related topics"
+    ],
+    "Dead store optimization": [],
+    "Dead variable": [
+     "Redirects to related topics"
+    ],
+    "Explicit bzero": []
+   },
+   "title": "Dead store",
+   "wikidata": []
+  },
+  "Dead-code elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler theory, <b>dead-code elimination</b> (<b>DCE</b>, <b>dead-code removal</b>, <b>dead-code stripping</b>, or <b>dead-code strip</b>) is a compiler optimization to remove dead code (code that does not affect the program results). Removing such code has several benefits: it shrinks program size (an important consideration in some contexts); reduces resource usage, such as the number of bytes to be transferred; and allows the running program to avoid executing irrelevant operations, which reduces its running time. It can also enable further optimizations by simplifying program structure. Dead code includes code that can never be executed (unreachable code) and code that only affects dead variables (written to, but never read again), that is, irrelevant to the program.",
+   "missing": false,
+   "qid": "Q1143090",
+   "redirects": {
+    "Compile-time dead code elimination": [
+     "Redirects to related topics"
+    ],
+    "Compile-time dead code removal": [
+     "Redirects to related topics"
+    ],
+    "DDCE": [
+     "Redirects to sections"
+    ],
+    "Dead code elimination": [
+     "Redirects from moves"
+    ],
+    "Dead code removal": [
+     "Redirects from alternative names"
+    ],
+    "Dead code strip": [
+     "Redirects from alternative names"
+    ],
+    "Dead code stripping": [
+     "Redirects from alternative names"
+    ],
+    "Dead instruction elimination": [
+     "Redirects from alternative names"
+    ],
+    "Dead-code removal": [
+     "Redirects from alternative names",
+     "Redirects from modifications"
+    ],
+    "Dead-code strip": [
+     "Redirects from alternative names",
+     "Redirects from modifications"
+    ],
+    "Dead-code stripping": [
+     "Redirects from alternative names",
+     "Redirects from modifications"
+    ],
+    "Dynamic DCE": [
+     "Redirects to related topics"
+    ],
+    "Dynamic Dead Code Elimination": [
+     "Redirects to sections"
+    ],
+    "Dynamic dead code detection": [
+     "Redirects to related topics"
+    ],
+    "Dynamic dead code elimination": [
+     "Redirects to sections"
+    ],
+    "Dynamic dead instruction detection": [
+     "Redirects to related topics"
+    ],
+    "Dynamic dead instruction elimination": [
+     "Redirects to sections"
+    ],
+    "Dynamic dead-code detection": [
+     "Redirects to related topics"
+    ],
+    "Dynamic dead-code elimination": [
+     "Redirects from modifications",
+     "Redirects to sections"
+    ],
+    "Dynamic dead-instruction detection": [
+     "Redirects to related topics"
+    ],
+    "Dynamic dead-instruction elimination": [
+     "Redirects to sections"
+    ],
+    "Global DCE": [
+     "Redirects to related topics"
+    ],
+    "Global dead code elimination": [
+     "Redirects to related topics"
+    ],
+    "Link-time dead code elimination": [
+     "Redirects to related topics"
+    ],
+    "Link-time dead code removal": [
+     "Redirects to related topics"
+    ],
+    "Partial DCE": [
+     "Redirects to related topics"
+    ],
+    "Partial dead code elimination": [
+     "Redirects to related topics"
+    ],
+    "Redundant code elimination": [],
+    "Run-time DCE": [
+     "Redirects to related topics"
+    ],
+    "Run-time dead code elimination": [
+     "Redirects to related topics"
+    ],
+    "Runtime DCE": [
+     "Redirects to related topics"
+    ],
+    "Runtime dead code elimination": [
+     "Redirects to related topics"
+    ],
+    "Static dead code elimination": [
+     "Redirects to related topics"
+    ],
+    "Static dead code removal": [
+     "Redirects to related topics"
+    ],
+    "Static dead code stripping": [
+     "Redirects to related topics"
+    ],
+    "Static dead-code elimination": [
+     "Redirects from modifications",
+     "Redirects to related topics"
+    ],
+    "Unreachable code elimination": [
+     "Redirects to related topics"
+    ],
+    "Useless code elimination": [
+     "Redirects to related topics"
+    ],
+    "Useless-code elimination": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Dead-code elimination",
+   "wikidata": [
+    "DCE",
+    "dead code removal",
+    "dead code stripping",
+    "dead code strip"
+   ]
+  },
+  "Devirtualization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, a <b>virtual method table</b> (<b>VMT</b>), <b>virtual function table</b>, <b>virtual call table</b>, dispatch table, <b>vtable</b>, or <b>vftable</b> is a mechanism used in a programming language to support dynamic dispatch (or run-time method binding).",
+   "missing": false,
+   "qid": "Q1755692",
+   "redirects": {
+    "De-virtualization": [
+     "Redirects to sections"
+    ],
+    "Devirtualization": [],
+    "Vftable": [
+     "Redirects from alternative names"
+    ],
+    "Virtual Function Table": [],
+    "Virtual function pointer": [
+     "Redirects to sections"
+    ],
+    "Virtual function table": [],
+    "Virtual table": [],
+    "Vpointer": [],
+    "Vtable": [
+     "Redirects from abbreviations"
+    ],
+    "Vtables": [
+     "Redirects from abbreviations",
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Virtual method table",
+   "wikidata": [
+    "virtual function table",
+    "vftable",
+    "Virtual look-up tables",
+    "VMT"
+   ]
+  },
+  "Enabling transformation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, an <b>enabling transformation</b> is a compiler optimization that increases the effectiveness of other compiler optimizations. Such an optimization may or may not improve program performance by itself, but it also alters the structure of the program in such a way that other optimizations may produce superior results. Typical enabling transformations include:",
+   "missing": false,
+   "qid": "Q5375155",
+   "redirects": {},
+   "title": "Enabling transformation",
+   "wikidata": []
+  },
+  "Escape analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler optimization, <b>escape analysis</b> is a method for determining the dynamic scope of pointers –  where in the program a pointer can be accessed. It is related to pointer analysis and shape analysis.",
+   "missing": false,
+   "qid": "Q5396965",
+   "redirects": {},
+   "title": "Escape analysis",
+   "wikidata": []
+  },
+  "Flattening transformation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>flattening transformation</b> is an algorithm that transforms nested data parallelism into flat data parallelism.  It was pioneered by Guy Blelloch as part of the NESL programming language.  The flattening transformation is also sometimes called <b>vectorization</b>, but is completely unrelated to automatic vectorization.  The original flattening algorithm was concerned solely with first-order multidimensional arrays containing primitive types, but was extended to handle higher-order and recursive data types in the work on Data Parallel Haskell.",
+   "missing": false,
+   "qid": "Q116609258",
+   "redirects": {},
+   "title": "Flattening transformation",
+   "wikidata": []
+  },
+  "Global value numbering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Value numbering</b> is a technique of determining when two computations in a program are equivalent and eliminating one of them with a semantics-preserving optimization.",
+   "missing": false,
+   "qid": "Q48850489",
+   "redirects": {
+    "Global value numbering": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Local value numbering": [
+     "Redirects to sections"
+    ],
+    "Value number": []
+   },
+   "title": "Value numbering",
+   "wikidata": []
+  },
+  "Induction variable": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, an <b>induction variable</b> is a variable that gets increased or decreased by a fixed amount on every iteration of a loop or is a linear function of another induction variable.",
+   "missing": false,
+   "qid": "Q6027288",
+   "redirects": {
+    "Induction variable analysis": [],
+    "Induction variable elimination": [],
+    "Induction variable recognition and elimination": []
+   },
+   "title": "Induction variable",
+   "wikidata": []
+  },
+  "Inline caching": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Inline caching</b> is an optimization technique employed by some language runtimes, and first developed for Smalltalk. \nThe goal of inline caching is to speed up runtime method binding by remembering the results of a previous method lookup directly at the call site. Inline caching is especially useful for dynamically typed languages where most if not all method binding happens at runtime and where virtual method tables often cannot be used.",
+   "missing": false,
+   "qid": "Q17082756",
+   "redirects": {
+    "Inline cache": [],
+    "Megamorphic": [],
+    "Polymorphic Inline Cache": [],
+    "Polymorphic inline cache": []
+   },
+   "title": "Inline caching",
+   "wikidata": []
+  },
+  "Inline expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>inline expansion</b>, or <b>inlining</b>, is a manual or compiler optimization that replaces a function call site with the body of the called function. Inline expansion is similar to macro expansion, but occurs during compiling, without changing the source code (the text), while macro expansion occurs before compiling, and results in different text that is then processed by the compiler.",
+   "missing": false,
+   "qid": "Q1663799",
+   "redirects": {
+    "Function inlining": [],
+    "In-line expand": [],
+    "In-line expansion": [],
+    "In-line substitution": [],
+    "In-line-expand": [],
+    "In-lining": [],
+    "Inline code": [],
+    "Inline expand": [],
+    "Inline substitution": [],
+    "Inline-expansion": [],
+    "Inlining": [
+     "Redirects from alternative names"
+    ],
+    "Method inlining": []
+   },
+   "title": "Inline expansion",
+   "wikidata": [
+    "inlining",
+    "code inlining",
+    "compiler inlining"
+   ]
+  },
+  "Instruction scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>instruction scheduling</b> is a compiler optimization used to improve instruction-level parallelism, which improves performance on machines with instruction pipelines. Put more simply, it tries to do the following without changing the meaning of the code:",
+   "missing": false,
+   "qid": "Q11417093",
+   "redirects": {
+    "Basic block scheduler": [
+     "Redirects to related topics"
+    ],
+    "Basic block scheduling": [
+     "Redirects to related topics"
+    ],
+    "Cold scheduler": [
+     "Redirects to related topics"
+    ],
+    "Cold scheduling": [
+     "Redirects to related topics"
+    ],
+    "Cold scheduling algorithm": [
+     "Redirects to related topics"
+    ],
+    "Global scheduler": [
+     "Redirects to related topics"
+    ],
+    "Global scheduling": [
+     "Redirects to related topics"
+    ],
+    "Instruction reordering": [
+     "Redirects from alternative names"
+    ],
+    "Instruction scheduler": [
+     "Redirects from modifications"
+    ],
+    "Instruction scheduling algorithm": [
+     "Redirects to related topics"
+    ],
+    "Local scheduler": [
+     "Redirects to related topics"
+    ],
+    "Local scheduling": [
+     "Redirects to related topics"
+    ],
+    "Modulo scheduler": [
+     "Redirects to related topics"
+    ],
+    "Modulo scheduling": [
+     "Redirects to related topics"
+    ],
+    "Percolation scheduler": [
+     "Redirects to related topics"
+    ],
+    "Percolation scheduling": [
+     "Redirects to related topics"
+    ],
+    "Superblock scheduler": [
+     "Redirects to related topics"
+    ],
+    "Superblock scheduling": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Instruction scheduling",
+   "wikidata": []
+  },
+  "Interprocedural optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Interprocedural optimization</b> (<b>IPO</b>) is a collection of compiler techniques used in computer programming to improve performance in programs containing many frequently used functions of small or medium length. IPO differs from other compiler optimizations by analyzing the entire program as opposed to a single function or block of code.",
+   "missing": false,
+   "qid": null,
+   "redirects": {
+    "Interprocedural analysis": [],
+    "Interprocedural optimisation": [
+     "Redirects from British spelling"
+    ],
+    "Link Time Optimization": [],
+    "Link time optimization": [],
+    "Link-time optimization": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Whole program compilation": [],
+    "Whole program optimization": [
+     "Redirects from merges"
+    ],
+    "Whole-program analysis": [],
+    "Whole-program optimization": []
+   },
+   "title": "Interprocedural optimization"
+  },
+  "Jump threading": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>jump threading</b> is a compiler optimization of one jump directly to a second jump. If the second condition is a subset or inverse of the first, it can be eliminated, or threaded through the first jump. This is easily done in a single pass through the program, following acyclic chained jumps until the compiler arrives at a fixed point.",
+   "missing": false,
+   "qid": "Q6311209",
+   "redirects": {},
+   "title": "Jump threading",
+   "wikidata": []
+  },
+  "Loop fission and fusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Loop fission</b> (or <b>loop distribution</b>) is a compiler optimization in which a loop is broken into multiple loops over the same index range with each taking only a part of the original loop's body. The goal is to break down a large loop body into smaller ones to achieve better utilization of locality of reference. This optimization is most efficient in multi-core processors that can split a task into multiple tasks for each processor.",
+   "missing": false,
+   "qid": "Q6675821",
+   "redirects": {
+    "Loop distribution": [],
+    "Loop fission": [
+     "Redirects from moves"
+    ],
+    "Loop fusion": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Loop jamming": []
+   },
+   "title": "Loop fission and fusion",
+   "wikidata": [
+    "loop distribution"
+   ]
+  },
+  "Loop interchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler theory, <b>loop interchange</b> is the process of exchanging the order of two iteration variables used by a nested loop. The variable used in the inner loop switches to the outer loop, and vice versa. It is often done to ensure that the elements of a multi-dimensional array are accessed in the order in which they are present in memory, improving locality of reference.",
+   "missing": false,
+   "qid": "Q6675836",
+   "redirects": {},
+   "title": "Loop interchange",
+   "wikidata": []
+  },
+  "Loop inversion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>loop inversion</b> is a compiler optimization and loop transformation in which a while loop is replaced by an if block containing a do..while loop. When used correctly, it may improve performance due to instruction pipelining or avoiding jump instructions to reduce branch mis-prediction.",
+   "missing": false,
+   "qid": "Q13107683",
+   "redirects": {},
+   "title": "Loop inversion",
+   "wikidata": []
+  },
+  "Loop nest optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science and particularly in compiler design, <b>loop nest optimization</b> (LNO) is an optimization technique that applies a set of loop transformations for the purpose of locality optimization or parallelization or another loop overhead reduction of the loop nests.  (Nested loops occur when one loop is inside of another loop.) One classical usage is to reduce memory access latency or the cache bandwidth necessary due to cache reuse for some common linear algebra algorithms.",
+   "missing": false,
+   "qid": "Q6675847",
+   "redirects": {
+    "Cache blocking": [],
+    "Loop blocking": [],
+    "Loop tiling": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Loop nest optimization",
+   "wikidata": [
+    "LNO",
+    "loop tiling",
+    "loop blocking",
+    "strip mine and interchange"
+   ]
+  },
+  "Loop optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler theory, <b>loop optimization</b> is the process of increasing execution speed and reducing the overheads associated with loops. It plays an important role in improving cache performance and making effective use of parallel processing capabilities. Most execution time of a scientific program is spent on loops; as such, many compiler optimization techniques have been developed to make them faster.",
+   "missing": false,
+   "qid": "Q3354468",
+   "redirects": {
+    "Loop optimisation": [
+     "Redirects from British spelling"
+    ],
+    "Loop optimizations": [],
+    "Loop transformation": []
+   },
+   "title": "Loop optimization",
+   "wikidata": [
+    "loop optimisation"
+   ]
+  },
+  "Loop perforation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Loop perforation</b> is an approximate computing technique that allows to regularly skip some iterations of a loop.",
+   "missing": false,
+   "qid": "Q24715494",
+   "redirects": {},
+   "title": "Loop perforation",
+   "wikidata": []
+  },
+  "Loop unrolling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Loop unrolling</b>, also known as <b>loop unwinding</b>, is a loop transformation technique that attempts to optimize a program's execution speed at the expense of its binary size, which is an approach known as  space–time tradeoff. The transformation can be undertaken manually by the programmer or by an optimizing compiler. On modern processors, loop unrolling is often counterproductive, as the increased code size can cause more cache misses; <i>cf.</i> Duff's device.",
+   "missing": false,
+   "qid": "Q1869750",
+   "redirects": {
+    "Loop Unrolling": [],
+    "Loop unwinding": [
+     "Redirects from moves"
+    ],
+    "Unroll loops": [],
+    "Unrolling the loop": []
+   },
+   "title": "Loop unrolling",
+   "wikidata": [
+    "loop unwinding"
+   ]
+  },
+  "Loop unswitching": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Loop unswitching</b> is a compiler optimization. It moves a conditional statement inside a loop outside by duplicating the loop's body and placing a version of it inside each of the if and else clauses of the conditional. This enhances loop's parallelization. As modern processors can efficiently handle vectors, this optimization increases program speed.",
+   "missing": false,
+   "qid": "Q4043172",
+   "redirects": {},
+   "title": "Loop unswitching",
+   "wikidata": []
+  },
+  "Loop-invariant code motion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, loop-invariant code consists of statements or expressions (in an imperative programming language) that can be moved outside the body of a loop without affecting the semantics of the program. <b>Loop-invariant code motion</b> (also called <b>hoisting</b> or <b>scalar promotion</b>) is a compiler optimization that performs this movement automatically.",
+   "missing": false,
+   "qid": "Q538985",
+   "redirects": {
+    "Loop hoisting": [],
+    "Loop invariant hoisting": [],
+    "Scalar promotion": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Loop-invariant code motion",
+   "wikidata": []
+  },
+  "Partial evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>partial evaluation</b> is a technique for several different types of program optimization by specialization. The most straightforward application is to produce new programs that run faster than the originals while being guaranteed to behave in the same way.",
+   "missing": false,
+   "qid": "Q4008398",
+   "redirects": {
+    "Futamura projection": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Futamura projections": [],
+    "Partial Evaluation": [
+     "Redirects from other capitalisations"
+    ],
+    "Partial evaluator": [],
+    "Yoshihiko Futamura": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Partial evaluation",
+   "wikidata": []
+  },
+  "Partial-redundancy elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler theory, <b>partial redundancy elimination</b> (PRE) is a compiler optimization that eliminates expressions that are redundant on some but not necessarily all paths through a program. PRE is a form of common subexpression elimination.",
+   "missing": false,
+   "qid": "Q7140383",
+   "redirects": {
+    "Partial redundancy elimination": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Partial-redundancy elimination",
+   "wikidata": []
+  },
+  "Peephole optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Peephole optimization</b> is an optimization technique performed on a small set of compiler-generated instructions, known as a peephole or window, that involves replacing the instructions with a logically equivalent set that has better performance.",
+   "missing": false,
+   "qid": "Q7160329",
+   "redirects": {
+    "Peep hole optimizer": [],
+    "Peep hole optimizer'": [],
+    "Peep-hole optimization": [],
+    "Peep-hole optimizer": [],
+    "Peephole optimizations": [],
+    "Peephole optimizer": []
+   },
+   "title": "Peephole optimization",
+   "wikidata": [
+    "peephole optimisation"
+   ]
+  },
+  "Profile-guided optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer programming, <b>profile-guided optimization</b> (<b>PGO</b>, sometimes pronounced as <i>pogo</i>), also known as <b>profile-directed feedback</b> (<b>PDF</b>) or <b>feedback-directed optimization</b> (<b>FDO</b>), is the compiler optimization technique of using prior analyses of software artifacts or behaviors (\"profiling\") to improve the expected runtime performance of the program.",
+   "missing": false,
+   "qid": "Q4047424",
+   "redirects": {
+    "Automatic feedback-directed optimization": [
+     "Redirects from subtopics"
+    ],
+    "Feedback Directed Optimisation": [],
+    "Feedback Directed Optimization": [],
+    "Feedback directed optimisation": [],
+    "Feedback directed optimization": [],
+    "Feedback-Directed Optimisation": [],
+    "Feedback-Directed Optimization": [],
+    "Feedback-directed optimisation": [],
+    "Feedback-directed optimization": [
+     "Redirects from alternative names"
+    ],
+    "Feedback-directed optimizer": [],
+    "Profile Guided Optimisation": [
+     "Redirects from modifications"
+    ],
+    "Profile Guided Optimization": [
+     "Redirects from modifications"
+    ],
+    "Profile directed feedback": [],
+    "Profile guided optimisation": [
+     "Redirects from modifications"
+    ],
+    "Profile guided optimization": [
+     "Redirects from misspellings"
+    ],
+    "Profile-Guided Optimisation": [
+     "Redirects from modifications"
+    ],
+    "Profile-Guided Optimization": [
+     "Redirects from other capitalisations"
+    ],
+    "Profile-directed feedback": [
+     "Redirects from alternative names"
+    ],
+    "Profile-guided compilation": [
+     "Redirects from related words"
+    ],
+    "Profile-guided optimisation": [
+     "Redirects from British spelling"
+    ]
+   },
+   "title": "Profile-guided optimization",
+   "wikidata": [
+    "profile-directed feedback",
+    "feedback-directed optimization",
+    "PGO",
+    "FDO",
+    "PDF",
+    "Feedback-directed optimisation",
+    "profile-guided optimisation"
+   ]
+  },
+  "Register allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler optimization, <b>register allocation</b> is the process of assigning local automatic variables and expression results to a limited number of processor registers.",
+   "missing": false,
+   "qid": "Q1343660",
+   "redirects": {
+    "Global graph coloring register allocation": [],
+    "Live range": [],
+    "Register allocation by graph coloring": [],
+    "Register allocator": [],
+    "Register spill": [
+     "Redirects to sections"
+    ],
+    "Register spilling": [
+     "Redirects to sections"
+    ],
+    "Spilling a register": []
+   },
+   "title": "Register allocation",
+   "wikidata": []
+  },
+  "Rematerialization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>rematerialization</b> or <b>remat</b> is a compiler optimization which saves time by recomputing a value instead of loading it from memory. It is typically tightly integrated with register allocation, where it is used as an alternative to spilling registers to memory. It was conceived by Gregory Chaitin, Marc Auslander, Ashok Chandra, John Cocke, Martin Hopkins and Peter Markstein and implemented in the Pl.8 compiler for the 801 Minicomputer in the late 1970s. Later improvements were made by Preston Briggs, Keith D. Cooper, and Linda Torczon in 1992.",
+   "missing": false,
+   "qid": "Q7311551",
+   "redirects": {
+    "Remat": []
+   },
+   "title": "Rematerialization",
+   "wikidata": []
+  },
+  "Software pipelining": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>software pipelining</b> is a technique used to optimize loops, in a manner that parallels hardware pipelining.  Software pipelining is a type of out-of-order execution, except that the reordering is done by a compiler (or in the case of hand written assembly code, by the programmer) instead of the processor.  Some computer architectures have explicit support for software pipelining, notably Intel's IA-64 architecture.",
+   "missing": false,
+   "qid": "Q268469",
+   "redirects": {},
+   "title": "Software pipelining",
+   "wikidata": []
+  },
+  "Sparse conditional constant propagation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>sparse conditional constant propagation</b> (SCCP) is an optimization frequently  applied in compilers after conversion to static single assignment form (SSA).  It propagates constants, which is the calculation of static values which can be calculated at compile time. Moreover, it can find more constant values, and thus more opportunities for improvement, than separately applying dead code elimination and constant propagation in any order or any number of repetitions.",
+   "missing": false,
+   "qid": "Q7573791",
+   "redirects": {},
+   "title": "Sparse conditional constant propagation",
+   "wikidata": []
+  },
+  "Speculative execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science and processor design, <b>speculative execution</b> or <b>speculation</b> is a design characteristic where a processor is able to perform potentially useful work by guessing what work is needed next, compute them prematurely, and immediately applying or discarding the results when the work's necessity is eventually known. Since the 21st century, speculation is commonly seen on superscalar central processors (CPUs), as an optimization technique to increase its performance. It is often used in combination with branch prediction to increase the accuracy of the guessing process.",
+   "missing": false,
+   "qid": "Q2164465",
+   "redirects": {
+    "Predictive execution": [
+     "Redirects to sections"
+    ],
+    "Speculative computation": [
+     "Redirects to related topics"
+    ],
+    "Speculative evaluation": [
+     "Redirects from synonyms"
+    ],
+    "Speculative execution vulnerability": [
+     "Redirects to sections"
+    ],
+    "Speculatively execute": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Speculative execution",
+   "wikidata": []
+  },
+  "Strength reduction": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In compiler construction, <b>strength reduction</b> is a compiler optimization where expensive operations are replaced with equivalent but less expensive operations. The classic example of strength reduction converts <i>strong</i> multiplications inside a loop into <i>weaker</i> additions – something that frequently occurs in array addressing.(Cooper, Simpson &amp; Vick 1995, p. 1)",
+   "missing": false,
+   "qid": "Q4371846",
+   "redirects": {},
+   "title": "Strength reduction",
+   "wikidata": []
+  },
+  "Superoptimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Superoptimization</b> is the process where a compiler automatically finds the optimal sequence for a loop-free sequence of instructions. Real-world compilers generally cannot produce genuinely <i>optimal</i> code, and while most standard compiler optimizations only improve code partly, a superoptimizer's goal is to find the optimal sequence, the canonical form. Superoptimizers can be used to improve conventional optimizers by highlighting missed opportunities so a human can write additional rules.",
+   "missing": false,
+   "qid": "Q7644079",
+   "redirects": {
+    "Super-optimisation": [
+     "Redirects from modifications"
+    ],
+    "Super-optimization": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Superoptimisation": [
+     "Redirects from British spelling"
+    ],
+    "Superoptimiser": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Superoptimising": [
+     "Redirects from alternative names",
+     "Redirects from alternative spellings"
+    ],
+    "Superoptimizer": [
+     "Redirects from alternative names"
+    ],
+    "Superoptimizing": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Superoptimization",
+   "wikidata": []
+  },
+  "Tail call": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, a <b>tail call</b> is a subroutine call performed as the final action of a procedure.\nIf the target of a tail is the same subroutine, the subroutine is said to be <b>tail recursive</b>, which is a special case of direct recursion. <b>Tail recursion</b> (or <b>tail-end recursion</b>) is particularly useful, and is often easy to optimize in implementations.",
+   "missing": false,
+   "qid": "Q1340959",
+   "redirects": {
+    "Proper tail recursion": [],
+    "Tail Recursion": [
+     "Redirects from other capitalisations"
+    ],
+    "Tail call elimination": [
+     "Redirects from related words"
+    ],
+    "Tail call optimization": [],
+    "Tail function": [],
+    "Tail recursion": [
+     "Redirects from merges"
+    ],
+    "Tail recursion elimination": [],
+    "Tail recursion modulo cons": [],
+    "Tail recursion optimization": [],
+    "Tail recursive": [],
+    "Tail recursive function": [],
+    "Tail-call elimination": [],
+    "Tail-call optimisation": [],
+    "Tail-call optimization": [
+     "Redirects from more specific names"
+    ],
+    "Tail-end recursion": [
+     "Redirects from alternative names"
+    ],
+    "Tail-recursion": [],
+    "Tail-recursion optimization": [],
+    "Tail-recursive": [],
+    "Tail-recursive function": [],
+    "Tailcall": []
+   },
+   "title": "Tail call",
+   "wikidata": [
+    "tail-recursive",
+    "tail-end recursion",
+    "tail call elimination",
+    "sibling calls",
+    "tail call"
+   ]
+  },
+  "Trace scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Trace scheduling</b> is an optimization technique developed by Josh Fisher used in compilers for computer programs.",
+   "missing": false,
+   "qid": "Q3997117",
+   "redirects": {
+    "Trace scheduler": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Trace scheduling",
+   "wikidata": []
+  },
+  "Tree shaking": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>tree shaking</b> is a dead code elimination technique that is applied when bundling code with its dependencies. It is most commonly applied to dynamic languages, in practice most commonly JavaScript/ECMAScript. Often contrasted with traditional single-library dead code elimination techniques common to minifiers, tree shaking eliminates unused functions from across the bundle by starting at the entry point and only including functions that may be executed. It is succinctly described as \"live code inclusion\".",
+   "missing": false,
+   "qid": "Q30692758",
+   "redirects": {
+    "Tree-shaking": []
+   },
+   "title": "Tree shaking",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "ABCREM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bounds-checking elimination"
+  },
+  "Array Bound Checks Removal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bounds-checking elimination"
+  },
+  "Automatic parallelizing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automatic parallelization"
+  },
+  "Branch Predication": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Predication (computer architecture)"
+  },
+  "CMOV": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Predication (computer architecture)"
+  },
+  "CTFE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Chlorotrifluoroethylene"
+  },
+  "Common subexpression": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Common subexpression elimination"
+  },
+  "Common subexpression evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Common subexpression elimination"
+  },
+  "Compile-time execution": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Compile-time function execution"
+  },
+  "Conditional move": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Predication (computer architecture)"
+  },
+  "Conditional moves": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Predication (computer architecture)"
+  },
+  "DAE": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "DAE"
+  },
+  "Dead assignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Dead store"
+  },
+  "Dead instruction elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Dead-code elimination"
+  },
+  "Elimination of common sub expressions": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Common subexpression elimination"
+  },
+  "Elision": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Elision"
+  },
+  "Explicit bzero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dead store"
+  },
+  "Feedback-directed optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Profile-guided optimization"
+  },
+  "Feedback-directed optimizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Profile-guided optimization"
+  },
+  "Futamura projections": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Partial evaluation"
+  },
+  "Global common subexpression elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Common subexpression elimination"
+  },
+  "Global graph coloring register allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Register allocation"
+  },
+  "In-line-expand": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline expansion"
+  },
+  "Induction variable analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Induction variable"
+  },
+  "Inline code": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline expansion"
+  },
+  "Inline substitution": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline expansion"
+  },
+  "Instruction reordering": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Instruction scheduling"
+  },
+  "Interprocedural analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Interprocedural optimization"
+  },
+  "Irregular algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automatic parallelization"
+  },
+  "LCO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "LCO"
+  },
+  "LNO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "LNO"
+  },
+  "Live range": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Register allocation"
+  },
+  "Loop hoisting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loop-invariant code motion"
+  },
+  "Loop invariant hoisting": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loop-invariant code motion"
+  },
+  "Loop transformation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loop optimization"
+  },
+  "Megamorphic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline caching"
+  },
+  "Method inlining": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline expansion"
+  },
+  "PDF": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "PDF"
+  },
+  "Parallelizing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automatic parallelization"
+  },
+  "Partial evaluator": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Partial evaluation"
+  },
+  "Peephole optimizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Peephole optimization"
+  },
+  "Polymorphic Inline Cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Inline caching"
+  },
+  "Predicated instruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from common nouns"
+   ],
+   "redirect": true,
+   "to": "Predication (computer architecture)"
+  },
+  "Redundant code elimination": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dead-code elimination"
+  },
+  "Register allocation by graph coloring": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Register allocation"
+  },
+  "Register allocator": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Register allocation"
+  },
+  "SLSR": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from airport codes"
+   ],
+   "redirect": true,
+   "to": "Santa Rosa Airport (Bolivia)"
+  },
+  "Speculative evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from synonyms"
+   ],
+   "redirect": true,
+   "to": "Speculative execution"
+  },
+  "Spilling a register": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Register allocation"
+  },
+  "Superoptimiser": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Superoptimization"
+  },
+  "Superoptimising": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Superoptimization"
+  },
+  "Superoptimizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Superoptimization"
+  },
+  "Unroll loops": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loop unrolling"
+  },
+  "Unrolling the loop": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Loop unrolling"
+  },
+  "Whole program compilation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Interprocedural optimization"
+  },
+  "Whole-program analysis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Interprocedural optimization"
+  },
+  "Yoshihiko Futamura": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Partial evaluation"
+  },
+  "auto-parallelisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Automatic parallelization"
+  },
+  "auto-vectorisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "automatic parallelisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Automatic parallelization"
+  },
+  "automatic vectorisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "code inlining": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "compile-time function evaluation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Compile-time function execution"
+  },
+  "compiler inlining": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dead code removal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Dead-code elimination"
+  },
+  "dead-code strip": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from modifications"
+   ],
+   "redirect": true,
+   "to": "Dead-code elimination"
+  },
+  "dead-code stripping": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects from modifications"
+   ],
+   "redirect": true,
+   "to": "Dead-code elimination"
+  },
+  "general constant expressions": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Compile-time function execution"
+  },
+  "interprocedural optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Interprocedural optimization"
+  },
+  "last call optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "loop fusion and fission": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "loop optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Loop optimization"
+  },
+  "loop vectorisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "modulo scheduling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Instruction scheduling"
+  },
+  "peephole optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "profile-directed feedback": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Profile-guided optimization"
+  },
+  "profile-guided optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Profile-guided optimization"
+  },
+  "scalar promotion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Loop-invariant code motion"
+  }
+ }
+}

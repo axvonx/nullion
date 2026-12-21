@@ -1,0 +1,268 @@
+{
+ "articles": {
+  "Ball tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, a <b>ball tree</b>, <b>balltree</b> or <b>metric tree</b>, is a space partitioning data structure for organizing points in a multi-dimensional space. A ball tree partitions data points into a nested set of balls. The resulting data structure has characteristics that make it useful for a number of applications, most notably nearest neighbor search.",
+   "missing": false,
+   "qid": "Q4851284",
+   "redirects": {
+    "Ball-tree": [],
+    "Balltree": []
+   },
+   "title": "Ball tree",
+   "wikidata": []
+  },
+  "Hierarchical navigable small world": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Hierarchical navigable small world</b> (<b>HNSW</b>) is an algorithm for approximate nearest neighbor search. It is used to find items that are similar to a query item in a large collection, without comparing the query with every item one by one.",
+   "missing": false,
+   "qid": "Q124785393",
+   "redirects": {
+    "HNSW": [
+     "Redirects from initialisms"
+    ],
+    "HNSW indexes": [],
+    "Hierarchical Navigable Small World graphs": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Hierarchical navigable small world",
+   "wikidata": [
+    "HNSW",
+    "HNSW graph"
+   ]
+  },
+  "K-d tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, a <b><i>k</i>-d tree</b> (short for <i>k-dimensional tree</i>) is a space-partitioning data structure for organizing points in a <i>k</i>-dimensional space. K-dimensional is that which concerns exactly k orthogonal axes or a space of any number of dimensions. <i>k</i>-d trees are a useful data structure for several applications, such as:",
+   "missing": false,
+   "qid": "Q309949",
+   "redirects": {
+    "Extended k-d tree": [],
+    "KD tree": [
+     "Redirects from alternative spellings"
+    ],
+    "Kd tree": [
+     "Redirects from modifications"
+    ],
+    "Kd-tree": [],
+    "Kd-trie": [
+     "Redirects from merges"
+    ],
+    "Kdtree": []
+   },
+   "title": "K-d tree",
+   "wikidata": [
+    "K d-tree, k -dimensional tree",
+    "kd-tree"
+   ]
+  },
+  "Locality-sensitive hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>locality-sensitive hashing</b> (<b>LSH</b>) is a fuzzy hashing technique that hashes similar input items into the same \"buckets\" with high probability. The number of buckets is much smaller than the universe of possible input items. Since similar items end up in the same buckets, this technique can be used for data clustering and nearest neighbor search. It differs from conventional hashing techniques in that hash collisions are maximized, not minimized. Alternatively, the technique can be seen as a way to reduce the dimensionality of high-dimensional data; high-dimensional input items can be reduced to low-dimensional versions while preserving relative distances between items.",
+   "missing": false,
+   "qid": "Q1625299",
+   "redirects": {
+    "Applications of locality-sensitive hashing": [
+     "Redirects to sections"
+    ],
+    "Locality Sensitive Hashing": [
+     "Redirects from other capitalisations"
+    ],
+    "Locality preserving hashing": [
+     "Redirects from moves"
+    ],
+    "Locality sensitive hashing": [],
+    "Locality-Sensitive Hashing": [],
+    "Locality-preserving hashing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Locality-sensitive hash": [],
+    "Semantic hash": [
+     "Redirects to sections"
+    ],
+    "Semantic hashing": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Locality-sensitive hashing",
+   "wikidata": [
+    "LSH"
+   ]
+  },
+  "SimHash": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>SimHash</b> is a technique for quickly estimating how similar two sets are. The algorithm is used by the Google Crawler to find near duplicate pages. It was created by Moses Charikar. In 2021 Google announced its intent to also use the algorithm in their newly created FLoC (Federated Learning of Cohorts) system.",
+   "missing": false,
+   "qid": "Q25537314",
+   "redirects": {
+    "Simhash": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SimHash",
+   "wikidata": []
+  },
+  "Vantage-point tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>vantage-point tree</b> (or <b>VP tree</b>) is a metric tree that segregates data in a metric space by choosing a position in the space (the \"vantage point\") and partitioning the data points into two parts: those points that are nearer to the vantage point than a threshold, and those points that are not. By recursively applying this procedure to partition the data into smaller and smaller sets, a tree data structure is created where neighbors in the tree are likely to be neighbors in the space.",
+   "missing": false,
+   "qid": "Q7915197",
+   "redirects": {
+    "MVP Tree": [],
+    "MVP tree": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "VP tree": [],
+    "VP-tree": [
+     "Redirects from other capitalisations"
+    ],
+    "Vp-tree": []
+   },
+   "title": "Vantage-point tree",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Extended k-d tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "K-d tree"
+  },
+  "Fast Approximate Nearest Neighbor Graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HNSW graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hierarchical NSW": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "IMI": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "IMI"
+  },
+  "K d-tree, k -dimensional tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "KD forest": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Kd-trie": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "K-d tree"
+  },
+  "Locality preserving hashing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Locality-sensitive hashing"
+  },
+  "Locality-sensitive hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Locality-sensitive hashing"
+  },
+  "MPLSH": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MVP tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Vantage-point tree"
+  },
+  "ONNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Optimized Product Quantization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PCPQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Spotify Voyager": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "metric tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Metric tree"
+  },
+  "multiple random projection trees": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

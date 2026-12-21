@@ -13,10 +13,10 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Launchpad Bugs | Launchpad (auto)
 - GitLab Issues | GitLab issue tracker | GitLab (auto)
 - Azure Boards | Azure DevOps | Azure DevOps Boards | VSTS (auto)
-- Team Foundation Server | TFS | Team Foundation (auto)
+- Team Foundation Server | TFS | Team Foundation | Visual Studio Team System | Visual Studio Team Foundation Server | Team Foundations Server (auto)
 - FogBugz (auto)
-- Trac (auto)
-- Mantis Bug Tracker | Mantis | MantisBT (auto)
+- Trac | Svntrac (auto)
+- Mantis Bug Tracker | Mantis | MantisBT | Mantis Bug Tracking System (auto)
 - Pivotal Tracker | Pivotal (auto)
 - Gitea Issues | Gitea (auto)
 - Bitbucket Issues | Bitbucket (auto)
@@ -30,8 +30,8 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Request Tracker | RT (auto)
 - Assembla (auto)
 - Rational Team Concert | RTC (auto)
-- CodePlex (auto)
-- VersionOne (auto)
+- CodePlex | Microsoft Codeplex (auto)
+- VersionOne | Digital.ai Agility (auto)
 - IBM ClearQuest | ClearQuest (auto)
 - Unfuddle (auto)
 - git-bug (auto)
@@ -42,7 +42,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Forgejo (auto)
 - OpenProject (auto)
 - Phabricator | Phab (auto)
-- GLPI (auto)
+- GLPI | Gestionnaire Libre de Parc Informatique (auto)
 - StarTeam | Borland StarTeam | OpenText StarTeam (auto)
 
 ## Race condition
@@ -58,7 +58,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Gitee (auto)
 - GForge (auto)
 - Jira Studio (auto)
-- OTRS (auto)
+- OTRS | Open Ticket Request System (auto)
 
 ## Heisenbug
 - GNATS | GNU Problem Report Management System (auto)
@@ -85,7 +85,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Rally | Rally Software (auto)
 - Gitee issues (auto)
 - Lighthouse (auto)
-- Shortcut (auto)
+- Shortcut | Clubhouse (auto)
 - Codebase | Codebase HQ (auto)
 - FusionForge (auto)
 - Helix ALM | Perforce Helix ALM (auto)
@@ -95,7 +95,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Bugsted (auto)
 - TeamForge | CollabNet TeamForge (auto)
 - Omnitracker (auto)
-- PTC Integrity | MKS Integrity (auto)
+- PTC Integrity | MKS Integrity | Integrity Lifecycle Manager (auto)
 
 ## Bit Flip
 - TicGit

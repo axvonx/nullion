@@ -1,0 +1,1520 @@
+{
+ "articles": {
+  "2-opt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In optimization, <b>2-opt</b> is a simple local search algorithm for solving the traveling salesman problem.\nThe 2-opt algorithm was first proposed by Croes in 1958, although the basic move had already been suggested by Flood. The main idea behind it is to take a route that crosses over itself and reorder it so that it does not. A complete 2-opt local search will compare every possible valid combination of the swapping mechanism. This technique can be applied to the traveling salesman problem as well as many related problems. These include the vehicle routing problem (VRP) as well as the capacitated VRP, which require minor modification of the algorithm.",
+   "missing": false,
+   "qid": "Q291440",
+   "redirects": {
+    "2-opt operator": []
+   },
+   "title": "2-opt",
+   "wikidata": []
+  },
+  "3-opt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In optimization, <b>3-opt</b> is a simple local search heuristic for finding approximate solutions to the travelling salesperson problem and related network optimization problems. Compared to the simpler 2-opt algorithm, it is slower but can generate higher-quality solutions.",
+   "missing": false,
+   "qid": "Q4634247",
+   "redirects": {},
+   "title": "3-opt",
+   "wikidata": []
+  },
+  "Ant colony optimization algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science and operations research, the <b>ant colony optimization</b> algorithm (<b>ACO</b>) is a probabilistic technique for solving computational problems that can be reduced to finding good paths through graphs. Artificial ants represent multi-agent methods inspired by the behavior of real ants.\nThe pheromone-based communication of biological ants is often the predominant paradigm used. Combinations of artificial ants and local search algorithms have become a preferred method for numerous optimization tasks involving some sort of graph, e.g., vehicle routing and internet routing.",
+   "missing": false,
+   "qid": "Q460851",
+   "redirects": {
+    "Ant colony algorithm": [],
+    "Ant colony optimisation": [],
+    "Ant colony optimization": [],
+    "Ant colony optimization algorithm": [],
+    "Ant system": [],
+    "Applications of ant colony optimization": [
+     "Redirects to sections"
+    ],
+    "Artificial Ants": [
+     "Redirects from moves"
+    ],
+    "Artificial ants": [
+     "Redirects from merges"
+    ],
+    "Michael LaLena": []
+   },
+   "title": "Ant colony optimization algorithms",
+   "wikidata": [
+    "artificial ants",
+    "swarm intelligence",
+    "ant colony optimization algorithm",
+    "ACO"
+   ]
+  },
+  "Artificial bee colony algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science and operations research, the <b>artificial bee colony algorithm</b> (<b>ABC</b>) is an optimization algorithm based on the intelligent foraging behaviour of honey bee swarm, proposed by Derviş Karaboğa (Erciyes University) in 2005.",
+   "missing": false,
+   "qid": "Q4801057",
+   "redirects": {
+    "Artificial Bee Colony Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Artificial bee colony": [
+     "Redirects from short names"
+    ],
+    "Artificial bee colony optimization": []
+   },
+   "title": "Artificial bee colony algorithm",
+   "wikidata": [
+    "ABC"
+   ]
+  },
+  "Beam search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>beam search</b> is a heuristic search algorithm that explores a graph by expanding the most promising node in a limited set. Beam search is a modification of best-first search that reduces its memory requirements. Best-first search is a graph search that orders all partial solutions (states) according to some heuristic. But in beam search, only a predetermined number of best partial solutions are kept as candidates. It is thus a greedy algorithm.",
+   "missing": false,
+   "qid": "Q2835852",
+   "redirects": {
+    "Beam Search": [],
+    "Beam stack": [],
+    "Beam stack search": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Local beam search": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Beam search",
+   "wikidata": []
+  },
+  "Bees algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science and operations research, the <b>bees algorithm</b> is a population-based search algorithm which was developed by Pham, Ghanbarzadeh <i>et al</i>. in 2005. It mimics the food foraging behaviour of honey bee colonies. In its basic form, the algorithm combines local neighbourhood search with global exploration of the search space. It can be used for both combinatorial optimization and continuous optimization. The only condition for the application of the bees algorithm is that some measure of distance between the solutions is defined. A number of studies have demonstrated the specific capabilities and effectiveness of the bees algorithm.",
+   "missing": false,
+   "qid": "Q3497720",
+   "redirects": {
+    "Bee Colony Optimization": [
+     "Redirects from other capitalisations"
+    ],
+    "Bee colony optimization": [
+     "Redirects from merges"
+    ]
+   },
+   "title": "Bees algorithm",
+   "wikidata": []
+  },
+  "Brain storm optimization algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>brain storm optimization</b> algorithm is a heuristic algorithm that focuses on solving multi-modal problems, such as radio antennas design worked on by Yahya Rahmat-Samii, inspired by the brainstorming process, proposed by Dr. Yuhui Shi.",
+   "missing": false,
+   "qid": "Q85748697",
+   "redirects": {
+    "Brain storm optimization": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Brain storm optimization algorithm",
+   "wikidata": []
+  },
+  "Consensus based optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Consensus-based optimization (CBO)</b> is a multi-agent derivative-free optimization method, designed to obtain solutions for global optimization problems of the form <math class=\"mwe-math-element mwe-math-element-block\" display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo data-mjx-texclass=\"OP\">min</mo><mrow data-mjx-texclass=\"ORD\"><mrow data-mjx-texclass=\"ORD\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mrow data-mjx-texclass=\"ORD\"><mi data-mjx-variant=\"-tex-calligraphic\">𝒳</mi></mrow></mrow></mrow></munder><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>",
+   "missing": false,
+   "qid": "Q130651834",
+   "redirects": {},
+   "title": "Consensus based optimization",
+   "wikidata": [
+    "CBO",
+    "consensus based optimization"
+   ]
+  },
+  "Cross-entropy method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>cross-entropy</b> (<b>CE</b>) <b>method</b> is a Monte Carlo method for importance sampling and optimization. It is applicable to both combinatorial and continuous problems, with either a static or noisy objective.",
+   "missing": false,
+   "qid": "Q3333633",
+   "redirects": {
+    "Cross entropy method": [],
+    "Cross-Entropy Method": [
+     "Redirects from other capitalisations"
+    ],
+    "Xe method": []
+   },
+   "title": "Cross-entropy method",
+   "wikidata": []
+  },
+  "Estimation of distribution algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<i><b>Estimation of distribution algorithms</b></i> (<b>EDAs</b>), sometimes called <i><b>probabilistic model-building genetic algorithms</b></i> (PMBGAs), are stochastic optimization methods that guide the search for the optimum by building and sampling explicit probabilistic models of promising candidate solutions. Optimization is viewed as a series of incremental updates of a probabilistic model, starting with the model encoding an uninformative prior over admissible solutions and ending with the model that generates only the global optima.",
+   "missing": false,
+   "qid": "Q2835887",
+   "redirects": {
+    "Estimation of Distribution Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Estimation of Distribution Algorithms": [],
+    "PMBGA": []
+   },
+   "title": "Estimation of distribution algorithm",
+   "wikidata": []
+  },
+  "Extremal optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Extremal optimization</b> (<b>EO</b>) is an optimization heuristic inspired by the Bak–Sneppen model of self-organized criticality from the field of statistical physics. This heuristic was designed initially to address combinatorial optimization problems such as the travelling salesman problem and spin glasses, although the technique has been demonstrated to function in optimization domains.",
+   "missing": false,
+   "qid": "Q5422296",
+   "redirects": {
+    "Generalized extremal optimization": []
+   },
+   "title": "Extremal optimization",
+   "wikidata": [
+    "Extremal optimization (EO)"
+   ]
+  },
+  "Genetic algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>genetic algorithm</b> (<b>GA</b>) is a metaheuristic inspired by the process of natural selection that belongs to the larger class of evolutionary algorithms (EA) in computer science and operations research. Genetic algorithms are commonly used to generate high-quality solutions to optimization and search problems via biologically inspired operators such as selection, crossover, and mutation. Some examples of GA applications include optimizing decision trees for better performance, solving sudoku puzzles, hyperparameter optimization, and causal inference.",
+   "missing": false,
+   "qid": "Q187787",
+   "redirects": {
+    "Adaptive genetic algorithms": [],
+    "Applications of genetic algorithms": [
+     "Redirects to sections"
+    ],
+    "Building block hypothesis": [],
+    "Darwinian algorithm": [],
+    "Evolver (software)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "GATTO": [],
+    "GEGA": [],
+    "Genethc algorithm": [],
+    "Genetic Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Genetic Algorithms": [],
+    "Genetic algorithms": [
+     "Redirects from plurals"
+    ],
+    "History of genetic algorithms": [
+     "Redirects to sections"
+    ],
+    "Optimization using genetic algorithms": [],
+    "Parallel genetic algorithms": [
+     "Redirects to sections"
+    ],
+    "Speciation (genetic algorithm)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to related topics"
+    ],
+    "Theory of genetic algorithms": []
+   },
+   "title": "Genetic algorithm",
+   "wikidata": [
+    "optimize problem",
+    "GA"
+   ]
+  },
+  "Great deluge algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Great deluge algorithm</b> (<b>GD</b>) is a generic algorithm applied to optimization problems. It is similar in many ways to the hill-climbing and simulated annealing algorithms.",
+   "missing": false,
+   "qid": "Q2289656",
+   "redirects": {
+    "Great Deluge Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Great Deluge algorithm": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Great deluge algorithm",
+   "wikidata": []
+  },
+  "Greedy algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>greedy algorithm</b> is an algorithm which, at each step, makes the choice that is locally optimal, and subsequently does not reconsider past choices. Greedy algorithms are often used to solve combinatorial optimization problems. If an optimization problem only depends on the partial solution of solving it for one subproblem, we can solve this problem by \"greedily\" considering only the locally optimal subproblem. In this sense, a greedy algorithm is a special case of a dynamic programming algorithm. Uriel Feige notes that:",
+   "missing": false,
+   "qid": "Q504353",
+   "redirects": {
+    "Applications of greedy algorithms": [
+     "Redirects to sections"
+    ],
+    "Exchange algorithm": [],
+    "Greedy Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Greedy algorithms": [],
+    "Greedy heuristic": [],
+    "Greedy method": [],
+    "Greedy search": []
+   },
+   "title": "Greedy algorithm",
+   "wikidata": []
+  },
+  "Greedy randomized adaptive search procedure": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>greedy randomized adaptive search procedure</b> (also known as <b>GRASP</b>) is a metaheuristic algorithm commonly applied to combinatorial optimization problems.  GRASP typically consists of iterations made up from successive constructions of a greedy randomized solution and subsequent iterative improvements of it through a local search. The greedy randomized solutions are generated by adding elements to the problem's solution set from a list of elements ranked by a <i>greedy function</i> according to the quality of the solution they will achieve. To obtain variability in the candidate set of greedy solutions, well-ranked candidate elements are often placed in a <i>restricted candidate list</i> (RCL), and chosen at random when building up the solution. This kind of greedy randomized construction method is also known as a <b>semi-greedy heuristic</b>, first described in Hart and Shogan (1987).",
+   "missing": false,
+   "qid": "Q3116070",
+   "redirects": {},
+   "title": "Greedy randomized adaptive search procedure",
+   "wikidata": [
+    "GRASP"
+   ]
+  },
+  "Guided local search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Guided local search</b> is a metaheuristic search method. A meta-heuristic method is a method that sits on top of a local search algorithm to change its behavior.",
+   "missing": false,
+   "qid": "Q5615481",
+   "redirects": {
+    "Guided Local Search": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Guided local search",
+   "wikidata": []
+  },
+  "Hill climbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<span lang=\"de-formal\" dir=\"ltr\">In</span> numerical analysis, <b>hill climbing</b> is a mathematical optimization technique which belongs to the family of local search.",
+   "missing": false,
+   "qid": "Q820272",
+   "redirects": {
+    "Hill climbing algorithm": [],
+    "Hill climbing method": [],
+    "Hill-climbing": [],
+    "Hill-climbing algorithm": [],
+    "Hill-climbing optimization": [],
+    "Random hill climbing": [],
+    "Random-restart hill climbing": [],
+    "Shotgun hill climbing": []
+   },
+   "title": "Hill climbing",
+   "wikidata": [
+    "HC"
+   ]
+  },
+  "Hyper-heuristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>hyper-heuristic</b> is a heuristic search method that seeks to automate, often by the incorporation of machine learning techniques, the process of selecting, combining, generating or adapting several simpler heuristics (or components of such heuristics) to efficiently solve computational search problems. One of the motivations for studying hyper-heuristics is to build systems which can handle classes of problems rather than solving just one problem.",
+   "missing": false,
+   "qid": "Q5957539",
+   "redirects": {
+    "Hyper heuristic": [],
+    "Hyper-heuristics": [],
+    "Hyperheuristic": [],
+    "Hyperheuristics": []
+   },
+   "title": "Hyper-heuristic",
+   "wikidata": []
+  },
+  "Imperialist competitive algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>imperialist competitive algorithms</b> are a type of computational method used to solve optimization problems of different types.  Like most of the methods in the area of evolutionary computation, ICA does not need the gradient of the function in its optimization process. From a specific point of view, ICA can be thought of as the social counterpart of genetic algorithms (GAs). ICA is the mathematical model and the computer simulation of human social evolution, while GAs are based on the biological evolution of species.",
+   "missing": false,
+   "qid": "Q10859646",
+   "redirects": {},
+   "title": "Imperialist competitive algorithm",
+   "wikidata": []
+  },
+  "Iterated local search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Iterated Local Search</b> (<b>ILS</b>) is a term in applied mathematics and computer science\ndefining a modification of local search or hill climbing methods for solving discrete optimization problems.",
+   "missing": false,
+   "qid": "Q6094397",
+   "redirects": {},
+   "title": "Iterated local search",
+   "wikidata": []
+  },
+  "Kernighan–Lin algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Kernighan–Lin algorithm</b> is a heuristic algorithm for finding partitions of graphs.\nThe algorithm has important practical application in the layout of digital circuits and components in electronic design automation of VLSI.",
+   "missing": false,
+   "qid": "Q2802593",
+   "redirects": {
+    "Kernighan-Lin": [],
+    "Kernighan-Lin algorithm": [
+     "Redirects from modifications"
+    ],
+    "Kernighan-Lin heuristic": [],
+    "Kernighan–Lin": [],
+    "Kernighan–Lin heuristic": []
+   },
+   "title": "Kernighan–Lin algorithm",
+   "wikidata": []
+  },
+  "Largest differencing method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, the <b>largest differencing method</b> is an algorithm for solving the partition problem and the multiway number partitioning. It is also called the <b>Karmarkar–Karp algorithm</b> after its inventors, Narendra Karmarkar and Richard M. Karp.  It is often abbreviated as <b>LDM.</b>",
+   "missing": false,
+   "qid": "Q104871772",
+   "redirects": {
+    "Complete karmarkar-karp": [],
+    "Karmarkar-Karp algorithm": [
+     "Redirects from modifications"
+    ],
+    "Karmarkar-Karp number partitioning": [
+     "Redirects from moves"
+    ],
+    "Karmarkar–Karp algorithm": [],
+    "Karmarkar–Karp number partitioning": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Largest differencing method",
+   "wikidata": []
+  },
+  "Late acceptance hill climbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Late acceptance hill climbing</b> (LAHC) is a metaheuristic search method employing local search methods used for mathematical optimization. One of the biggest drawbacks of any local search in general - and local hill-climbing methods in particular - is that the search is restricted to the neighborhood of the current candidate solution, whereby the specific definition of the neighborhood characterizes the particular local search algorithm. For local hill-climbing algorithms, this includes (at most) all solutions in the vicinity of the current one that are of better or at least equal quality. LAHC extends this restriction by also accepting new solutions that, while worse than the current one, are better than the solution from <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> search steps ago. Thus, it deviates from the strict local search - which does not accept any deterioration - in order to be able to overcome (smaller) valleys in the search space.",
+   "missing": false,
+   "qid": "Q56291574",
+   "redirects": {},
+   "title": "Late acceptance hill climbing",
+   "wikidata": []
+  },
+  "Lin–Kernighan heuristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In combinatorial optimization, <b>Lin–Kernighan</b> is one of the best heuristics for solving the symmetric travelling salesman problem. It belongs to the class of local search algorithms, which take a tour (Hamiltonian cycle) as part of the input and attempt to improve it by searching in the neighbourhood of the given tour for one that is shorter, and upon finding one repeats the process from that new one, until encountering a local minimum. As in the case of the related 2-opt and 3-opt algorithms, the relevant measure of \"distance\" between two tours is the number of edges which are in one but not the other; new tours are built by reassembling pieces of the old tour in a different order, sometimes changing the direction in which a sub-tour is traversed. Lin–Kernighan is adaptive and has no fixed number of edges to replace at a step, but favours small numbers such as 2 or 3.",
+   "missing": false,
+   "qid": "Q2835802",
+   "redirects": {
+    "Lin-Kernighan": [],
+    "Lin-Kernighan algorithm": [],
+    "Lin-Kernighan heuristic": [
+     "Redirects from modifications"
+    ],
+    "Lin–Kernighan": [],
+    "Lin–Kernighan algorithm": []
+   },
+   "title": "Lin–Kernighan heuristic",
+   "wikidata": [
+    "Lin–Kernighan"
+   ]
+  },
+  "List of metaphor-based metaheuristics": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "This is a chronologically ordered list of metaphor-based metaheuristics and swarm intelligence algorithms, sorted by decade of proposal.",
+   "missing": false,
+   "qid": "Q26208718",
+   "redirects": {
+    "A mayfly optimization algorithm": [
+     "Redirects from list topics",
+     "Redirects with possibilities"
+    ],
+    "Cat swarm optimization": [
+     "Redirects to sections"
+    ],
+    "Cooperative group optimization": [
+     "Redirects to sections"
+    ],
+    "Cuttlefish Optimization Algorithm": [
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Flower pollination algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Glowworm swarm optimization": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Gravitational search": [
+     "Redirects to sections"
+    ],
+    "Gravitational search algorithm": [
+     "Redirects to sections"
+    ],
+    "Harmony Search": [
+     "Redirects from other capitalisations"
+    ],
+    "Harmony search": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Harmony search algorithm": [],
+    "Heap-Based Optimizer": [],
+    "Intelligent Water Drops": [
+     "Redirects to sections"
+    ],
+    "Intelligent Water Drops algorithm": [
+     "Redirects from moves"
+    ],
+    "Intelligent water drops algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "List of metaphor-inspired metaheuristics": [
+     "Redirects from moves"
+    ],
+    "Mayfly optimization algorithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Momentum Balance Algorithm": [],
+    "Political Optimizer": [],
+    "Self-tuning metaheuristics": [
+     "Redirects to sections"
+    ],
+    "Shuffled Shepherd Optimization Algorithm": [],
+    "Shuffled frog leaping algorithm": []
+   },
+   "title": "List of metaphor-based metaheuristics",
+   "wikidata": []
+  },
+  "Local search (optimization)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>local search</b> (LS) is a numerical, heuristic or metaheuristic method for solving computationally hard optimization problems. Local search can be used on problems that can be formulated as finding a solution that maximizes (or minimizes) a criterion among an objective function (criterion) among a number of candidate solutions. The set of all feasible solutions forms the search space. LS is based on the idea of iteratively moving from one solution to the next within a specific neighborhood of the initial solution in the search space. The definition of that neighborhood relation depends on the definition of the objective function, which is problem specific. This, along with the mechanism used to select a new neighbor at each iteration, are the main features that distinguish different local search algorithms from one another.",
+   "missing": false,
+   "qid": "Q1868524",
+   "redirects": {
+    "K-Opt method": [
+     "Redirects from alternative names"
+    ],
+    "K-opt": [
+     "Redirects from merges"
+    ],
+    "K-opt method": [
+     "Redirects from alternative names"
+    ],
+    "Local search (algorithms)": [],
+    "Local search algorithm": [],
+    "Stochastic local search": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Local search (optimization)",
+   "wikidata": [
+    "LS"
+   ]
+  },
+  "Luus–Jaakola": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computational engineering, <b>Luus–Jaakola (LJ)</b> denotes a heuristic for global optimization of a real-valued function. In engineering use, LJ is not an algorithm that terminates with an optimal solution; nor is it an iterative method that generates a sequence of points that converges to an optimal solution (when one exists). However, when applied to a twice continuously differentiable function, the LJ heuristic is a proper iterative method, that generates a sequence that has a convergent subsequence; for this class of problems, Newton's method is recommended and enjoys a quadratic rate of convergence, while no convergence rate analysis has been given for the LJ heuristic. In practice, the LJ heuristic has been recommended for functions that need be neither convex nor differentiable nor locally Lipschitz: The LJ heuristic does not use a gradient or subgradient when one be available, which allows its application to non-differentiable and non-convex problems.",
+   "missing": false,
+   "qid": "Q6706076",
+   "redirects": {
+    "Local unimodal sampling": [],
+    "Luus-Jaakola": [
+     "Redirects from modifications"
+    ],
+    "Luus-Jaakola method": [
+     "Redirects from modifications"
+    ],
+    "Luus–Jaakola method": []
+   },
+   "title": "Luus–Jaakola",
+   "wikidata": []
+  },
+  "Memetic algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science and operations research, a <b>memetic algorithm</b> (MA) is an extension of an evolutionary algorithm (EA) that aims to accelerate the evolutionary search for the optimum. An EA is a metaheuristic that reproduces the basic principles of biological evolution as a computer algorithm in order to solve challenging optimization or planning tasks, at least approximately. An MA uses one or more suitable heuristics or local search techniques to improve the quality of solutions generated by the EA and to speed up the search. The effects on the reliability of finding the global optimum depend on both the use case and the design of the MA.",
+   "missing": false,
+   "qid": "Q324793",
+   "redirects": {
+    "Applications of memetic algorithms": [
+     "Redirects to sections"
+    ],
+    "Hybrid Genetic Algorithm": [
+     "Redirects from alternative names"
+    ],
+    "Hybrid genetic algorithm": [
+     "Redirects from alternative names"
+    ],
+    "Memetic Computing": [],
+    "Memetic algorithms": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Memetic algorithm",
+   "wikidata": []
+  },
+  "Multi-swarm optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Multi-swarm optimization</b> is a variant of particle swarm optimization (PSO) based on the use of multiple sub-swarms instead of one (standard) swarm. The general approach in multi-swarm optimization is that each sub-swarm focuses on a specific region while a specific diversification method decides where and when to launch the sub-swarms. The multi-swarm framework is especially fitted for the optimization on multi-modal problems, where multiple (local) optima exist.",
+   "missing": false,
+   "qid": "Q6934508",
+   "redirects": {},
+   "title": "Multi-swarm optimization",
+   "wikidata": []
+  },
+  "Nearest neighbour algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>nearest neighbour algorithm</b> was one of the first algorithms used to solve the travelling salesman problem approximately. In that problem, the salesman starts at a random city and repeatedly visits the nearest city until all have been visited. The algorithm quickly yields a short tour, but usually not the optimal one.",
+   "missing": false,
+   "qid": "Q1374523",
+   "redirects": {
+    "Nearest neighbor algorithm": [
+     "Redirects from American spelling"
+    ]
+   },
+   "title": "Nearest neighbour algorithm",
+   "wikidata": [
+    "nearest-neighbour algorithm"
+   ]
+  },
+  "Particle swarm optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computational science, <b>particle swarm optimization</b> (<b>PSO</b>) is a computational method that optimizes a problem by iteratively trying to improve a population of candidate solutions with regard to a given measure of quality. It solves a problem through interactions among a population of candidate solutions, dubbed particles, moving the particles around in the search-space according to simple mathematical formulae that adjust each particle's position and velocity. Each particle's movement is influenced by its own best known position so far, and by the best known position in its topological neighborhood (which may include the entire population if so specified); vectors are updated as better positions are found. This is expected to move the swarm toward good solutions.",
+   "missing": false,
+   "qid": "Q2072794",
+   "redirects": {
+    "Particle Swarm Optimization": [
+     "Redirects from other capitalisations"
+    ],
+    "Particle swarm": [],
+    "Particle swarm optimisation": [
+     "Redirects from British spelling"
+    ]
+   },
+   "title": "Particle swarm optimization",
+   "wikidata": [
+    "Particle Swarm Optimization"
+   ]
+  },
+  "Random search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Random search (RS)</b> is a family of numerical optimization methods that do not require the gradient of the optimization problem, and RS can hence be used on functions that are not continuous or differentiable. Such optimization methods are also known as direct-search, derivative-free, or black-box methods.",
+   "missing": false,
+   "qid": "Q4925641",
+   "redirects": {
+    "Random Search": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Random search",
+   "wikidata": []
+  },
+  "Rider optimization algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>rider optimization algorithm</b> (ROA) is devised based on a novel computing method, namely fictional computing that undergoes series of process to solve the issues of optimizations using imaginary facts and notions. ROA relies on the groups of rider that struggle to reach the target. ROA employs rider groups that take a trip to reach common target in order to become winner. In ROA, the count of groups is four wherein equal riders are placed.",
+   "missing": false,
+   "qid": "Q104862869",
+   "redirects": {},
+   "title": "Rider optimization algorithm",
+   "wikidata": []
+  },
+  "Secretary bird optimization algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Secretary bird optimization algorithm</b> (<b>SBOA</b>) is a metaheuristic optimization algorithm introduced in 2024. It is a population-based method inspired by the hunting and predator-evasion behaviour of the secretarybird (<i>Sagittarius serpentarius</i>). In the published formulation, the search process is divided into two main stages: an <i>exploration</i> phase based on hunting behaviour and an <i>exploitation</i> phase based on escape behaviour.",
+   "missing": false,
+   "qid": "Q140167900",
+   "redirects": {},
+   "title": "Secretary bird optimization algorithm",
+   "wikidata": []
+  },
+  "Simulated annealing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Simulated annealing</b> (<b>SA</b>) is a probabilistic technique for approximating the global optimum of a given function. Specifically, it is a metaheuristic to approximate global optimization in a large search space for an optimization problem. For large numbers of local optima, SA can find the global optimum. It is often used when the search space is discrete (for example the traveling salesman problem, the boolean satisfiability problem, protein structure prediction, and job-shop scheduling). For problems where a fixed amount of computing resource is available, finding an approximate global optimum may be more relevant than attempting to find a precise local optimum. In such cases, SA may be preferable to exact algorithms such as gradient descent or branch and bound. The problems solved by SA are currently formulated by an objective function of many variables, subject to several mathematical constraints. In practice, a constraint violation can be penalized as part of the objective function.",
+   "missing": false,
+   "qid": "Q863783",
+   "redirects": {
+    "Annealing (computer science)": [],
+    "Deterministic annealing": [
+     "Redirects with possibilities"
+    ],
+    "Generalized simulated annealing": [],
+    "Simulated Annealing": [
+     "Redirects from other capitalisations"
+    ],
+    "Simulated anealing": [],
+    "Simulated annealing algorithms": [],
+    "Simulated annealling": []
+   },
+   "title": "Simulated annealing",
+   "wikidata": []
+  },
+  "Social cognitive optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Social cognitive optimization</b> (SCO) is a population-based metaheuristic optimization algorithm which was developed in 2002. This algorithm is based on the social cognitive theory, and the key point of the ergodicity is the process of individual learning of a set of agents with their own memory and their social learning with the knowledge points in the social sharing library. It has been used for solving continuous optimization,  integer programming, and combinatorial optimization problems. It has been incorporated into the NLPSolver extension of Calc in Apache OpenOffice.",
+   "missing": false,
+   "qid": "Q10443780",
+   "redirects": {},
+   "title": "Social cognitive optimization",
+   "wikidata": []
+  },
+  "Steepest descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Gradient descent</b> is a method for unconstrained mathematical optimization. It is a first-order iterative algorithm for minimizing a differentiable multivariate function.",
+   "missing": false,
+   "qid": "Q1199743",
+   "redirects": {
+    "Gradient Descent": [
+     "Redirects from other capitalisations"
+    ],
+    "Gradient ascent": [],
+    "Gradient descent method": [],
+    "Gradient descent optimization": [],
+    "Gradient descent with momentum": [
+     "Redirects to sections"
+    ],
+    "Gradient-based optimization": [],
+    "Heavy ball method": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Method of gradients": [],
+    "Steepest ascent": [],
+    "Steepest descent": []
+   },
+   "title": "Gradient descent",
+   "wikidata": [
+    "steepest descent",
+    "method of steepest descent",
+    "hill-climbing algorithm"
+   ]
+  },
+  "Stochastic diffusion search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Stochastic diffusion search (SDS)</b> was first described in 1989 as a population-based, pattern-matching algorithm. It belongs to a family of swarm intelligence and naturally inspired search and optimisation algorithms which includes ant colony optimization, particle swarm optimization and genetic algorithms; as such SDS was the first Swarm Intelligence metaheuristic. Unlike stigmergetic communication employed in ant colony optimization, which is based on modification of the physical properties of a simulated environment, SDS uses a form of direct (one-to-one) communication between the agents similar to the tandem calling mechanism employed by one species of ants, <i>Leptothorax acervorum</i>.",
+   "missing": false,
+   "qid": "Q7617814",
+   "redirects": {
+    "Stochastic Diffusion Search": [
+     "Redirects from other capitalisations"
+    ],
+    "Stochastic diffusion": [
+     "Redirects from short names"
+    ]
+   },
+   "title": "Stochastic diffusion search",
+   "wikidata": []
+  },
+  "Tabu search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Tabu search</b> (TS) is a metaheuristic search method employing local search methods used for mathematical optimization. It was created by Fred W. Glover in 1986 and formalized in 1989.",
+   "missing": false,
+   "qid": "Q1424540",
+   "redirects": {
+    "Taboo search": [],
+    "Tabu searcdh": [],
+    "Tabu searhc": []
+   },
+   "title": "Tabu search",
+   "wikidata": []
+  },
+  "Variable neighborhood search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Variable neighborhood search</b> (VNS), proposed by Mladenović &amp; Hansen in 1997, is a metaheuristic method for solving a set of combinatorial optimization and global optimization problems.\nIt explores distant neighborhoods of the current incumbent solution, and moves from there to a new one if and only if an improvement was made. The local search method is applied repeatedly to get from solutions in the neighborhood to local optima.\nVNS was designed for approximating solutions of discrete and continuous optimization problems and according to these, it is aimed for solving linear program problems, integer program problems, mixed integer program problems, nonlinear program problems, etc.",
+   "missing": false,
+   "qid": "Q7915703",
+   "redirects": {
+    "Variable Neighborhood Search": [
+     "Redirects from moves"
+    ],
+    "Variable Neighbourhood Search": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "Variable neighborhood search",
+   "wikidata": []
+  },
+  "WalkSAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computer science, <b>GSAT</b> and <b>WalkSAT</b> are local search algorithms to solve Boolean satisfiability problems.",
+   "missing": false,
+   "qid": "Q7961996",
+   "redirects": {
+    "MaxWalkSat": []
+   },
+   "title": "WalkSAT",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "2-opt operator": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "2-opt"
+  },
+  "AAA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "AAA"
+  },
+  "ABO": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "ABO blood group system"
+  },
+  "ALO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Alo"
+  },
+  "ASA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "ASA"
+  },
+  "Adaptive genetic algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "Annealing": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Annealing"
+  },
+  "Artificial bee colony optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Artificial bee colony algorithm"
+  },
+  "BCO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "BCO"
+  },
+  "BMO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "BMO"
+  },
+  "BSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "BSA"
+  },
+  "Beam stack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Beam search"
+  },
+  "Bee colony optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Bees algorithm"
+  },
+  "Building block hypothesis": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "CEA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from merges",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Cea"
+  },
+  "CHA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "CHA"
+  },
+  "CRO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "CRO"
+  },
+  "CSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "CSA"
+  },
+  "CSO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "CSO"
+  },
+  "CSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "CSS"
+  },
+  "Complete karmarkar-karp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Largest differencing method"
+  },
+  "DOA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "DOA"
+  },
+  "DRA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "DRA"
+  },
+  "Darwinian algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "Deterministic annealing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Simulated annealing"
+  },
+  "EFO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "EFO"
+  },
+  "EPC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "EPC"
+  },
+  "EPO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "EPO"
+  },
+  "ESA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "European Space Agency"
+  },
+  "EVO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Evo"
+  },
+  "Exchange algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greedy algorithm"
+  },
+  "FFOA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FHO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "FHO"
+  },
+  "FOA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from merges",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Foa (disambiguation)"
+  },
+  "FSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "FSA"
+  },
+  "GATTO": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "GEGA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "GSO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "GSO"
+  },
+  "Generalized extremal optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Extremal optimization"
+  },
+  "Generalized simulated annealing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simulated annealing"
+  },
+  "Genethc algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "Gray Wolf Optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gray Wolf Optimizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Greedy search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Greedy algorithm"
+  },
+  "Grey Wolf Optimisation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grey Wolf Optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Grey Wolf Optimization"
+  },
+  "HBO": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "HBO"
+  },
+  "Hill-climbing optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hill climbing"
+  },
+  "Hybrid genetic algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Memetic algorithm"
+  },
+  "K-opt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Local search (optimization)"
+  },
+  "K-opt method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Local search (optimization)"
+  },
+  "Karmarkar-Karp number partitioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Largest differencing method"
+  },
+  "LOA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "LOA"
+  },
+  "LSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "LSA"
+  },
+  "Local unimodal sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Luus–Jaakola"
+  },
+  "MBO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Mbo"
+  },
+  "MFA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "MFA"
+  },
+  "MOA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Moa (disambiguation)"
+  },
+  "MPS": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "MPS"
+  },
+  "MSO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "MSO"
+  },
+  "MaxWalkSat": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "WalkSAT"
+  },
+  "Memetic Computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Memetic algorithm"
+  },
+  "Michael LaLena": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ant colony optimization algorithms"
+  },
+  "OSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Osa"
+  },
+  "Optimization using genetic algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "PMBGA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Estimation of distribution algorithm"
+  },
+  "RDA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "RDA"
+  },
+  "RFD": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "RFD"
+  },
+  "RMO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "RMO"
+  },
+  "ROA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "ROA"
+  },
+  "RRHC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Random hill climbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hill climbing"
+  },
+  "SAO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from merges",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Sao"
+  },
+  "SEO": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Search engine optimization"
+  },
+  "SFA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SFA"
+  },
+  "SGO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SGO"
+  },
+  "SHC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SHC"
+  },
+  "SLC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SLC"
+  },
+  "SOO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Soo"
+  },
+  "SPO": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SPO"
+  },
+  "SSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSA"
+  },
+  "STUN": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "STUN"
+  },
+  "Shotgun hill climbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hill climbing"
+  },
+  "Simulated anealing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simulated annealing"
+  },
+  "Simulated annealling": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Simulated annealing"
+  },
+  "Stochastic diffusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Stochastic diffusion search"
+  },
+  "Taboo search": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tabu search"
+  },
+  "Tabu searcdh": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tabu search"
+  },
+  "Tabu searhc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tabu search"
+  },
+  "Theory of genetic algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Genetic algorithm"
+  },
+  "VSA": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "VSA"
+  },
+  "Xe method": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Cross-entropy method"
+  },
+  "artificial ants": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Ant colony optimization algorithms"
+  },
+  "optimize problem": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "probabilistic model-building genetic algorithms": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "semi-greedy heuristic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "swarm intelligence": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Swarm intelligence"
+  },
+  "two-opt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

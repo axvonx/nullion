@@ -1,0 +1,4974 @@
+{
+ "articles": {
+  "AMD Optimizing C/C++ Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>AMD Optimizing C/C++ Compiler</b> (<b>AOCC</b>) is an optimizing C/C++ and Fortran compiler suite from AMD targeting 32-bit and 64-bit Linux platforms. It is a proprietary fork of LLVM + Clang  with various additional patches to improve performance for AMD's Zen microarchitecture in Epyc, and Ryzen microprocessors.",
+   "missing": false,
+   "qid": "Q30007232",
+   "redirects": {},
+   "title": "AMD Optimizing C/C++ Compiler",
+   "wikidata": []
+  },
+  "Absoft": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Absoft Corporation</b> was an American software company active from 1980 to 2022. They were best known for their set of Fortran compilers for Microsoft Windows, Apple Macintosh, and Linux operating systems.  The compilers are source code compatible across platforms.",
+   "missing": false,
+   "qid": "Q17080237",
+   "redirects": {
+    "Absoft Corporation": [],
+    "Absoft Fortran Compilers": [
+     "Redirects from moves",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Absoft",
+   "wikidata": []
+  },
+  "Accelerated Linear Algebra": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>XLA</b> (<b>Accelerated Linear Algebra</b>) is an open-source compiler for machine learning developed by the OpenXLA project. XLA is designed to improve the performance of machine learning models by optimizing the computation graphs at a lower level, making it particularly useful for large-scale computations and high-performance machine learning models. Key features of XLA include:",
+   "missing": false,
+   "qid": "Q124096700",
+   "redirects": {},
+   "title": "Accelerated Linear Algebra",
+   "wikidata": []
+  },
+  "Acorn C/C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Acorn C/C++</b> is a set of programming tools for use under the <span>RISC OS</span> operating system. The tools use the Norcroft compiler suite and were authored by Codemist and Acorn Computers. The tools provide some facilities offered by a fully integrated development environment.",
+   "missing": false,
+   "qid": "Q4674544",
+   "redirects": {
+    "Acorn DDE": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Acorn C/C++",
+   "wikidata": []
+  },
+  "Amsterdam Compiler Kit": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Amsterdam Compiler Kit</b> (ACK) is a retargetable compiler suite and toolchain written by Andrew Tanenbaum and Ceriel Jacobs, since 2005 maintained by David Given. It has frontends for the following programming languages: C, Pascal, Modula-2, BASIC, and Occam.",
+   "missing": false,
+   "qid": "Q4033948",
+   "redirects": {
+    "The Amsterdam Compiler Kit": [],
+    "VUCK": []
+   },
+   "title": "Amsterdam Compiler Kit",
+   "wikidata": []
+  },
+  "Apple Dylan": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Apple Dylan</b> is the original implementation of the programming language Dylan. It was developed by Apple Computer from 1992 to 1995.",
+   "missing": false,
+   "qid": "Q4781157",
+   "redirects": {},
+   "title": "Apple Dylan",
+   "wikidata": []
+  },
+  "Arden2ByteCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Arden2ByteCode</b> is a libreware compiler for the Arden Syntax markup language. The compiler translates HL7 International Arden Syntax for Medical Logic Modules (MLMs) to Java Bytecode. The Arden Syntax is a standardized language that can be used to express medical knowledge.\nArden2ByteCode runs on the Java Virtual Machine and can be used on a wide variety of platforms.",
+   "missing": false,
+   "qid": "Q28449887",
+   "redirects": {},
+   "title": "Arden2ByteCode",
+   "wikidata": []
+  },
+  "Ark Compiler": {
+   "fetched": "2026-12-20",
+   "missing": true,
+   "title": "Ark Compiler"
+  },
+  "Atari Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Atari Pascal Language System</b> (usually shortened to <b>Atari Pascal</b>) is a version of the Pascal programming language released by Atari, Inc. for the Atari 8-bit computers in March 1982. Atari Pascal was published through the Atari Program Exchange as unsupported software instead of in Atari's official product line. It requires two disk drives, which greatly limited its potential audience. It includes a 161-page manual.",
+   "missing": false,
+   "qid": "Q3627875",
+   "redirects": {},
+   "title": "Atari Pascal",
+   "wikidata": []
+  },
+  "Aztec C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Aztec C</b> is a discontinued C programming language compiler for CP/M-80, MS-DOS, Apple II (both Apple DOS 3.3 and ProDOS), Commodore 64, early Macintosh, Amiga, and Atari ST. It was sold commercially by Manx Software Systems.",
+   "missing": false,
+   "qid": "Q4832937",
+   "redirects": {
+    "Aztec-C": [],
+    "Manx Software Systems": [
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ]
+   },
+   "title": "Aztec C",
+   "wikidata": []
+  },
+  "BDS C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>BDS C</b> (or the <i><b>BD S</b>oftware <b>C</b> Compiler</i>) is a compiler for a sizeable subset of the C programming language, that ran on and generated code for the Intel 8080 and Zilog Z80 processors. It was the first C compiler for CP/M. It was written by Leor Zolman and first released in 1979 when he was 20 years old. \"BDS\" stands for \"Brain Damage Software.\"",
+   "missing": false,
+   "qid": "Q795772",
+   "redirects": {},
+   "title": "BDS C",
+   "wikidata": []
+  },
+  "Babel (transcompiler)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Babel</b> is a free and open-source JavaScript transcompiler that is mainly used to convert ECMAScript 2015+ (ES6+) code into backwards-compatible JavaScript code that can be run by older JavaScript engines. It allows web developers to take advantage of the newest features of the language.",
+   "missing": false,
+   "qid": "Q55604651",
+   "redirects": {
+    "Babel (compiler)": [
+     "Redirects from moves"
+    ],
+    "Babel (transpiler)": [
+     "Redirects from moves"
+    ],
+    "Babel.js": [
+     "Redirects to related topics"
+    ],
+    "Babeljs.io": [
+     "Redirects from .io domain names"
+    ]
+   },
+   "title": "Babel (transcompiler)",
+   "wikidata": [
+    "6to5"
+   ]
+  },
+  "Bigloo": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Bigloo</b> is a programming language, an implementation of the language Scheme, a dialect of the language Lisp. It is developed at the French IT research institute French Institute for Research in Computer Science and Automation (INRIA). It is oriented toward providing tools for effective and diverse code generation that can match the performance of hand-written C or C++. The Bigloo system contains a Scheme compiler that can generate C code and Java virtual machine (JVM) or .NET Framework (.NET) bytecode. As with other Lisp dialects, it contains an interpreter, also termed a read–eval–print loop (REPL). It is free and open-source software. The run-time system and libraries are released under a GNU Lesser General Public License (LGPL). The compiler and programming tools are released under a GNU General Public License (GPL).",
+   "missing": false,
+   "qid": "Q4906988",
+   "redirects": {},
+   "title": "Bigloo",
+   "wikidata": []
+  },
+  "Blitz BASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Blitz BASIC</b> is the programming language dialect of the first Blitz compilers, devised by New Zealand–based developer Mark Sibly. Being derived from BASIC, Blitz syntax was designed to be easy to pick up for beginners first learning to program. The languages are game-programming oriented, but are often found general-purpose enough to be used for most types of applications.",
+   "missing": false,
+   "qid": "Q143419",
+   "redirects": {
+    "B3d": [],
+    "Blitz BASIC programming language": [],
+    "Blitz Basic": [
+     "Redirects from other capitalisations"
+    ],
+    "Blitz Basic example code": [],
+    "Blitz MAX": [],
+    "Blitz Research": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Blitz research": [
+     "Redirects from other capitalisations"
+    ],
+    "Blitz3D": [],
+    "BlitzBASIC": [],
+    "BlitzBasic": [],
+    "BlitzMAX": [
+     "Redirects with possibilities"
+    ],
+    "BlitzMax": [
+     "Redirects from other capitalisations"
+    ],
+    "BlitzPlus": [
+     "Redirects to sections"
+    ],
+    "Blitzmax": [],
+    "Mark Sibly": [],
+    "Mark Silby": [
+     "Redirects from misspellings",
+     "Redirects from moves"
+    ],
+    "Monkey X": []
+   },
+   "title": "Blitz BASIC",
+   "wikidata": [
+    "BlitzBasic",
+    "Blitz2D",
+    "BlitzPlus",
+    "BlitzMax",
+    "Monkey",
+    "Blitz Basic"
+   ]
+  },
+  "Borland C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Borland C++</b> was a C and C++ IDE (integrated development environment) released by Borland for MS-DOS and Microsoft Windows. It was the successor to Turbo C++ and included a better debugger, the Turbo Debugger, which was written in protected-mode DOS.",
+   "missing": false,
+   "qid": "Q2469300",
+   "redirects": {
+    "Borland Turbo C++": []
+   },
+   "title": "Borland C++",
+   "wikidata": [
+    "BCC"
+   ]
+  },
+  "C++Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>C++Builder</b> is a rapid application development  and environment for developing software in the C++ programming language. Originally developed by Borland, as of 2009 it is owned by Embarcadero Technologies, a subsidiary of Idera. C++Builder can compile apps for Windows (both IA-32 and x64), iOS, macOS, and Android (32-bit only). It includes tools that allow drag-and-drop visual development, making programming easier by incorporating a WYSIWYG graphical user interface builder.",
+   "missing": false,
+   "qid": "Q890655",
+   "redirects": {
+    "Borland C++ Builder": [],
+    "Borland C++ Builder X": [],
+    "Borland C++Builder": [],
+    "C Plus Plus Builder": [],
+    "C plus plus builder": [],
+    "C++ Builder": [],
+    "C++ Builder XE3": [],
+    "C++ builder": [
+     "Redirects from other capitalisations"
+    ],
+    "C++Builder XE3": []
+   },
+   "title": "C++Builder",
+   "wikidata": [
+    "C++ Builder",
+    "Borland C++ Builder"
+   ]
+  },
+  "CMU Common Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CMUCL</b> is a free Common Lisp implementation, originally developed at Carnegie Mellon University.",
+   "missing": false,
+   "qid": "Q1023897",
+   "redirects": {
+    "CMU CL": [],
+    "CMUCL": [
+     "Redirects from initialisms"
+    ],
+    "Carnegie Mellon University Common Lisp": []
+   },
+   "title": "CMU Common Lisp",
+   "wikidata": [
+    "CMUCL"
+   ]
+  },
+  "Cc65": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>cc65</b> is a cross development package for 6502 and 65C02 targets, including a macro assembler, a C cross compiler, linker, librarian and several other tools.",
+   "missing": false,
+   "qid": "Q1052150",
+   "redirects": {
+    "CC65": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Cc65",
+   "wikidata": []
+  },
+  "Cfront": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Cfront</b> was the original compiler for C++ (then known as \"C with Classes\") from around 1983, which converted C++ to C; developed by Bjarne Stroustrup at AT&amp;T Bell Labs. The preprocessor did not understand all of the language and much of the code was written via translations. Cfront had a complete parser, built symbol tables, and built a tree for each class, function, etc. Cfront was based on CPre, a C compiler started in 1979.",
+   "missing": false,
+   "qid": "Q5065863",
+   "redirects": {
+    "CFront": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Cfront",
+   "wikidata": []
+  },
+  "Chez Scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Chez Scheme</b> is a programming language, a dialect and implementation of the language Scheme which is a type of Lisp. It uses an incremental native-code compiler to produce native binary files for the x86 (IA-32, x86-64), PowerPC, SPARC, and AArch64 processor architectures.",
+   "missing": false,
+   "qid": "Q5094657",
+   "redirects": {},
+   "title": "Chez Scheme",
+   "wikidata": [
+    "ChezScheme"
+   ]
+  },
+  "Chicken (Scheme implementation)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Chicken</b> (stylized as <b>CHICKEN</b>) is a programming language, specifically a compiler and interpreter which implement a dialect of the programming language Scheme, and which compiles Scheme source code to standard C. It is R7RS compliant and offers many extensions to the standard. Chicken is free and open-source software available under a BSD license. It is implemented mostly in Scheme, with some parts in C for performance or to make embedding into C programs easier.",
+   "missing": false,
+   "qid": "Q283456",
+   "redirects": {
+    "CHICKEN (Scheme implementation)": [],
+    "CHICKEN (software)": [],
+    "Cheney on the M.T.A.": [],
+    "Chicken (compiler)": [],
+    "Chicken (scheme implementation)": [],
+    "Chicken (software)": [],
+    "Chicken Scheme": [],
+    "Chicken Scheme compiler": []
+   },
+   "title": "Chicken (Scheme implementation)",
+   "wikidata": [
+    "Chicken",
+    "CHICKEN Scheme",
+    "Chicken Scheme"
+   ]
+  },
+  "Clang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Clang</b> (<span></span>) is a compiler front end for the programming languages C, C++, Objective-C, and Objective-C++ and the software frameworks OpenMP, OpenCL, RenderScript, CUDA, SYCL, and HIP. It acts as a drop-in replacement for the GNU Compiler Collection (GCC), supporting most of its compiling flags and unofficial language extensions. It includes a static analyzer and several code analysis tools.",
+   "missing": false,
+   "qid": "Q864915",
+   "redirects": {
+    "Clang (compiler)": [],
+    "Clang C++": [],
+    "Clang++": [],
+    "ClangBSD": [],
+    "Flang": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Libclang": []
+   },
+   "title": "Clang",
+   "wikidata": []
+  },
+  "Clozure CL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Clozure CL</b> (<b>CCL</b>) is a Common Lisp implementation. It implements the full ANSI Common Lisp standard with several extensions (CLOS MOP, threads, CLOS conditions, CLOS streams, ...). It contains a command line development environment, an experimental integrated development environment (IDE) for Mac OS X using the Hemlock editor, and can also be used with SLIME (a Common Lisp development environment for GNU Emacs).  Clozure CL is open source and the project is hosted by Clozure Associates.",
+   "missing": false,
+   "qid": "Q5136068",
+   "redirects": {
+    "Clozure": [],
+    "OpenMCL": []
+   },
+   "title": "Clozure CL",
+   "wikidata": [
+    "CCL"
+   ]
+  },
+  "CodeWarrior": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CodeWarrior</b> is an integrated development environment (IDE) published by NXP Semiconductors for editing, compiling, and debugging software for several microcontrollers and microprocessors (Freescale ColdFire, ColdFire+, Kinetis, Qorivva, PX, Freescale RS08, Freescale S08, and S12Z) and digital signal controllers (DSC MC56F80X and MC5680XX) used in embedded systems.",
+   "missing": false,
+   "qid": "Q1105576",
+   "redirects": {
+    "Code Warrior": [],
+    "Codewarrior": [
+     "Redirects from other capitalisations"
+    ],
+    "MWCW": [],
+    "Metrowerks CodeWarrior": []
+   },
+   "title": "CodeWarrior",
+   "wikidata": []
+  },
+  "CoffeeScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CoffeeScript</b> is a programming language that compiles to JavaScript. It adds syntactic sugar inspired by Ruby, Python, and Haskell in an effort to enhance JavaScript's brevity and readability. Some added features include list comprehension and destructuring assignment.",
+   "missing": false,
+   "qid": "Q1106819",
+   "redirects": {
+    "Coffee Script": [],
+    "CoffeeScript syntax": [],
+    "Coffeescript": [
+     "Redirects from miscapitalisations"
+    ],
+    "Coffeescript.org": [
+     "Redirects from .org domain names"
+    ],
+    "Iced CoffeeScript": []
+   },
+   "title": "CoffeeScript",
+   "wikidata": []
+  },
+  "Comeau C/C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Comeau C/C++</b> was a compiler for C and C++ produced by <b>Comeau Computing</b>. Comeau C/C++ was once described as the most standards-conformant C++ compiler. In 2006-2008 it was described as the only mainstream C++ compiler to fully support the <code class=\"mw-highlight mw-highlight-lang-cpp mw-content-ltr\" dir=\"ltr\"><span>export</span></code> keyword for exported templates.",
+   "missing": false,
+   "qid": "Q1113930",
+   "redirects": {
+    "Comeau C": [],
+    "Comeau C++": [],
+    "Comeau Computing": []
+   },
+   "title": "Comeau C/C++",
+   "wikidata": []
+  },
+  "CompCert": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CompCert</b> is a formally verified optimizing compiler for a large subset of the C99 standard of the C programming language. The subset is called Clight. As of 2018, CompCert supports the processor architectures ARM, PowerPC, RISC-V, x86, and x86-64. The project, led by Xavier Leroy, began officially in 2005, funded by the French institutes Agence nationale de la recherche (ANR) and French Institute for Research in Computer Science and Automation (INRIA). The compiler is specified, programmed and proven in the proof assistant Rocq. CompCert is designed for embedded systems requiring reliability. The performance of its generated code is often close to that of GNU Compiler Collection (GCC) version 3, at optimization level -O1.",
+   "missing": false,
+   "qid": "Q5155256",
+   "redirects": {
+    "Compcert": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CompCert",
+   "wikidata": []
+  },
+  "CrossBridge": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CrossBridge</b> is an open-source toolset developed by Adobe Systems, that cross-compiles C and C++ code to run in Adobe Flash Player or Adobe AIR. Projects compiled with CrossBridge run up to 10 times faster than ActionScript 3 projects. CrossBridge was also known as \"Alchemy\" and the \"Flash Runtime C++ Compiler\", or \"FlasCC\".",
+   "missing": false,
+   "qid": "Q4683968",
+   "redirects": {
+    "Adobe Alchemy": [],
+    "Alchemy (Adobe)": [],
+    "FlasCC": []
+   },
+   "title": "CrossBridge",
+   "wikidata": [
+    "Flash Runtime C++ Compiler",
+    "FlasCC",
+    "Adobe Alchemy",
+    "Alchemy",
+    "Flash C++ Compiler"
+   ]
+  },
+  "Crystal (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Crystal</b> is a high-level general-purpose, object-oriented programming language, designed and developed by Ary Borenszweig, Juan Wajnerman, Brian Cardiff and more than 530 contributors. With syntax inspired by the language Ruby, it is a compiled language with static type-checking, but specifying the types of variables or method arguments is generally unneeded. Types are resolved by an advanced global type inference algorithm. Crystal \nis currently in active development. It is released as free and open-source software under the Apache License version 2.0.",
+   "missing": false,
+   "qid": "Q21921428",
+   "redirects": {
+    "Crystal programming language": [],
+    "Crystal-lang": [],
+    "Crystallang": []
+   },
+   "title": "Crystal (programming language)",
+   "wikidata": [
+    "Crystal Language",
+    "Crystal Lang"
+   ]
+  },
+  "Cython": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Cython</b> (<span></span>) is a superset of the programming language Python, which allows developers to write Python code (with optional, C-inspired syntax extensions) that yields performance comparable to that of C.",
+   "missing": false,
+   "qid": "Q975594",
+   "redirects": {},
+   "title": "Cython",
+   "wikidata": [
+    "cython"
+   ]
+  },
+  "DJGPP": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>DJGPP</b> (formerly DJGCC, or DJ's Gnu C-Compiler) is a software development suite for Intel 80386-level and above, IBM PC compatibles which supports DOS operating systems. It is guided by DJ Delorie, who began the project in 1989. It is a port of the GNU Compiler Collection (GCC), and mostly GNU utilities such as Bash, find, tar, ls, GAWK, sed, and ld to DOS Protected Mode Interface (DPMI). Supported languages include C, C++, Objective-C/C++, Ada, Fortran, and Pascal.  It was originally called <b>DJGCC</b>, and was later renamed from DJGCC to DJGPP when C++ support was added, though the \"PP\" was said to stand for \"Programming Platform\" rather than \"Plus Plus\".",
+   "missing": false,
+   "qid": "Q780172",
+   "redirects": {
+    "D. Delorie": [
+     "Redirects to related topics"
+    ],
+    "DJ Delorie": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "DJ's Gnu Programming Platform": [],
+    "DJ's gnu programming platform": [
+     "Redirects from miscapitalisations"
+    ],
+    "DJGCC": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "DJGPP2": [
+     "Redirects to related topics"
+    ],
+    "Delorie": [],
+    "Delorie Software": [
+     "Redirects to related topics"
+    ],
+    "Djgpp": [
+     "Redirects from other capitalisations"
+    ],
+    "Djgpp2": [
+     "Redirects to related topics"
+    ],
+    "GO32": [
+     "Redirects to related topics"
+    ],
+    "GO32 (DOS extender)": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "DJGPP",
+   "wikidata": []
+  },
+  "Dart (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Dart</b> is a programming language designed by Lars Bak and Kasper Lund and developed by Google. It can be used to develop web and mobile apps as well as server and desktop applications.",
+   "missing": false,
+   "qid": "Q406009",
+   "redirects": {
+    ".dart": [],
+    "Dart (language)": [],
+    "Dart Editor": [],
+    "Dart language": [],
+    "Dart programming language": [],
+    "Dart.dev": [
+     "Redirects from .dev domain names"
+    ],
+    "DartLang": [],
+    "ECMA Dart": [],
+    "ECMA-408": [],
+    "Google Dart": [],
+    "Google Dash": []
+   },
+   "title": "Dart (programming language)",
+   "wikidata": [
+    "ECMA-408",
+    "Google Dart"
+   ]
+  },
+  "Deep Blue C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Deep Blue C</b> is a C programming language compiler for Atari 8-bit computers distributed by the Atari Program Exchange (APX).",
+   "missing": false,
+   "qid": "Q5250092",
+   "redirects": {},
+   "title": "Deep Blue C",
+   "wikidata": []
+  },
+  "Delphi (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Delphi</b> is a general-purpose programming language and a software product that uses the Delphi dialect of the Object Pascal programming language and provides an integrated development environment (IDE) for rapid application development of desktop, mobile, web, and console software, currently developed and maintained by Embarcadero Technologies.",
+   "missing": false,
+   "qid": "Q487378",
+   "redirects": {
+    "AppBuilder": [],
+    "Borland Delphi": [],
+    "Borland Delphi 2006": [],
+    "CodeGear Delphi": [],
+    "Delphi (Computer Language)": [],
+    "Delphi (IDE)": [
+     "Redirects from moves"
+    ],
+    "Delphi (language)": [],
+    "Delphi (programming language)": [
+     "Redirects from moves",
+     "Redirects from other disambiguation"
+    ],
+    "Delphi 2006": [],
+    "Delphi 2009": [],
+    "Delphi 4": [],
+    "Delphi XE": [],
+    "Delphi XE2": [],
+    "Delphi XE3": [],
+    "Delphi XE4": [],
+    "Delphi code": [],
+    "Delphi language": [],
+    "Delphi programming": [],
+    "Delphi programming language": [],
+    "Delphi rad": [],
+    "Embarcadero Delphi": [
+     "Redirects from moves"
+    ],
+    "Embarcadero RAD Studio": [],
+    "RAD Studio": []
+   },
+   "title": "Delphi (software)",
+   "wikidata": [
+    "Embarcadero Delphi"
+   ]
+  },
+  "Digital Mars": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Digital Mars</b> is an American computer software company founded by Walter Bright and based in Vienna, Virginia.  The company has released compilers for the C, C++, and D programming languages, ECMA 262-compliant scripting engines, associated utilities such as an integrated development environment for Windows and MS-DOS (which Digital Mars calls an \"integrated development and debugging environment\"), and the video game <i>Empire</i>.  Many of Digital Mars's product releases include similar or equivalent software implemented in and for C++, for integration into C++ codebases, and alternatives written likewise in the D programming language.",
+   "missing": false,
+   "qid": "Q1968078",
+   "redirects": {
+    "DMDScript": [],
+    "Digital Mars C++": [],
+    "Zortech C++": []
+   },
+   "title": "Digital Mars",
+   "wikidata": []
+  },
+  "EiffelStudio": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>EiffelStudio</b> is a development environment for one programming language, Eiffel. Both are developed and distributed by Eiffel Software.",
+   "missing": false,
+   "qid": "Q16992286",
+   "redirects": {
+    "Eiffel Studio": [],
+    "Eiffelstudio": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "EiffelStudio",
+   "wikidata": []
+  },
+  "Elm (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Elm</b> is a domain-specific programming language for declaratively creating web browser-based graphical user interfaces. Elm is purely functional, and is developed with emphasis on usability, performance, and robustness. It advertises \"no runtime exceptions in practice\", made possible by the Elm compiler's static type checking.",
+   "missing": false,
+   "qid": "Q5366250",
+   "redirects": {
+    "Elmlang": []
+   },
+   "title": "Elm (programming language)",
+   "wikidata": []
+  },
+  "Embeddable Common Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Embeddable Common Lisp</b> (<b>ECL</b>) is a small implementation of the ANSI Common Lisp programming language that can be used stand-alone or embedded in extant applications written in C. It creates OS-native executables and libraries (i.e. Executable and Linkable Format (ELF) files on unix) from Common Lisp code, and runs on most platforms that support a C compiler. The ECL runtime is a dynamically loadable library for use by applications. It is distributed as free software under a GNU Lesser Public License (LGPL) 2.1+.",
+   "missing": false,
+   "qid": "Q4038020",
+   "redirects": {
+    "Embeddable Common-Lisp": []
+   },
+   "title": "Embeddable Common Lisp",
+   "wikidata": [
+    "ECL"
+   ]
+  },
+  "Emscripten": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Emscripten</b> is an LLVM/Clang-based compiler that compiles LLVM IR to WebAssembly, primarily for execution in web browsers.",
+   "missing": false,
+   "qid": "Q2814113",
+   "redirects": {},
+   "title": "Emscripten",
+   "wikidata": []
+  },
+  "F2c": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>f2c</b> is a program to convert Fortran 77 to C code, developed at Bell Laboratories.  The standalone f2c program was based on the core of the first complete Fortran 77 compiler to be implemented, the \"f77\" program by Feldman and Weinberger.  Because the f77 compiler was itself written in C and relied on a C compiler back end to complete its final compilation step, it and its derivatives like f2c were much more portable than compilers generating machine code directly.",
+   "missing": false,
+   "qid": "Q5424197",
+   "redirects": {
+    "F2C": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "F2c",
+   "wikidata": []
+  },
+  "FASM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Flat Assembler</b> (stylized as <b>flat assembler</b> and sometimes referred to by the executable name <b>FASM</b>) is an assembler for x86 processors. It supports Intel-style assembly language on the IA-32 and x86-64 architectures. It claims high speed, size optimizations, operating system portability, and macro abilities. It is a low-level assembler and intentionally uses very few command-line options. It is free and open-source software.",
+   "missing": false,
+   "qid": "Q852086",
+   "redirects": {
+    "FASM": [
+     "Redirects from moves"
+    ],
+    "Fasm": [
+     "Redirects from other capitalisations"
+    ],
+    "Fresh (IDE)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "Flat Assembler",
+   "wikidata": [
+    "FASM"
+   ]
+  },
+  "Factor (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Factor</b> is a stack-oriented programming language created by Slava Pestov. It is dynamically typed, with automatic memory management, and powerful metaprogramming features. The language has a single implementation featuring a self-hosted optimizing compiler and an interactive integrated development environment. The Factor distribution includes a large standard library. It is free and open-source software with a BSD license.",
+   "missing": false,
+   "qid": "Q1391724",
+   "redirects": {
+    "Factor (language)": [],
+    "Factor lang": [],
+    "Factor programming language": [
+     "Redirects from modifications"
+    ],
+    "Slava Pestov": [],
+    "Svyatoslav Pestov": []
+   },
+   "title": "Factor (programming language)",
+   "wikidata": []
+  },
+  "Free Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Free Pascal Compiler</b> (<b>FPC</b>) is a compiler for the closely related programming-language dialects Pascal and Object Pascal. It is free software released under the GNU General Public License, with exception clauses that allow static linking against its runtime libraries and packages for any purpose in combination with any other software license.",
+   "missing": false,
+   "qid": "Q210295",
+   "redirects": {
+    ".pp": [
+     "Redirects from file extensions"
+    ],
+    "FPK Pascal": [],
+    "FPK-Pascal": [],
+    "Free Pascal Compiler": [],
+    "FreePascal": [],
+    "Freepascal": [],
+    "PasCocoa": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Free Pascal",
+   "wikidata": []
+  },
+  "FreeBASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>FreeBASIC</b> is a free and open-source multiplatform compiler and programming language based on BASIC licensed under the GNU GPL for Microsoft Windows, protected-mode MS-DOS (DOS extender), Linux, FreeBSD, and Xbox. (The Xbox version is no longer maintained.)",
+   "missing": false,
+   "qid": "Q195929",
+   "redirects": {
+    "Fbasic": [],
+    "Free BASIC": [],
+    "FreeBasic": [
+     "Redirects from other capitalisations"
+    ],
+    "Freebasic": [
+     "Redirects from other capitalisations"
+    ],
+    "VisualFBEditor": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "FreeBASIC",
+   "wikidata": [
+    "fbc"
+   ]
+  },
+  "FutureBASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>FutureBasic</b> is a free BASIC compiler for Apple Inc.'s Macintosh.",
+   "missing": false,
+   "qid": "Q2748054",
+   "redirects": {},
+   "title": "FutureBASIC",
+   "wikidata": []
+  },
+  "G95": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>G95</b> is a free, portable, open-source Fortran 95 compiler. It implements the Fortran 95 standard, part of the Fortran 2003 standard, as well as some old and new extensions including features for the Fortran 2008 standard like coarray Fortran. It also supports the F programming language subset.",
+   "missing": false,
+   "qid": "Q5512744",
+   "redirects": {},
+   "title": "G95",
+   "wikidata": []
+  },
+  "GFA BASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GFA BASIC</b> is a dialect of the BASIC programming language.",
+   "missing": false,
+   "qid": "Q1485336",
+   "redirects": {
+    "GFA BASIC programming language": [],
+    "GFA Basic": [
+     "Redirects from other capitalisations"
+    ],
+    "GFA-BASIC": [
+     "Redirects from alternative spellings"
+    ],
+    "GfA BASIC": [
+     "Redirects from other capitalisations"
+    ],
+    "GfA-BASIC": []
+   },
+   "title": "GFA BASIC",
+   "wikidata": []
+  },
+  "GNAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNAT</b> is a free-software compiler for the Ada programming language which forms part of the GNU Compiler Collection (GCC). It supports all versions of the language, i.e. Ada 2012, Ada 2005, Ada 95 and Ada 83. Originally its name was an acronym that stood for <i>GNU NYU Ada Translator</i>, but that name no longer applies. The front-end and run-time are written in Ada.",
+   "missing": false,
+   "qid": "Q180760",
+   "redirects": {
+    "Ada Core Technologies": [
+     "Redirects from related words"
+    ],
+    "GNARL": [],
+    "GNAT Pro": [],
+    "GNAT compiler": [],
+    "GNU Ada Translator": [],
+    "GNU NYU Ada Translator": [],
+    "GPRBuild": [],
+    "Gnu ADA": [],
+    "Gnu Ada": [],
+    "Gnu ada": [],
+    "Gnu ada translator": [],
+    "Gnu nyu ada translator": [],
+    "JGNAT": [],
+    "The GNAT Programming System": []
+   },
+   "title": "GNAT",
+   "wikidata": [
+    "GNU NYU Ada Translator",
+    "GNU New York University Ada Translator",
+    "GNAT (GNU Ada)"
+   ]
+  },
+  "GNU Common Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU Common Lisp</b> (<b>GCL</b>) is the GNU Project's ANSI Common Lisp compiler, an evolutionary development of Kyoto Common Lisp.  It produces native object code by first generating C code and then calling a C compiler.",
+   "missing": false,
+   "qid": "Q1424922",
+   "redirects": {
+    "GNU common lisp": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnu Common Lisp": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnu common lisp": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "GNU Common Lisp",
+   "wikidata": [
+    "GCL",
+    "gcl"
+   ]
+  },
+  "GNU Compiler Collection": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>GNU Compiler Collection</b> (<b>GCC</b>; formerly <b>GNU C Compiler</b>) is a collection of compilers from the GNU Project that support various programming languages, hardware architectures, and operating systems. The Free Software Foundation (FSF) distributes GCC as free software under the GNU General Public License (GNU GPL). GCC is a key component of the GNU toolchain which is used for most projects related to GNU and the Linux kernel. With roughly 15 million lines of code in 2019, GCC is one of the largest free programs in existence, and holds a significant role in the growth of free software, as both a tool and an example.",
+   "missing": false,
+   "qid": "Q178940",
+   "redirects": {
+    "Cc1plus": [],
+    "Collect2": [],
+    "EGCS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from initialisms",
+     "Redirects to sections"
+    ],
+    "Egcs": [
+     "Redirects to sections"
+    ],
+    "Enhanced GNU Compiler System": [
+     "Redirects to sections"
+    ],
+    "G plus plus": [],
+    "G++": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "GCC (software)": [],
+    "GCC Abstract Syntax Tree": [],
+    "GCC Compiler": [],
+    "GCC Language Front Ends": [],
+    "GENERIC and GIMPLE": [],
+    "GIMPLE": [],
+    "GNU C": [],
+    "GNU C Compiler": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from former names"
+    ],
+    "GNU C compiler": [],
+    "GNU C++": [],
+    "GNU C++ compiler": [
+     "Redirects from subtopics"
+    ],
+    "GNU GCC": [],
+    "GNU Standard C++ library": [],
+    "GNU compiler": [],
+    "GNU compiler collection": [
+     "Redirects from other capitalisations"
+    ],
+    "GNU/GCC": [],
+    "Gcc (Unix)": [],
+    "Gcc4": [],
+    "Gnu C compiler": [],
+    "Gnu Compiler Collection": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnu c compiler": [],
+    "Gplusplus": [],
+    "Libgcc": [
+     "Redirects from related words"
+    ],
+    "Libstdc++": []
+   },
+   "title": "GNU Compiler Collection",
+   "wikidata": [
+    "GNU C++ Compiler"
+   ]
+  },
+  "GNU Compiler for Java": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>GNU Compiler for Java</b> (<b>GCJ</b>) is a discontinued free compiler for the Java programming language. It was part of the GNU Compiler Collection.",
+   "missing": false,
+   "qid": "Q1007042",
+   "redirects": {
+    "Compiled Native Interface": [],
+    "GNU Interpreter for Java": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "GNU Java Compiler": [],
+    "Gnu Compiler for Java": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnu compiler for java": [
+     "Redirects from other capitalisations"
+    ],
+    "Gnu interpreter for java": [
+     "Redirects from other capitalisations"
+    ],
+    "Libgcj": []
+   },
+   "title": "GNU Compiler for Java",
+   "wikidata": [
+    "GIJ",
+    "GNU gcj",
+    "gjavac"
+   ]
+  },
+  "GNU Fortran": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU Fortran</b> (<b>GFortran</b>) is an implementation of the Fortran programming language in the GNU Compiler Collection (GCC), an open-source and free software project maintained in the open-source programmer community under the umbrella of the GNU Project. It is the successor to previous compiler versions in the suite, such as <i>g77</i>.",
+   "missing": false,
+   "qid": "Q1050459",
+   "redirects": {
+    "GFortran": [],
+    "Gfortran": [
+     "Redirects from moves"
+    ],
+    "Gnu Fortran": []
+   },
+   "title": "GNU Fortran",
+   "wikidata": [
+    "GFortran",
+    "gfortran"
+   ]
+  },
+  "GNU Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU Pascal</b> (<b>GPC</b>) is a Pascal compiler composed of a frontend to GNU Compiler Collection (GCC), similar to the way Fortran and other languages were added to GCC. GNU Pascal is ISO 7185 compatible, and it implements most of the ISO 10206 Extended Pascal standard.",
+   "missing": false,
+   "qid": "Q1196623",
+   "redirects": {
+    "Gnu pascal": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "GNU Pascal",
+   "wikidata": [
+    "Standard Pascal"
+   ]
+  },
+  "GNU Prolog": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU Prolog</b> (also called <b>gprolog</b>) is a compiler developed by Daniel Diaz with an interactive debugging environment for Prolog available for Unix, Windows, Mac OS X and Linux. It also supports some extensions to Prolog including constraint programming over a finite domain, parsing using definite clause grammars, and an operating system interface.",
+   "missing": false,
+   "qid": "Q2351180",
+   "redirects": {
+    "GProlog": [],
+    "Gprolog": []
+   },
+   "title": "GNU Prolog",
+   "wikidata": [
+    "gprolog",
+    "Calypso"
+   ]
+  },
+  "Gambas": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Gambas</b> is an object-oriented dialect of the BASIC programming language, and an integrated development environment that accompanies it. Designed to run on Linux and other Unix-like computer operating systems, its name is a recursive acronym for <i><b>G</b>ambas <b>A</b>lmost <b>M</b>eans <b>BAS</b>IC</i>. Gambas is also the word for prawns in the Spanish,  French, and Portuguese languages, from which the project's logos are derived.",
+   "missing": false,
+   "qid": "Q648124",
+   "redirects": {
+    "Basic For Qt": [
+     "Redirects to related topics"
+    ],
+    "Gambas Almost Means Basic": [],
+    "Gambas Software Farm": [],
+    "Gambas programming language": [],
+    "HBasic": [
+     "Redirects to related topics"
+    ],
+    "KBasic": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Gambas",
+   "wikidata": []
+  },
+  "Gambit (Scheme implementation)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Gambit</b>, also called <b>Gambit-C</b>, is a programming language, a variant of the language family Lisp, and its variants named Scheme. The Gambit implementation consists of a Scheme interpreter, and a compiler which compiles Scheme into the language C, which makes it cross-platform software. It conforms to the standards R<sup>4</sup>RS, R<sup>5</sup>RS, and Institute of Electrical and Electronics Engineers (IEEE), and to several Scheme Requests for Implementations (SRFIs). Gambit was released first in 1988, and Gambit-C (Gambit with a C backend) was released first in 1994. They are free and open-source software released under a GNU Lesser General Public License (LGPL) 2.1, and Apache License 2.0.",
+   "missing": false,
+   "qid": "Q5519637",
+   "redirects": {
+    "Gambit (scheme implementation)": [
+     "Redirects from moves"
+    ],
+    "Gambit-C": [],
+    "Termite scheme": []
+   },
+   "title": "Gambit (Scheme implementation)",
+   "wikidata": [
+    "gambit-c",
+    "gambc"
+   ]
+  },
+  "Glasgow Haskell Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Glasgow Haskell Compiler</b> (<b>GHC</b>) is a native or machine code compiler for the functional programming language Haskell. It provides a cross-platform software environment for writing and testing Haskell code and supports many extensions, libraries, and optimisations that streamline the process of generating and executing code. GHC is the most commonly used Haskell compiler. It is free and open-source software released under a BSD license.",
+   "missing": false,
+   "qid": "Q2318908",
+   "redirects": {
+    "GHC Haskell": [],
+    "GHCi": [],
+    "Ghc compiler": [],
+    "Glasgow Haskel Compiler": [],
+    "Glorious Haskell Compiler": [],
+    "The Glasgow Haskell Compiler": []
+   },
+   "title": "Glasgow Haskell Compiler",
+   "wikidata": [
+    "GHC",
+    "The Glorious Glasgow Haskell Compilation System",
+    "Glorious Glasgow Haskell Compilation System"
+   ]
+  },
+  "GnuCOBOL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GnuCOBOL</b> (formerly known as <b>OpenCOBOL</b>, and briefly as <b>GNU Cobol</b>) is a free implementation of the COBOL programming language that is part of the GNU project. GnuCOBOL translates the COBOL code into C and then compiles it using the native C compiler.",
+   "missing": false,
+   "qid": "Q7095747",
+   "redirects": {
+    "GNU Cobol": [
+     "Redirects from moves"
+    ],
+    "OpenCOBOL": []
+   },
+   "title": "GnuCOBOL",
+   "wikidata": [
+    "GNU Cobol",
+    "OpenCOBOL"
+   ]
+  },
+  "Go (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Go</b> (often referred to as <b>Golang</b>) is a high-level, general-purpose programming language that is statically typed and compiled. Originally designed in 2007 by Robert Griesemer, Rob Pike, and Ken Thompson, Go was publicly announced in November 2009, and is developed by Google and community contributors. Go has a simple syntax similar to C++, as well as garbage collection, structural typing, CSP-style concurrency, and a broad standard library.",
+   "missing": false,
+   "qid": "Q37227",
+   "redirects": {
+    ".go": [
+     "Redirects from file extensions"
+    ],
+    "Gccgo": [],
+    "Generics in Go": [
+     "Redirects to sections"
+    ],
+    "Go (Programming Language)": [],
+    "Go (Programming language)": [
+     "Redirects from other capitalisations"
+    ],
+    "Go (computer language)": [],
+    "Go (lang)": [
+     "Redirects from other disambiguation"
+    ],
+    "Go (language)": [
+     "Redirects from alternative names"
+    ],
+    "Go Programming Language": [],
+    "Go google": [],
+    "Go lang": [],
+    "Go language": [
+     "Redirects from alternative names"
+    ],
+    "Go programming language": [
+     "Redirects from modifications"
+    ],
+    "Go statement": [],
+    "Go syntax": [
+     "Redirects to sections"
+    ],
+    "Go syntax and semantics": [
+     "Redirects to sections"
+    ],
+    "Go-lang": [
+     "Redirects from alternative names"
+    ],
+    "Go.dev": [
+     "Redirects from .dev domain names"
+    ],
+    "GoLang": [],
+    "Golang": [
+     "Redirects from alternative names"
+    ],
+    "Golang.org": [
+     "Redirects from .org domain names"
+    ],
+    "Goroutine": [],
+    "Issue 9": [],
+    "Issue9": []
+   },
+   "title": "Go (programming language)",
+   "wikidata": [
+    "Go programming language"
+   ]
+  },
+  "GraalVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GraalVM</b> is a Java Development Kit (JDK) written in Java. The open-source distribution of GraalVM is based on OpenJDK, and the enterprise distribution is based on Oracle JDK. Along with just-in-time (JIT) compilation, GraalVM can also compile a Java application ahead-of-time (AOT). This allows for faster initialization and decreased resource consumption, but the resulting executable can only run on the platform it was compiled for.",
+   "missing": false,
+   "qid": "Q16928072",
+   "redirects": {
+    "FastR": [],
+    "Graal (compiler)": [
+     "Redirects from moves"
+    ],
+    "GraalJS": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "GraalPy": [],
+    "GraalWasm": [],
+    "Substrate VM": [],
+    "SubstrateVM": [],
+    "Sulong": [],
+    "Truffle (software)": [],
+    "TruffleRuby": []
+   },
+   "title": "GraalVM",
+   "wikidata": [
+    "Oracle Enterprise Edition",
+    "Graal",
+    "GraalVM Community Edition",
+    "Oracle GraalVM"
+   ]
+  },
+  "HP aC++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>HP C/aC++</b> Developer's Bundle includes the utilities for creating C and C++ programs. These tools provide features such as performance analysis, code analysis, and the HP-UX Developer's Toolkit. This product runs on HP-UX 11i v3, on the HPE Integrity Servers and HP 9000 systems.",
+   "missing": false,
+   "qid": "Q5635754",
+   "redirects": {},
+   "title": "HP aC++",
+   "wikidata": []
+  },
+  "Haxe": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Haxe</b> is a high-level cross-platform programming language and compiler that can produce applications and source code for many different computing platforms from one code-base. It is free and open-source software, released under a GPL v2.0 license (the standard library and Neko virtual machine are under the MIT License). The compiler is written in OCaml. It can be run in server-mode to provide code completion for integrated development environments (IDEs).",
+   "missing": false,
+   "qid": "Q285886",
+   "redirects": {
+    ".hx": [
+     "Redirects from file extensions"
+    ],
+    ".hxml": [
+     "Redirects from file extensions"
+    ],
+    "HaXe": [
+     "Redirects from other capitalisations"
+    ],
+    "HashLink": [
+     "Redirects with possibilities"
+    ],
+    "Haxe (computer language)": [],
+    "Haxe (programming language)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Haxe Foundation": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Haxe",
+   "wikidata": []
+  },
+  "HipHop for PHP": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>HipHop for PHP</b> (<b>HPHPc</b>) is a discontinued PHP transpiler created by Facebook.  By using HPHPc as a source-to-source compiler, PHP code is translated into C++, compiled into a binary and run as an executable, as opposed to the PHP's usual execution path of PHP code being transformed into opcodes and interpreted.  HPHPc consists mainly of C++, C and PHP source codes, and it is free and open-source software distributed under the PHP License.",
+   "missing": false,
+   "qid": "Q1409361",
+   "redirects": {
+    "HHVM and HipHop": [],
+    "HPHP": [],
+    "HPHPc": [],
+    "HPHPd": [],
+    "HPHPi": [],
+    "HipHop (Facebook)": [],
+    "HipHop (computing)": [],
+    "HipHop (software)": [],
+    "HipHop and HHVM": [],
+    "HipHopVM": []
+   },
+   "title": "HipHop for PHP",
+   "wikidata": [
+    "HPHP",
+    "HPHPc"
+   ]
+  },
+  "IBM COBOL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "IBM has offered the computer programming language COBOL on many platforms, starting with the IBM 1400 series and IBM 7000 series, continuing into the industry-dominant IBM System/360 and IBM System/370 mainframe systems, and then through IBM Power Systems (AIX), IBM Z (z/OS and z/VSE), and x86 (Linux).",
+   "missing": false,
+   "qid": "Q5968783",
+   "redirects": {},
+   "title": "IBM COBOL",
+   "wikidata": []
+  },
+  "IBM XL Fortran": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>XL Fortran</b> is the name of IBM's proprietary optimizing Fortran compiler for IBM-supported environments, including Linux for little-endian distributions and AIX.",
+   "missing": false,
+   "qid": "Q30688250",
+   "redirects": {},
+   "title": "IBM XL Fortran",
+   "wikidata": []
+  },
+  "IL2CPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>IL2CPU</b> (IL To CPU) is an ahead-of-time (AOT) compiler for .NET that is written using one of its Common Intermediate Language compliant languages (C#). It translates Common Intermediate Language to bare metal machine code. IL2CPU is the primary compilation component of the Cosmos Project, and is developed by the same team.",
+   "missing": false,
+   "qid": "Q1635765",
+   "redirects": {
+    "IL2CPU (compiler)": []
+   },
+   "title": "IL2CPU",
+   "wikidata": []
+  },
+  "IP Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>IP Pascal</b> is an implementation of the Pascal programming language using the IP portability platform, a multiple machine, operating system and language implementation system. It implements the language \"Pascaline\" (named after Blaise Pascal's calculator), and has passed the Pascal Validation Suite.",
+   "missing": false,
+   "qid": "Q5973171",
+   "redirects": {
+    "Ip Pascal": [
+     "Redirects from other capitalisations"
+    ],
+    "Ip pascal": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "IP Pascal",
+   "wikidata": []
+  },
+  "Ikarus (Scheme implementation)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Ikarus Scheme</b> is a free software optimizing incremental compiler for R6RS Scheme that compiles directly to the x86 IA-32 architecture. Ikarus is the first public implementation of a large part of the R6RS Scheme standard. \nVersion 0.0.3 has 94% of the total R6RS forms and procedures.\nDevelopment stopped in 2008.",
+   "missing": false,
+   "qid": "Q5995404",
+   "redirects": {
+    "Ikarus Scheme": [
+     "Redirects from long names"
+    ]
+   },
+   "title": "Ikarus (Scheme implementation)",
+   "wikidata": []
+  },
+  "Intel C++ Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Intel oneAPI DPC++/C++ Compiler</b> and <b>Intel C++ Compiler Classic</b> (deprecated icc and icl is in Intel OneAPI HPC toolkit) are Intel’s C, C++, SYCL, and Data Parallel C++ (DPC++) compilers for Intel processor-based systems, available for Windows, Linux, and macOS operating systems.",
+   "missing": false,
+   "qid": "Q1340825",
+   "redirects": {
+    "Cripple AMD": [],
+    "Intel C Compiler": [],
+    "Intel C++": [],
+    "Intel C++ compiler": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Intel C++ Compiler",
+   "wikidata": []
+  },
+  "Intel Fortran Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Intel Fortran Compiler</b>, as part of Intel OneAPI HPC toolkit, is a group of Fortran compilers from Intel for Windows, macOS, and Linux.",
+   "missing": false,
+   "qid": "Q1665600",
+   "redirects": {
+    "Ifort": [],
+    "Intel Array Visualizer": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "Intel Fortran": [],
+    "Intel fortran": []
+   },
+   "title": "Intel Fortran Compiler",
+   "wikidata": [
+    "ifort",
+    "Intel Fortran Compiler Classic",
+    "ifx"
+   ]
+  },
+  "JAL (compiler)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>JAL (Just Another Language)</b> is a Pascal-like programming language and compiler that generates executable code for PIC microcontrollers.  It is a free-format language with a compiler that runs on Linux, MS-Windows and MS-DOS, with OSX support. It is configurable and extendable through the use of libraries and can even be combined with PIC assembly language.",
+   "missing": false,
+   "qid": "Q2005972",
+   "redirects": {
+    "Jal programming language": [],
+    "Just Another Language": []
+   },
+   "title": "JAL (compiler)",
+   "wikidata": [
+    "Just Another Language"
+   ]
+  },
+  "JRT Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>JRT Pascal</b> (Jim Russell Tyson) is an implementation of the Pascal programming language. It was available in the early 1980s on the CP/M operating system.",
+   "missing": false,
+   "qid": "Q6108839",
+   "redirects": {
+    "JRT (programming language)": [
+     "Redirects from moves"
+    ],
+    "JRT Pascal (programming language)": [
+     "Redirects from moves"
+    ],
+    "JRT Systems": []
+   },
+   "title": "JRT Pascal",
+   "wikidata": [
+    "Jim Russell Tyson"
+   ]
+  },
+  "Javac": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>javac</b> (pronounced \"java-see\") is the primary Java compiler included in the Java Development Kit (JDK) from Oracle Corporation. Martin Odersky implemented the GJ compiler, and his implementation became the basis for javac.",
+   "missing": false,
+   "qid": "Q306461",
+   "redirects": {},
+   "title": "Javac",
+   "wikidata": []
+  },
+  "Jikes": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Jikes</b> is an open-source Java compiler written in C++. It is no longer being updated.",
+   "missing": false,
+   "qid": "Q665895",
+   "redirects": {},
+   "title": "Jikes",
+   "wikidata": []
+  },
+  "Julia (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Julia</b> is a dynamic general-purpose programming language. As a high-level language, distinctive aspects of Julia's design include a type system with parametric polymorphism, the use of multiple dispatch as a core programming paradigm, just-in-time compilation and a parallel garbage collection implementation. Notably, Julia does not support classes with encapsulated methods but instead relies on the types of all of a function's arguments to determine which method will be called.",
+   "missing": false,
+   "qid": "Q2613697",
+   "redirects": {
+    ".jl": [
+     "Redirects from file extensions"
+    ],
+    "FemtoLisp": [],
+    "Julia (lang)": [
+     "Redirects from other disambiguation"
+    ],
+    "Julia (language)": [
+     "Redirects from other disambiguation"
+    ],
+    "Julia language": [],
+    "Julia programming language": [],
+    "Julialang": [],
+    "Julialang.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Julia (programming language)",
+   "wikidata": [
+    "JuliaLang",
+    "The Julia Language",
+    "Julia programming language"
+   ]
+  },
+  "KRoC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Kent Retargetable occam Compiler</b> (<b>KRoC</b>), is computer software, an implementation of the programming language occam, that is based on the Inmos occam 2.1 compiler as a front-end and a retargetable back-end to produce machine code for various microprocessors. Ports of the compiler have been made for PowerPC, SPARC, x86, and Alpha processors.",
+   "missing": false,
+   "qid": "Q6337403",
+   "redirects": {},
+   "title": "KRoC",
+   "wikidata": [
+    "Kent Retargetable occam Compiler"
+   ]
+  },
+  "Kotlin (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Kotlin</b> (<span></span>) is a cross-platform, statically typed, general-purpose high-level programming language with type inference. Kotlin is designed to interoperate fully with Java, and the Java virtual machine (JVM) version of Kotlin's standard library depends on the Java Class Library. Type inference allows for more concise syntax than Java, while null-safety features reduce a common class of runtime errors. Kotlin mainly targets the JVM, but also compiles to JavaScript (e.g., for frontend web applications using React) or native code via LLVM (e.g., for native iOS apps sharing business logic with Android apps). JetBrains bears language development costs, while the Kotlin Foundation protects the Kotlin trademark.",
+   "missing": false,
+   "qid": "Q3816639",
+   "redirects": {
+    ".kt": [
+     "Redirects from file extensions"
+    ],
+    "Kotlin (programming language)": [
+     "Redirects from moves",
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Kotlin programming language": [],
+    "Kotlin syntax": [
+     "Redirects to sections"
+    ],
+    "Kotlinlang.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "Kotlin",
+   "wikidata": []
+  },
+  "LCC (compiler)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>LCC</b> (\"Local C Compiler\" or \"Little C Compiler\") is a small, retargetable compiler for the ANSI C programming language.  Although its source code is available at no charge for personal use, it is not open-source or free software according to the usual definitions because products derived from LCC may not be sold, although components not derived from LCC may be sold. It was developed by Chris Fraser and David Hanson.",
+   "missing": false,
+   "qid": "Q4042426",
+   "redirects": {
+    "Christopher W. Fraser": [
+     "Redirects from people"
+    ],
+    "LCC-Win32": [],
+    "Lcc-win32": [],
+    "LccWin32": [],
+    "Little C compiler": [],
+    "Local C compiler": []
+   },
+   "title": "LCC (compiler)",
+   "wikidata": [
+    "Local C Compiler",
+    "Little C Compiler"
+   ]
+  },
+  "LFortran": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>LFortran</b> is an open-source next-generation interactive Fortran compiler based on LLVM. A unique feature is that it can execute the user’s code interactively to allow exploratory work, in addition to compiling it to binaries to run the code on modern architectures such as multi-core CPUs and GPUs. It can be used via WebAssembly and is available on Compiler Explorer.",
+   "missing": false,
+   "qid": "Q121022964",
+   "redirects": {
+    "Lfortran": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "LFortran",
+   "wikidata": []
+  },
+  "LLVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>LLVM</b> is a set of compiler and toolchain technologies that can be used to develop a frontend for any programming language and a backend for any instruction set architecture. LLVM is designed around a language-independent intermediate representation (IR) that serves as a portable, high-level assembly language that can be optimized with a variety of transformations over multiple passes. The name <i>LLVM</i> originally stood for <i>Low Level Virtual Machine.</i> However, the project has since expanded, and the name is no longer an acronym but an orphan initialism.",
+   "missing": false,
+   "qid": "Q223490",
+   "redirects": {
+    ".ll": [
+     "Redirects from file extensions"
+    ],
+    "LLVM Developer Group": [],
+    "LLVM IR": [],
+    "LLVM Intermediate Representation": [
+     "Redirects from moves"
+    ],
+    "LLVM intermediate representation": [
+     "Redirects to sections"
+    ],
+    "Llvm": [
+     "Redirects from other capitalisations"
+    ],
+    "Llvm.org": [
+     "Redirects from .org domain names"
+    ],
+    "Low Level Virtual Machine": [
+     "Redirects from former names",
+     "Redirects from moves",
+     "Redirects to initialisms"
+    ],
+    "Low level virtual machine": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "LLVM",
+   "wikidata": [
+    "Low Level Virtual Machine",
+    "LLVM Project"
+   ]
+  },
+  "Laning and Zierler system": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Laning and Zierler system</b> (sometimes called \"George\" by its users) was the first operating algebraic compiler, that is, a system capable of accepting mathematical formulas in algebraic notation and producing equivalent machine code (the term compiler had not yet been invented and the system was referred to as \"an interpretive program\"). It was implemented in 1952 for the MIT WHIRLWIND by J. Halcombe Laning and Neal Zierler. It is preceded by non-algebraic compilers such as the A-0 System on UNIVAC I .",
+   "missing": false,
+   "qid": "Q6487099",
+   "redirects": {
+    "George (Laning)": [
+     "Redirects to related topics"
+    ],
+    "George (Zierler)": [
+     "Redirects to related topics"
+    ],
+    "George (algebraic compiler)": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Laning and Zierler system",
+   "wikidata": [
+    "George"
+   ]
+  },
+  "Lattice C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Lattice C Compiler</b> was a C compiler for the IBM Personal Computer released in June 1982 by Lifeboat Associates. The compiler sold for $500 (equivalent to $1,668 in 2025) and would run on PC DOS or MS-DOS (which at the time were the same product with different brandings). The first hardware requirements were given as 96KB of RAM and one (later two) floppy drives. It was ported to many other platforms, such as mainframes (MVS), minicomputers (VMS), workstations (UNIX), OS/2, Amiga, Atari ST, and Sinclair QL.",
+   "missing": false,
+   "qid": "Q649594",
+   "redirects": {
+    "Lattice Inc": [],
+    "SAS/C": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Lattice C",
+   "wikidata": []
+  },
+  "LibertyEiffel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Liberty Eiffel</b> is an Eiffel compiler released under the GNU GPL license and an official Eiffel compiler of the GNU project. Liberty Eiffel builds on the work of the discontinued SmartEiffel compiler.",
+   "missing": false,
+   "qid": "Q17064483",
+   "redirects": {
+    "Liberty Eiffel": []
+   },
+   "title": "LibertyEiffel",
+   "wikidata": []
+  },
+  "MIT/GNU Scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>MIT/GNU Scheme</b> is a programming language, a dialect and implementation of the language Scheme, which is a dialect of Lisp. It can produce native binary files for the x86 (IA-32, x86-64) processor architecture. It supports the R7RS-small standard. It is free and open-source software released under v2 or later of the GNU General Public License (GPL). It was first released by Guy Lewis Steele Jr. and Gerald Jay Sussman at the Massachusetts Institute of Technology in 1986, as free software even before the Free Software Foundation, GNU, and the GPL existed. It is now part of the GNU Project.",
+   "missing": false,
+   "qid": "Q768970",
+   "redirects": {
+    "Edwin (editor)": [],
+    "MIT Scheme": [],
+    "Mit-scheme": []
+   },
+   "title": "MIT/GNU Scheme",
+   "wikidata": [
+    "mit-scheme",
+    "MIT Scheme"
+   ]
+  },
+  "MLton": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>MLton</b> is a whole-program optimizing compiler for the programming language Standard ML. MLton development began in 1997, and continues with a worldwide community of developers and users, who have helped to port MLton to several computing platforms. It is free and open-source software released under a Historical Permission Notice and Disclaimer. MLton was a participating organization in the 2013 Google Summer of Code.",
+   "missing": false,
+   "qid": "Q17125754",
+   "redirects": {
+    "Mlton": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MLton",
+   "wikidata": []
+  },
+  "MTASC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>MTASC</b> (Motion-Twin ActionScript 2 Compiler) is an ActionScript 2.0 compiler written in the OCaml programming language by the company Motion Twin. It is free software and can be used alone or with other tools like swfmill to produce SWF files, which contain interactive multimedia content playable with the Flash Player. MTASC is also much faster than the Adobe Flash ActionScript compiler.",
+   "missing": false,
+   "qid": "Q4043488",
+   "redirects": {},
+   "title": "MTASC",
+   "wikidata": [
+    "Motion-Twin ActionScript Compiler",
+    "Motion-Twin ActionScript 2 Compiler"
+   ]
+  },
+  "Macintosh Common Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Macintosh Common Lisp</b> (MCL)  is an implementation and IDE for the Common Lisp programming language.  Various versions of MCL run under the classic Mac OS (m68k and PPC) and Mac OS X.",
+   "missing": false,
+   "qid": "Q4043546",
+   "redirects": {},
+   "title": "Macintosh Common Lisp",
+   "wikidata": [
+    "MCL"
+   ]
+  },
+  "Megamax C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Megamax C</b> is a K&amp;R C-based development system originally written for the Mac and ported to the Atari ST and Apple IIGS computers. Sold by Megamax, Inc., based in Richardson, Texas, the package includes a one-pass compiler, linker, text editor, resource construction kit, and documentation. Megamax C was written by Michael Bunnell with Eric Parker providing the linker and most of the standard library. A circa-1988 version of the compiler was renamed <i>Laser C</i>, while the company remained Megamax.",
+   "missing": false,
+   "qid": "Q6808596",
+   "redirects": {},
+   "title": "Megamax C",
+   "wikidata": []
+  },
+  "Microsoft Visual C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Microsoft Visual C++</b> (<b>MSVC</b>) is a compiler for the C, C++, C++/CLI and C++/CX programming languages by Microsoft. MSVC is proprietary software; it was originally a standalone product but later became a part of Visual Studio and made available in both trialware and freeware forms. It features tools for developing and debugging C++ code, especially code written for the Windows API, DirectX and .NET.",
+   "missing": false,
+   "qid": "Q847296",
+   "redirects": {
+    "Cl.exe": [
+     "Redirects from filenames"
+    ],
+    "Command file": [],
+    "Embedded Visual C++": [],
+    "Embedded visual c plus plus": [],
+    "MS Visual C++": [],
+    "MSVC": [],
+    "MSVC 2002": [
+     "Redirects to sections"
+    ],
+    "MSVC 2003": [
+     "Redirects to sections"
+    ],
+    "MSVC 2005": [
+     "Redirects to sections"
+    ],
+    "MSVC 2008": [
+     "Redirects to sections"
+    ],
+    "MSVC 2010": [
+     "Redirects to sections"
+    ],
+    "MSVC 2012": [
+     "Redirects to sections"
+    ],
+    "MSVC 2013": [
+     "Redirects to sections"
+    ],
+    "MSVC100": [
+     "Redirects to sections"
+    ],
+    "MSVC110": [
+     "Redirects to sections"
+    ],
+    "MSVC120": [
+     "Redirects to sections"
+    ],
+    "MSVC71": [
+     "Redirects to sections"
+    ],
+    "MSVC80": [
+     "Redirects to sections"
+    ],
+    "MSVC90": [
+     "Redirects to sections"
+    ],
+    "Microsoft C": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Microsoft C compiler": [
+     "Redirects to sections"
+    ],
+    "Microsoft Visual C": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from misspellings"
+    ],
+    "Microsoft Visual C Plus Plus": [],
+    "Microsoft Visual C plus plus": [],
+    "Msvc": [],
+    "Response file": [],
+    "VC++": [
+     "Redirects from abbreviations"
+    ],
+    "Vc++": [
+     "Redirects from abbreviations"
+    ],
+    "Vc6": [],
+    "Vc9": [],
+    "Visual C Plus Plus": [],
+    "Visual C plus plus": [],
+    "Visual C++": [
+     "Redirects from moves"
+    ],
+    "Visual C++ .NET 2002": [
+     "Redirects to sections"
+    ],
+    "Visual C++ .NET 2003": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 1.0": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2.0": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2002": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2003": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2005": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2008": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2010": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2012": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 2013": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 4.0": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 4.2": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 5.0": [
+     "Redirects to sections"
+    ],
+    "Visual C++ 6.0": [
+     "Redirects to sections"
+    ],
+    "Visual c": [],
+    "VisualC++": []
+   },
+   "title": "Microsoft Visual C++",
+   "wikidata": [
+    "MSVC",
+    "VC",
+    "Microsoft Visual C++",
+    "Visual C++ .NET",
+    "Microsoft VC"
+   ]
+  },
+  "MinGW": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>MinGW</b> (\"Minimalist GNU for Windows\") is a compiler toolchain for creating native Microsoft Windows applications. It provides a port of the GNU Compiler Collection (GCC) and related tools that generate executables targeting the Windows API without requiring a compatibility layer or emulation environment.",
+   "missing": false,
+   "qid": "Q595758",
+   "redirects": {
+    "MINGW": [
+     "Redirects from miscapitalisations"
+    ],
+    "MSYS": [
+     "Redirects to sections"
+    ],
+    "MSys": [
+     "Redirects from related words"
+    ],
+    "MinGW32": [],
+    "MingW": [
+     "Redirects from other capitalisations"
+    ],
+    "Mingw": [
+     "Redirects from other capitalisations"
+    ],
+    "Mingw32": [],
+    "MingwPORT": [
+     "Redirects to sections"
+    ],
+    "Minimalist GNU for Windows": [],
+    "Msys": [],
+    "W32api": []
+   },
+   "title": "MinGW",
+   "wikidata": [
+    "Minimalist GNU for Windows"
+   ]
+  },
+  "Mono (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Mono</b> is a free and open-source software framework that aims to run software made for the .NET Framework on Linux and other operating systems. Originally by Ximian which was acquired by Novell, it was later developed by Xamarin which was acquired by Microsoft. In August 2024, Microsoft transferred ownership of Mono to WineHQ.",
+   "missing": false,
+   "qid": "Q722656",
+   "redirects": {
+    ".NET for Android": [],
+    ".NET for iOS": [],
+    "Cocoa Sharp": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "GNOME Basic": [
+     "Redirects to related topics"
+    ],
+    "Mono (Ximian)": [],
+    "Mono (development platform)": [],
+    "Mono (programming language)": [],
+    "Mono (programming)": [],
+    "Mono Framework": [],
+    "Mono Olive": [
+     "Redirects to sections"
+    ],
+    "Mono Project": [],
+    "Mono VM": [],
+    "Mono development platform": [],
+    "Mono framework": [
+     "Redirects from alternative names"
+    ],
+    "Mono platform": [],
+    "Mono programming language": [],
+    "Mono runtime": [],
+    "Mono software": [
+     "Redirects from modifications"
+    ],
+    "MonoDroid": [
+     "Redirects to sections"
+    ],
+    "MonoTouch": [
+     "Redirects to sections"
+    ],
+    "Monobjc": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Xamarin.Android": [],
+    "Xamarin.iOS": []
+   },
+   "title": "Mono (software)",
+   "wikidata": [
+    "Mono Project"
+   ]
+  },
+  "Nim (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Nim</b> is a general-purpose, multi-paradigm, statically typed, compiled, high-level system programming language. It was designed and developed by a team led by Andreas Rumpf. Nim aims to be \"efficient, expressive, and elegant\", and supports metaprogramming, functional, message passing, procedural, and object-oriented programming paradigms. Nim includes features such as compile-time code generation, algebraic data types, and a foreign function interface (FFI) for interfacing with C, C++, Objective-C, and JavaScript. It also supports compilation to these same languages as intermediate representations.",
+   "missing": false,
+   "qid": "Q20080327",
+   "redirects": {
+    "Nim language": [],
+    "Nim programming language": [],
+    "Nim-Lang": [],
+    "Nim-lang": [],
+    "Nimlang": [],
+    "Nimrod (programming language)": [
+     "Redirects from former names"
+    ]
+   },
+   "title": "Nim (programming language)",
+   "wikidata": [
+    "Nimrod",
+    "Nim programming language"
+   ]
+  },
+  "Norcroft C compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Norcroft C compiler</b> (also referred to as the <b>Norcroft compiler suite</b>) in computing is a portable set of C/C++ programming tools written by Codemist, available for a wide range of processor architectures.",
+   "missing": false,
+   "qid": "Q4045464",
+   "redirects": {
+    "NorCroft": [
+     "Redirects from alternative names"
+    ],
+    "Norcroft": [
+     "Redirects from alternative names"
+    ],
+    "Norcroft C": [
+     "Redirects from alternative names"
+    ],
+    "Norcroft compiler": [
+     "Redirects from alternative names"
+    ],
+    "Norcroft compiler suite": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Norcroft C compiler",
+   "wikidata": []
+  },
+  "Nuitka": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Nuitka</b> (pronounced as <span></span>) is a source-to-source compiler which compiles Python code to C source code, applying some compile-time optimizations in the process such as constant folding and propagation, built-in call prediction, type inference, and conditional statement execution. Nuitka initially was designed to produce C++ code, but current versions produce C source code using only those features of C11 that are shared by C++03, enabling further compilation to a binary executable format by modern C and C++ compilers including gcc, clang, MinGW, or Microsoft Visual C++. It accepts Python code compatible with several different Python versions (currently supporting versions 2.6, 2.7, and 3.3–3.13) and optionally allows for the creation of standalone programs that do not require Python to be installed on the target computer.",
+   "missing": false,
+   "qid": "Q48989469",
+   "redirects": {},
+   "title": "Nuitka",
+   "wikidata": []
+  },
+  "Nvidia CUDA Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b> Nvidia CUDA Compiler</b> (<b>NVCC</b>) is a compiler by Nvidia intended for use with CUDA. It is proprietary software.",
+   "missing": false,
+   "qid": "Q6955691",
+   "redirects": {
+    "CUDA NVCC": [
+     "Redirects to related topics"
+    ],
+    "CUDA nvcc": [
+     "Redirects to related topics"
+    ],
+    "Cuda NVCC": [
+     "Redirects to related topics"
+    ],
+    "Cuda nvcc": [
+     "Redirects to related topics"
+    ],
+    "NVCC (compiler)": [
+     "Redirects to related topics"
+    ],
+    "NVIDIA CUDA Compiler": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Nvcc (compiler)": [
+     "Redirects to related topics"
+    ],
+    "Nvidia CUDA NVCC": [
+     "Redirects to related topics"
+    ],
+    "Nvidia CUDA nvcc": [
+     "Redirects to related topics"
+    ],
+    "Nvidia Cuda NVCC": [
+     "Redirects to related topics"
+    ],
+    "Nvidia Cuda nvcc": [
+     "Redirects to related topics"
+    ],
+    "Nvidia NVCC": [
+     "Redirects to related topics"
+    ],
+    "Nvidia nvcc": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Nvidia CUDA Compiler",
+   "wikidata": [
+    "Nvcc"
+   ]
+  },
+  "OCaml": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>OCaml</b> (<span></span> <i title=\"English pronunciation respelling\">oh-<span>KAM</span>-əl</i>, formerly <b>Objective Caml</b>) is a general-purpose, high-level, multi-paradigm programming language which extends the Caml dialect of ML with object-oriented features. OCaml was created in 1996 by Xavier Leroy, Jérôme Vouillon, Damien Doligez, Didier Rémy, Ascánder Suárez, and others.",
+   "missing": false,
+   "qid": "Q212587",
+   "redirects": {
+    "MetaOCaml": [],
+    "O'Caml": [],
+    "O'Caml (programming language)": [],
+    "O'Caml programming language": [],
+    "O'caml": [],
+    "OCAML": [
+     "Redirects from other capitalisations"
+    ],
+    "OCaml (programming language)": [],
+    "OCaml Package Manager": [
+     "Redirects to sections"
+    ],
+    "OCaml programming language": [],
+    "O`Caml": [],
+    "Objective CAML": [],
+    "Objective Caml": [],
+    "Objective Caml (programming language)": [],
+    "Objective Caml programming language": [],
+    "Objective caml": [
+     "Redirects from alternative names"
+    ],
+    "Ocaml": [
+     "Redirects from other capitalisations"
+    ],
+    "Ocaml Programming Language": [],
+    "Ocaml programming language": [],
+    "Ocaml.org": [
+     "Redirects from .org domain names"
+    ],
+    "Ocamlyacc": [],
+    "O’Caml": []
+   },
+   "title": "OCaml",
+   "wikidata": []
+  },
+  "Open64": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Open64</b> is a free, open-source, optimizing compiler for the Itanium and x86-64 microprocessor architectures. It derives from the SGI compilers for SGI's MIPS processors, called <i>MIPSPro</i>. It was initially released in 2000 as GNU GPL software under the name Pro64. The following year, University of Delaware adopted the project and renamed the compiler to Open64. It now mostly serves as a research platform for compiler and computer architecture research groups. Open64 supports Fortran 77/95 and C/C++, as well as the shared memory programming model OpenMP. It can conduct high-quality interprocedural analysis, data-flow analysis, data dependence analysis, and array region analysis.  Development has ceased, although other projects can use the project's source.",
+   "missing": false,
+   "qid": "Q1572180",
+   "redirects": {
+    "MIPSpro": [],
+    "SGI MIPSpro": []
+   },
+   "title": "Open64",
+   "wikidata": []
+  },
+  "Oracle Developer Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Oracle Developer Studio</b>, formerly named <b>Oracle Solaris Studio</b>, <b>Sun Studio</b>, <b>Sun WorkShop</b>, <b>Forte Developer</b>, and <b>SunPro Compilers</b>, is the Oracle Corporation's flagship software development product for the Solaris and Linux operating systems. It includes optimizing C, C++, and Fortran compilers, libraries, and performance analysis and debugging tools, for Solaris on SPARC and x86 platforms, and Linux on x86/x64 platforms, including multi-core systems.",
+   "missing": false,
+   "qid": "Q2622457",
+   "redirects": {
+    "Oracle Solaris Studio": [
+     "Redirects from moves"
+    ],
+    "Solaris Studio": [],
+    "Sun Studio (software)": [],
+    "Sun Studio Compiler Suite": []
+   },
+   "title": "Oracle Developer Studio",
+   "wikidata": [
+    "Oracle Solaris Studio",
+    "Forte Developer",
+    "SunPro Compilers",
+    "Sun Studio",
+    "Sun WorkShop"
+   ]
+  },
+  "Oxygene (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Oxygene</b> (formerly named <b>Chrome</b>) is a programming language developed by RemObjects Software for Microsoft's Common Language Infrastructure (CLI), the Java platform, and Cocoa. Oxygene is based on the language Delphi Object Pascal, and influences from C#, Eiffel, Java, F#, and others.",
+   "missing": false,
+   "qid": "Q910482",
+   "redirects": {
+    "Chrome (programming language)": [],
+    "Chrome programming language": [],
+    "Delphi Prism": [],
+    "Next Generation Object Pascal": [],
+    "Oxygene (programming language) syntax": [],
+    "Oxygene Programming Language Syntax": [],
+    "Oxygene programming language": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Oxygene (programming language)",
+   "wikidata": []
+  },
+  "PACT (compiler)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PACT</b> was a series of compilers for the IBM 701 and IBM 704 scientific computers. Their development was conducted jointly by IBM and a committee of customers starting in 1954. <b>PACT I</b> was developed for the 701, and <b>PACT IA</b> for the 704. The emphasis in that early generation of compilers was minimization of the memory footprint, because memory was a very expensive resource at the time. The word \"compiler\" was not in widespread use at the time, so most of the 1956 papers described it as an \"(automatic) coding system\", although the word compiler was also used in some papers.",
+   "missing": false,
+   "qid": "Q7118053",
+   "redirects": {
+    "PACT I": [],
+    "PACT IA": [],
+    "PACT-I": []
+   },
+   "title": "PACT (compiler)",
+   "wikidata": [
+    "PACT I",
+    "PACT IA"
+   ]
+  },
+  "Pascal/MT+": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Pascal/MT+</b> was an ISO 7185 compatible Pascal compiler written in 1980 by Michael Lehman, founder of MT MicroSYSTEMS of Solana Beach, California.  The company was acquired by Digital Research in 1981 which subsequently distributed versions that ran on the 8080/Z80 processor under the CP/M operating system. Later versions ran on the 68000 CPU under CP/M-68K, and the 8086 CPU under CP/M-86 and MS-DOS.",
+   "missing": false,
+   "qid": "Q7141645",
+   "redirects": {
+    "MT MicroSYSTEMS": [
+     "Redirects to related topics"
+    ],
+    "MT MicroSYSTEMS, Inc.": [
+     "Redirects to related topics"
+    ],
+    "MT MicroSystems": [
+     "Redirects to related topics"
+    ],
+    "MT MicroSystems, Inc.": [
+     "Redirects to related topics"
+    ],
+    "MT Microsystems": [
+     "Redirects to related topics"
+    ],
+    "MT Microsystems, Inc.": [
+     "Redirects to related topics"
+    ],
+    "Pascal/MT+68k": [
+     "Redirects to related topics"
+    ],
+    "Pascal/MT+86": [
+     "Redirects to related topics"
+    ],
+    "Pascal/mt": []
+   },
+   "title": "Pascal/MT+",
+   "wikidata": []
+  },
+  "PascalABC.NET": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PascalABC.NET</b> is a high-level general-purpose programming language supporting multiple paradigms. PascalABC.NET is based on Delphi's Object Pascal, but also has influences from C#, Python, Kotlin, and Haskell. It is distributed both as a command-line tool for Windows (.NET framework), Linux and MacOS (Mono), and with an integrated development environment for Windows and Linux, including interactive debugger, IntelliSense system, form designer, code templates and code auto-formatting.",
+   "missing": false,
+   "qid": "Q4046509",
+   "redirects": {},
+   "title": "PascalABC.NET",
+   "wikidata": []
+  },
+  "PathScale": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PathScale Inc.</b> was a company that developed a highly optimizing C, C++, and Fortran compiler suite for the x86-64 microprocessor architectures. It derives from the SGI compilers for the MIPS architecture R10000 processor, called MIPSPro.",
+   "missing": false,
+   "qid": "Q4046529",
+   "redirects": {
+    "PathScale EKO compiler suite": []
+   },
+   "title": "PathScale",
+   "wikidata": [
+    "PathScale Inc."
+   ]
+  },
+  "PeachPie": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PeachPie</b> is an open-source PHP language compiler and runtime for the .NET Framework and .NET. It is built on top of the Microsoft Roslyn compiler platform and is based on the first-generation Phalanger project. PeachPie compiles source code written in PHP to CIL byte-code. PeachPie takes advantage of the JIT compiler component of the .NET Framework in order to handle the beginning of the compilation process. Its purpose is not to generate or optimize native code, but rather to compile PHP scripts into .NET assemblies containing CIL code and meta-data. In July 2017, the project became a member of the .NET Foundation.",
+   "missing": false,
+   "qid": "Q64137519",
+   "redirects": {
+    "PeachPie (compiler)": [
+     "Redirects from moves"
+    ],
+    "PeachPie Compiler": [
+     "Redirects from moves"
+    ],
+    "Peachpie.io": [
+     "Redirects from .io domain names"
+    ]
+   },
+   "title": "PeachPie",
+   "wikidata": []
+  },
+  "Phalanger (compiler)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Phalanger</b> is a compiler front end for compiling PHP source code into CIL byte-code, which can be further processed by the .NET Framework's just-in-time compiler. The project was started at Charles University and is supported by Microsoft. Phalanger was discontinued in favor of the more modern PeachPie compiler, which utilizes the Roslyn API.",
+   "missing": false,
+   "qid": "Q1463808",
+   "redirects": {
+    "Php-compiler.net": [
+     "Redirects from .net domain names"
+    ]
+   },
+   "title": "Phalanger (compiler)",
+   "wikidata": []
+  },
+  "Pic Micro Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Pic Micro Pascal</b> <abbr title=\"also known as\">a.k.a.</abbr> PMP is a free Pascal cross compiler for PIC microcontrollers. It is intended to work with the Microchip Technology MPLAB suite installed; it has its own IDE (Scintilla-based) and it is a highly optimized compiler.",
+   "missing": false,
+   "qid": "Q7190449",
+   "redirects": {},
+   "title": "Pic Micro Pascal",
+   "wikidata": [
+    "PMP"
+   ]
+  },
+  "PlaidML": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PlaidML</b> is a portable tensor compiler. Tensor compilers bridge the gap between the universal mathematical descriptions of deep learning operations, such as convolution, and the platform and chip-specific code needed to perform those operations with good performance. Internally, PlaidML makes use of the Tile eDSL  to generate OpenCL, OpenGL, LLVM, or CUDA code. It enables deep learning on devices where the available computing hardware is either not well supported or the available software stack contains only proprietary components. For example, it does not require the usage of CUDA or cuDNN on Nvidia hardware, while achieving comparable performance.",
+   "missing": false,
+   "qid": "Q60787541",
+   "redirects": {},
+   "title": "PlaidML",
+   "wikidata": []
+  },
+  "Portable C Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Portable C Compiler</b> (also known as <b>pcc</b> or sometimes <b>pccm</b> - portable C compiler machine) is an early compiler for the C programming language written by Stephen C. Johnson of Bell Labs in the mid-1970s, based in part on ideas proposed by Alan Snyder in 1973,\nand \"distributed as <i>the</i> C compiler by Bell Labs... with the blessing of Dennis Ritchie.\"",
+   "missing": false,
+   "qid": "Q279523",
+   "redirects": {
+    "Portable C compiler": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Portable C Compiler",
+   "wikidata": [
+    "pcc",
+    "pcc.1",
+    "pcc(1)"
+   ]
+  },
+  "PowerBASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PowerBASIC</b>, formerly <b>Turbo BASIC</b>, was the brand of several commercial compilers by PowerBASIC Inc. that compiled a dialect of the BASIC programming language. There were both MS-DOS and Windows versions, and two kinds of the latter: Console and Windows. The MS-DOS version had a syntax similar to that of QBasic and QuickBASIC. The Windows versions used a BASIC syntax expanded to include many Windows functions, and the statements could be combined with calls to the Windows API.",
+   "missing": false,
+   "qid": "Q1648571",
+   "redirects": {
+    ".TBH": [],
+    "Power BASIC": [],
+    "Power Basic": [],
+    "Power Basic (basic programming language)": [],
+    "PowerBASIC Console Compiler": [],
+    "PowerBASIC programming language": [],
+    "PowerBasic": [
+     "Redirects from other capitalisations"
+    ],
+    "PowerBasic programming language": [],
+    "Powerbasic": [
+     "Redirects from other capitalisations"
+    ],
+    "TBHELP.TBH": [],
+    "Turbo BASIC": [
+     "Redirects from other capitalisations"
+    ],
+    "Turbo BASIC programming language": [],
+    "Turbo Basic": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "TurboBASIC": [],
+    "TurboBasic": []
+   },
+   "title": "PowerBASIC",
+   "wikidata": [
+    "Turob Basic"
+   ]
+  },
+  "PureBasic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PureBasic</b> is a commercially distributed procedural computer programming language and integrated development environment based on BASIC and developed by Fantaisie Software for Windows, Linux, macOS and Raspberry Pi. An Amiga version is available, although it has been discontinued and some parts of it are released as open-source. The first public release of PureBasic for Windows was on 17 December 2000. It has been continually updated ever since.",
+   "missing": false,
+   "qid": "Q2118858",
+   "redirects": {
+    "PureBasic programming language": [],
+    "Purebasic": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "PureBasic",
+   "wikidata": []
+  },
+  "PureScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>PureScript</b> is a strongly typed, purely functional programming language that transpiles to JavaScript and, with alternate backends, to C++11, Erlang, and Go. It can be used to develop web applications, server side apps, and also desktop applications with use of Electron or via C++11 and Go compilers with suitable libraries. Its syntax is mostly comparable to that of Haskell. Also, it introduces row polymorphism and extensible records. Also, contrary to Haskell, the PureScript language is defined as having a strict evaluation strategy, although there are non-conforming back-ends which implement a lazy evaluation strategy. It is free and open-source software released under a BSD 3-clause license.",
+   "missing": false,
+   "qid": "Q65082796",
+   "redirects": {
+    "PureScript (programming language)": [],
+    "Purescript": []
+   },
+   "title": "PureScript",
+   "wikidata": []
+  },
+  "Pyrex (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Pyrex</b> is a programming language for creating Python modules. Its syntax is very close to Python and it makes it easy for Python programmers to write non-Python supporting code for interfacing modules in a language which is as close to Python as possible.",
+   "missing": false,
+   "qid": "Q3411311",
+   "redirects": {
+    "Pyrex programming language": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Pyrex (programming language)",
+   "wikidata": []
+  },
+  "QB64": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>QB64</b> (originally <b>QB32</b>) is a self-hosting BASIC compiler for Microsoft Windows, Linux and Mac OS X, designed to be compatible with Microsoft QBasic and QuickBASIC. QB64 is a transpiler to C++, which is integrated with a C++ compiler to provide compilation via C++ code and GCC optimization.",
+   "missing": false,
+   "qid": "Q2463067",
+   "redirects": {
+    "InForm (IDE)": [
+     "Redirects to related topics"
+    ],
+    "QB32": [
+     "Redirects from former names"
+    ],
+    "Qb64": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "QB64",
+   "wikidata": []
+  },
+  "QuickBASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Microsoft QuickBASIC</b> (also <b>QB</b>) is an Integrated Development Environment (or IDE) and compiler for the BASIC programming language that was developed by Microsoft. QuickBASIC runs mainly on MS-DOS, though there was also a short-lived version for Classic Mac OS. It is loosely based on GW-BASIC but adds user-defined types, improved programming structures, better graphics and disk support and a compiler in addition to the interpreter.  \nMicrosoft marketed QuickBASIC as the introductory level for their BASIC Professional Development System.  Microsoft marketed two other similar IDEs for C and Pascal, viz QuickC and QuickPascal.",
+   "missing": false,
+   "qid": "Q1056057",
+   "redirects": {
+    "Microsoft BASIC PDS": [],
+    "Microsoft BASIC Professional Development System": [],
+    "Microsoft QuickBASIC": [
+     "Redirects from long names"
+    ],
+    "Microsoft QuickBASIC compiler": [],
+    "Microsoft QuickBasic": [],
+    "Professional Development System": [],
+    "Qb45": [],
+    "Quick BASIC programming language": [],
+    "Quick Basic": [],
+    "QuickBASIC 4.00": [],
+    "QuickBASIC 4.50": [],
+    "QuickBasic": [
+     "Redirects from other capitalisations"
+    ],
+    "Quickbasic": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "QuickBASIC",
+   "wikidata": [
+    "Microsoft QuickBASIC",
+    "Microsoft BASIC Professional Development System",
+    "QB"
+   ]
+  },
+  "QuickC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Microsoft QuickC</b> is a discontinued commercial integrated development environment (IDE) product engineered by Microsoft for the C programming language, superseded by Visual C++ Standard Edition. Its main competitor was Borland Turbo C.",
+   "missing": false,
+   "qid": "Q2068780",
+   "redirects": {
+    "Quick C": []
+   },
+   "title": "QuickC",
+   "wikidata": [
+    "Microsoft QuickC"
+   ]
+  },
+  "Roslyn (compiler)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>.NET Compiler Platform</b>, also known by its codename <b>Roslyn</b>, is a set of open-source compilers and code analysis APIs for C# and Visual Basic (VB.NET) languages from Microsoft.",
+   "missing": false,
+   "qid": "Q6840207",
+   "redirects": {
+    ".NET Compiler Platform": [
+     "Redirects from moves"
+    ],
+    "Microsoft Roslyn": [
+     "Redirects from moves"
+    ],
+    "Microsoft codename \"Roslyn\"": [],
+    "Roslyn (software)": [],
+    "Roslyn compiler": [
+     "Redirects from more specific names"
+    ],
+    "Roslyn compilers": [
+     "Redirects from more specific names"
+    ]
+   },
+   "title": "Roslyn (compiler)",
+   "wikidata": [
+    "Roslyn"
+   ]
+  },
+  "Rust (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Rust</b> is a general-purpose programming language that emphasizes performance, type safety, concurrency, and memory safety. Rust supports multiple programming paradigms. It was influenced by ideas from functional programming, including immutability, higher-order functions, algebraic data types, and pattern matching. Rust also provides structs, enums, traits, and methods as alternatives to traditional object-oriented programming, without relying on classes or inheritance. Rust enforces memory safety (i.e., that all references point to valid memory) without a conventional garbage collector; instead, memory safety errors and data races are prevented by the <i>borrow checker</i>, which tracks the object lifetime of references at compile time.",
+   "missing": false,
+   "qid": "Q575650",
+   "redirects": {
+    "Borrow checker": [],
+    "Cargo (software)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Crates.io": [
+     "Redirects to sections"
+    ],
+    "Ferris (mascot)": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Graydon Hoare": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from people",
+     "Redirects with possibilities"
+    ],
+    "Memory management in Rust": [
+     "Redirects to sections"
+    ],
+    "Memory safety in Rust": [
+     "Redirects to sections"
+    ],
+    "Polymorphism in Rust": [
+     "Redirects to sections"
+    ],
+    "Rust (language)": [
+     "Redirects from alternative names"
+    ],
+    "Rust (programming)": [],
+    "Rust Compiler": [
+     "Redirects from miscapitalisations"
+    ],
+    "Rust Foundation": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Rust compiler": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history",
+     "Redirects with possibilities"
+    ],
+    "Rust language": [
+     "Redirects from alternative names"
+    ],
+    "Rust programming language": [
+     "Redirects from modifications"
+    ],
+    "Rust-analyzer": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Rust-lang": [
+     "Redirects from alternative names"
+    ],
+    "Rust-lang.org": [
+     "Redirects from .org domain names"
+    ],
+    "Rustacean": [
+     "Redirects from related words"
+    ],
+    "Rustc": [],
+    "Rustfmt": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Rustlang": [
+     "Redirects from alternative names"
+    ],
+    "Unsafe (Rust)": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Unsafe Rust": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Rust (programming language)",
+   "wikidata": [
+    "Rust language",
+    "Rust programming language"
+   ]
+  },
+  "SPITBOL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>SPITBOL</b> (Speedy Implementation of SNOBOL) is a compiled implementation of the SNOBOL4 programming language. Originally targeted for the IBM System/360 and System/370 family of computers, it has now been ported to most major microprocessors including the SPARC. It was created by Robert Dewar and Ken Belcher, who were then at the Illinois Institute of Technology.",
+   "missing": false,
+   "qid": "Q7392587",
+   "redirects": {
+    "SPITBOL compiler": [
+     "Redirects from moves"
+    ],
+    "SPITBOL programming language": [],
+    "Spitbol": []
+   },
+   "title": "SPITBOL",
+   "wikidata": []
+  },
+  "Scala (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Scala</b> (<span></span> <i title=\"English pronunciation respelling\"><span>SKAH</span>-lah</i>) is a statically typed high-level general-purpose programming language that supports both object-oriented programming and functional programming. Designed to be concise, many of Scala's design decisions are intended to address criticism of Java.",
+   "missing": false,
+   "qid": "Q460584",
+   "redirects": {
+    ".scala": [],
+    "Anonymous functions in Scala": [
+     "Redirects to sections"
+    ],
+    "Criticism of Scala": [],
+    "Pattern matching in Scala": [
+     "Redirects to sections"
+    ],
+    "Scala Native": [],
+    "Scala Native (programming language)": [],
+    "Scala language": [],
+    "Scala programming language": [
+     "Redirects from modifications"
+    ],
+    "Scala-JS": [],
+    "Scala-JS (Programming Language)": [],
+    "Scala-lang.org": [
+     "Redirects from .org domain names"
+    ],
+    "Scala.js": [],
+    "Scala.js (programming language)": [],
+    "Scala3": [],
+    "ScalaJS (Programming Language)": [],
+    "ScalaJs (programming language)": [],
+    "ScalaNative": [],
+    "ScalaNative (programming language)": [],
+    "Spylon (Jupyter kernel)": [
+     "Redirects to related topics"
+    ],
+    "Type inference in Scala": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Scala (programming language)",
+   "wikidata": [
+    "Scala programming language"
+   ]
+  },
+  "Shed Skin": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Shed Skin</b> is an experimental restricted-Python (3.8+) to C++ programming language compiler.  It can translate pure, but implicitly statically typed Python programs into optimized C++. It can generate stand-alone programs or extension modules that can be imported and used in larger Python programs.",
+   "missing": false,
+   "qid": "Q4049383",
+   "redirects": {
+    "Shedskin": [
+     "Redirects from alternative spacings"
+    ]
+   },
+   "title": "Shed Skin",
+   "wikidata": []
+  },
+  "Singularity (operating system)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Singularity</b> is an experimental operating system developed by Microsoft Research between July 9, 2003, and February 7, 2015. It was designed as a high dependability OS in which the kernel, device drivers, and application software were all written in managed code. Internal security uses type safety instead of hardware memory protection.",
+   "missing": false,
+   "qid": "Q604792",
+   "redirects": {
+    "Bartok (compiler)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Bartok (computer science)": [],
+    "Microsoft Singularity": [],
+    "Singularity (OS)": [],
+    "Singularity OS": [],
+    "Singularity operating system": [
+     "Redirects from alternative spellings",
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Singularity (operating system)",
+   "wikidata": []
+  },
+  "Small Device C Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Small Device C Compiler</b> (<b>SDCC</b>) is a free-software, partially retargetable C compiler for 8-bit microcontrollers. It is distributed under the GNU General Public License. The package also contains an assembler, linker, simulator and debugger. SDCC is a popular open-source C compiler for microcontrollers compatible with Intel 8051/MCS-51.",
+   "missing": false,
+   "qid": "Q7542756",
+   "redirects": {
+    "SDCC (software)": []
+   },
+   "title": "Small Device C Compiler",
+   "wikidata": [
+    "SDCC"
+   ]
+  },
+  "Small-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Small-C</b> is both a subset of the C programming language, suitable for resource-limited microcomputers and embedded systems, and an implementation of that subset. Originally valuable as an early compiler for microcomputer systems available during the late 1970s and early 1980s, the implementation has also been useful as an example simple enough for teaching purposes.",
+   "missing": false,
+   "qid": "Q7542590",
+   "redirects": {
+    "Small C": [],
+    "Small-C programming language": []
+   },
+   "title": "Small-C",
+   "wikidata": []
+  },
+  "SmartEiffel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>SmartEiffel</b> is a free and open-source software development toolchain for the programming language Eiffel, including compiler, associated tools, libraries and classes.  It was developed at the <i>Lorraine Laboratory of Research in Information Technology and its Applications</i> (LORIA), an institute affiliated to the French National Institute for Research in Computer Science and Control (INRIA), on the campus of Nancy-Université in Lorraine. SmartEiffel has seen wide use in academia.",
+   "missing": false,
+   "qid": "Q3486867",
+   "redirects": {
+    "Eiffeldoc": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "SmallEiffel": []
+   },
+   "title": "SmartEiffel",
+   "wikidata": []
+  },
+  "Standard ML of New Jersey": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Standard ML of New Jersey</b> (<b>SML/NJ</b>; Standard Meta-Language of New Jersey) is a compiler and integrated development environment for the programming language Standard ML. It is written in Standard ML, except for the runtime system in C language. It was originally developed jointly by Bell Laboratories and Princeton University. It is free and open-source software released under a permissive software license (BSD-like).",
+   "missing": false,
+   "qid": "Q239406",
+   "redirects": {
+    "SML of New Jersey": [],
+    "SML/NJ": [],
+    "Smlnj": [],
+    "Standard ML of NJ": [],
+    "Standard Meta-Language of New Jersey": []
+   },
+   "title": "Standard ML of New Jersey",
+   "wikidata": [
+    "smlnj",
+    "SML/NJ"
+   ]
+  },
+  "Steel Bank Common Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Steel Bank Common Lisp</b> (<b>SBCL</b>) is a free and open-source Common Lisp implementation that features a high-performance native compiler, Unicode support and threading. It is open source software, with a permissive license. In addition to the compiler and runtime system for ANSI Common Lisp, it provides an interactive environment including a debugger, a statistical profiler, a code coverage tool, and many other extensions.",
+   "missing": false,
+   "qid": "Q1427296",
+   "redirects": {
+    "SBCL": [
+     "Redirects from initialisms"
+    ],
+    "Sbcl": []
+   },
+   "title": "Steel Bank Common Lisp",
+   "wikidata": [
+    "SBCL"
+   ]
+  },
+  "Swift (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Swift</b> is a high-level general-purpose, multi-paradigm, compiled programming language created by Chris Lattner in 2010 for Apple Inc. and maintained by the open-source community. Swift compiles to machine code and uses an LLVM-based compiler. Swift was first released in June 2014 and the Swift toolchain has shipped in Xcode since Xcode version 6, released in September 2014.",
+   "missing": false,
+   "qid": "Q17118377",
+   "redirects": {
+    ".swift": [
+     "Redirects from file extensions"
+    ],
+    "Apple Swift": [],
+    "Swift (Apple programming language)": [
+     "Redirects from long names",
+     "Redirects from moves"
+    ],
+    "Swift (language)": [
+     "Redirects from alternative names"
+    ],
+    "Swift language": [
+     "Redirects from alternative names"
+    ],
+    "Swift programming language": [
+     "Redirects from modifications"
+    ],
+    "Swift-lang": [
+     "Redirects from alternative names"
+    ],
+    "Swift.org": [
+     "Redirects from .org domain names"
+    ],
+    "SwiftNIO": [
+     "Redirects from subtopics"
+    ],
+    "Swiftlang": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Swift (programming language)",
+   "wikidata": [
+    "Apple Swift",
+    "Swift programming language",
+    "Swift language",
+    "Swift (Apple programming language)",
+    "Swiftlang",
+    "Swift.org"
+   ]
+  },
+  "TDM-GCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>TDM-GCC</b> is a compiler suite for Microsoft Windows.",
+   "missing": false,
+   "qid": "Q25313364",
+   "redirects": {},
+   "title": "TDM-GCC",
+   "wikidata": []
+  },
+  "THINK C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Think C</b> (stylized as <b>THINK C</b>), originally known as <b>LightSpeed C</b>, is an extension of the C programming language for the classic Mac OS developed by THINK Technologies, released first in mid-1986. THINK was founded by Andrew Singer, Frank Sinton and Mel Conway. LightSpeed C was widely lauded when it was released, as it used the Macintosh user interface throughout and was extremely fast. It quickly became the <i>de facto</i> C environment on the Mac, and the related Think Pascal quickly did the same for Object Pascal development.",
+   "missing": false,
+   "qid": "Q4050584",
+   "redirects": {
+    "LightSpeed C": [],
+    "Lightspeed C": [],
+    "THINK Reference": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "THINK Technologies": [],
+    "Think C": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "THINK C",
+   "wikidata": []
+  },
+  "TenDRA Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>TenDRA Compiler</b> is a C/C++ compiler for POSIX-compatible operating systems available under the terms of the BSD license.",
+   "missing": false,
+   "qid": "Q4050825",
+   "redirects": {
+    "Ten15.org": [],
+    "TenDRA": [
+     "Redirects from abbreviations"
+    ],
+    "TenDRA C compiler": [],
+    "TenDRA.org": []
+   },
+   "title": "TenDRA Compiler",
+   "wikidata": []
+  },
+  "Tiny C Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Tiny C Compiler</b>, TCC, tCc, or TinyCC is a  C compiler targeting x86 (32-bits), x86-64 and ARM initially written by Fabrice Bellard. It is designed to work for slower computers with little disk space (e.g. on rescue disks). Windows operating system support was added in version 0.9.23 (17 June 2005). TCC is distributed under the GNU Lesser General Public License.",
+   "missing": false,
+   "qid": "Q1730569",
+   "redirects": {
+    "Tiny C": [],
+    "Tiny CC": [],
+    "TinyC": [],
+    "TinyCC": []
+   },
+   "title": "Tiny C Compiler",
+   "wikidata": [
+    "TCC",
+    "TinyCC"
+   ]
+  },
+  "Turbo C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "C (programming language)",
+   "missing": false,
+   "qid": "Q1144729",
+   "redirects": {
+    "Borland Turbo C": [
+     "Redirects from moves"
+    ],
+    "Turbo c": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Turbo C",
+   "wikidata": [
+    "Turbo C"
+   ]
+  },
+  "Turbo C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Turbo C++</b> is a discontinued C++ compiler and integrated development environment originally from Borland. It was designed as a home and hobbyist counterpart for Borland C++. As the developer focused more on professional programming tools, later Turbo C++ products were made as scaled down versions of its professional compilers.",
+   "missing": false,
+   "qid": "Q1194352",
+   "redirects": {
+    "Turbo C Plus Plus": []
+   },
+   "title": "Turbo C++",
+   "wikidata": [
+    "tcc",
+    "Borland Turbo C++"
+   ]
+  },
+  "Turbo Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Turbo Pascal</b> is a software development system that includes a compiler and an integrated development environment (IDE) for the programming language Pascal running on the operating systems CP/M, CP/M-86, and MS-DOS. It was originally developed by Anders Hejlsberg at Borland, and was notable for its very fast compiling. Turbo Pascal, and the later but similar Turbo C, made Borland a leader in PC-based development tools.",
+   "missing": false,
+   "qid": "Q473201",
+   "redirects": {
+    "Borland Pascal": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Borland pascal": [],
+    "Runtime Error 200": [
+     "Redirects to related topics"
+    ],
+    "Runtime error 200": [
+     "Redirects from miscapitalisations",
+     "Redirects to related topics"
+    ],
+    "TURBO.EXE": [
+     "Redirects from filenames",
+     "Redirects to related topics"
+    ],
+    "Turbo Pascal for Windows": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Turbo pascal": [
+     "Redirects from other capitalisations"
+    ],
+    "TurboPascal": [
+     "Redirects from misspellings"
+    ],
+    "Turbopascal": []
+   },
+   "title": "Turbo Pascal",
+   "wikidata": []
+  },
+  "Turbo51": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Turbo51</b> is a compiler for the programming language Pascal, for the Intel MCS-51 (8051) family of microcontrollers. It features Borland Turbo Pascal 7 syntax, support for inline assembly code, source-level debugging, and optimizations, among others. The compiler is written in Object Pascal and produced with Delphi.",
+   "missing": false,
+   "qid": "Q4051864",
+   "redirects": {},
+   "title": "Turbo51",
+   "wikidata": []
+  },
+  "TypeScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>TypeScript</b> (<b>TS</b>) is a high-level programming language that adds static typing with optional type annotations to JavaScript. It is designed for developing large applications. It transpiles to JavaScript. It is developed by Microsoft as free and open-source software released under the Apache License 2.0.",
+   "missing": false,
+   "qid": "Q978185",
+   "redirects": {
+    ".tsx": [],
+    "Microsoft TypeScript": [
+     "Redirects from moves"
+    ],
+    "Type script": [],
+    "TypeScript (programming language)": [],
+    "TypeScript syntax and semantics": [
+     "Redirects to sections"
+    ],
+    "Typescript": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Typescript (disambiguation)": [
+     "Redirects to disambiguation pages"
+    ],
+    "Typescriptlang.org": [
+     "Redirects from .org domain names"
+    ]
+   },
+   "title": "TypeScript",
+   "wikidata": [
+    ".ts",
+    "TS"
+   ]
+  },
+  "Vala (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Vala</b> is an object-oriented programming language with a self-hosting compiler that generates an intermediate representation in C source code and uses the GObject system. It is free and open-source software released with a GNU Lesser General Public License (LGPL) version 2.1+.",
+   "missing": false,
+   "qid": "Q1138939",
+   "redirects": {
+    ".gir": [],
+    ".vala": [],
+    ".vapi": [],
+    "Genie (programming language)": [
+     "Redirects from subtopics"
+    ],
+    "Vala (software)": [],
+    "Vala language": [],
+    "Vala programming language": [
+     "Redirects from modifications"
+    ],
+    "Valalang": []
+   },
+   "title": "Vala (programming language)",
+   "wikidata": []
+  },
+  "Vbcc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>vbcc</b> is a portable and retargetable ANSI C compiler. It supports C89 (ISO/IEC 9899:1989) as well as parts of C99 (ISO/IEC 9899:1999).",
+   "missing": false,
+   "qid": "Q7917661",
+   "redirects": {
+    "VBCC": [
+     "Redirects from other capitalisations"
+    ],
+    "Vbccz": []
+   },
+   "title": "Vbcc",
+   "wikidata": []
+  },
+  "Vector Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing <i><b>Vector Pascal</b></i> is an open-source compiler implemented in Java that extends the Pascal  programming language. It is designed to support efficient expression of algorithms using the SIMD model of computation. It imports into Pascal abstraction mechanisms derived from Iverson's APL programming language. In particular it extends all operators to work on vectors of data. The type system is also extended to handle pixels and dimensional analysis.",
+   "missing": false,
+   "qid": "Q7917812",
+   "redirects": {},
+   "title": "Vector Pascal",
+   "wikidata": []
+  },
+  "Virtual Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Virtual Pascal</b> is a freeware 32-bit Pascal programming language compiler, integrated development environment (IDE), and debugger for OS/2 and Microsoft Windows, with some limited Linux support. Virtual Pascal was developed by Vitaly Miryanov and later maintained by Allan Mertner.",
+   "missing": false,
+   "qid": "Q336135",
+   "redirects": {},
+   "title": "Virtual Pascal",
+   "wikidata": []
+  },
+  "WATBOL": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>WATBOL</b> is a teaching compiler for the COBOL programming language developed in 1969 at the University of Waterloo.\nThe compiler was a companion product, built under the design philosophy, of Waterloo's earlier, widely used WATFOR teaching compiler.\nSince programs written by undergraduate students were unlikely to be run more than a few times, after they were successfully written and debugged, the efficiency of the program, once compiled was of secondary importance, compared with giving simpler, clearer error messages, and in simplifying the steps for the student to compile the program.  At that time executing a program through the use of commercial compiler was a three-step process.  First the Fortran, or COBOL, had to be compiled into assembly language, then the assembly language had to be assembled into binary code; finally the compiled and assembled code had to be linked with previously written libraries of subroutines.  WATFOR and WATBOL allowed simple programs to be compiled, linked, and executed in a single step.",
+   "missing": false,
+   "qid": "Q7946778",
+   "redirects": {
+    "Watbol": []
+   },
+   "title": "WATBOL",
+   "wikidata": []
+  },
+  "Watcom C/C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Watcom C/C++</b> (currently <b>Open Watcom C/C++</b>) is an integrated development environment (IDE) product from Watcom International Corporation for the C, C++, and Fortran programming languages.  Watcom C/C++ was a commercial product until it was discontinued, then released under the Sybase Open Watcom Public License as Open Watcom C/C++.  It features tools for developing and debugging code for DOS, OS/2, Windows, and Linux operating systems, which are based upon 16-bit x86, 32-bit IA-32, or 64-bit x86-64 compatible processors.",
+   "missing": false,
+   "qid": "Q1059708",
+   "redirects": {
+    "Open Watcom": [],
+    "Open Watcom C/C++": [
+     "Redirects to related topics"
+    ],
+    "OpenWatcom": [],
+    "Openwatcom": [],
+    "Watcom C": [],
+    "Watcom C Compiler": [
+     "Redirects from other capitalisations"
+    ],
+    "Watcom C compiler": [
+     "Redirects from short names"
+    ],
+    "Watcom C/C++ compiler": [
+     "Redirects from moves"
+    ],
+    "Watcom compilers": []
+   },
+   "title": "Watcom C/C++",
+   "wikidata": [
+    "Open Watcom C/C++"
+   ]
+  },
+  "Whitesmiths": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Whitesmiths</b> Ltd. was a software company founded in New York City by P. J. Plauger, Mark Krieger and Gabriel Pham, and last located in Westford, Massachusetts. It sold a Unix-like operating system called Idris, as well as the first commercial C compiler, Whitesmiths C.",
+   "missing": false,
+   "qid": "Q4053114",
+   "redirects": {
+    "Whitesmith's": [],
+    "Whitesmiths C": []
+   },
+   "title": "Whitesmiths",
+   "wikidata": []
+  },
+  "Yhc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>York Haskell Compiler</b> (<b>Yhc</b>) is a no longer maintained open source bytecode compiler for the functional programming language Haskell; it primarily targets the Haskell '98 standard. It is one of the four main Haskell compilers (behind GHC, Hugs and nhc98).\nYhc is based on the nhc98 Haskell compiler, and is intended eventually to be a more portable, cleaner, better performing rewrite of nhc98 with more and better features. In particular, Yhc features integrated support for Hat, the Haskell tracer. The Yhc project uses Darcs for version control.  It was originally developed at the Department of Computer Science at the University of York in the UK.",
+   "missing": false,
+   "qid": "Q16976232",
+   "redirects": {
+    "YHC": [
+     "Redirects from other capitalisations"
+    ],
+    "York Haskell Compiler": []
+   },
+   "title": "Yhc",
+   "wikidata": []
+  },
+  "Z88DK": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Z88DK</b> is a Small-C-derived cross compiler for a long list of Z80 based computers. The name derives from the fact that it was originally developed to target the Cambridge Z88. Z88DK is a collection of software development tools that targets the Z80 / 8080 / 8085 family of machines. It allows development of programs in C, assembly language or any mixture of the two. What makes z88dk unique is its ease of use, built-in support for many Z80 machines and its extensive set of assembly language library subroutines implementing the C standard and extensions.",
+   "missing": false,
+   "qid": "Q8062919",
+   "redirects": {},
+   "title": "Z88DK",
+   "wikidata": []
+  },
+  "ZBasic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>ZBasic</b> is a compiler for the BASIC programming language, with an integrated development environment, released by Simutek (of Tucson, Arizona) in 1980. The combined efforts of Andrew Gariepy, Scott Terry, David Overton, Greg Branche, and Halbert Laing led to versions for MS-DOS, Apple II, Mac, CP/M, and TRS-80 computers. It can be used as a cross-platform development system, where the same source code can be compiled to different platforms without any modifications. In the late 1980s, ZBASIC was maintained and sold by Zedcor.",
+   "missing": false,
+   "qid": "Q8062970",
+   "redirects": {},
+   "title": "ZBasic",
+   "wikidata": []
+  },
+  "Zig (programming language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Zig</b> is a general-purpose system programming language that emphasizes performance, simplicity and metaprogramming. The compiler is free and open-source software, released under the MIT License on Codeberg.",
+   "missing": false,
+   "qid": "Q51885456",
+   "redirects": {
+    "Andrew Kelley (computer programmer)": [],
+    "Zig programming language": [],
+    "Ziglang": []
+   },
+   "title": "Zig (programming language)",
+   "wikidata": [
+    "Ziglang",
+    "Zig language",
+    "Zig programming language"
+   ]
+  }
+ },
+ "names": {
+  ".NET for Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  ".NET for iOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  ".TBH": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerBASIC"
+  },
+  ".gir": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vala (programming language)"
+  },
+  ".tsx": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "TypeScript"
+  },
+  ".vapi": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vala (programming language)"
+  },
+  "6to5": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Acorn DDE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Acorn C/C++"
+  },
+  "Adobe Alchemy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CrossBridge"
+  },
+  "Alchemy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Alchemy"
+  },
+  "Andrew Kelley": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Andrew J. Kelley"
+  },
+  "AppBuilder": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Apple Swift": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Swift (programming language)"
+  },
+  "Aro": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Aro"
+  },
+  "Atari Pascal Language System": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "BAS"
+  },
+  "BCB": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "BCB"
+  },
+  "BD S": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Borland C++ Builder": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "C++Builder"
+  },
+  "Borland C++ Builder X": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "C++Builder"
+  },
+  "Borland Turbo C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Turbo C"
+  },
+  "Borland pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Turbo Pascal"
+  },
+  "Borrow checker": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Rust (programming language)"
+  },
+  "C++ Builder XE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "C++Builder"
+  },
+  "Calypso": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Calypso"
+  },
+  "Carnegie Mellon University Common Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CMU Common Lisp"
+  },
+  "Cc1plus": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "Cheney on the M.T.A.": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chicken (Scheme implementation)"
+  },
+  "Clang C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clang"
+  },
+  "ClangBSD": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clang"
+  },
+  "Clozure": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clozure CL"
+  },
+  "CodeGear Delphi": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "CoffeeScript syntax": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CoffeeScript"
+  },
+  "Collect2": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "Comeau C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Comeau C/C++"
+  },
+  "Comeau C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Comeau C/C++"
+  },
+  "Comeau Computing": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Comeau C/C++"
+  },
+  "Command file": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Visual C++"
+  },
+  "Compiled Native Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler for Java"
+  },
+  "Corman Lisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cripple AMD": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel C++ Compiler"
+  },
+  "Criticism of Scala": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scala (programming language)"
+  },
+  "DJ Delorie": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "DJGPP"
+  },
+  "DJGCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "DJGPP"
+  },
+  "Dart Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dart (programming language)"
+  },
+  "DartLang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dart (programming language)"
+  },
+  "Delorie": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "DJGPP"
+  },
+  "Delphi XE2": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi XE3": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi XE4": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi code": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Delphi rad": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Digital Mars D": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "D (programming language)"
+  },
+  "Digital Mars D compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ECMA Dart": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dart (programming language)"
+  },
+  "ECMA-408": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dart (programming language)"
+  },
+  "Edison Design Group": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Edison Design Group"
+  },
+  "Edwin": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Edwin"
+  },
+  "Eiffeldoc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "SmartEiffel"
+  },
+  "Elmlang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elm (programming language)"
+  },
+  "Embarcadero RAD Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Embedded Visual C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Visual C++"
+  },
+  "Enterprise COBOL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FPK-Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Free Pascal"
+  },
+  "FastR": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "FemtoLisp": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Julia (programming language)"
+  },
+  "Flang Classic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FlasCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CrossBridge"
+  },
+  "Flash C++ Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Flash Runtime C++ Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Forte Developer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fortran to C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fresh": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Fresh"
+  },
+  "GCC Abstract Syntax Tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "GCC Language Front Ends": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "GENERIC and GIMPLE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "GFA BASIC programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GFA BASIC"
+  },
+  "GHC Haskell": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Glasgow Haskell Compiler"
+  },
+  "GIJ": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "GIJ"
+  },
+  "GIMPLE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "GNARL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
+  },
+  "GNU Ada Translator": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
+  },
+  "GNU C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "GNU Forth": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU Interpreter for Java": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "GNU Compiler for Java"
+  },
+  "GNU Java Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler for Java"
+  },
+  "GNU NYU Ada Translator": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
+  },
+  "GNU New York University Ada Translator": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU Standard C++ library": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "GNU gcj": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU/GCC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "GPRBuild": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
+  },
+  "Gambas Almost Means Basic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gambas"
+  },
+  "Gambas Software Farm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gambas"
+  },
+  "Gambas programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gambas"
+  },
+  "Gambit-C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gambit (Scheme implementation)"
+  },
+  "Gccgo": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Go (programming language)"
+  },
+  "George": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "George"
+  },
+  "Glasgow Haskel Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Glasgow Haskell Compiler"
+  },
+  "Glorious Glasgow Haskell Compilation System": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Glorious Haskell Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Glasgow Haskell Compiler"
+  },
+  "Gnu ada": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
+  },
+  "Go google": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Go (programming language)"
+  },
+  "Go statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Go (programming language)"
+  },
+  "Google Dart": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dart (programming language)"
+  },
+  "Google Dash": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Dart (programming language)"
+  },
+  "Goroutine": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Go (programming language)"
+  },
+  "GraalPy": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "GraalVM Community Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GraalWasm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Green Hills": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Green Hills"
+  },
+  "Guile": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Guile"
+  },
+  "Gwydion": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Gwydion"
+  },
+  "HHVM and HipHop": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HipHop for PHP"
+  },
+  "HP C/aC++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HPHP": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HipHop for PHP"
+  },
+  "HPHPc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HipHop for PHP"
+  },
+  "HPHPd": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HipHop for PHP"
+  },
+  "HPHPi": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HipHop for PHP"
+  },
+  "HashLink": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Haxe"
+  },
+  "Haxe Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Haxe"
+  },
+  "HipHop and HHVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "HipHop for PHP"
+  },
+  "IAR": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "IAR"
+  },
+  "Icarus": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Icarus"
+  },
+  "Iced CoffeeScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CoffeeScript"
+  },
+  "Intel Array Visualizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "Intel Fortran Compiler"
+  },
+  "Intel C Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel C++ Compiler"
+  },
+  "Issue 9": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Go (programming language)"
+  },
+  "JET": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Jet"
+  },
+  "JGNAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
+  },
+  "JPython": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Jython"
+  },
+  "JRT": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "JRT"
+  },
+  "JRT Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "JRT Pascal"
+  },
+  "Jal programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "JAL (compiler)"
+  },
+  "Jim Russell Tyson": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JuliaLang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Just Another Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "JAL (compiler)"
+  },
+  "KCC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "KCC"
+  },
+  "LLVM D Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LLVM Developer Group": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "LLVM"
+  },
+  "LLVM Intermediate Representation": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "LLVM"
+  },
+  "LccWin32": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "LCC (compiler)"
+  },
+  "Libclang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clang"
+  },
+  "Libgcj": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler for Java"
+  },
+  "Libstdc++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Compiler Collection"
+  },
+  "LightSpeed C": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "THINK C"
+  },
+  "Little C Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Local C Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Low Level Virtual Machine": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from moves",
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "LLVM"
+  },
+  "MIPSpro": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open64"
+  },
+  "MS Visual C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Visual C++"
+  },
+  "MWCW": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "CodeWarrior"
+  },
+  "Mes C compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MetaOCaml": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "OCaml"
+  },
+  "Microsoft BASIC PDS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickBASIC"
+  },
+  "Microsoft BASIC Professional Development System": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickBASIC"
+  },
+  "Microsoft Roslyn": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Roslyn (compiler)"
+  },
+  "Microsoft TypeScript": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "TypeScript"
+  },
+  "Microsoft VC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft codename \"Roslyn": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microtec": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mono Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Mono Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Mono development platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Mono platform": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Mono programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Mono runtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Motion-Twin ActionScript 2 Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Msys": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "MinGW"
+  },
+  "Nim-lang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Nim (programming language)"
+  },
+  "Nimrod": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Nimrod"
+  },
+  "Norcroft compiler suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Norcroft C compiler"
+  },
+  "ORCA/M": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Objective Caml": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "OCaml"
+  },
+  "Objective Caml programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "OCaml"
+  },
+  "Ocaml programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "OCaml"
+  },
+  "Ocamlyacc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "OCaml"
+  },
+  "Open Watcom C/C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Watcom C/C++"
+  },
+  "OpenMCL": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Clozure CL"
+  },
+  "Oracle Enterprise Edition": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle GraalVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle Solaris Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Oracle Developer Studio"
+  },
+  "P4 compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PGI C compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PGI C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PMP": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "PMP"
+  },
+  "PasCocoa": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Free Pascal"
+  },
+  "Pascal/mt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pascal/MT+"
+  },
+  "PascalABC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PathScale EKO compiler suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PathScale"
+  },
+  "PathScale EKOPath": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PowerBASIC Console Compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerBASIC"
+  },
+  "PowerBasic programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerBASIC"
+  },
+  "Professional Development System": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickBASIC"
+  },
+  "PureBasic programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PureBasic"
+  },
+  "QB32": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "QB64"
+  },
+  "Qb45": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickBASIC"
+  },
+  "Quick BASIC programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickBASIC"
+  },
+  "RAD Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Delphi (software)"
+  },
+  "Rakudo Perl 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Rakudo"
+  },
+  "RemObjects Elements": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elements (toolchain)"
+  },
+  "Response file": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Visual C++"
+  },
+  "Rust-lang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Rust (programming language)"
+  },
+  "SGI MIPSpro": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Open64"
+  },
+  "SML of New Jersey": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard ML of New Jersey"
+  },
+  "SPITBOL programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SPITBOL"
+  },
+  "Scala Native": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scala (programming language)"
+  },
+  "Scala.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scala (programming language)"
+  },
+  "Slava Pestov": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Factor (programming language)"
+  },
+  "Small-C programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Small-C"
+  },
+  "SmallEiffel": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SmartEiffel"
+  },
+  "Solaris Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle Developer Studio"
+  },
+  "Standard ML of NJ": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard ML of New Jersey"
+  },
+  "Standard Meta-Language of New Jersey": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Standard ML of New Jersey"
+  },
+  "Standard Pascal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SubstrateVM": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Sulong": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Sun Studio C++ compiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sun Studio Compiler Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Oracle Developer Studio"
+  },
+  "Sun WorkShop": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SunPro Compilers": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Svyatoslav Pestov": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Factor (programming language)"
+  },
+  "Swiftlang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Swift (programming language)"
+  },
+  "TBHELP.TBH": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerBASIC"
+  },
+  "THINK Reference": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "THINK C"
+  },
+  "THINK Technologies": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "THINK C"
+  },
+  "Termite scheme": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Gambit (Scheme implementation)"
+  },
+  "The GNAT Programming System": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNAT"
+  },
+  "The Glorious Glasgow Haskell Compilation System": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Truffle": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Truffle"
+  },
+  "TruffleRuby": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GraalVM"
+  },
+  "Turbo BASIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "PowerBASIC"
+  },
+  "Turbo BASIC programming language": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PowerBASIC"
+  },
+  "Turob Basic": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VJ++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VUCK": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Amsterdam Compiler Kit"
+  },
+  "Valalang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vala (programming language)"
+  },
+  "Vbccz": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Vbcc"
+  },
+  "Vc6": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Visual C++"
+  },
+  "Vc9": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Visual C++"
+  },
+  "Visual c": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Visual C++"
+  },
+  "W32api": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "MinGW"
+  },
+  "WCC": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "WCC"
+  },
+  "XL C/C++": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Xamarin.Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Xamarin.iOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mono (software)"
+  },
+  "Ziglang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Zig (programming language)"
+  },
+  "armcc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "armclang": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gambc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "gjavac": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ifx": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "iverilog": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mmc": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pcc.1": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pccm": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects to embedded anchors"
+   ],
+   "redirect": true,
+   "to": "List of space groups"
+  },
+  "pnet": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pnet"
+  },
+  "s48": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "S48"
+  }
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "articles": {
+  "Apache Kylin": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Apache Kylin</b> is an open source distributed analytics engine designed to provide a SQL interface and multi-dimensional analysis (OLAP) on Hadoop and Alluxio supporting extremely large datasets.",
+   "missing": false,
+   "qid": "Q22681945",
+   "redirects": {},
+   "title": "Apache Kylin",
+   "wikidata": []
+  },
+  "ArangoDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>ArangoDB</b> is a graph database system developed by ArangoDB Inc. ArangoDB is a multi-model database system since it supports three data models (graphs, JSON documents, key/value) with one database core and a unified query language AQL (ArangoDB Query Language). AQL is mainly a declarative language and allows the combination of different data access patterns in a single query.",
+   "missing": false,
+   "qid": "Q20072115",
+   "redirects": {
+    "AQL (ArangoDB Query Language)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections",
+     "Redirects to subtopics"
+    ],
+    "AvocadoDB": []
+   },
+   "title": "ArangoDB",
+   "wikidata": []
+  },
+  "NitrosBase": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>NitrosBase</b> is a Russian\nhigh-performance multi-model database system. The database system supports relational, graph and document database models.",
+   "missing": false,
+   "qid": "Q56296429",
+   "redirects": {},
+   "title": "NitrosBase",
+   "wikidata": [
+    "NitrosBase RDF Storage"
+   ]
+  },
+  "ObjectDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>ObjectDB</b> is an object database for Java. It can be used in client-server mode and in embedded (in process) mode.",
+   "missing": false,
+   "qid": "Q7075024",
+   "redirects": {},
+   "title": "ObjectDB",
+   "wikidata": []
+  },
+  "OpenSearch (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>OpenSearch</b> is a family of software consisting of a search engine (also named OpenSearch), and <i>OpenSearch Dashboards</i>, a data visualization dashboard for that search engine. It is an open-source project developed by the OpenSearch Software Foundation (a Linux Foundation project) written primarily in Java.",
+   "missing": false,
+   "qid": "Q106497646",
+   "redirects": {},
+   "title": "OpenSearch (software)",
+   "wikidata": []
+  },
+  "SAP IQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>SAP IQ</b> (formerly known as <b>SAP Sybase IQ</b> or <b>Sybase IQ</b>; <b>IQ</b> for <b>Intelligent Query</b>)  is a column-based, petabyte scale, relational database software system used for business intelligence, data warehousing, and data marts. Produced by Sybase Inc., now an SAP company, its primary function is to analyze large amounts of data in a low-cost, highly available environment. SAP IQ is often credited with pioneering the commercialization of column-store technology.",
+   "missing": false,
+   "qid": "Q948492",
+   "redirects": {
+    "Sybase IQ": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SAP IQ",
+   "wikidata": [
+    "Sybase IQ"
+   ]
+  },
+  "SQL Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>SAP SQL Anywhere</b> is a proprietary relational database management system (RDBMS) product from SAP. SQL Anywhere was known as <b>Sybase SQL Anywhere</b> prior to the acquisition of Sybase by SAP.",
+   "missing": false,
+   "qid": "Q2247564",
+   "redirects": {
+    "ASA (SQL Anywhere)": [],
+    "Adaptive Server Anywhere": [],
+    "PowerSoft SQL": [],
+    "PowerSoft SQL Anywhere": [],
+    "PowerSoft Watcom SQL": [],
+    "SAP ASA": [],
+    "SAP Adaptive Server Anywhere": [],
+    "SAP SQL Anywhere": [],
+    "SAP Sybase ASA": [],
+    "SAP Sybase Adaptive Server Anywhere": [],
+    "SQL Anywhere Studio": [],
+    "Sql anywhere": [
+     "Redirects from other capitalisations"
+    ],
+    "Sybase ASA": [
+     "Redirects from former names",
+     "Redirects from merges",
+     "Redirects from subtopics"
+    ],
+    "Sybase Adaptive Server Anywhere": [],
+    "Sybase Anywhere": [],
+    "Sybase SQL Anywhere": [],
+    "Sybase asa": [],
+    "Watcom SQL": [
+     "Redirects from former names",
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "SQL Anywhere",
+   "wikidata": [
+    "Watcom SQL",
+    "Adaptive Server Anywhere",
+    "SQL Anywhere Studio"
+   ]
+  }
+ },
+ "names": {
+  "ASA": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "ASA"
+  },
+  "Adaptive Server Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "Amazon OpenSearch": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Amazon OpenSearch Service": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Arango": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Arangu (Pravia)"
+  },
+  "AvocadoDB": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "ArangoDB"
+  },
+  "Intelligent Query": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NitrosBase RDF Storage": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OpenSearch": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "OpenSearch"
+  },
+  "PowerSoft SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "PowerSoft SQL Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "PowerSoft Watcom SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "SAP ASA": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "SAP Adaptive Server Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "SAP Sybase ASA": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "SAP Sybase Adaptive Server Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "SAP Sybase IQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SQL Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "SQL Anywhere"
+  },
+  "SQL Anywhere Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "Sybase Adaptive Server Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "Sybase Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "Sybase IQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "SAP IQ"
+  },
+  "Sybase SQL Anywhere": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "Sybase asa": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  },
+  "Watcom SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from former names",
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "SQL Anywhere"
+  }
+ }
+}

@@ -1,0 +1,788 @@
+{
+ "articles": {
+  "Apache Ant": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Apache Ant</b> is a software tool for automating software build processes for Java applications which originated from the Apache Tomcat project in early 2000 as a replacement for the Make build tool of Unix. It is similar to Make, but is implemented using the Java language and requires the Java platform. Unlike Make, which uses the Makefile format, Ant uses XML to describe the code build process and its dependencies.",
+   "missing": false,
+   "qid": "Q385970",
+   "redirects": {
+    "Another neat tool": [],
+    "Ant (Java)": [],
+    "Ant (build system)": [],
+    "Ant (software)": [],
+    "Ant Script": [],
+    "Apache ant": [
+     "Redirects from miscapitalisations"
+    ],
+    "Build.xml": [],
+    "Jakarta Ant": []
+   },
+   "title": "Apache Ant",
+   "wikidata": [
+    "Ant"
+   ]
+  },
+  "Apache Maven": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Maven</b> is a build automation tool used primarily for Java projects. Maven can also be used to build and manage projects written in C#, Ruby, Scala, and other languages. The Maven project is hosted by The Apache Software Foundation, where it was formerly part of the Jakarta Project.",
+   "missing": false,
+   "qid": "Q139941",
+   "redirects": {
+    "Apache Maven 2": [],
+    "Apache maven": [
+     "Redirects from other capitalisations"
+    ],
+    "Jakarta Maven": [],
+    "Maven (software)": [],
+    "Maven apache": [],
+    "Maven script": [],
+    "Pom.xml": [],
+    "Project Object Model": []
+   },
+   "title": "Apache Maven",
+   "wikidata": [
+    "Maven"
+   ]
+  },
+  "Autoconf": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU Autoconf</b> is a software development tool for generating a configure script that in turn generates files for building a codebase and for packaging or installing the resulting files. Autoconf is part of the GNU Build System – along with Automake, Libtool, Autoheader and other tools.",
+   "missing": false,
+   "qid": "Q1336937",
+   "redirects": {
+    "Auroconf": [
+     "Redirects from misspellings"
+    ],
+    "Autoheader": [],
+    "GNU Autoconf": []
+   },
+   "title": "Autoconf",
+   "wikidata": []
+  },
+  "Blade": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>blade</b> is the sharp, cutting portion of a tool, weapon, or machine, specifically designed to puncture, chop, slice, or scrape surfaces or materials. Blades are typically made from materials that are harder than those they are intended to cut. This includes early examples made from flaked stones like flint or obsidian, evolving through the ages into metal forms like copper, bronze, and iron, and culminating in modern versions made from steel or ceramics. Serving as one of humanity's oldest tools, blades continue to have wide-ranging applications, including in combat, cooking, and various other everyday and specialized tasks.",
+   "missing": false,
+   "qid": "Q330946",
+   "redirects": {
+    "Bent blade": [],
+    "Blade inscription": [
+     "Redirects with possibilities"
+    ],
+    "Blades": [
+     "Redirects from plurals"
+    ],
+    "Chop blade": [],
+    "Cutting blade with bend": [
+     "Redirects from more specific names"
+    ],
+    "Hawkbill": [],
+    "Knife blade": [
+     "Redirects to sections"
+    ],
+    "Sheepsfoot": [
+     "Redirects from related words",
+     "Redirects to embedded anchors"
+    ],
+    "Sheepsfoot knife": [],
+    "Sword blade": [
+     "Redirects to sections"
+    ],
+    "Sword blades": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Blade",
+   "wikidata": [
+    "cutting blade",
+    "cutting edge"
+   ]
+  },
+  "Buildout": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Buildout</b> is a software build automation tool for building a codebase. It is primarily used to download and setup dependencies in <i>Python eggs</i> format of the software being developed or deployed. Recipes for build tasks in any environment can be created, and many are already available. The tool is open-source and written in Python.",
+   "missing": false,
+   "qid": "Q2345501",
+   "redirects": {},
+   "title": "Buildout",
+   "wikidata": []
+  },
+  "Buildroot": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Buildroot</b> is a set of Makefile and patch files that automates the process of building Linux-based system software for an embedded system, including cross-compiling to a target platform that differs from the build system. Buildroot can build a cross-compilation toolchain, a root file system, a Linux kernel image, and a boot loader.",
+   "missing": false,
+   "qid": "Q1003023",
+   "redirects": {
+    "BuildRoot": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Buildroot",
+   "wikidata": []
+  },
+  "CMake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>CMake</b> is a free, cross-platform, software development tool for building applications via compiler-independent instructions. It also can automate testing, packaging and installation. It runs on a variety of platforms and supports many programming languages.",
+   "missing": false,
+   "qid": "Q1023904",
+   "redirects": {
+    "CPack": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Cmake": [
+     "Redirects from other capitalisations"
+    ],
+    "Cmake.org": [
+     "Redirects from .org domain names"
+    ],
+    "Cpack": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "CMake",
+   "wikidata": [
+    "Cmake",
+    "cmake"
+   ]
+  },
+  "Esbuild": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>esbuild</b> is a free and open-source module bundler and minifier for JavaScript and CSS written by Evan Wallace. Written in Go instead of JavaScript, esbuild claims that at the time it was released, it was \"10 to 100 times\" faster than other bundlers by using parallelism and shared memory usage. It supports TypeScript, JSX, tree-shaking and is extensible through plugins.",
+   "missing": false,
+   "qid": "Q113365550",
+   "redirects": {},
+   "title": "Esbuild",
+   "wikidata": []
+  },
+  "GNU Automake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU Automake</b> is a software development tool to automate parts of the compilation process. It eases common compilation problems. For example, it points to needed dependencies.",
+   "missing": false,
+   "qid": "Q1324275",
+   "redirects": {
+    "Aclocal": [],
+    "GNU Automake": [],
+    "Sane build environment": []
+   },
+   "title": "Automake",
+   "wikidata": [
+    "GNU Automake"
+   ]
+  },
+  "GNU Libtool": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU Libtool</b> is a software development tool, part of the GNU build system, consisting of a shell script created to address the software portability problem when compiling shared libraries from source code.\nIt hides the differences between computing platforms for the commands which compile shared libraries.\nIt provides a command-line interface that is identical across platforms and it executes the platform's native commands, allowing software authors to offer build support for their code across many diverse platforms such as Linux, BSD variants, Windows (via Cygwin), HP-UX, Solaris (including on SPARC processors), AIX, and IRIX.",
+   "missing": false,
+   "qid": "Q1045215",
+   "redirects": {
+    ".lo": [],
+    "Glibtool": [],
+    "LibTool": [],
+    "Libtool": []
+   },
+   "title": "GNU Libtool",
+   "wikidata": [
+    "libtool"
+   ]
+  },
+  "Gradle": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Gradle Build Tool</b> (\"Gradle\") is a build automation tool for multi-language software development produced by Develocity. It manages tasks like compilation, packaging, testing, deployment, and publishing. Supported languages include Java (as well as JDK-based languages Kotlin, Groovy, Scala), C/C++, and JavaScript.\nGradle builds on the concepts of Apache Ant and Apache Maven, and introduces a Groovy- and Kotlin-based domain-specific language contrasted with the XML-based project configuration used by Maven. Gradle uses a directed acyclic graph to provide dependency management. The graph is used to determine the order in which tasks should be executed. Gradle runs on the Java Virtual Machine.",
+   "missing": false,
+   "qid": "Q965596",
+   "redirects": {
+    "Gradlew": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Gradle",
+   "wikidata": [
+    "Gradle Build Tool"
+   ]
+  },
+  "Gulp.js": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>gulp</b> is an open-source JavaScript toolkit, used as a streaming build system (similar to a more package-focused Make) in front-end web development.",
+   "missing": false,
+   "qid": "Q24382606",
+   "redirects": {
+    "GulpJS": [],
+    "Gulpfile": [
+     "Redirects from subtopics"
+    ],
+    "Gulpjs.com": [
+     "Redirects from .com domain names"
+    ]
+   },
+   "title": "Gulp.js",
+   "wikidata": [
+    "gulpjs",
+    "gulp"
+   ]
+  },
+  "Imake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>imake</b> is a build automation system written for the X Window System. It was used by X from X11R1 (1987) to X11R6.9 (2005), and continued to be used in XFree86 (last commit 2009). It is implemented on top of the C preprocessor and make. The first version was written by Todd Brunhoff at Tektronix.",
+   "missing": false,
+   "qid": "Q1940713",
+   "redirects": {},
+   "title": "Imake",
+   "wikidata": []
+  },
+  "Maak": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, <b>Maak</b> is a utility similar to make, designed to build complex software systems while avoiding the need to recompile the entire system every time a change is made. \"Maak\" is Dutch for \"make\".",
+   "missing": false,
+   "qid": "Q6721041",
+   "redirects": {},
+   "title": "Maak",
+   "wikidata": []
+  },
+  "Make (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In software development, <b>Make</b> is a command-line interface software tool that performs actions ordered by configured dependencies as defined in a configuration file called a <i>makefile</i>. It is commonly used for build automation to build executable code (such as a program or library) from source code. Make is also not limited to building and can perform any operation available via the operating system shell.",
+   "missing": false,
+   "qid": "Q300867",
+   "redirects": {
+    ".PHONY": [],
+    "Dmake": [
+     "Redirects to sections"
+    ],
+    "GNU Make": [
+     "Redirects to sections"
+    ],
+    "GNU make": [],
+    "Gmake": [],
+    "Make (Unix)": [],
+    "Make clean": [
+     "Redirects to sections"
+    ],
+    "Make file": [],
+    "Make software": [],
+    "Makefile": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections",
+     "Redirects with history"
+    ],
+    "Makefiles": [],
+    "Mk (Plan 9)": [
+     "Redirects to sections"
+    ],
+    "Mk (software)": [
+     "Redirects to sections"
+    ],
+    "NMAKE": [],
+    "Nmake": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Make (software)",
+   "wikidata": []
+  },
+  "Mix (build tool)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Mix</b> is a build automation tool for working with applications written in the Elixir programming language. Mix was created in 2012 by Anthony Grimes, who took inspiration from Clojure's Leiningen. Soon after, Mix was merged into the Elixir programming language itself and to this day is one of the six applications that are part of the Elixir language. Mix provides functionality for creating, compiling, and testing Elixir source code and for managing dependencies and deploying Elixir applications.",
+   "missing": false,
+   "qid": "Q55623470",
+   "redirects": {
+    "Mix (software)": []
+   },
+   "title": "Mix (build tool)",
+   "wikidata": []
+  },
+  "NAnt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>NAnt</b> is a free and open source software tool for automating software build processes. It is similar to Apache Ant, but targeted at the .NET environment rather than Java. The name NAnt comes from the fact that the tool is <i>Not</i> Ant.",
+   "missing": false,
+   "qid": "Q2389023",
+   "redirects": {
+    "Nant": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "NAnt",
+   "wikidata": []
+  },
+  "Perforce Jam": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Perforce Jam</b> was an open-source build system developed by Christopher Seiwald of Perforce Software. It was used as a replacement for make. Its primary feature was its ability to express build patterns in an imperative language which supported structured namespaces (similar to Pascal records) and simple lists. Jam could be used with autoconf, although it was often not necessary because of Jam's portability features. Perforce Jam ran on Unix (including many clones), OpenVMS, Windows NT (including Windows 2000 and Windows XP), Mac OS, and BeOS. It was also possible to configure it to work on Windows 9x using MinGW or Cygwin.",
+   "missing": false,
+   "qid": "Q1626340",
+   "redirects": {
+    "Jamfile": [],
+    "Just Another Make": []
+   },
+   "title": "Perforce Jam",
+   "wikidata": []
+  },
+  "Premake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Premake</b> is a software development tool for generating build configuration files for platform specific build tools based on configuration files that are platform agnostic. The tool is open-source.",
+   "missing": false,
+   "qid": "Q788429",
+   "redirects": {},
+   "title": "Premake",
+   "wikidata": []
+  },
+  "Qbs (build tool)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Qbs</b> (pronounced <i>Cubes</i>) is a cross-platform free and open-source software for managing the build process of software. It was designed to support large, complex projects, written in any number of programming languages, primarily C/C++.",
+   "missing": false,
+   "qid": "Q25215445",
+   "redirects": {},
+   "title": "Qbs (build tool)",
+   "wikidata": []
+  },
+  "Qt (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Qt</b> (<span lang=\"und-Latn-fonipa\" title=\"Representation in the International Phonetic Alphabet (IPA)\">/ˈkjuːt/</span> pronounced \"cute\") is a cross-platform application development framework for creating graphical user interfaces as well as cross-platform applications that run on various software and hardware platforms such as Linux, Windows, macOS, Android or embedded systems with little or no change in the underlying codebase while still being a native application with native capabilities and speed.",
+   "missing": false,
+   "qid": "Q201904",
+   "redirects": {
+    ".pri": [],
+    "Korundum": [],
+    "QT (software)": [],
+    "QT Toolkit": [],
+    "QTestLib": [],
+    "Qmake": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with history"
+    ],
+    "Qt (framework)": [
+     "Redirects from other disambiguation"
+    ],
+    "Qt (toolkit)": [],
+    "Qt 3.0": [
+     "Redirects to related topics"
+    ],
+    "Qt Commercial License": [],
+    "Qt Framework": [],
+    "Qt Linguist": [],
+    "Qt Software": [],
+    "Qt Style Sheets": [],
+    "Qt framework": [
+     "Redirects from modifications"
+    ],
+    "Qt library": [
+     "Redirects from alternative names"
+    ],
+    "Qt toolkit": [],
+    "Qt.io": [
+     "Redirects from .io domain names"
+    ],
+    "Qt4": [],
+    "Qt5": [],
+    "Qt6": [
+     "Redirects from subtopics"
+    ],
+    "QtRuby": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with history"
+    ],
+    "Trolltech Qt": []
+   },
+   "title": "Qt (software)",
+   "wikidata": [
+    "cute",
+    "Q-T",
+    "cue-tee",
+    "QT",
+    "QtSDK",
+    "Qt toolkit",
+    "Qtoolkit",
+    "cue toolkit"
+   ]
+  },
+  "SCons": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>SCons</b> is a software development tool that analyzes source code dependencies and operating system adaptation requirements from a software project description and generates final binary executables for installation on the target operating system platform. Its function is similar to the more popular GNU build system.",
+   "missing": false,
+   "qid": "Q539042",
+   "redirects": {
+    "SConscript": [],
+    "Scons": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SCons",
+   "wikidata": []
+  },
+  "Sbt (software)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>sbt</b> is an open-source build tool which can build Java, Scala, and Kotlin projects. It aims to streamline the procedure of constructing, compiling, testing, and packaging applications, libraries, and frameworks. sbt is highly adaptable, permitting developers to customize the build process according to their project's specific needs. The name originally stood for <i>Simple Build Tool</i>, however it is now an orphan initialism.",
+   "missing": false,
+   "qid": "Q7520651",
+   "redirects": {
+    "SBT (software)": [
+     "Redirects from moves",
+     "Redirects from other capitalisations"
+    ],
+    "Sbt": [],
+    "Simple Build Tool": []
+   },
+   "title": "Sbt (software)",
+   "wikidata": [
+    "Simple Build Tool",
+    "scala-sbt"
+   ]
+  },
+  "Vite": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Vite</b> (<span>French:</span> <span lang=\"fr-Latn-fonipa\">[vit]</span>, like \"veet\") is a local development server backed by <b>VoidZero</b> <b>Inc</b>.  Vite was written by Evan You, the creator of Vue.js. It has support for TypeScript and JSX. It uses Rolldown internally for bundling.",
+   "missing": false,
+   "qid": "Q111590996",
+   "redirects": {
+    "Vite (software)": [
+     "Redirects from moves"
+    ],
+    "Vitejs.dev": [
+     "Redirects from .dev domain names"
+    ]
+   },
+   "title": "Vite",
+   "wikidata": []
+  },
+  "Webpack": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>webpack</b> is a free and open-source module bundler for JavaScript. It is made primarily for JavaScript, but it can transform front-end assets such as HTML, CSS, and images if the corresponding loaders are included. webpack takes modules with dependencies and generates static assets representing those modules.",
+   "missing": false,
+   "qid": "Q22909730",
+   "redirects": {
+    "Hot module replacement": [
+     "Redirects to sections"
+    ],
+    "Webpack dev server": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Webpack",
+   "wikidata": []
+  }
+ },
+ "names": {
+  ".PHONY": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Make (software)"
+  },
+  "Aclocal": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automake"
+  },
+  "Another neat tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Ant"
+  },
+  "Ant Script": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Ant"
+  },
+  "Autoheader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Autoconf"
+  },
+  "Bent blade": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blade"
+  },
+  "Blade inscription": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Blade"
+  },
+  "Build.xml": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Ant"
+  },
+  "Chop blade": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blade"
+  },
+  "Cutting blade with bend": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from more specific names"
+   ],
+   "redirect": true,
+   "to": "Blade"
+  },
+  "Elixir Mix": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GNU Autoconf": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Autoconf"
+  },
+  "GNU Automake": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automake"
+  },
+  "GNU Libtool": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "GNU Libtool"
+  },
+  "Generate Ninja": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Glibtool": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU Libtool"
+  },
+  "Hawkbill": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blade"
+  },
+  "Inc": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from modifications"
+   ],
+   "redirect": true,
+   "to": "Inc."
+  },
+  "Jakarta Ant": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Ant"
+  },
+  "Jakarta Maven": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Maven"
+  },
+  "Jamfile": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perforce Jam"
+  },
+  "Just Another Make": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Perforce Jam"
+  },
+  "Make file": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Make (software)"
+  },
+  "Makefiles": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Make (software)"
+  },
+  "Maven apache": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Maven"
+  },
+  "Maven script": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Maven"
+  },
+  "Microsoft Program Maintenance Utility": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Nrwl Nx": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pom.xml": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Maven"
+  },
+  "Project Object Model": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Apache Maven"
+  },
+  "SConscript": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SCons"
+  },
+  "Sane build environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Automake"
+  },
+  "Sheepsfoot knife": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Blade"
+  },
+  "Software Construction Tool": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Turbo": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Turbocharger"
+  },
+  "VoidZero": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bjam": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cutting blade": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "cutting edge": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Cutting edge"
+  },
+  "nmake.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "scala-sbt": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "articles": {
+  "Java Platform Debugger Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>Java Platform Debugger Architecture</b> (JPDA) is a collection of APIs to debug Java code.",
+   "missing": false,
+   "qid": "Q280641",
+   "redirects": {
+    "JPDA": [
+     "Redirects from initialisms"
+    ],
+    "JVMDI": [],
+    "Java Debugger Interface": []
+   },
+   "title": "Java Platform Debugger Architecture",
+   "wikidata": []
+  },
+  "Radare2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Radare2</b> (also known as <b>r2</b>) is a complete framework for reverse-engineering and analyzing binaries; composed of a set of small utilities that can be used together or independently from the command line. Built around a disassembler for computer software which generates assembly language source code from machine-executable code, it supports a variety of executable formats for different processor architectures and operating systems.",
+   "missing": false,
+   "qid": "Q18155039",
+   "redirects": {
+    "Radare": []
+   },
+   "title": "Radare2",
+   "wikidata": [
+    "r2"
+   ]
+  }
+ },
+ "names": {
+  "JVMDI": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java Platform Debugger Architecture"
+  },
+  "Java Debugger Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Java Platform Debugger Architecture"
+  },
+  "Java Platform Debugger Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Java Platform Debugger Architecture"
+  },
+  "Radare": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radare2"
+  },
+  "radare": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Radare2"
+  }
+ }
+}

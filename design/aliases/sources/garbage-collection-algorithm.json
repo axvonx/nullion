@@ -1,0 +1,68 @@
+{
+ "articles": {
+  "Concurrent mark sweep collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>concurrent mark sweep collector</b> (<b>concurrent mark-sweep collector</b>, <b>concurrent collector</b> or <b>CMS</b>) was a mark-and-sweep garbage collector in the Oracle HotSpot Java virtual machine (JVM) available since version 1.4.1. It was deprecated on version 9 and removed on version 14, so from Java 14 it is no longer available.",
+   "missing": false,
+   "qid": "Q5159100",
+   "redirects": {
+    "Concurrent Mark Sweep collector": []
+   },
+   "title": "Concurrent mark sweep collector",
+   "wikidata": []
+  },
+  "Garbage-first collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Garbage-First</b> (<b>G1</b>) is a garbage collection algorithm introduced in the Oracle HotSpot Java virtual machine (JVM) 6 Update 14 and supported from 7 Update 4. It was planned to replace concurrent mark sweep collector (CMS) in JVM 7 and was made default in Java 9.",
+   "missing": false,
+   "qid": "Q30588097",
+   "redirects": {
+    "G1 (Java)": [
+     "Redirects from alternative names"
+    ],
+    "Garbage-First collector": []
+   },
+   "title": "Garbage-first collector",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "CMS GC": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Concurrent Mark Sweep": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "G1 collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "HotSpot CMS": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "concurrent collector": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

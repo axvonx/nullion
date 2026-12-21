@@ -3,20 +3,20 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 > Any named encoding scheme for column-store data, excluding general-purpose byte compressors.
 
 ## Off-by-one
-- run-length encoding | RLE | Run Length Encoding / Bit-Packing Hybrid (auto)
-- dictionary encoding | dictionary compression | dictionary | dict encoding | Byte dictionary (auto)
+- run-length encoding | RLE | Run Length Encoding / Bit-Packing Hybrid | Run-length coded | RLE Compression | Run-length | Run length coding | RL Encoding (auto)
+- dictionary encoding | dictionary compression | dictionary | dict encoding | Byte dictionary | substitution coder (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- delta encoding | delta | delta coding | delta compression (auto)
+- delta encoding | delta | delta coding | delta compression | data differencing | Differential compression (auto)
 - bit packing | bit packed (auto)
 - variable-byte encoding | VByte (auto)
 - Gorilla (auto)
 - Plain (auto)
 
 ## Memory leak
-- Huffman coding (auto)
+- Huffman coding | Huffman encoding (auto)
 
 ## Race condition
 - FastLanes (auto)
@@ -39,7 +39,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Masked VByte (auto)
 - group varint (auto)
 - Varint-SU (auto)
-- Rice coding | Golomb-Rice (auto)
+- Rice coding | Golomb-Rice | Rice encoding (auto)
 - Simple16 (auto)
 - NewPFD (auto)
 - OptPFD (auto)
@@ -57,7 +57,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Elias-Fano (auto)
 - Bitshuffle (auto)
 - Chimp (auto)
-- Run-end encoding | Run-End Encoded (auto)
+- Run-end encoding | Run-End Encoded | REE (auto)
 - ALP | Adaptive Lossless floating-Point (auto)
 - Pco | pcodec (auto)
 - FFOR | fused frame of reference (auto)

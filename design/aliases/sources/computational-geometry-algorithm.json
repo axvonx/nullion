@@ -1,0 +1,41 @@
+{
+ "articles": {
+  "Gilbert–Johnson–Keerthi distance algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>Gilbert–Johnson–Keerthi distance algorithm</b> is a method of determining the minimum distance between two convex sets, first published by Elmer G. Gilbert, Daniel W. Johnson, and S. Sathiya Keerthi in 1988.  Unlike many other distance algorithms, it does not require that the geometry data be stored in any specific format, but instead relies solely on a support function to iteratively generate closer simplices to the correct answer using the <i>configuration space obstacle</i> (CSO) of two convex shapes, more commonly known as the Minkowski difference.",
+   "missing": false,
+   "qid": "Q4060668",
+   "redirects": {
+    "GJK": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "GJK algorithm": [],
+    "Gilbert-Johnson-Keerthi distance algorithm": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Gilbert–Johnson–Keerthi distance algorithm",
+   "wikidata": []
+  },
+  "Seidel's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Seidel's algorithm</b> is an algorithm designed by Raimund Seidel in 1992 for the all-pairs-shortest-path problem for undirected, unweighted, connected graphs. It solves the problem in <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>V</mi><mrow data-mjx-texclass=\"ORD\"><mi>ω</mi></mrow></msup><mi>log</mi><mo>⁡</mo><mi>V</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> expected time for a graph with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> vertices, where <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ω</mi><mo stretchy=\"false\">=</mo><mn>2.25</mn></mstyle></mrow></math> is the exponent in the complexity <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow data-mjx-texclass=\"ORD\"><mi>ω</mi></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math> matrix multiplication. If only the distances between each pair of vertices are sought, the same time bound can be achieved in the worst case. Even though the algorithm is designed for connected graphs, it can be applied individually to each connected component of a graph with the same running time overall.",
+   "missing": false,
+   "qid": "Q39486959",
+   "redirects": {},
+   "title": "Seidel's algorithm",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Seidel's algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Seidel's algorithm"
+  }
+ }
+}

@@ -1,0 +1,656 @@
+{
+ "articles": {
+  "Boot manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "A <b>bootloader</b>, also spelled <b>boot loader</b> or called <b>bootstrap loader</b>, is a computer program that is responsible for booting a computer and booting an operating system. If it also provides an interactive menu with multiple boot choices then it is often called a <b>boot manager</b>.",
+   "missing": false,
+   "qid": "Q836795",
+   "redirects": {
+    "Boot Loader": [],
+    "Boot loader": [],
+    "Boot manager": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Bootloaders": []
+   },
+   "title": "Bootloader",
+   "wikidata": [
+    "boot loader",
+    "bootstrap loader"
+   ]
+  },
+  "Das U-Boot": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Das U-Boot</b> (subtitled \"the Universal Boot Loader\" and often shortened to <b>U-Boot</b>; see <i>History</i> for more about the name) is an open-source boot loader used in embedded devices to perform various low-level hardware initialization tasks and boot the device's operating system kernel. It is available for a number of computer architectures, including M68000, ARM, Blackfin, MicroBlaze, AArch64, MIPS, Nios II, SuperH, PPC, Power ISA, RISC-V, LoongArch and x86.",
+   "missing": false,
+   "qid": "Q1170607",
+   "redirects": {
+    "ARMboot": [],
+    "Das uboot": [
+     "Redirects from misspellings"
+    ],
+    "The U-Boot": []
+   },
+   "title": "Das U-Boot",
+   "wikidata": [
+    "Universal Boot Loader",
+    "uboot",
+    "u-boot"
+   ]
+  },
+  "GNU GRUB": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>GNU GRUB</b> (short for <b>GNU GRand Unified Bootloader</b>, commonly referred to as <b>GRUB</b>) is a boot loader package from the GNU Project. GRUB is the reference implementation of the Free Software Foundation's Multiboot Specification, which provides a user the choice to boot one of multiple operating systems installed on a computer set up for multi-booting or select a specific kernel configuration available on a particular operating system's partitions.",
+   "missing": false,
+   "qid": "Q212885",
+   "redirects": {
+    "GNU Grub": [
+     "Redirects from other capitalisations"
+    ],
+    "GRUB": [
+     "Redirects from moves",
+     "Redirects from short names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "GRUB 2": [],
+    "GRUB for DOS": [],
+    "GRUB2": [],
+    "GRUB4DOS": [],
+    "GRand Unified Bootloader": [],
+    "Gnu grub": [
+     "Redirects from other capitalisations"
+    ],
+    "Grand Unified Boot Loader": [],
+    "Grand Unified Bootloader": [],
+    "Grub (software)": [],
+    "Grub 2": [],
+    "Grub for Dos": [],
+    "Grub.cfg": [],
+    "Grub2": [],
+    "Grub4Dos": [
+     "Redirects from other capitalisations"
+    ],
+    "Grub4dos": [
+     "Redirects from other capitalisations"
+    ],
+    "Kernel map file": [
+     "Redirects to sections"
+    ],
+    "Map file": [
+     "Redirects to sections"
+    ],
+    "PUPA": [],
+    "StartUp-Manager": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Startup manager": [],
+    "Startupmanager": [],
+    "Trusted GRUB": [
+     "Redirects to sections"
+    ],
+    "TrustedGRUB": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "GNU GRUB",
+   "wikidata": [
+    "GRUB",
+    "GNU GRand Unified Bootloader",
+    "Grand Unified Bootloader",
+    "GRUB2"
+   ]
+  },
+  "IPXE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>iPXE</b> is an open-source implementation of the Preboot eXecution Environment (PXE) client software and bootloader, created in 2010 as a fork of gPXE (gPXE was named Etherboot until 2008). It can be used to enable computers without built-in PXE capability to boot from the network, or to provide additional features beyond what built-in PXE provides.",
+   "missing": false,
+   "qid": "Q1371203",
+   "redirects": {},
+   "title": "IPXE",
+   "wikidata": []
+  },
+  "LILO (boot loader)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>LILO</b> (Linux Loader) is a bootloader for Linux and was the default boot loader for most Linux distributions prior to the widespread adoption of GRUB in the early 2000s.  Unlike loadlin, LILO allowed booting Linux without having DOS on the computer. As of 2009, most distributions have switched to GRUB as the default boot loader. Further development of LILO was discontinued in December 2015 along with a request by Joachim Wiedorn for potential developers.",
+   "missing": false,
+   "qid": "Q861940",
+   "redirects": {
+    "Elilo": [
+     "Redirects to sections"
+    ],
+    "LILO (boot loader)": [
+     "Redirects from moves"
+    ],
+    "LInux LOader": [],
+    "Lilo bootloader": [],
+    "Linux Loader": [],
+    "PALO": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to an article without mention",
+     "Redirects with history"
+    ],
+    "Palo (boot loader)": [
+     "Redirects from moves"
+    ],
+    "Palo (bootloader)": []
+   },
+   "title": "LILO (bootloader)",
+   "wikidata": [
+    "LILO"
+   ]
+  },
+  "MILO (bootloader)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, a <b>MILO</b>, or the Alpha Linux <b>Mini Loader</b>, is a firmware replacement for early Alpha AXP hardware that allows the system to boot the Alpha version of the Linux operating system. It is capable of running Linux device drivers and reads available filesystems rather than looking for boot blocks. Newer Alpha hardware uses aboot.",
+   "missing": false,
+   "qid": "Q6716109",
+   "redirects": {
+    "MILO (boot loader)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "MILO (bootloader)",
+   "wikidata": []
+  },
+  "NTLDR": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>NTLDR</b> (abbreviation of <i><b>NT</b> <b>l</b>oa<b>d</b>e<b>r</b></i>) is the boot loader for all releases of Windows NT from 1993 with the release of Windows NT 3.1 up until Windows XP and Windows Server 2003. From Windows Vista onwards it is replaced by Windows Boot Manager (BOOTMGR).",
+   "missing": false,
+   "qid": "Q1073789",
+   "redirects": {
+    "BOOT.INI": [
+     "Redirects to sections"
+    ],
+    "BOOTSECT.DOS": [],
+    "BOOTSECT.W40": [],
+    "Boot.ini": [
+     "Redirects to sections"
+    ],
+    "Boot.ini file": [],
+    "Bootsect": [
+     "Redirects to sections"
+    ],
+    "Bootsect.dos": [
+     "Redirects to sections"
+    ],
+    "Bootsect.exe": [
+     "Redirects to sections"
+    ],
+    "Bootsect.w40": [],
+    "CMLDR": [],
+    "Flex Boot Loader": [],
+    "NT Loader": [],
+    "NT loader": [],
+    "NTBootdd.sys": [
+     "Redirects with possibilities"
+    ],
+    "Ntbootdd.sys": [],
+    "Ntbooydd.sys": [],
+    "Ntldr": [
+     "Redirects from other capitalisations"
+    ],
+    "Ntloader": [
+     "Redirects from alternative names"
+    ],
+    "OSLOADER.EXE": [
+     "Redirects to sections"
+    ],
+    "VGASAVE": [],
+    "Windows NT Flex Boot Loader": []
+   },
+   "title": "NTLDR",
+   "wikidata": []
+  },
+  "Plop Boot Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Plop Boot Manager</b> is a proprietary bootloader written by Elmar Hanlhofer. Plop Boot Manager can make computers boot from media that the original BIOS has no support for, such as USB or IDE CD/DVDs. Optionally, Plop can be installed directly onto the hard disk of a computer.",
+   "missing": false,
+   "qid": "Q118868666",
+   "redirects": {},
+   "title": "Plop Boot Manager",
+   "wikidata": []
+  },
+  "Preboot Execution Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "In computing, the <b>Preboot eXecution Environment</b> (<b>PXE</b>; often pronounced as <span></span> <i>pixie</i>), often called <b>PXE boot</b> (<i>pixie boot</i>), is a specification describing a standardized client–server environment that boots a software assembly, retrieved from a network, on PXE-enabled clients. On the client side, it requires only a PXE-capable network interface controller (NIC), and uses a small set of industry-standard network protocols such as Dynamic Host Configuration Protocol (DHCP) and Trivial File Transfer Protocol (TFTP).",
+   "missing": false,
+   "qid": "Q1063919",
+   "redirects": {
+    "Boot Information Negotiation Layer": [],
+    "PXEBOOT": [],
+    "PXEBoot": [],
+    "Pre-Boot Execution Environment": [],
+    "Pre-Execution Environment": [],
+    "Preboot Execution Environment": [
+     "Redirects from moves"
+    ],
+    "Preboot eXecution Environment": [
+     "Redirects from other capitalisations"
+    ],
+    "Pxeboot": [],
+    "UNDI": [
+     "Redirects from initialisms",
+     "Redirects to related topics"
+    ],
+    "Universal Network Device Interface": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ]
+   },
+   "title": "PXE boot",
+   "wikidata": [
+    "PXE"
+   ]
+  },
+  "REFInd": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>rEFInd</b> is a boot manager for UEFI and EFI-based machines. It can be used to boot multiple operating systems that are installed on a single non-volatile device. It also provides a way to launch UEFI applications.",
+   "missing": false,
+   "qid": "Q19599551",
+   "redirects": {
+    "EEFInd": [
+     "Redirects from moves"
+    ],
+    "Refind": [
+     "Redirects from moves"
+    ],
+    "RefindPlus": []
+   },
+   "title": "REFInd",
+   "wikidata": []
+  },
+  "RedBoot": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>RedBoot</b> (an acronym for <b>Red Hat Embedded Debug and Bootstrap firmware</b>) is an open-source application that uses the eCos real-time operating system Hardware Abstraction Layer to provide bootstrap firmware for embedded systems.",
+   "missing": false,
+   "qid": "Q7303544",
+   "redirects": {
+    "Redboot": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "RedBoot",
+   "wikidata": []
+  },
+  "SILO (boot loader)": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>SPARC Improved bootLOader</b> (<b>SILO</b>) is the bootloader used by the SPARC port of the Linux operating system; it can also be used for Solaris as a replacement for the standard Solaris boot loader.",
+   "missing": false,
+   "qid": "Q7390377",
+   "redirects": {
+    "SILO (boot loader)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SILO (bootloader)",
+   "wikidata": []
+  },
+  "SYSLINUX": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>The Syslinux Project</b> is a discontinued suite of five different bootloaders for starting up Linux distributions on computers. It was primarily developed by H. Peter Anvin.",
+   "missing": false,
+   "qid": "Q690646",
+   "redirects": {
+    "COMBOOT": [
+     "Redirects to sections"
+    ],
+    "EXTLINUX": [
+     "Redirects to sections"
+    ],
+    "Extlinux": [],
+    "Hardware Detection Tool": [
+     "Redirects to sections"
+    ],
+    "ISOLINUX": [
+     "Redirects to sections"
+    ],
+    "Isolinux": [],
+    "MEMDISK": [],
+    "Memdisk": [],
+    "PXELINUX": [
+     "Redirects to sections"
+    ],
+    "PXELinux": [
+     "Redirects from alternative names"
+    ],
+    "Pxelinux": [],
+    "Syslinux": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SYSLINUX",
+   "wikidata": [
+    "isolinux",
+    "SYSLINUX"
+   ]
+  },
+  "Windows Boot Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "The <b>Windows Boot Manager</b> (<code>BOOTMGR</code>) is the bootloader provided by Microsoft for Windows NT versions starting with Windows Vista and Windows Server 2008. It is the first program launched by the BIOS or UEFI of the computer and is responsible for loading the rest of Windows. It replaced the NTLDR present in older versions of Windows.",
+   "missing": false,
+   "qid": "Q584188",
+   "redirects": {
+    "BCDEdit": [],
+    "BCDedit": [
+     "Redirects to sections"
+    ],
+    "BOOTMGFW.EFI": [],
+    "BOOTMGR": [],
+    "Bcdedit": [
+     "Redirects to sections"
+    ],
+    "Bcdedit.exe": [
+     "Redirects to sections"
+    ],
+    "Boot Configuration Data": [],
+    "Bootmgr": [],
+    "WINLOAD": [],
+    "WINLOAD.EXE": [
+     "Redirects from filenames"
+    ],
+    "Winload": [],
+    "Winload.efi": [],
+    "Winload.exe": [],
+    "Winresume.efi": [],
+    "Winresume.exe": []
+   },
+   "title": "Windows Boot Manager",
+   "wikidata": []
+  },
+  "Yaboot": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "lead": "<b>Yaboot</b> (<b>yet another</b> <b>boot loader</b>) is a bootloader for PowerPC-based hardware running Linux.",
+   "missing": false,
+   "qid": "Q4022349",
+   "redirects": {},
+   "title": "Yaboot",
+   "wikidata": [
+    "yet another boot loader"
+   ]
+  }
+ },
+ "names": {
+  "BCDEdit": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Boot Manager"
+  },
+  "BOOTMGFW.EFI": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Boot Manager"
+  },
+  "BOOTSECT.DOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "Boot Configuration Data": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Boot Manager"
+  },
+  "Boot Information Negotiation Layer": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PXE boot"
+  },
+  "Boot.ini file": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "Bootsect.w40": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "CMLDR": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "EEFInd": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "REFInd"
+  },
+  "EFI Linux Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Flex Boot Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "GNU GRand Unified Bootloader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Grub.cfg": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU GRUB"
+  },
+  "MEMDISK": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "SYSLINUX"
+  },
+  "Mini Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "NTBootdd.sys": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "Ntbooydd.sys": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "PA-RISC Linux Boot Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PUPA": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "GNU GRUB"
+  },
+  "PXE": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "PXE"
+  },
+  "Plop": {
+   "disambiguation": true,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Plop"
+  },
+  "Pre-Execution Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "PXE boot"
+  },
+  "Preboot eXecution Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "PXE boot"
+  },
+  "Red Hat Embedded Debug and Bootstrap firmware": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "StartUp-Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "GNU GRUB"
+  },
+  "The Syslinux Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Universal Boot Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VGASAVE": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "Windows NT Flex Boot Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "NTLDR"
+  },
+  "Windows OS Loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Winload.efi": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Boot Manager"
+  },
+  "Winload.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Boot Manager"
+  },
+  "Winresume.efi": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Boot Manager"
+  },
+  "Winresume.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Boot Manager"
+  },
+  "boot loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Bootloader"
+  },
+  "yet another": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": "Yet another"
+  },
+  "yet another boot loader": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

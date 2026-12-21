@@ -1,0 +1,25 @@
+{
+ "articles": {
+  "Screen space directional occlusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Screen space directional occlusion</b> (<b>SSDO</b>) is a computer graphics technique enhancing screen space ambient occlusion (SSAO) by taking direction into account to sample the ambient light (both the light coming directly at an object, as well as the light reflected off of the object directly behind it), to better approximate global illumination. SSDO was introduced by Tobias Ritschel, Thorsten Grosch, and Hans-Peter Seidel in their 2009 ACM Symposium on Interactive 3D Graphics and Games paper <i>Approximating dynamic global illumination in image space</i>, which describes it as extending SSAO to directional occlusion with one diffuse indirect bounce of light; later literature notes that SSDO still suffers from common screen-space artifacts such as noise and banding.",
+   "missing": false,
+   "qid": "Q105409283",
+   "redirects": {},
+   "title": "Screen space directional occlusion",
+   "wikidata": [
+    "SSDO"
+   ]
+  }
+ },
+ "names": {
+  "screen space directional occlusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Screen space directional occlusion"
+  }
+ }
+}

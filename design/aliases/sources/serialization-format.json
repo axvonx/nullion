@@ -1,0 +1,104 @@
+{
+ "articles": {
+  "HOCR": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<br/>\n<b>hOCR</b> is an open standard of data representation for formatted text obtained from optical character recognition (OCR). The definition encodes text, style, layout information, recognition confidence metrics and other information using Extensible Markup Language (XML) in the form of Hypertext Markup Language (HTML) or XHTML.",
+   "missing": false,
+   "qid": "Q288405",
+   "redirects": {
+    "Hocr": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "HOCR",
+   "wikidata": []
+  },
+  "JsonML": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>JsonML</b>, the <b>JSON Markup Language</b> is a lightweight markup language used to map between XML (Extensible Markup Language) and JSON (JavaScript Object Notation). It converts an XML document or fragment into a JSON data structure for ease of use within JavaScript environments such as a web browser, allowing manipulation of XML data without the overhead of an XML parser.",
+   "missing": false,
+   "qid": "Q17060896",
+   "redirects": {},
+   "title": "JsonML",
+   "wikidata": []
+  },
+  "Matrix Market exchange formats": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>Matrix Market exchange formats</b> are a set of human readable, ASCII-based file formats designed to facilitate the exchange of matrix data.  The file formats were designed and adopted for the Matrix Market, a NIST repository for test data for use in comparative studies of algorithms for numerical linear algebra.",
+   "missing": false,
+   "qid": "Q6787857",
+   "redirects": {},
+   "title": "Matrix Market exchange formats",
+   "wikidata": [
+    "Matrix Market"
+   ]
+  },
+  "Open Financial Exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Open Financial Exchange</b> (<b>OFX</b>)  is a data stream format for exchanging financial information that evolved from Microsoft's Open Financial Connectivity (OFC) and Intuit's Open Exchange file formats.",
+   "missing": false,
+   "qid": "Q634982",
+   "redirects": {
+    ".ofx": [],
+    "OFX format": [],
+    "Open Financial Connectivity": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "Open Financial Exchange",
+   "wikidata": [
+    "OFX"
+   ]
+  }
+ },
+ "names": {
+  "HTML OCR": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JSON Markup Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JsonML": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "JsonML"
+  },
+  "Matrix Market": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Open Financial Connectivity": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Open Financial Exchange"
+  },
+  "hOCR": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "HOCR"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "articles": {
+  "SSE2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>SSE2</b> (<b>Streaming SIMD Extensions 2</b>) is one of the Intel SIMD (Single Instruction, Multiple Data) processor supplementary instruction sets introduced by Intel with the launch of the Pentium 4 in 2000 and the NetBurst-based Celeron processors in 2002. SSE2 instructions allow the use of XMM (SIMD) registers on x86 instruction set architecture processors. These registers can load up to 128 bits of data and perform instructions, such as vector addition and multiplication, simultaneously.",
+   "missing": false,
+   "qid": "Q900402",
+   "redirects": {
+    "SSE 2": [
+     "Redirects from modifications"
+    ],
+    "SSID2": [],
+    "Sse2": [
+     "Redirects from other capitalisations"
+    ],
+    "Streaming SIMD Extensions 2": []
+   },
+   "title": "SSE2",
+   "wikidata": [
+    "SSE2",
+    "SSE 2"
+   ]
+  }
+ },
+ "names": {
+  "SSE2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSE2"
+  },
+  "SSID2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SSE2"
+  },
+  "Streaming SIMD Extensions 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "SSE2"
+  }
+ }
+}

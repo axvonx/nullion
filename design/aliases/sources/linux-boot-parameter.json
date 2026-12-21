@@ -1,0 +1,92 @@
+{
+ "articles": {
+  "NX bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>NX bit</b> (<b>no-execute bit</b>) is a processor feature that separates areas of a virtual address space (the memory layout a program uses) into sections for storing data or program instructions. An operating system supporting the NX bit can mark certain areas of the virtual address space as non-executable, preventing the processor from running any code stored there. This technique, known as executable-space protection or Write XOR Execute, protects computers from malicious software that attempts to insert harmful code into another program’s data storage area and execute it, such as in a buffer overflow attack.",
+   "missing": false,
+   "qid": "Q911952",
+   "redirects": {
+    "Enhanced Virus Protection": [],
+    "Execute disable": [
+     "Redirects from alternative names"
+    ],
+    "Execute disable bit": [
+     "Redirects from alternative names"
+    ],
+    "Execute inhibit": [
+     "Redirects from alternative names"
+    ],
+    "Execute inhibit bit": [
+     "Redirects from alternative names"
+    ],
+    "Execute never": [
+     "Redirects from alternative names"
+    ],
+    "Execute never bit": [
+     "Redirects from alternative names"
+    ],
+    "Hardware execute bit": [],
+    "Hardware execute permission": [],
+    "NX Bit": [
+     "Redirects from other capitalisations"
+    ],
+    "NX Flag": [],
+    "NX flag": [],
+    "NX instruction": [],
+    "No Execute": [],
+    "No Execute bit": [],
+    "No Execute flag": [],
+    "No eXecute": [],
+    "No eXecute bit": [],
+    "No eXecute flag": [],
+    "No execute": [],
+    "No execute bit": [],
+    "No execute flag": [],
+    "No-Execute bit": [],
+    "No-Execute flag": [],
+    "No-eXecute bit": [],
+    "No-eXecute flag": [],
+    "No-execute bit": [
+     "Redirects from long names"
+    ],
+    "No-execute flag": [],
+    "Nx Flag": [],
+    "Nx bit": [
+     "Redirects from other capitalisations"
+    ],
+    "Nx flag": [],
+    "Nx-bit": [],
+    "XD Bit": [],
+    "XD bit": [
+     "Redirects from alternative names"
+    ],
+    "XI bit": [
+     "Redirects from alternative names"
+    ],
+    "XN bit": [
+     "Redirects from alternative names"
+    ],
+    "Xd bit": []
+   },
+   "title": "NX bit",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "ia32_noexec": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "noexec32": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

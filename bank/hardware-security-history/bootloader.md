@@ -3,7 +3,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 > a named program that loads an operating system or kernel at boot.
 
 ## Off-by-one
-- GRUB | grub2 | GNU GRUB | Grand Unified Bootloader (auto)
+- GRUB | grub2 | GNU GRUB | Grand Unified Bootloader | GNU GRand Unified Bootloader (auto)
 
 ## Null pointer exception
 - systemd-boot | gummiboot | sd-boot (auto)
@@ -13,7 +13,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - SYSLINUX | isolinux | extlinux (auto)
 - Windows Boot Manager | bootmgr (auto)
 - GRUB Legacy (auto)
-- winload (auto)
+- winload | Windows OS Loader (auto)
 - GRUB stage 1 (auto)
 
 ## Memory leak
@@ -35,7 +35,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 ## Heisenbug
 - rEFInd (auto)
 - Quik (auto)
-- Yaboot (auto)
+- Yaboot | yet another boot loader (auto)
 - arcload (auto)
 - Etherboot (auto)
 - boot0 (auto)
@@ -46,7 +46,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - LOADLIN (auto)
 - GRUB stage 1.5 (auto)
 - BeOS Boot Manager (auto)
-- Plop Boot Manager (auto)
+- Plop Boot Manager | Plop (auto)
 - XOSL | Extended Operating System Loader (auto)
 - BootMagic (auto)
 - Gujin (auto)
@@ -59,13 +59,13 @@ id: bootloader · domain: hardware-security-history · status: approved
 - bootblk (auto)
 - boot1 (auto)
 - gptboot (auto)
-- ELILO (auto)
+- ELILO | EFI Linux Loader (auto)
 - BootX (auto)
 - PXELINUX (auto)
 - SILO | SPARC Improved Boot Loader (auto)
 - aboot (auto)
 - MILO (auto)
-- RedBoot (auto)
+- RedBoot | Red Hat Embedded Debug and Bootstrap firmware (auto)
 - boot2 (auto)
 - boot.efi (auto)
 - Chameleon (auto)
@@ -77,7 +77,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - Clover (auto)
 - Smart Boot Manager (auto)
 - OpenCore (auto)
-- PALO (auto)
+- PALO | PA-RISC Linux Boot Loader (auto)
 - shim (auto)
 - Little Kernel (auto)
 

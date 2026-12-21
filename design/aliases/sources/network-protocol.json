@@ -1,0 +1,387 @@
+{
+ "articles": {
+  "CCMP (cryptography)": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Counter Mode Cipher Block Chaining Message Authentication Code Protocol</b> (<b>Counter Mode CBC-MAC Protocol</b>) or <b>CCM mode Protocol</b> (<b>CCMP</b>) is an authenticated encryption protocol designed for Wireless LAN products that implement the standards of the IEEE 802.11i amendment to the original IEEE 802.11 standard. CCMP is a data cryptographic encapsulation mechanism designed for data confidentiality, integrity and authentication. It is based upon the Counter Mode with CBC-MAC (CCM mode) of the Advanced Encryption Standard (AES) standard. It was created to address the vulnerabilities presented by Wired Equivalent Privacy (WEP), a dated, insecure protocol.",
+   "missing": false,
+   "qid": "Q856069",
+   "redirects": {
+    "AES-CCMP": [],
+    "AES-CCMP encryption protocol": [],
+    "CCMP (Encryption)": [
+     "Redirects from moves"
+    ],
+    "Counter Mode CBC-MAC Protocol": [
+     "Redirects to initialisms"
+    ],
+    "Counter Mode Cipher Block Chaining Message Authentication Code Protocol": [
+     "Redirects to initialisms"
+    ],
+    "Counter Mode with Cipher Block Chaining Message Authentication Code Protocol": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "CCMP (cryptography)",
+   "wikidata": [
+    "CCM Protocol",
+    "Counter Mode Cipher Block Chaining Message Authentication Code Protocol"
+   ]
+  },
+  "Discovery and Launch": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Discovery and Launch</b> (<b>DIAL</b>) is a protocol co-developed by Netflix and YouTube with help from Sony and Samsung. It is a mechanism for discovering and launching applications on a single subnet, typically a home network. It relies on Universal Plug and Play (UPnP), Simple Service Discovery Protocol (SSDP), and HTTP protocols. The protocol works without requiring a pairing between devices. It was formerly used by the Chromecast media streaming adapter that was introduced in July 2013 by Google. (Chromecast now uses mDNS instead of DIAL.) DIAL enables what the TV industry calls <i>second screen</i> devices, such as tablet computers and mobile phones to send content to <i>first screen</i> devices, such as televisions, Blu-ray players, and set-top boxes.",
+   "missing": false,
+   "qid": "Q16961923",
+   "redirects": {
+    "DIscovery And Launch": [
+     "Redirects from miscapitalisations",
+     "Redirects from moves"
+    ]
+   },
+   "title": "Discovery and Launch",
+   "wikidata": [
+    "DIAL"
+   ]
+  },
+  "Financial Information eXchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>Financial Information eXchange</b> (<b>FIX</b>) protocol is an electronic communications protocol initiated in 1992 for international real-time exchange of information related to securities transactions and markets. With trillions of dollars traded annually on the NASDAQ alone, financial service entities are employing direct market access (DMA) to increase their speed to financial markets. Managing the delivery of trading applications and keeping latency low increasingly requires an understanding of the FIX protocol.",
+   "missing": false,
+   "qid": "Q1388733",
+   "redirects": {
+    "FIX Protocol": [],
+    "FIX protocol": [],
+    "FIX trading protocol": [],
+    "FIXML": [],
+    "FIXS": [],
+    "FIXT": [],
+    "Financial Information Exchange": [
+     "Redirects from other capitalisations"
+    ],
+    "Financial Information Exchange Protocol": [],
+    "Financial Information Exchange protocol": [],
+    "Financial information exchange": [
+     "Redirects from other capitalisations"
+    ],
+    "Financial information exchange protocol": [],
+    "Fix protocol": [],
+    "Simple Binary Encoding": []
+   },
+   "title": "Financial Information eXchange",
+   "wikidata": [
+    "FIX",
+    "FIX protocol"
+   ]
+  },
+  "Link Access Procedure for Frame Relay": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "In wide area network computing, the <b>Link Access Procedure for Frame Relay</b> (or <b>LAPF</b>) is part of the network's communications protocol which ensures that frames are error free and executed in the right sequence.",
+   "missing": false,
+   "qid": "Q6554248",
+   "redirects": {
+    "LAPF": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Link Access Procedure for Frame Relay",
+   "wikidata": [
+    "LAPF"
+   ]
+  },
+  "Minimal Lower Layer Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Minimal Lower Layer Protocol</b> (<b>MLLP</b>) is a network protocol typically used with HL7 data.",
+   "missing": false,
+   "qid": "Q139890919",
+   "redirects": {
+    "MLLP": []
+   },
+   "title": "Minimal Lower Layer Protocol",
+   "wikidata": []
+  },
+  "RPMsg": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>RPMsg</b> (Remote Processor Messaging) is a protocol enabling inter-processor communication inside multi-core processors.",
+   "missing": false,
+   "qid": "Q27036837",
+   "redirects": {},
+   "title": "RPMsg",
+   "wikidata": []
+  },
+  "Secure Communications Interoperability Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "The <b>Secure Communications Interoperability Protocol</b> (<b>SCIP</b>) is a US standard for secure voice and data communication, for circuit-switched one-to-one connections, not packet-switched networks.  SCIP derived from the US Government  <b>Future Narrowband Digital Terminal</b> (<b>FNBDT</b>) project.\nSCIP supports a number of different modes, including national and multinational modes which employ different cryptography. Many nations and industries develop SCIP devices to support the multinational and national modes of SCIP.",
+   "missing": false,
+   "qid": "Q7444837",
+   "redirects": {
+    "FNBDT": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Secure Communications Interoperability Protocol",
+   "wikidata": [
+    "SCIP"
+   ]
+  },
+  "VISCA (protocol)": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>VISCA</b> is a professional camera control protocol used with PTZ cameras. It was designed by Sony to be used on several of its surveillance and OEM block cameras.",
+   "missing": false,
+   "qid": "Q7907072",
+   "redirects": {
+    "VISCA Protocol": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "VISCA (protocol)",
+   "wikidata": []
+  },
+  "Wi-Fi Protected Setup": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Wi‑Fi Protected Setup</b> (<b>WPS</b>), referred to as <b>Wi‑Fi Simple Configuration</b> in the specification, and branded as WPS, is a standard designed to ease the setup of Wi‑Fi networks in home and small office environments.",
+   "missing": false,
+   "qid": "Q1836466",
+   "redirects": {
+    "Pixie dust attack": [],
+    "QSS (Wi-Fi)": [],
+    "Quick Security Setup": [],
+    "WPS Pixie Dust Attack": [],
+    "WPS-PBC": [],
+    "WPS-PIN": [],
+    "Wi-Fi Simple Config": [],
+    "Wifi Protected Setup": []
+   },
+   "title": "Wi-Fi Protected Setup",
+   "wikidata": [
+    "WPS"
+   ]
+  }
+ },
+ "names": {
+  "AES-CCMP": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "CCMP (cryptography)"
+  },
+  "AES-CCMP encryption protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "CCMP (cryptography)"
+  },
+  "CCM Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CCM mode Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Counter Mode Cipher Block Chaining Message Authentication Code Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "CCMP (cryptography)"
+  },
+  "Counter Mode with Cipher Block Chaining Message Authentication Code Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "CCMP (cryptography)"
+  },
+  "Discovery and Launch": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Discovery and Launch"
+  },
+  "FIX trading protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Financial Information eXchange"
+  },
+  "FIXML": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Financial Information eXchange"
+  },
+  "FIXT": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Financial Information eXchange"
+  },
+  "FNBDT": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Secure Communications Interoperability Protocol"
+  },
+  "Future Narrowband Digital Terminal": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GDB RSP": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Hyperwave": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": true,
+   "to": "Ansible"
+  },
+  "Link Access Procedure to Frame Mode Bearer Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MLLP": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Minimal Lower Layer Protocol"
+  },
+  "Packet Radio Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pixie dust attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Setup"
+  },
+  "QSS": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "QSS"
+  },
+  "Quick Security Setup": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Setup"
+  },
+  "RPMsg": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "RPMsg"
+  },
+  "SCIP": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "SCIP"
+  },
+  "Simple Binary Encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Financial Information eXchange"
+  },
+  "VISCA": {
+   "disambiguation": true,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "VISCA"
+  },
+  "WPS Pixie Dust Attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Setup"
+  },
+  "WPS-PBC": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Setup"
+  },
+  "WPS-PIN": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Setup"
+  },
+  "Wi-Fi Protected Setup": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": "Wi-Fi Protected Setup"
+  },
+  "Wi-Fi Simple Config": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wi-Fi Protected Setup"
+  },
+  "Wi‑Fi Simple Configuration": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

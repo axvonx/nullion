@@ -1,0 +1,30 @@
+{
+ "articles": {
+  "Helm (package manager)": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "lead": "<b>Helm</b> is a package manager for Kubernetes. It uses \"charts\" as its package format, which is based on YAML. It provides support for defining templates using Go template syntax to generate Kubernetes resource manifests dynamically.",
+   "missing": false,
+   "qid": "Q125398382",
+   "redirects": {
+    "Helm (software)": [
+     "Redirects from moves"
+    ],
+    "Helm chart": [
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Helm (package manager)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Kubernetes Helm": {
+   "disambiguation": false,
+   "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}
