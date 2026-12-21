@@ -3943,8 +3943,9 @@ class AliasPassApproved(unittest.TestCase):
                 return {cid: {g: table.get(g, "rejected") for g in gs}}
 
             @staticmethod
-            def guard(cid, prompt, rows, bank, links, common, log, template, label):
-                assert label == "other name" and "OTHER NAME" in template
+            def guard(cid, prompt, rows, bank, links, common, log, template, label, wiki_of=None):
+                assert label == "other name" and "OTHER NAME" in template and wiki_of is not None
+                self.guarded_rows = rows
                 return {f"{r['name']}\t{r['alias']}": verdicts[r["alias"]] for r in rows}
 
             links_of = staticmethod(lambda cid: {})
@@ -3953,17 +3954,25 @@ class AliasPassApproved(unittest.TestCase):
                                           if real_siblings else (lambda bank, aliases: {}))
         return SF
 
-    def alias_pass(self, sb, sf, bare=False):
+    SOURCES: dict = {}  # {answer: {alias: [evidence]}}: what the stubbed alias-sources finds
+
+    def alias_pass(self, sb, sf, bare=False, rejudge=False, report=None, dictionary=frozenset()):
         AP = load("alias_pass_approved", "scripts/bank/alias-pass.py")
+        stub = mock.Mock()  # alias-sources.py without the network
+        stub.ensure = lambda cid, answers, extra=(): {"names": {}}
+        stub.candidates = lambda cid, entries, c: ({n: a for n, a in self.SOURCES.items()
+                                                    if n in {e["name"] for e in entries}}, {})
+        stub.evidence = lambda a, c: "no article"
         with mock.patch.object(AP, "ask", lambda cid, b, chunk, q=None: {"aliases": {
                 e["name"]: self.PROPOSED[e["name"]] for e in chunk if e["name"] in self.PROPOSED}}), \
-                mock.patch.object(AP, "short_forms", lambda: sf), mock.patch.object(AP, "OUT", sb.root / "aliases"):
-            got = AP.run(sb.cid, False, set(), bare)
+                mock.patch.object(AP, "short_forms", lambda: sf), mock.patch.object(AP, "OUT", sb.root / "aliases"), \
+                mock.patch.object(AP, "AS", stub), mock.patch.object(AP, "REPORT_BEFORE", lambda cid: report):
+            got = AP.run(sb.cid, False, set(dictionary), bare, rejudge=rejudge)
         return got, sb.bank.read_text(), (sb.root / "aliases" / f"{sb.cid}.md").read_text()
 
     def test_an_approved_auto_line_gets_what_the_guard_says_yes_to(self):
         with Sandbox() as sb:
-            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "invented"]},
+            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "invented"], "Alpha-Z": ["yes", "real"]},
                               now={"Echoish Taken": "accepted:Alpha"}, after={"Swift-X": "accepted:Swift"})
             got, text, report = self.alias_pass(sb, sf)
         self.assertIn("- Swift | Swift-X (auto)\n", text)
@@ -3972,8 +3981,44 @@ class AliasPassApproved(unittest.TestCase):
         self.assertIn("- Alpha | alpha-alias\n", text)  # a confirmed line: proposal only
         self.assertEqual((got["applied"], got["refused"], got["proposed"]), (1, 1, 1))
         self.assertIn("Plain | Plain-Q: invented", report)
-        self.assertIn("Alpha: + Alpha-Z (confirmed line)", report)
+        self.assertIn("Alpha: + Alpha-Z [memory] (confirmed line)", report)  # guarded too (review of #14)
+        self.assertIn("Alpha", [r["name"] for r in self.guarded_rows])
         self.assertIn("gives it to another answer today (accepted:Alpha)", report)
+
+    def test_a_proposal_the_matcher_only_corrects_to_another_answer_reaches_the_guard(self):
+        # GitHub #14: "Android Q" (Android 10) was dropped because the matcher corrected it to "Android" today; an
+        # exact alias beats a correction, so the guard judges it, told where the matcher sends it now.
+        self.PROPOSED = {**type(self).PROPOSED, "Echo-ish": ["Alpha Echo"]}
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Alpha Echo": ["yes", "real"], "Swift-X": ["no", "x"], "Plain-Q": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]}, now={"Alpha Echo": "corrected:Alpha"},
+                              after={"Alpha Echo": "accepted:Echo-ish"})
+            got, text, report = self.alias_pass(sb, sf)
+        row = next(r for r in self.guarded_rows if r["alias"] == "Alpha Echo")
+        self.assertEqual(row["corrects_to"], "Alpha")
+        self.assertIn("- Echo-ish | Alpha Echo (auto)\n", text)
+        self.assertNotIn("gives it to another answer today", report)
+
+    def test_a_misspelling_of_another_answer_stays_dropped(self):
+        # Review of #14: "Kubernets" for K3s corrects to Kubernetes; written as an exact key, it would score a typo of
+        # Kubernetes as K3s, and verify() probes only real name words, so it could not see it. Only "the other
+        # answer's name plus more" (androidq from android) goes on to the guard.
+        self.PROPOSED = {**type(self).PROPOSED, "Echo-ish": ["Alpah"]}
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Alpah": ["yes", "real"], "Swift-X": ["no", "x"], "Plain-Q": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]}, now={"Alpah": "corrected:Alpha"})
+            got, text, report = self.alias_pass(sb, sf)
+        self.assertNotIn("Alpah", [r["alias"] for r in self.guarded_rows])
+        self.assertIn("- Echo-ish (auto)\n", text)
+        self.assertIn("Echo-ish | Alpah: the matcher gives it to another answer today (corrected:Alpha)", report)
+
+    def test_the_guard_keeps_rare_apart_from_unconfirmed(self):
+        # GitHub #14, held-out sample 3: with the rarity rule alone the guard said yes to memory names it could not
+        # confirm (e-INR, an invented mdsf expansion) that the old guard refused. Rare stays fine; unconfirmed is a no.
+        AP = load("alias_pass_prompt", "scripts/bank/alias-pass.py")
+        self.assertIn(AP.pipeline.ALIAS_RARE_OK, AP.ALIAS_GUARD)
+        self.assertIn("Rare is not unconfirmed", AP.ALIAS_GUARD)
+        self.assertIn("invented until known", AP.ALIAS_GUARD)
 
     def test_a_promoted_line_gets_aliases_from_the_names_stage(self):
         # inbox-triage reruns the pipeline's aliases stage (alias-pass --bare-only) after promoting: an approved
@@ -3990,7 +4035,8 @@ class AliasPassApproved(unittest.TestCase):
 
     def test_an_alias_the_matcher_does_not_resolve_after_the_write_is_dropped(self):
         with Sandbox() as sb:
-            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "x"], "Echoish Taken": ["no", "x"]},
+            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "x"], "Echoish Taken": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]},
                               after={"Swift-X": "accepted:Plain"})
             got, text, report = self.alias_pass(sb, sf)
         self.assertIn("- Swift (auto)\n", text)
@@ -3999,7 +4045,8 @@ class AliasPassApproved(unittest.TestCase):
 
     def test_a_failure_that_survives_the_drop_fails_the_run(self):
         with Sandbox() as sb:
-            sf = self.fake_sf({"Swift-X": ["yes", "x"], "Plain-Q": ["yes", "x"], "Echoish Taken": ["no", "x"]},
+            sf = self.fake_sf({"Swift-X": ["yes", "x"], "Plain-Q": ["yes", "x"], "Echoish Taken": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]},
                               after={"Swift-X": "accepted:Plain", "Plain-Q": "accepted:Plain"},
                               after2={"Plain-Q": "accepted:Swift"})
             with self.assertRaisesRegex(ValueError, "still fail the matcher"):
@@ -4040,6 +4087,136 @@ class AliasPassApproved(unittest.TestCase):
             got, text, _ = self.alias_pass(sb, NoSF())
         self.assertIn("- Swift | Swift-X (auto)", text)
         self.assertEqual(got["refused"], 0)
+
+    def test_source_candidates_reach_the_guard_with_their_evidence(self):
+        # GitHub #14: DC333 was in the MicroVAX 78032 article's first sentence and on Wikidata; no stage read either.
+        with Sandbox() as sb:
+            self.PROPOSED = {}
+            self.SOURCES = {"Swift": {"DC333": ['lead: "The Swift (otherwise known as the DC333) is..."',
+                                                "Wikidata alias"]}}
+            sf = self.fake_sf({"DC333": ["yes", "its part number"]}, after={"DC333": "accepted:Swift"})
+            got, text, report = self.alias_pass(sb, sf)
+        self.assertIn("- Swift | DC333 (auto)", text)
+        self.assertEqual(self.guarded_rows[0]["found"][1], "Wikidata alias")
+        self.assertIn("Swift: + DC333 [lead, Wikidata]", report)
+        self.assertEqual(got["source_candidates"], 1)
+
+    def test_an_acronym_that_is_a_dictionary_word_reaches_the_guard(self):
+        # GitHub #14: 157 all-caps acronyms (TST, IDA, ARC) were dropped as "a common English word".
+        with Sandbox() as sb:
+            self.PROPOSED, self.SOURCES = {"Swift": ["TST"]}, {}
+            sf = self.fake_sf({"TST": ["yes", "its initialism"]}, after={"TST": "accepted:Swift"})
+            _, text, _ = self.alias_pass(sb, sf, dictionary={"tst"})
+        self.assertIn("- Swift | TST (auto)", text)
+
+    def test_drop_reasons_by_status(self):
+        AP = load("alias_pass_drop", "scripts/bank/alias-pass.py")
+        n = AP.misses.norm
+        own = {"BCPL": {n("BCPL")}, "BASIC": {n("BASIC")}}
+        owner_of = {n("BCPL"): "BCPL", n("BASIC"): "BASIC"}
+        args = lambda a: (a, "BCPL", own, owner_of, set(), {n(a): {"BCPL"}}, {"tst", "basic", "cat"})  # noqa: E731
+        long = "Basic Combined Programming Language"  # holds BASIC, another entry: was dropped (#14)
+        self.assertIsNone(AP.drop_reason(*args(long), approved=True))
+        self.assertIn("contains another entry", AP.drop_reason(*args(long), approved=False))
+        self.assertIsNone(AP.drop_reason(*args("TST"), approved=True))
+        self.assertEqual(AP.drop_reason(*args("TST"), approved=False), "a common English word")
+        self.assertEqual(AP.drop_reason(*args("cat"), approved=True), "a common English word")
+
+
+    def test_rejudge_re_asks_earlier_drops_and_refusals(self):
+        report = ("# Alias pass: x\n\n## Refused by the Sonnet guard\n\n- Plain | Plain Old Name: rarely used\n\n"
+                  "## Dropped by the checks\n\n- Swift | Swift BASIC Thing: contains another entry's name ('BASIC'): x\n"
+                  "- Swift | sw: shorter than 3 characters\n")
+        with Sandbox() as sb:
+            self.PROPOSED, self.SOURCES = {}, {}
+            sf = self.fake_sf({"Plain Old Name": ["yes", "former name"], "Swift BASIC Thing": ["no", "a sibling"]},
+                              after={"Plain Old Name": "accepted:Plain"})
+            _, text, report_out = self.alias_pass(sb, sf, rejudge=True, report=report)
+        self.assertIn("- Plain | Plain Old Name (auto)", text)
+        self.assertEqual(sorted(r["alias"] for r in self.guarded_rows), ["Plain Old Name", "Swift BASIC Thing"])
+        self.assertIn("- Plain: + Plain Old Name [earlier]", report_out)
+
+
+AS = load("alias_sources", "scripts/bank/alias-sources.py")
+
+
+class AliasSources(unittest.TestCase):
+    """GitHub #14: other names from the answer's own article (lead bold, redirects) and Wikidata, as candidates."""
+
+    LEAD = "<b>MicroVAX 78032</b> (otherwise known as the <b>DC333</b>) is a microprocessor developed by DEC."
+
+    def cache(self, **arts):
+        return {"articles": arts, "names": {}}
+
+    def art(self, title, lead="", redirects=None, wikidata=None, **kw):
+        return {"title": title, "missing": False, "lead": lead, "redirects": redirects or {}, "wikidata": wikidata or [],
+                "fetched": "2026-12-19", **kw}
+
+    def own(self, name, url_title, art):
+        return AS.own_article(name, [], "https://en.wikipedia.org/wiki/" + url_title.replace(" ", "_"),
+                              self.cache(**{url_title: art}))
+
+    def test_own_article_gate(self):
+        self.assertEqual(self.own("MicroVAX 78032", "MicroVAX 78032", self.art("MicroVAX 78032"))[1], "title")
+        self.assertEqual(self.own("SW26010", "Sunway SW26010", self.art("Sunway SW26010"))[1], "title holds the name")
+        # links that point at a parent article (~10% of bank/links): their names belong to something else
+        self.assertIsNone(self.own("LR35902", "Game Boy#Hardware", self.art("Game Boy"))[0])
+        self.assertIsNone(self.own("PureDarwin", "Darwin (operating system)", self.art("Darwin (operating system)"))[0])
+        self.assertIn("narrower", self.own("watchOS 1", "WatchOS", self.art("WatchOS"))[1])
+        self.assertIn("another subject", self.own("Qdrant", "Vector database", self.art("Vector database"))[1])
+        self.assertEqual(self.own("ACE", "Access Database Engine",
+                                  self.art("Access Database Engine", lead="the <b>ACE</b> engine"))[1],
+                         "named in bold in the lead")
+        self.assertIsNone(self.own("Mica", "Mica", self.art("Mica", disambiguation=True))[0])
+        # review of #14: whole words, not substrings ("dart" is in "dartmouthbasic")
+        self.assertIsNone(self.own("Dart", "Dartmouth BASIC", self.art("Dartmouth BASIC"))[0])
+        self.assertIsNone(self.own("Go", "Google", self.art("Google"))[0])
+
+    def test_a_name_no_title_can_hold_is_cached_as_no_article(self):
+        # review of #14: "C#" was skipped by fetch_names and never cached, so evidence() crashed the category
+        with mock.patch.object(AS, "query_all", lambda p: [{"_normalized": [], "_redirects": []}]), \
+                mock.patch.object(AS, "page_rcats", lambda titles: {}):
+            got = AS.fetch_names(["C#", "F#"])
+        self.assertEqual(AS.evidence("C#", {"names": got}), "no article")
+
+    def test_candidates_and_their_filters(self):
+        art = self.art("MicroVAX 78032", lead=self.LEAD, wikidata=["DC333", "MicroVAX 78032 Inc."],
+                       redirects={"DC333": [], "MicroVAX 78033": ["Redirects from related words"],
+                                  "Microvax 78032": ["Redirects from other capitalisations"],
+                                  "MicroVAX 78032 (chip)": [], "microvax78032.com": [], "MicroVAX 78032 II": [],
+                                  "uVAX 78032 chip": []})
+        with mock.patch.object(AS, "links_of", lambda cid: {"MicroVAX 78032": "https://en.wikipedia.org/wiki/MicroVAX_78032"}):
+            got, skipped = AS.candidates("x", [{"name": "MicroVAX 78032", "aliases": []}],
+                                         self.cache(**{"MicroVAX 78032": art}))
+        als = got["MicroVAX 78032"]
+        self.assertEqual(sorted(als), ["DC333", "uVAX 78032 chip"])
+        self.assertTrue(als["DC333"][0].startswith('lead: "MicroVAX 78032 (otherwise known as the DC333)'))
+        self.assertEqual(als["DC333"][1:], ["Wikidata alias", "Wikipedia redirect to 'MicroVAX 78032'"])
+        self.assertEqual(skipped, {})
+
+    def test_saves_merge_with_the_file_on_disk(self):
+        # 2026-12-19: two processes on one category each saved their own copy; the later save dropped the other's
+        # entries, and own_article raised on them.
+        with tempfile.TemporaryDirectory() as td, mock.patch.object(AS, "CACHE", pathlib.Path(td)):
+            AS.save("x", {"articles": {"A": {"title": "A"}}, "names": {}})
+            AS.save("x", {"articles": {"B": {"title": "B"}}, "names": {"n": {"to": None}}})
+            got = AS.load("x")
+        self.assertEqual(sorted(got["articles"]), ["A", "B"])
+        self.assertEqual(list(got["names"]), ["n"])
+
+    def test_evidence_reads_the_cache(self):
+        c = {"names": {"ReDoS": {"to": "ReDoS", "redirect": False, "disambiguation": False, "rcats": []},
+                       "Alice": {"to": "Alice", "redirect": False, "disambiguation": True, "rcats": []},
+                       "JPS": {"to": "Jump point search", "redirect": True, "disambiguation": False,
+                               "rcats": ["Redirects from initialisms"]},
+                       "Zork9": {"to": None, "redirect": False, "disambiguation": False, "rcats": []}}}
+        self.assertEqual(AS.evidence("ReDoS", c), 'article "ReDoS"')
+        self.assertEqual(AS.evidence("Alice", c), '"Alice" is a disambiguation page')
+        self.assertEqual(AS.evidence("JPS", c), 'redirects to "Jump point search" (Redirects from initialisms)')
+        self.assertEqual(AS.evidence("Zork9", c), "no article")
+        with self.assertRaises(KeyError):
+            AS.evidence("unseen", c)
+
 
 
 class AlignHybridsHelpers(unittest.TestCase):
