@@ -40,11 +40,11 @@ id: chatbot · domain: everyday-computing · status: approved
 - JARVIS (auto)
 
 ## Memory leak
-- Chai AI (auto)
+- Chai AI | Chai Research (auto)
 - Neuro-sama (auto)
 - CarynAI (auto)
 - Chai (auto)
-- Google Now (auto)
+- Google Now | Google Majel (auto)
 - My Friend Cayla | Cayla | Cayla doll (auto)
 - Qwen | Qwen Chat (auto)
 - True Knowledge (auto)
@@ -74,7 +74,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Lumo (auto)
 - Mya (auto)
 - Negobot | Lolita | Lolita chatbot (auto)
-- OpenAssistant (auto)
+- OpenAssistant | OASST (auto)
 - Speaktoit Assistant | Speaktoit (auto)
 - Tencent Yuanbao | Yuanbao | 腾讯元宝 (auto)
 - Ms. Dewey (auto)
