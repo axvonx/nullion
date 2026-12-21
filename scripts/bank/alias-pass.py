@@ -186,6 +186,11 @@ A line may say which other answer the game's typo correction sends the name to t
 is this answer's own, not a misspelling or a name of that other answer ("Android Q" is Android 10's codename, though
 it corrects to Android).
 RARITY_RULE
+Rare is not unconfirmed. A line with no "where found" is a model's memory, and one whose name has no Wikipedia
+article rests on your knowledge alone: say yes only when you know the name is used for exactly this thing. A plausible
+expansion, label or spelling you have not seen used is invented until known: answer no ("e-INR" for the digital rupee,
+a spelled-out "Markdown Code Snippet Formatter" for mdsf). A component it is built on and the company that runs it are
+other things (S2Container for Seasar2; America Online for the .aol domain).
 Reply with ONLY a JSON object mapping each line's id to [verdict, reason]: verdict "yes" or "no", reason under 15 words.
 {items}""".replace("RARITY_RULE", pipeline.ALIAS_RARE_OK)
 

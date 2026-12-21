@@ -3998,6 +3998,14 @@ class AliasPassApproved(unittest.TestCase):
         self.assertIn("- Echo-ish | Echoish Taken (auto)\n", text)
         self.assertNotIn("gives it to another answer today", report)
 
+    def test_the_guard_keeps_rare_apart_from_unconfirmed(self):
+        # GitHub #14, held-out sample 3: with the rarity rule alone the guard said yes to memory names it could not
+        # confirm (e-INR, an invented mdsf expansion) that the old guard refused. Rare stays fine; unconfirmed is a no.
+        AP = load("alias_pass_prompt", "scripts/bank/alias-pass.py")
+        self.assertIn(AP.pipeline.ALIAS_RARE_OK, AP.ALIAS_GUARD)
+        self.assertIn("Rare is not unconfirmed", AP.ALIAS_GUARD)
+        self.assertIn("invented until known", AP.ALIAS_GUARD)
+
     def test_a_promoted_line_gets_aliases_from_the_names_stage(self):
         # inbox-triage reruns the pipeline's aliases stage (alias-pass --bare-only) after promoting: an approved
         # category's newly promoted (auto) line, which has no alias yet, must come out with one.
