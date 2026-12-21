@@ -58,3 +58,14 @@ guard refused the first three in its own run. The guard now says rare is not unc
 
 Two required aliases in sample 4 were blocked because the bank holds the same thing twice: "Boost Software License" and
 "Boost Software License 1.0" (software-license), "802.11a" and "IEEE 802.11a" (ieee-802-standard).
+
+## The backfill and the redirect decision (2026-12-21)
+
+`alias-pass.py --rejudge` over 220 approved categories (payment-system left for later) wrote 11,121 aliases to 6,297
+`(auto)` entries. About half (5,840) were found only as a redirect.
+
+Hand check of 120 written aliases (Claude's labels): redirect-only ones about 8% clearly wrong (5 of 65), others
+about 4% (2 of 55). A rule making redirect-only names proposals was built and dropped: it would have removed about 11
+right aliases (SEQUEL, X.208, AT bus) for each wrong one, and a wrong alias mostly gives generous credit, while the
+after-write matcher check stops one from taking another answer's words (owner, 2026-12-21: keep them). The wrong kinds
+(the company, the family, a sibling, a related term) are GitHub #15.
