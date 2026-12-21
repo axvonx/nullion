@@ -123,6 +123,8 @@ export class Desk {
             .filter((e) => e.keys.length > 0),
           c.prompt,
           c.strip,
+          [],
+          c.lead,
         );
         const inbox = new Map<string, InboxHit[]>();
         for (const e of c.inbox) {

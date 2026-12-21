@@ -87,6 +87,7 @@ describe('reference links', () => {
     expect(promptSubject('Name an ODE solver')).toBe('ODE solver');
     expect(promptSubject('Name a programming language')).toBe('programming language');
     expect(promptSubject('Name a kind of bug.')).toBe('bug');
+    expect(promptSubject('Name a famous piece of malware (like WannaCry or Stuxnet)')).toBe('famous piece of malware');
     expect(promptSubject('Pick any sorting algorithm')).toBe('Pick any sorting algorithm');
   });
 

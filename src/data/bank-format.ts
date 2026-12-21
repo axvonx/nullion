@@ -11,6 +11,8 @@ import { TIERS, TIER_IDS, isTierId, type TierId } from '../core/tiers';
  *   > Accepts: any locking or mutual-exclusion primitive or protocol.     (optional, one or more lines)
  *   strip: method, solver              (optional) nouns a player may leave off this category's answers, on top of
  *                                      the prompt's own noun and the matcher's generic list (src/core/match.ts)
+ *   lead: windows nt, windows          (optional, after strip:) words a player may leave off the front of this
+ *                                      category's answers ("Vista", "3.5"); see CategoryIndex in src/core/match.ts
  *
  *   ## Off-by-one                      one section per tier, in the canonical order, each at most once
  *   - mutex
@@ -59,6 +61,8 @@ export interface BankCategory {
   accepts: string;
   /** Extra nouns a guess may drop off the end in this category (`strip:` header line), lowercase. */
   strip: string[];
+  /** Words a guess may drop off the front in this category (`lead:` header line), lowercase. */
+  lead: string[];
   entries: BankEntry[];
   inbox: InboxEntry[];
 }
@@ -113,6 +117,15 @@ export function parseBankFile(path: string, text: string): BankCategory {
       enforce(STRIP_RE.test(s), `${at()}: strip noun "${s}" must be lowercase words (e.g. "strip: method, solver")`);
       enforce(!strip.includes(s), `${at()}: strip noun "${s}" listed twice`);
       strip.push(s);
+    }
+    i++;
+  }
+  const lead: string[] = [];
+  if (next()?.startsWith('lead: ')) {
+    for (const s of lines[i]!.slice(6).split(',').map((x) => x.trim())) {
+      enforce(STRIP_RE.test(s), `${at()}: lead words "${s}" must be lowercase words (e.g. "lead: windows nt, windows")`);
+      enforce(!lead.includes(s), `${at()}: lead words "${s}" listed twice`);
+      lead.push(s);
     }
     i++;
   }
@@ -182,7 +195,7 @@ export function parseBankFile(path: string, text: string): BankCategory {
     // Works on my machine is optional (krillion leaves it out too): only the clever pick earns it (owner, 2026-11-29).
   }
 
-  return { id, prompt, domain: domain as Domain, status: status as Status, accepts: accepts.join(' '), strip, entries, inbox };
+  return { id, prompt, domain: domain as Domain, status: status as Status, accepts: accepts.join(' '), strip, lead, entries, inbox };
 }
 
 /** Serialise a category back to the canonical layout (used for generated drafts and round-trip tests). */
@@ -190,6 +203,7 @@ export function formatBankFile(c: BankCategory): string {
   const out = [`# ${c.prompt}`, `id: ${c.id} · domain: ${c.domain} · status: ${c.status}`];
   if (c.accepts) out.push(`> ${c.accepts}`);
   if (c.strip.length) out.push(`strip: ${c.strip.join(', ')}`);
+  if (c.lead.length) out.push(`lead: ${c.lead.join(', ')}`);
   for (const t of TIER_IDS) {
     const es = c.entries.filter((e) => e.tier === t);
     if (!es.length) continue;

@@ -114,6 +114,25 @@ describe('answer phrasings never land on the wrong answer (src/core/match.ts)', 
     // Every approved answer, matched once per phrasing: ~1.4s locally, 4-9s on a GitHub runner (it timed out at the
     // 5s default on a slow runner, 2026-12-02). The budget grows with the bank; the checks above stay exact.
   }, 30_000);
+
+  it('a Windows version answers without "Windows" (lead: line; owner playtest 2026-12-21, "3.5" was rejected)', async () => {
+    const { withBankStrip } = await import('./bank');
+    const q = BANK_QUESTIONS.find((x) => x.id === 'windows-version')!;
+    const set = buildAnswerSet('t', 't', await loadBankTerms([q.id]), withBankStrip([q]));
+    const name = (g: string) => {
+      const r = set.check(q.id, g);
+      return r.kind === 'accepted' ? r.entry.name : r.kind;
+    };
+    expect(name('3.5')).toBe('Windows NT 3.5');
+    expect(name('NT 3.5')).toBe('Windows NT 3.5');
+    expect(name('3.51')).toBe('Windows NT 3.51');
+    expect(name('3.1')).toBe('Windows 3.1');
+    expect(name('95')).toBe('Windows 95');
+    expect(name('2000')).toBe('Windows 2000');
+    expect(name('Vista')).toBe('Windows Vista');
+    expect(name('ME')).toBe('Windows Me');
+    expect(name('4.0')).toBe('Windows NT 4.0');
+  });
 });
 
 describe('bank file grammar', () => {
@@ -134,6 +153,16 @@ describe('bank file grammar', () => {
     expect(() => parse('strip: Method\n## Off-by-one\n- x\n')).toThrow(/lowercase words/);
     expect(() => parse('strip: method, method\n## Off-by-one\n- x\n')).toThrow(/listed twice/);
     expect(parseBankFile('t.md', formatBankFile(c)).strip).toEqual(['method', 'lock family']);
+  });
+
+  it("reads a category's lead: line after strip:, refuses a malformed one, and writes it back", () => {
+    const c = parse('> Any lock.\nstrip: method\nlead: windows nt, windows\n\n## Off-by-one\n- spinlock\n');
+    expect(c.lead).toEqual(['windows nt', 'windows']);
+    expect(parse('lead: windows\n## Off-by-one\n- x\n').lead).toEqual(['windows']);
+    expect(parse('## Off-by-one\n- spinlock\n').lead).toEqual([]);
+    expect(() => parse('lead: Windows\n## Off-by-one\n- x\n')).toThrow(/lowercase words/);
+    expect(() => parse('lead: windows, windows\n## Off-by-one\n- x\n')).toThrow(/listed twice/);
+    expect(parseBankFile('t.md', formatBankFile(c)).lead).toEqual(['windows nt', 'windows']);
   });
 
   it('ignores comments and blank lines; keeps names that contain # or parentheses', () => {

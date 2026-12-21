@@ -182,9 +182,13 @@ export function isSignificantFuzzyMatch(guess: string, res: Extract<CheckResult,
   return bestDist >= 2 || ratio >= 0.2;
 }
 
-/** "Name a type of lock" → "lock": what kind of thing the prompt asks for. Other phrasings are kept whole. */
+/**
+ * "Name a type of lock" → "lock": what kind of thing the prompt asks for. Other phrasings are kept whole. A trailing
+ * bracket is the prompt's examples or a limit, not its noun ("Name a famous piece of malware (like WannaCry or
+ * Stuxnet)" → "famous piece of malware").
+ */
 export function promptSubject(prompt: string): string {
-  const m = /^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?(.+?)[.?!]?$/i.exec(prompt.trim());
+  const m = /^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?(.+?)(?:\s*\([^()]*\))?[.?!]?$/i.exec(prompt.trim());
   return m ? m[1]! : prompt.trim();
 }
 
@@ -326,6 +330,13 @@ export class CategoryIndex {
   private guards = new Map<string, Uint8Array>();
   /** Known names a typo may never be corrected from (constructor's `refuse`). */
   private readonly refuse: ReadonlySet<string>;
+  /**
+   * Each entry's names with one of the category's lead words dropped off the front ("vista" for "Windows Vista",
+   * "35" for "Windows NT 3.5"), one map per round: leads of fewer words first, so "3.1" is Windows 3.1 before NT 3.1.
+   * Null: two entries shorten to it in the same round, so it is ambiguous. Never a typo base (owner playtest
+   * 2026-12-21: "3.5", "Vista", "95" were rejected for "Name a Windows version").
+   */
+  private byLead: Map<string, CategoryEntry | null>[] = [];
   /** Each name's word multiset (wordBag) -> the one entry that has it (null: two entries do, so order matters). */
   private byBag = new Map<string, CategoryEntry | null>();
 
@@ -340,6 +351,8 @@ export class CategoryIndex {
      * of SteamOS. Such a guess is rejected, never corrected, so it is logged as a miss (bank/near/<id>.json, GitHub #10).
      */
     refuse: readonly string[] = [],
+    /** Words a player may leave off the front of this category's answers (the bank file's `lead:` line). */
+    lead: readonly string[] = [],
   ) {
     this.refuse = new Set(refuse);
     const own = subjectTails(prompt);
@@ -376,6 +389,29 @@ export class CategoryIndex {
           this.byShort.set(k, prior === undefined || prior === e ? e : null);
         }
       }
+    }
+    // Lead words, by word count: a short form is kept at any length when it has a digit ("7" for Windows 7); else at
+    // two letters or more, and never a common two-letter word ("me"), which needs an alias.
+    const rounds = new Map<number, string[][]>();
+    for (const l of lead) {
+      const lw = l.split(/[\s-]+/);
+      rounds.set(lw.length, [...(rounds.get(lw.length) ?? []), lw]);
+    }
+    for (const [, leads] of [...rounds].sort((a, b) => a[0] - b[0])) {
+      const round = new Map<string, CategoryEntry | null>();
+      for (const e of entries) {
+        for (const form of e.forms ?? []) {
+          const ws = form.toLowerCase().trim().split(/[\s-]+/);
+          for (const lw of leads) {
+            if (ws.length <= lw.length || !lw.every((w, i) => ws[i] === w)) continue;
+            const k = normalize(ws.slice(lw.length).join(' '));
+            if (!(k.length >= 3 || /\p{N}/u.test(k) || (k.length === 2 && !WORDS_2.has(k))) || this.byKey.has(k)) continue;
+            const prior = round.get(k);
+            round.set(k, prior === undefined || prior === e ? e : null);
+          }
+        }
+      }
+      this.byLead.push(round);
     }
     // An entry claims its words and every set one word smaller, so names nested in another entry's words are
     // ambiguous too ("Kernighan–Lin" beside "Lin–Kernighan TSP": both claim "kernighan lin").
@@ -448,6 +484,21 @@ export class CategoryIndex {
       for (const f of round) {
         if (!this.byShort.has(f)) continue;
         const e = this.short(f);
+        if (e) hits.add(e);
+        else shared = true;
+      }
+      if (shared || hits.size > 1) return { kind: 'rejected', normalized: n };
+      if (hits.size === 1) return { kind: 'accepted', entry: [...hits][0]!, corrected: false };
+    }
+
+    // An answer's name without the category's lead words ("Vista" for "Windows Vista"): the first round that knows
+    // the guess decides, and a short form two answers share there is rejected, not guessed.
+    for (const round of this.byLead) {
+      const hits = new Set<CategoryEntry>();
+      let shared = false;
+      for (const f of [n, ...light]) {
+        if (!round.has(f)) continue;
+        const e = round.get(f);
         if (e) hits.add(e);
         else shared = true;
       }

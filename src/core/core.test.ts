@@ -433,6 +433,34 @@ describe('matching', () => {
       expect(r.kind === 'accepted' && r.entry.name).toBe('Hydra system');
     });
 
+    it("a category's lead words (the bank file's lead: line) drop off the front, fewest words first", () => {
+      const e = (name: string) => ({ name, tier: 'npe' as const, keys: [normalize(name)], forms: [name] });
+      const entries = [e('Windows Vista'), e('Windows 3.1'), e('Windows NT 3.1'), e('Windows NT 3.5'), e('Windows Me'), e('Windows 7')];
+      const plain = new CategoryIndex(entries, 'Name a Windows version');
+      expect(plain.check('vista').kind).toBe('rejected');
+      const win = new CategoryIndex(entries, 'Name a Windows version', [], [], ['windows', 'windows nt']);
+      const name = (g: string) => {
+        const r = win.check(g);
+        return r.kind === 'accepted' ? r.entry.name : r.kind;
+      };
+      expect(name('Vista')).toBe('Windows Vista');
+      expect(name('3.5')).toBe('Windows NT 3.5');
+      expect(name('NT 3.5')).toBe('Windows NT 3.5');
+      // "Windows" drops before "Windows NT": 3.1 is Windows 3.1, not NT 3.1.
+      expect(name('3.1')).toBe('Windows 3.1');
+      expect(name('7')).toBe('Windows 7');
+      // A common two-letter word is no short form; that one needs an alias.
+      expect(name('me')).toBe('rejected');
+      // Never a typo base: "vsta" stays a miss.
+      expect(name('vsta')).toBe('rejected');
+    });
+
+    it('two lead short forms at the same word count are ambiguous and rejected', () => {
+      const e = (name: string) => ({ name, tier: 'npe' as const, keys: [normalize(name)], forms: [name] });
+      const idx = new CategoryIndex([e('Windows NT 4.0'), e('Windows CE 4.0')], 'Name a Windows version', [], [], ['windows nt', 'windows ce']);
+      expect(idx.check('4.0').kind).toBe('rejected');
+    });
+
     it('two entries in the same round is ambiguous and rejected', () => {
       const amb = new CategoryIndex(
         [

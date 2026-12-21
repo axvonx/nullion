@@ -1,6 +1,7 @@
 # Name a Windows version
 id: windows-version · domain: everyday-computing · status: approved
 > Any released Microsoft Windows version by name, 1.0 to 11, including the NT, Server, CE and Mobile lines, plus cancelled projects (Longhorn, Cairo); build numbers, Insider/Canary/Dev channels, editions (Home, Pro) and service packs are not separate answers.
+lead: windows, windows nt
 
 ## Off-by-one
 - Windows 95 | Win95 (auto)
@@ -19,7 +20,7 @@ id: windows-version · domain: everyday-computing · status: approved
 ## Null pointer exception
 - Windows Mobile | WinMo | Windows Smartphone | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile (auto)
 - Windows 3.1 | Win3.1 | Windows for Workgroups 3.11 | Windows for Workgroups 3.1 (auto)
-- Windows Me | Windows Millennium Edition | WinME (auto)
+- Windows Me | Windows Millennium Edition | WinME | Me (auto)
 - Windows NT 4.0 | NT4 | WinNT4 | Windows NT 4.0 Server | Windows NT 4.0 Server, Enterprise Edition | Windows NT 4.0 Server Enterprise | Windows NT 4.0 Terminal Server Edition | Windows NT 4.0 Workstation (auto)
 - Windows 2000 | Win2K | W2K | Win2000 | Windows NT 5.0 (auto)
 - Windows Vista (auto)

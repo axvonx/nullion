@@ -190,17 +190,19 @@ export function categoryTerms(c: BankCategory): Term[] {
 
 const ACCEPTS_BY_ID = new Map<string, string>();
 const STRIP_BY_ID = new Map<string, readonly string[]>();
+const LEAD_BY_ID = new Map<string, readonly string[]>();
 
 /**
- * Questions with their categories' `strip:` nouns, for buildAnswerSet. Questions are made from bank/index.md before
+ * Questions with their categories' `strip:` nouns and `lead:` words, for buildAnswerSet. Questions are made from bank/index.md before
  * the files load, so this runs after loadBankTerms; a question whose category did not load is a bug.
  */
 export function withBankStrip(qs: readonly Question[]): Question[] {
   return qs.map((q) => {
     const strip = STRIP_BY_ID.get(q.id);
     enforce(strip, `bank: ${q.id} is not loaded (call loadBankTerms first)`);
+    const lead = LEAD_BY_ID.get(q.id)!;
     const refuse = NEAR?.[q.id];
-    return { ...q, ...(strip.length ? { strip } : {}), ...(refuse ? { refuse } : {}) };
+    return { ...q, ...(strip.length ? { strip } : {}), ...(lead.length ? { lead } : {}), ...(refuse ? { refuse } : {}) };
   });
 }
 
@@ -281,6 +283,7 @@ export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
       HINT_BY_ID.set(c.id, safeHint(c.accepts, c.entries));
     }
     STRIP_BY_ID.set(c.id, c.strip);
+    LEAD_BY_ID.set(c.id, c.lead);
   }
   await Promise.all(
     unique.map(async (id) => {
