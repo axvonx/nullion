@@ -281,6 +281,8 @@ REFS: dict[str, tuple[str, str]] = {
     "awesome-dependency-injection.txt": GITHUB_AWESOME,
     "github-topic-dependency-injection.txt": S("GitHub Topics", "https://github.com/topics"),
     "x86-sdm-index.tsv": S("Intel SDM", "https://www.felixcloutier.com/x86/"),
+    "os-family-tree/names.txt": S("Eylenburg's OS family tree (CC BY-SA 4.0)", "https://eylenburg.github.io/os_familytree.htm"),
+    "sdk-api/functions.tsv": MS_DOCS,
     "dblp-venues.tsv": S("dblp", "https://dblp.org"),  # scripts/derive-dblp-venues.py
 }
 REF_PREFIXES = {
@@ -437,6 +439,11 @@ def category_lines(p, cid: str) -> list[tuple[str, str]]:
         if not idx.is_file():
             raise SourceError(f"x86-instruction: {idx} is missing (python3 -I scripts/fetch-references.py x86-sdm)")
         lines += [("refs/x86-sdm-index.tsv (registry lines)", l.split("\t")[1]) for l in idx.read_text().splitlines() if l.count("\t") >= 1]
+    if cid == "operating-system":  # os-tree.py's import: its names went through triage, which keeps no batch lines
+        tree = pathlib.Path("~/nullion-corpora/refs/os-family-tree/names.txt").expanduser()
+        if not tree.is_file():
+            raise SourceError(f"operating-system: {tree} is missing (python3 -I scripts/bank/os-tree.py)")
+        lines += [("refs/os-family-tree/names.txt (registry lines)", l) for l in tree.read_text().splitlines()]
     return lines
 
 
