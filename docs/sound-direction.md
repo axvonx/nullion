@@ -44,7 +44,7 @@ layer by ear in the game.
 
 ## Layer cards
 
-The 17 layers accepted on 2026-12-21. What moves was checked against the accepted scenes' code by the visuals session
+The 23 layers accepted by the end of 2026-12-21. What moves was checked against the accepted scenes' code by the visuals session
 (2026-12-21); nobody has yet judged it running in the game. Materials and rooms are a
 first reading. References are named in the last section (`lab:` = round 11, `fs:` = Freesound). They were chosen by title,
 measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones yet.
@@ -64,6 +64,16 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 - **Sources:** `fs:flag`; `lab:chime-garden` for loose, uneven spacing.
 - **Avoid:** the fountain, which stands still in this scene; a clock-tower bell (Userspace has the bell).
 
+### Application: the cable-car plaza in summer
+- **Materials and room:** timber, enamel, brass, marble, iron cable, cloth awnings. Open air, softened by grass: no
+  reverb.
+- **Moves → sounds:** a cabin swinging round the bullwheel at the end of its line (a soft clunk as it takes the turn; a
+  lap is 21–27 s); the dock cabin's sway (a rare hanger creak). The flags ripple all the time: silent, or a rare flutter.
+- **Sources:** `fs:cable` for the pitch of the line; `lab:wii-press` for a round, friendly tone in the critters;
+  `fs:flag`.
+- **Avoid:** the old desktop pops and notification noises (owner, 2026-12-17: "kind of strange", with no visible
+  source); a motor bed.
+
 ### Bytecode: the Jacquard mill
 - **Materials and room:** timber loom, brick, iron, plank, glass, punched card. A tall daylit hall, open to the river.
 - **Moves → sounds:** the card chain stepping every 1.8 s, a half-second move and a rest (a wooden clack, the layer's
@@ -78,6 +88,13 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 - **Sources:** `fs:sizzle`; `fs:furnace` (nearly all below 120 Hz, so it needs a higher voice to be heard on a
   laptop); `lab:stove-pop`.
 - **Avoid:** hiss at the start of every pour: this is the layer most likely to turn harsh.
+
+### Runtime: the sorting house
+- **Materials and room:** timber, zinc, riveted iron, ore. A long hall open on one side: some echo, never boomy.
+- **Moves → sounds:** a lump of waste dropping into the bright hole (a stone knock that falls away). One falls every
+  1.1 s, so only some sound. The belt, the ore riding it and the river never pause: silent.
+- **Sources:** `lab:marble` for uneven knocks on timber; `fs:rocks` for the weight.
+- **Avoid:** a knock for every lump; the Scheduler's heavy rockfall, which is a deeper layer's sound.
 
 ### Libraries: the long room
 - **Materials and room:** leather, paper, old boards, brass. Long and plastered, hushed by books.
@@ -101,12 +118,26 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 - **Sources:** `fs:mine-gate` (real mine lift doors at Wieliczka); `lab:lever-frame`; `fs:freight-lift`.
 - **Avoid:** sounding every part of a 6 s loop: choose the gate and the landing.
 
+### Virtual file system: the station with three drifts
+- **Materials and room:** brick, sandstone, riveted steel, plate floor. A hall with three tunnels off it.
+- **Moves → sounds:** a request token passing into a drift (a small tap, its room changing with the drift it takes).
+  Runs last 20 s, staggered. The cage's bob and the lamps' swing may creak, rarely.
+- **Sources:** `lab:strowger` for a call finding its line; `lab:nave` for how a small sound opens into a big space.
+- **Avoid:** train or points noises: nothing rolls on the rails and the points do not move.
+
 ### Memory management: the ballast hold
 - **Materials and room:** wet plate, timber, water. A low steel hold: a short metallic ring.
 - **Moves → sounds:** the pump beam at each end of its rock (a stroke, on a 7 s period). The tank levels move slowly over
   24 s and the inlet runs all the time: both silent. The hull is still, so it does not creak.
 - **Sources:** `fs:hand-pump`; `fs:pour` for the wet end of the stroke.
 - **Avoid:** sonar pings; a constant stream.
+
+### Block layer: the loading pocket
+- **Materials and room:** stone, steel, concrete, copper. A concrete hall, with a tighter ring inside the hopper.
+- **Moves → sounds:** an 18 s loop: three chutes, 4 s apart, each drop three rocks into the skip (a short tumble,
+  higher as the pile grows); then the skip leaves full (one heavy haul and a clank). Queue, then batch, heard.
+- **Sources:** `fs:rocks`; `fs:wagon` for the skip taking the load; `lab:lever-frame` for a gate.
+- **Avoid:** sounding like the Scheduler below it: this one gathers and leaves, that one repeats evenly.
 
 ### Scheduler: the rotary tipple
 - **Materials and room:** heavy steel, stone, chute. A concrete hall: hard and medium-long.
@@ -131,6 +162,13 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 - **Sources:** `lab:vault-door` (clank under 3 kHz, rings about 1 s, latch follows); `lab:relay-click` for the small
   parts; round 11's "Bank vault" direction.
 - **Avoid:** the POST beep as the layer's voice; the slam as a routine sound (nothing slams).
+
+### Virtual devices: the puppet stage in the hold
+- **Materials and room:** plank, painted wood, cloth, string, a little brass. A small wooden hold: close and dry.
+- **Moves → sounds:** the trolleys' four 1.1 s moves in each 12 s loop (a wooden slide and stop), then the puppets' limbs
+  settling after it (a loose, light clatter). Each fake device answers in wood, not in its real voice.
+- **Sources:** `lab:marble` for hollow wood; `lab:windup` for the small mechanism; `lab:loom-beat` for a loose cluster.
+- **Avoid:** real disk and network noises: the joke is that these devices are puppets.
 
 ### Ring −1: the guest hall under the crane
 - **Materials and room:** concrete, tile, water, cable. The largest built hall: a long, cool tail.
@@ -173,11 +211,17 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 - **Sources:** `lab:jar-bell` then `lab:jar-vacuum` (the same bell with the air gone, 22 dB quieter); `fs:bowl`.
 - **Avoid:** sci-fi sweeps; reverb.
 
+### Landauer: the black hole
+- **Materials and room:** chain, silt, glowing plasma. No room: a dry sound that nothing answers.
+- **Moves → sounds:** the digit landing on the disk every 3.6 s (one tiny warm tick: the heat of a forgotten bit); the
+  chain paying out (a single link, rarely).
+- **Sources:** `lab:stove-pop` for a small hot pop; `lab:jar-vacuum` for a sound with its air gone.
+- **Avoid:** a rumble or whoosh for the hole. The finale's score happens here and must not be spent early.
+
 ## Layers still waiting for a card
 
-Not accepted on 2026-12-21: Application, Runtime, Linker, Kernel, Virtual file system, Block layer, Interrupts,
-Drivers, Virtual devices, Extended page tables, Ring −3, MINIX user, MINIX kernel, Microcode, Microarchitecture,
-Lithography, Landauer. Each gets a card once accepted. Known already: Ring −3 is an underground sea with a lighthouse in
+Not accepted on 2026-12-21: Linker, Kernel, Interrupts, Drivers, Extended page tables, Ring −3, MINIX user, MINIX
+kernel, Microcode, Microarchitecture, Lithography. Each gets a card once accepted. Known already: Ring −3 is an underground sea with a lighthouse in
 the current draft, while the engine gives that layer no reverb at all, so its room has to change with it.
 
 ## Research: agents and sound (2026-12-21)
