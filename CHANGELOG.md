@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The Landauer black hole's disk now turns the same way as the bodies orbiting it in the finale, so its brighter side is the side coming toward you (it turned backwards and counter to them). (patch)
+
 ## 0.27.0-alpha — 2026-12-21
 
 - A category can let players drop leading words (`lead:` line in its bank file): "Name a Windows version" now takes "Vista", "95", "3.5" and "NT 4.0" without "Windows" (owner playtest: "3.5" was rejected). A prompt's trailing bracket of examples is no longer read as its noun. (minor)

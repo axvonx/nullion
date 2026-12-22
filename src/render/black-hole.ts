@@ -37,10 +37,14 @@ export const DISK: readonly DiskParticle[] = (() => {
   return Array.from({ length: 900 }, () => ({ f: Math.pow(rnd(), 1.6), a: rnd() * Math.PI * 2 }));
 })();
 
-/** A particle's radius (scene px, before tilt) and angle at disk phase `phase` (Keplerian: inner turns faster). */
+/**
+ * A particle's radius (scene px, before tilt) and angle at disk phase `phase` (Keplerian: inner turns faster). The angle
+ * falls with phase, the way the finale's bodies orbit (`singularity-orbit.ts`, `a0 - t·ω`): the disk's left side then
+ * turns toward the viewer, and it is the side drawn brighter (Doppler beaming).
+ */
 export function diskPoint(p: DiskParticle, R: number, phase: number): { r: number; a: number } {
   const r = R * (HOLE.diskIn + (HOLE.diskOut - HOLE.diskIn) * p.f);
-  return { r, a: p.a + phase * Math.pow((R * HOLE.diskIn) / r, 1.5) };
+  return { r, a: p.a - phase * Math.pow((R * HOLE.diskIn) / r, 1.5) };
 }
 
 /** Where the finale puts a world object this frame: its centre (scene px), turn, scale and opacity. */
