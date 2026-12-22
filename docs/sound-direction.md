@@ -23,7 +23,10 @@ Drafted by Claude from the owner's decisions; each names the one it comes from.
    game's own voices; a plain recording is "too realistic to be played alongside the pixel artwork" (owner,
    2026-12-18).
 5. **Quiet until something happens.** No drones, nothing jarring. Steady sources (water, wind, fire, motors) sound
-   only at their separate moments: a gust, a bucket, a flare.
+   only at their separate moments: a gust, a pour, a flare.
+
+**Steady motion is not a moment.** Most accepted scenes move without pausing. A steady thing is silent, or sounds on
+some of its turning points; if a layer needs a clear moment, ask the visuals for one.
 
 ## How a layer gets its sound
 
@@ -41,34 +44,37 @@ layer by ear in the game.
 
 ## Layer cards
 
-The 17 layers accepted on 2026-12-21. Place and motion were read from the scene files' cards, motion notes and code,
-not from watching them run; **the visuals session confirms them** before design starts. Materials and rooms are a
+The 17 layers accepted on 2026-12-21. What moves was checked against the accepted scenes' code by the visuals session
+(2026-12-21); nobody has yet judged it running in the game. Materials and rooms are a
 first reading. References are named in the last section (`lab:` = round 11, `fs:` = Freesound). They were chosen by title,
 measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones yet.
 
 ### Internet: a relay hut on a snow ridge above the clouds
 - **Materials and room:** snow, slate, painted iron, taut cable. Open air: no reverb, only distance.
-- **Moves → sounds:** anemometer cups (a light tick per turn, in gusts); pennants (a cloth snap); packets reaching a
-  pylon (a small ping in the cable).
+- **Moves → sounds:** the anemometer cups (a light tick on some turns; they spin steadily, about 0.8 turns a
+  second); the pennants (a soft flutter, now and then). Packets cross the cables without stopping: a ping needs a
+  pylon that reacts.
 - **Sources:** `fs:wind` for how a gust swells near one whistling pitch; `fs:flag`; `fs:cable`.
 - **Avoid:** a wind bed; modem and radio clichés.
 
 ### Browser: a mountain town on market day
 - **Materials and room:** plaster, timber, canvas, cobbles. A small square: short, bright reflections.
-- **Moves → sounds:** the funicular arriving (a soft clunk); bunting (a flutter); a prop or critter at the stalls.
-- **Sources:** `fs:flag`; `fs:funicular`; `lab:chime-garden` for loose, uneven spacing.
-- **Avoid:** the fountain as constant water; a clock-tower bell (Userspace has the bell).
+- **Moves → sounds:** the bunting (a soft flutter, now and then); a prop or critter at the stalls. The accepted shot
+  shows no funicular.
+- **Sources:** `fs:flag`; `lab:chime-garden` for loose, uneven spacing.
+- **Avoid:** the fountain, which stands still in this scene; a clock-tower bell (Userspace has the bell).
 
 ### Bytecode: the Jacquard mill
-- **Materials and room:** timber loom, iron, cloth, punched card. A tall brick hall softened by cloth.
-- **Moves → sounds:** the card chain stepping (a wooden clack, the layer's pulse); a water-wheel bucket spilling.
-- **Sources:** `lab:loom-beat`; `lab:power-loom`; `fs:water-wheel`.
+- **Materials and room:** timber loom, brick, iron, plank, glass, punched card. A tall daylit hall, open to the river.
+- **Moves → sounds:** the card chain stepping every 1.8 s, a half-second move and a rest (a wooden clack, the layer's
+  pulse). The water wheel turns steadily and stays silent.
+- **Sources:** `lab:loom-beat`; `lab:power-loom`.
 - **Avoid:** the full weaving-shed roar (`lab:weave-shed`): hundreds of looms blur into noise.
 
 ### JIT compiler: the foundry
 - **Materials and room:** sand, brick, iron, molten metal. A big hall with an open door.
-- **Moves → sounds:** the crucible tipping into each flask (a pour with a short sizzle); a token reaching a flask (a
-  hot tick). The furnace may hum if it visibly flares.
+- **Moves → sounds:** every 10 s the crucible travels to the next flask, tips and pours for about 5 s (a pour with a
+  short sizzle at its start). The furnace flickers all the time, so it may hum. The floor tokens never arrive: silent.
 - **Sources:** `fs:sizzle`; `fs:furnace` (nearly all below 120 Hz, so it needs a higher voice to be heard on a
   laptop); `lab:stove-pop`.
 - **Avoid:** hiss at the start of every pour: this is the layer most likely to turn harsh.
@@ -82,8 +88,8 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 
 ### OS userspace: the avenue at night, under the elevated train
 - **Materials and room:** brick, plate glass, riveted steel. A street canyon with a slap off the far wall.
-- **Moves → sounds:** the train passing (wheels over joints, on its 30 s loop); the spire's aircraft light (silent: a
-  blinking light has no sound).
+- **Moves → sounds:** the train passing (wheels over joints, on its 30 s loop). The beacon and the fading windows are
+  silent: a light has no sound.
 - **Sources:** `fs:train-pass`; `lab:metro-chime`; `lab:city-hall` for one far strike, if something visible strikes.
 - **Avoid:** traffic and crowd beds; neon buzz as a drone.
 
@@ -97,29 +103,29 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 
 ### Memory management: the ballast hold
 - **Materials and room:** wet plate, timber, water. A low steel hold: a short metallic ring.
-- **Moves → sounds:** the pump beam's stroke (7 s period); the hull settling with the light; water landing in tank 1.
-- **Sources:** `fs:hand-pump`; `fs:hull-creak`; `fs:pour`.
+- **Moves → sounds:** the pump beam at each end of its rock (a stroke, on a 7 s period). The tank levels move slowly over
+  24 s and the inlet runs all the time: both silent. The hull is still, so it does not creak.
+- **Sources:** `fs:hand-pump`; `fs:pour` for the wet end of the stroke.
 - **Avoid:** sonar pings; a constant stream.
 
 ### Scheduler: the rotary tipple
 - **Materials and room:** heavy steel, stone, chute. A concrete hall: hard and medium-long.
-- **Moves → sounds:** every 4 s the wheel turns a step (a coupling clank) and the lowest car tips (rocks down the
-  chute). This is the layer's clock.
+- **Moves → sounds:** a 4 s step: the lowest car tips and rocks fall for about 3 s (rocks down the chute), then the wheel
+  turns a sixth in the last second (a coupling clank). This is the layer's clock. The belt runs on, silent.
 - **Sources:** `fs:wagon`; `fs:rocks`; `lab:strowger` for an exact mechanical step.
 - **Avoid:** full weight every 4 s: repetition is what the harsh gate is strictest about.
 
 ### PCI Express: the switch wall
 - **Materials and room:** plated steel, pipe, a wet gutter. A narrow gallery, sounds close to the wall.
-- **Moves → sounds:** a float entering the valve and leaving by an outlet (a thump, then a softer one panned to its
-  pipe); the handwheel (a rare squeak).
-- **Sources:** `lab:tube-post` (rush, dead stop, thump); `fs:tap-squeak`.
+- **Moves → sounds:** a float passing into the valve or out to a hatch (a soft thump, panned to its pipe); there is no
+  pause to mark it, so only some sound. The handwheel turns steadily, about 35 s a turn: silent.
+- **Sources:** `lab:tube-post` (rush, dead stop, thump).
 - **Avoid:** the air rush as a bed.
 
 ### Firmware: the vault door (the pilot)
 - **Materials and room:** brushed steel, plate, deposit boxes. A long, hard aisle, caged lamp overhead.
-- **Moves → sounds:** the handwheel turning a third of a turn in about 5 s, resting, then turning back, in a 16 s loop (a low
-  ratchet, then a seated clunk);
-  the lamp swinging on its rod (a rare small creak). In the accepted version the bolts do not move, so a bolt throw
+- **Moves → sounds:** the handwheel turning a third of a turn in about 5 s, resting, then turning back, in a 16 s
+  loop (a low ratchet, then a seated clunk); the lamp swinging on its rod (a rare small creak). In the accepted version the bolts do not move, so a bolt throw
   has no visible cause until the scene moves them.
 - **Two directions:** *close steel* (dry, at the door) and *the aisle* (the same parts answered by the boxes).
 - **Sources:** `lab:vault-door` (clank under 3 kHz, rings about 1 s, latch follows); `lab:relay-click` for the small
@@ -128,41 +134,42 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 
 ### Ring −1: the guest hall under the crane
 - **Materials and room:** concrete, tile, water, cable. The largest built hall: a long, cool tail.
-- **Moves → sounds:** the crane (a motor's start and stop, if it visibly pauses); the model train (tiny clicks); the
-  mirrored pair of wisps, one call answered by its twin.
-- **Sources:** `fs:crane-motor`; `lab:mirror-flutter` for the answer; `lab:pinball-chime` for something small and
-  bright in a big room.
+- **Moves → sounds:** the model train (tiny clicks, on an 18 s lap); the mirrored pair of wisps, one call answered by its
+  twin. The crane drifts and never stops or starts, so it is silent, as are the dish, lamps and packets.
+- **Sources:** `lab:mirror-flutter` for the answer; `lab:pinball-chime` for something small and bright in a big room.
 - **Avoid:** a running motor bed; every guest sounding at once.
 
 ### Ring −2: the stopped clock
-- **Silence, on purpose.** Time has stopped and only dust moves; the engine already keeps this layer silent.
-- **Sources:** the locked rule in sound.md; the scene's own rule, "nothing in the room moves but the dust".
+- **Silence, on purpose.** Time has stopped: only the dust drifts and the two niche lanterns breathe. The
+  engine already keeps this layer silent.
+- **Sources:** the locked rule in sound.md; the scene's own rule that time has stopped.
 - **Avoid:** adding a tick because there is a clock. The silence is the effect.
 
 ### SMRAM: the ship buried in the mountain
 - **Materials and room:** oak, wet rock, iron, treasure boxes. A small sealed chamber: very short, very close.
-- **Moves → sounds:** the lamp's sway (the hull timbers creak with it). The veins' slow pulse may hum.
-- **Sources:** `fs:hull-creak`; `fs:cave-drip` for the room only; `lab:jar-vacuum` for sound shut behind something.
+- **Moves → sounds:** the vein lights pulse (about 4 s and 5 s), so the ore may hum, very low in level. The lamp sways on
+  about 7 s (a tiny squeak of its hook, rarely). The hull is still, so the timbers do not creak.
+- **Sources:** `lab:jar-vacuum` for sound shut behind something; `fs:tap-squeak`, lowered; `fs:cave-drip` for the room only.
 - **Avoid:** the hanging ship's bell and the chained door, which do not move; drips with no visible water.
 
 ### Logic gates: the sluice floor
 - **Materials and room:** stone, water, quartz. Seen from above: dry, small and exact.
-- **Moves → sounds:** floats reaching a gate (a stone tap); the clock wheel's quarter turn, once in a 40 s round (the
-  layer's one big moment: pawl, stone, then water).
+- **Moves → sounds:** the clock wheel's quarter turn, once in a 40 s round and 1.4 s long (the layer's one big moment:
+  pawl, stone, then water); a float coming to rest at a gate (a stone tap, for some).
 - **Sources:** `lab:strowger-step`; `fs:stone-slide`; `fs:quartz-ping`.
 - **Avoid:** running water; a sound for every float.
 
 ### CMOS: the inverter in the quarry face
 - **Materials and room:** cut stone, copper, quartz. An open bench under rock: a hard single echo.
-- **Moves → sounds:** every 4 s the input flips: one side charges (a rising glassy ping), the other goes dark (a dull
-  thunk).
+- **Moves → sounds:** every 4 s the input flips over half a second: one side charges (a rising glassy ping), glints cross
+  the channel, and the other side fades (a dull thunk, soft because it fades and does not snap).
 - **Sources:** `fs:contactor`; `fs:quartz-ping`.
 - **Avoid:** electric zaps; the same weight as the Scheduler, which also moves every 4 s.
 
 ### Band gap: through the stone
 - **Materials and room:** light, dark stone, void. No room at all: nothing returns.
-- **Moves → sounds:** a ring leaving the bright particle (one soft tone); the same tone past the stone, much weaker
-  and duller. The barrier is heard as what it removes.
+- **Moves → sounds:** rings leave the bright particle every 2.4 s (one soft tone, on some of them); the same tone past the
+  stone, much weaker and duller. The barrier is heard as what it removes.
 - **Sources:** `lab:jar-bell` then `lab:jar-vacuum` (the same bell with the air gone, 22 dB quieter); `fs:bowl`.
 - **Avoid:** sci-fi sweeps; reverb.
 
@@ -199,8 +206,6 @@ YouTube clips are reference only and never ship.
 | wind | [Wind_Arctic_Storm_Breeze-013.wav](https://freesound.org/s/407024/) | EricsSoundschmiede | CC0 | swells around one pitch near 1.4 kHz |
 | flag | [flag_flap_1.wav](https://freesound.org/s/386794/) | RichieMcMullen | CC0 | separate snaps, 40–150 ms apart |
 | cable | [SF cablecar cable.wav](https://freesound.org/s/136628/) | mgalloway | CC BY 3.0 | steady hum near 350 Hz: take the pitch, not the length |
-| funicular | [21_08_08-12_02-Fonicular Montjuic.mp3](https://freesound.org/s/66605/) | susoooo | CC BY 4.0 | steady rolling rumble |
-| water-wheel | [Water Wheel](https://freesound.org/s/202764/) | morturn | CC BY 3.0 | steady rush: one spill at a time |
 | furnace | [Furnace noise in action](https://freesound.org/s/500715/) | simoneyoh3998 | CC BY 3.0 | almost all below 120 Hz |
 | sizzle | [Sizzle 2](https://freesound.org/s/711622/) | josh.stovall | CC0 | bright hiss that fades over about 4 s |
 | floor-creak | [Creaking Wooden Floor [7]](https://freesound.org/s/646691/) | SoundDesignForYou | CC0 | low creak in two short bursts |
@@ -208,12 +213,10 @@ YouTube clips are reference only and never ship.
 | mine-gate | [wieliczka_mine_lift_doors.wav](https://freesound.org/s/868295/) | Mihacappy | CC0 | separate noisy clatters, under 0.25 s each |
 | freight-lift | [Old Freight Elevator.wav](https://freesound.org/s/74411/) | Ishpike | CC BY 4.0 | tonal groan near 400 Hz, about 1 s |
 | hand-pump | [Old hand pump 2](https://freesound.org/s/815125/) | AudioPapkin | CC0 | squeak and rush per stroke |
-| hull-creak | [shipcreaks1.wav](https://freesound.org/s/113361/) | deleted_user_1371021 | CC0 | low groan near 320 Hz, about 1 s |
 | pour | [Water, Pouring, A.wav](https://freesound.org/s/421184/) | InspectorJ | CC BY 4.0 | bright splash that settles in 0.8 s |
 | wagon | [Rail Cars Slam Hard and Couple Together Air Released](https://freesound.org/s/750751/) | WeenyBeany | CC BY 4.0 | heavy slam near 100 Hz, about 1.2 s |
 | rocks | [rock_falling_impact_sound_02_01082026](https://freesound.org/s/841523/) | Artninja | CC BY 4.0 | three falls, each under 1.5 s |
 | tap-squeak | [Squeaky Outdoor Tap](https://freesound.org/s/641598/) | iainmccurdy | CC BY 4.0 | gliding squeaks near 5 kHz: lower them |
-| crane-motor | [SFX Electric Actuator 2.mp3](https://freesound.org/s/683807/) | mpuffenbarger | CC0 | constant whine: use its start and stop |
 | cave-drip | [Water dripping in cave](https://freesound.org/s/240607/) | lebaston100 | CC BY 4.0 | single drops near 1.1 kHz with a room tail |
 | stone-slide | [Stone Sliding](https://freesound.org/s/743262/) | qubodup | CC0 | gritty, 0.4 s |
 | contactor | [kontaktorok.wav](https://freesound.org/s/644035/) | Szntndr | CC0 | repeated double clacks |
