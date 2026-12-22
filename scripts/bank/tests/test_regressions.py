@@ -4585,3 +4585,12 @@ class FindsReachTheJudges(unittest.TestCase):
             found, notes = self.GF.lists(runs)
         self.assertEqual({c: list(v) for c, v in found.items()}, {"lock": ["new"]})
         self.assertEqual(len(notes), 2)
+
+
+class SyscallTables(unittest.TestCase):
+    ST = load("syscall_tables", "scripts/bank/syscall-tables.py")
+
+    def test_rows_without_placeholders(self):
+        text = ("# <number> <abi> <name> <entry point>\n0\tcommon\tosf_syscall\talpha_syscall_zero\n17\tn64\treserved17\t\tsys_ni\n"
+                "137\tcommon\tafs_syscall\n6  o32  close  sys_close\n")
+        self.assertEqual(self.ST.names(text), ["osf_syscall", "afs_syscall", "close"])
