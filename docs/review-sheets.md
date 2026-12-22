@@ -2,8 +2,10 @@
 
 A review sheet is a Markdown checklist that puts a batch of owner decisions in front of the owner at once: new
 categories, picks, merges. `REVIEW.md` is the index: it lists the open sheets, most important first. The sheets
-themselves are the `REVIEW-*.md` files in the repo root (untracked, temporary: deleted or regenerated once their
-decisions are applied). This format is a work in progress; change it when a round shows something works better.
+themselves are the `REVIEW-*.md` files in the repo root. They are tracked in git (owner, 2026-12-21), because the ticks
+and `owner:` lines are decisions: commit a sheet when it is created, after the owner has worked through it, and before
+a script regenerates it. They are temporary: a finished sheet moves to `design/<area>/`. This format is a work in
+progress; change it when a round shows something works better.
 
 ## Rules
 

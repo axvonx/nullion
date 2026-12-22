@@ -1,0 +1,854 @@
+# Prompt chips: the scope as in / out rules (draft, 2026-12-14)
+
+Owner, 2026-12-14 (Lavish `friendlier-prompt`): the subtitle, hint and sources line become one row of at most four chips (✓ counts, ✗ doesn't) and a sources badge. Sonnet drafted each from the prompt, its shipped subtitle and its Accepts line with the bracketed examples removed, told to write rules, never names. Every 1-4 word phrase of every chip was checked against the bank: a ✓ that names an answer deeper than Null pointer, or an ✗ that rules out any accepted answer, is under needs you.
+
+**Totals.** 222 approved prompts; 6 need you, 216 are Claude's call (ticked).
+
+**Ranking.** Soonest next play date first (`bank/schedule.md`): those are the chips players meet first. Prompts not on the schedule come last.
+
+**How to hand it back.** Ticked = ship these chips. Untick to keep today's subtitle for that prompt; write your own as `owner: ✓ a · ✗ b` (at most four). Then tell Claude: it runs `python3 -I scripts/bank/chips.py ship` and commits `bank/chips.json`.
+
+## 1. Needs you: a chip names an answer, or no draft
+
+- [ ] **1. Name a systemd unit directive** · `systemd-directive` · next played 2026-12-18
+  - chips: ✗ unit names · ✗ systemctl commands
+  - from: subtitle "(none)"; scope "Any setting name documented in systemd.exec, systemd.service, systemd.unit or related systemd.* manual pages for unit files."
+  - needs you: ✗ unit names: rules out Unit, which the bank accepts (Null pointer exception)
+- [ ] **2. Name a stream processing system** · `stream-processing-system` · next played 2026-12-20
+  - chips: ✓ research systems count · ✗ batch-only frameworks
+  - from: subtitle "Data-processing software, not video streaming or a message broker"; scope "Any named system or framework for continuous processing of unbounded data streams, research or production."
+  - needs you: ✓ research systems count: names System S, a Heisenbug answer
+- [ ] **3. Name a top-level domain** · `top-level-domain` · next played 2026-12-21
+  - chips: ✓ country codes count · ✗ second-level like co.uk · ✗ file extensions
+  - from: subtitle "(none)"; scope "Any top-level domain in the DNS root zone, past or present; second-level domains are out."
+  - needs you: ✓ country codes count: names .country, a Heisenbug answer
+  - needs you: ✓ country codes count: names .codes, a Race condition answer
+- [ ] **4. Name a map app or GIS program** · `map-software` · next played 2026-12-25
+  - chips: ✓ libraries count · ✗ apps with a map
+  - from: subtitle "Programs and libraries, not map data files or single maps"; scope "Any named map, navigation, GIS, geodata or mapping-library program or project, from Google Maps to GDAL to historical GRASS, but not data files, single maps or apps that merely include a map."
+  - needs you: ✗ apps with a map: rules out AutoNavi, which the bank accepts (Memory leak)
+- [ ] **5. Name a logging library** · `logging-library` · next played 2026-12-27
+  - chips: ✗ log analysis tools
+  - from: subtitle "(none)"; scope "Any named published library for writing diagnostic log messages from a program, in any programming language."
+  - needs you: ✗ log analysis tools: rules out log, which the bank accepts (Null pointer exception)
+- [ ] **6. Name an ELF section** · `elf-section` · next played 2026-12-30
+  - chips: ✓ toolchain extensions · ✓ debug sections · ✗ program headers · ✗ symbol names
+  - from: subtitle "Section names, not segments or symbols"; scope "Any section name defined in the ELF specification, the System V gABI, or a toolchain or ABI extension for ELF object files."
+  - needs you: ✓ debug sections: names .debug, a Memory leak answer
+
+## 2. Claude's call: ship these
+
+- [x] **7. Name a continuous integration service** · `ci-service` · next played 2026-12-14
+  - chips: ✓ self-hosted ones count · ✗ code hosts
+  - revised: 2026-12-14, owner-approved trim (was: ✓ self-hosted counts · ✗ code hosts)
+  - from: subtitle "A named CI product, not the code host it runs on"; scope "Any named hosted or self-hosted system that automatically builds and tests code on each change."
+- [x] **8. Name a DRM or copy-protection scheme** · `copy-protection` · next played 2026-12-14
+  - chips: ✓ dongles count · ✗ crack tools · ✗ plain encryption
+  - from: subtitle "(none)"; scope "Any named technology, standard or product designed to stop unauthorised copying or use of software, media, or hardware, from old floppy and dongle schemes to modern streaming DRM, but not the tools that crack them, one game's one-off protection, or general encryption."
+- [x] **9. Name a Digital Equipment Corporation computer** · `dec-computer` · next played 2026-12-14
+  - chips: ✗ peripherals
+  - revised: 2026-12-14, owner-approved trim (was: ✓ minicomputers count · ✗ peripherals); then the clash pass found the trim's own chip wrong
+  - from: subtitle "A DEC machine model from any era, not chips, software or terminals"; scope "a computer model made by Digital Equipment Corporation."
+- [x] **10. Name a memory consistency model** · `memory-consistency-model` · next played 2026-12-14
+  - chips: ✓ distributed models count · ✗ database isolation
+  - from: subtitle "How CPUs and languages order memory, not databases"; scope "Any named model that specifies the allowed orderings of memory reads and writes across processors or replicas, from hardware, language or distributed-systems literature."
+- [x] **11. Name a monitoring system** · `monitoring-system` · next played 2026-12-14
+  - chips: ✓ commercial counts · ✗ process viewers
+  - from: subtitle "Server and service monitoring with alerts, not PC or process viewers"; scope "Any named software that collects metrics or checks the health of hosts or services and alerts on them, open-source or commercial."
+- [x] **12. Name a test framework** · `test-framework` · next played 2026-12-14
+  - chips: ✓ historical ones count · ✗ mocking-only libraries
+  - from: subtitle "Tools that run tests, not browser drivers or API clients"; scope "Any named library or tool for writing and running automated tests in a programming language, current or historical."
+- [x] **13. Name an x86 instruction** · `x86-instruction` · next played 2026-12-14
+  - chips: ✓ SSE and AVX · ✓ system instructions · ✗ assembler directives · ✗ registers
+  - from: subtitle "(none)"; scope "a mnemonic for an x86 or x86-64 machine instruction, including SSE, AVX and system instructions, as listed in Intel's SDM."
+- [x] **14. Name a Bluetooth profile** · `bluetooth-profile` · next played 2026-12-15
+  - chips: ✗ core protocols
+  - revised: 2026-12-14, owner-approved trim (was: ✓ abbreviations accepted)
+  - from: subtitle "Official SIG profiles, not protocols like GATT or SDP"; scope "a profile defined in the Bluetooth SIG profile specifications, identified by its name or abbreviation."
+- [x] **15. Name an error-detecting or error-correcting code** · `error-code` · next played 2026-12-15
+  - chips: ✓ check digits count · ✗ cryptographic hashes
+  - revised: 2026-12-14, owner-approved trim (was: ✓ check digits count · ✗ cryptographic hashes · ✗ compression formats)
+  - from: subtitle "Named codes only; not cryptographic hashes like MD5"; scope "a named code or check scheme for detecting or correcting errors in data."
+- [x] **16. Name a git hosting service** · `git-hosting-service` · next played 2026-12-15
+  - chips: ✓ self-hosted ones count · ✓ defunct ones count · ✗ git clients
+  - revised: 2026-12-14, owner-approved trim (was: ✓ self-hosted count · ✓ defunct ones count · ✗ git clients)
+  - from: subtitle "Where repos are hosted, not git clients or protocols"; scope "Any named service or self-hosted platform that hosts git repositories, current or historical, such as SourceForge."
+- [x] **17. Name a graphics card** · `graphics-card` · next played 2026-12-15
+  - chips: ✓ product lines count · ✗ partner boards
+  - revised: 2026-12-14, owner-approved trim (was: ✓ product lines count · ✗ partner boards · ✗ single cards)
+  - from: subtitle "Product or series name, not a chip design or a company"; scope "Any named graphics hardware product or product line from any vendor or era, from IBM's VGA to an RTX 4090 or a virtual GPU, but not microarchitectures, companies, APIs, drivers, partner-brand boards or individual cards."
+- [x] **18. Name an instant messenger** · `instant-messenger` · next played 2026-12-15
+  - chips: ✓ dead ones count · ✗ social networks
+  - from: subtitle "Chat apps or protocols, not social networks or email"; scope "Any instant-messaging service, client or protocol people chatted with; social networks whose main purpose is not messaging are out."
+- [ ] **19. Name a join algorithm** · `join-algorithm` · next played 2026-12-15
+  - chips: ✓ variants count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ variants count); unticked: no chip left, the subtitle shows
+  - from: subtitle "(none)"; scope "Any named algorithm for computing a relational join, including variants and worst-case-optimal joins."
+- [x] **20. Name a Rust crate** · `rust-crate` · next played 2026-12-15
+  - chips: ✓ tiny crates count · ✗ std and cargo
+  - from: subtitle "A package published on crates.io, any size, not std or cargo"; scope "Any library package published on crates.io, which a judge can look up by name."
+- [x] **21. Name a cache replacement policy** · `cache-replacement-policy` · next played 2026-12-16
+  - chips: ✓ hardware ones count · ✗ expiry timers
+  - from: subtitle "A named eviction rule, from CPUs to web caches; not expiry timers"; scope "Any named policy that decides which cached item to evict, whether in OS page caches, hardware caches or software caches."
+- [x] **22. Name a CAD program** · `cad-software` · next played 2026-12-16
+  - chips: ✓ dead ones count · ✗ slicers · ✗ file formats
+  - from: subtitle "Engineering design tools, not 3D art tools like Blender"; scope "Any program, project or geometry kernel used to design precise models or drawings of physical things, from mechanical, architectural and electronic CAD to historical systems, but not file formats, slicers, art tools or individual commands."
+- [x] **23. Name a documentation generator** · `documentation-generator` · next played 2026-12-16
+  - chips: ✓ any language · ✗ static site builders
+  - from: subtitle "Tools that build docs, not hosting sites or wikis"; scope "Any named tool that builds API or project reference documentation from source code comments or annotations."
+- [x] **24. Name an emulator** · `emulator` · next played 2026-12-16
+  - chips: ✓ dead projects count · ✗ frontends
+  - revised: 2026-12-14, owner-approved trim (was: ✓ dead projects count · ✗ virtual machines · ✗ frontends)
+  - from: subtitle "Hardware or console emulators, not VMs, dev tools or frontends"; scope "A hardware or game-console emulator that a major distribution packages or that has a Wikipedia article; one-off hobby repositories, frontends and ROM managers are out."
+- [x] **25. Name a Linux kernel config option** · `linux-kernel-config-option` · next played 2026-12-16
+  - chips: ✗ boot parameters
+  - from: subtitle "Name the feature, not the CONFIG_ symbol, menu, or setting"; scope "Any CONFIG_ symbol that is defined in a Kconfig file in the Linux kernel source tree."
+- [x] **26. Name a leaked NSA or GCHQ program codename** · `sigint-codename` · next played 2026-12-16
+  - chips: ✗ CIA programs · ✗ researcher-named malware · ✗ facility names
+  - from: subtitle "Exact codename of one program or tool; exploits and implants count"; scope "Any codename of an NSA or GCHQ surveillance, hacking or code-breaking program or tool that became public through leaked documents, such as PRISM, XKeyscore, Tempora or EternalBlue, but not CIA programs, researcher-named malware, or facility, target and classification names."
+- [x] **27. Name a string matching algorithm** · `string-matching-algorithm` · next played 2026-12-16
+  - chips: ✗ fuzzy matching · ✗ string sorting
+  - from: subtitle "Named search methods, not regex, edit distance or grep"; scope "Any named algorithm for finding occurrences of a pattern string in a text."
+- [x] **28. Name an approximate nearest neighbor index** · `approximate-nearest-neighbor-index` · next played 2026-12-17
+  - chips: ✓ libraries count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ library indexes count); then the clash pass found the trim's own chip wrong
+  - from: subtitle "Index algorithms or libraries, not vector database products"; scope "Any named index or algorithm for approximate nearest neighbor search over vectors, from papers or libraries."
+- [x] **29. Name a color space** · `color-space` · next played 2026-12-17
+  - chips: ✓ gamuts count · ✗ pixel formats
+  - from: subtitle "Named color spaces or gamuts, not hex codes or pixel layouts"; scope "Any named color space or encoding defining how color values map to perceived or displayed color."
+- [x] **30. Name a conflict-free replicated data type** · `conflict-free-replicated-data-type` · next played 2026-12-17
+  - chips: ✓ counters and sets · ✗ libraries
+  - from: subtitle "A specific CRDT design, not a library or a clock mechanism"; scope "Any named CRDT design, counter, register, set or sequence, from the literature or a published implementation."
+- [x] **31. Name a home computer from the 1980s** · `home-computer-1980s` · next played 2026-12-17
+  - chips: ✗ game consoles · ✗ business PCs
+  - from: subtitle "Home micros first sold 1980-89, not consoles or the IBM PC"; scope "a microcomputer marketed for home use and first released between 1980 and 1989."
+- [x] **32. Name a hypervisor** · `hypervisor` · next played 2026-12-17
+  - chips: ✓ type 1 and 2 · ✗ container runtimes
+  - from: subtitle "Virtual machine software, not containers like Docker"; scope "a named hypervisor or virtual machine monitor software."
+- [x] **33. Name an image file format** · `image-file-format` · next played 2026-12-17
+  - chips: ✓ vector formats count · ✗ video containers
+  - from: subtitle "(none)"; scope "Any raster or vector image file format; containers for video and generic archives are out."
+- [x] **34. Name an LGBTQ+ person in computing** · `lgbtq-person-in-computing` · next played 2026-12-17
+  - chips: ✗ rumoured only
+  - from: subtitle "Must be notable in computing and publicly out, not just rumoured"; scope "A real LGBTQ+ person notable in computing who has publicly identified as such, as Wikipedia classifies them."
+- [x] **35. Name a game AI technique** · `game-ai-technique` · next played 2026-12-18
+  - chips: ✓ pathfinding counts · ✗ general ML algorithms · ✗ specific games' AI
+  - from: subtitle "(none)"; scope "Any named technique for controlling non-player characters or game decision-making, from papers or engines."
+- [x] **36. Name an ORM** · `orm` · next played 2026-12-18
+  - chips: ✓ any language · ✗ query builders · ✗ database drivers
+  - from: subtitle "Document-database mappers count; query builders and drivers don't"; scope "Any named object-relational mapping library or framework that maps database rows to objects in a programming language."
+- [x] **37. Name a payment system** · `payment-system` · next played 2026-12-18
+  - chips: ✓ networks and protocols · ✗ banks · ✗ cryptocurrencies
+  - from: subtitle "A payment network or platform, not a bank or cryptocurrency"; scope "Any named system, network, scheme, protocol or platform that moves, clears or settles money, but not banks, currencies, cryptocurrencies, generic methods or API calls."
+- [x] **38. Name a SIMD extension** · `simd-extension` · next played 2026-12-18
+  - chips: ✓ dead ones count · ✗ GPU instruction sets · ✗ whole architectures
+  - from: subtitle "Hardware vector extensions of any architecture, not WebAssembly SIMD"; scope "a named SIMD instruction set extension for a processor architecture."
+- [x] **39. Name a socket address family** · `socket-address-family` · next played 2026-12-18
+  - chips: ✓ obscure ones count · ✓ PF_ spellings count · ✗ SOCK_ types · ✗ IPPROTO_ protocols
+  - revised: 2026-12-14, owner-approved trim (was: ✓ obscure ones count · ✗ SOCK_ types · ✗ IPPROTO_ protocols · ✗ PF_ aliases)
+  - from: subtitle "An AF_ constant from the socket headers, not a socket type or protocol"; scope "Any AF_ constant defined in the Linux or BSD socket headers for a socket domain."
+- [x] **40. Name a software testing technique** · `testing-technique` · next played 2026-12-18
+  - chips: ✗ static analysis
+  - revised: 2026-12-14, owner-approved trim (was: ✗ testing levels · ✗ static analysis)
+  - from: subtitle "A way of designing or running tests, not a tool or code analysis"; scope "Any named method for designing or running software tests that is described in the testing literature or a standards document."
+- [x] **41. Name a hardware description language** · `hardware-description-language` · next played 2026-12-19
+  - chips: ✓ embedded HDLs count · ✗ EDA tools
+  - from: subtitle "A language, not a tool like Vivado or a format like EDIF"; scope "a named language for describing digital hardware, including HDLs embedded in other languages."
+- [x] **42. Name an IDE** · `ide` · next played 2026-12-19
+  - chips: ✓ historical ones count · ✗ text editors
+  - from: subtitle "Not plain text editors or game engine editors"; scope "Any named integrated development environment that bundles editing, building, and debugging for programming, current or historical."
+- [x] **43. Name a media player** · `media-player` · next played 2026-12-19
+  - chips: ✗ streaming services · ✗ hardware players
+  - from: subtitle "(none)"; scope "Any audio or video player application; streaming services and hardware players are out."
+- [x] **44. Name a microprocessor** · `microprocessor` · next played 2026-12-19
+  - chips: ✗ multi-chip CPUs · ✗ microcontrollers
+  - from: subtitle "(none)"; scope "a named single-chip central processing unit sold as a commercial product."
+- [x] **45. Name a parser generator** · `parser-generator` · next played 2026-12-19
+  - chips: ✓ dead ones count · ✗ tokeniser generators
+  - from: subtitle "Makes parsers from a grammar; lex and flex only make tokenisers"; scope "Any named tool that produces a parser from a grammar specification, in any language, current or historical."
+- [x] **46. Name a pseudorandom number generator** · `pseudorandom-number-generator` · next played 2026-12-19
+  - chips: ✗ hardware RNGs · ✗ OS devices
+  - revised: 2026-12-14, owner-approved trim (was: ✓ library defaults count · ✗ hardware RNGs · ✗ OS devices)
+  - from: subtitle "A named generator algorithm, not a function call or /dev/urandom"; scope "Any named deterministic generator of pseudorandom numbers, from papers, standards or library implementations."
+- [x] **47. Name a routing protocol** · `routing-protocol` · next played 2026-12-19
+  - chips: ✓ historic ones count · ✓ wireless and mesh · ✗ transport protocols
+  - from: subtitle "Protocols that share routes between routers, not TCP, IP or HTTP"; scope "Any named protocol that exchanges routing information to build forwarding tables, wired, wireless, mesh or historic."
+- [x] **48. Name a programming language designer** · `language-designer` · next played 2026-12-20
+  - chips: ✗ implementers only
+  - from: subtitle "Who designed the language, not who only implemented it"; scope "Any person who created or led the design of a programming language, from Fortran to brainfuck, but not someone who only wrote a compiler, framework, library or data format."
+- [x] **49. Name a Linux kernel boot parameter** · `linux-boot-parameter` · next played 2026-12-20
+  - chips: ✗ sysctl keys
+  - from: subtitle "Kernel's own options, not GRUB or bootloader settings like splash"; scope "Any option documented in the kernel's admin-guide kernel-parameters list that can be passed on the kernel command line."
+- [x] **50. Name a multiplication algorithm** · `multiplication-algorithm` · next played 2026-12-20
+  - chips: ✓ polynomials count · ✗ matrix methods
+  - from: subtitle "For multiplying numbers or polynomials, not matrices like Strassen"; scope "Any named algorithm for multiplying integers, polynomials or matrices, including asymptotic and practical variants."
+- [x] **51. Name a physics engine** · `physics-engine` · next played 2026-12-20
+  - chips: ✓ soft-body counts · ✓ dead ones count
+  - from: subtitle "(none)"; scope "Any named rigid-body or soft-body simulation library or engine, current or historical."
+- [x] **52. Name an optical disc or removable storage format** · `removable-storage` · next played 2026-12-20
+  - chips: ✓ dead formats count · ✗ flash and tape
+  - revised: 2026-12-14, owner-approved trim (was: ✓ floppy disks count · ✓ dead formats count · ✗ flash and tape)
+  - from: subtitle "Discs and disks, not flash drives, memory cards or tape"; scope "Any optical disc or removable storage medium format; fixed internal drives and memory chip technologies are out."
+- [x] **53. Name an x86 CPU feature flag** · `x86-cpu-feature-flag` · next played 2026-12-20
+  - chips: ✗ instruction mnemonics · ✗ CPU models
+  - from: subtitle "Flags from CPUID or /proc/cpuinfo, not instructions or CPU models"; scope "a CPU feature flag reported by CPUID or listed in Linux /proc/cpuinfo for x86 processors."
+- [x] **54. Name a CPU socket** · `cpu-socket` · next played 2026-12-21
+  - chips: ✓ slots count · ✗ chipsets
+  - from: subtitle "Any vendor or era, servers included; not chipsets or CPU models"; scope "a named processor socket or slot standard used to mount a CPU."
+- [x] **55. Name a dependency injection framework** · `dependency-injection-framework` · next played 2026-12-21
+  - chips: ✓ any language · ✗ service locators
+  - from: subtitle "Any DI library or container, big or small, for any language"; scope "Any named library or framework that wires object dependencies by injection for a programming language, current or historical."
+- [x] **56. Name a malware family** · `malware-family` · next played 2026-12-21
+  - chips: ✓ campaigns count · ✗ hacker groups
+  - from: subtitle "A specific named malware, not a type like ransomware or a botnet"; scope "a named malware family or campaign documented by security researchers."
+- [x] **57. Name a software metric** · `software-metric` · next played 2026-12-21
+  - chips: ✓ process metrics count · ✗ performance benchmarks · ✗ business KPIs
+  - from: subtitle "(none)"; scope "Any named quantitative measure of a software artefact or process that has a published definition in the software engineering literature."
+- [x] **58. Name a supercomputer built before 2000** · `supercomputer-pre-2000` · next played 2026-12-21
+  - chips: ✓ one-off machines count · ✗ mainframes
+  - from: subtitle "Not chess machines like Deep Blue; clusters and prototypes count"; scope "a named high-performance computer system manufactured before the year 2000."
+- [x] **59. Name a video codec** · `video-codec` · next played 2026-12-21
+  - chips: ✓ obsolete ones count · ✗ container formats · ✗ image-only formats
+  - revised: 2026-12-14, owner-approved trim (was: ✓ obsolete ones count · ✗ container formats · ✗ audio codecs · ✗ image-only formats)
+  - from: subtitle "A specific codec, not a container or pixel format"; scope "Any named video compression codec, standardized, open-source, proprietary or historical."
+- [ ] **60. Name a Black pioneer in computing** · `black-computing-pioneer` · next played 2026-12-22
+  - chips: ✗ fictional characters
+  - revised: 2026-12-14, owner-approved trim (was: ✗ fictional characters); unticked: no chip left, the subtitle shows
+  - from: subtitle "Any computing field, from hardware to AI research"; scope "A real Black person notable in computing, past or present, as Wikipedia classifies them."
+- [x] **61. Name a bootloader** · `bootloader` · next played 2026-12-22
+  - chips: ✓ dead ones count
+  - from: subtitle "Programs that load an OS, any platform; not firmware or USB tools"; scope "a named program that loads an operating system or kernel at boot."
+- [x] **62. Name a code formatter** · `code-formatter` · next played 2026-12-22
+  - chips: ✗ linters
+  - from: subtitle "Rewrites layout only; not linters or editor features"; scope "Any named tool that rewrites source code into a canonical layout without changing its meaning, for any language."
+- [x] **63. Name a cryptographic hardness assumption** · `cryptographic-hardness-assumption` · next played 2026-12-22
+  - chips: ✓ decisional ones count · ✗ algorithms or schemes · ✗ conjectures like P≠NP or ETH
+  - owner: ✓ decisional ones count · ✗ algorithms or schemes · ✗ conjectures like P≠NP or ETH
+  - from: subtitle "(none)"; scope "Any named computational or decisional problem assumed hard and used as the basis of a cryptographic security proof."
+- [x] **64. Name a numerical quadrature rule** · `numerical-quadrature-rule` · next played 2026-12-22
+  - chips: ✓ composite rules count · ✗ Monte Carlo
+  - from: subtitle "A named rule for estimating an integral, not plain Monte Carlo"; scope "Any named rule or method for approximating a definite integral numerically from function samples."
+- [x] **65. Name a software failure** · `software-failure` · next played 2026-12-22
+  - chips: ✓ hardware-related crashes · ✗ service outages · ✗ bug types
+  - from: subtitle "(none)"; scope "A real, documented software or computer failure with its own name or story; bug types in general and service outages are out."
+- [x] **66. Name a web framework** · `web-framework` · next played 2026-12-22
+  - chips: ✓ any language · ✗ CSS kits · ✗ CMSs
+  - from: subtitle "Frameworks for building web apps, not CSS kits or CMSs"; scope "Any named software framework for building web applications or HTTP services, in any language, that is documented or published."
+- [x] **67. Name an ARM core** · `arm-core` · next played 2026-12-23
+  - chips: ✓ licensed designs count · ✗ whole SoCs
+  - from: subtitle "(none)"; scope "a named ARM processor core design, first-party or licensed, past or present."
+- [x] **68. Name an AI program from before 2012** · `classic-ai-program` · next played 2026-12-23
+  - chips: ✗ bare techniques · ✗ fictional AIs
+  - from: subtitle "Named systems and toolkits, not techniques or assistant characters"; scope "Any named AI program, system, or toolkit that first appeared before 2012, but not bare techniques, later systems, or fictional AIs."
+- [x] **69. Name an exploit mitigation** · `exploit-mitigation` · next played 2026-12-23
+  - chips: ✓ hardware features count · ✗ antivirus and firewalls · ✗ web security headers
+  - revised: 2026-12-14, owner-approved trim (was: ✓ hardware features count · ✗ antivirus, firewalls · ✗ web security headers)
+  - from: subtitle "OS or hardware defence, not web or general security tools"; scope "a named hardware or software technique that hinders exploitation of memory-safety or control-flow bugs."
+- [x] **70. Name a Linux sysctl key** · `linux-sysctl-key` · next played 2026-12-23
+  - chips: ✗ boot parameters
+  - from: subtitle "Any /proc/sys tunable, not only performance ones"; scope "Any dotted tunable name that appears under /proc/sys and is documented in the kernel Documentation/admin-guide or sysctl.conf references."
+- [x] **71. Name a parsing algorithm** · `parsing-algorithm` · next played 2026-12-23
+  - chips: ✓ recognizers count · ✗ lexing algorithms
+  - from: subtitle "(none)"; scope "Any named algorithm that turns a token stream or string into a syntax tree or recognizes a grammar."
+- [x] **72. Name a string similarity measure** · `string-similarity-measure` · next played 2026-12-23
+  - chips: ✓ alignment scores count · ✗ hash functions
+  - from: subtitle "A specific named measure; 'edit distance' alone is too general"; scope "Any named measure of similarity or distance between two strings, including alignment scores."
+- [x] **73. Name a wiki** · `wiki` · next played 2026-12-23
+  - chips: ✓ wiki engines · ✗ markup syntax · ✗ single-topic wikis
+  - from: subtitle "(none)"; scope "Any wiki engine, wiki-style tool, wiki host or famous wiki site by its own name, but not markup, plugins, bots or a single topic wiki on some host."
+- [x] **74. Name a column encoding scheme** · `column-encoding-scheme` · next played 2026-12-24
+  - chips: ✗ general compressors
+  - from: subtitle "Column-store data encodings, not text charsets or row layouts"; scope "Any named encoding scheme for column-store data, excluding general-purpose byte compressors."
+- [x] **75. Name a computer hardware company that no longer exists** · `defunct-computer-company` · next played 2026-12-24
+  - chips: ✓ acquired makers count · ✗ software companies
+  - from: subtitle "Makers gone or absorbed; brands still sold today don't count"; scope "a computer hardware maker that went bankrupt, dissolved, or was absorbed into another company and no longer operates independently."
+- [x] **76. Name a software design principle** · `design-principle` · next played 2026-12-24
+  - chips: ✗ design patterns · ✗ language features
+  - from: subtitle "(none)"; scope "Any named guideline for structuring software, with a recognised name and source, such as Separation of Concerns."
+- [x] **77. Name a display technology** · `display-technology` · next played 2026-12-24
+  - chips: ✓ dead ones count · ✗ color standards
+  - from: subtitle "How the image is made, not resolution, size or connector"; scope "Any technology a screen or display uses to make an image; resolutions, panel sizes and connector standards are out."
+- [ ] **78. Name a programming language feature** · `language-feature` · next played 2026-12-24
+  - chips: ✗ whole languages
+  - revised: 2026-12-14, owner-approved trim (was: ✗ whole languages); unticked: no chip left, the subtitle shows
+  - from: subtitle "(none)"; scope "Any named construct or capability of a programming language, described in a language manual, specification, or research paper."
+- [x] **79. Name a static analysis tool** · `static-analysis-tool` · next played 2026-12-24
+  - chips: ✓ linters count · ✓ binary analyzers · ✗ debuggers · ✗ runtime profilers
+  - from: subtitle "(none)"; scope "Any named program that analyses source or binary code without running it to find bugs, style problems, or vulnerabilities."
+- [x] **80. Name a Windows API function** · `win32-api-function` · next played 2026-12-24
+  - chips: ✓ Nt/Zw calls count · ✗ types and macros
+  - revised: 2026-12-14, owner-approved trim (was: ✗ Nt* native calls · ✗ types and macros)
+  - from: subtitle "Documented Win32 or driver functions; not Nt* calls, types or macros"; scope "an exported function of the Windows API, as documented by Microsoft or exported by its system DLLs."
+- [ ] **81. Name an Asian American or Pacific Islander computing pioneer** · `aapi-computing-pioneer` · next played 2026-12-25
+  - chips: ✗ fictional characters
+  - revised: 2026-12-14, owner-approved trim (was: ✗ fictional characters); unticked: no chip left, the subtitle shows
+  - from: subtitle "(none)"; scope "A real Asian American or Pacific Islander person notable in computing, as Wikipedia classifies them."
+- [x] **82. Name a computational model** · `computational-model` · next played 2026-12-25
+  - chips: ✓ calculi count · ✗ hardware architectures
+  - from: subtitle "Formal models of computing, not architectures or AI models"; scope "Any named formal model of computation, such as an automaton, machine, rewriting system or calculus, from theory literature."
+- [x] **83. Name a computing benchmark** · `computing-benchmark` · next played 2026-12-25
+  - chips: ✓ load-testing tools
+  - from: subtitle "Benchmarks, load-testing tools and AI test sets all count"; scope "a named benchmark program or suite, or a benchmarking or load-testing tool, used to measure the performance of computers, code or services."
+- [x] **84. Name a texture compression format** · `texture-compression-format` · next played 2026-12-25
+  - chips: ✓ transcodable ones count · ✗ image file formats · ✗ general-purpose codecs
+  - from: subtitle "GPU block formats, not file types like PNG or DDS"; scope "Any named block or transcodable texture compression format used by GPUs or game engines."
+- [x] **85. Name a font or typeface** · `typeface` · next played 2026-12-25
+  - chips: ✓ symbol fonts count · ✗ file formats · ✗ weights and styles
+  - from: subtitle "A typeface name, not a generic keyword like Monospace"; scope "Any named typeface or font family people use or document, from Helvetica and Fira Code to Wingdings and Chicago, but not font file formats, CSS or API names, rendering libraries, or individual weights and styles."
+- [x] **86. Name a web server** · `web-server` · next played 2026-12-25
+  - chips: ✓ historical ones count · ✗ hosting providers
+  - revised: 2026-12-14, owner-approved trim (was: ✓ historical ones count · ✗ hosting providers · ✗ dev launchers)
+  - from: subtitle "Real server software, not dev launchers, hosts or typos"; scope "Any named software that accepts and answers HTTP requests, current or historical."
+- [x] **87. Name an ACPI table** · `acpi-table` · next played 2026-12-26
+  - chips: ✗ other firmware tables
+  - from: subtitle "Tables with a four-letter signature, not methods like _OSC"; scope "a table defined by the ACPI specification, identified by its four-character signature."
+- [x] **88. Name an Apple Macintosh model** · `apple-macintosh-model` · next played 2026-12-26
+  - chips: ✓ old models count · ✗ chips or macOS versions
+  - revised: 2026-12-14, owner-approved trim (was: ✓ old models count · ✗ iPads and iPhones)
+  - from: subtitle "(none)"; scope "a specific named Apple Macintosh computer model."
+- [x] **89. Name a character encoding** · `character-encoding` · next played 2026-12-26
+  - chips: ✓ historical ones count · ✗ fonts · ✗ ciphers
+  - from: subtitle "(none)"; scope "Any named scheme that maps text characters to numbers or bytes, such as UTF-8, ASCII, Latin-1, Shift JIS, EBCDIC or Windows-1252, current or historical, but not fonts, keyboard layouts, normalization forms, ciphers or individual code points."
+- [x] **90. Name a debugger** · `debugger` · next played 2026-12-26
+  - chips: ✓ historical ones count · ✗ profilers
+  - from: subtitle "A debugger by its own name; not IDEs, tracers or disassemblers"; scope "Any named program that runs or inspects another program with breakpoints, stepping, or variable inspection, current or historical."
+- [x] **91. Name a design pattern** · `design-pattern` · next played 2026-12-26
+  - chips: ✓ pattern-language entries · ✗ architectural styles
+  - from: subtitle "Any published pattern, not OOP concepts like inheritance"; scope "Any named reusable object-oriented design solution from the Gang of Four catalogue or a published pattern language, such as Adapter or Decorator."
+- [x] **92. Name a disassembler or decompiler** · `disassembler` · next played 2026-12-26
+  - chips: ✗ assemblers
+  - revised: 2026-12-14, owner-approved trim (was: ✓ decompilers count · ✗ assemblers)
+  - from: subtitle "Not debuggers like gdb; bytecode and native tools both count"; scope "a named program that disassembles or decompiles machine code."
+- [x] **93. Name a programming paradigm** · `programming-paradigm` · next played 2026-12-26
+  - chips: ✗ design patterns
+  - revised: 2026-12-14, owner-approved trim (was: ✗ languages · ✗ design patterns)
+  - from: subtitle "Styles or models of computing, not languages, patterns or typing"; scope "Any named style or model of computation used to classify programming languages, with a recognised name in the literature."
+- [x] **94. Name an FFT algorithm** · `fft-algorithm` · next played 2026-12-27
+  - chips: ✓ radix variants count · ✗ the plain DFT · ✗ other transforms
+  - from: subtitle "An algorithm by name, not a single transform like the DFT"; scope "Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants."
+- [x] **95. Name a package manager** · `package-manager` · next played 2026-12-27
+  - chips: ✓ any language · ✓ any OS
+  - revised: 2026-12-14, owner-approved trim (was: ✓ any language · ✓ any OS · ✗ build tools)
+  - from: subtitle "Installs packages; build tools like Maven or Gradle don't count"; scope "Any named software that installs, updates, or removes software packages and their dependencies, for any language or operating system."
+- [x] **96. Name a quantum algorithm** · `quantum-algorithm` · next played 2026-12-27
+  - chips: ✗ protocols · ✗ gates
+  - from: subtitle "A named quantum computing algorithm, not a protocol or a gate"; scope "Any named algorithm designed to run on a quantum computer, from the literature."
+- [x] **97. Name a software license** · `software-license` · next played 2026-12-27
+  - chips: ✓ proprietary ones count · ✓ version variants count · ✗ EULAs · ✗ non-software licenses
+  - from: subtitle "(none)"; scope "Any named license for distributing software that appears in the SPDX license list or is an established published license."
+- [x] **98. Name a sorting algorithm** · `sorting-algorithm` · next played 2026-12-27
+  - chips: ✓ joke sorts count · ✗ search algorithms · ✗ data structures
+  - from: subtitle "(none)"; scope "Any algorithm that sorts a sequence."
+- [x] **99. Name a web browser** · `web-browser` · next played 2026-12-27
+  - chips: ✓ dead ones count · ✗ rendering engines · ✗ version numbers
+  - from: subtitle "Any browser, famous or obscure, old or new"; scope "Any web browser, current or historical, by its product name; engines, extensions and forks' version numbers are not browsers."
+- [x] **100. Name a chatbot or AI assistant** · `chatbot` · next played 2026-12-28
+  - chips: ✓ voice assistants count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ voice assistants count · ✗ bare model names)
+  - from: subtitle "(none)"; scope "Any chatbot, conversational agent or voice assistant, past or present; the underlying model names alone count only as aliases of the product."
+- [x] **101. Name a code smell** · `code-smell` · next played 2026-12-28
+  - chips: ✗ bugs · ✗ refactorings
+  - from: subtitle "A code-level smell, not a bug, a refactoring or a metric"; scope "Any named symptom of poor code structure from Fowler and Beck's catalogue or a published anti-pattern or smell list."
+- [x] **102. Name a fuzzer** · `fuzzer` · next played 2026-12-28
+  - chips: ✓ research tools count · ✗ static analyzers · ✗ test frameworks
+  - from: subtitle "(none)"; scope "a named software tool that generates random or mutated inputs to find bugs."
+- [x] **103. Name a game engine** · `game-engine` · next played 2026-12-28
+  - chips: ✓ in-house engines count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ in-house engines count · ✗ libraries, frameworks · ✗ unnamed studio engines)
+  - from: subtitle "(none)"; scope "Any named real-time game engine or proprietary studio engine with a public name."
+- [x] **104. Name a JavaScript engine** · `javascript-engine` · next played 2026-12-28
+  - chips: ✗ browsers · ✗ runtimes
+  - from: subtitle "The engine that runs JS, not a browser or runtime like Node or Deno"; scope "Any named implementation of ECMAScript or JavaScript, current or historical, that executes JavaScript code."
+- [x] **105. Name a Linux kernel thread** · `linux-kernel-thread` · next played 2026-12-28
+  - chips: ✓ per-CPU threads count · ✗ kernel modules
+  - from: subtitle "Kernel threads only, not user-space daemons like systemd"; scope "Any named kernel thread that appears as a kernel process in the Linux kernel source or in ps output."
+- [x] **106. Name a Unix signal** · `unix-signal` · next played 2026-12-28
+  - chips: ✓ real-time signals · ✗ shell exit codes · ✗ kernel error codes
+  - from: subtitle "(none)"; scope "Any signal name defined in signal.h or signal on a Unix-like system, including platform-specific and real-time signals."
+- [x] **107. Name a 3D model file format** · `3d-model-file-format` · next played 2026-12-29
+  - chips: ✓ proprietary formats · ✗ 2D image formats
+  - from: subtitle "(none)"; scope "Any named file format for storing 3D geometry, scenes, or animation data."
+- [x] **108. Name a CSS framework** · `css-framework` · next played 2026-12-29
+  - chips: ✓ utility-class systems · ✗ JS UI libraries
+  - from: subtitle "Stylesheet kits, not React component libraries or build tools"; scope "Any named published stylesheet library or utility system for styling web pages with predefined components or classes."
+- [x] **109. Name a file-sharing network or program** · `file-sharing` · next played 2026-12-29
+  - chips: ✓ dead ones count · ✗ cloud sync services · ✗ plain FTP servers
+  - from: subtitle "Peer-to-peer networks or clients, not cloud storage or FTP"; scope "Any peer-to-peer or file-sharing network, protocol or client; cloud storage services are out."
+- [x] **110. Name a network protocol** · `network-protocol` · next played 2026-12-29
+  - chips: ✓ historic ones count · ✗ file formats
+  - from: subtitle "Not file formats or ports; any era, wired or wireless"; scope "Any named communication protocol specified in an RFC, IEEE, ITU or vendor standard, or a documented historic protocol."
+- [x] **111. Name a non-cryptographic hash function** · `non-cryptographic-hash-function` · next played 2026-12-29
+  - chips: ✗ cryptographic hashes
+  - revised: 2026-12-14, owner-approved trim (was: ✓ cryptographic ones count)
+  - from: subtitle "A specific named function, not a scheme like the division method"; scope "Any named function mapping arbitrary byte input to a fixed-size digest, cryptographic or non-cryptographic."
+- [x] **112. Name a RISC-V extension** · `riscv-extension` · next played 2026-12-29
+  - chips: ✗ profiles · ✗ vendor extensions
+  - from: subtitle "Single letters and Z or S names count; not profiles or vendor ones"; scope "a named RISC-V ISA extension from the RISC-V specifications."
+- [x] **113. Name a video game console from the 1990s** · `video-game-console-1990s` · next played 2026-12-29
+  - chips: ✓ handhelds count · ✗ PCs and arcade boards · ✗ add-ons and accessories
+  - from: subtitle "(none)"; scope "a home or handheld video game console first released between 1990 and 1999."
+- [x] **114. Name a cryptographic attack** · `cryptographic-attack` · next played 2026-12-30
+  - chips: ✓ protocol attacks count · ✗ phishing
+  - from: subtitle "Attacks that break crypto, not general hacking like phishing"; scope "a named attack that breaks or weakens a cryptographic algorithm, protocol or implementation."
+- [x] **115. Name a data structure** · `data-structure` · next played 2026-12-30
+  - chips: ✓ abstract types count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ abstract types count · ✗ algorithms)
+  - from: subtitle "(none)"; scope "Any data structure for storing or organizing data."
+- [x] **116. Name an integer sequence** · `integer-sequence` · next played 2026-12-30
+  - chips: ✗ constants like pi · ✗ fractions
+  - from: subtitle "A named list of whole numbers, not a counter, ID or digits of pi"; scope "Any named list of integers defined by a rule, like Fibonacci, Catalan, primes, Thue-Morse or Recamán, but not a single number, a constant like pi, a non-integer sequence like Farey fractions, or a function or library call that generates numbers."
+- [x] **117. Name a Kubernetes resource kind** · `kubernetes-resource-kind` · next played 2026-12-30
+  - chips: ✗ custom resources
+  - from: subtitle "Built-in API kinds, not custom ones from add-ons or operators"; scope "Any kind name served by the Kubernetes API, built-in or from a standard API group, as listed by kubectl api-resources."
+- [x] **118. Name a Linux device node** · `linux-device-node` · next played 2026-12-30
+  - chips: ✗ /proc or /sys paths
+  - revised: 2026-12-14, owner-approved trim (was: ✓ block devices count · ✗ /proc or /sys paths)
+  - from: subtitle "(none)"; scope "Any path under /dev that the Linux kernel or a driver creates as a character or block device node, such as the names documented in the kernel or devices.txt."
+- [x] **119. Name a Windows version** · `windows-version` · next played 2026-12-30
+  - chips: ✓ cancelled projects · ✗ editions · ✗ build numbers
+  - from: subtitle "Server, phone and embedded count too; not editions or service packs"; scope "Any released Microsoft Windows version by name, 1.0 to 11, including the NT, Server, CE and Mobile lines, plus cancelled projects; build numbers, Insider/Canary/Dev channels, editions and service packs are not separate answers."
+- [x] **120. Name a CMS or website builder** · `cms` · next played 2026-12-31
+  - chips: ✓ blog engines count · ✗ static site generators · ✗ wikis
+  - from: subtitle "(none)"; scope "Any named content management system, website builder or blog engine, past or present, by its product name, but not static site generators, wikis, plugins, themes, hosting services or general web frameworks."
+- [x] **121. Name a git subcommand** · `git-subcommand` · next played 2026-12-31
+  - chips: ✓ plumbing counts · ✗ aliases
+  - from: subtitle "(none)"; scope "Any command in git's documented list of porcelain or plumbing commands, such as those shown by git help -a."
+- [x] **122. Name a gradient-based optimizer** · `gradient-based-optimizer` · next played 2026-12-31
+  - chips: ✗ learning rate schedules
+  - revised: 2026-12-14, owner-approved trim (was: ✓ variants count · ✗ learning rate schedules)
+  - from: subtitle "Named optimizer, not a schedule or a gradient-free method"; scope "Any named first-order or preconditioned optimizer that updates parameters from gradients, from papers or library implementations."
+- [x] **123. Name an ODE solver** · `ode-solver` · next played 2026-12-31
+  - chips: ✓ multistep counts · ✓ solver software counts · ✗ PDE solvers
+  - revised: 2026-12-14, owner-approved trim (was: ✓ multistep counts · ✓ named code counts · ✗ PDE solvers)
+  - from: subtitle "A numerical integration method or code, not a math app"; scope "Any named numerical method for integrating ordinary differential equations, one-step, multistep or extrapolation."
+- [x] **124. Name a TCP congestion control algorithm** · `tcp-congestion-control-algorithm` · next played 2026-12-31
+  - chips: ✓ research-only ones count · ✗ UDP-based protocols
+  - from: subtitle "Rules for the sender's window, not queue managers like CAKE"; scope "Any named algorithm that adjusts TCP's congestion window, from RFCs, Linux tcp_* modules or research papers."
+- [x] **125. Name a tech conference or trade show** · `tech-conference` · next played 2026-12-31
+  - chips: ✓ academic ones count · ✗ single years
+  - revised: 2026-12-14, owner-approved trim (was: ✓ academic ones count · ✗ company-only events)
+  - from: subtitle "A recurring series, industry or academic, not a single year's edition"; scope "Any recurring, named computing conference, expo or trade show such as PyCon, CES, DEF CON or SIGGRAPH."
+- [x] **126. Name a time-series database** · `time-series-database` · next played 2026-12-31
+  - chips: ✓ DB extensions count · ✗ dashboards · ✗ monitoring agents
+  - revised: 2026-12-14, owner-approved trim (was: ✓ TS extensions count · ✗ dashboards · ✗ monitoring agents)
+  - from: subtitle "A named store for timestamped data, not a dashboard or agent"; scope "Any named database or storage system designed primarily for timestamped measurements."
+- [x] **127. Name a compiler optimization** · `compiler-optimization` · next played 2027-01-01
+  - chips: ✗ -O flags
+  - revised: 2026-12-14, owner-approved trim (was: ✓ textbook transformations · ✗ -O flags)
+  - from: subtitle "Named transformations, not flags or levels like -O2"; scope "Any named code transformation a compiler applies to improve generated code, as described in a compiler textbook, paper, or compiler's documentation."
+- [x] **128. Name a Linux network interface type** · `linux-network-interface-type` · next played 2027-01-01
+  - chips: ✗ physical NIC drivers
+  - from: subtitle "The kind of link (as in ip link add), not names like eth0 or wg0"; scope "Any link type accepted by iproute2's ip link add command or listed in its link-type documentation."
+- [x] **129. Name an operating system** · `operating-system` · next played 2027-01-01
+  - chips: ✓ dead ones count · ✓ kernels count
+  - from: subtitle "(none)"; scope "Any operating system or OS kernel, current or historical."
+- [x] **130. Name a profiler** · `profiler` · next played 2027-01-01
+  - chips: ✓ dead ones count · ✓ memory profilers · ✗ monitoring services
+  - from: subtitle "Program-level tools, not monitoring services like New Relic"; scope "Any named tool that measures where a running program spends time or memory, current or historical."
+- [x] **131. Name a system on a chip** · `system-on-chip` · next played 2027-01-01
+  - chips: ✓ microcontrollers count · ✗ bare CPU cores · ✗ devices using the chip
+  - from: subtitle "(none)"; scope "Any named chip or chip family that puts a CPU together with memory controllers, I/O and other subsystems on one die or package, from a phone or laptop processor or microcontroller to a server or open-source research design, but not bare CPU cores, boards, or the devices that use the chip."
+- [x] **132. Name a timekeeping bug** · `timekeeping-bug` · next played 2027-01-01
+  - chips: ✗ time zone issues · ✗ DST bugs · ✗ clock drift
+  - revised: 2026-12-14, owner-approved trim (was: ✓ rollover overflows count · ✗ time zone issues · ✗ DST bugs · ✗ clock drift)
+  - from: subtitle "Date, leap or rollover bugs, not time zones, DST or clock drift"; scope "A real date or time bug or rollover problem; time zones themselves and clock hardware are out."
+- [x] **133. Name a Unix daemon** · `unix-daemon` · next played 2027-01-01
+  - chips: ✗ user applications · ✗ kernel threads
+  - revised: 2026-12-14, owner-approved trim (was: ✓ no trailing d needed · ✗ user applications · ✗ kernel threads)
+  - from: subtitle "(none)"; scope "Any named background service program on a Unix-like system, as named in its man page or the system's standard service list."
+- [x] **134. Name a computational geometry algorithm** · `computational-geometry-algorithm` · next played 2027-01-02
+  - chips: ✓ meshing counts · ✗ general graph algorithms
+  - from: subtitle "(none)"; scope "Any named algorithm for geometric problems on points, segments, polygons, meshes or planar subdivisions, such as hulls, triangulations, intersections or isosurfaces."
+- [x] **135. Name a markup language** · `markup-language` · next played 2027-01-02
+  - chips: ✗ data formats
+  - revised: 2026-12-14, owner-approved trim (was: ✗ programming languages · ✗ data formats)
+  - from: subtitle "(none)"; scope "Any named language that embeds structure or formatting in plain text through markup tags or syntax, with a published specification or documentation."
+- [x] **136. Name a procedural noise function** · `procedural-noise-function` · next played 2027-01-02
+  - chips: ✗ audio noise
+  - revised: 2026-12-14, owner-approved trim (was: ✓ variants count · ✗ audio noise)
+  - from: subtitle "Texture and terrain noise, not audio noise like white or pink"; scope "Any named gradient, cellular, spectral or other coherent noise function used to generate procedural content."
+- [x] **137. Name a storage engine** · `storage-engine` · next played 2027-01-02
+  - chips: ✓ embedded libraries count · ✗ full database servers
+  - from: subtitle "Engine under a database, not the server, a file system or a B-tree"; scope "Any named storage engine or embedded key-value storage backend, as a standalone project or a database's pluggable engine."
+- [x] **138. Name a stream cipher** · `stream-cipher` · next played 2027-01-02
+  - chips: ✓ broken ones count · ✗ block cipher modes
+  - from: subtitle "A named keystream cipher, not a block cipher or mode like AES-CTR"; scope "a named symmetric cipher that generates a keystream to encrypt data bit by bit or byte by byte."
+- [x] **139. Name a video game console** · `video-game-console` · next played 2027-01-02
+  - chips: ✓ dead ones count · ✗ arcade boards · ✗ accessories
+  - from: subtitle "Home or handheld, dedicated units too; not PCs like Steam Deck"; scope "Any home or handheld video game console of any era; arcade boards, PCs and accessories are out; regional names of one console are one answer."
+- [x] **140. Name a web attack** · `web-attack` · next played 2027-01-02
+  - chips: ✗ network-level floods · ✗ malware families
+  - from: subtitle "Specific to web apps or HTTP, not general ones like DDoS or phishing"; scope "a named class or technique of attack against web applications or HTTP services."
+- [x] **141. Name a combinatorial optimization heuristic** · `combinatorial-optimization-heuristic` · next played 2027-01-03
+  - chips: ✗ exact solvers · ✗ the problems themselves
+  - revised: 2026-12-14, owner-approved trim (was: ✗ exact solvers · ✗ the problems)
+  - from: subtitle "Discrete search heuristics, not exact solvers or the problems"; scope "Any named metaheuristic or local-search heuristic for NP-hard combinatorial optimization problems."
+- [x] **142. Name a concurrency control protocol** · `concurrency-control-protocol` · next played 2027-01-03
+  - chips: ✓ optimistic ones count · ✗ mutexes and locks
+  - from: subtitle "Transaction protocols, not mutexes, semaphores or locking patterns"; scope "Any named protocol from the database or transaction literature for serializing concurrent transactions."
+- [x] **143. Name a front-end UI library** · `frontend-ui-library` · next played 2027-01-03
+  - chips: ✓ dead ones count · ✗ build tools
+  - revised: 2026-12-14, owner-approved trim (was: ✓ dead ones count · ✗ build tools · ✗ CSS-only frameworks · ✗ non-UI libraries)
+  - from: subtitle "Browser JavaScript only; not desktop, mobile or game toolkits"; scope "Any named JavaScript library or framework for building user interfaces in the browser, current or historical."
+- [x] **144. Name an instruction set architecture** · `instruction-set-architecture` · next played 2027-01-03
+  - chips: ✓ historical ones count · ✗ specific chips
+  - from: subtitle "(none)"; scope "a named processor instruction set architecture, past or present."
+- [x] **145. Name a memory allocator** · `memory-allocator` · next played 2027-01-03
+  - chips: ✓ algorithms count · ✗ garbage collectors
+  - from: subtitle "(none)"; scope "Any named general-purpose or specialised dynamic memory allocator implementation or allocation algorithm for C-style heaps."
+- [x] **146. Name a smartphone or mobile operating system** · `mobile-operating-system` · next played 2027-01-03
+  - chips: ✓ dead ones count · ✗ launchers and skins
+  - from: subtitle "Phone, PDA or tablet systems, not skins, watches or desktops"; scope "Any operating system made for phones, PDAs or tablets, current or dead; launchers and custom skins are out."
+- [x] **147. Name a terminal emulator** · `terminal-emulator` · next played 2027-01-03
+  - chips: ✓ historical ones count · ✗ shells · ✗ multiplexers
+  - from: subtitle "(none)"; scope "Any named program that emulates a text terminal inside a graphical desktop, current or historical."
+- [x] **148. Name an assistive or accessibility technology** · `assistive-technology` · next played 2027-01-04
+  - chips: ✗ keyboards and mice
+  - from: subtitle "Aids for computer users; not medical devices, ARIA or standards"; scope "Any assistive or accessibility technology, product or feature; general input devices are out."
+- [x] **149. Name a cryptographic hash function** · `cryptographic-hash-function` · next played 2027-01-04
+  - chips: ✗ checksums and CRCs
+  - revised: 2026-12-14, owner-approved trim (was: ✗ checksums, CRCs)
+  - from: subtitle "Not password hashes or non-crypto hashes; broken ones count"; scope "a named cryptographic hash function standard or published design."
+- [x] **150. Name a domain-specific language** · `domain-specific-language` · next played 2027-01-04
+  - chips: ✓ markup and query
+  - revised: 2026-12-14, owner-approved trim (was: ✓ markup and query · ✗ general-purpose · ✗ undocumented)
+  - from: subtitle "(none)"; scope "Any named language designed for one application area rather than general programming, with a published specification or documentation."
+- [x] **151. Name an IEEE 802 standard** · `ieee-802-standard` · next played 2027-01-04
+  - chips: ✓ working groups count · ✓ brand names count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ working groups count · ✗ products or brands)
+  - from: subtitle "Standards and working groups by 802 number, not products or brands"; scope "Any IEEE 802 standard, amendment, working group or advisory group, identified by its 802.x number."
+- [x] **152. Name a Linux system call** · `linux-system-call` · next played 2027-01-04
+  - chips: ✓ obsolete ones count · ✗ libc-only functions
+  - revised: 2026-12-14, owner-approved trim (was: ✓ obsolete ones count · ✗ libc wrapper functions)
+  - from: subtitle "(none)"; scope "Any system call listed in the Linux man-pages section 2 or the kernel syscall table for any architecture."
+- [x] **153. Name a shading technique** · `shading-technique` · next played 2027-01-04
+  - chips: ✓ lighting models count · ✗ texture mapping · ✗ anti-aliasing methods
+  - from: subtitle "(none)"; scope "Any technique for computing surface shading or lighting in rendering."
+- [x] **154. Name a version control system** · `version-control-system` · next played 2027-01-04
+  - chips: ✓ dead ones count · ✗ hosting sites · ✗ backup tools
+  - revised: 2026-12-14, owner-approved trim (was: ✓ dead ones count · ✗ hosting sites · ✗ backup tools · ✗ package managers)
+  - from: subtitle "The version control software itself, not sites that host it"; scope "Any named software that records and manages revisions of a file tree, centralized or distributed, current or historical, such as RCS or Perforce."
+- [x] **155. Name a bug tracker** · `bug-tracker` · next played 2027-01-05
+  - chips: ✓ historical ones count
+  - from: subtitle "Issue-tracking systems, not crash reporters or task boards"; scope "Any named software system for recording, assigning, and tracking defect reports or issues, hosted or self-hosted, current or historical."
+- [x] **156. Name a floating-point format** · `floating-point-format` · next played 2027-01-05
+  - chips: ✓ vendor-specific counts · ✗ integer or fixed-point · ✗ bare bit widths
+  - from: subtitle "Named formats, not language types like float or IEEE 754 itself"; scope "a named binary or decimal floating-point number format, standard or vendor-specific."
+- [x] **157. Name an Intel microarchitecture** · `intel-microarchitecture` · next played 2027-01-05
+  - chips: ✗ specific CPU models
+  - revised: 2026-12-14, owner-approved trim (was: ✓ past ones count · ✗ specific CPU models)
+  - from: subtitle "(none)"; scope "a named Intel CPU core microarchitecture, past or present."
+- [x] **158. Name a search engine** · `search-engine` · next played 2027-01-05
+  - chips: ✓ defunct ones count · ✓ vertical search counts · ✓ metasearch counts · ✗ site search boxes
+  - revised: 2026-12-14, owner-approved trim (was: ✓ defunct ones count · ✓ vertical search counts · ✗ site search boxes · ✗ metasearch libraries)
+  - from: subtitle "Public web search, not search software for developers"; scope "Any general or vertical web search engine, current or defunct; site search boxes and metasearch libraries are out."
+- [x] **159. Name a static site generator** · `static-site-generator` · next played 2027-01-05
+  - chips: ✓ app frameworks count · ✗ page builders · ✗ CMSs
+  - from: subtitle "Tools that can build static HTML sites, including app frameworks"; scope "Any named tool that builds a website of static HTML files from source content and templates."
+- [x] **160. Name a Turing Award winner** · `turing-award-winner` · next played 2027-01-05
+  - chips: ✓ shared awards count · ✗ other computing prizes
+  - from: subtitle "(none)"; scope "a person who has received the ACM A.M. Turing Award, per ACM's published list of laureates."
+- [x] **161. Name a graphics API** · `graphics-api` · next played 2027-01-06
+  - chips: ✓ console APIs count · ✗ game engines
+  - from: subtitle "An API for drawing or GPU compute, not a game engine"; scope "Any named programming interface for issuing GPU rendering or compute commands, historical or current, including console-specific APIs."
+- [x] **162. Name a Linux errno value** · `linux-errno` · next played 2027-01-06
+  - chips: ✗ signal names
+  - from: subtitle "The E-name constant, not its number or message text"; scope "Any E-prefixed error constant defined in the Linux errno-base or errno headers."
+- [x] **163. Name a computer memory technology** · `memory-technology` · next played 2027-01-06
+  - chips: ✓ dead ones count · ✗ storage brands
+  - from: subtitle "(none)"; scope "a named technology used to store data in a computer, historical or current."
+- [x] **164. Name a programming contest or online judge** · `programming-contest` · next played 2027-01-06
+  - chips: ✓ practice sites count · ✗ national olympiads · ✗ single rounds
+  - from: subtitle "(none)"; scope "Any named international or worldwide programming contest, contest series, online judge, practice site or contest-judging system, but not national or regional olympiads and regional rounds, a single round, problem, person or non-programming competition."
+- [x] **165. Name a programming language** · `programming-language` · next played 2027-01-06
+  - chips: ✓ dead ones count
+  - from: subtitle "(none)"; scope "Any programming language, current or historical."
+- [x] **166. Name a Unix shell** · `unix-shell` · next played 2027-01-06
+  - chips: ✓ historic shells count · ✗ terminal emulators
+  - revised: 2026-12-14, owner-approved trim (was: ✓ historic shells count · ✗ terminal emulators · ✗ text editors)
+  - from: subtitle "(none)"; scope "Any named command interpreter that runs scripts or interactive sessions on a Unix-like system, including historic and niche shells."
+- [x] **167. Name an elliptic curve** · `elliptic-curve` · next played 2027-01-07
+  - chips: ✓ deprecated curves count · ✗ generic curve equations · ✗ signature schemes
+  - from: subtitle "(none)"; scope "a named elliptic curve used in cryptography, defined in a standard or paper."
+- [x] **168. Name an HTTP status code** · `http-status-code` · next played 2027-01-07
+  - chips: ✓ number or phrase · ✗ unofficial codes
+  - from: subtitle "Any registered code, not just errors; vendor codes don't count"; scope "Any three-digit status code registered in the IANA HTTP Status Code Registry, named by number or by its reason phrase."
+- [x] **169. Name a Linux tracing tool** · `linux-tracing-tool` · next played 2027-01-07
+  - chips: ✓ kernel facilities count · ✗ plain debuggers
+  - from: subtitle "(none)"; scope "Any named program or kernel facility whose documented purpose is recording or analysing kernel or user-space execution traces on Linux."
+- [x] **170. Name a type of lock** · `lock` · next played 2027-01-07
+  - chips: ✗ lock-free structures · ✗ transaction isolation
+  - from: subtitle "Software locking schemes, not Caps Lock or screen locks"; scope "Any locking or mutual-exclusion primitive, algorithm or scheme."
+- [x] **171. Name a music-making program** · `music-software` · next played 2027-01-07
+  - chips: ✗ effect-only plugins · ✗ players
+  - from: subtitle "Software for making music, not players or hardware"; scope "Any software you could use to compose, record, sequence, synthesize, notate, or perform music, such as DAWs, trackers, notation programs, live-coding languages, and software synths, but not players, file formats, drivers, effect-only plugins, or hardware."
+- [x] **172. Name a bytecode virtual machine** · `process-vm` · next played 2027-01-07
+  - chips: ✓ non-language VMs count · ✗ hypervisors · ✗ compilers
+  - from: subtitle "Bytecode runtimes by name, not VirtualBox-style VMs or languages"; scope "Any named program or specification that runs bytecode, such as the JVM, CPython, Lua, BEAM, V8's Ignition, eBPF or the EVM, but not hypervisors, CPU emulators, compilers, languages or individual opcodes."
+- [x] **173. Name a data serialization format** · `serialization-format` · next played 2027-01-07
+  - chips: ✓ binary formats count · ✓ schema languages count · ✗ media formats · ✗ network protocols
+  - revised: 2026-12-14, owner-approved trim (was: ✓ binary formats count · ✓ schema languages count · ✗ file formats for media · ✗ network protocols)
+  - from: subtitle "(none)"; scope "Any named format for encoding structured data as bytes or text for storage or transport."
+- [x] **174. Name a keyboard layout** · `keyboard-layout` · next played 2027-01-08
+  - chips: ✗ keyboard models · ✗ form factors
+  - revised: 2026-12-14, owner-approved trim (was: ✓ alternatives count · ✗ keyboard models)
+  - from: subtitle "(none)"; scope "Any keyboard layout, standard or alternative; physical form factors and keyboard models are out."
+- [x] **175. Name a Linux capability** · `linux-capability` · next played 2027-01-08
+  - chips: ✗ file permission bits
+  - from: subtitle "A kernel privilege constant, not a general Linux feature"; scope "Any CAP_ name defined in capabilities for the current Linux kernel."
+- [x] **176. Name a named graph or graph family** · `named-graph` · next played 2027-01-08
+  - chips: ✓ families count · ✗ algorithms
+  - from: subtitle "Nodes and edges, not charts or algorithms like Dijkstra"; scope "Any named graph or family of graphs, but not algorithms, libraries, function names or unnamed one-off graphs."
+- [x] **177. Name a neural network architecture** · `neural-network-architecture` · next played 2027-01-08
+  - chips: ✗ training methods · ✗ optimizers
+  - revised: 2026-12-14, owner-approved trim (was: ✗ training methods · ✗ optimizers); then the clash pass found the trim's own chip wrong
+  - from: subtitle "A design, not a trained model like GPT-4 or a training method"; scope "Any named neural network architecture or family; training methods, optimizers and individual trained models are out."
+- [x] **178. Name a type of bug** · `bug` · next played 2027-01-09
+  - chips: ✓ nicknamed bugs count · ✗ error messages
+  - from: subtitle "(none)"; scope "Any named kind of software bug or defect."
+- [x] **179. Name a database** · `database` · next played 2027-01-09
+  - chips: ✓ NoSQL counts · ✗ query languages
+  - from: subtitle "A database system, not a debugger, query language or tool"; scope "Any named database management system, open-source or commercial, relational or not."
+- [x] **180. Name a numerical root-finding method** · `numerical-root-finding-method` · next played 2027-01-09
+  - chips: ✓ polynomial-only methods · ✗ optimization methods
+  - from: subtitle "Zeros of a function, not minima; Babylonian method is out"; scope "Any named iterative method for finding roots of scalar equations or polynomials."
+- [x] **181. Name a post-quantum signature scheme** · `post-quantum-signature-scheme` · next played 2027-01-09
+  - chips: ✗ key exchange · ✗ classical signatures
+  - from: subtitle "Signatures only, not key exchange like Kyber or classical like ECDSA"; scope "a named digital signature scheme designed to resist quantum attacks."
+- [x] **182. Name a scheduling algorithm** · `scheduling-algorithm` · next played 2027-01-09
+  - chips: ✓ disk and network too · ✗ load balancing · ✗ cron-style job timers
+  - revised: 2026-12-14, owner-approved trim (was: ✓ disk and network too · ✗ load balancing · ✗ sorting algorithms · ✗ cron-style job timers)
+  - from: subtitle "Anything deciding what is served next: tasks, disk requests, packets"; scope "Any named algorithm, policy or kernel scheduler that decides which task, I/O request, packet or job is served next, from textbooks, papers or real OS and runtime source."
+- [x] **183. Name a template engine** · `template-engine` · next played 2027-01-09
+  - chips: ✓ any language · ✗ preprocessors
+  - from: subtitle "Text-templating libraries, not CMSs, site builders or macro tools"; scope "Any named library that renders text or HTML by filling a template with data, in any programming language."
+- [x] **184. Name a VR or AR headset** · `xr-headset` · next played 2027-01-09
+  - chips: ✓ glasses count · ✗ controllers
+  - revised: 2026-12-14, owner-approved trim (was: ✓ glasses count · ✗ individual models · ✗ controllers · ✗ phone-style displays)
+  - from: subtitle "(none)"; scope "Any named product line of head-worn VR, AR or mixed-reality headsets or glasses, current or historical, but not individual models or versions, controllers, software, or non-head-worn displays."
+- [x] **185. Name a famous IT outage** · `it-outage` · next played 2027-01-10
+  - chips: ✗ data breaches
+  - from: subtitle "One specific incident, not a data breach, blackout or shutdown"; scope "A specific outage, crash or overload of a computer system or online service, named by who went down: CrowdStrike, Facebook 2021, the Healthcare.gov launch."
+- [ ] **186. Name a lossless compression algorithm** · `lossless-compression-algorithm` · next played 2027-01-10
+  - chips: ✗ tools and file formats
+  - revised: 2026-12-14, owner-approved trim (was: ✗ lossy codecs); then the clash pass found the trim's own chip wrong; unticked
+  - from: subtitle "The method itself, not a tool or file format like gzip or PNG"; scope "Any named algorithm that compresses data so the original can be exactly recovered."
+- [x] **187. Name a proof system** · `proof-system` · next played 2027-01-10
+  - chips: ✓ zero-knowledge counts · ✗ formal proof assistants
+  - from: subtitle "(none)"; scope "Any named interactive or succinct argument or zero-knowledge proof system from the literature or a published implementation."
+- [x] **188. Name a window manager** · `window-manager` · next played 2027-01-10
+  - chips: ✓ tiling or floating · ✓ historic ones count · ✓ Wayland compositors · ✗ full desktops
+  - revised: 2026-12-14, owner-approved trim (was: ✓ tiling or floating · ✓ historic ones count · ✗ full desktops · ✗ compositors)
+  - from: subtitle "Not whole desktops like GNOME, nor display servers or compositors"; scope "Any named X11 or Wayland program that manages window placement and decoration, tiling or floating, including historic ones."
+- [x] **189. Name a garbage collection algorithm** · `garbage-collection-algorithm` · next played 2027-01-11
+  - chips: ✗ allocators
+  - revised: 2026-12-14, owner-approved trim (was: ✓ variants count · ✗ allocators)
+  - from: subtitle "A GC scheme or collector, not tuning flags or allocators"; scope "Any named garbage collection algorithm or collector scheme described in the GC literature or a runtime's documentation, such as mark-sweep, copying, or incremental collection."
+- [ ] **190. Name a Hispanic or Latino computing pioneer** · `hispanic-latino-computing-pioneer` · next played 2027-01-11
+  - chips: ✗ fictional people
+  - revised: 2026-12-14, owner-approved trim (was: ✗ fictional people); unticked: no chip left, the subtitle shows
+  - from: subtitle "Spain-born people don't count unless Wikipedia lists them as Hispanic"; scope "A real Hispanic or Latino person notable in computing, as Wikipedia classifies them."
+- [ ] **191. Name a matrix factorization** · `matrix-factorization` · next played 2027-01-11
+  - chips: ✓ variants count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ variants count); unticked: no chip left, the subtitle shows
+  - from: subtitle "A named decomposition into matrix factors, not PCA"; scope "Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra."
+- [x] **192. Name a Python standard library module** · `python-stdlib-module` · next played 2027-01-11
+  - chips: ✓ submodules count · ✗ third-party packages
+  - revised: 2026-12-14, owner-approved trim (was: ✓ submodules? · ✗ third-party packages)
+  - from: subtitle "(none)"; scope "Any module shipped with CPython and listed in the Python standard library documentation."
+- [x] **193. Name a block cipher** · `block-cipher` · next played 2027-01-12
+  - chips: ✗ cipher modes · ✗ stream ciphers
+  - revised: 2026-12-14, owner-approved trim (was: ✗ hash functions)
+  - from: subtitle "The cipher itself, not modes, stream ciphers or key sizes"; scope "a named symmetric block cipher algorithm that has been published or standardized."
+- [x] **194. Name a collision detection algorithm** · `collision-detection-algorithm` · next played 2027-01-12
+  - chips: ✓ distance tests count · ✗ physics engines
+  - from: subtitle "(none)"; scope "Any named algorithm for testing or computing intersection or distance between two convex or polygonal shapes or meshes."
+- [x] **195. Name a CPU side-channel attack** · `cpu-side-channel-attack` · next played 2027-01-12
+  - chips: ✗ mitigations · ✗ software-only exploits
+  - from: subtitle "A specific named attack, not a general technique or a fix"; scope "a named attack that infers secret data from CPU microarchitectural behaviour such as timing, caches or power, as described in papers or disclosures."
+- [x] **196. Name a graph algorithm** · `graph-algorithm` · next played 2027-01-12
+  - chips: ✓ flow and matching · ✗ problems
+  - from: subtitle "A named algorithm, not a problem like graph colouring"; scope "Any named algorithm whose input is a graph and whose purpose is to compute a graph property, path, tree, flow or matching."
+- [x] **197. Name a spreadsheet function** · `spreadsheet-function` · next played 2027-01-12
+  - chips: ✗ add-in functions · ✗ user-defined names
+  - revised: 2026-12-14, owner-approved trim (was: ✓ any of the three · ✗ add-in functions · ✗ user-defined names)
+  - from: subtitle "(none)"; scope "Any built-in function of Excel, LibreOffice Calc or Google Sheets; user-defined names and add-in functions are out."
+- [x] **198. Name a Unix command** · `unix-command` · next played 2027-01-12
+  - chips: ✓ GNU and BSD tools · ✗ shell builtins · ✗ package managers
+  - from: subtitle "Standard Unix tools, not shell builtins or add-on package managers"; scope "Any executable program in POSIX, GNU coreutils, util-linux, BSD userland or a comparable standard Unix toolset, named in its man page."
+- [x] **199. Name a clustering algorithm** · `clustering-algorithm` · next played 2027-01-13
+  - chips: ✗ classifiers
+  - from: subtitle "(none)"; scope "Any named algorithm that partitions or groups unlabeled data points by similarity."
+- [x] **200. Name a text editor** · `text-editor` · next played 2027-01-13
+  - chips: ✓ historical ones count · ✗ IDEs · ✗ word processors
+  - from: subtitle "Plain-text editors, not word processors or file viewers"; scope "Any named program whose main purpose is editing plain text files, whether terminal, GUI, or historical, such as Notepad or ed."
+- [x] **201. Name a computer bus or peripheral interface standard** · `bus-standard` · next played 2027-01-14
+  - chips: ✓ dead ones count · ✗ wireless protocols
+  - from: subtitle "Internal buses and external ports, old or new"; scope "a named standard for a computer system bus, expansion bus or peripheral interface."
+- [x] **202. Name a complexity class** · `complexity-class` · next played 2027-01-14
+  - chips: ✓ obscure ones count · ✗ Big-O rates
+  - revised: 2026-12-14, owner-approved trim (was: ✓ obscure Zoo classes · ✗ Big-O rates)
+  - from: subtitle "Theory classes of problems, not Big-O growth rates"; scope "Any named class of decision problems defined by a resource bound or model in the Complexity Zoo or the literature."
+- [x] **203. Name a DNS record type** · `dns-record-type` · next played 2027-01-14
+  - chips: ✓ obsolete types count · ✗ DNS software
+  - from: subtitle "Registered record types, not query types like AXFR or ANY"; scope "Any resource record type with a registered TYPE number in the IANA DNS parameters registry."
+- [x] **204. Name a historical cipher** · `historical-cipher` · next played 2027-01-14
+  - chips: ✓ mechanical ones count · ✗ codes
+  - from: subtitle "Pre-1970 ciphers, not codes like Morse or modern ones like DES"; scope "a named classical or mechanical cipher system used before modern computing."
+- [x] **205. Name a Linux perf event** · `linux-perf-event` · next played 2027-01-15
+  - chips: ✓ tracepoints count · ✗ perf subcommands
+  - from: subtitle "Any event from perf list, not just CPU stats"; scope "Any event name listed by perf list, including generic hardware, cache, software and tracepoint events."
+- [x] **206. Name a refactoring** · `refactoring` · next played 2027-01-15
+  - chips: ✗ code smells · ✗ IDE tools
+  - from: subtitle "A named behaviour-preserving change, not a smell, pattern or tool"; scope "Any named behaviour-preserving code transformation from Martin Fowler's refactoring catalogue or an equivalent published catalogue."
+- [x] **207. Name a computer port or connector** · `computer-port` · next played 2027-01-16
+  - chips: ✓ legacy ports count · ✗ internal slots
+  - from: subtitle "Physical plugs only; not Ethernet, PCIe or wireless"; scope "Any physical computer port, connector or interface plug; wireless standards and internal bus slots are out."
+- [x] **208. Name a filesystem** · `filesystem` · next played 2027-01-16
+  - chips: ✓ dead ones count · ✓ network filesystems · ✗ partition table formats
+  - revised: 2026-12-14, owner-approved trim (was: ✓ dead ones count · ✗ network protocols · ✗ partition table formats)
+  - from: subtitle "(none)"; scope "Any named on-disk or in-memory file system implementation, local or flash-based, used or historic, as listed in Linux or BSD kernel sources or Wikipedia's comparison list."
+- [ ] **209. Name an MCMC sampling algorithm** · `mcmc-sampling-algorithm` · next played 2027-01-17
+  - chips: ✓ kernels count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ kernels count); unticked: no chip left, the subtitle shows
+  - from: subtitle "Not plain Monte Carlo like importance sampling, nor tree search"; scope "Any named Markov chain Monte Carlo algorithm or transition kernel for sampling from a target distribution."
+- [x] **210. Name a compiler** · `compiler` · next played 2027-01-19
+  - chips: ✓ historical ones count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ historical ones count · ✗ assemblers)
+  - from: subtitle "Any language, any target; interpreters and linkers don't count"; scope "Any named program that translates source code in a programming language into another form, current or historical."
+- [x] **211. Name a distributed hash table** · `distributed-hash-table` · next played 2027-01-19
+  - chips: ✓ deployed systems count · ✗ file-sharing clients
+  - from: subtitle "A key-lookup protocol or overlay design, not a P2P app"; scope "Any named DHT protocol or overlay design from peer-to-peer research or deployed systems."
+- [x] **212. Name a GPU microarchitecture** · `gpu-microarchitecture` · next played 2027-01-19
+  - chips: ✓ any vendor · ✗ card models
+  - from: subtitle "GPU design generations, not card models or chip codes like GA102"; scope "a named GPU architecture from any vendor, past or present."
+- [ ] **213. Name an image filter** · `image-filter` · next played 2027-01-20
+  - chips: ✗ photo-app presets
+  - revised: 2026-12-14, owner-approved trim (was: ✗ plain effects); then the clash pass found the trim's own chip wrong; unticked
+  - from: subtitle "A named algorithm, not a plain effect like blur or grayscale"; scope "Any named convolution, edge-preserving or edge-detecting image filter from image processing literature."
+- [x] **214. Name a portable media player** · `portable-media-player` · next played 2027-01-20
+  - chips: ✓ firmware counts · ✗ phones
+  - revised: 2026-12-14, owner-approved trim (was: ✓ firmware counts · ✗ single models · ✗ phones)
+  - from: subtitle "Product lines or firmware, not single models, phones or consoles"; scope "Any named product line of pocket-sized devices or player firmware built mainly to play music or video, but not individual models, phones, game consoles, desktop apps, or accessories."
+- [x] **215. Name a consensus protocol** · `consensus-protocol` · next played 2027-01-21
+  - chips: ✓ Byzantine-tolerant ones · ✗ blockchain coins
+  - from: subtitle "(none)"; scope "Any named protocol from the literature or a system that lets distributed processes agree on a value or log."
+- [x] **216. Name a social network, current or dead** · `social-network` · next played 2027-01-22
+  - chips: ✓ niche or regional · ✗ messaging apps · ✗ forums
+  - revised: 2026-12-14, owner-approved trim (was: ✓ defunct ones count · ✓ niche or regional · ✗ messaging apps · ✗ forums)
+  - from: subtitle "Profiles and connections, not forums or chat apps (Reddit, Discord)"; scope "Any social networking service, current or defunct; messaging-only apps and forums software are out."
+- [x] **217. Name an architectural pattern** · `architectural-pattern` · next played 2027-01-23
+  - chips: ✗ cloud vendor services
+  - from: subtitle "System-level styles, not class-level patterns like Singleton"; scope "Any named high-level structure for organising a software system, described in a published architecture catalogue or in the literature."
+- [x] **218. Name a build tool** · `build-tool` · next played 2027-01-23
+  - chips: ✓ language-specific ones
+  - from: subtitle "Drives builds from dependencies; not compilers, IDEs or npm"; scope "Any named program that drives compiling, linking, or other build steps from a dependency description, such as Ninja or Bazel."
+- [x] **219. Name a state management library** · `state-management-library` · next played 2027-01-23
+  - chips: ✓ dead ones count · ✗ built-in hooks
+  - revised: 2026-12-14, owner-approved trim (was: ✓ dead ones count · ✗ built-in hooks · ✗ state machine libraries · ✗ data-fetching caches)
+  - from: subtitle "Front-end app state libraries, not built-in hooks or state machines"; scope "Any named published library for holding and updating application state in a front-end framework, current or historical."
+- [x] **220. Name a penetration testing tool** · `penetration-testing-tool` · next played 2027-01-24
+  - chips: ✓ red team tools count · ✗ Linux distros · ✗ hardware gadgets
+  - from: subtitle "A named software tool, not a distro (Kali) or hardware gadget"; scope "a named software tool used in security testing or red teaming."
+- [x] **221. Name a dynamic programming problem** · `dynamic-programming-problem` · next played 2027-01-26
+  - chips: ✓ counting problems count
+  - revised: 2026-12-14, owner-approved trim (was: ✓ counting problems count · ✗ algorithms in general · ✗ graph search only)
+  - from: subtitle "Not a technique like memoization, nor plain Fibonacci"; scope "Any named optimization or counting problem with a standard dynamic programming solution."
+- [x] **222. Name a woman in computing** · `woman-in-computing` · not scheduled
+  - chips: ✓ past or present
+  - revised: 2026-12-14, owner-approved trim (was: ✓ past or present · ✗ non-computing figures)
+  - from: subtitle "Real women classed in computing on Wikipedia, not just tech figures"; scope "A real woman notable in computing, past or present, as Wikipedia classifies her."
+
+## 3. Clash pass: a ✗ chip seems to rule out answers the bank accepts (Sonnet, 2026-12-14)
+
+chips.py's check only catches a chip phrase that is itself an answer name; this pass had Sonnet read each ✗ chip against every accepted answer (`design/chips/clash.py`, results in `design/chips/clash-2026-12-14.json`). 89 chips, ranked by the shallowest answer they rule out, then by how many. Some are Sonnet stretching (Topcoder as a "single round"); the default fix is to drop the chip, but sometimes the bank is what is wrong (Creative Commons licences under software licence). Nothing here is applied. Tick = drop the chip; or write the fix after the line.
+
+- [ ] `game-ai-technique` ✗ general ML algorithms: rules out 18: neural network (Off-by-one), reinforcement learning (Null pointer exception), Q-learning (Null pointer exception), deep Q-network (Null pointer exception), genetic algorithm (Null pointer exception), +13 more. Why: Generic ML model, not game-specific
+- [ ] `software-failure` ✗ service outages: rules out 9: 2024 CrowdStrike incident (Off-by-one), AT&T long-distance network crash of 1990 (Null pointer exception), 2022 Southwest Airlines scheduling meltdown (Null pointer exception), 2018 TSB IT migration failure (Null pointer exception), 2010 McAfee faulty update incident (Null pointer exception), +4 more. Why: Global outage of Windows systems from a faulty update
+- [ ] `unix-command` ✗ shell builtins: rules out 7: cd (Off-by-one), echo (Off-by-one), pwd (Off-by-one), kill (Off-by-one), printf (Off-by-one), +2 more. Why: cd is the classic shell builtin
+- [ ] `ide` ✗ text editors: rules out 6: Visual Studio Code (Off-by-one), Zed (Memory leak), Geany (Memory leak), Rapid PHP Editor (Race condition), PHPEdit (Race condition), +1 more. Why: Widely described as a source-code/text editor, not a full IDE
+- [ ] `bug` ✗ error messages: rules out 3: Syntax error (Off-by-one), Type error (Null pointer exception), Uncaught exception (Null pointer exception). Why: Literally the compiler/interpreter error message players see
+- [ ] `system-on-chip` ✗ bare CPU cores: rules out 2: Intel Atom (Off-by-one), BlackParrot (Heisenbug). Why: Atom is a CPU core/microarchitecture family, not a specific SoC
+- [ ] `timekeeping-bug` ✗ clock drift: rules out 1: Patriot missile failure at Dhahran (Off-by-one). Why: Famous failure caused by accumulating clock error from truncation, i.e. clock drift.
+- [ ] `social-network` ✗ forums: rules out 3: The WELL (Works on my machine), Moltbook (Null pointer exception), Front Porch Forum (Heisenbug). Why: Classic online conferencing and discussion forum community
+- [ ] `http-status-code` ✗ unofficial codes: rules out 2: 418 I'm a teapot (Works on my machine), 306 (Heisenbug). Why: April Fools' joke code from RFC 2324, not an official status code
+- [ ] `x86-cpu-feature-flag` ✗ instruction mnemonics: rules out 29: POPCNT (Null pointer exception), RDRAND (Null pointer exception), RDSEED (Null pointer exception), LZCNT (Memory leak), XSAVE (Memory leak), +24 more. Why: Instruction mnemonic
+- [ ] `instruction-set-architecture` ✗ specific chips: rules out 25: Motorola 68000 (Null pointer exception), Z80 (Null pointer exception), 8086 (Null pointer exception), 6502 (Null pointer exception), 8080 (Null pointer exception), +20 more. Why: Named for a specific Motorola chip.
+- [ ] `software-license` ✗ non-software licenses: rules out 20: CC BY (Null pointer exception), CC BY-NC-ND (Null pointer exception), CC BY-NC-SA (Null pointer exception), CC0 (Null pointer exception), CC BY-NC (Null pointer exception), +15 more. Why: Creative Commons licenses cover creative content, not software
+- [ ] `unix-daemon` ✗ kernel threads: rules out 14: khungtaskd (Null pointer exception), kthreadd (Heisenbug), kswapd (Heisenbug), ksoftirqd (Heisenbug), khugepaged (Heisenbug), +9 more. Why: Kernel thread detecting hung tasks
+- [ ] `markup-language` ✗ data formats: rules out 10: RSS (Null pointer exception), OPML (Memory leak), GraphML (Memory leak), Atom (Race condition), KML (Race condition), +5 more. Why: RSS is a web feed data format.
+- [ ] `shading-technique` ✗ texture mapping: rules out 10: normal mapping (Null pointer exception), bump mapping (Null pointer exception), Cube mapping (Null pointer exception), parallax mapping (Memory leak), Sphere mapping (Race condition), +5 more. Why: Normal maps are textures applied to surfaces.
+- [ ] `proof-system` ✗ formal proof assistants: rules out 9: Lean kernel (Null pointer exception), Agda (Memory leak), Isabelle/HOL (Memory leak), ACL2 (Memory leak), Prototype Verification System (PVS) (Memory leak), +4 more. Why: Lean is a formal proof assistant.
+- [ ] `classic-ai-program` ✗ bare techniques: rules out 8: perceptron (Null pointer exception), ID3 (Memory leak), C4.5 (Memory leak), LeNet (Race condition), Graphplan (Race condition), +3 more. Why: A learning algorithm/model, not a standalone program
+- [ ] `documentation-generator` ✗ static site builders: rules out 7: Docusaurus (Null pointer exception), VitePress (Null pointer exception), VuePress (Null pointer exception), MkDocs (Null pointer exception), Antora (Race condition), +2 more. Why: Static site generator for documentation websites
+- [ ] `assistive-technology` ✗ keyboards and mice: rules out 6: on-screen keyboard (Null pointer exception), Accessibility Keyboard (Null pointer exception), Camera Mouse (Heisenbug), HeadMouse (Heisenbug), Footmouse (Heisenbug), +1 more. Why: A keyboard, just a virtual one.
+- [ ] `game-ai-technique` ✗ specific games' AI: rules out 5: AlphaZero (Null pointer exception), AlphaZero-style training (Null pointer exception), MuZero (Race condition), AlphaStar league training (Heisenbug), Radiant AI (Heisenbug). Why: Specific system playing Go/chess/shogi
+- [ ] `linux-system-call` ✗ libc-only functions: rules out 5: readdir (Null pointer exception), syscall (Null pointer exception), signal (Null pointer exception), getpagesize (Heisenbug), getdtablesize (Heisenbug). Why: glibc directory function; the real syscall is getdents
+- [ ] `win32-api-function` ✗ types and macros: rules out 4: RtlFillMemory (Null pointer exception), RtlMoveMemory (Null pointer exception), RtlZeroMemory (Memory leak), RtlCopyMemory (Heisenbug). Why: Documented as a macro; its alias FillMemory is one too.
+- [ ] `bus-standard` ✗ wireless protocols: rules out 3: IrDA (Null pointer exception), Wireless USB (Memory leak), NFC-WI (Heisenbug). Why: IrDA is an infrared wireless communication protocol
+- [ ] `code-formatter` ✗ linters: rules out 3: Ruff (Null pointer exception), ktlint (Memory leak), sqlfluff (Memory leak). Why: Ruff is best known as a fast Python linter.
+- [ ] `computational-model` ✗ hardware architectures: rules out 3: stack machine (Null pointer exception), Topological quantum computer (Race condition), Accumulator machine (Heisenbug). Why: Stack machines are a real CPU architecture family.
+- [ ] `intel-microarchitecture` ✗ specific CPU models: rules out 3: i486 (Null pointer exception), Pentium Pro (Null pointer exception), iAPX 432 (Heisenbug). Why: i486 is a specific processor model, not a microarchitecture name
+- [ ] `software-metric` ✗ performance benchmarks: rules out 3: requests per second (Null pointer exception), p99 latency (Null pointer exception), throughput (Null pointer exception). Why: RPS is a standard load-test benchmark figure.
+- [ ] `consensus-protocol` ✗ blockchain coins: rules out 2: Algorand (Null pointer exception), Avalanche (Null pointer exception). Why: Algorand is a blockchain with its own ALGO coin.
+- [ ] `defunct-computer-company` ✗ software companies: rules out 2: Be Inc. (Null pointer exception), GO Corporation (Race condition). Why: Best known for BeOS, an operating system company
+- [ ] `design-pattern` ✗ architectural styles: rules out 2: Layered Architecture (Null pointer exception), hexagonal architecture (Memory leak). Why: Layered architecture is a classic architectural style.
+- [ ] `microprocessor` ✗ microcontrollers: rules out 2: Cortex-M3 (Null pointer exception), PicoBlaze (Race condition). Why: ARM Cortex-M cores are designed for microcontrollers
+- [ ] `testing-technique` ✗ static analysis: rules out 2: Static testing (Null pointer exception), Static program analysis (Null pointer exception). Why: Static testing is examining code without executing it, i.e. static analysis.
+- [ ] `ci-service` ✗ code hosts: rules out 1: Azure DevOps (Null pointer exception). Why: Full platform including Azure Repos git hosting, not only CI
+- [ ] `git-subcommand` ✗ aliases: rules out 1: stage (Null pointer exception). Why: git stage is just a built-in synonym for git add.
+- [ ] `it-outage` ✗ data breaches: rules out 1: PlayStation Network outage (Null pointer exception). Why: The 2011 outage was the shutdown after a breach exposing 77 million accounts.
+- [ ] `linux-boot-parameter` ✗ sysctl keys: rules out 1: disable_ipv6 (Null pointer exception). Why: net.ipv6.conf.all.disable_ipv6 is a sysctl key; the boot parameter is ipv6.disable.
+- [ ] `monitoring-system` ✗ process viewers: rules out 1: Glances (Null pointer exception). Why: Glances is a top/htop-style system and process viewer.
+- [ ] `programming-contest` ✗ single rounds: rules out 1: Topcoder (Null pointer exception). Why: Accepts aliases 'Topcoder SRM' and 'Single Round Match', which are single rounds.
+- [ ] `scheduling-algorithm` ✗ load balancing: rules out 1: Least connection scheduling (Null pointer exception). Why: Least-connections is a classic load-balancing algorithm for distributing requests across servers.
+- [ ] `text-editor` ✗ word processors: rules out 1: TextEdit (Null pointer exception). Why: macOS rich-text app widely regarded as a basic word processor
+- [ ] `web-attack` ✗ network-level floods: rules out 1: HTTP flood (Null pointer exception). Why: A request flood DDoS, which players would read as a flood.
+- [ ] `web-framework` ✗ CSS kits: rules out 1: Bootstrap (Null pointer exception). Why: Bootstrap is the best-known CSS toolkit.
+- [ ] `wiki` ✗ single-topic wikis: rules out 12: PCGamingWiki (Memory leak), Wookieepedia (Race condition), ArchWiki (Race condition), Liquipedia (Race condition), Ballotpedia (Race condition), +7 more. Why: Wiki devoted solely to PC gaming
+- [ ] `penetration-testing-tool` ✗ hardware gadgets: rules out 9: USB Rubber Ducky (Memory leak), WiFi Pineapple (Memory leak), Bash Bunny (Memory leak), WiFi Coconut (Memory leak), Proxmark3 (Memory leak), +4 more. Why: Hak5 hardware keystroke-injection gadget
+- [ ] `gpu-microarchitecture` ✗ card models: rules out 5: GeForce FX (Memory leak), Riva 128 (Race condition), Riva TNT (Race condition), Voodoo (Race condition), ATI Rage 128 (Race condition). Why: GeForce FX is a consumer graphics card product line
+- [ ] `microprocessor` ✗ multi-chip CPUs: rules out 5: iAPX 432 (Memory leak), DEC LSI-11 (Race condition), MCP-1600 (Heisenbug), National IMP-16 (Heisenbug), MCS-40 (Heisenbug). Why: The CPU was implemented as a multi-chip set
+- [ ] `static-site-generator` ✗ CMSs: rules out 3: Statamic (Memory leak), Publii (Memory leak), Openrat (Heisenbug). Why: Statamic is a flat-file CMS.
+- [ ] `cms` ✗ static site generators: rules out 2: Lektor (Memory leak), Publii (Memory leak). Why: Lektor is a static site generator.
+- [ ] `serialization-format` ✗ network protocols: rules out 2: XML-RPC (Memory leak), D-Bus (Memory leak). Why: XML-RPC is a remote procedure call protocol sent over HTTP.
+- [ ] `text-editor` ✗ IDEs: rules out 2: Geany (Memory leak), SlickEdit (Memory leak). Why: Geany describes itself as a lightweight IDE
+- [ ] `acpi-table` ✗ other firmware tables: rules out 1: UEFI (Memory leak). Why: UEFI is firmware itself; reads as a non-ACPI firmware table
+- [ ] `character-encoding` ✗ ciphers: rules out 1: Morse code (Memory leak). Why: Players often call Morse a cipher, though it is really a code.
+- [ ] `cryptographic-hardness-assumption` ✗ algorithms or schemes: rules out 1: NTRU (Memory leak). Why: NTRU is a lattice-based encryption scheme, not an assumption by name.
+- [ ] `dependency-injection-framework` ✗ service locators: rules out 1: laminas-servicemanager (Memory leak). Why: Laminas ServiceManager is a PSR-11 service locator by its own description.
+- [ ] `design-principle` ✗ design patterns: rules out 1: GRASP (Memory leak). Why: Acronym literally stands for General Responsibility Assignment Software Patterns
+- [ ] `windows-version` ✗ editions: rules out 1: Windows Mobile 2003 Second Edition (Memory leak). Why: Name is literally an edition (Second Edition) of Windows Mobile 2003.
+- [ ] `home-computer-1980s` ✗ business PCs: rules out 8: Osborne 1 (Race condition), NEC PC-9801 (Race condition), Lobo MAX-80 (Race condition), Triumph-Adler Alphatronic PC (Race condition), Ferguson Big Board (Race condition), +3 more. Why: Portable CP/M computer aimed at business users
+- [ ] `historical-cipher` ✗ codes: rules out 3: Tap code (Race condition), Shackle code (Heisenbug), Poem code (Heisenbug). Why: Name is literally a 'code'
+- [ ] `window-manager` ✗ full desktops: rules out 3: Project Looking Glass (Race condition), Visual User Environment (Heisenbug), Moksha (Heisenbug). Why: It is a 3D desktop environment.
+- [ ] `graphics-api` ✗ game engines: rules out 2: RenderWare (Race condition), Ab4d.SharpEngine (Heisenbug). Why: RenderWare is a well-known game engine/middleware.
+- [ ] `software-license` ✗ EULAs: rules out 2: IEC Code Components End-user license agreement (Race condition), IEC-Code-Components-EULA (Heisenbug). Why: Explicitly an end-user license agreement
+- [ ] `static-site-generator` ✗ page builders: rules out 2: Primo (Race condition), Silex (Heisenbug). Why: Primo is a visual page builder and CMS.
+- [ ] `supercomputer-pre-2000` ✗ mainframes: rules out 2: IBM System/360 Model 195 (Race condition), IBM System/360 Model 91 (Heisenbug). Why: System/360 is IBM's archetypal mainframe family.
+- [ ] `arm-core` ✗ whole SoCs: rules out 1: A64FX (Race condition). Why: Fujitsu's A64FX is a complete processor/SoC, not a core design.
+- [ ] `computer-port` ✗ internal slots: rules out 1: edge connector (Race condition). Why: Card edge connectors are the internal expansion slots (PCI/PCIe/ISA) the chip excludes.
+- [ ] `music-software` ✗ players: rules out 1: TiMidity++ (Race condition). Why: Primarily a MIDI file player/renderer, not a music-making program.
+- [ ] `serialization-format` ✗ media formats: rules out 1: Resource Interchange File Format (Race condition). Why: RIFF is the container behind WAV and AVI media files.
+- [ ] `terminal-emulator` ✗ multiplexers: rules out 1: mtm (Race condition). Why: mtm is the Micro Terminal Multiplexer, a tmux-like multiplexer.
+- [ ] `web-framework` ✗ CMSs: rules out 1: MODX (Race condition). Why: MODX is a content management system.
+- [ ] `fft-algorithm` ✗ other transforms: rules out 7: number-theoretic transform (Heisenbug), Fermat number transform (Heisenbug), Mersenne number transform (Heisenbug), Nussbaumer-Quandalle polynomial transform (Heisenbug), Nussbaumer's transform (Heisenbug), +2 more. Why: NTT is a different transform, not a Fourier transform.
+- [ ] `string-matching-algorithm` ✗ fuzzy matching: rules out 5: Levenshtein automaton (Heisenbug), Wu-Manber k-errors (Heisenbug), Bitap with errors (Heisenbug), Landau-Vishkin (Heisenbug), Myers' bit-vector algorithm (Heisenbug). Why: Automaton for approximate (edit-distance) matching, i.e. fuzzy matching
+- [ ] `copy-protection` ✗ plain encryption: rules out 4: CPS-2 encryption (Heisenbug), Common Scrambling Algorithm (Heisenbug), DVB-CSA (Heisenbug), MPEG Common Encryption (Heisenbug). Why: Named as an encryption scheme, not a distinct copy-protection mechanism.
+- [ ] `spreadsheet-function` ✗ add-in functions: rules out 4: WEEKNUM_ADD (Heisenbug), OPT_PROB_INMONEY (Heisenbug), EASTERSUNDAY (Heisenbug), EUROCONVERT (Heisenbug). Why: Calc add-in function, not a built-in
+- [ ] `keyboard-layout` ✗ keyboard models: rules out 2: Blickensderfer (Heisenbug), bit-paired keyboard (Bit Flip). Why: Blickensderfer is a specific typewriter model, not a layout name.
+- [ ] `malware-family` ✗ hacker groups: rules out 2: Vice Society (Heisenbug), Gentlemen (Heisenbug). Why: Vice Society is a ransomware gang, not a malware family.
+- [ ] `profiler` ✗ monitoring services: rules out 2: Blackfire Profiler (Heisenbug), Plumbr (Heisenbug). Why: Blackfire is a hosted SaaS performance monitoring and profiling service.
+- [ ] `texture-compression-format` ✗ image file formats: rules out 2: GNF (Heisenbug), RGBE (Heisenbug). Why: GNF is Sony's PlayStation texture file format, an image container.
+- [ ] `cms` ✗ wikis: rules out 1: Tiki Wiki CMS Groupware (Heisenbug). Why: Tiki Wiki is a wiki-based platform, with wiki in its name.
+- [ ] `code-smell` ✗ bugs: rules out 1: buggy tests (Heisenbug). Why: Tests containing bugs; plainly reads as a bug
+- [ ] `concurrency-control-protocol` ✗ mutexes and locks: rules out 1: transactional mutex lock (Heisenbug). Why: Literally a mutex lock, so players would read it as excluded.
+- [ ] `elliptic-curve` ✗ signature schemes: rules out 1: Ed448 (Heisenbug). Why: Ed448 is the name of the EdDSA signature scheme in RFC 8032.
+- [ ] `kubernetes-resource-kind` ✗ custom resources: rules out 1: CustomResourceDefinition (Heisenbug). Why: A CRD is the definition of custom resources, plainly the excluded thing.
+- [ ] `linux-tracing-tool` ✗ plain debuggers: rules out 1: rr (Heisenbug). Why: rr is a record-and-replay reverse debugger, used like gdb.
+- [ ] `mobile-operating-system` ✗ launchers and skins: rules out 1: Cherry OS (Heisenbug). Why: Described as an Android-based Cherry Mobile release, i.e. an Android skin.
+- [ ] `multiplication-algorithm` ✗ matrix methods: rules out 1: Winograd's inner-product trick (Heisenbug). Why: Winograd's inner-product trick is a matrix-multiplication method, not general number multiplication.
+- [ ] `numerical-root-finding-method` ✗ optimization methods: rules out 1: quasi-Newton method (Heisenbug). Why: Quasi-Newton (BFGS family) is widely known as an optimization method.
+- [ ] `social-network` ✗ messaging apps: rules out 1: Emojli (Heisenbug). Why: Emoji-only messaging app
+- [ ] `video-codec` ✗ image-only formats: rules out 1: Alias PIX (Heisenbug). Why: Alias PIX is a still-image file format, not a video codec.
+- [ ] `distributed-hash-table` ✗ file-sharing clients: rules out 1: Overnet (Bit Flip). Why: Overnet was a P2P file-sharing client/network built on eDonkey.

@@ -1,0 +1,582 @@
+# Works on my machine, krillion-style: a re-pick of all 222 approved categories
+
+**107 of 222 approved categories have no Works on my machine in this revision, on purpose** (31 of them drop the pick they have now; the list is at the end). 115 have picks, 12 of them more than one (128 picks in all): 30 keep today's pick with a new quip, 13 promote an answer already in the bank, 84 are answers the bank does not have (puns and gotchas), and 1 is a real answer the bank is missing.
+
+The rule this follows (owner, 2026-12-08, from krillion's real Too Clever picks: Jensen Huang, Human, Dr Pepper): a pick is what a player types **to be cute**: a pun, a gotcha, a joke answer or the "obscure" pick everyone reaches for. Never a pick that rewards knowing the field (futex, PAQ, bhyve). As many per prompt as are equally good (owner, 2026-12-08: bogosort and sleep sort), none where nothing is funny, and every pick has a quip aimed at the player. Puns that aren't members (Dr Pepper) are allowed but owner-picked only.
+
+**Order:** best first, by how likely players are to type it *and* how well the quip lands; an item ranks by its best pick. Section 1 is the top contenders, section 2 strong ones, section 3 worth a look (unticked: Claude is lukewarm).
+
+**How to hand back:** untick what isn't clever enough; tick a section-3 one you like. With several picks, the tick takes them all: drop one in the owner line (`owner: drop sleep sort`), or change a quip (`owner: quip sleep sort: …`). Then tell Claude: it rewrites `WOMM_RULE` with the ticked ones as examples, applies the picks (owner edits through bankedit; replaced picks move to their rarity tier), and specs how non-members enter the bank. Picks that aren't in the bank wait for that spec; nothing is applied before you tick.
+
+## 1. Top contenders
+
+- [x] **1. Name a type of lock** · `lock` · 2 picks · deadlock: not in the bank · padlock: not in the bank
+  - Bit Flip: none · Works on my machine: deadlock (why: “two locks walk into a bar. neither leaves.”) · Works on my machine: padlock (why: “wrong kind of lock.”)
+  - now: RCU (RCU moves to its rarity tier)
+  - why: deadlock: the cheeky answer to "type of lock": what locks cause, not a lock; padlock: the Dr Pepper of this prompt: a real lock, the wrong kind
+  - risks: the game's matcher today corrects “deadlock” to shared lock (a typo match); adding it as an entry fixes that; padlock is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **2. Name a programming language** · `programming-language` · 2 picks · HTML: not in the bank · Brainfuck: keep, new quip
+  - Bit Flip: none · Works on my machine: HTML (why: “it's markup, dude”) · Works on my machine: Brainfuck (why: “eight characters. zero mercy.”)
+  - now: Brainfuck (unchanged)
+  - why: HTML: the oldest flame war in the field, typed on purpose to start it; Brainfuck: krillion's FAQ kind: the "obscure" language everyone reaches for
+  - risks: HTML is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **3. Name a type of bug** · `bug` · 2 picks · feature: not in the bank · heisenbug: keep, new quip
+  - Bit Flip: none · Works on my machine: feature (why: “closed: works as intended”) · Works on my machine: heisenbug (why: “you found one. now it's gone.”)
+  - now: heisenbug (unchanged)
+  - why: feature: it's not a bug, it's a feature, typed by every joker; heisenbug: the go-to clever bug, and a tier in this game
+  - risks: feature is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **4. Name a chatbot or AI assistant** · `chatbot` · 2 picks · Clippy: not in the bank · SmarterChild: in the bank
+  - Bit Flip: none · Works on my machine: Clippy (why: “It looks like you're trying to name a chatbot.”) · Works on my machine: SmarterChild (why: “still waiting on your reply.”)
+  - now: Tay (Tay moves to its rarity tier)
+  - why: Clippy: the go-to joke assistant; an Office Assistant, never a chatbot; SmarterChild: the nostalgic pick everyone on AIM reaches for
+  - risks: Clippy is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec; moves SmarterChild out of Race condition (an owner edit)
+- [x] **5. Name a sorting algorithm** · `sorting-algorithm` · 3 picks · bogosort: keep, new quip · sleep sort: keep, new quip · Stalin sort: in the bank
+  - Bit Flip: none · Works on my machine: bogosort (why: “O(n!) on a good day. there is no bad day, there is only forever.”) · Works on my machine: sleep sort (why: “sorts a million in about eleven days. correctly.”) · Works on my machine: Stalin sort (why: “O(n). elements out of order are eliminated.”)
+  - now: bogosort, sleep sort (unchanged)
+  - why: bogosort: the famous joke sort; everyone who knows one names it; sleep sort: the other famous joke sort, equally iconic; Stalin sort: the meme sort that goes round every few years
+  - risks: moves Stalin sort out of Heisenbug (an owner edit)
+- [x] **6. Name a database** · `database` · keep, new quip
+  - Bit Flip: none · Works on my machine: Microsoft Excel (why: “the world's most popular database. tragically.”)
+  - now: Microsoft Excel (unchanged)
+  - why: the classic dig at business IT
+- [x] **7. Name an HTTP status code** · `http-status-code` · keep, new quip
+  - Bit Flip: none · Works on my machine: 418 I'm a teapot (why: “short and stout.”)
+  - now: 418 I'm a teapot (unchanged)
+  - why: the one joke status code everyone knows
+- [x] **8. Name a text editor** · `text-editor` · 2 picks · Microsoft Word: not in the bank · ed: keep, new quip
+  - Bit Flip: none · Works on my machine: Microsoft Word (why: “close enough. no it isn't.”) · Works on my machine: ed (why: “ed is the standard text editor.”)
+  - now: ed (unchanged)
+  - why: Microsoft Word: the deliberately wrong answer to start a vim/emacs fight; ed: the famous ed(1) joke, typed by those who know it
+  - risks: Microsoft Word is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **9. Name a cryptographic attack** · `cryptographic-attack` · keep, new quip
+  - Bit Flip: none · Works on my machine: rubber-hose cryptanalysis (why: “the $5 wrench never fails.”)
+  - now: rubber-hose cryptanalysis (unchanged)
+  - why: xkcd 538's attack: the go-to clever pick
+- [x] **10. Name an error-detecting or error-correcting code** · `error-code` · not in the bank
+  - Bit Flip: none · Works on my machine: 404 (why: “wrong kind of error code.”)
+  - now: none
+  - why: the Dr Pepper of this prompt: an HTTP status, typed for the pun
+  - risks: 404 is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **11. Name a cryptographic hash function** · `cryptographic-hash-function` · not in the bank
+  - Bit Flip: none · Works on my machine: hash browns (why: “salted, but not secure.”)
+  - now: none
+  - why: pun answer on "hash"; the quip lands a real crypto term
+  - risks: hash browns is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **12. Name a Unix daemon** · `unix-daemon` · not in the bank
+  - Bit Flip: none · Works on my machine: Maxwell's demon (why: “sorts molecules, not mail.”)
+  - now: none
+  - why: pun on daemon/demon, typed by physics people on purpose
+  - risks: Maxwell's demon is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **13. Name a continuous integration service** · `ci-service` · not in the bank
+  - Bit Flip: none · Works on my machine: works on my machine (why: “the build passes. on one machine.”)
+  - now: none
+  - why: the tier's own name, and the oldest CI joke
+  - risks: works on my machine is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **14. Name a debugger** · `debugger` · 2 picks · printf: not in the bank · rubber duck: not in the bank
+  - Bit Flip: none · Works on my machine: printf (why: “the debugger everyone actually uses.”) · Works on my machine: rubber duck (why: “quack.”)
+  - now: SoftICE (SoftICE moves to its rarity tier)
+  - why: printf: not a debugger, but what everyone reaches for; rubber duck: rubber duck debugging, typed on purpose
+  - risks: printf is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec; rubber duck is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **15. Name a font or typeface** · `typeface` · 2 picks · Papyrus: keep, new quip · Wingdings: in the bank
+  - Bit Flip: none · Works on my machine: Papyrus (why: “James Cameron sends his regards.”) · Works on my machine: Wingdings (why: “you can't read this quip either.”)
+  - now: Papyrus (unchanged)
+  - why: Papyrus: the joke font pick (Avatar, the SNL sketch); Wingdings: the joke font everyone names after Comic Sans
+  - risks: moves Wingdings out of Null pointer exception (an owner edit)
+- [x] **16. Name a famous IT outage** · `it-outage` · not in the bank
+  - Bit Flip: none · Works on my machine: Y2K (why: “the outage that famously didn't happen.”)
+  - now: none
+  - why: typed to be smart; it was a scare, not an outage
+  - risks: Y2K is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **17. Name a keyboard layout** · `keyboard-layout` · in the bank
+  - Bit Flip: none · Works on my machine: Dvorak (why: “and you've told everyone you use it.”)
+  - now: none
+  - why: krillion's own kind: the "obscure" pick everyone reaches for
+  - risks: moves Dvorak out of Null pointer exception (an owner edit)
+- [x] **18. Name a git subcommand** · `git-subcommand` · not in the bank
+  - Bit Flip: none · Works on my machine: gud (why: “skill issue.”)
+  - now: rerere (rerere moves to its rarity tier)
+  - why: git gud: a joke subcommand typed on purpose
+  - risks: gud is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **19. Name a Windows version** · `windows-version` · not in the bank
+  - Bit Flip: none · Works on my machine: Windows 9 (why: “skipped. too many programs checked for "Windows 9".”)
+  - now: Longhorn (Longhorn moves to its rarity tier)
+  - why: the version that doesn't exist, and the story why
+  - risks: Windows 9 is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **20. Name a video game console from the 1990s** · `video-game-console-1990s` · keep, new quip
+  - Bit Flip: none · Works on my machine: Philips CD-i (why: “dinner. mah boi.”)
+  - now: Philips CD-i (unchanged)
+  - why: the meme console (the CD-i Zelda games)
+- [x] **21. Name a video game console** · `video-game-console` · keep, new quip
+  - Bit Flip: none · Works on my machine: Virtual Boy (why: “headache sold separately.”)
+  - now: Virtual Boy (unchanged)
+  - why: the famous flop everyone names to be clever
+- [x] **22. Name a refactoring** · `refactoring` · not in the bank
+  - Bit Flip: none · Works on my machine: rewrite it in Rust (why: “the borrow checker approves. your manager doesn't.”)
+  - now: none
+  - why: the meme answer to any code question
+  - risks: rewrite it in Rust is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **23. Name a software testing technique** · `testing-technique` · not in the bank
+  - Bit Flip: none · Works on my machine: testing in production (why: “everyone has a test environment. some also have a production one.”)
+  - now: mutation testing (mutation testing moves to its rarity tier)
+  - why: the confession dressed up as a technique
+  - risks: testing in production is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **24. Name a version control system** · `version-control-system` · not in the bank
+  - Bit Flip: none · Works on my machine: final_final_v2 (why: “the most widely used version control system on earth.”)
+  - now: Darcs (Darcs moves to its rarity tier)
+  - why: what everyone does before they learn git
+  - risks: final_final_v2 is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **25. Name a wiki** · `wiki` · not in the bank
+  - Bit Flip: none · Works on my machine: WikiLeaks (why: “not that kind of wiki.”)
+  - now: WikiWikiWeb (WikiWikiWeb moves to its rarity tier)
+  - why: a wiki in name only; the cheeky pick
+  - risks: WikiLeaks is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **26. Name an emulator** · `emulator` · not in the bank
+  - Bit Flip: none · Works on my machine: Wine (why: “Wine Is Not an Emulator. it says so in the name.”)
+  - now: none
+  - why: the recursive-acronym pedant pick
+  - risks: Wine is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **27. Name a stream processing system** · `stream-processing-system` · not in the bank
+  - Bit Flip: none · Works on my machine: Netflix (why: “wrong kind of streaming.”)
+  - now: none
+  - why: pun on stream, typed on purpose
+  - risks: Netflix is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **28. Name an x86 instruction** · `x86-instruction` · not in the bank
+  - Bit Flip: none · Works on my machine: HCF (why: “halt and catch fire. undocumented, sadly.”)
+  - now: LOADALL (LOADALL moves to its rarity tier)
+  - why: the mythical instruction (Halt and Catch Fire)
+  - risks: HCF is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **29. Name a web attack** · `web-attack` · not in the bank
+  - Bit Flip: none · Works on my machine: Bobby Tables (why: “we call him little Bobby Tables.”)
+  - now: Slowloris (Slowloris moves to its rarity tier)
+  - why: xkcd 327; a person, not an attack, typed by everyone who knows
+  - risks: Bobby Tables is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **30. Name a supercomputer built before 2000** · `supercomputer-pre-2000` · not in the bank
+  - Bit Flip: none · Works on my machine: Deep Thought (why: “answer: 42. build time: 7.5 million years.”)
+  - now: ILLIAC IV (ILLIAC IV moves to its rarity tier)
+  - why: the Hitchhiker's computer; also a real CMU chess machine
+  - risks: Deep Thought is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **31. Name a quantum algorithm** · `quantum-algorithm` · not in the bank
+  - Bit Flip: none · Works on my machine: quantum bogosort (why: “destroy every universe where the list isn't sorted.”)
+  - now: none
+  - why: the joke quantum algorithm
+  - risks: quantum bogosort is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **32. Name a file-sharing network or program** · `file-sharing` · not in the bank
+  - Bit Flip: none · Works on my machine: sneakernet (why: “never underestimate a station wagon full of tapes.”)
+  - now: Freenet (Freenet moves to its rarity tier)
+  - why: the joke network: walking a disk over
+  - risks: sneakernet is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **33. Name an architectural pattern** · `architectural-pattern` · not in the bank
+  - Bit Flip: none · Works on my machine: big ball of mud (why: “the most widely deployed architecture in the world.”)
+  - now: strangler fig pattern (strangler fig pattern moves to its rarity tier)
+  - why: the anti-pattern everyone ships
+  - risks: big ball of mud is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **34. Name a computing benchmark** · `computing-benchmark` · not in the bank
+  - Bit Flip: none · Works on my machine: Can it run Crysis (why: “the only benchmark that matters.”)
+  - now: Dhrystone (Dhrystone moves to its rarity tier)
+  - why: the meme benchmark
+  - risks: Can it run Crysis is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **35. Name a malware family** · `malware-family` · not in the bank
+  - Bit Flip: none · Works on my machine: BonziBuddy (why: “he just wanted to help.”)
+  - now: Creeper (Creeper moves to its rarity tier)
+  - why: the nostalgic spyware everyone reaches for
+  - risks: BonziBuddy is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **36. Name a floating-point format** · `floating-point-format` · not in the bank
+  - Bit Flip: none · Works on my machine: root beer float (why: “IEEE 754 doesn't cover ice cream.”)
+  - now: x87 extended (x87 extended moves to its rarity tier)
+  - why: pun on float
+  - risks: root beer float is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **37. Name a Python standard library module** · `python-stdlib-module` · 2 picks · this: keep, new quip · antigravity: missing from the bank
+  - Bit Flip: none · Works on my machine: this (why: “Beautiful is better than ugly.”) · Works on my machine: antigravity (why: “import antigravity. you're flying!”)
+  - now: this (unchanged)
+  - why: this: the Easter-egg module (import this); antigravity: the xkcd 353 Easter egg, a real module
+  - risks: antigravity is a real answer the bank lacks: it joins the bank as a sourced line
+- [x] **38. Name a software license** · `software-license` · 2 picks · WTFPL: keep, new quip · Beerware: in the bank
+  - Bit Flip: none · Works on my machine: WTFPL (why: “do what the f*** you want.”) · Works on my machine: Beerware (why: “if you meet them some day, you owe them a beer.”)
+  - now: WTFPL (unchanged)
+  - why: WTFPL: the joke licence; Beerware: the other joke licence
+  - risks: moves Beerware out of Null pointer exception (an owner edit)
+- [x] **39. Name a Linux errno value** · `linux-errno` · keep, new quip
+  - Bit Flip: none · Works on my machine: ENOTTY (why: “not a typewriter.”)
+  - now: ENOTTY (unchanged)
+  - why: the famous misleading errno message
+- [x] **40. Name a front-end UI library** · `frontend-ui-library` · not in the bank
+  - Bit Flip: none · Works on my machine: Vanilla JS (why: “0 bytes, and still the fastest framework.”)
+  - now: MooTools (MooTools moves to its rarity tier)
+  - why: the vanilla-js.com joke
+  - risks: Vanilla JS is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **41. Name an operating system** · `operating-system` · 2 picks · TempleOS: keep, new quip · Emacs: not in the bank
+  - Bit Flip: none · Works on my machine: TempleOS (why: “640x480, 16 colours, as commanded.”) · Works on my machine: Emacs (why: “a great operating system, lacking only a decent editor.”)
+  - now: TempleOS, Plan 9 (Plan 9 moves to its rarity tier)
+  - why: TempleOS: the internet's favourite "obscure" OS; Emacs: the oldest editor-war joke
+  - risks: the game's matcher today corrects “Emacs” to Edinburgh Multiple Access System (a typo match); adding it as an entry fixes that
+- [x] **42. Name an AI program from before 2012** · `classic-ai-program` · not in the bank
+  - Bit Flip: none · Works on my machine: HAL 9000 (why: “I'm sorry, Dave.”)
+  - now: Mark V. Shaney (Mark V. Shaney moves to its rarity tier)
+  - why: fictional, typed on purpose
+  - risks: HAL 9000 is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **43. Name a monitoring system** · `monitoring-system` · not in the bank
+  - Bit Flip: none · Works on my machine: angry users (why: “the most reliable alerting system ever deployed.”)
+  - now: none
+  - why: the joke every on-call has made
+  - risks: angry users is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **44. Name a JavaScript engine** · `javascript-engine` · not in the bank
+  - Bit Flip: none · Works on my machine: Java (why: “Java is to JavaScript as car is to carpet.”)
+  - now: none
+  - why: the confusion everyone jokes about
+  - risks: Java is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **45. Name a software failure** · `software-failure` · not in the bank
+  - Bit Flip: none · Works on my machine: Windows Vista (why: “it got better. eventually.”)
+  - now: Mars Pathfinder priority inversion (Mars Pathfinder priority inversion moves to its rarity tier)
+  - why: an OS, typed as the punchline
+  - risks: Windows Vista is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **46. Name a programming paradigm** · `programming-paradigm` · not in the bank
+  - Bit Flip: none · Works on my machine: vibe coding (why: “the paradigm of not reading the diff.”)
+  - now: literate programming (literate programming moves to its rarity tier)
+  - why: the 2025 joke term, typed on purpose
+  - risks: vibe coding is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **47. Name a portable media player** · `portable-media-player` · in the bank
+  - Bit Flip: none · Works on my machine: Zune (why: “welcome to the social.”)
+  - now: Rockbox (Rockbox moves to its rarity tier)
+  - why: the go-to joke flop
+  - risks: moves Zune out of Null pointer exception (an owner edit)
+- [x] **48. Name a media player** · `media-player` · in the bank
+  - Bit Flip: none · Works on my machine: Winamp (why: “it really whips the llama's ass.”)
+  - now: none
+  - why: krillion's kind: the nostalgic pick everyone reaches for
+  - risks: moves Winamp out of Null pointer exception (an owner edit)
+
+## 2. Strong
+
+- [x] **49. Name a computer hardware company that no longer exists** · `defunct-computer-company` · not in the bank
+  - Bit Flip: none · Works on my machine: Apple (why: “nearly. 1997 was close.”)
+  - now: Symbolics (Symbolics moves to its rarity tier)
+  - why: a live company, typed for the near-death story
+  - risks: Apple is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **50. Name a computer memory technology** · `memory-technology` · not in the bank
+  - Bit Flip: none · Works on my machine: download more RAM (why: “downloadmoreram.com is still up.”)
+  - now: NVRAM (NVRAM moves to its rarity tier)
+  - why: the joke everyone knows
+  - risks: download more RAM is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **51. Name a terminal emulator** · `terminal-emulator` · in the bank
+  - Bit Flip: none · Works on my machine: Terminator (why: “I'll be back. (it's a real terminal emulator, too.)”)
+  - now: st (st moves to its rarity tier)
+  - why: pun that happens to be a real program
+  - risks: moves Terminator out of Race condition (an owner edit)
+- [x] **52. Name a network protocol** · `network-protocol` · in the bank
+  - Bit Flip: none · Works on my machine: IP over Avian Carriers (why: “high latency. excellent throughput.”)
+  - now: Gopher (Gopher moves to its rarity tier)
+  - why: the RFC 1149 joke protocol
+  - risks: moves IP over Avian Carriers out of Heisenbug (an owner edit)
+- [x] **53. Name a named graph or graph family** · `named-graph` · keep, new quip
+  - Bit Flip: none · Works on my machine: Zachary's karate club (why: “first one to cite it at the conference joins the club.”)
+  - now: Zachary's karate club (unchanged)
+  - why: network science's in-joke graph (the Karate Club Club)
+- [x] **54. Name a state management library** · `state-management-library` · not in the bank
+  - Bit Flip: none · Works on my machine: global variables (why: “state management, technically.”)
+  - now: The Elm Architecture (The Elm Architecture moves to its rarity tier)
+  - why: the confession, typed on purpose
+  - risks: global variables is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **55. Name a payment system** · `payment-system` · not in the bank
+  - Bit Flip: none · Works on my machine: exposure (why: “great for your portfolio.”)
+  - now: DigiCash (DigiCash moves to its rarity tier)
+  - why: the freelancer's joke "payment"
+  - risks: exposure is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **56. Name a block cipher** · `block-cipher` · not in the bank
+  - Bit Flip: none · Works on my machine: ROT13 (why: “use two rounds for extra security.”)
+  - now: none
+  - why: the joke cipher, and the two-rounds gag
+  - risks: ROT13 is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **57. Name an optical disc or removable storage format** · `removable-storage` · not in the bank
+  - Bit Flip: none · Works on my machine: the save icon (why: “a 3.5-inch floppy, to anyone under 30.”)
+  - now: Flexplay (Flexplay moves to its rarity tier)
+  - why: the joke about what a floppy is now
+  - risks: the save icon is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **58. Name a computer port or connector** · `computer-port` · keep, new quip
+  - Bit Flip: none · Works on my machine: DE-9 (why: “yes, we know everyone calls it DB-9.”)
+  - now: DE-9 (unchanged)
+  - why: the pedant's pick
+- [x] **59. Name a computer bus or peripheral interface standard** · `bus-standard` · not in the bank
+  - Bit Flip: none · Works on my machine: Magic School Bus (why: “takes chances, makes mistakes, no DMA.”)
+  - now: none
+  - why: pun on bus
+  - risks: Magic School Bus is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **60. Name a socket address family** · `socket-address-family` · not in the bank
+  - Bit Flip: none · Works on my machine: Addams Family (why: “snap snap.”)
+  - now: none
+  - why: pun on "address family"
+  - risks: Addams Family is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **61. Name an elliptic curve** · `elliptic-curve` · not in the bank
+  - Bit Flip: none · Works on my machine: bell curve (why: “normal, not elliptic.”)
+  - now: none
+  - why: pun on curve
+  - risks: bell curve is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **62. Name a parsing algorithm** · `parsing-algorithm` · not in the bank
+  - Bit Flip: none · Works on my machine: regex (why: “you can't parse HTML with it. he comes.”)
+  - now: Pratt parsing (Pratt parsing moves to its rarity tier)
+  - why: the famous Stack Overflow answer
+  - risks: regex is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **63. Name a non-cryptographic hash function** · `non-cryptographic-hash-function` · not in the bank
+  - Bit Flip: none · Works on my machine: hashtag (why: “a hash, yes. a function, no.”)
+  - now: none
+  - why: pun on hash
+  - risks: hashtag is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **64. Name an exploit mitigation** · `exploit-mitigation` · not in the bank
+  - Bit Flip: none · Works on my machine: Rust (why: “the rewrite is the mitigation.”)
+  - now: retpoline (retpoline moves to its rarity tier)
+  - why: the meme answer
+  - risks: Rust is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **65. Name an IDE** · `ide` · not in the bank
+  - Bit Flip: none · Works on my machine: Notepad (why: “the IDE of last resort.”)
+  - now: none
+  - why: typed on purpose, not an IDE
+  - risks: Notepad is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **66. Name a documentation generator** · `documentation-generator` · not in the bank
+  - Bit Flip: none · Works on my machine: the source code (why: “self-documenting, allegedly.”)
+  - now: none
+  - why: the excuse, typed on purpose
+  - risks: the source code is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **67. Name a Unix shell** · `unix-shell` · not in the bank
+  - Bit Flip: none · Works on my machine: seashell (why: “hold it to your ear and you can hear $PATH.”)
+  - now: none
+  - why: pun on shell
+  - risks: seashell is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **68. Name an ELF section** · `elf-section` · not in the bank
+  - Bit Flip: none · Works on my machine: the shelf (why: “Elf on the Shelf. sure.”)
+  - now: .note.GNU-stack (.note.GNU-stack moves to its rarity tier)
+  - why: pun on ELF
+  - risks: the shelf is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **69. Name a historical cipher** · `historical-cipher` · not in the bank
+  - Bit Flip: none · Works on my machine: Pig Latin (why: “ixnay.”)
+  - now: none
+  - why: the joke "cipher"
+  - risks: Pig Latin is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **70. Name a window manager** · `window-manager` · not in the bank
+  - Bit Flip: none · Works on my machine: Windows (why: “manages windows. technically.”)
+  - now: ratpoison (ratpoison moves to its rarity tier)
+  - why: typed on purpose
+  - risks: Windows is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **71. Name a Unix command** · `unix-command` · 2 picks · sl: not in the bank · rm -rf /: not in the bank
+  - Bit Flip: none · Works on my machine: sl (why: “choo choo. you meant ls.”) · Works on my machine: rm -rf / (why: “please don't.”)
+  - now: yes (yes moves to its rarity tier)
+  - why: sl: the joke command for typo-prone users; rm -rf /: the command everyone jokes about running
+  - risks: sl is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec; rm -rf / is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **72. Name a gradient-based optimizer** · `gradient-based-optimizer` · not in the bank
+  - Bit Flip: none · Works on my machine: graduate student descent (why: “slow, expensive, converges eventually.”)
+  - now: none
+  - why: the ML in-joke
+  - risks: graduate student descent is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **73. Name a computational model** · `computational-model` · not in the bank
+  - Bit Flip: none · Works on my machine: PowerPoint (why: “Turing-complete. sadly.”)
+  - now: Langton's ant (Langton's ant moves to its rarity tier)
+  - why: PowerPoint animations are Turing-complete; the go-to fun fact
+  - risks: PowerPoint is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **74. Name an instruction set architecture** · `instruction-set-architecture` · keep, new quip
+  - Bit Flip: none · Works on my machine: IA-64 (why: “the Itanic.”)
+  - now: IA-64 (unchanged)
+  - why: the famous flop everyone names
+- [x] **75. Name a microprocessor** · `microprocessor` · not in the bank
+  - Bit Flip: none · Works on my machine: potato chip (why: “crunchy, but no ALU.”)
+  - now: Transputer (Transputer moves to its rarity tier)
+  - why: pun on chip
+  - risks: potato chip is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **76. Name a fuzzer** · `fuzzer` · not in the bank
+  - Bit Flip: none · Works on my machine: a cat on the keyboard (why: “the original random input generator.”)
+  - now: none
+  - why: the joke fuzzer
+  - risks: a cat on the keyboard is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **77. Name a design pattern** · `design-pattern` · not in the bank
+  - Bit Flip: none · Works on my machine: God object (why: “one class to rule them all.”)
+  - now: curiously recurring template pattern (curiously recurring template pattern moves to its rarity tier)
+  - why: the anti-pattern, typed on purpose
+  - risks: God object is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **78. Name a software design principle** · `design-principle` · keep, new quip
+  - Bit Flip: none · Works on my machine: Worse is better (why: “it won.”)
+  - now: Worse is better (unchanged)
+  - why: the go-to clever essay pick
+- [x] **79. Name a programming contest or online judge (not a national or regional olympiad)** · `programming-contest` · keep, new quip
+  - Bit Flip: none · Works on my machine: IOCCC (why: “the winners are unreadable on purpose.”)
+  - now: IOCCC (unchanged)
+  - why: the joke contest
+- [x] **80. Name a storage engine** · `storage-engine` · keep, new quip
+  - Bit Flip: none · Works on my machine: BLACKHOLE (why: “writes are instant. reads, less so.”)
+  - now: BLACKHOLE (unchanged)
+  - why: the /dev/null storage engine
+- [x] **81. Name a pseudorandom number generator** · `pseudorandom-number-generator` · keep, new quip
+  - Bit Flip: none · Works on my machine: RANDU (why: “truly horrible, said Knuth.”)
+  - now: RANDU (unchanged)
+  - why: the go-to bad PRNG
+- [x] **82. Name a Linux sysctl key** · `linux-sysctl-key` · keep, new quip
+  - Bit Flip: none · Works on my machine: kernel.sysrq (why: “Raising Elephants Is So Utterly Boring.”)
+  - now: kernel.sysrq (unchanged)
+  - why: the REISUB in-joke
+- [x] **83. Name a top-level domain** · `top-level-domain` · in the bank
+  - Bit Flip: none · Works on my machine: .tv (why: “Tuvalu thanks you.”)
+  - now: su (su moves to its rarity tier)
+  - why: the go-to TLD fact
+  - risks: moves tv out of Null pointer exception (an owner edit)
+- [x] **84. Name a search engine** · `search-engine` · in the bank
+  - Bit Flip: none · Works on my machine: Ask Jeeves (why: “he retired in 2006.”)
+  - now: Archie (Archie moves to its rarity tier)
+  - why: the nostalgic pick everyone reaches for
+  - risks: moves Ask Jeeves out of Null pointer exception (an owner edit)
+- [x] **85. Name a social network, current or dead** · `social-network` · in the bank
+  - Bit Flip: none · Works on my machine: Google+ (why: “it had circles.”)
+  - now: The WELL (The WELL moves to its rarity tier)
+  - why: the go-to dead network
+  - risks: moves Google+ out of Null pointer exception (an owner edit)
+- [x] **86. Name a logging library** · `logging-library` · not in the bank
+  - Bit Flip: none · Works on my machine: Lincoln Logs (why: “made of wood. no CVE yet.”)
+  - now: none
+  - why: pun on log
+  - risks: Lincoln Logs is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **87. Name a package manager** · `package-manager` · not in the bank
+  - Bit Flip: none · Works on my machine: UPS (why: “delivers packages. no lockfile.”)
+  - now: none
+  - why: pun on package
+  - risks: UPS is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **88. Name a profiler** · `profiler` · not in the bank
+  - Bit Flip: none · Works on my machine: FBI profiler (why: “wrong kind of profiling.”)
+  - now: none
+  - why: pun on profiler
+  - risks: FBI profiler is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **89. Name a web server** · `web-server` · not in the bank
+  - Bit Flip: none · Works on my machine: waiter (why: “serves requests. expects tips.”)
+  - now: none
+  - why: pun on server
+  - risks: waiter is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **90. Name a Unix signal** · `unix-signal` · not in the bank
+  - Bit Flip: none · Works on my machine: smoke signal (why: “unreliable delivery.”)
+  - now: SIGSTKFLT (SIGSTKFLT moves to its rarity tier)
+  - why: pun on signal
+  - risks: smoke signal is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **91. Name a timekeeping bug** · `timekeeping-bug` · not in the bank
+  - Bit Flip: none · Works on my machine: daylight saving time (why: “not a bug. a policy. somehow worse.”)
+  - now: none
+  - why: the joke answer every programmer gives
+  - risks: daylight saving time is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **92. Name an image filter** · `image-filter` · not in the bank
+  - Bit Flip: none · Works on my machine: Valencia (why: “that's Instagram. we meant convolution.”)
+  - now: none
+  - why: an Instagram filter, typed for the pun
+  - risks: Valencia is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **93. Name a game AI technique** · `game-ai-technique` · not in the bank
+  - Bit Flip: none · Works on my machine: cheating (why: “the oldest game AI technique.”)
+  - now: goal-oriented action planning (goal-oriented action planning moves to its rarity tier)
+  - why: the joke every gamer makes
+  - risks: cheating is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **94. Name an Intel microarchitecture** · `intel-microarchitecture` · not in the bank
+  - Bit Flip: none · Works on my machine: Lake Tahoe (why: “a real lake. Intel hasn't used it yet.”)
+  - now: Cannon Lake (Cannon Lake moves to its rarity tier)
+  - why: pun on Intel's lake codenames
+  - risks: Lake Tahoe is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **95. Name a routing protocol** · `routing-protocol` · keep, new quip
+  - Bit Flip: none · Works on my machine: B.A.T.M.A.N. (why: “Better Approach To Mobile Ad-hoc Networking. really.”)
+  - now: B.A.T.M.A.N. (unchanged)
+  - why: the joke-named protocol
+- [x] **96. Name a stream cipher** · `stream-cipher` · keep, new quip
+  - Bit Flip: none · Works on my machine: Solitaire (why: “Neal Stephenson approved.”)
+  - now: Solitaire (unchanged)
+  - why: the Cryptonomicon pick
+- [x] **97. Name a display technology** · `display-technology` · not in the bank
+  - Bit Flip: none · Works on my machine: Retina (why: “that's marketing.”)
+  - now: Nixie tube (Nixie tube moves to its rarity tier)
+  - why: Apple's brand name, typed to seem clever
+  - risks: Retina is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **98. Name a string matching algorithm** · `string-matching-algorithm` · not in the bank
+  - Bit Flip: none · Works on my machine: Ctrl+F (why: “O(n), give or take.”)
+  - now: none
+  - why: what everyone actually uses
+  - risks: Ctrl+F is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [x] **99. Name a VR or AR headset** · `xr-headset` · keep, new quip
+  - Bit Flip: none · Works on my machine: Virtual Boy (why: “red. just red.”)
+  - now: Virtual Boy (unchanged)
+  - why: the famous flop
+- [x] **100. Name a web browser** · `web-browser` · not in the bank
+  - Bit Flip: none · Works on my machine: Google (why: “that's a search engine. ask your parents.”)
+  - now: Lynx (Lynx moves to its rarity tier)
+  - why: the deliberately wrong answer everyone makes
+  - risks: Google is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+
+## 3. Worth a look
+
+- [ ] **101. Name a compiler** · `compiler` · keep, new quip
+  - Bit Flip: none · Works on my machine: Stalin (why: “it brutally optimizes.”)
+  - now: Stalin (unchanged)
+  - why: the joke-named Scheme compiler
+- [ ] **102. Name a bytecode virtual machine** · `process-vm` · keep, new quip
+  - Bit Flip: none · Works on my machine: Parrot virtual machine (why: “it began as an April Fools' joke.”)
+  - now: Parrot virtual machine (unchanged)
+  - why: the April Fools origin
+- [ ] **103. Name a scheduling algorithm** · `scheduling-algorithm` · keep, new quip
+  - Bit Flip: none · Works on my machine: BFS (why: “yes, that's what it stands for.”)
+  - now: BFS (unchanged)
+  - why: the joke-named scheduler
+- [ ] **104. Name a SIMD extension** · `simd-extension` · keep, new quip
+  - Bit Flip: none · Works on my machine: 3DNow! (why: “the exclamation mark is part of the name.”)
+  - now: 3DNow! (unchanged)
+  - why: the fun-named extension
+- [ ] **105. Name a build tool** · `build-tool` · not in the bank
+  - Bit Flip: none · Works on my machine: Bob the Builder (why: “can he build it? not with that toolchain.”)
+  - now: none
+  - why: pun on builder
+  - risks: Bob the Builder is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **106. Name a bug tracker** · `bug-tracker` · not in the bank
+  - Bit Flip: none · Works on my machine: sticky notes (why: “the bug tracker of last resort.”)
+  - now: none
+  - why: the joke answer
+  - risks: sticky notes is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **107. Name a CAD program** · `cad-software` · not in the bank
+  - Bit Flip: none · Works on my machine: MS Paint (why: “you can design anything in it. you shouldn't.”)
+  - now: none
+  - why: the joke answer
+  - risks: MS Paint is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **108. Name a compiler optimization** · `compiler-optimization` · not in the bank
+  - Bit Flip: none · Works on my machine: undefined behavior (why: “the compiler's favourite optimization.”)
+  - now: none
+  - why: the in-joke
+  - risks: undefined behavior is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **109. Name a cache replacement policy** · `cache-replacement-policy` · not in the bank
+  - Bit Flip: none · Works on my machine: clear cache and cookies (why: “the policy every help desk recommends.”)
+  - now: none
+  - why: the joke answer
+  - risks: clear cache and cookies is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **110. Name a Linux kernel boot parameter** · `linux-boot-parameter` · not in the bank
+  - Bit Flip: none · Works on my machine: init=/bin/bash (why: “forgot the root password?”)
+  - now: none
+  - why: the go-to trick everyone knows
+  - risks: init=/bin/bash is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **111. Name a proof system** · `proof-system` · not in the bank
+  - Bit Flip: none · Works on my machine: proof by intimidation (why: “trivial. obviously.”)
+  - now: none
+  - why: the joke proof method
+  - risks: proof by intimidation is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **112. Name a character encoding** · `character-encoding` · in the bank
+  - Bit Flip: none · Works on my machine: Base64 (why: “binary-to-text. close, no cigar.”)
+  - now: none
+  - why: the near-miss typed to seem clever
+  - risks: moves Base64 out of Null pointer exception (an owner edit)
+- [ ] **113. Name a CSS framework** · `css-framework` · not in the bank
+  - Bit Flip: none · Works on my machine: !important (why: “the only framework you'll ever need.”)
+  - now: nes.css (nes.css moves to its rarity tier)
+  - why: the joke answer
+  - risks: !important is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **114. Name a garbage collection algorithm** · `garbage-collection-algorithm` · not in the bank
+  - Bit Flip: none · Works on my machine: Recycle Bin (why: “it's a folder.”)
+  - now: Epsilon GC (Epsilon GC moves to its rarity tier)
+  - why: pun on garbage
+  - risks: Recycle Bin is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+- [ ] **115. Name a neural network architecture** · `neural-network-architecture` · not in the bank
+  - Bit Flip: none · Works on my machine: Skynet (why: “not yet.”)
+  - now: none
+  - why: fictional, typed on purpose
+  - risks: Skynet is not in the bank (the game rejects it today, checked with its matcher): waits for the non-member spec
+
+## No Works on my machine (107)
+
+Prompts where nothing typed-to-be-cute stands out. Where one has a pick today, it moves to its rarity tier. To save one, tell Claude.
+
+**Drops today's pick (31):** `apple-macintosh-model` (Macintosh SE/30); `approximate-nearest-neighbor-index` (Annoy); `combinatorial-optimization-heuristic` (firefly algorithm); `complexity-class` (MIP*); `copy-protection` (Lenslok); `disassembler` (radare2); `dns-record-type` (LOC); `dynamic-programming-problem` (egg dropping problem); `filesystem` (ReiserFS); `game-engine` (SCUMM); `gpu-microarchitecture` (Larrabee); `graphics-api` (Glide); `home-computer-1980s` (Jupiter Ace); `hypervisor` (bhyve); `image-file-format` (XBM); `linux-device-node` (/dev/full); `linux-kernel-config-option` (Magic SysRq key); `linux-system-call` (futex); `lossless-compression-algorithm` (PAQ); `memory-consistency-model` (Alpha memory model); `mobile-operating-system` (Newton OS); `multiplication-algorithm` (Harvey-van der Hoeven algorithm); `numerical-quadrature-rule` (tanh–sinh quadrature); `parser-generator` (Lemon); `procedural-noise-function` (OpenSimplex); `serialization-format` (S-expressions); `software-metric` (Weissman score); `spreadsheet-function` (DATEDIF); `test-framework` (QuickCheck); `time-series-database` (kdb+); `win32-api-function` (PulseEvent).
+
+**Had none, still none (76):** `3d-model-file-format`, `aapi-computing-pioneer`, `acpi-table`, `arm-core`, `assistive-technology`, `black-computing-pioneer`, `bluetooth-profile`, `bootloader`, `clustering-algorithm`, `cms`, `code-formatter`, `code-smell`, `collision-detection-algorithm`, `color-space`, `column-encoding-scheme`, `computational-geometry-algorithm`, `concurrency-control-protocol`, `conflict-free-replicated-data-type`, `consensus-protocol`, `cpu-side-channel-attack`, `cpu-socket`, `cryptographic-hardness-assumption`, `data-structure`, `dec-computer`, `dependency-injection-framework`, `distributed-hash-table`, `domain-specific-language`, `fft-algorithm`, `git-hosting-service`, `graph-algorithm`, `graphics-card`, `hardware-description-language`, `hispanic-latino-computing-pioneer`, `ieee-802-standard`, `instant-messenger`, `integer-sequence`, `join-algorithm`, `kubernetes-resource-kind`, `language-designer`, `language-feature`, `lgbtq-person-in-computing`, `linux-capability`, `linux-kernel-thread`, `linux-network-interface-type`, `linux-perf-event`, `linux-tracing-tool`, `map-software`, `markup-language`, `matrix-factorization`, `mcmc-sampling-algorithm`, `memory-allocator`, `music-software`, `numerical-root-finding-method`, `ode-solver`, `orm`, `penetration-testing-tool`, `physics-engine`, `post-quantum-signature-scheme`, `riscv-extension`, `rust-crate`, `shading-technique`, `sigint-codename`, `static-analysis-tool`, `static-site-generator`, `string-similarity-measure`, `system-on-chip`, `systemd-directive`, `tcp-congestion-control-algorithm`, `tech-conference`, `template-engine`, `texture-compression-format`, `turing-award-winner`, `video-codec`, `web-framework`, `woman-in-computing`, `x86-cpu-feature-flag`.
+
+**Considered and dropped by Claude:** P = NP (complexity-class): the game already accepts it as P^NP, a Memory leak answer. GNU/Linux (operating-system): an alias of Linux. Plan 9 (operating-system): an insider pick, not a cute one.

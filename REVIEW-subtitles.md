@@ -1,0 +1,790 @@
+# Prompt subtitles: say the scope up front (draft, 2026-12-07)
+
+Owner, 2026-12-07: spending two guesses to unlock the hint is a toll, not a mechanic. Each approved prompt gets a subtitle shown under it **from the start**; the hint after two misses can then become examples. Drafted by Sonnet from each prompt's scope, the 2026-12-05 vet's turned-away guesses and other readings, the owner's playtest misses, and a sample of accepted answers it was told never to name or contradict. Every 1-5 word phrase of every subtitle was run through the game's matcher: an exact accept is listed under needs you. Most are not giveaways but **contradictions**: the subtitle rules out something the bank accepts ("not PowerShell" while PowerShell is a Unix shell answer), so either the subtitle or the bank is wrong; a few are common words that happen to be answers ("log", "unit").
+
+**Totals.** 222 prompts: 214 with a subtitle, 8 judged clear enough without one; 22 subtitles contain a giveaway.
+
+**Rewritten 2026-12-14 (align, Phase 1 step 3): 34 items, unticked for you.** Each says what it replaced; 7 of them name an accepted answer (marked needs you). The other 188 items are as you left them. **Rewritten again 2026-12-14 (hybrids, GitHub #9): 5 items** (cms, domain-specific-language, linux-tracing-tool, software-failure, system-on-chip), 4 of them ones you had ticked; each says what it replaced.
+
+**Ranking.** The vet's risk score (2 per sensible guess the scope turns away, 3 per strongly bothered player, 4 per player reading another question, 1 per non-gamer objecting to 3+ answers), highest first: the subtitle matters most where players misread most.
+
+**How to hand it back.** Ticked = ship this subtitle. Untick to drop it; write a better one as `owner: <text>`. Where a reword is pending on `REVIEW-prompts.md`, the subtitle was written for the current prompt: if you take the reword, say whether the subtitle still applies. Then tell Claude: it moves the ticked ones into the game (where they live, `writing/` or the bank file, is part of that change).
+
+## 1. Needs you: subtitles that name an accepted answer (a giveaway, or a scope the bank contradicts)
+
+- [ ] **1. Name a static analysis tool: Bug-finding code checkers, not disassemblers or compilers** · `static-analysis-tool` · vet risk 16
+  - fixes: Reverse-engineering guesses like Ghidra and IDA, and compiler or type-checker guesses like TypeScript
+  - hint today: Any named program that analyses source or binary code without running it to find bugs, style problems, or vulnerabilities.
+  - pending reword (REVIEW-prompts.md): "Name a static code analysis tool (linter, bug finder or verifier)"
+  - needs you: the subtitle names accepted answers: code checkers = CodeChecker
+- [ ] **2. Name a DRM or copy-protection scheme: A named scheme, not a store like Steam or a license key** · `copy-protection` · vet risk 10 · playtest misses
+  - fixes: Stops Steam and license key guesses that were turned away
+  - hint today: Any named technology, standard or product designed to stop unauthorised copying or use of software, media, or hardware, from old floppy and dongle schemes to modern streaming DRM, but not the tools that crack them, one game's one-off protection, or general encryption.
+  - needs you: the subtitle names accepted answers: Steam = Steam
+- [ ] **3. Name a Linux tracing tool: Records execution traces, not samples; debuggers, language debuggers, packet sniffers don't count** · `linux-tracing-tool` · vet risk 10
+  - align 2026-12-14 (hybrids, GitHub #9): was "Records execution traces; debuggers and packet sniffers don't count"; rewritten from the rulings on the hybrids its card turned away (`design/align/misaligned-2026-12-14-hybrids.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: traces = trace
+  - fixes: Prevents gdb and wireshark guesses that were turned away
+  - hint today: Any named program or kernel facility whose documented purpose is recording or analysing kernel or user-space execution traces on Linux.
+  - needs you: the subtitle names accepted answers: traces = trace
+- [ ] **4. Name a software design principle: A named principle or law, not bare concepts like abstraction** · `design-principle` · vet risk 9
+  - fixes: Bare concepts (encapsulation, abstraction, modularity) being turned away.
+  - hint today: Any named guideline for structuring software, with a recognised name and source, such as Separation of Concerns.
+  - needs you: the subtitle names accepted answers: abstraction = Abstraction principle
+- [ ] **5. Name a logging library: A whole library, not a single function, syslog, log collectors or tools like Splunk** · `logging-library` · vet risk 9
+  - align 2026-12-14: was "A library, not syslog, log collectors or analysis tools like Splunk"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: log = log
+  - fixes: Guesses of syslog, Logstash and Splunk, which are tools or protocols rather than libraries.
+  - hint today: Any named published library for writing diagnostic log messages from a program, in any programming language.
+  - needs you: the subtitle names accepted answers: log = log
+- [ ] **6. Name a filesystem: Disk or in-memory filesystems, not network or distributed ones** · `filesystem` · vet risk 8
+  - fixes: Prevents HDFS and other network or distributed filesystems being typed
+  - hint today: Any named on-disk or in-memory file system implementation, local or flash-based, used or historic, as listed in Linux or BSD kernel sources or Wikipedia's comparison list.
+  - needs you: the subtitle names accepted answers: network = NFS
+- [ ] **7. Name a Linux system call: Kernel syscalls, not C library functions or shell commands** · `linux-system-call` · vet risk 7 · playtest misses
+  - fixes: Stops libc functions and shell commands; playtest misses were non-syscall symbols
+  - hint today: Any system call listed in the Linux man-pages section 2 or the kernel syscall table for any architecture.
+  - needs you: the subtitle names accepted answers: syscalls = syscall
+- [ ] **8. Name an x86 instruction: A single mnemonic, not an extension name like SSE or AVX** · `x86-instruction` · vet risk 7
+  - fixes: Stops extension-family names being typed in place of single instruction mnemonics
+  - hint today: a mnemonic for an x86 or x86-64 machine instruction, including SSE, AVX and system instructions, as listed in Intel's SDM.
+  - needs you: the subtitle names accepted answers: not = NOT; or = OR
+- [ ] **9. Name a git subcommand: Any command in git's full list, plumbing too; not flags or hooks** · `git-subcommand` · vet risk 6
+  - fixes: The everyday-commands-only reading, and guesses of options, hooks or third-party tools.
+  - hint today: Any command in git's documented list of porcelain or plumbing commands, such as those shown by git help -a.
+  - needs you: the subtitle names accepted answers: hooks = hook
+- [ ] **10. Name a programming language feature: Language-level constructs, not everyday basics like if or for loops** · `language-feature` · vet risk 6 · playtest misses
+  - fixes: Players offering the most basic constructs, which the bank skips.
+  - hint today: Any named construct or capability of a programming language, described in a language manual, specification, or research paper.
+  - needs you: the subtitle names accepted answers: loops = Loop
+- [ ] **11. Name a systemd unit directive: A setting name from any unit type, not a value or section** · `systemd-directive` · vet risk 6 · playtest misses
+  - fixes: Players guess only service-file keys, or name values, sections or other tools (cron) instead of directive names
+  - hint today: Any setting name documented in systemd.exec, systemd.service, systemd.unit or related systemd.* manual pages for unit files.
+  - needs you: the subtitle names accepted answers: unit = Unit; type = Type
+- [ ] **12. Name a Unix daemon: Any Unix-like system, kernel threads too; not ssh or instances** · `unix-daemon` · vet risk 6
+  - fixes: Players assume only classic userspace d-suffixed servers; this signals other systems and kernel threads count, and that client names and per-instance names do not
+  - hint today: Any named background service program on a Unix-like system, as named in its man page or the system's standard service list.
+  - needs you: the subtitle names accepted answers: ssh = sshd
+- [ ] **13. Name a Unix signal: From any Unix-like system, not just Linux; not kill or Ctrl-C** · `unix-signal` · vet risk 6
+  - fixes: Players assume POSIX or Linux only, or type commands, keys and functions instead of signal names
+  - hint today: Any signal name defined in signal.h or signal(7) on a Unix-like system, including platform-specific and real-time signals.
+  - needs you: the subtitle names accepted answers: kill = SIGKILL
+- [ ] **14. Name a 3D model file format: File formats for 3D data, not programs like Blender** · `3d-model-file-format` · vet risk 3
+  - fixes: Prevents naming modelling or viewing programs instead of file formats
+  - hint today: Any named file format for storing 3D geometry, scenes, or animation data.
+  - needs you: the subtitle names accepted answers: Blender = BLEND
+- [ ] **15. Name a character encoding: Text-to-bytes mapping; not Base64 or other armoring schemes** · `character-encoding` · vet risk 3 · playtest misses
+  - fixes: Separates true text encodings from transfer and armoring schemes
+  - hint today: Any named scheme that maps text characters to numbers or bytes, such as UTF-8, ASCII, Latin-1, Shift JIS, EBCDIC or Windows-1252, current or historical, but not fonts, keyboard layouts, normalization forms, ciphers or individual code points.
+  - needs you: the subtitle names accepted answers: Base64 = Base64
+- [ ] **16. Name an Intel microarchitecture: Core design codenames, not brands like Pentium or Core i7** · `intel-microarchitecture` · vet risk 3 · playtest misses
+  - fixes: Prevents product brand names and Atom/Itanium confusion by stating brands are out and codenames are in
+  - hint today: a named Intel CPU core microarchitecture (codename or family), past or present.
+  - pending reword (REVIEW-prompts.md): "Name an Intel CPU core microarchitecture codename (e.g. Skylake, Nehalem)"
+  - needs you: the subtitle names accepted answers: Core = Core; Core = Core
+- [ ] **17. Name a computer memory technology: A specific storage technology like DRAM or flash, not a broad family, product, disc or tape format** · `memory-technology` · vet risk 3 · playtest misses
+  - align 2026-12-14: was "The storage technology itself, not a product, disc or tape format"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: DRAM = DRAM, flash = flash memory, tape = magnetic tape, tape format = magnetic tape
+  - fixes: Prevents products and media formats (DVD, SD card, LTO) and cache-style management terms being guessed
+  - hint today: a named technology used to store data in a computer, historical or current.
+  - needs you: the subtitle names accepted answers: tape = magnetic tape; tape format = magnetic tape
+- [ ] **18. Name an operating system: The OS family or kernel, not a specific release** · `operating-system` · vet risk 3 · playtest misses
+  - fixes: Players may name specific releases (Windows 11, Debian 12) which are out of scope; family names are expected
+  - hint today: Any operating system or OS kernel, current or historical.
+  - needs you: the subtitle names accepted answers: The OS = THE multiprogramming system
+- [ ] **19. Name a Python standard library module: Modules that ship with Python, not keywords, functions or add-ons** · `python-stdlib-module` · vet risk 3 · playtest misses
+  - fixes: Keywords like except, functions, and third-party packages being guessed as modules
+  - hint today: Any module shipped with CPython and listed in the Python standard library documentation.
+  - needs you: the subtitle names accepted answers: keywords = keyword; keywords functions = keyword
+- [ ] **20. Name a spreadsheet function: Any function built into Excel, Google Sheets or LibreOffice Calc** · `spreadsheet-function` · vet risk 3
+  - fixes: players may assume Excel only, so Sheets-only and web functions feel out of place
+  - hint today: Any built-in function of Excel, LibreOffice Calc or Google Sheets (SUM, VLOOKUP, DATEDIF, LAMBDA); user-defined names and add-in functions are out.
+  - needs you: the subtitle names accepted answers: Sheets = SHEETS; or = OR
+- [ ] **21. Name a top-level domain: Live or retired root-zone endings, not second-level like co.uk** · `top-level-domain` · vet risk 3
+  - fixes: players assume only live website endings, so retired codes feel out of place
+  - hint today: Any top-level domain in the DNS root zone, past or present (.com, .su, .arpa); second-level domains (.co.uk) are out.
+  - needs you: the subtitle names accepted answers: Live = .live
+- [ ] **22. Name a Unix shell: Any era or system, even obscure ones; not terminals or PowerShell** · `unix-shell` · vet risk 2 · playtest misses
+  - fixes: Players guess only modern or classic shells, or type PowerShell/terminal emulators, which are out of scope
+  - hint today: Any named command interpreter that runs scripts or interactive sessions on a Unix-like system, including historic and niche shells.
+  - needs you: the subtitle names accepted answers: PowerShell = PowerShell
+
+## 2. Subtitles, highest-risk prompts first (Claude's call: ticked)
+
+- [ ] **23. Name a microprocessor: A specific CPU chip, not a brand (Pentium, Athlon), architecture, or microcontroller** · `microprocessor` · vet risk 36 · playtest misses
+  - align 2026-12-14: was "A specific chip, not a brand like Ryzen or an architecture like x86"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players typing brands, product lines or ISAs/architectures (Ryzen, Core i7, PA-RISC, PPC) that the scope rejects
+  - hint today: a named single-chip central processing unit sold as a commercial product.
+  - pending reword (REVIEW-prompts.md): "Name a CPU chip or core design (not a brand or model number)"
+- [ ] **24. Name a proof system: A formal logic calculus with inference rules, not a proof technique or crypto consensus** · `proof-system` · vet risk 36
+  - align 2026-12-14: was "A formal logic calculus or proof method, not crypto consensus"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players reading it as proof of work or stake, or verification tools
+  - hint today: Any named interactive or succinct argument or zero-knowledge proof system from the literature or a published implementation.
+  - pending reword (REVIEW-prompts.md): "Name a formal proof system (a logical calculus or proof-assistant logic)"
+- [x] **25. Name a complexity class: Theory classes of problems, not Big-O growth rates** · `complexity-class` · vet risk 34 · playtest misses
+  - fixes: Prevents Big-O notation guesses like O(n)
+  - hint today: Any named class of decision problems defined by a resource bound or model in the Complexity Zoo or the literature.
+  - pending reword (REVIEW-prompts.md): "Name a complexity class (not Big-O notation)"
+- [x] **26. Name a front-end UI library: Browser JavaScript only; not desktop, mobile or game toolkits** · `frontend-ui-library` · vet risk 28 · playtest misses
+  - fixes: Native and embedded GUI toolkits like Qt, GTK, Swing, which are turned away.
+  - hint today: Any named JavaScript library or framework for building user interfaces in the browser, current or historical.
+  - pending reword (REVIEW-prompts.md): "Name a web front-end library or framework"
+- [x] **27. Name an image filter: A named algorithm, not a plain effect like blur or grayscale** · `image-filter` · vet risk 25 · playtest misses
+  - fixes: Players guessing generic effects (blur, grayscale, brightness, contrast, invert) that have no named algorithm behind them.
+  - hint today: Any named convolution, edge-preserving or edge-detecting image filter from image processing literature.
+- [x] **28. Name a concurrency control protocol: Transaction protocols, not mutexes, semaphores or locking patterns** · `concurrency-control-protocol` · vet risk 24
+  - fixes: Prevents thread-synchronization and optimistic or pessimistic locking guesses
+  - hint today: Any named protocol from the database or transaction literature for serializing concurrent transactions.
+  - pending reword (REVIEW-prompts.md): "Name a transaction concurrency control protocol (database or transactional memory)"
+- [x] **29. Name a memory consistency model: How CPUs and languages order memory, not databases** · `memory-consistency-model` · vet risk 24 · playtest misses
+  - fixes: Players read it as database or distributed-store consistency (eventual, strong) or cache coherence
+  - hint today: Any named model that specifies the allowed orderings of memory reads and writes across processors or replicas, from hardware, language or distributed-systems literature.
+  - pending reword (REVIEW-prompts.md): "Name a memory consistency model (how CPUs, languages or GPUs order shared-memory reads and writes)"
+- [x] **30. Name a monitoring system: Server and service monitoring with alerts, not PC or process viewers** · `monitoring-system` · vet risk 22 · playtest misses
+  - fixes: Players guess local PC tools (top, Task Manager, HWMonitor) or protocols (SNMP) instead of infrastructure monitoring products
+  - hint today: Any named software that collects metrics or checks the health of hosts or services and alerts on them, open-source or commercial.
+  - pending reword (REVIEW-prompts.md): "Name a server or app monitoring system (metrics, logs or alerts)"
+- [x] **31. Name a storage engine: Engine under a database, not the server, a file system or a B-tree** · `storage-engine` · vet risk 22 · playtest misses
+  - fixes: Players offering whole databases, file systems or data structures
+  - hint today: Any named storage engine or embedded key-value storage backend, as a standalone project or a database's pluggable engine.
+  - pending reword (REVIEW-prompts.md): "Name a database storage engine (the layer under a database, not the database)"
+- [x] **32. Name a file-sharing network or program: Peer-to-peer networks or clients, not cloud storage or FTP** · `file-sharing` · vet risk 21
+  - fixes: Players guess Dropbox, Google Drive, FTP or Samba, which are client-server
+  - hint today: Any peer-to-peer or file-sharing network, protocol or client (Napster, Kazaa, Gnutella, Soulseek, BitTorrent); cloud storage services are out.
+  - pending reword (REVIEW-prompts.md): "Name a peer-to-peer file-sharing network or program"
+- [x] **33. Name a Linux kernel config option: Name the feature, not the CONFIG_ symbol, menu, or setting** · `linux-kernel-config-option` · vet risk 21
+  - fixes: Prevents CONFIG_ spellings and umbrella or build options like NET, DEBUG_INFO, HZ
+  - hint today: Any CONFIG_ symbol that is defined in a Kconfig file in the Linux kernel source tree.
+  - pending reword (REVIEW-prompts.md): "Name a Linux kernel feature you can turn on or off at build time (e.g. a filesystem, protocol or subsystem)"
+- [x] **34. Name a column encoding scheme: Column-store data encodings, not text charsets or row layouts** · `column-encoding-scheme` · vet risk 20 · playtest misses
+  - fixes: Prevents UTF-8 style charsets and column-major or row-major guesses
+  - hint today: Any named encoding scheme for column-store data, excluding general-purpose byte compressors.
+  - pending reword (REVIEW-prompts.md): "Name a columnar compression encoding (as in Parquet or ORC)"
+- [ ] **35. Name a consensus protocol: A named protocol, not any proof-of-anything (like proof of work) or two-phase commit** · `consensus-protocol` · vet risk 20
+  - align 2026-12-14: was "A named protocol, not proof of work or two-phase commit"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Prevents blockchain mechanisms and atomic commit guesses, which are turned away.
+  - hint today: Any named protocol from the literature or a system that lets distributed processes agree on a value or log.
+  - pending reword (REVIEW-prompts.md): "Name a consensus algorithm (like Paxos; not proof of work or 2PC)"
+- [x] **36. Name an emulator: Hardware or console emulators, not VMs, dev tools or frontends** · `emulator` · vet risk 19 · playtest misses
+  - fixes: Players guess Android Emulator, VirtualBox or RetroArch, which the scope rejects
+  - hint today: A hardware or game-console emulator that a major distribution packages or that has a Wikipedia article (MAME, Dolphin, bsnes, UAE, DOSBox); one-off hobby repositories, frontends and ROM managers are out.
+  - pending reword (REVIEW-prompts.md): "Name a hardware emulator (for a computer, console or arcade machine)"
+- [x] **37. Name a state management library: Front-end app state libraries, not built-in hooks or state machines** · `state-management-library` · vet risk 17 · playtest misses
+  - fixes: Guesses of finite-state-machine libraries, engines or built-in framework state APIs
+  - hint today: Any named published library for holding and updating application state in a front-end framework, current or historical.
+  - pending reword (REVIEW-prompts.md): "Name a front-end state management library"
+- [x] **38. Name a debugger: A debugger by its own name; not IDEs, tracers or disassemblers** · `debugger` · vet risk 16
+  - fixes: Guesses of IDE debuggers, memory checkers and disassemblers like Visual Studio, Valgrind, IDA and Ghidra.
+  - hint today: Any named program that runs or inspects another program with breakpoints, stepping, or variable inspection, current or historical.
+  - pending reword (REVIEW-prompts.md): "Name a debugger (any platform, not an IDE)"
+- [x] **39. Name a lossless compression algorithm: The method itself, not a tool or file format like gzip or PNG** · `lossless-compression-algorithm` · vet risk 16
+  - fixes: Players naming programs and formats (gzip, zip, rar, 7z, png) instead of the algorithm.
+  - hint today: Any named algorithm that compresses data so the original can be exactly recovered.
+  - pending reword (REVIEW-prompts.md): "Name a lossless compression algorithm (not a program or file format)"
+- [x] **40. Name an approximate nearest neighbor index: Index algorithms or libraries, not vector database products** · `approximate-nearest-neighbor-index` · vet risk 15
+  - fixes: Prevents guessing vector databases like Pinecone or Milvus
+  - hint today: Any named index or algorithm for approximate nearest neighbor search over vectors, from papers or libraries.
+  - pending reword (REVIEW-prompts.md): "Name an approximate nearest neighbor search method or library (not a vector database)"
+- [x] **41. Name a computational model: Formal models of computing, not architectures or AI models** · `computational-model` · vet risk 15
+  - fixes: Prevents von Neumann, Harvard and neural network guesses
+  - hint today: Any named formal model of computation, such as an automaton, machine, rewriting system or calculus, from theory literature.
+  - pending reword (REVIEW-prompts.md): "Name a model of computation (like an automaton, machine or calculus)"
+- [x] **42. Name a distributed hash table: A key-lookup protocol or overlay design, not a P2P app** · `distributed-hash-table` · vet risk 15
+  - fixes: Prevents guessing P2P apps like eMule or IPFS, which are turned away.
+  - hint today: Any named DHT protocol or overlay design from peer-to-peer research or deployed systems.
+- [ ] **43. Name a join algorithm: How rows get matched, not join types like inner or left; a bare family like Hash won't do** · `join-algorithm` · vet risk 15 · playtest misses
+  - align 2026-12-14: was "How rows get matched, not join types like inner or left"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Non-programmers guessing SQL join types (inner, left, right, outer), which say what is kept, not how.
+  - hint today: Any named algorithm for computing a relational join, including variants and worst-case-optimal joins.
+  - pending reword (REVIEW-prompts.md): "Name a join algorithm (how a database matches rows, not inner/left/outer)"
+- [x] **44. Name a Linux network interface type: The kind of link (as in ip link add), not names like eth0 or wg0** · `linux-network-interface-type` · vet risk 15
+  - fixes: Prevents instance names such as eth0, lo, docker0, tun0
+  - hint today: Any link type accepted by iproute2's ip link add command or listed in its link-type documentation.
+  - pending reword (REVIEW-prompts.md): "Name a Linux network interface type (the kind, not a name like eth0)"
+- [x] **45. Name a string matching algorithm: Named search methods, not regex, edit distance or grep** · `string-matching-algorithm` · vet risk 15
+  - fixes: Prevents regex, Levenshtein and grep guesses that the scope rejects
+  - hint today: Any named algorithm for finding occurrences of a pattern string in a text.
+- [x] **46. Name a template engine: Text-templating libraries, not CMSs, site builders or macro tools** · `template-engine` · vet risk 15
+  - fixes: Guesses of WordPress, Hugo, Django (whole tools) and macro processors like m4
+  - hint today: Any named library that renders text or HTML by filling a template with data, in any programming language.
+  - pending reword (REVIEW-prompts.md): "Name a template engine (a library that fills text or HTML templates with data)"
+- [x] **47. Name a timekeeping bug: Date, leap or rollover bugs, not time zones, DST or clock drift** · `timekeeping-bug` · vet risk 15
+  - fixes: stops daylight saving, time zone and clock drift guesses, which are turned away
+  - hint today: A real date or time bug or rollover problem (Y2K, Y2038, the 2012 leap second, the GPS week rollover, the Zune leap-year freeze); time zones themselves and clock hardware are out.
+  - pending reword (REVIEW-prompts.md): "Name a date or time software bug (rollovers, leap days/seconds; not time zones or DST)"
+- [x] **48. Name a web attack: Specific to web apps or HTTP, not general ones like DDoS or phishing** · `web-attack` · vet risk 15 · playtest misses
+  - fixes: Players typing generic internet attacks (DDoS, MITM, phishing, brute force) that the scope rejects
+  - hint today: a named class or technique of attack against web applications or HTTP services.
+  - pending reword (REVIEW-prompts.md): "Name a web application attack (against websites, HTTP or cookies)"
+- [ ] **49. Name a type of bug: A code defect type, not a symptom (crash, lag), process (debugging), test term, incident** · `bug` · vet risk 14 · playtest misses
+  - align 2026-12-14: was "A kind of code defect, not a symptom like a crash or lag"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Stops gamers guessing player-visible symptoms (crash, clipping, lag) instead of named kinds of defect.
+  - hint today: Any named kind of software bug or defect.
+- [ ] **50. Name a software failure: Named bug incident: not attacks, nicknames, operator error, bug types, non-bug outages** · `software-failure` · vet risk 14
+  - align 2026-12-14 (hybrids, GitHub #9): was "A named incident or disaster, not outages or general bug types" (you had ticked it); rewritten from the rulings on the hybrids its card turned away (`design/align/misaligned-2026-12-14-hybrids.md`). Untick to keep the old one.
+  - fixes: stops CrowdStrike and cloud outage guesses and generic bug types
+  - hint today: A real, documented software or computer failure with its own name or story (Ariane 5, Therac-25, Knight Capital, the Pentium FDIV bug); bug types in general and service outages (the IT-outage category) are out.
+  - pending reword (REVIEW-prompts.md): "Name a famous computer bug (Y2K, Heartbleed, Therac-25)"
+- [x] **51. Name a stream cipher: A named keystream cipher, not a block cipher or mode like AES-CTR** · `stream-cipher` · vet risk 14 · playtest misses
+  - fixes: Players typing block ciphers or block-cipher modes (DES, AES-CTR, AES-GCM) or non-cipher names
+  - hint today: a named symmetric cipher that generates a keystream to encrypt data bit by bit or byte by byte.
+- [ ] **52. Name an ARM core: A specific CPU core design, not a chip or family (no Cortex-M, ARM11); licensee cores count** · `arm-core` · vet risk 13
+  - align 2026-12-14: was "CPU core designs, not chips like Snapdragon; licensee cores count"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players guess SoCs (Apple M1, Snapdragon) and doubt licensee custom cores
+  - hint today: a named ARM processor core design, first-party or licensed, past or present.
+  - pending reword (REVIEW-prompts.md): "Name an ARM-architecture CPU core (any designer, not a chip)"
+- [ ] **53. Name a media player: Player apps, not streaming services, servers, devices, libraries or engines** · `media-player` · vet risk 13
+  - align 2026-12-14: was "Player apps, not streaming services, servers or devices"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players guess Spotify, YouTube, Plex or GStreamer, which the scope rejects
+  - hint today: Any audio or video player application (VLC, Winamp, foobar2000, MPlayer); streaming services and hardware players are out.
+  - pending reword (REVIEW-prompts.md): "Name a media player app (one that plays audio or video files, not a streaming service or device)"
+- [x] **54. Name a test framework: Tools that run tests, not browser drivers or API clients** · `test-framework` · vet risk 13
+  - fixes: Prevents Selenium, Postman and similar browser-automation or API tools being typed as test frameworks
+  - hint today: Any named library or tool for writing and running automated tests in a programming language, current or historical.
+- [x] **55. Name a woman in computing: Real women classed in computing on Wikipedia, not just tech figures** · `woman-in-computing` · vet risk 13
+  - fixes: Stops guesses of advocates, designers and business figures whom Wikipedia classes outside computing
+  - hint today: A real woman notable in computing, past or present (Ada Lovelace, Grace Hopper, Radia Perlman), as Wikipedia classifies her.
+  - pending reword (REVIEW-prompts.md): "Name a woman computer scientist, programmer or engineer (past or present)"
+- [x] **56. Name a disassembler or decompiler: Not debuggers like gdb; bytecode and native tools both count** · `disassembler` · vet risk 12
+  - fixes: Stops debugger guesses (gdb, ollydbg, x64dbg) and the native-only versus bytecode split.
+  - hint today: a named program that disassembles or decompiles machine code.
+  - pending reword (REVIEW-prompts.md): "Name a disassembler or decompiler (for machine code or bytecode; debuggers don't count)"
+- [ ] **57. Name an instruction set architecture: The instruction set itself, not a chip brand, one CPU model, or an extension or mode** · `instruction-set-architecture` · vet risk 12 · playtest misses
+  - align 2026-12-14: was "The instruction set itself, not a chip brand or one CPU model"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Prevents chip brands (Apple Silicon), specific CPUs and extensions like SSE being guessed
+  - hint today: a named processor instruction set architecture, past or present.
+- [x] **58. Name a famous IT outage: One specific incident, not a data breach, blackout or shutdown** · `it-outage` · vet risk 12 · playtest misses
+  - fixes: Playtest misses name a bare company or product without the incident; Knight Capital and Morris worm style guesses are out
+  - hint today: A specific outage, crash or overload of a computer system or online service, named by who went down (and the year when they had several): CrowdStrike, Facebook 2021, the Healthcare.gov launch.
+  - pending reword (REVIEW-prompts.md): "Name a famous outage of a computer system, network or online service (a crash or overload that took it down)"
+- [x] **59. Name a Linux kernel boot parameter: Kernel's own options, not GRUB or bootloader settings like splash** · `linux-boot-parameter` · vet risk 12
+  - fixes: Stops splash/single and other bootloader-line guesses; debug and module options count
+  - hint today: Any option documented in the kernel's admin-guide kernel-parameters list that can be passed on the kernel command line.
+  - pending reword (REVIEW-prompts.md): "Name a Linux kernel boot parameter (one the kernel itself reads)"
+- [x] **60. Name a non-cryptographic hash function: A specific named function, not a scheme like the division method** · `non-cryptographic-hash-function` · vet risk 12
+  - fixes: Textbook hashing schemes (division, multiplication, universal hashing) being guessed and turned away.
+  - hint today: Any named function mapping arbitrary byte input to a fixed-size digest, cryptographic or non-cryptographic.
+- [x] **61. Name a profiler: Program-level tools, not monitoring services like New Relic** · `profiler` · vet risk 12
+  - fixes: Players reading profiler as any performance or APM monitoring tool.
+  - hint today: Any named tool that measures where a running program spends time or memory, current or historical.
+  - pending reword (REVIEW-prompts.md): "Name a software profiler (a tool that shows where code spends time or memory)"
+- [ ] **62. Name a software metric: Name a specific software engineering metric, not a raw count, family like complexity, FPS or ping** · `software-metric` · vet risk 12
+  - align 2026-12-14: was "Software engineering measures, not game stats like FPS or ping"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Gamers guessing frame rate, ping and frame time, which were turned away
+  - hint today: Any named quantitative measure of a software artefact or process that has a published definition in the software engineering literature.
+- [ ] **63. Name a collision detection algorithm: Overlap algorithms (e.g. SAT, GJK), not bounding shapes, single pair tests, networks or rays** · `collision-detection-algorithm` · vet risk 11
+  - align 2026-12-14: was "Geometry overlap methods, not networks, hitboxes or ray casts"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: GJK = GJK, SAT = separating axis theorem
+  - fixes: Prevents CSMA/CD, hitbox and raycasting guesses
+  - hint today: Any named algorithm for testing or computing intersection or distance between two convex or polygonal shapes or meshes.
+- [ ] **64. Name a computational geometry algorithm: Named algorithms, not problems, formulas, data structures or shapes** · `computational-geometry-algorithm` · vet risk 11 · playtest misses
+  - align 2026-12-14: was "Named methods, not formulas, data structures or shapes"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Prevents formulas, data structures and raster or rendering guesses
+  - hint today: Any named algorithm for geometric problems on points, segments, polygons, meshes or planar subdivisions, such as hulls, triangulations, intersections or isosurfaces.
+- [x] **65. Name a computing benchmark: Benchmarks, load-testing tools and AI test sets all count** · `computing-benchmark` · vet risk 11
+  - fixes: Players assume only hardware speed tests and miss AI evaluations and load-testing tools
+  - hint today: a named benchmark program or suite, or a benchmarking or load-testing tool, used to measure the performance of computers, code or services.
+- [x] **66. Name a floating-point format: Named formats, not language types like float or IEEE 754 itself** · `floating-point-format` · vet risk 11
+  - fixes: Prevents float, float32, float64 and IEEE 754 guesses, which were rejected as types or the standard.
+  - hint today: a named binary or decimal floating-point number format, standard or vendor-specific.
+- [ ] **67. Name a keyboard layout: Key arrangements like QWERTY or Dvorak, not sizes like 60%, shapes like ANSI, or keyboard models** · `keyboard-layout` · vet risk 11
+  - align 2026-12-14: was "Key arrangements, not sizes like 60% or shapes like ANSI"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: Dvorak = Dvorak, QWERTY = QWERTY
+  - fixes: Players guess physical sizes and standards such as TKL, 60%, ANSI and ISO
+  - hint today: Any keyboard layout, standard or alternative (QWERTY, AZERTY, Dvorak, Colemak, BÉPO); physical form factors (60%, TKL) and keyboard models are out.
+- [ ] **68. Name a physics engine: The physics library itself, not a game engine, robot simulator, or a binding/wrapper** · `physics-engine` · vet risk 11
+  - align 2026-12-14: was "The physics library itself, not a game engine or robot simulator"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players naming game engines (Unity, Unreal) or simulators (Gazebo)
+  - hint today: Any named rigid-body or soft-body simulation library or engine, current or historical.
+- [x] **69. Name an optical disc or removable storage format: Discs and disks, not flash drives, memory cards or tape** · `removable-storage` · vet risk 11
+  - fixes: stops USB stick, SD card and tape guesses, which the scope rejects
+  - hint today: Any optical disc or removable storage medium format (CD, MiniDisc, Zip, Jaz, UMD, floppy disk); fixed internal drives and memory chip technologies are out.
+- [x] **70. Name a bug tracker: Issue-tracking systems, not crash reporters or task boards** · `bug-tracker` · vet risk 10
+  - fixes: Stops Sentry-style error reporters and Trello-style boards being typed
+  - hint today: Any named software system for recording, assigning, and tracking defect reports or issues, hosted or self-hosted, current or historical.
+- [x] **71. Name a color space: Named color spaces or gamuts, not hex codes or pixel layouts** · `color-space` · vet risk 10
+  - fixes: Prevents hex and RGB565 style guesses
+  - hint today: Any named color space or encoding defining how color values map to perceived or displayed color.
+- [x] **72. Name an error-detecting or error-correcting code: Named codes only; not cryptographic hashes like MD5** · `error-code` · vet risk 10
+  - fixes: Stops MD5 and SHA-256 guesses, which were turned away as hashes rather than error codes.
+  - hint today: a named code or check scheme for detecting or correcting errors in data.
+- [ ] **73. Name a fuzzer: Not web proxies or scanners like Burp Suite or OWASP ZAP; not ClusterFuzz or OSS-Fuzz** · `fuzzer` · vet risk 10
+  - align 2026-12-14: was "Not web proxies or scanners like Burp Suite or OWASP ZAP"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Stops Burp Suite and ZAP guesses, which were turned away as web proxies and scanners rather than fuzzers.
+  - hint today: a named software tool that generates random or mutated inputs to find bugs.
+- [ ] **74. Name a game AI technique: A named agent-behaviour technique; not generic pathfinding, state machines or families** · `game-ai-technique` · vet risk 10
+  - align 2026-12-14: was "A named technique; bare 'pathfinding' or 'state machine' won't do"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Prevents the bare generic answers that are turned away.
+  - hint today: Any named technique for controlling non-player characters or game decision-making, from papers or engines.
+- [x] **75. Name a type of lock: Software locking schemes, not Caps Lock or screen locks** · `lock` · vet risk 10
+  - fixes: Players guess physical or UI locks (Caps Lock, screen lock) instead of synchronization locks
+  - hint today: Any locking or mutual-exclusion primitive, algorithm or scheme.
+- [x] **76. Name a neural network architecture: A design, not a trained model like GPT-4 or a training method** · `neural-network-architecture` · vet risk 10 · playtest misses
+  - fixes: Players guessing chatbot names and individual models or training methods, which are out.
+  - hint today: Any named neural network architecture or family (CNN, LSTM, Transformer, Hopfield network, Mamba); training methods, optimizers and individual trained models are out.
+- [x] **77. Name an ORM: Document-database mappers count; query builders and drivers don't** · `orm` · vet risk 10
+  - fixes: Doubt over whether document-store mappers belong, and offering query builders.
+  - hint today: Any named object-relational mapping library or framework that maps database rows to objects in a programming language.
+- [x] **78. Name a payment system: A payment network or platform, not a bank or cryptocurrency** · `payment-system` · vet risk 10 · playtest misses
+  - fixes: Players guess Bitcoin or Ethereum and generic words like cash or credit
+  - hint today: Any named system, network, scheme, protocol or platform that moves, clears or settles money (a card network, bank rail, wallet, processor, open-source payment software or payment standard), but not banks, currencies, cryptocurrencies, generic methods or API calls.
+- [x] **79. Name a stream processing system: Data-processing software, not video streaming or a message broker** · `stream-processing-system` · vet risk 10
+  - fixes: Players reading it as video streaming or naming brokers like Kafka
+  - hint today: Any named system or framework for continuous processing of unbounded data streams, research or production.
+- [ ] **80. Name a wiki: Wiki software, hosts or famous sites; name projects, not the Foundation or fan wikis** · `wiki` · vet risk 10
+  - align 2026-12-14: was "Wiki software, hosts or famous sites, not ordinary fan wikis"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: settles software versus site and stops single-game wiki guesses like the Minecraft wiki
+  - hint today: Any wiki engine, wiki-style tool, wiki host or famous wiki site by its own name (MediaWiki, Confluence, TiddlyWiki, Wikipedia), but not markup, plugins, bots or a single topic wiki on some host.
+- [ ] **81. Name an Apple Macintosh model: Any era, servers too; not Apple I/II, Lisa, or series names like Quadra, Performa, PowerBook** · `apple-macintosh-model` · vet risk 9 · playtest misses
+  - align 2026-12-14: was "Any era, servers too; not Apple I, Apple II or Lisa"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players guess pre-Mac Apple computers (Apple II, Lisa) and doubt vintage or server models
+  - hint today: a specific named Apple Macintosh computer model (a product name, not a chip or OS).
+  - pending reword (REVIEW-prompts.md): "Name a Mac computer model from any era, 1984 to today (Apple's own product name)"
+- [x] **82. Name an assistive or accessibility technology: Aids for computer users; not medical devices, ARIA or standards** · `assistive-technology` · vet risk 9 · playtest misses
+  - fixes: Prevents hearing aid, cochlear implant and ARIA guesses
+  - hint today: Any assistive or accessibility technology, product or feature (screen reader, JAWS, NVDA, braille display, Sticky Keys, switch access); general input devices are out.
+- [x] **83. Name a Black pioneer in computing: Any computing field, from hardware to AI research** · `black-computing-pioneer` · vet risk 9 · playtest misses
+  - fixes: Players read pioneer as hardware inventor or famous founder only, missing researchers and other fields
+  - hint today: A real Black person notable in computing, past or present (Katherine Johnson, Mark Dean, Gerald Lawson), as Wikipedia classifies them.
+- [x] **84. Name a build tool: Drives builds from dependencies; not compilers, IDEs or npm** · `build-tool` · vet risk 9
+  - fixes: Stops compilers, IDEs and package managers being typed
+  - hint today: Any named program that drives compiling, linking, or other build steps from a dependency description, such as Ninja or Bazel.
+- [x] **85. Name a continuous integration service: A named CI product, not the code host it runs on** · `ci-service` · vet risk 9 · playtest misses
+  - fixes: Stops bare platform names like GitHub, GitLab and Azure DevOps being typed
+  - hint today: Any named hosted or self-hosted system that automatically builds and tests code on each change.
+- [x] **86. Name a code formatter: Rewrites layout only; not linters or editor features** · `code-formatter` · vet risk 9
+  - fixes: Stops linters with autofix like ESLint and editors or IDEs being typed
+  - hint today: Any named tool that rewrites source code into a canonical layout without changing its meaning, for any language.
+- [x] **87. Name a CSS framework: Stylesheet kits, not React component libraries or build tools** · `css-framework` · vet risk 9 · playtest misses
+  - fixes: Guesses of MUI-style component libraries, jQuery UI, Sass and build tools like vite or deno.
+  - hint today: Any named published stylesheet library or utility system for styling web pages with predefined components or classes.
+- [x] **88. Name a documentation generator: Tools that build docs, not hosting sites or wikis** · `documentation-generator` · vet risk 9
+  - fixes: Guesses of doc hosts and wikis such as Read the Docs, GitBook and Confluence.
+  - hint today: Any named tool that builds API or project reference documentation from source code comments or annotations.
+- [ ] **89. Name a domain-specific language: One-field language; not general-purpose, not a data format; no generic labels** · `domain-specific-language` · vet risk 9
+  - align 2026-12-14 (hybrids, GitHub #9): was "One-field language; not general-purpose, not a data format" (you had ticked it); rewritten from the rulings on the hybrids its card turned away (`design/align/misaligned-2026-12-14-hybrids.md`). Untick to keep the old one.
+  - fixes: Guesses of data formats and files like YAML or Makefile, and general-purpose languages.
+  - hint today: Any named language designed for one application area rather than general programming, with a published specification or documentation.
+- [x] **90. Name a penetration testing tool: A named software tool, not a distro (Kali) or hardware gadget** · `penetration-testing-tool` · vet risk 9 · playtest misses
+  - fixes: Players guessing distributions and hardware devices like Kali Linux or Flipper Zero
+  - hint today: a named software tool used in security testing or red teaming.
+- [x] **91. Name a pseudorandom number generator: A named generator algorithm, not a function call or /dev/urandom** · `pseudorandom-number-generator` · vet risk 9
+  - fixes: Players offering Math.random, API calls and OS random devices
+  - hint today: Any named deterministic generator of pseudorandom numbers, from papers, standards or library implementations.
+- [x] **92. Name a search engine: Public web search, not search software for developers** · `search-engine` · vet risk 9
+  - fixes: stops Elasticsearch, Lucene and Solr guesses from developer-minded players
+  - hint today: Any general or vertical web search engine, current or defunct (AltaVista, Cuil, Kagi); site search boxes and metasearch libraries are out.
+- [x] **93. Name a version control system: The version control software itself, not sites that host it** · `version-control-system` · vet risk 9
+  - fixes: Prevents hosting sites like GitHub, GitLab and Bitbucket being typed
+  - hint today: Any named software that records and manages revisions of a file tree, centralized or distributed, current or historical, such as RCS or Perforce.
+- [ ] **94. Name a video game console from the 1990s: A console launched in a major market in the 1990s, not a brand, add-on or revision** · `video-game-console-1990s` · vet risk 9 · playtest misses
+  - align 2026-12-14: was "A specific console, handhelds included, not a brand or add-on"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players assuming home consoles only, or typing bare brand names like Atari instead of a console
+  - hint today: a home or handheld video game console first released between 1990 and 1999.
+- [ ] **95. Name an Asian American or Pacific Islander computing pioneer: Founders, executives and researchers all count; Japanese-born only if Asian American** · `aapi-computing-pioneer` · vet risk 8
+  - align 2026-12-14: was "Founders, executives and researchers all count"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players think only hardware inventors or academics count, and skip founders and CEOs
+  - hint today: A real Asian American or Pacific Islander person notable in computing (An Wang, Fei-Fei Li, Jerry Yang), as Wikipedia classifies them.
+- [x] **96. Name an AI program from before 2012: Named systems and toolkits, not techniques or assistant characters** · `classic-ai-program` · vet risk 8
+  - fixes: Players guess bare techniques or characters like Clippy, and doubt libraries and toolkits
+  - hint today: Any named AI program, system, or toolkit (a chess engine, chatbot, expert system, prover, planner, or learning library) that first appeared before 2012, but not bare techniques, later systems, or fictional AIs.
+- [ ] **97. Name a CMS or website builder: Site and content platforms, not static site generators (Jekyll, Hugo) or wikis** · `cms` · vet risk 8
+  - align 2026-12-14 (hybrids, GitHub #9): was "Site and content platforms, not static site generators or wikis" (you had ticked it); rewritten from the rulings on the hybrids its card turned away (`design/align/misaligned-2026-12-14-hybrids.md`). Untick to keep the old one.
+  - fixes: Stops static site generators like Jekyll being typed as website builders
+  - hint today: Any named content management system, website builder or blog engine, past or present, by its product name, but not static site generators, wikis, plugins, themes, hosting services or general web frameworks.
+- [x] **98. Name a computer hardware company that no longer exists: Makers gone or absorbed; brands still sold today don't count** · `defunct-computer-company` · vet risk 8
+  - fixes: Settles the Gateway rejection: brands a living owner still sells are out, while absorbed companies count.
+  - hint today: a computer hardware maker that went bankrupt, dissolved, or was absorbed into another company and no longer operates independently.
+- [ ] **99. Name an elliptic curve: A specific named curve, not a general model or signature or key-exchange scheme built on it** · `elliptic-curve` · vet risk 8
+  - align 2026-12-14: was "The curve itself, not signature or key-exchange schemes built on it"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Prevents guessing ed25519, which names a signature scheme rather than a curve.
+  - hint today: a named elliptic curve used in cryptography, defined in a standard or paper.
+- [x] **100. Name a garbage collection algorithm: A GC scheme or collector, not tuning flags or allocators** · `garbage-collection-algorithm` · vet risk 8
+  - fixes: Guesses of flags, allocators, barriers and generic phases that aren't collection algorithms.
+  - hint today: Any named garbage collection algorithm or collector scheme described in the GC literature or a runtime's documentation, such as mark-sweep, copying, or incremental collection.
+- [x] **101. Name a home computer from the 1980s: Home micros first sold 1980-89, not consoles or the IBM PC** · `home-computer-1980s` · vet risk 8 · playtest misses
+  - fixes: Prevents consoles, the IBM PC, and 1970s or later machines being guessed
+  - hint today: a microcomputer marketed for home use and first released between 1980 and 1989.
+- [x] **102. Name a Linux errno value: The E-name constant, not its number or message text** · `linux-errno` · vet risk 8
+  - fixes: Prevents typing message text like 'no such file or directory' or numbers
+  - hint today: Any E-prefixed error constant defined in the Linux errno-base or errno headers.
+- [ ] **103. Name a parsing algorithm: A specific parsing algorithm (e.g. CYK), not a family, a tool (Bison, yacc) or regex** · `parsing-algorithm` · vet risk 8 · playtest misses
+  - align 2026-12-14: was "A grammar-based method, not a tool (Bison, yacc) or regex"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: CYK = CYK algorithm
+  - fixes: Players offering parser generators and regex, which are out of scope
+  - hint today: Any named algorithm that turns a token stream or string into a syntax tree or recognizes a grammar.
+- [x] **104. Name a leaked NSA or GCHQ program codename: Exact codename of one program or tool; exploits and implants count** · `sigint-codename` · vet risk 8 · playtest misses
+  - fixes: Players thinking only Snowden-era mass surveillance counts, and typing collective or loose names instead of a single codename
+  - hint today: Any codename of an NSA or GCHQ surveillance, hacking or code-breaking program or tool that became public through leaked documents, such as PRISM, XKeyscore, Tempora or EternalBlue, but not CIA programs, researcher-named malware, or facility, target and classification names.
+- [ ] **105. Name a software license: Published licenses, code or content; name a specific one, not a family or a company EULA** · `software-license` · vet risk 8 · playtest misses
+  - align 2026-12-14: was "Published licenses, code or content; not single-company EULAs"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players guessing EULAs or store licenses like Steam, and objecting to non-code licenses
+  - hint today: Any named license for distributing software that appears in the SPDX license list or is an established published license.
+- [x] **106. Name a supercomputer built before 2000: Not chess machines like Deep Blue; clusters and prototypes count** · `supercomputer-pre-2000` · vet risk 8
+  - fixes: Players offering famous special-purpose showpieces like Deep Blue, or assuming clusters are excluded
+  - hint today: a named high-performance computer system manufactured before the year 2000.
+- [x] **107. Name a Windows API function: Documented Win32 or driver functions; not Nt* calls, types or macros** · `win32-api-function` · vet risk 8
+  - fixes: Prevents Nt* native calls, types and macros being guessed while keeping the documented kernel-mode routines in scope
+  - hint today: an exported function of the Windows API (Win32 or native), as documented by Microsoft or exported by its system DLLs.
+- [x] **108. Name an architectural pattern: System-level styles, not class-level patterns like Singleton** · `architectural-pattern` · vet risk 7
+  - fixes: Stops GoF design patterns and hardware architectures being typed
+  - hint today: Any named high-level structure for organising a software system, described in a published architecture catalogue or in the literature.
+- [x] **109. Name a compiler optimization: Named transformations, not flags or levels like -O2** · `compiler-optimization` · vet risk 7
+  - fixes: Stops flags and optimization levels such as O3 and minifier tricks being typed
+  - hint today: Any named code transformation a compiler applies to improve generated code, as described in a compiler textbook, paper, or compiler's documentation.
+- [x] **110. Name a computer port or connector: Physical plugs only; not Ethernet, PCIe or wireless** · `computer-port` · vet risk 7
+  - fixes: Prevents protocol, internal bus and wireless guesses
+  - hint today: Any physical computer port, connector or interface plug (USB-C, HDMI, DE-9, AUI, SCART); wireless standards and internal bus slots are out.
+- [x] **111. Name a cryptographic hash function: Not password hashes or non-crypto hashes; broken ones count** · `cryptographic-hash-function` · vet risk 7 · playtest misses
+  - fixes: Prevents bcrypt, argon2, murmur and siphash guesses, and tells textbook readers broken hashes are accepted.
+  - hint today: a named cryptographic hash function standard or published design.
+- [x] **112. Name a dynamic programming problem: Not a technique like memoization, nor plain Fibonacci** · `dynamic-programming-problem` · vet risk 7 · playtest misses
+  - fixes: Prevents technique guesses and the Fibonacci or stair-climbing reading.
+  - hint today: Any named optimization or counting problem with a standard dynamic programming solution.
+- [x] **113. Name a Hispanic or Latino computing pioneer: Spain-born people don't count unless Wikipedia lists them as Hispanic** · `hispanic-latino-computing-pioneer` · vet risk 7
+  - fixes: Prevents Spanish figures like Torres Quevedo and Verea being guessed, since Spain-born people are mostly out of scope
+  - hint today: A real Hispanic or Latino person notable in computing (Luis von Ahn, Ellen Ochoa), as Wikipedia classifies them.
+- [x] **114. Name an IDE: Not plain text editors or game engine editors** · `ide` · vet risk 7
+  - fixes: Players typing Unity or Notepad++ as loosely IDE-like tools.
+  - hint today: Any named integrated development environment that bundles editing, building, and debugging for programming, current or historical.
+- [x] **115. Name an integer sequence: A named list of whole numbers, not a counter, ID or digits of pi** · `integer-sequence` · vet risk 7
+  - fixes: Players widening it to counters, database IDs, LFSRs and digit streams of constants.
+  - hint today: Any named list of integers defined by a rule, like Fibonacci, Catalan, primes, Thue-Morse or Recamán, but not a single number, a constant like pi, a non-integer sequence like Farey fractions, or a function or library call that generates numbers.
+- [x] **116. Name a Linux capability: A kernel privilege constant, not a general Linux feature** · `linux-capability` · vet risk 7 · playtest misses
+  - fixes: Stops everyday-feature answers like memory hotplug
+  - hint today: Any CAP_ name defined in capabilities(7) for the current Linux kernel.
+- [ ] **117. Name a memory allocator: Named heap allocators for C-style programs, not GCs or malloc-style calls** · `memory-allocator` · vet risk 7
+  - align 2026-12-14: was "Heap allocators for C-style programs, not garbage collectors"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players guess garbage collectors, the 'new' keyword or allocation calls instead of allocator implementations
+  - hint today: Any named general-purpose or specialised dynamic memory allocator implementation or allocation algorithm for C-style heaps.
+- [x] **118. Name a named graph or graph family: Nodes and edges, not charts or algorithms like Dijkstra** · `named-graph` · vet risk 7
+  - fixes: Players reading 'graph' as a chart or plot, or guessing graph algorithms.
+  - hint today: Any named graph or family of graphs (like Petersen graph, complete graph, tree, DAG, de Bruijn graph, hypercube or Erdős–Rényi graph), but not algorithms, libraries, function names or unnamed one-off graphs.
+- [x] **119. Name a numerical quadrature rule: A named rule for estimating an integral, not plain Monte Carlo** · `numerical-quadrature-rule` · vet risk 7
+  - fixes: Players guessing generic Monte Carlo integration, which is turned away despite fitting the wording.
+  - hint today: Any named rule or method for approximating a definite integral numerically from function samples.
+- [x] **120. Name an ODE solver: A numerical integration method or code, not a math app** · `ode-solver` · vet risk 7 · playtest misses
+  - fixes: Players guessing math tools (Wolfram, MATLAB) or symbolic solvers instead of numerical methods
+  - hint today: Any named numerical method for integrating ordinary differential equations, one-step, multistep or extrapolation.
+- [x] **121. Name a parser generator: Makes parsers from a grammar; lex and flex only make tokenisers** · `parser-generator` · vet risk 7
+  - fixes: Lex and flex typed as the partners of yacc and turned away.
+  - hint today: Any named tool that produces a parser from a grammar specification, in any language, current or historical.
+- [x] **122. Name a procedural noise function: Texture and terrain noise, not audio noise like white or pink** · `procedural-noise-function` · vet risk 7
+  - fixes: Players taking noise as audio or signal noise
+  - hint today: Any named gradient, cellular, spectral or other coherent noise function used to generate procedural content.
+- [x] **123. Name a quantum algorithm: A named quantum computing algorithm, not a protocol or a gate** · `quantum-algorithm` · vet risk 7
+  - fixes: Players offering protocols like teleportation or gate primitives
+  - hint today: Any named algorithm designed to run on a quantum computer, from the literature.
+- [x] **124. Name a social network, current or dead: Profiles and connections, not forums or chat apps (Reddit, Discord)** · `social-network` · vet risk 7
+  - fixes: stops Reddit and Discord guesses, which are turned away
+  - hint today: Any social networking service, current or defunct (Friendster, Orkut, Vine, Mastodon); messaging-only apps and forums software are out.
+- [ ] **125. Name a system on a chip: The chip itself, not a board or device (Raspberry Pi), a CPU core (XScale), or 8051** · `system-on-chip` · vet risk 7
+  - align 2026-12-14 (hybrids, GitHub #9): was "The chip itself, not a board or device like Raspberry Pi" (you had ticked it); rewritten from the rulings on the hybrids its card turned away (`design/align/misaligned-2026-12-14-hybrids.md`). Then "family (XScale)" became "a CPU core (XScale)" (owner, 2026-12-14): the card lets chip families in (Snapdragon, STM32, PIC); only core families that went into many chips (XScale, StrongARM) stay out. Untick to keep the old one.
+  - fixes: Players guessing boards and products (Raspberry Pi, Steam Deck APU) instead of the chip
+  - hint today: Any named chip or chip family that puts a CPU together with memory controllers, I/O and other subsystems on one die or package, from a phone or laptop processor or microcontroller to a server or open-source research design, but not bare CPU cores, boards, or the devices that use the chip.
+- [x] **126. Name a TCP congestion control algorithm: Rules for the sender's window, not queue managers like CAKE** · `tcp-congestion-control-algorithm` · vet risk 7
+  - fixes: Players guess queue disciplines and AQM (CAKE, fq_codel) that act on queues, not the sender's window
+  - hint today: Any named algorithm that adjusts TCP's congestion window, from RFCs, Linux tcp_* modules or research papers.
+- [x] **127. Name a computer bus or peripheral interface standard: Internal buses and external ports, old or new** · `bus-standard` · vet risk 6
+  - fixes: Players limit it to visible ports or to physical buses, doubting the other kind
+  - hint today: a named standard for a computer system bus, expansion bus or peripheral interface.
+- [x] **128. Name a cache replacement policy: A named eviction rule, from CPUs to web caches; not expiry timers** · `cache-replacement-policy` · vet risk 6
+  - fixes: Prevents TTL and Belady's optimal being typed, and signals both hardware and software layers count
+  - hint today: Any named policy that decides which cached item to evict, whether in OS page caches, hardware caches or software caches.
+- [x] **129. Name a compiler: Any language, any target; interpreters and linkers don't count** · `compiler` · vet risk 6
+  - fixes: Native-only readings that reject transpilers or bytecode compilers, and guesses of interpreters or linkers.
+  - hint today: Any named program that translates source code in a programming language into another form, current or historical.
+- [x] **130. Name a CPU socket: Any vendor or era, servers included; not chipsets or CPU models** · `cpu-socket` · vet risk 6
+  - fixes: Prevents readers assuming only consumer desktop sockets count and guessing chipsets or CPU models.
+  - hint today: a named processor socket or slot standard used to mount a CPU.
+- [ ] **131. Name a cryptographic hardness assumption: A specific hard problem a proof relies on; P≠NP, one-way functions and goals don't count** · `cryptographic-hardness-assumption` · vet risk 6
+  - align 2026-12-14: was "A hard problem a proof relies on, not P≠NP or one-way functions"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Stops complexity conjectures (owner ruling) and hash/symmetric notions like one-way functions being guessed as answers.
+  - hint today: Any named computational or decisional problem assumed hard and used as the basis of a cryptographic security proof.
+- [x] **132. Name a design pattern: Any published pattern, not OOP concepts like inheritance** · `design-pattern` · vet risk 6 · playtest misses
+  - fixes: Concept guesses (composition, encapsulation, inheritance) and the classic-23-only reading.
+  - hint today: Any named reusable object-oriented design solution from the Gang of Four catalogue or a published pattern language, such as Adapter or Decorator.
+- [x] **133. Name an FFT algorithm: An algorithm by name, not a single transform like the DFT** · `fft-algorithm` · vet risk 6
+  - fixes: Prevents guessing the transform itself or non-FFT transforms.
+  - hint today: Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants.
+- [x] **134. Name a git hosting service: Where repos are hosted, not git clients or protocols** · `git-hosting-service` · vet risk 6
+  - fixes: Guesses of git clients, GUIs and transports instead of hosting platforms.
+  - hint today: Any named service or self-hosted platform that hosts git repositories, current or historical, such as SourceForge.
+- [x] **135. Name a GPU microarchitecture: GPU design generations, not card models or chip codes like GA102** · `gpu-microarchitecture` · vet risk 6
+  - fixes: Prevents SKU names (RTX 4090, Mali-G78), single-chip die codes, and APIs being guessed
+  - hint today: a named GPU architecture (codename or family) from any vendor, past or present.
+- [x] **136. Name a graph algorithm: A named algorithm, not a problem like graph colouring** · `graph-algorithm` · vet risk 6 · playtest misses
+  - fixes: Prevents guessing problems rather than algorithms, as in the playtest misses.
+  - hint today: Any named algorithm whose input is a graph and whose purpose is to compute a graph property, path, tree, flow or matching.
+- [x] **137. Name a graphics card: Product or series name, not a chip design or a company** · `graphics-card` · vet risk 6
+  - fixes: Prevents architecture names (Pascal, RDNA) and vendor names being guessed, while not limiting to gaming cards
+  - hint today: Any named graphics hardware product or product line from any vendor or era, from IBM's VGA to an RTX 4090 or a virtual GPU, but not microarchitectures (Pascal, RDNA), companies, APIs, drivers, partner-brand boards or individual cards.
+- [x] **138. Name an HTTP status code: Any registered code, not just errors; vendor codes don't count** · `http-status-code` · vet risk 6 · playtest misses
+  - fixes: Prevents players assuming only error pages count and typing unregistered vendor codes like 222
+  - hint today: Any three-digit status code registered in the IANA HTTP Status Code Registry, named by number or by its reason phrase.
+- [x] **139. Name a map app or GIS program: Programs and libraries, not map data files or single maps** · `map-software` · vet risk 6
+  - fixes: Prevents guesses of data files and formats like shapefile or GeoJSON; libraries are in
+  - hint today: Any named map, navigation, GIS, geodata or mapping-library program or project, from Google Maps to GDAL to historical GRASS, but not data files, single maps or apps that merely include a map.
+- [x] **140. Name a music-making program: Software for making music, not players or hardware** · `music-software` · vet risk 6
+  - fixes: Casual players think only of DAWs; this stresses making versus playing and excludes players and hardware
+  - hint today: Any software you could use to compose, record, sequence, synthesize, notate, or perform music, such as DAWs, trackers, notation programs, live-coding languages, and software synths, but not players, file formats, drivers, effect-only plugins, or hardware.
+- [ ] **141. Name a programming contest or online judge (not a national or regional olympiad): Worldwide contests and judges, not just algorithm puzzle sites; no series like Codeforces Round** · `programming-contest` · vet risk 6
+  - align 2026-12-14: was "Worldwide contests and judges, not just algorithm puzzle sites"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: Codeforces = Codeforces
+  - fixes: Reading it as algorithm-problem sites only, when obfuscation, AI and judge-software entries also count.
+  - hint today: Any named international or worldwide programming contest, contest series, online judge, practice site or contest-judging system, but not national or regional olympiads and regional rounds (USACO, BOI, NERC), a single round, problem, person or non-programming competition.
+- [x] **142. Name a refactoring: A named behaviour-preserving change, not a smell, pattern or tool** · `refactoring` · vet risk 6 · playtest misses
+  - fixes: Guesses of tools (rope), code smells and generic words (modular, unspaghetti)
+  - hint today: Any named behaviour-preserving code transformation from Martin Fowler's refactoring catalogue or an equivalent published catalogue.
+- [x] **143. Name a scheduling algorithm: Anything deciding what is served next: tasks, disk requests, packets** · `scheduling-algorithm` · vet risk 6
+  - fixes: Players read it as CPU scheduling only, or guess job runners like cron and Slurm that are products, not algorithms
+  - hint today: Any named algorithm, policy or kernel scheduler that decides which task, I/O request, packet or job is served next, from textbooks, papers or real OS and runtime source.
+- [x] **144. Name a tech conference or trade show: A recurring series, industry or academic, not a single year's edition** · `tech-conference` · vet risk 6
+  - fixes: players expect famous industry shows, but half the bank is academic conferences; also single editions are out
+  - hint today: Any recurring, named computing conference, expo or trade show (current or defunct, by its series name, not a single year's edition) such as PyCon, CES, DEF CON or SIGGRAPH.
+- [x] **145. Name a texture compression format: GPU block formats, not file types like PNG or DDS** · `texture-compression-format` · vet risk 6
+  - fixes: Stops container and image file format guesses
+  - hint today: Any named block or transcodable texture compression format used by GPUs or game engines.
+- [x] **146. Name a video codec: A specific codec, not a container or pixel format** · `video-codec` · vet risk 6
+  - fixes: Stops container and raw pixel format guesses
+  - hint today: Any named video compression codec, standardized, open-source, proprietary or historical.
+- [x] **147. Name a Windows version: Server, phone and embedded count too; not editions or service packs** · `windows-version` · vet risk 6
+  - fixes: players read it as desktop Windows only, but the bank holds Server, mobile and embedded versions
+  - hint today: Any released Microsoft Windows version by name, 1.0 to 11, including the NT, Server, CE and Mobile lines, plus cancelled projects (Longhorn, Cairo); build numbers, Insider/Canary/Dev channels, editions (Home, Pro) and service packs are not separate answers.
+- [ ] **148. Name a VR or AR headset: Specific product lines, any era, incl. military and industrial; brands like Oculus don't count** · `xr-headset` · vet risk 6
+  - align 2026-12-14: was "Product lines, any era, including military and industrial"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players assume consumer gaming headsets only and guess models like Quest 3 instead of lines
+  - hint today: Any named product line of head-worn VR, AR or mixed-reality headsets or glasses (Quest, Vive, HoloLens, Vision Pro), current or historical, but not individual models or versions, controllers, software, or non-head-worn displays.
+- [x] **149. Name a CAD program: Engineering design tools, not 3D art tools like Blender** · `cad-software` · vet risk 5
+  - fixes: Prevents Blender and other art-modelling guesses
+  - hint today: Any program, project or geometry kernel used to design precise models or drawings of physical things, from mechanical, architectural and electronic CAD to historical systems, but not file formats, slicers, art tools or individual commands.
+- [x] **150. Name a CPU side-channel attack: A specific named attack, not a general technique or a fix** · `cpu-side-channel-attack` · vet risk 5
+  - fixes: Stops generic technique names (e.g. cache attack) and defences being offered in place of a named attack.
+  - hint today: a named attack that infers secret data from CPU microarchitectural behaviour such as timing, caches or power, as described in papers or disclosures.
+- [x] **151. Name a Digital Equipment Corporation computer: A DEC machine model from any era, not chips, software or terminals** · `dec-computer` · vet risk 5
+  - fixes: Stops bare chip or architecture names like Alpha and non-computer DEC products being guessed.
+  - hint today: a computer model made by Digital Equipment Corporation (DEC).
+- [x] **152. Name a historical cipher: Pre-1970 ciphers, not codes like Morse or modern ones like DES** · `historical-cipher` · vet risk 5 · playtest misses
+  - fixes: Prevents modern algorithms (DES, ChaCha20) and encodings like Morse being guessed
+  - hint today: a named classical or mechanical cipher system used before modern computing.
+- [x] **153. Name a hypervisor: Virtual machine software, not containers like Docker** · `hypervisor` · vet risk 5
+  - fixes: Prevents containers and CPU virtualisation features being guessed, and signals that any host or era counts
+  - hint today: a named hypervisor or virtual machine monitor software.
+- [ ] **154. Name a Linux device node: A fixed device file path under /dev, not numbered instances like /dev/sda1** · `linux-device-node` · vet risk 5 · playtest misses
+  - align 2026-12-14: was "A fixed path under /dev, not numbered instances like /dev/sda1"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Prevents numbered-instance guesses (spidev0.0, tty3) and non-node entries like symlinks or directories
+  - hint today: Any path under /dev that the Linux kernel or a driver creates as a character or block device node, such as the names documented in the kernel or devices.txt.
+- [x] **155. Name a Linux perf event: Any event from perf list, not just CPU stats** · `linux-perf-event` · vet risk 5 · playtest misses
+  - fixes: Widens the narrow CPU-stat reading to include software, tracepoint and other events
+  - hint today: Any event name listed by perf list, including generic hardware, cache, software and tracepoint events.
+- [x] **156. Name a matrix factorization: A named decomposition into matrix factors, not PCA** · `matrix-factorization` · vet risk 5
+  - fixes: Players with an ML reading guessing PCA, which is a method that uses a factorization, not one.
+  - hint today: Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.
+- [x] **157. Name a multiplication algorithm: For multiplying numbers or polynomials, not matrices like Strassen** · `multiplication-algorithm` · vet risk 5
+  - fixes: Players guessing Strassen and other matrix methods, which the scope turns away.
+  - hint today: Any named algorithm for multiplying integers, polynomials or matrices, including asymptotic and practical variants.
+- [x] **158. Name a package manager: Installs packages; build tools like Maven or Gradle don't count** · `package-manager` · vet risk 5
+  - fixes: Maven read as a dependency manager and turned away.
+  - hint today: Any named software that installs, updates, or removes software packages and their dependencies, for any language or operating system.
+- [x] **159. Name a portable media player: Product lines or firmware, not single models, phones or consoles** · `portable-media-player` · vet risk 5
+  - fixes: Players guess handhelds like PSP or specific model numbers, which are out
+  - hint today: Any named product line of pocket-sized devices (iPod, Walkman, Zune, Sansa, Astell&Kern) or player firmware (Rockbox) built mainly to play music or video, but not individual models, phones, game consoles, desktop apps, or accessories.
+- [ ] **160. Name a programming language: Markup, query and hardware description languages, machine code and binaries don't count** · `programming-language` · vet risk 5
+  - align 2026-12-14: was "Markup, query and hardware description languages don't count"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players guessing HTML, SQL-style query languages or hardware description languages like Verilog
+  - hint today: Any programming language, current or historical.
+- [x] **161. Name a SIMD extension: Hardware vector extensions of any architecture, not WebAssembly SIMD** · `simd-extension` · vet risk 5
+  - fixes: Players offering WebAssembly SIMD or assuming only x86 PC feature flags count
+  - hint today: a named SIMD instruction set extension for a processor architecture.
+- [x] **162. Name a string similarity measure: A specific named measure; 'edit distance' alone is too general** · `string-similarity-measure` · vet risk 5
+  - fixes: Players typing the family name 'edit distance' were turned away
+  - hint today: Any named measure of similarity or distance between two strings, including alignment scores.
+- [x] **163. Name a software testing technique: A way of designing or running tests, not a tool or code analysis** · `testing-technique` · vet risk 5 · playtest misses
+  - fixes: Prevents tools, static analysis and non-technique guesses being typed
+  - hint today: Any named method for designing or running software tests that is described in the testing literature or a standards document.
+- [x] **164. Name a text editor: Plain-text editors, not word processors or file viewers** · `text-editor` · vet risk 5 · playtest misses
+  - fixes: Prevents Word-style word processors and utilities like cat being typed
+  - hint today: Any named program whose main purpose is editing plain text files, whether terminal, GUI, or historical, such as Notepad or ed.
+- [x] **165. Name a font or typeface: A typeface name, not a generic keyword like Monospace** · `typeface` · vet risk 5
+  - fixes: Prevents generic CSS keywords such as Monospace being offered
+  - hint today: Any named typeface or font family people use or document, from Helvetica and Fira Code to Wingdings and Chicago, but not font file formats, CSS or API names, rendering libraries, or individual weights and styles.
+- [x] **166. Name a Unix command: Standard Unix tools, not shell builtins or add-on package managers** · `unix-command` · vet risk 5
+  - fixes: Players guess package managers like apt, shell builtins, or third-party tools, which fall outside the standard toolset
+  - hint today: Any executable program in POSIX, GNU coreutils, util-linux, BSD userland or a comparable standard Unix toolset, named in its man page.
+- [x] **167. Name a video game console: Home or handheld, dedicated units too; not PCs like Steam Deck** · `video-game-console` · vet risk 5
+  - fixes: settles whether plug-and-play units count and stops the Steam Deck guess
+  - hint today: Any home or handheld video game console of any era (Vectrex, Virtual Boy, Switch); arcade boards, PCs and accessories are out; regional names of one console are one answer.
+- [x] **168. Name a web framework: Frameworks for building web apps, not CSS kits or CMSs** · `web-framework` · vet risk 5
+  - fixes: Prevents Bootstrap, WordPress and similar CSS kits or CMSs being typed
+  - hint today: Any named software framework for building web applications or HTTP services, in any language, that is documented or published.
+- [x] **169. Name a web server: Real server software, not dev launchers, hosts or typos** · `web-server` · vet risk 5 · playtest misses
+  - fixes: Prevents dev-only launchers like http.server, cloud/host names (aws, localhost) and non-server libraries being typed
+  - hint today: Any named software that accepts and answers HTTP requests, current or historical.
+- [x] **170. Name a window manager: Not whole desktops like GNOME, nor display servers or compositors** · `window-manager` · vet risk 5
+  - fixes: Players type desktop environments, display servers or OS compositors like Quartz, which are out of scope
+  - hint today: Any named X11 or Wayland program that manages window placement and decoration, tiling or floating, including historic ones.
+- [x] **171. Name a block cipher: The cipher itself, not modes, stream ciphers or key sizes** · `block-cipher` · vet risk 4 · playtest misses
+  - fixes: Players guess modes (CBC, GCM), stream ciphers, hashes or key-size variants like AES-256
+  - hint today: a named symmetric block cipher algorithm that has been published or standardized.
+- [x] **172. Name a bootloader: Programs that load an OS, any platform; not firmware or USB tools** · `bootloader` · vet risk 4
+  - fixes: Players guess firmware (BIOS, UEFI) or boot-from-USB tools like Ventoy, and doubt embedded loaders
+  - hint today: a named program that loads an operating system or kernel at boot.
+- [x] **173. Name an LGBTQ+ person in computing: Must be notable in computing and publicly out, not just rumoured** · `lgbtq-person-in-computing` · vet risk 4
+  - fixes: Prevents people only speculated to be LGBTQ+ (e.g. Christopher Strachey) being guessed
+  - hint today: A real LGBTQ+ person notable in computing who has publicly identified as such (Alan Turing, Lynn Conway, Sophie Wilson), as Wikipedia classifies them.
+- [x] **174. Name a numerical root-finding method: Zeros of a function, not minima; Babylonian method is out** · `numerical-root-finding-method` · vet risk 4
+  - fixes: Players guessing optimisation methods or the Babylonian square-root method, both turned away.
+  - hint today: Any named iterative method for finding roots of scalar equations or polynomials.
+- [x] **175. Name an ACPI table: Tables with a four-letter signature, not methods like _OSC** · `acpi-table` · vet risk 3 · playtest misses
+  - fixes: Players guess AML objects or other firmware names, and doubt tables outside the core set
+  - hint today: a table defined by the ACPI specification, identified by its four-character signature.
+- [x] **176. Name a code smell: A code-level smell, not a bug, a refactoring or a metric** · `code-smell` · vet risk 3
+  - fixes: Stops bugs, cures and metrics being confused with smells
+  - hint today: Any named symptom of poor code structure from Fowler and Beck's catalogue or a published anti-pattern or smell list.
+- [x] **177. Name a combinatorial optimization heuristic: Discrete search heuristics, not exact solvers or the problems** · `combinatorial-optimization-heuristic` · vet risk 3
+  - fixes: Prevents naming exact methods or problems like TSP instead of heuristics
+  - hint today: Any named metaheuristic or local-search heuristic for NP-hard combinatorial optimization problems.
+- [x] **178. Name a conflict-free replicated data type: A specific CRDT design, not a library or a clock mechanism** · `conflict-free-replicated-data-type` · vet risk 3
+  - fixes: Prevents guessing products like Yjs or mechanisms like vector clocks.
+  - hint today: Any named CRDT design, counter, register, set or sequence, from the literature or a published implementation.
+- [x] **179. Name a cryptographic attack: Attacks that break crypto, not general hacking like phishing** · `cryptographic-attack` · vet risk 3
+  - fixes: Stops general hacking methods, tools and the ciphers themselves being offered as cryptographic attacks.
+  - hint today: a named attack that breaks or weakens a cryptographic algorithm, protocol or implementation.
+- [x] **180. Name a database: A database system, not a debugger, query language or tool** · `database` · vet risk 3 · playtest misses
+  - fixes: Prevents tool and debugger guesses like gdb or pdb and query languages.
+  - hint today: Any named database management system, open-source or commercial, relational or not.
+- [x] **181. Name a dependency injection framework: Any DI library or container, big or small, for any language** · `dependency-injection-framework` · vet risk 3
+  - fixes: The word 'framework' suggesting only large frameworks, so small containers feel wrong.
+  - hint today: Any named library or framework that wires object dependencies by injection for a programming language, current or historical.
+- [x] **182. Name a display technology: How the image is made, not resolution, size or connector** · `display-technology` · vet risk 3
+  - fixes: Stops resolution, panel size and connector guesses
+  - hint today: Any technology a screen or display uses to make an image (LCD, OLED, CRT, e-ink, plasma, Nixie tube); resolutions, panel sizes and connector standards are out.
+- [x] **183. Name a DNS record type: Registered record types, not query types like AXFR or ANY** · `dns-record-type` · vet risk 3 · playtest misses
+  - fixes: Prevents single letters and query-only pseudo-types being typed, and signals obscure registered types count
+  - hint today: Any resource record type with a registered TYPE number in the IANA DNS parameters registry.
+- [x] **184. Name an exploit mitigation: OS or hardware defence, not web or general security tools** · `exploit-mitigation` · vet risk 3
+  - fixes: Stops web protections and general security software like firewalls being offered as exploit mitigations.
+  - hint today: a named hardware or software technique that hinders exploitation of memory-safety or control-flow bugs.
+- [ ] **185. Name a game engine: An engine you can name, not a library, framework, API or rendering library** · `game-engine` · vet risk 3 · playtest misses
+  - align 2026-12-14: was "An engine you can name, not a library, framework or API"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Prevents framework and library guesses like Phaser and colour-word misses.
+  - hint today: Any named real-time game engine or proprietary studio engine with a public name.
+- [x] **186. Name a hardware description language: A language, not a tool like Vivado or a format like EDIF** · `hardware-description-language` · vet risk 3
+  - fixes: Prevents simulators, synthesis tools, netlist formats and generic 'HDL' being guessed
+  - hint today: a named language for describing digital hardware, including HDLs embedded in other languages.
+- [x] **187. Name an IEEE 802 standard: Standards and working groups by 802 number, not products or brands** · `ieee-802-standard` · vet risk 3 · playtest misses
+  - fixes: Prevents brand/product guesses and signals working groups and non-Wi-Fi standards count
+  - hint today: Any IEEE 802 standard, amendment, working group or advisory group, identified by its 802.x number.
+- [x] **188. Name an instant messenger: Chat apps or protocols, not social networks or email** · `instant-messenger` · vet risk 3
+  - fixes: Clarifies that protocols and workplace chat count while social networks and email do not
+  - hint today: Any instant-messaging service, client or protocol people chatted with (ICQ, AIM, WhatsApp, Jabber/XMPP); social networks whose main purpose is not messaging are out.
+- [x] **189. Name a JavaScript engine: The engine that runs JS, not a browser or runtime like Node or Deno** · `javascript-engine` · vet risk 3
+  - fixes: Drift to browsers and runtimes such as Node.js and Deno.
+  - hint today: Any named implementation of ECMAScript or JavaScript, current or historical, that executes JavaScript code.
+- [x] **190. Name a programming language designer: Who designed the language, not who only implemented it** · `language-designer` · vet risk 3
+  - fixes: Confusion over implementers and tool authors versus actual language designers.
+  - hint today: Any person (or named design group) who created or led the design of a programming language, from Fortran to brainfuck, but not someone who only wrote a compiler, framework, library or data format.
+- [x] **191. Name a malware family: A specific named malware, not a type like ransomware or a botnet** · `malware-family` · vet risk 3 · playtest misses
+  - fixes: Prevents generic category words (malware, spyware, ransomware, botnet) being guessed
+  - hint today: a named malware family or campaign documented by security researchers.
+  - pending reword (REVIEW-prompts.md): "Name a named malware strain or campaign (like WannaCry or Emotet)"
+- [ ] **192. Name a markup language: Includes XML-based data vocabularies, not JSON, YAML, or templating languages** · `markup-language` · vet risk 3
+  - align 2026-12-14: was "Includes XML-based data vocabularies, not JSON or YAML"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: Players expecting only text formatting and offering JSON or YAML data formats.
+  - hint today: Any named language that embeds structure or formatting in plain text through markup tags or syntax, with a published specification or documentation.
+- [x] **193. Name an MCMC sampling algorithm: Not plain Monte Carlo like importance sampling, nor tree search** · `mcmc-sampling-algorithm` · vet risk 3
+  - fixes: Players who read MCMC as any Monte Carlo method (importance sampling, MCTS), which are out.
+  - hint today: Any named Markov chain Monte Carlo algorithm or transition kernel for sampling from a target distribution.
+- [x] **194. Name a smartphone or mobile operating system: Phone, PDA or tablet systems, not skins, watches or desktops** · `mobile-operating-system` · vet risk 3
+  - fixes: Settles that tablet and PDA systems count while launchers, wearables and desktop OSes do not
+  - hint today: Any operating system made for phones, PDAs or tablets, current or dead (Symbian, webOS, Sailfish, Firefox OS); launchers and custom skins (One UI) are out.
+- [x] **195. Name a network protocol: Not file formats or ports; any era, wired or wireless** · `network-protocol` · vet risk 3 · playtest misses
+  - fixes: Players guess ports, formats or other non-protocol items (e.g. acronyms like GPT, OTP), and may think only internet protocols count
+  - hint today: Any named communication protocol specified in an RFC, IEEE, ITU or vendor standard, or a documented historic protocol.
+- [x] **196. Name a post-quantum signature scheme: Signatures only, not key exchange like Kyber or classical like ECDSA** · `post-quantum-signature-scheme` · vet risk 3 · playtest misses
+  - fixes: Players guessing classical signature names, KEMs or near-miss spellings instead of the actual scheme
+  - hint today: a named digital signature scheme designed to resist quantum attacks.
+- [x] **197. Name a bytecode virtual machine: Bytecode runtimes by name, not VirtualBox-style VMs or languages** · `process-vm` · vet risk 3 · playtest misses
+  - fixes: Mix-ups with system VMs and with languages or compilers (python vm, llvm, scala vm).
+  - hint today: Any named program or specification that runs bytecode, such as the JVM, CPython, Lua, BEAM, V8's Ignition, eBPF or the EVM, but not hypervisors, CPU emulators, compilers, languages or individual opcodes.
+- [x] **198. Name a programming paradigm: Styles or models of computing, not languages, patterns or typing** · `programming-paradigm` · vet risk 3 · playtest misses
+  - fixes: Guesses like duck typing (a typing technique) or language names, which are out of scope
+  - hint today: Any named style or model of computation used to classify programming languages, with a recognised name in the literature.
+- [x] **199. Name a routing protocol: Protocols that share routes between routers, not TCP, IP or HTTP** · `routing-protocol` · vet risk 3 · playtest misses
+  - fixes: Players guess general network protocols (TCP, IP, HTTP) that don't exchange routing information
+  - hint today: Any named protocol that exchanges routing information to build forwarding tables, wired, wireless, mesh or historic.
+- [x] **200. Name a static site generator: Tools that can build static HTML sites, including app frameworks** · `static-site-generator` · vet risk 3
+  - fixes: Players rejecting hybrid frameworks and CMS-like tools at the reveal as not purely static
+  - hint today: Any named tool that builds a website of static HTML files from source content and templates.
+- [ ] **201. Name a terminal emulator: Terminal emulator programs or libraries, not shells, multiplexers, or OS consoles** · `terminal-emulator` · vet risk 3
+  - align 2026-12-14: was "Emulator programs or libraries, not shells or multiplexers"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - needs you: the new subtitle names accepted answers: Terminal = Terminal.app, Terminal emulator = Terminal.app, consoles = ConEmu
+  - fixes: Players typing shells like cmd or PowerShell, or thinking only standalone apps count
+  - hint today: Any named program that emulates a text terminal inside a graphical desktop, current or historical.
+- [x] **202. Name a time-series database: A named store for timestamped data, not a dashboard or agent** · `time-series-database` · vet risk 3
+  - fixes: Stops dashboards, collectors and general databases being offered as answers, now within 70 characters
+  - hint today: Any named database or storage system designed primarily for timestamped measurements.
+- [x] **203. Name a web browser: Any browser, famous or obscure, old or new** · `web-browser` · vet risk 3
+  - fixes: players with a popularity or notability reading may reject the obscure and historical entries
+  - hint today: Any web browser, current or historical, by its product name (Mosaic, Lynx, Ladybird); engines, extensions and forks' version numbers are not browsers.
+- [x] **204. Name an x86 CPU feature flag: Flags from CPUID or /proc/cpuinfo, not instructions or CPU models** · `x86-cpu-feature-flag` · vet risk 3 · playtest misses
+  - fixes: Stops instruction mnemonics and microarchitecture names, and shows that kernel-listed flags count
+  - hint today: a CPU feature flag reported by CPUID or listed in Linux /proc/cpuinfo for x86 processors.
+- [x] **205. Name a Bluetooth profile: Official SIG profiles, not protocols like GATT or SDP** · `bluetooth-profile` · vet risk 2 · playtest misses
+  - fixes: Players guess protocols, layers and technologies like GATT and BLE instead of profiles
+  - hint today: a profile defined in the Bluetooth SIG profile specifications, identified by its name or abbreviation.
+- [x] **206. Name an ELF section: Section names, not segments or symbols** · `elf-section` · vet risk 2
+  - fixes: Prevents loader segments (PT_LOAD) and symbol names being typed as sections
+  - hint today: Any section name defined in the ELF specification, the System V gABI, or a toolchain or ABI extension for ELF object files.
+- [x] **207. Name a graphics API: An API for drawing or GPU compute, not a game engine** · `graphics-api` · vet risk 2
+  - fixes: Signals compute APIs count and prevents engine guesses.
+  - hint today: Any named programming interface for issuing GPU rendering or compute commands, historical or current, including console-specific APIs.
+- [x] **208. Name a Rust crate: A package published on crates.io, any size, not std or cargo** · `rust-crate` · vet risk 2
+  - fixes: Players limiting it to famous libraries or guessing std and Rust tools
+  - hint today: Any library package published on crates.io, which a judge can look up by name.
+- [x] **209. Name a socket address family: An AF_ constant from the socket headers, not a socket type or protocol** · `socket-address-family` · vet risk 2
+  - fixes: Players guess socket types or transports (TCP, UDP, SOCK_STREAM) or generic address words instead of AF_ families
+  - hint today: Any AF_ constant defined in the Linux or BSD socket headers for a socket domain.
+- [x] **210. Name a gradient-based optimizer: Named optimizer, not a schedule or a gradient-free method** · `gradient-based-optimizer` · vet risk 1 · playtest misses
+  - fixes: Prevents learning-rate schedule and gradient-free guesses and abbreviation misses.
+  - hint today: Any named first-order or preconditioned optimizer that updates parameters from gradients, from papers or library implementations.
+- [x] **211. Name a Kubernetes resource kind: Built-in API kinds, not custom ones from add-ons or operators** · `kubernetes-resource-kind` · vet risk 1 · playtest misses
+  - fixes: Prevents custom CRD kinds and plural or short names; also signals system kinds count, not just manifest kinds
+  - hint today: Any kind name served by the Kubernetes API, built-in or from a standard API group, as listed by kubectl api-resources.
+- [x] **212. Name a Linux sysctl key: Any /proc/sys tunable, not only performance ones** · `linux-sysctl-key` · vet risk 1 · playtest misses
+  - fixes: Corrects the performance-tuning-only reading and stops bare subtree names like abi or crypto
+  - hint today: Any dotted tunable name that appears under /proc/sys and is documented in the kernel Documentation/admin-guide or sysctl.conf references.
+- [x] **213. Name a Linux kernel thread: Kernel threads only, not user-space daemons like systemd** · `linux-kernel-thread` · vet risk 0
+  - fixes: Stops widening to user-space processes such as systemd and init
+  - hint today: Any named kernel thread that appears as a kernel process in the Linux kernel source or in ps output.
+- [x] **214. Name a RISC-V extension: Single letters and Z or S names count; not profiles or vendor ones** · `riscv-extension` · vet risk 0 · playtest misses
+  - fixes: Players unsure that Z- and S-prefixed names count, and guessing letters outside the specs or profiles and vendor extensions
+  - hint today: a named RISC-V ISA extension (single-letter or Z/S-prefixed) from the RISC-V specifications.
+
+## 3. No subtitle: judged clear (tick one to ask for a subtitle)
+
+- [ ] **215. Name a shading technique: (no subtitle)** · `shading-technique` · vet risk 9
+  - fixes: Prompt is clear and accepts broadly; no misreading a subtitle could settle
+  - hint today: Any technique for computing surface shading or lighting in rendering.
+- [ ] **216. Name a chatbot or AI assistant: Must be something you hold a conversation with; help mascots don't count** · `chatbot` · vet risk 3
+  - align 2026-12-14: was "(no subtitle)"; rewritten so players can see the rules the card keeps out (Phase 1 step 3: `design/align/misaligned-2026-12-08-full.md`, round 2 `misaligned-2026-12-09-step3.md`). Untick to keep the old one.
+  - fixes: No guess was rejected and the prompt is clear enough for players
+  - hint today: Any chatbot, conversational agent or voice assistant, past or present (ELIZA, SmarterChild, Siri, ChatGPT); the underlying model names alone (GPT-4) count only as aliases of the product.
+- [ ] **217. Name a clustering algorithm: (no subtitle)** · `clustering-algorithm` · vet risk 3
+  - fixes: Prompt is clear enough; objections were mild and guesses were scored fairly
+  - hint today: Any named algorithm that partitions or groups unlabeled data points by similarity.
+- [ ] **218. Name a data structure: (no subtitle)** · `data-structure` · vet risk 3
+  - fixes: Prompt is broad and unambiguous, and the scope accepts any recognised design.
+  - hint today: Any data structure for storing or organizing data.
+- [ ] **219. Name an image file format: (no subtitle)** · `image-file-format` · vet risk 3 · playtest misses
+  - fixes: Prompt matches scope; playtest misses are non-image formats and need no extra hint
+  - hint today: Any raster or vector image file format (PNG, ILBM, QOI, SVG); containers for video and generic archives are out.
+- [ ] **220. Name a data serialization format: (no subtitle)** · `serialization-format` · vet risk 3
+  - fixes: Prompt is already clear; the issue is bank membership, not reading
+  - hint today: Any named format for encoding structured data as bytes or text for storage or transport.
+- [ ] **221. Name a sorting algorithm: (no subtitle)** · `sorting-algorithm` · vet risk 3
+  - fixes: Prompt is unambiguous; the issue is bank entries, not player readings
+  - hint today: Any algorithm that sorts a sequence.
+- [ ] **222. Name a Turing Award winner: (no subtitle)** · `turing-award-winner` · vet risk 0
+  - fixes: Prompt is unambiguous: a person on ACM's laureate list, with no recorded misreadings
+  - hint today: a person who has received the ACM A.M. Turing Award, per ACM's published list of laureates.
