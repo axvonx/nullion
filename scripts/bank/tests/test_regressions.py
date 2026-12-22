@@ -4526,3 +4526,35 @@ class JevSurvivesADroppedConnection(unittest.TestCase):
                 with self.assertRaises(urllib.error.URLError):
                     self.F.jev("p", self.answers, {}, path)
             self.assertEqual(len(json.loads(path.read_text())), self.F.JEV_BATCH)
+
+
+class FindsReachTheJudges(unittest.TestCase):
+    """2026-12-22: names found by read-only checks, or read by the game as another thing, were never judged."""
+    SP = load("sibling_pass", "scripts/bank/sibling-pass.py")
+    GF = load("gap_finds", "scripts/bank/gap-finds.py")
+
+    def test_only_the_same_thing_is_left_out(self):
+        from unittest import mock
+        reply = [{"n": 1, "same": True}, {"n": 2, "same": False}, {"n": 3, "same": None}]
+
+        def call(model, prompt, check):
+            check(reply)
+            return reply
+        with mock.patch.object(self.SP.llm, "call", call):
+            got = self.SP.different("operating-system", [("Redox OS", "Redox"), ("DIPS", "DIP-DOS"), ("Unity", "UOS")])
+        self.assertEqual(got, ["DIPS", "Unity"])
+
+    def test_vet_bank_gaps_are_routed(self):
+        with tempfile.TemporaryDirectory() as d:
+            j = pathlib.Path(d) / "run" / "judge"
+            j.mkdir(parents=True)
+            (j / "lock.json").write_text(json.dumps({"rejected": [
+                {"guess": "seqlock", "verdict": "bank-gap", "why": "real"}, {"guess": "door", "verdict": "fair", "why": "no"}]}))
+            self.assertEqual({c: list(v) for c, v in self.GF.vet(pathlib.Path(d)).items()}, {"lock": ["seqlock"]})
+
+    def test_source_gap_keeps_unsure_and_drops_played_and_refused(self):
+        def x(name, match="rejected", via=None, member=True):
+            return {"name": name, "aliases": [], "by": [["m", 0]], "match": match, "via_alias": via, "member": member}
+        got = self.GF.source_gap({"lock": {str(i): v for i, v in enumerate([
+            x("a"), x("b", member="unsure"), x("c", member=False), x("d", "accepted:d"), x("e", via="accepted:f")])}})
+        self.assertEqual(list(got["lock"]), ["a", "b"])
