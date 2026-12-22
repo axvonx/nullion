@@ -190,7 +190,7 @@ def describe(r: dict) -> str:
         return f"suggested from a model's memory, no source ({r.get('under', 'model')})" + by
     if s.startswith("wiki:"):
         return f"an article in Wikipedia {s[5:]}" + (f", titled exactly: {text}" if text else "") + by
-    if s.startswith("http"):
-        return f"listed on {s}" + (f" as exactly: {text}" if text else "") + by
+    if s.startswith("http"):  # `under` too: sibling-pass.py's "no article of its own" never reached the judge (2026-12-21)
+        return (f"listed on {s}" + (f" as exactly: {text}" if text else "") + (f" ({r['under']})" if r.get("under") else "") + by)
     stale = " (that harvest was since deleted)" if "deleted" in s else ""
     return f"a harvested source line{stale} ({r.get('under', '?')}) reading exactly: {text}" + by

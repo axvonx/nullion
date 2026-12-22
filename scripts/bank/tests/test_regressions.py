@@ -2471,6 +2471,67 @@ class AliasKeysByCase(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "not entry names"):
             self.AP.rekey({"rope": ["x"]}, {"Rope", "ROPE"})
 
+
+class SiblingPass(unittest.TestCase):
+    """GitHub #11: a family's famous member was harvested and nothing listed the rest."""
+    SP = load("sibling_pass", "scripts/bank/sibling-pass.py")
+
+    def test_shapes_need_a_word_before_the_number(self):
+        self.assertEqual(self.SP.shapes(["PowerPC 750", "R4000", "6502"]), {("powerpc", 3), ("r", 4)})
+
+    def test_finds_siblings_but_not_years(self):
+        got = self.SP.shaped("In 1997 the PowerPC 740 and R4300i shipped at 233 MHz.", {("powerpc", 3), ("r", 4)})
+        self.assertEqual(got, {"PowerPC 740", "R4300i"})
+
+    def test_paired_terms(self):
+        self.assertIn("stack underflow", self.SP.counterparts("stack overflow"))
+        self.assertEqual(self.SP.counterparts("off-by-one"), [])
+
+    def test_a_member_the_article_does_not_name_is_dropped(self):
+        text = "The PowerPC 740 and 750 were introduced in late 1997."
+        ok = {"name": "PowerPC 740", "quote": "The PowerPC 740 and 750"}
+        invented = {"name": "PowerPC 742", "quote": "The PowerPC 742 was"}
+        other_number = {"name": "PowerPC 760", "quote": "The PowerPC 740 and 750"}
+        got = self.SP.check_members({"members": [ok, invented, other_number]}, text)
+        self.assertEqual([m["name"] for m in got], ["PowerPC 740"])
+
+
+    def test_a_longer_number_or_a_bare_base_does_not_name_it(self):
+        self.assertFalse(self.SP.names_it("PowerPC 740", "the PowerPC 7400 shipped"))
+        self.assertFalse(self.SP.names_it("NEC V50HL", "A high-speed, low-voltage version of the V50."))
+        self.assertFalse(self.SP.names_it("Amiga Zorro Deluxe", "the PowerPC 7400 shipped"))
+        self.assertTrue(self.SP.names_it("MIPS R4300i", "the R4300i, used in the Nintendo 64"))
+
+    def test_run_end_to_end(self):
+        """run() itself, with the network and the model stubbed: a rename left it raising on every category."""
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "chip.md"
+            f.write_text(BANK.format(cid="chip").replace("- Alpha | alpha-alias", "- PowerPC 750 | stack overflow"))
+            text = "The PowerPC 740 and PowerPC 745 are siblings of the PowerPC 750."
+            SP = self.SP
+            with mock.patch.object(SP.misses, "bank_file", return_value=f), \
+                 mock.patch.object(SP.AS, "links_of", return_value={"PowerPC 750": "https://en.wikipedia.org/wiki/PowerPC_7xx"}), \
+                 mock.patch.object(SP, "fetch_text", return_value={"PowerPC 7xx": text}), \
+                 mock.patch.object(SP, "own_article", return_value=None), \
+                 mock.patch.object(SP.WL, "resolve", return_value=None), \
+                 mock.patch.object(SP.P, "REPO", pathlib.Path(d)), \
+                 mock.patch.object(SP, "members_of", return_value=[{"name": "PowerPC 740", "quote": text[:15]}]):
+                got = SP.run("chip", 1)
+        self.assertEqual(list(got), ["PowerPC 740"])
+        self.assertIn("no article of its own", PV.describe(got["PowerPC 740"][0]))
+
+
+class ProbeTail(unittest.TestCase):
+    """GitHub #3, part A: the probes' rarer misses were computed and dropped (KernelCI)."""
+    PT = load("probe_tail", "scripts/bank/probe-tail.py")
+
+    def test_rejected_lines_are_recognised_with_their_reason(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(self.PT, "REJECTED", pathlib.Path(d)):
+            (pathlib.Path(d) / "x.md").write_text(
+                "# Rejected\n\n- Buffer overflow | Buffer Overflow Attack (suggested: off-by-one) \u2014 Generic: not web.\n")
+            self.assertEqual(self.PT.rejected_keys("x"), {MS.norm("Buffer overflow"), MS.norm("Buffer Overflow Attack")})
+
+
 if __name__ == "__main__":
     unittest.main()
 
