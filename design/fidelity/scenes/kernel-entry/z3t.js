@@ -36,6 +36,10 @@ const R = {
   wet: ['#1c1410', '#3a2a22', '#4a5a6a', '#7a96b0'],
 };
 const BANDS = Object.keys(R).map((name) => ({ name, ramps: [R[name]], cool: false }));
+// props page only in effect: the critters' own band (the Syscall Clerk's cyan, brass and grey; the courier's magenta, pale and red),
+// used by nothing in the set piece
+const CRIT_RAMPS = (() => { const p = SP_PAL['cga16-muted']; return [p.cyan.slice(), p.warm.slice(2), p.grey.slice(2, 6), [p.grey[0], p.grey[1]], p.magenta.slice(), [p.warm[4], p.warm[5], p.grey[6]], p.red.slice(1)]; })();
+R.critter = CRIT_RAMPS.flat(); BANDS.push({ name: 'critter', ramp: 'steel', ramps: CRIT_RAMPS, cool: false }); // ramp: the material id the grade sees
 let PAL = null, MT = null, PUD = [];
 const n01 = (x, y, p) => tnoise(x, y, p) - 0.5;
 function init() {
@@ -409,6 +413,7 @@ function world(P) {
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p), tt = fl.motion === false ? 1 : t;
   w.update(tt);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('kernel-entry/z3t', w.scene, w.cam, tt, { K, PAL, R }); }
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.02, grain: 0, edge: 0.4, crease: 0.15, ao: 0.4 });
 }
 SCENES['kernel-entry/z3t'] = {
@@ -418,7 +423,7 @@ SCENES['kernel-entry/z3t'] = {
   layer: 'kernel-entry',
   titleCase: true,
   mode: 'cga16-muted',
-  ramps: R,
+  ramps: (({ critter, ...set }) => set)(R), // the critters' colours stay out: the in-game and graded passes re-snap the set to these
   s2: { default: 0.8, lamp: 0.85, lampG: 0.85, lampR: 0.85 },
   takes: [
     { id: 'Z1', name: 'No sky below the userspace line', area: 'light', refs: ['r1', 'r6', 'r7'],

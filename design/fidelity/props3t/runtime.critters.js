@@ -91,10 +91,9 @@ function checkRoutes() {
 }
 checkRoutes();
 
-// the sprite's five, by variant, each on the scene ramp nearest its hue (the ramp sets the hue on screen; the colour only
-// where on the ramp it sits). The scene has no bright green ramp: green is the valley slope's sage, set lower on its ramp
-// so the hole's light does not wash it to grey. [ramp, colour, glow]
-const BODIES = [['neon', '#5fd3e0', 0.34], ['slope', '#4e9a6c', 0.16], ['brass', '#f5d76e', 0.3], ['ore', '#ff9f43', 0.3], ['cloth', '#c58bff', 0.3]];
+// the sprite's five, by variant, on the scene's critter band (scenes/runtime/z4-3t.js). Green (the
+// game's #7ee0a1) starts darker: it lives in the doorway's light, which bleaches the full colour to white. [colour, glow]
+const BODIES = [['#5fd3e0', 0.34], ['#4e9a6c', 0.16], ['#f5d76e', 0.3], ['#ff9f43', 0.3], ['#c58bff', 0.3]];
 // the gumdrop's profile (radius, height): a flat foot with a soft bottom edge, near-straight sides, a domed crown
 const PROFILE = [[0, 0], [0.29, 0], [0.335, 0.02], [0.355, 0.07], [0.36, 0.16], [0.355, 0.3], [0.335, 0.43], [0.295, 0.54], [0.23, 0.625], [0.14, 0.68], [0, 0.7]];
 const radiusAt = (y) => { for (let i = 1; i < PROFILE.length; i++) if (y <= PROFILE[i][1]) { const [r0, y0] = PROFILE[i - 1], [r1, y1] = PROFILE[i]; return r0 + (r1 - r0) * (y - y0) / (y1 - y0); } throw new Error(`runtime critters: ${y} is above the blob`); };
@@ -102,10 +101,10 @@ P3.def('crit-helper', {
   layer: 'runtime', name: 'Gel blob hopping the gallery boards', game: 'Heap Hopper', mount: 'roam', count: 3,
   how: 'The helper blob as a glossy gumdrop of gel: flat foot, domed crown, a white shine on top, two ink eyes; it squashes on every landing and perch, stretches in the air, and turns its face to you when it stops to look.',
   build({ THREE, M, k }) {
-    const [ramp, colour, glow] = BODIES[k % BODIES.length];
-    const gel = M(ramp, { colour, phong: true, shininess: 70, specular: 0x8899aa, emissive: '#' + new THREE.Color(colour).multiplyScalar(glow).getHexString() });
-    const ink = M('tar', { colour: '#141018', fill: 0, phong: true, shininess: 90, specular: 0x666666 });
-    const shine = M('enamel', { colour: '#ffffff', emissive: '#c8ccd8' });
+    const [colour, glow] = BODIES[k % BODIES.length];
+    const gel = M('critter', { colour, phong: true, shininess: 70, specular: 0x8899aa, emissive: '#' + new THREE.Color(colour).multiplyScalar(glow).getHexString() });
+    const ink = M('critter', { colour: '#141018', fill: 0, phong: true, shininess: 90, specular: 0x666666 });
+    const shine = M('critter', { colour: '#ffffff', emissive: '#c8ccd8' });
     const obj = new THREE.Group(), body = new THREE.Group(); obj.add(body);
     const pts = PROFILE.map(([r, y]) => new THREE.Vector2(r, y));
     body.add(new THREE.Mesh(new THREE.LatheGeometry(pts, 28), gel));

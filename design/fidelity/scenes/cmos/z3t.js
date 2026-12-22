@@ -14,8 +14,10 @@ const R = {
   bg: [iK[0], iK[1]], rock: [iK[1], vV[0], vV[1], vV[2], vV[3], vV[4]], deep: [iK[0], iK[1], vV[0], vV[1], vV[2]],
   nwell: [tT[0], tT[1], tT[2], tT[3], tT[4]], quartz: [tT[1], tT[2], tT[3], tT[4], wW[2]], copper: [oO[0], oO[1], oO[2], oO[3], oO[4]],
   cream: [vV[2], wW[0], wW[1], wW[2]], pool: [iK[0], tT[0], tT[1], tT[2], vV[1]], trace: [oO[1], oO[2], oO[3], oO[4], wW[2]], lamp: [tT[3], tT[4], wW[2]], floor: [iK[1], vV[0], vV[1], vV[2], oO[0]],
+  // the critters' own band (the game sprites' orange and teal, dark to light, and their ink; snapped to wafer-muted)
+  critter: ['#000000', '#6a3010', '#b85a1c', '#e88438', '#ffd0a0', '#0e4648', '#24989c', '#8ff0ee'],
 };
-const BANDS = [{ name: 'bg', ramps: [R.bg], cool: false }, ...Object.keys(R).filter((n) => n !== 'bg').map((n) => ({ name: n, ramps: [R[n]], cool: false }))];
+const BANDS = [{ name: 'bg', ramps: [R.bg], cool: false }, ...Object.keys(R).filter((n) => n !== 'bg').map((n) => ({ name: n, ramps: [R[n]], cool: false, ...(n === 'critter' ? { ramp: 'copper' } : {}) }))];
 let PAL = null, MT = null;
 const h2 = K.hash2, tn = K.tnoise;
 function init() {
@@ -244,6 +246,7 @@ function world(P) { init(); const key = JSON.stringify(P); if (!worlds.has(key))
 function paint(img, fl, P, t, mask) {
   const w = world(shot(P)), on = fl.motion !== false;
   w.update(on ? t : 0, on);
+  if (window.SP_MODE === 'props') P3.furnish('cmos/z3t', w.scene, w.cam, t, { K, PAL, R });
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.02, edge: 0.45, crease: 0.2, ao: 0.4 });
 }
 SCENES['cmos/z3t'] = {
@@ -251,7 +254,7 @@ SCENES['cmos/z3t'] = {
   name: 'The cut face, softer light (Z)',
   card: 'Z = Y with the lighting toned down (owner: a tad overblown): about a third less on every light, the flood, ambient, emissives and specular glare; geometry, shots and motion unchanged. Y text: Y = X made richer: a wet ledge puddle reflecting the face, glowing copper traces in the fill (ore veins as wiring), crystalline fracture texture and cross-bedding on every stratum, two amber work lamps with warm pools, brighter wafer-violet fill and teal rim light, and haze. Same face and shots. X text: version X, band 6 (mineral and crystal). A quarry bench deep in the mountain with one great saw-cut face whose strata are a CMOS inverter in section: violet substrate and a teal n-well at the foot, teal and violet wells cut into them, a pale oxide skin, an orange copper gate, copper vias rising through pale fill to metal bars. The input flips every four seconds: one gate charges and glows, its channel (a thin trench between the wells) fills with teal quartz-light and glints run source to drain, while the other side goes dark. Light comes from inside the stone (a charged channel, a few wall crystals) and a faint work flood. Camera: side elevation from the ledge. Different from the layer above (microcode, a pinned drum) and the one below (bandgap). Round 15, titles: four title variants were added (the word cut into a tablet, an enamel level sign, cast copper letters, a seam of quartz light); the recommended one, the cut tablet, is shown by default.',
   layer: 'cmos', mode: 'wafer-muted', customPal: null,
-  s2: { default: 0.8 }, ramps: R,
+  s2: { default: 0.8 }, ramps: (({ critter, ...set }) => set)(R), // the critters' band stays out: the page's grades re-snap to these
   takes: [
     { id: 'XT1', name: 'Strata as the transistor', area: 'form', refs: ['r9', 'r2', 'r4'], seen: 'A transistor cross-section is a stack of bands: substrate, wells, oxide, gate, metal (r9); a mine section shows the same stacked workings (r2).', rule: 'Each layer of the device is one distinct stratum on the face, in its own colour and its own depth of relief, in the real order.', apply: 'The cut face: substrate, wells, oxide, gate, vias, metal bars.' },
     { id: 'XT2', name: 'Light from inside the stone', area: 'light', refs: ['r1', 'r3', 'r8'], seen: 'Deep works are lit by a few small sources and the rest is dark (r1, r3); an etched oxide glows with its own colour fringes (r8).', rule: 'The brightest things are inside the rock: a charged channel, wall crystals; the flood is faint.', apply: 'Point lights at the channel, the gate and the wall crystals; emissive channel and shards.' },

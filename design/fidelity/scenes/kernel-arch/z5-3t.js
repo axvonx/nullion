@@ -18,6 +18,8 @@ const R = {
   rock: [gr[0], rd[0], gr[1], rd[1], wm[0], rd[2]], 'rock~w': [gr[0], rd[0], rd[1], wm[0], rd[2], wm[2], wm[3]], brass: [wm[0], wm[1], wm[2], wm[3]],
   lamp: [wm[2], wm[3]], vein: [rd[1], rd[2], rd[3]], tube: [gr[3], gr[4], cy[2]],
   // the lens bands: dark glass, then the lit colour (a light tint of the hue, luminance 0.50 to 0.61 after the grade)
+  // the critters' own band (props page only; nothing in the set piece uses it): the spurious bugs' sprite colours
+  critter: [gr[0], gr[3], gr[4], gr[5], rd[1], rd[2], rd[3], rd[4], wm[3], wm[4], wm[5]],
   lensR: [rd[1], rd[3], rd[4], '#ffa890'], lensA: [wm[1], wm[3], '#ffd860'], lensG: [gn[1], gn[3], '#98f088'],
 };
 const quiet = { cool: false, s2To: '#08090c', s2k: 0.12, s2s: 0.95 };
@@ -95,7 +97,7 @@ const camOf = (P) => {
   cam.position.copy(V(...P.pos)); cam.lookAt(V(P.pos[0] + d[0] * 10, P.pos[1] + d[1] * 10, P.pos[2] + d[2] * 10)); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); return cam;
 };
 // ---- bands ---------------------------------------------------------------------------------------------------------------------------
-const BANDS = [band1('vein'), band1('void'), band2('conc'), band2('steel'), band1('paint'), band1('signal'), band1('green'), band2('ore'), band2('rock'), band1('brass'), band1('lamp'), band1('tube'), band1('lensR'), band1('lensA'), band1('lensG')];
+const BANDS = [band1('vein'), band1('void'), band2('conc'), band2('steel'), band1('paint'), band1('signal'), band1('green'), band2('ore'), band2('rock'), band1('brass'), band1('lamp'), band1('tube'), band1('lensR'), band1('lensA'), band1('lensG'), band1('critter')];
 let PAL = null, MT = null;
 function init() {
   if (PAL) return;
@@ -334,6 +336,7 @@ const shot = (P) => ({ vx: 120, vy: 80, f: 130, ...P });
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p);
   w.update(fl.motion === false ? 0 : t);
+  if (window.SP_MODE === 'props') P3.furnish('kernel-arch/z5-3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL, R });
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.03, grain: 0, edge: 0.4, crease: 0.14, ao: 0.4 });
 }
 const proj = (P, x, y, z) => { const w = world(shot(P)), v = V(x, y, z).project(w.cam); return [(v.x * 0.5 + 0.5) * 300, (1 - (v.y * 0.5 + 0.5)) * 170]; };
@@ -363,7 +366,7 @@ SCENES['kernel-arch/z5-3t'] = {
   layer: "kernel-arch",
   titleCase: true,
   mode: 'cga16-muted',
-  ramps: R,
+  ramps: (({ critter, ...set }) => set)(R), // without the critters' band: the graded passes re-snap to every colour listed here
   s2: { default: 0.88, lamp: 1, tube: 1, signal: 1, void: 1, brass: 1, lensR: 1, lensA: 1, lensG: 1 },
   takes: [
     { id: "XA8", name: "Dark room, the lens alone glows", area: "light", refs: ["r5", "r6", "r3"],

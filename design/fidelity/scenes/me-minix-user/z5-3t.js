@@ -7,7 +7,7 @@
 const K = T3, { THREE, V, box, mat } = K;
 const h2 = K.hash2, vn = K.vnoise, TAU = Math.PI * 2;
 const C = ['#0a0500', '#582c04', '#c47210', '#ffd060'];
-const R = { rock: [C[0], C[1], C[2]], wood: [C[0], C[1], C[2], C[3]], paper: [C[1], C[2], C[3]], iron: [C[0], C[1], C[2]], lamp: [C[2], C[3]], dark: [C[0], C[1]], smoke: [C[1], C[2], C[3]], glass: [C[1], C[2], C[3]], brass: [C[0], C[1], C[2], C[3]], enamel: [C[1], C[2], C[3], C[3]], marble: [C[1], C[2], C[3]], cloth: [C[0], C[1], C[2]] };
+const R = { rock: [C[0], C[1], C[2]], wood: [C[0], C[1], C[2], C[3]], paper: [C[1], C[2], C[3]], iron: [C[0], C[1], C[2]], lamp: [C[2], C[3]], dark: [C[0], C[1]], smoke: [C[1], C[2], C[3]], glass: [C[1], C[2], C[3]], brass: [C[0], C[1], C[2], C[3]], enamel: [C[1], C[2], C[3], C[3]], marble: [C[1], C[2], C[3]], cloth: [C[0], C[1], C[2]], critter: [C[0], C[1], C[2], C[3]] };
 const BANDS = Object.entries(R).map(([name, r]) => ({ name, ramps: [r], cool: false, s2s: name === 'lamp' ? 0.97 : 0.88 }));
 const TB = { x0: -6, x1: 6, z0: 3.6, z1: 8.6, y: 0.98 };         // the board on the table
 const OV = { cx: 0, cz: 6.0, rx: 5.2, rz: 1.6 };                  // the railway loop
@@ -305,6 +305,7 @@ function paint(img, fl, P, t, mask) {
   if (!TITLES.some((v) => v.id === cur)) throw new Error(`me-minix-user/z5-3t: no title variant ${cur}`);
   for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(fl.motion !== false ? t : 0);
+  if (window.SP_MODE === 'props') P3.furnish('me-minix-user/z5-3t', w.scene, w.cam, fl.motion !== false ? t : 0, { K, PAL, R }); // the props page: its critters (props3t/me-minix-user.critters.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.13, grain: 0.012, edge: 0.45, crease: 0.2, ao: 0.4 });
 }
 SCENES['me-minix-user/z5-3t'] = {

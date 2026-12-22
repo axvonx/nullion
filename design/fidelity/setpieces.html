@@ -37,6 +37,9 @@
   .versions button:disabled { color: #e07a6f; cursor: default; }
   .sp.props .viewer-wrap { display: grid; grid-template-columns: minmax(0, 900px) minmax(240px, 420px); column-gap: 16px; align-items: start; }
   .sp.props .viewer-wrap > :not(.insp) { grid-column: 1; }
+  .crit-over { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; max-width: 1500px; margin: 14px 0 22px; }
+  .crit-over a { min-width: 0; color: #cfd6e6; text-decoration: none; font-size: 13px; } .crit-over a:hover span { text-decoration: underline; }
+  .crit-over img { width: 100%; height: auto; display: block; image-rendering: pixelated; border-radius: 3px; margin-bottom: 4px; }
   .vis-page { max-width: 1180px; margin: 10px 0 26px; padding: 14px 16px; border: 1px solid #2c3446; border-radius: 8px; background: #121722; }
   .vis-page h3 { margin: 0 0 4px; font-size: 17px; } .vis-page p { color: #a9b2c4; font-size: 13px; margin: 0 0 10px; max-width: 900px; }
   .vis-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin: 0 0 10px; }

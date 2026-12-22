@@ -15,6 +15,11 @@ const R = {
   rock: [gr[0], gr[1], gr[2], wm[0], gr[3], gr[4]], 'rock~w': [gr[0], gr[1], wm[0], wm[1], gr[3], gr[4], wm[3]], brass: [wm[0], wm[1], wm[2], wm[3], wm[4], wm[5]],
   lamp: [wm[3], wm[4], wm[5]], glow: [gn[1], gn[2], gn[3], gn[4]], pool: [gr[0], gr[1], cy[1], cy[2], cy[3]], marble: [gr[2], gr[3], gr[4], gr[5], gr[6]], foam: [gr[3], gr[4], gr[5]], tube: [gr[4], gr[5], gr[6], cy[4]],
 };
+// the critters' ramps (owner, 2026-12-22: "a small critter ramp so critters keep the game's colours"): the Thread-Bot
+// sprite's own colours (steel #aaaaaa and feet #555555; visors #55ffff, #55ff55, #ffff55; the antenna's #ff5555 and
+// #ffff55), each dark to light; used only by critters (props3t/kernel-sched.critters.js), nothing in the set piece
+const CRIT = [['#0a0a0a', '#2a2a2a', '#555555', '#808080', '#aaaaaa', '#d4d4d4'], ['#0a3a3a', '#1a7a7a', '#33bbbb', '#55ffff'],
+  ['#0a3a0a', '#1a7a1a', '#33bb33', '#55ff55'], ['#4a4a10', '#aaaa33', '#ffff55'], ['#501010', '#aa3333', '#ff5555']];
 const quiet = { cool: false, s2To: '#08090c', s2k: 0.12, s2s: 0.95 };
 const band2 = (n) => ({ name: n, ramps: [R[n], R[n + '~w']], ...quiet }), band1 = (n) => ({ name: n, ramps: [R[n]], ...quiet });
 // ---- textures: grey multipliers; one calm step of contrast at low frequency ------------------------------------------------------------
@@ -80,7 +85,7 @@ const camOf = (P) => {
   cam.position.copy(V(...P.pos)); cam.lookAt(V(P.pos[0] + d[0] * 10, P.pos[1] + d[1] * 10, P.pos[2] + d[2] * 10)); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); return cam;
 };
 // ---- bands ---------------------------------------------------------------------------------------------------------------------------
-const BANDS = [band1('void'), band2('conc'), band2('steel'), band1('paint'), band1('signal'), band1('green'), band1('blue'), band1('cyan'), band1('magenta'), band2('ore'), band1('lamp'), band1('tube'), band1('glow'), band1('brass'), band1('marble'), band1('pool'), band1('foam')];
+const BANDS = [band1('void'), band2('conc'), band2('steel'), band1('paint'), band1('signal'), band1('green'), band1('blue'), band1('cyan'), band1('magenta'), band2('ore'), band1('lamp'), band1('tube'), band1('glow'), band1('brass'), band1('marble'), band1('pool'), band1('foam'), { name: 'critter', ramp: 'paint', ramps: CRIT, ...quiet }];
 const TASK = [['paint', '#f4d878'], ['signal', '#d86a58'], ['green', '#6e9e63'], ['blue', '#5270af'], ['cyan', '#5ba7a9'], ['magenta', '#b074aa']];
 let PAL = null, MT = null;
 function init() {
@@ -331,6 +336,7 @@ const shot = (P) => ({ vx: 120, vy: 80, f: 130, ...P });
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p);
   w.update(fl.motion === false ? 0 : t);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('kernel-sched/z3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL, R: { ...R, critter: CRIT[0] } }); } // the props page: the critters
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.03, grain: 0, edge: 0.4, crease: 0.14, ao: 0.4 });
 }
 const proj = (P, x, y, z) => { const w = world(shot(P)), v = V(x, y, z).project(w.cam); return [(v.x * 0.5 + 0.5) * 300, (1 - (v.y * 0.5 + 0.5)) * 170]; };

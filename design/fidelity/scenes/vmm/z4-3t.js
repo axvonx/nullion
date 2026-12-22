@@ -12,6 +12,9 @@ const NAMES = { dark: [D, D, B], hull: [D, D, B, G], plank: [D, B, G, Pl], timbe
 const R = Object.fromEntries(Object.entries(NAMES).map(([n, r]) => [n, r]));
 for (const n of Object.keys(NAMES)) R[n + '~s2'] = NAMES[n].map((h, i) => (i < 2 ? D : h === Pl ? G : B));
 const BANDS = Object.keys(NAMES).map((n) => ({ name: n, ramp: n, ramps: [NAMES[n]], cool: false, s2To: D, s2k: 0.12, s2s: n === 'lamp' ? 0.98 : 0.93 }));
+// the critters' own band (props3t/vmm.critters.js): the VMM Mimic sprite's two greens, snapped to sodium as the game snaps them; unused by the set piece
+const CRIT = [['#0c0900', '#0a461e', '#1ea046', '#8cff9c'], ['#1ea046', '#8cff9c', '#ffffff']];
+BANDS.push({ name: 'critter', ramps: CRIT, cool: false, s2To: D, s2k: 0.12, s2s: 0.93 });
 const h2 = K.hash2, vn = K.vnoise, tn = K.tnoise;
 const W0 = (Math.PI * 2) / 12;                       // the whole show loops in 12 s
 let PAL = null, MT = null;
@@ -417,6 +420,7 @@ function paint(img, fl, P, t, mask) {
   if (!w.titleGroups.some(([id]) => id === cur)) throw new Error(`vmm/z4-3t: no title variant ${cur}`);
   for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(on ? t : 0);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('vmm/z4-3t', w.scene.children[0], w.cam, on ? t : 0, { K, PAL, R: { ...R, critter: CRIT[0] } }); } // on the stage's own group, so routes are in hold coordinates
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.08, grain: 0.012, edge: 0.45, crease: 0.2, ao: 0.4 });
 }
 SCENES['vmm/z4-3t'] = {

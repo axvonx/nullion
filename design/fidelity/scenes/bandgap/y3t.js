@@ -7,9 +7,11 @@
 const K = T3, { THREE, V, mat, hash2 } = K;
 const K0 = '#03040a', K1 = '#101c40', K2 = '#4ca8d6', K3 = '#e6f8ff', KM = '#243f88', KS = '#0a1228';
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
-const R = { stone: [K0, KS, K1, KM, K2], slab: [K0, KS, K1, KM, K2], pool: [K0, K1, KM, K2], water: [K0, K1, KM, K2, K3], dust: [K1, K2, K3], dotA: [K1, K2, K2], dotB: [K2, K3, K3], dotC: [K3, K3, K3], orb: [K1, K2, K3, K3], ghost: [K1, K2, K2, K3] };
+const R = { stone: [K0, KS, K1, KM, K2], slab: [K0, KS, K1, KM, K2], pool: [K0, K1, KM, K2], water: [K0, K1, KM, K2, K3], dust: [K1, K2, K3], dotA: [K1, K2, K2], dotB: [K2, K3, K3], dotC: [K3, K3, K3], orb: [K1, K2, K3, K3], ghost: [K1, K2, K2, K3],
+  // the critters' own band (the game sprite's grey #555555 / #aaaaaa and white, and its ink, snapped to abyss)
+  critter: ['#000000', '#555555', '#aaaaaa', '#ffffff'] };
 const S2 = { stone: [K0, 0.6, 0.9], slab: [K0, 0.6, 0.9] };
-const BANDS = Object.keys(R).map((n) => ({ name: n, ramps: [R[n]], cool: false, s2To: S2[n]?.[0] ?? K1, s2k: S2[n]?.[1] ?? 0, s2s: S2[n]?.[2] ?? 1 }));
+const BANDS = Object.keys(R).map((n) => ({ name: n, ramps: [R[n]], cool: false, ...(n === 'critter' ? { ramp: 'stone' } : {}), s2To: S2[n]?.[0] ?? K1, s2k: S2[n]?.[1] ?? 0, s2s: S2[n]?.[2] ?? 1 }));
 const DEF = { vx: 150, vy: 70, f: 170, eye: 9, cx: -10, cz: 0, yaw: 0.3 };
 // the layout (metres, x right, y up, z away): the plate, the barrier, the particle, its ghost
 const PLATE = { x0: -34, x1: 34, z0: 2, z1: 70, h: 5 };
@@ -179,6 +181,7 @@ function paint(img, fl, P, t, mask) {
   const cur = window.SP_TITLE?.['bandgap'] ?? TITLE_REC;
   if (!w.titles[cur]) throw new Error('bandgap titles: no variant ' + cur);
   for (const [id, g] of Object.entries(w.titles)) g.visible = id === cur;
+  if (window.SP_MODE === 'props') P3.furnish('bandgap/y3t', w.scene, w.cam, t, { K, PAL, R });
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.01, edge: 0.3, crease: 0.12, ao: 0.3 });
 }
 SCENES['bandgap/y3t'] = {
@@ -187,7 +190,7 @@ SCENES['bandgap/y3t'] = {
   card: 'Y adds to X: tiled plate top with engraved joints, strata with glinting seams, a key light that casts the stone\'s shadow across the lattice, light pools and rings under each particle, a glowing band diagram (valence and conduction bars, the gap between) inlaid in the monolith, drifting bits in the void, a rim edge on the plate. BAND 7, below matter. A cut plate of dark stone hangs in the void with nothing under it; its top is a lattice of small lights. A monolith of the same stone stands across it: the barrier. On one side a bright particle, and the lattice rises and falls in rings around it, spreading and fading; on the far side a dimmer particle with the same rings, much weaker: it got through the stone. The only lights are the two particles; the sides of the plate are raw bedded rock, the last rock there is. Cursor lane: the barrier, dark and still. Round 15, titles: the layer\'s name was added in four ways built into the place; the recommended one, lit letters set into the barrier\'s long side, is shown by default.',
   layer: 'bandgap', titleCase: true,
   mode: 'abyss',
-  ramps: R,
+  ramps: (({ critter, ...set }) => set)(R), // the critters' band stays out: the page's grades re-snap to these
   s2: { default: 0.85 },
   takes: [
     { id: 'T1', name: 'A barrier of cut stone', area: 'form', refs: ['r1', 'r2'], seen: 'Piranesi-style slabs and quarry blocks stand as plain dark masses with one lit edge.', rule: 'The barrier is one dark block, taller than the particle, filling the cursor lane.', apply: 'A chipped monolith 6 m thick and 12 m high across the plate, bedded like rock.' },

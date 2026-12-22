@@ -13,7 +13,7 @@
 // the air, and their crest floated off the shell's ends; the drones' circle put their rotors 1.5 m into the east wall; the
 // wisps' lit cores were hidden inside their opaque bodies.
 {
-const K = T3, { THREE, box, V } = K;
+const K = T3, { THREE, V } = K;
 const SC = SCENES['ring-1/z3t'], TH = SC.thumbs[SC.pick];
 if (!TH || TH.ex !== 2 || TH.ez !== 12 || TH.yaw !== 12) throw new Error('props3t/ring-1.critters: the picked shot moved; re-place the routes');
 const A = (TH.yaw * Math.PI) / 180, DEG = Math.PI / 180, L = 'ring-1', VID = 'ring-1/z3t';
@@ -26,10 +26,6 @@ const TP = 24, W0 = (Math.PI * 2) / TP;
 // sizes (as the scene's: "logically larger", so they read at 300 x 170 from the crane cab): a wisp 1.6x its unit model
 // (2.9 m from its belly to its fin tips), a beetle 1.35x (3.0 m from tail to antenna tips), a drone 1.3x (4.9 m rotor to rotor)
 const CS_WISP = 1.6, CS_BEETLE = 1.35, CS_DRONE = 1.3;
-function rod(g, a, b, r, m) {
-  const A0 = V(...a), B0 = V(...b), d = B0.clone().sub(A0), me = new THREE.Mesh(new THREE.CylinderGeometry(r, r, d.length(), 6), m);
-  me.position.copy(A0).addScaledVector(d, 0.5); me.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); g.add(me); return me;
-}
 const ball = (g, r, x, y, z, m, seg = 10) => { const me = new THREE.Mesh(new THREE.SphereGeometry(r, seg, Math.max(6, seg - 3)), m); me.position.copy(V(x, y, z)); g.add(me); return me; };
 // the scene's critter materials (its MT.wispB, wispC, shell, shellD, leg, neon, dark), through the kit's M
 const mats = (M) => ({
@@ -152,49 +148,16 @@ P3.def('r1-wisp', { layer: L, name: 'Mirror-wisp pair, gliding by the trunk', ga
 P3.def('r1-beetle', { layer: L, name: 'Bus-beetles on the cable trunk', game: 'Bus-Beetle', mount: 'roam', count: 2,
   how: 'Visitors from Drivers: two bus-beetles scuttling up and down the floor beside the guests\u2019 cable trunk and its glowing side trace, passing each other mid-run; dark shells with a lit crest and lit eyes, the pair in two tones as the game\u2019s cyan and magenta pair.',
   build: ({ M, k }) => {
-    const m = mats(M), g = new THREE.Group(), body = new THREE.Group(); g.add(body);
-    const shellM = m.bShell[k];
-    const half = (r) => new THREE.SphereGeometry(r, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2);
-    const sh = new THREE.Mesh(half(0.8), shellM); sh.scale.set(1.0, 0.8, 0.62); sh.position.y = 0.2; body.add(sh);
-    const crest = new THREE.Mesh(half(0.8), m.wispC); crest.scale.set(1.02, 0.83, 0.07); crest.position.y = 0.2; body.add(crest);  // the crest: a thin slice of the shell, just proud of it
-    const belly = new THREE.Mesh(new THREE.CylinderGeometry(0.78, 0.78, 0.1, 20), m.bDark); belly.scale.set(1, 1, 0.6); belly.position.y = 0.17; body.add(belly); // the belly plate, the shell's own outline
-    const head = ball(body, 0.36, 0.86, 0.32, 0, m.bDark); head.scale.set(1, 0.9, 1);
-    for (const s of [-1, 1]) { ball(body, 0.1, 1.1, 0.38, s * 0.17, m.neon, 6); rod(body, [1.08, 0.5, s * 0.1], [1.45, 0.8, s * 0.3], 0.04, m.leg); }
-    // legs: three a side, tucked under the shell's rim, so the feet stay on the trunk's top whichever way it faces
-    const legs = [];
-    [-0.38, 0.02, 0.4].forEach((x, i) => { for (const s of [-1, 1]) {
-      const L0 = new THREE.Group(); L0.position.copy(V(x, 0.22, s * 0.28)); g.add(L0);
-      rod(L0, [0, 0, 0], [0, 0.18, s * 0.2], 0.05, m.leg); ball(L0, 0.055, 0, 0.18, s * 0.2, m.leg, 6);   // hip to knee, the knee just out from the shell's rim
-      rod(L0, [0, 0.18, s * 0.2], [0, -0.22, s * 0.1], 0.04, m.leg);                                       // the foot's tip on y 0
-      legs.push([L0, (i + (s > 0 ? 1 : 0)) % 2]);                                                            // a tripod gait
-    } });
-    g.scale.setScalar(CS_BEETLE);
-    const ph = BEETLES[k][4] * 24;
-    return { obj: front(g), tick: (t) => {
-      for (const [L0, grp] of legs) { const u = 96 * W0 * t + grp * Math.PI; L0.rotation.y = 0.25 * Math.sin(u); L0.position.y = 0.22 + 0.04 * Math.max(0, Math.cos(u)); }
-      body.position.y = 0.015 * Math.sin(80 * W0 * t + ph);
-    } };
+    const m = mats(M);                                                        // the beetle itself: props3t/species/beetle.js
+    return P3.species.beetle.build({ mats: { shell: m.bShell[k], crest: m.wispC, belly: m.bDark, head: m.bDark, eye: m.neon, leg: m.leg },
+      gait: 96 * W0, bob: 80 * W0, ph: BEETLES[k][4] * 24, scale: CS_BEETLE });
   } });
 P3.def('r1-sentinel', { layer: L, name: 'Sentinel drones sweeping the tower\u2019s face', game: 'Sentinel Drone', mount: 'roam', count: 2,
   how: 'Visitors from Firmware: two sentinel drones sweeping up and down the tower block\u2019s west face, one above the other and opposite ways, slow and even, their lenses pulsing on the beat like a POST check; twin rotors, an aerial and a lamp underneath.',
   build: ({ M, k }) => {
-    const m = mats(M), g = new THREE.Group();
-    const disc = ball(g, 0.85, 0, 0, 0, m.shell, 16); disc.scale.set(1, 0.4, 1);
-    const lens = ball(g, 0.34, 0.66, -0.02, 0, m.wispC, 10);
-    const rot = [];
-    for (const s of [-1, 1]) {
-      rod(g, [0, 0.1, 0], [0, 0.2, s * 1.35], 0.07, m.shellD);
-      ball(g, 0.1, 0, 0.2, s * 1.35, m.shellD, 6);                                                         // the hub the rotor turns on
-      const r = new THREE.Group(); r.position.copy(V(0, 0.23, s * 1.35)); r.add(box(-0.55, 0.55, -0.03, 0.03, -0.06, 0.06, m.leg)); g.add(r); rot.push(r);
-    }
-    rod(g, [0, 0.3, 0], [0, 0.85, 0], 0.05, m.leg); ball(g, 0.11, 0, 0.9, 0, m.neon, 6);
-    const pl = new THREE.PointLight(0xbfe8ff, 10, 6, 1.5); pl.position.y = -0.5; g.add(pl);
-    g.scale.setScalar(CS_DRONE);
-    return { obj: front(g), tick: (t) => {
-      g.rotation.z = 0.06 * Math.sin(5 * W0 * t + k);                                                       // a slight pitch with the loop
-      for (const r of rot) r.rotation.y = 120 * W0 * t;
-      lens.material = Math.floor(t * 2 + k) % 2 === 0 ? m.wispC : m.lensOff;                                 // the game's pulse: on, off, each half second
-    } };
+    const m = mats(M);                                                        // the drone itself: props3t/species/sentinel.js
+    return P3.species.sentinel(K, { mats: { shell: m.shell, shellD: m.shellD, leg: m.leg, neon: m.neon, lensOn: m.wispC, lensOff: m.lensOff },
+      k, scale: CS_DRONE, loop: TP, lamp: { colour: 0xbfe8ff, intensity: 10, distance: 6 } });
   } });
 
 // ---- the routes: one per individual, each taking only its species ----------------------------------------------------

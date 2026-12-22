@@ -45,10 +45,14 @@ const R = {
 };
 const BANDS = ['brass', 'marble', 'canvas', 'paper', 'glass', 'void', 'brick', 'brickG', 'brickB', 'puddle', 'token', 'rockG', 'rockB', 'stone', 'steel', 'oak', 'rock', 'plate', 'signW', 'signG', 'signB', 'glowW', 'glowG', 'glowB', 'flame', 'red'].map((n) => ({ name: n, parts: [n] }));
 BANDS.forEach((b) => { b.s2To = b.name === 'flame' ? '#806020' : '#0a0a0c'; });
+// props page only in effect: the critters' own band (the Syscall Clerk's cyan, brass and grey; the courier's magenta, pale and red),
+// used by nothing in the set piece
+const CRIT_RAMPS = (() => { const p = SP_PAL['cga16-muted']; return [p.cyan.slice(), p.warm.slice(2), p.grey.slice(2, 6), [p.grey[0], p.grey[1]], p.magenta.slice(), [p.warm[4], p.warm[5], p.grey[6]], p.red.slice(1)]; })();
+R.critter = CRIT_RAMPS.flat(); CRIT_RAMPS.forEach((r, i) => { R['critter' + i] = r; }); BANDS.push({ name: 'critter', ramp: 'steel', parts: CRIT_RAMPS.map((r, i) => 'critter' + i), s2To: '#0a0a0c' });
 let PAL = null;
 function palFor() {
   if (PAL) return PAL;
-  return (PAL = K.palette(BANDS.map((b) => ({ name: b.name, ramp: b.parts[0], ramps: b.parts.map((n) => R[n]), cool: false, s2To: b.s2To, s2k: b.name === 'flame' ? 0.2 : undefined, s2s: b.name === 'flame' ? 0.95 : undefined })), { mode: 'cga16-muted' }));
+  return (PAL = K.palette(BANDS.map((b) => ({ name: b.name, ramp: b.ramp ?? b.parts[0], ramps: b.parts.map((n) => R[n]), cool: false, s2To: b.s2To, s2k: b.name === 'flame' ? 0.2 : undefined, s2s: b.name === 'flame' ? 0.95 : undefined })), { mode: 'cga16-muted' }));
 }
 // ---- textures ------------------------------------------------------------------------------------------------------------
 const fr = (v) => v - Math.floor(v);
@@ -458,6 +462,7 @@ function world(P) {
 function paint(img, fl, P, t, mask) {
   const wd = world(P), pal = palFor();
   wd.update(fl.motion === false ? 0 : t);
+  if (window.SP_MODE === 'props') { wd.scene.updateMatrixWorld(); P3.furnish('kernel-vfs/z4-3t', wd.scene, wd.cam, fl.motion === false ? 0 : t, { K, PAL: pal, R }); }
   return K.frame(wd.scene, wd.cam, img, { fl, pal, mask, spread: 0.05, grain: 0.012, edge: 0.55, crease: 0.25, ao: 0.5 });
 }
 SCENES['kernel-vfs/z4-3t'] = {
@@ -472,7 +477,7 @@ SCENES['kernel-vfs/z4-3t'] = {
     { id: 'T3', name: 'Painted canvas banner', how: 'Round 17: in the game\'s own title face, the letters no longer jostled. A canvas banner on two wooden battens with the name painted in dark letters, hung on long ropes from the near girder over the platform and stirring slightly, like a colliery or union banner.' },
   ],
   mode: 'cga16-muted',
-  ramps: R,
+  ramps: Object.fromEntries(Object.entries(R).filter(([n]) => !n.startsWith('critter'))), // the critters' colours stay out: the in-game and graded passes re-snap the set to these
   s2: { default: 0.75 },
   takes: [
     { id: 'V41', name: 'The trunk is one unbroken track', area: 'form', refs: ['r1', 'r2', 'r4'],

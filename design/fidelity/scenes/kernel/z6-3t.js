@@ -36,7 +36,12 @@ const BANDS = [['dusk'], ['brick', 'brick~w', 'brick~c'], ['iron', 'iron~w', 'ir
 const S2TO = { dusk: { s2To: '#1e2f60', s2k: 0.3 }, brick: { s2To: '#451816', s2k: 0.35 }, redlead: { s2To: '#451816', s2k: 0.3 }, timber: { s2To: '#4c2817', s2k: 0.35 },
   rope: { s2To: '#4c2817', s2k: 0.3 }, flame: { s2To: '#deb95c', s2k: 0.1, s2s: 1 }, ember: { s2To: '#993a31', s2k: 0.2, s2s: 0.95 }, firebrick: { s2To: '#4c2817', s2k: 0.3 }, lamp: { s2To: '#79421e', s2k: 0.2, s2s: 0.95 }, brass: { s2To: '#4c2817', s2k: 0.3 } };
 let PAL0 = null;
-const palAt = () => (PAL0 ??= K.palette(BANDS.map((n) => ({ name: n[0], ramp: n[0], ramps: n.map((x) => R[x]), cool: false, ...S2TO[n[0]] })), { mode: 'cga16-muted' }));
+// the critters' own ramps (owner, 2026-12-22: "Give each scene a small critter ramp so critters keep the game's colours"), from the
+// game's sprite, dark to light; only the props page's critters use them, and they stay out of the exported `ramps` (the graded
+// passes re-snap to every colour listed there)
+const CRIT = ['#0a0a0a', '#2a2a2a', '#555555', '#808080', '#aaaaaa', '#d4d4d4'], CRIT_LIT = [['#0a3a3a', '#1a7a7a', '#33bbbb', '#55ffff'],
+  ['#0a3a0a', '#1a7a1a', '#33bb33', '#55ff55'], ['#4a4a10', '#aaaa33', '#ffff55'], ['#501010', '#aa3333', '#ff5555']];
+const palAt = () => (PAL0 ??= K.palette([...BANDS.map((n) => ({ name: n[0], ramp: n[0], ramps: n.map((x) => R[x]), cool: false, ...S2TO[n[0]] })), { name: 'critter', ramp: 'iron', ramps: [CRIT, R['iron~w']], cool: false }, { name: 'critter-lit', ramp: 'lamp', ramps: CRIT_LIT, cool: false }], { mode: 'cga16-muted' }));
 
 // ---- textures (one step of contrast, low frequency) --------------------------------------------------------------------
 const streak = (x, y, n, k = 22) => tnoise(x / 2.2 + n * 3.1, y / k, 16); // vertical soot / rust runs
@@ -582,7 +587,7 @@ function world(P) {
 }
 function paint(img, fl, P, t, mask) {
   const w = world(P); w.update(fl.motion === false ? 1.2 : t);
-  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('kernel/z6-3t', w.scene.children[0].children[0], w.cam, fl.motion === false ? 1.2 : t, { K, PAL: palAt(), R }); } // the props page: props on seats in the hall's own group, so they turn with it in every shot (props3t/kernel.js)
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('kernel/z6-3t', w.scene.children[0].children[0], w.cam, fl.motion === false ? 1.2 : t, { K, PAL: palAt(), R: { ...R, critter: CRIT, 'critter-lit': CRIT_LIT[0] } }); } // the props page: props on seats in the hall's own group, so they turn with it in every shot (props3t/kernel.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: palAt(), mask, spread: 0.085, grain: 0.05, edge: 0.62, crease: 0.34, ao: 0.72 });
 }
 const TAKES = [

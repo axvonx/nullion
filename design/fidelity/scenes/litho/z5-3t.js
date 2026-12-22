@@ -8,12 +8,15 @@
 const K = T3, { THREE, mat } = K;
 const C0 = '#080412', C1 = '#3a1876', C2 = '#8e4ee8', C3 = '#f4ecff';
 const hx = K.hx, mixc = (a, b, t) => K.toHex(K.mix3(hx(a), hx(b), t));
-const RAMPS = { sky: [C0, C1], rock: [C0, C1, C2], quartz: [C0, C1, C2, C3], glow: [C2, C3], floor: [C0, C1, C2, C3], beam: [C1, C2, C3] };
+const RAMPS = { sky: [C0, C1], rock: [C0, C1, C2], quartz: [C0, C1, C2, C3], glow: [C2, C3], floor: [C0, C1, C2, C3], beam: [C1, C2, C3],
+  // the critters' own band (the game sprite's ink, grey #555555 / #aaaaaa and white, snapped to euv)
+  critter: ['#000000', '#555555', '#aaaaaa', '#ffffff'] };
 const DROP = { cool: false, s2To: C0, s2k: 0.4, s2s: 1 };
 const BANDS = [
   { name: 'void', ramp: 'sky', ramps: [RAMPS.sky], cool: false },
   { name: 'rock', ramps: [RAMPS.rock], ...DROP }, { name: 'quartz', ramps: [RAMPS.quartz], ...DROP }, { name: 'floor', ramps: [RAMPS.floor], ...DROP },
   { name: 'glow', ramps: [RAMPS.glow], cool: false }, { name: 'beam', ramps: [RAMPS.beam], cool: false },
+  { name: 'critter', ramp: 'rock', ramps: [RAMPS.critter], cool: false },
 ];
 const DIE = 1.75, ND = 32, TS = 512, PX = TS / ND;               // die size (m), dies across, floor texture size, px per die
 const YF = 20, YP = 9.5;
@@ -292,6 +295,7 @@ function paint(img, fl, P, t, mask) {
   const cur = window.SP_TITLE?.['litho'] ?? TITLE_REC;
   if (!w.titles[cur]) throw new Error('litho/z5-3t titles: no variant ' + cur);
   for (const [id, g] of Object.entries(w.titles)) g.visible = id === cur;
+  if (window.SP_MODE === 'props') P3.furnish('litho/z5-3t', w.scene, camOf(P), t, { K, PAL, R: RAMPS });
   return K.frame(w.scene, camOf(P), img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.012, edge: 0.4, crease: 0.2, ao: 0.35 });
 }
 SCENES['litho/z5-3t'] = {
@@ -300,7 +304,7 @@ SCENES['litho/z5-3t'] = {
   card: "Z5 = Z4's shot 6 (the owner liked the idea: the drill and its strike seen across the cavern floor) without the wide-angle stretch. A normal lens (f 200, no sideways shift) and the camera 14 m from the strike, so the drill fills the right half: the finned head hangs lower (6 m, was 12) and smaller, slung from the roof on two cables, its beam striking the die floor with a white pool, shock ring and sparks thrown right, away from the cursor lane. To keep the cavern in view at that range, a causeway of hex basalt now stands about 10 m behind the strike, stepping up to the left, with crystal clusters and lamps on its tops; stalactites, hanging shards and the strata wall show above it. Darker than Z4: less ambient, a darker floor and rock, a rim light behind the head. Sound: quartz, wet stone and a humming laser · cavern · beam pulses every 1.5 s, sparks and a shock ring at the strike, a slit sweeping the die every 12 s, lamps breathing. Round 15, titles: three ways to carry the name Silicon lattice in the cavern were added (a photomask hung on cables, a brass nameplate, an ore vein in the far rock); the recommended photomask is shown by default.",
   layer: 'litho', mode: 'euv', customPal: null, titleCase: true,
   s2: { default: 0.8 },
-  ramps: RAMPS,
+  ramps: (({ critter, ...set }) => set)(RAMPS), // the critters' band stays out: the page's grades re-snap to these
   takes: [
     { id: 'X1', name: 'A funnel of crystal, a beam, a floor of dies', area: 'form', refs: ['r1', 'r3', 'r7'], seen: 'A wall of square mirrors all pointing at one focus (r1); a great stone wheel hung in a dark vault (r3); one slanting beam through a dark hall (r7).', rule: 'The scanner is one vertical axis: source above, plate halfway, print below; every other form (crystal, rock) points at or frames that axis.', apply: 'Stepped hex funnel, reticle plate, pyramid beam, field and slit on the floor.' },
     { id: 'X2', name: 'Light from inside the stone', area: 'light', refs: ['r4', 'r5', 'r8'], seen: 'Ice that glows from within against dark rock (r4, r5); giant icicles lit from behind in a cave (r8).', rule: 'No light from outside: crystal tips are emissive, lamps sit inside the clusters, one shadow light hangs under the funnel.', apply: 'Glow band on tips and funnel rings, point lights in the clusters, key under the funnel.' },

@@ -6,8 +6,8 @@
 {
 const K = T3, { THREE, V, box, mat } = K;
 const Q0 = '#000c0c', Q1 = '#063e3c', Q2 = '#1c9c8e', Q3 = '#a0fcec';
-const R = { stone: [Q0, Q0, Q1, Q1, Q2], conc: [Q0, Q1, Q2, Q3], steel: [Q0, Q1, Q2, Q3], lamp: [Q2, Q3], water: [Q0, Q1, Q2], glass: [Q1, Q2, Q3], paint: [Q1, Q2, Q3], wood: [Q0, Q1, Q2], brass: [Q1, Q2, Q3, Q3], velvet: [Q0, Q1, Q2], void: [Q0, Q0, Q1] };
-const NAMES = ['stone', 'conc', 'steel', 'lamp', 'water', 'glass', 'paint', 'wood', 'brass', 'velvet'];
+const R = { stone: [Q0, Q0, Q1, Q1, Q2], conc: [Q0, Q1, Q2, Q3], steel: [Q0, Q1, Q2, Q3], lamp: [Q2, Q3], water: [Q0, Q1, Q2], glass: [Q1, Q2, Q3], paint: [Q1, Q2, Q3], wood: [Q0, Q1, Q2], brass: [Q1, Q2, Q3, Q3], velvet: [Q0, Q1, Q2], void: [Q0, Q0, Q1], critter: ['#000000', '#1ea046', '#8cff9c', '#c8ffd0'] };
+const NAMES = ['stone', 'conc', 'steel', 'lamp', 'water', 'glass', 'paint', 'wood', 'brass', 'velvet', 'critter'];
 const BANDS = [{ name: 'void', ramp: 'void', ramps: [[Q0]], cool: false }, ...NAMES.map((n) => ({ name: n, ramp: n, ramps: [R[n]], cool: false }))];
 const h2 = K.hash2, tn = K.tnoise, TAU = Math.PI * 2;
 const BASE = { ex: 0, ey: 10.4, ez: -10.6, pitch: 27, yaw: 0, f: 240 };
@@ -289,6 +289,7 @@ function world(P) {
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p);
   w.update(fl.motion === false ? 0 : t);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('ept/z5-3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL: PAL, R: R }); } // the props page: the layer's critters (props3t/ept.critters.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.012, edge: 0.4, crease: 0.2, ao: 0.4 });
 }
 const RF = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'r9', 'r10'];

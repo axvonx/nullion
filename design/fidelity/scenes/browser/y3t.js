@@ -202,6 +202,7 @@ function defineScene(id, def) {
   function paint(img, fl, P, t, mask) {
     const w = world(P);
     w.update(fl.motion === false ? 0 : t);
+    if (window.SP_MODE === 'props' && P.s === 'terraces') P3.furnish('browser/y3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL: state().PAL, R: { ...R, ...CR } }); // critters (props3t/browser.critters.js), routed for the accepted terraces shot only
     return K.frame(w.scene, w.cam, img, { fl, pal: state().PAL, mask, spread: 0.08, grain: 0.03, edge: 0.45, crease: 0.18, ao: 0.4, ...(def.post ?? {}) });
   }
   SCENES[id] = {
@@ -220,6 +221,10 @@ const { R, MID } = RM({
   marble: ['#4a4a52', '#dcd8d0', '#fffaf0', 6], glow: ['#6a3a10', '#ffc860', '#fff4c0', 5], gold: ['#5a3c08', '#d8a428', '#fff0a0', 5],
   cob: ['#443d38', '#9a8e7c', '#dccfb6', 7], water: ['#2a6890', '#74bde0', '#f6ffff', 6], sack: ['#5a4a34', '#cdb48a', '#f4e6c2', 5],
 });
+// the critters' own colours (props3t/browser.critters.js only; nothing in the set piece uses them, and they stay out of R
+// so the page's grade never snaps a set-piece pixel to them): the tab-bug's blue and green, its orange tab, pale mouth and ink
+const CR = { critter: ramp('#23386e', '#5b8ee6', '#b8d0fa', 5), crGreen: ramp('#1c5238', '#59c08a', '#b8f0d4', 5), crOrange: ramp('#6a3c10', '#e6a23c', '#ffd890', 4),
+  crPale: ramp('#5a8070', '#dff5e8', '#ffffff', 3), crInk: ramp('#0c0e18', '#1c2030', '#4a5068', 3) };
 const BANDS = [
   { name: 'sky', ramps: [R.sky, R.cloud], cool: false, s2To: '#586e88' },
   { name: 'ground', ramps: [R.snow, R.rock, R.rockW], cool: false },
@@ -235,6 +240,7 @@ const BANDS = [
   { name: 'tile', ramps: [R.tile], cool: false }, { name: 'crate', ramps: [R.crate, R.straw], cool: false }, { name: 'sack', ramps: [R.sack], cool: false },
   { name: 'produce', ramps: [R.tom, R.lem, R.grn, R.app], cool: false },
   { name: 'cob', ramps: [R.cob], cool: false }, { name: 'marble', ramps: [R.marble], cool: false }, { name: 'glow', ramps: [R.glow, R.blue, R.red, R.green], cool: false }, { name: 'gold', ramps: [R.gold], cool: false }, { name: 'water', ramps: [R.water], cool: false },
+  { name: 'critter', ramps: [CR.critter, CR.crGreen, CR.crOrange, CR.crPale, CR.crInk], cool: false },
 ];
 const AW = [['red', 'wash'], ['blue', 'wash'], ['green', 'wash'], ['yellow', 'wash']];
 function init() {

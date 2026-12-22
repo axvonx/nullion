@@ -16,6 +16,7 @@ const BANDS = [
   { name: 'glass', ramps: [[C1, C2, C3]], ...DROP },
   { name: 'sea', ramps: [[C0, C1, C2]], cool: false, s2To: C1, s2k: 0.2, s2s: 1 },
   { name: 'lamp', ramps: [[C2, C3]], cool: false },
+  { name: 'critter', ramps: [[C0, C1, C2, C3]], cool: false },
 ];
 const D = Math.PI / 180, UP = new THREE.Vector3(0, 1, 0), CZ = 33, BR = 17, ISL = 2.8, QY = 0.8, ZB = CZ + BR + 4;
 const AL = [-64, -22, 22, 64].map((a) => a * D), RL = [10.2, 10.6, 10.4, 10.0], AS = (i) => (-74 + 21.14 * i) * D;
@@ -363,9 +364,10 @@ function paint(img, fl, P, t, mask) {
   if (!TITLES.some((v) => v.id === cur)) throw new Error(`uarch/z6-3t: no title variant ${cur}`);
   for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(on ? t : 0, on);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('uarch/z6-3t', w.scene.children[0], w.cam, on ? t : 0, { K, PAL, R: RAMPS }); } // the props page: its critters, in the harbour's own group so they follow it in every shot (props3t/uarch.critters.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.015, edge: 0.4, crease: 0.2, ao: 0.4 });
 }
-const RAMPS = { rock: [C0, C1, C2], 'rock~s2': [C0, C0, C1], metal: [C0, C1, C2, C3], 'metal~s2': [C0, C1, C1, C2], wood: [C0, C1, C2], 'wood~s2': [C0, C0, C1], glass: [C1, C2, C3], 'glass~s2': [C1, C1, C2], sea: [C0, C1, C2], 'sea~s2': [C0, C0, C1], lamp: [C2, C3, C3], 'lamp~s2': [C2, C3, C3] };
+const RAMPS = { rock: [C0, C1, C2], 'rock~s2': [C0, C0, C1], metal: [C0, C1, C2, C3], 'metal~s2': [C0, C1, C1, C2], wood: [C0, C1, C2], 'wood~s2': [C0, C0, C1], glass: [C1, C2, C3], 'glass~s2': [C1, C1, C2], sea: [C0, C1, C2], 'sea~s2': [C0, C0, C1], lamp: [C2, C3, C3], 'lamp~s2': [C2, C3, C3], critter: [C0, C1, C2, C3] };
 // the props' floor rows: from the basin's near coping (z = CZ - BR - 0.7) down to the frame's foot
 const nearRow = (o) => { const c = shot(o); return Math.round(c.vy + (c.f * (c.eye - QY)) / (CZ - BR - 0.7 - c.cz)); };
 const TH = (label, o) => { const c = shot(o), r0 = Math.min(160, nearRow(o) + 2); return { label, ...o, fl: [r0, 168], pp: Math.round((1.7 * (168 - c.vy)) / (c.eye - QY)) }; };

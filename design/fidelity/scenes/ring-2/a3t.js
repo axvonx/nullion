@@ -22,6 +22,7 @@ const TALLY = [3, 1, 2, 3, 4, 1, 2, 3, 4, 2, 1, 2], TAU = Math.PI * 2;
 const R = {
   frost: [K1, K2, K3, K3, K4], stone: [K0, K1, K2, K3], wood: [K0, K1, K2, K3, K4], iron: [K0, K0, K1, K2],
   steel: [K0, K1, K2, K3, K3], lamp: [K2, K3, K4],
+  critter: C,                                         // the Frozen Ghost's greys, only for the critters
   'frost~s2': [K1, K1, K2, K2, K3], 'lamp~s2': [K1, K2, K2],
 };
 // bands: the frosted glass is the background (no edges); every other material keeps the five greys
@@ -30,6 +31,7 @@ const BANDS = [
   { name: 'stone', ramp: 'stone', ramps: [C], cool: false }, { name: 'wood', ramp: 'wood', ramps: [C], cool: false },
   { name: 'iron', ramp: 'iron', ramps: [C.slice(0, 3)], cool: false }, { name: 'steel', ramp: 'steel', ramps: [C], cool: false },
   { name: 'lamp', ramp: 'lamp', ramps: [C.slice(2)], cool: false },
+  { name: 'critter', ramp: 'critter', ramps: [C], cool: false },
 ];
 let PAL = null, MT = null, LADDERS = null;
 const n01 = (x, y, p) => K.tnoise(x, y, p) - 0.5;
@@ -343,6 +345,7 @@ function paint(img, fl, P, t, mask) {
   for (const [k, g] of Object.entries(w.tracery)) g.visible = k === (tn.id === 'T1' ? tn.mode : 'whole');
   T1HOLE = tn.id === 'T1' ? (T1GRIDS[tn.mode] ??= t1Grid(tn.mode)) : null; SHAFT_TAG = tn.id === 'T1' ? 'T1/' + tn.mode : '';
   w.lamps.forEach((l, k) => { l.intensity = 2.4 * (0.82 + 0.18 * Math.sin(tt * 0.9 + k * 2.1)); });   // the niche lanterns breathe
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('ring-2/a3t', w.scene, w.cam, tt, { K, PAL: PAL, R: R }); } // the props page: the layer's critters (props3t/ring-2.critters.js)
   const ms = K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.07, grain: 0.025, edge: 0.45, crease: 0.2, ao: 0.45 });
   if (fl.light !== false) layShafts(img, p, tt, fl, mask);
   return ms;

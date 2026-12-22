@@ -38,9 +38,11 @@ const grateTex = () => K.canvasTex(32, (x, y) => ((x % 6) > 3 && y % 16 > 2 && y
 const waterTex = () => K.canvasTex(64, (x, y) => 0.9 + 0.1 * Math.sin(x / 64 * Math.PI * 4 + tn(x / 16, y / 8, 4) * 5));
 const hullTex = () => K.canvasTex(32, (x, y) => (x === 15 || y === 0 ? 0.55 : 0.86 + (h2(x >> 3, y >> 3) - 0.5) * 0.08));
 let PAL = null, MT = null;
+// the critters' own band (props3t/bus-fabric.critters.js): the Bus Flit sprite's magenta, white face and ink; nothing in the set piece uses it
+const CRIT = [['#3c2340', '#8f538a', '#ff55ff'], ['#9aa4ac', '#d8dee2', '#ffffff'], ['#05070d', '#101924', '#3c4046']];
 function init() {
   if (PAL) return;
-  PAL = K.palette(mkBands(R), { mode: 'pcie-neon' });
+  PAL = K.palette([...mkBands(R), { name: 'critter', ramps: CRIT, cool: false, s2To: NE.ink[0], s2k: 0.25, s2s: 0.9 }], { mode: 'pcie-neon' });
   const M = (band, colour, o) => { const m = mat(PAL.band(band), colour, o); m.userData.bandName = band; return m; };
   const plate = plateTex(), pipe = pipeTex(), grate = grateTex(), wat = waterTex(), hull = hullTex();
   MT = {
@@ -238,6 +240,7 @@ function paint(img, fl, P, t, mask, sc) {
   if (!TITLES.some((v) => v.id === cur)) throw new Error(`bus-fabric/d3t: no title variant ${cur}`);
   for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(on ? t : 0);
+  if (window.SP_MODE === 'props') window.P3.furnish('bus-fabric/d3t', w.scene, w.cam, on ? t : 0, { K, PAL, R: { ...R, critter: CRIT[0] } });
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.14, grain: 0.012, edge: 0.4, crease: 0.2, ao: 0.4 });
 }
 SCENES['bus-fabric/d3t'] = {

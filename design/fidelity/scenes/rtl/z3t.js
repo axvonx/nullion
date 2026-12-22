@@ -19,7 +19,10 @@ const BANDS = [
   { name: 'ir', ramps: [[C0, C1, C2, C3]], ...DROP },
   { name: 'lamp', ramps: [[C1, C2, C3]], cool: false },
   { name: 'quartz', ramps: [[C1, C2, C3]], cool: false, s2To: C2, s2k: 0.1, s2s: 1 },
+  // the critters' own band (Gate Scuttler: the game sprite's grey #aaaaaa and white #ffffff, dark to light; snapped to blueprint)
+  { name: 'critter', ramp: 'st', ramps: [['#000000', '#555555', '#aaaaaa', '#ffffff']], cool: false },
 ];
+const CRIT_R = { critter: BANDS[BANDS.length - 1].ramps[0] };
 const HT = { AND: 0.9, OR: 0.9, NOT: 0.8, RING: 0.95, BASIN: 0.5, bollard: 1.0, post: 1.1 };
 const UNIT = 10;                                              // plan px per scene metre
 const fr = (v) => v - Math.floor(v);
@@ -235,6 +238,7 @@ function world(P) {
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p), on = fl.motion !== false;
   w.update(on ? t : 0, on);
+  if (window.SP_MODE === 'props') window.P3.furnish('rtl/z3t', w.scene, w.cam, t, { K, PAL, R: CRIT_R }); // window.: P3 is this scene's plan mapper
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.015, edge: 0.4, crease: 0.15, ao: 0.35 });
 }
 const ko = (P, X0, Y0, X1, Y1) => { const [a, b] = toS(P, X0, Y0), [c, d] = toS(P, X1, Y1), x0 = Math.max(0, Math.floor(a)), y0 = Math.max(0, Math.floor(b)), x1 = Math.min(W, Math.ceil(c)), y1 = Math.min(H, Math.ceil(d)); return x1 > x0 && y1 > y0 ? [{ x: x0, y: y0, w: x1 - x0, h: y1 - y0 }] : []; };

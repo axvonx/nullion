@@ -36,6 +36,7 @@ const R = {
   glass: K.ramp('#06182c', '#2c8cc0', '#c4f4ff'), crystal: K.ramp('#180838', '#8858e0', '#f0d8ff'), cloth: K.ramp('#200820', '#b02858', '#ffa8b8'),
   enamel: K.ramp('#0c1430', '#2c64b0', '#a8d8ff'), marble: K.ramp('#2a2040', '#c8c0d8', '#ffffff'),
   bronze: RM.bronze, melt: RM.melt, 'melt~s2': RM['melt~s2'],
+  critter: ['#330000', '#660000', '#993300', '#cc3300', '#ff6633', '#ff9933', '#ffcc33', '#ffff66', '#ffffcc'], // the Cinder Dart's own colours; critters only (props3t/jit.critters.js)
 };
 const BANDS = [
   { name: 'sky', ramps: [R.sky], cool: false, s2k: 0.25, s2s: 0.9 },
@@ -44,6 +45,7 @@ const BANDS = [
   { name: 'melt', ramps: [R.melt], cool: false, s2k: 0.12, s2s: 0.96 },
   ...['brick', 'iron', 'plate', 'glass', 'crystal', 'cloth', 'enamel', 'marble', 'timber', 'plank', 'wall', 'stone', 'sand', 'slope', 'rock', 'snow', 'tree', 'slate', 'coal'].map((n) => ({ name: n, ramps: [R[n]], cool: false, s2s: 0.86 })),
   { name: 'bronze', ramps: [R.bronze], cool: false, s2s: 0.85 },
+  { name: 'critter', ramps: [R.critter], cool: false },
 ];
 let PAL = null, MT = null, TX = null, RIVER = null;
 function init() {
@@ -577,6 +579,7 @@ function paint(img, fl, P, t, mask) {
   const w = world();
   { const cur = window.SP_TITLE?.['jit'] ?? TITLE_REC; if (!w.TG[cur]) throw new Error(`jit/y3t: no title ${cur}`); for (const k in w.TG) w.TG[k].visible = k === cur; }
   w.update(fl.motion === false ? 14 : t); setSun(w.SUN, P.sun ?? [-0.3, 0.45, 0.85]);
+  if (window.SP_MODE === 'props') P3.furnish('jit/y3t', w.scene, camFor(P), fl.motion === false ? 14 : t, { K, PAL, R }); // the props page: critters (props3t/jit.critters.js)
   return K.frame(w.scene, camFor(P), img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
 }
 // the shots: a pinhole with a yaw, a sun for the time of day, and the floor the props stand on as screen rectangles
@@ -597,7 +600,7 @@ SCENES['jit/y3t'] = {
   layer: 'jit',
   titleCase: true,
   mode: 'rgb6',
-  ramps: R,
+  ramps: (({ critter, ...set }) => set)(R), // the critters' colours stay out of the set piece's re-snap palette (grade.js gradePalette)
   s2: { default: 0.84 },
   takes: [
     { id: 'XF1', name: 'A works building by the river', area: 'form', refs: ['r4', 'r10', 'r9'],

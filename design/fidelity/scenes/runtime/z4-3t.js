@@ -37,11 +37,16 @@ const R = {
   tree: K.ramp('#040c14', '#123a3a', '#3c7868'),
   paint: K.ramp('#2c0808', '#b83030', '#f07070'),
 };
+// the critters' own ramps (owner, 2026-12-22: "Give each scene a small critter ramp so critters keep the game's colours"), from the
+// game's sprite, dark to light; only the props page's critters use them, and they stay out of the exported `ramps` (the graded
+// passes re-snap to every colour listed there)
+const CRIT = ['#5fd3e0', '#7ee0a1', '#f5d76e', '#ff9f43', '#c58bff'].map((c) => K.ramp('#' + [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * 0.3).toString(16).padStart(2, '0')).join(''), c, '#ffffff', 5));
 const BANDS = [
   { name: 'sky', ramps: [R.sky], cool: false, s2k: 0.25, s2s: 0.9 },
   { name: 'foam', ramps: [R.foam], cool: false },
   { name: 'water', ramps: [R.water], cool: false, s2To: '#0c2438', s2k: 0.25, s2s: 0.9 },
   ...['ore', 'waste', 'tar', 'zinc', 'brick', 'iron', 'rust', 'timber', 'stone', 'belt', 'slope', 'rock', 'snow', 'tree', 'paint', 'lamp', 'glow', 'wet', 'brass', 'cloth', 'glass', 'enamel', 'neon', 'marble'].map((n) => ({ name: n, ramps: [R[n]], cool: false, s2s: 0.86 })),
+  { name: 'critter', ramp: 'enamel', ramps: [...CRIT, ['#141018', '#2a2430']], cool: false, s2s: 0.86 },
 ];
 let PAL = null, MT = null, TX = null, RIVER = null;
 function init() {
@@ -525,7 +530,7 @@ function setSun(L, toSun) { const d = new THREE.Vector3(toSun[0], toSun[1], -toS
 function paint(img, fl, P, t, mask) {
   const w = world(); showTitle(w.titles); w.update(fl.motion === false ? 0 : t); setSun(w.SUN, P.sun ?? [0.22, 0.55, 0.8]);
   const cam = camFor(P);
-  if (window.SP_MODE === 'props') P3.furnish('runtime/z4-3t', w.scene, cam, fl.motion === false ? 0 : t, { K, PAL, R }); // the props page: props on seats (props3t/runtime.js)
+  if (window.SP_MODE === 'props') P3.furnish('runtime/z4-3t', w.scene, cam, fl.motion === false ? 0 : t, { K, PAL, R: { ...R, critter: CRIT[0] } }); // the props page: props on seats (props3t/runtime.js)
   return K.frame(w.scene, cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
 }
 const FRONT = [0.3, 0.34, 0.8], SIDE = [-0.7, 0.5, 0.35], BACK = [0.6, 0.45, -0.5], AFT = [0.45, 0.6, -0.2];

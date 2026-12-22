@@ -42,6 +42,9 @@ const R = {
   shutter: K.ramp('#0c2438', '#2c6890', '#88c0e0'),
   marble: K.ramp('#3c3c48', '#d8d4cc', '#ffffff'),
 };
+// The critters' own ramps (owner, 2026-12-22: "Give each scene a small critter ramp so critters keep the game's colours"),
+// built from the game's Gilded Nodelet and opcode byte (src/layers/bytecode.ts critters); only the props page's critters use them.
+const CRIT = [K.ramp('#181838', '#333366', '#8080c0', 5), K.ramp('#8c6010', '#ffcc33', '#ffff99', 4), K.ramp('#8c8c40', '#ffff99', '#ffffcc', 3), K.ramp('#1f6640', '#66cc99', '#ccffe0', 4)];
 const BANDS = [
   { name: 'sky', ramps: [R.sky], cool: false, s2k: 0.25, s2s: 0.9 },
   { name: 'foam', ramps: [R.foam], cool: false },
@@ -49,6 +52,7 @@ const BANDS = [
   { name: 'cards', ramps: [R.card, R.hole], cool: false, s2s: 0.86 },
   { name: 'damask', ramps: [R.red, R.cream], cool: false, s2s: 0.86 },
   ...['brick', 'iron', 'timber', 'plank', 'wall', 'stone', 'slope', 'rock', 'snow', 'tree', 'slate', 'warp', 'blue', 'brass', 'leather', 'glass', 'meadow', 'maple', 'shrub', 'cobble', 'shutter', 'marble', 'lampw', 'bolt'].map((n) => ({ name: n, ramps: [R[n]], cool: false, s2s: 0.86 })),
+  { name: 'critter', ramps: CRIT, ramp: 'brass', cool: false, s2s: 0.86 },
 ];
 let PAL = null, MT = null, TX = null, RIVER = null, PIT = null;
 function init() {
@@ -452,7 +456,9 @@ const DEG = Math.PI / 180;
 function setSun(L, toSun) { const d = new THREE.Vector3(toSun[0], toSun[1], -toSun[2]).normalize(), c = V(0, 3, 6); L.position.copy(c).addScaledVector(d, 45); L.updateMatrixWorld(); }
 function paint(img, fl, P, t, mask) {
   const w = world(); w.update(fl.motion === false ? 0 : t); setSun(w.SUN, P.sun ?? [0.22, 0.55, 0.8]);
-  const cam = camFor(P), ms = K.frame(w.scene, cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
+  const cam = camFor(P);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('bytecode/y3t', w.scene, cam, fl.motion === false ? 0 : t, { K, PAL, R: { critter: CRIT.flat() } }); }
+  const ms = K.frame(w.scene, cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.03, edge: 0.45, crease: 0.16, ao: 0.4 });
   w.stamps[window.SP_TITLE?.['bytecode'] ?? TITLE_REC]?.(img, cam);
   return ms;
 }

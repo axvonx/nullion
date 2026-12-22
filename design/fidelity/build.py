@@ -14,8 +14,10 @@ ap = argparse.ArgumentParser(); ap.add_argument('--only'); ap.add_argument('--ou
 ap.add_argument('--skip', help='comma list of versions to leave out, globs allowed (e.g. kernel-*/c3*): drafts still being written')
 ap.add_argument('--titles', action='store_true', help='the titles page (round 15): each layer\'s accepted version only (SETTLED in grade.js), with its title variants')
 ap.add_argument('--props3t', action='store_true', help='the props page (round 18): the layers with props3t/<layer>.js, each at its accepted version and title, with its props as three.js objects on seats')
+ap.add_argument('--critters', action='store_true', help='the critters page: the props page showing and marking only the critters, with an overview from critters-page/<layer>.png; writes critters.html unless --out')
 ap.add_argument('--index', action='store_true', help='with --only: write index.html anyway (a preliminary owner page); layers left out show as being drafted')
 a = ap.parse_args()
+if a.critters: a.props3t = True; a.out = a.out or str(d / 'critters.html')
 OUT_DIR = (pathlib.Path(a.out).resolve().parent if a.out and not a.index else d)
 strays = sorted(p.name for p in (d / 'scenes').iterdir() if p.is_dir() and p.name not in ORDER)
 if strays: raise SystemExit(f'scenes/ has layers not in ORDER: {strays}')
@@ -64,7 +66,7 @@ assets, js = {}, [(d / 'palettes.js').read_text(), (d / 'engine.js').read_text()
 # blob modules: Lavish serves the page sandboxed (opaque origin), where importing a sibling file is a CORS request
 # its server refuses, and that killed the whole page. The kit's `./three.module.js` import is rewritten to the blob.
 import os
-if any(v.endswith('3t') for vs in wanted.values() for v in vs):
+if a.props3t or any(v.endswith('3t') for vs in wanted.values() for v in vs):  # props and critters are three.js objects, also in a canvas set piece (Libraries, through the bridge)
     three_src = (d / 'three' / 'three.module.min.js').read_text()
     kit_src = (d / 'three' / 'kit.js').read_text()
     spec = "'./three.module.js'"
@@ -89,6 +91,7 @@ js.append('await Promise.all([\n' + font_js + '\n].map(async ([fam, w, url]) => 
 js.append((d / 'titles-kit.js').read_text())  # the title lettering kit (window.TK), after the fonts, before the scenes
 js.append((d / 'props3t-kit.js').read_text())  # props as three.js objects on seats (window.P3); a scene's paint calls P3.furnish in props mode
 js.append((d / 'props3t-fx.js').read_text())  # the in-world indicators for props and critters (window.P3FX), after the kit
+js.append((d / 'props3t-bridge.js').read_text())  # critters in a canvas set piece (window.P3B: Libraries), after those
 for layer, vs in wanted.items():
     assets[layer] ={'now': uri(d / 'scenes' / layer / 'now.jpg', 900), 'versions': {}}
     for v in vs:
@@ -114,6 +117,7 @@ if a.props3t:
         if cf.exists(): js.append(f'// ==== props3t/{layer}.critters.js ====\n' + cf.read_text())
     _ts = json.loads((d / 'titles-settled.json').read_text())['titles']
     js.append('window.SP_MODE = "props"; window.SP_TITLE = ' + json.dumps({k: v for k, v in _ts.items() if v}) + ';')
+    if a.critters: js.append('window.SP_CRITTERS = true;')
 elif a.titles: js.append('window.SP_MODE = "titles";')
 js.append((d / 'page.js').read_text())
 # the props section (props/*.js, owned by the props work): only with --props (settled, off the owner page since 2026-12-21)
@@ -145,5 +149,11 @@ if a.only and not a.index:
 else:
     # a full page goes to --out when given (a scratch copy for checks), else to the owner's index.html
     dest = pathlib.Path(a.out) if a.out and not a.index else d / 'index.html'
+    if a.critters:  # its own title and opening line in place of the spike page's
+        for old, new in (('<title>Fire lab</title>', '<title>Critters</title>'), ('<h1>Set pieces</h1>', '<h1>Critters</h1>')):
+            if base.count(old) != 1: raise SystemExit(f'base.html: expected one {old}')
+            base = base.replace(old, new)
+        base, n = re.subn(r'<p>Spike page: .*?</p>', '', base, count=1, flags=re.S)
+        if n != 1: raise SystemExit('base.html: the opening line moved')
     dest.write_text(base.replace('<!--SETPIECES-->', frag))
     print('built', dest, dest.stat().st_size, 'bytes')

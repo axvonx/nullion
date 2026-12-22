@@ -9,8 +9,10 @@
 // the props page (round 18) is the titles page's layout (accepted versions only) with props in place of title variants
 const PROPS = window.SP_MODE === 'props';
 const TITLES = window.SP_MODE === 'titles' || PROPS;
+const CRIT = !!window.SP_CRITTERS, THING = CRIT ? 'critter' : 'prop'; // the critters page (build.py --critters): the props page, listing and marking only critters
+const thingsOf = (layer) => P3.of(layer).filter((d) => !CRIT || d.mount === 'roam');
 window.SP_PROP = {}; window.SP_PROP_DAY = {};
-const PFB_KEY = 'nullion.fidelity.pfeedback.1', PROP_THUMB_T = 1.5;
+const PFB_KEY = window.SP_CRITTERS ? 'nullion.fidelity.cfeedback.1' : 'nullion.fidelity.pfeedback.1', PROP_THUMB_T = 1.5;
 const PFB = JSON.parse((() => { try { return localStorage.getItem(PFB_KEY); } catch { return null; } })() ?? '{}'); // layer -> prop id -> { mark, text }
 const TITLE_KEY = 'nullion.fidelity.titles.1', TITLE_MODE_KEY = 'nullion.fidelity.titlemode', CASE_KEY = 'nullion.fidelity.titlecase';
 // the letter case per layer (round 16): scenes that declare titleCase read window.SP_TITLE_CASE through TK.cased
@@ -212,7 +214,7 @@ function layerSection(host, layer, ids) {
   if (TITLES) sec.classList.add('titles');
   if (PROPS) sec.classList.add('props');
   sec.insertAdjacentHTML('beforeend', `<h3>${esc(LAYER_NAMES[layer] ?? layer)}</h3>${TITLES ? '<div class="tvars"></div><p class="tdesc"></p>' : ''}<div class="versions"></div><div class="shots"></div>
-    <div class="feedback"><textarea rows="2" placeholder="${PROPS ? 'A note on this layer’s props as a whole (queued with Queue props)' : 'Feedback on what this card shows (queued with Queue picks)'}"></textarea><div class="marks"><button type="button" data-mark="accept">Accept this</button><button type="button" data-mark="changes">Request changes</button></div></div>
+    <div class="feedback"><textarea rows="2" placeholder="${PROPS ? 'A note on this layer’s ' + THING + 's as a whole (queued with Queue ' + THING + 's)' : 'Feedback on what this card shows (queued with Queue picks)'}"></textarea><div class="marks"><button type="button" data-mark="accept">Accept this</button><button type="button" data-mark="changes">Request changes</button></div></div>
     ${PROPS ? `<details class="vis vis-layer fx-layer"><summary>In-world indicators on this layer</summary><div class="fx-lrow">${Object.entries(P3FX.TRIGGERS).map(([k, tr]) => `<button type="button" data-t="${k}">${esc(tr.name)}</button>`).join('')}<button type="button" class="fx-stop">Stop</button></div><span class="fx-msg"></span><p class="vis-note">Plays the animation picked at the top, on this layer alone.</p></details>` : ''}
     ${PROPS ? '<details class="vis vis-layer"><summary>Visibility for this layer <span class="vis-state"></span></summary><div class="vis-body"></div><button type="button" class="vis-reset">Use the page’s settings</button></details>' : ''}
     <div class="viewer-wrap"><div class="viewer"><img class="today" loading="lazy" src="${A.now}" alt="the game today"><div class="notes"></div><p class="hand-note" hidden>The new props are placed by hand for this version's ★ shot only: this shot shows today's props.</p></div>
@@ -304,7 +306,7 @@ function layerSection(host, layer, ids) {
       } else {
         const stg = st.stage === 'props3d' ? 'props' : st.stage;
         ex = r.draw(stg, r.sc.thumbs[st.shot], t, undim && stg === 'props' ? NO_DIM : undefined);
-        if (stg === 'p3') { pmask = T3.lastPropMask(); visPre(r.main, pmask, visFor(layer)); }
+        if (stg === 'p3') { pmask = (layer === 'libraries' ? P3B : T3).lastPropMask(); visPre(r.main, pmask, visFor(layer)); } // Libraries is engine.js's: its critters come through props3t-bridge.js
         if (G && stg === 'p3') { // the props page (round 18, owner: "don't wash everything out during color grading"): the kit
           // already dimmed the set piece without its props, so the grade adds no darkening of its own, and it re-snaps to the
           // colours the kit drew (the scene's source ramps hold only the grey dim, which shifted hues)
@@ -341,7 +343,7 @@ function layerSection(host, layer, ids) {
       out = hc;
     } else {
       if (live) gr = applyGrade(src, G, { t, mask, palette, mat });
-      if (st.stage === 'p3') { visPost(src, pmask, visFor(layer)); P3FX.post(layer, src, T3.lastFxMask()); }
+      if (st.stage === 'p3') { visPost(src, pmask, visFor(layer)); P3FX.post(layer, src, (layer === 'libraries' ? P3B : T3).lastFxMask()); }
       if (pw < W) { // coarser: the scene's own effects layer joins the frame, then the frame is averaged down and re-snapped
         const g2 = src.getContext('2d', { willReadFrequently: true }); g2.imageSmoothingEnabled = true; g2.drawImage(fxc, 0, 0, W, H);
         const lo = coarsen(g2.getImageData(0, 0, W, H).data, pw, pxHeight(pw), palette, G.keep);
@@ -548,13 +550,13 @@ function layerSection(host, layer, ids) {
   // the props (round 18): the day's mix first, then each prop alone at its seat, cropped close; each has its own marks
   // and note (owner, 2026-12-22: "bring in prop work so we can settle and tweak things there")
   function renderProps() {
-    const defs = P3.of(layer), box = sec.querySelector('.tvars'), desc = sec.querySelector('.tdesc');
+    const defs = thingsOf(layer), box = sec.querySelector('.tvars'), desc = sec.querySelector('.tdesc');
     if (!defs.length) throw new Error(`${layer}: no props (props3t/${layer}.js)`);
     window.SP_PROP_DAY[layer] ??= 1;
     const cur = () => window.SP_PROP[layer] ?? '*', pf = (id) => PFB[layer]?.[id] ?? { mark: null, text: '' };
     const setPf = (id, f) => { PFB[layer] ??= {}; if (!f.mark && !f.text.trim()) delete PFB[layer][id]; else PFB[layer][id] = f; lsSet(PFB_KEY, JSON.stringify(PFB)); renderPickBar(); };
     box.innerHTML = '';
-    const tiles = [{ id: '*', name: 'A day’s mix', how: 'What one day could show: each seat of this view takes one of the layer’s props, picked by the day. Another day shuffles them.' }, ...defs];
+    const tiles = [{ id: '*', name: 'A day’s mix', how: CRIT ? 'Everything out on one day, props included where the layer has them. A rare species comes out only on some days.' : 'What one day could show: each seat of this view takes one of the layer’s props, picked by the day. Another day shuffles them.' }, ...defs];
     const figs = tiles.map((v) => {
       const c = makeCanvas(W, H, 0.74), f = document.createElement('figure'); f.className = 'shot tvar' + (v.id === '*' ? ' mixfig' : ''); f.dataset.id = v.id;
       f.append(c); f.insertAdjacentHTML('beforeend', `<figcaption>${v.mount === 'roam' ? '<span class="ptag">Critter</span> ' : ''}${esc(v.name)}${v.game ? ` <i>${esc(v.game)}</i>` : ''}</figcaption>`);
@@ -602,7 +604,7 @@ function layerSection(host, layer, ids) {
         desc.querySelector('.pday').onclick = () => { window.SP_PROP_DAY[layer]++; const f0 = figs[0], c0 = f0.querySelector('canvas'); paint(st.t ?? 0); c0.getContext('2d').drawImage(cv, 0, 0, W, H); laneCheck(); sel(); renderPickBar(); };
       } else {
         const s = P3.soloSeat(st.id, v);
-        desc.innerHTML = `<b>${esc(v.name)}</b> <i>${esc(v.game)}</i> · ${esc(s.label ?? s.mount)}: ${esc(v.how)}<br><textarea rows="2" class="pnote" placeholder="A note on this prop (queued with Queue props)"></textarea>`;
+        desc.innerHTML = `<b>${esc(v.name)}</b> <i>${esc(v.game)}</i> · ${esc(s.label ?? s.mount)}: ${esc(v.how)}<br><textarea rows="2" class="pnote" placeholder="A note on this ${THING} (queued with Queue ${THING}s)"></textarea>`;
         const ta = desc.querySelector('.pnote'); ta.value = pf(id).text;
         ta.oninput = () => setPf(id, { ...pf(id), text: ta.value });
       }
@@ -699,7 +701,7 @@ if (TITLES) { // titles: no grades or pixel sizes here; a Names switch for the l
   sel.onchange = () => { window.SP_TITLE_MODE = sel.value; lsSet(TITLE_MODE_KEY, sel.value === 'daily' ? null : sel.value); rebuildLayers(); renderPickBar(); };
   const h2 = [...document.querySelectorAll('h2')].find((e) => e.textContent.startsWith('Set pieces, through'));
   if (!h2) throw new Error('titles mode: the page heading moved');
-  h2.textContent = PROPS ? 'Props' : 'Titles';
+  h2.textContent = CRIT ? 'Every layer' : PROPS ? 'Props' : 'Titles';
   if (PROPS) { // the bar plays the picked indicator of each moment on every layer (owner, 2026-12-22: always visible)
     for (const k of ['.grade-all', '.px-all']) pickBar.querySelector(k).closest('label').hidden = true;
     pickBar.querySelector('.count').insertAdjacentHTML('beforebegin', `<span class="fx-bar"><span>Play</span>${Object.entries(P3FX.TRIGGERS).sort(([, a], [, b]) => ((a.on === 'critter') - (b.on === 'critter'))).map(([k, tr], i, all) => (i && all[i - 1][1].on !== 'critter' && tr.on === 'critter' ? '<span class="fx-sep">critters</span>' : '') + `<button type="button" class="fx-play" data-t="${k}" title="${esc(tr.name)}: the animation picked at the top">${esc(tr.name)}</button>`).join('')}<button type="button" class="fx-play fx-stop">Stop</button><span class="fx-msg"></span></span>`);
@@ -710,13 +712,20 @@ if (TITLES) { // titles: no grades or pixel sizes here; a Names switch for the l
   }
   if (PROPS) { // the page's visibility, above every layer
     const box = document.createElement('section'); box.className = 'vis vis-page';
-    box.innerHTML = `<details><summary><b>Visibility</b>: settled on the thin outline (open to adjust every layer at once)</summary><p>These settings apply to every layer; a layer’s own panel (under its notes) overrides them for that layer alone. They go with Queue props.</p><div class="vis-body"></div><button type="button" class="vis-reset">Back to the settled look</button></details>`;
+    box.innerHTML = `<details><summary><b>Visibility</b>: settled on the thin outline (open to adjust every layer at once)</summary><p>These settings apply to every layer; a layer’s own panel (under its notes) overrides them for that layer alone. They go with Queue ${THING}s.</p><div class="vis-body"></div><button type="button" class="vis-reset">Back to the settled look</button></details>`;
     h2.nextElementSibling.after(box);
     box.after(fxPanel());
     const vc = visControls(box.querySelector('.vis-body'), visPage, (v) => { lsSet(VIS_KEY, JSON.stringify(v)); visChanged(null); });
     box.querySelector('.vis-reset').onclick = () => { lsSet(VIS_KEY, null); vc.render(); visChanged(null); };
   }
-  h2.nextElementSibling.innerHTML = PROPS ? 'Each layer as you accepted it, title included, now with its props standing in the place itself: lit by the scene, casting its shadows, behind what is in front of them. The first thumbnail is one day’s mix; the others show each prop alone where it best sits, cropped close. Mark each prop, add a note to any, then Queue props.' : 'Every layer, as you accepted it, with its name built into the place. Under each layer: its title variants (★ is the recommended one). Click one to see it move in the big view, mark the layer accepted or ask for changes with a note, then <b>Queue picks</b> at the bottom. <b>Names</b> at the bottom switches the layers that have two names between their Daily and Endless names.';
+  h2.nextElementSibling.innerHTML = CRIT ? 'Click a picture to go to its layer. There, click a critter to see it alone, moving, and to turn it round beside the view. Accept it or ask for a change, then <b>Queue critters</b> at the bottom. The <b>Play</b> buttons in the bar play the settled indicators on every layer.' : PROPS ? 'Each layer as you accepted it, title included, now with its props standing in the place itself: lit by the scene, casting its shadows, behind what is in front of them. The first thumbnail is one day’s mix; the others show each prop alone where it best sits, cropped close. Mark each prop, add a note to any, then Queue props.' : 'Every layer, as you accepted it, with its name built into the place. Under each layer: its title variants (★ is the recommended one). Click one to see it move in the big view, mark the layer accepted or ask for changes with a note, then <b>Queue picks</b> at the bottom. <b>Names</b> at the bottom switches the layers that have two names between their Daily and Endless names.';
+}
+if (CRIT) { // the overview: one still per layer, a link to its section; the settled indicators fold away
+  const h2 = [...document.querySelectorAll('h2')].find((e) => e.textContent === 'Every layer'), g = document.createElement('nav'); g.className = 'crit-over';
+  g.innerHTML = Object.keys(window.SP_ORDER).filter((l) => window.SP_ORDER[l].length).map((l) => `<a href="#sp-${l}" data-l="${l}"><img src="critters-page/${l}.png" width="300" height="170" alt="${esc(LAYER_NAMES[l] ?? l)}"><span>${esc(LAYER_NAMES[l] ?? l)}</span></a>`).join('');
+  g.onclick = (e) => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); const s = SP_SLOTS[a.dataset.l]; if (!s) throw new Error(`no section for ${a.dataset.l}`); s.scrollIntoView({ block: 'start' }); }; // a layer builds when it nears the screen, so the jump goes to its slot
+  h2.nextElementSibling.after(g);
+  const fx = document.querySelector('.fx-page'), dt = document.createElement('details'); dt.innerHTML = '<summary><b>In-world indicators</b>: settled (open to see or change what the Play buttons play)</summary>'; fx.before(dt); dt.className = 'vis vis-page'; dt.append(fx);
 }
 { const sel = pickBar.querySelector('.depth select'); sel.value = String(DEPTH());
   sel.onchange = () => { PAGE.depth = Number(sel.value); lsSet('nullion.fidelity.depth', sel.value); rebuildLayers(); }; }
@@ -752,7 +761,7 @@ function pickList() {
 }
 // per-layer feedback: { mark: 'accept' | 'changes' | null, text }; in memory (Lavish's sandbox has no storage), mirrored
 // to localStorage when the page has it
-const FEEDBACK_KEY = PROPS ? 'nullion.fidelity.pfeedback-layer.1' : TITLES ? 'nullion.fidelity.tfeedback.3' : 'nullion.fidelity.feedback';
+const FEEDBACK_KEY = CRIT ? 'nullion.fidelity.cfeedback-layer.1' : PROPS ? 'nullion.fidelity.pfeedback-layer.1' : TITLES ? 'nullion.fidelity.tfeedback.3' : 'nullion.fidelity.feedback';
 // Feedback from a round the owner already sent, and that was acted on, is dropped at load: each note carries the round
 // it was written in, and ROUND goes up when a round is answered (so old notes stop being queued again).
 const ROUND = 6; // 4: the descent round (version X), 2026-12-21; 5: version Y, X made richer; 6: Z and the T sketches
@@ -788,7 +797,7 @@ function titleList() {
 /** Props mode: every built layer's props, with the owner's marks and notes, and the day the mix showed. */
 function propList() {
   return Object.keys(window.SP_ORDER).filter((l) => window.SP_ORDER[l].length).map((l) => ({ layer: l, name: LAYER_NAMES[l] ?? l, day: window.SP_PROP_DAY[l] ?? 1,
-    props: P3.of(l).map((d) => ({ id: d.id, name: d.name, game: d.game, mark: PFB[l]?.[d.id]?.mark ?? null, text: (PFB[l]?.[d.id]?.text ?? '').trim() })) }));
+    props: thingsOf(l).map((d) => ({ id: d.id, name: d.name, game: d.game, mark: PFB[l]?.[d.id]?.mark ?? null, text: (PFB[l]?.[d.id]?.text ?? '').trim() })) }));
 }
 /** Repaint after a visibility change (layers: those whose own changed; null: the page's, so every layer following it):
  * the big views at once, the thumbnails after the sliders rest. */
@@ -825,7 +834,7 @@ function fxPlay(layers, trig, opt) {
 function fxPanel() {
   const box = document.createElement('section'); box.className = 'vis vis-page fx-page';
   const pk = fxPicks();
-  box.innerHTML = `<h3>In-world indicators</h3><p>What the game draws over the frame for props and critters, done in the 3D space instead. Pick one animation per moment here (my recommendation is picked to start, marked); the buttons in the bar at the bottom play the picked one on every layer, on the prop or critter shown alone, else on the biggest prop or a critter in the day’s mix. The picks go with Queue props.</p>` +
+  box.innerHTML = `<h3>In-world indicators</h3><p>What the game draws over the frame for props and critters, done in the 3D space instead. Pick one animation per moment here (my recommendation is picked to start, marked); the buttons in the bar at the bottom play the picked one on every layer, on the prop or critter shown alone, else on the biggest prop or a critter in the day’s mix. The picks go with Queue ${THING}s.</p>` +
     Object.entries(P3FX.TRIGGERS).map(([k, tr]) => `<div class="fx-row"><div class="fx-head"><b>${esc(tr.name)}</b>${P3FX.NEW.includes(k) ? ' <i class="fx-new">New options</i>' : ''}${P3FX.SETTLED.includes(k) ? ' <i class="fx-rec">Settled</i>' : ''} <span>${esc(tr.game)}</span>${k === 'rarity' ? ` <label class="fx-rar">Preview as <select>${Object.keys(P3FX.RARITY).map((r) => `<option${r === P3FX.rarity ? ' selected' : ''}>${r}</option>`).join('')}</select></label>` : ''}</div><div class="fx-opts">${Object.entries(tr.options).filter(([o]) => !P3FX.SETTLED.includes(k) || pk[k] === o).map(([o, op]) => `<div class="fx-opt"><label><input type="radio" name="fx-${k}" value="${o}"${pk[k] === o ? ' checked' : ''}> <b>${esc(op.name)}</b></label>${P3FX.RECOMMENDED[k] === o ? '<i class="fx-rec">Recommended</i>' : ''}<span>${esc(op.how)}</span></div>`).join('')}</div></div>`).join('');
   box.querySelector('.fx-rar select').onchange = (e) => { P3FX.rarity = e.target.value; };
   box.addEventListener('change', (e) => { const r = e.target; if (r.type !== 'radio') return; lsSet(FXPICK_KEY, JSON.stringify({ ...JSON.parse(lsGet(FXPICK_KEY) ?? '{}'), [r.name.slice(3)]: r.value })); renderPickBar();
@@ -834,7 +843,7 @@ function fxPanel() {
 }
 function queueProps() {
   const pl = propList(), fl = feedbackList();
-  let text = `Props (${pl.reduce((n, l) => n + l.props.length, 0)} in ${pl.length} layers)`;
+  let text = `${CRIT ? 'Critters' : 'Props'} (${pl.reduce((n, l) => n + l.props.length, 0)} in ${pl.length} layers)`;
   const own = Object.keys(window.SP_LAYERS).filter((l) => visOwn(l));
   const fp = fxPicks(); text += `\nIn-world indicators: ` + Object.entries(P3FX.TRIGGERS).map(([k, tr]) => `${tr.name.toLowerCase()}: ${fp[k] ? tr.options[fp[k]].name.toLowerCase() : 'not picked'}`).join('; ');
   text += `\nVisibility, the page: ${visText(visPage())}` + own.map((l) => `\n- ${LAYER_NAMES[l] ?? l}, its own: ${visText(visOwn(l))}`).join('');
@@ -865,8 +874,8 @@ function queueTitles() {
 function renderPickBar() {
   if (PROPS) {
     const pl = propList(), all = pl.flatMap((l) => l.props), nOf = (m) => all.filter((p) => p.mark === m).length;
-    pickBar.querySelector('.count').innerHTML = `<b>${nOf('accept')}</b> accepted, <b>${nOf('changes')}</b> to change, of ${all.length} props`;
-    pickBar.querySelector('button[data-lavish-action]').textContent = 'Queue props';
+    pickBar.querySelector('.count').innerHTML = `<b>${nOf('accept')}</b> accepted, <b>${nOf('changes')}</b> to change, of ${all.length} ${THING}s`;
+    pickBar.querySelector('button[data-lavish-action]').textContent = `Queue ${THING}s`;
     pickBar.querySelector('.queued').textContent = queuedSig === null ? '' : JSON.stringify([pl, feedbackList(), visSig()]) === queuedSig ? 'Queued: press Send in Lavish' : 'Changed since queued: queue again';
     return;
   }

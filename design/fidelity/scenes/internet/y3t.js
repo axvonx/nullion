@@ -177,6 +177,7 @@ function defineScene(id, def) {
     const w = world(P);
     { const ids = Object.keys(w.titles); if (ids.length) { const cur = window.SP_TITLE?.[def.layer] ?? def.titleRec; if (!w.titles[cur]) throw new Error(`${id}: no title ${cur}`); for (const k of ids) w.titles[k].visible = k === cur; } }
     w.update(fl.motion === false ? 0 : t);
+    if (window.SP_MODE === 'props' && P.s === 'ridge') P3.furnish('internet/y3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL: state().PAL, R: { ...R, ...CR } }); // critters (props3t/internet.critters.js), routed for the accepted ridge shot only
     return K.frame(w.scene, w.cam, img, { fl, pal: state().PAL, mask, spread: 0.08, grain: 0.03, edge: 0.45, crease: 0.18, ao: 0.4, ...(def.post ?? {}) });
   }
   SCENES[id] = {
@@ -189,6 +190,11 @@ function defineScene(id, def) {
 }
 // ---- internet: the summit ----------------------------------------------------------------------------------------------------
 const { R, MID } = RM({ csea: ['#7f9cc0', '#e4eef8', '#ffffff', 6], heap: ['#9db4d2', '#f2f7fc', '#ffffff', 6] });
+// the critters' own colours (props3t/internet.critters.js only; nothing in the set piece uses them, and they stay out of R
+// so the page's grade never snaps a set-piece pixel to them): the carrier's white, blue head and cyan contrail, the
+// drone's amber and green lamps, and their ink
+const CR = { critter: ramp('#6a7a9c', '#dfe6f6', '#ffffff', 5), crBlue: ramp('#23386e', '#5b8ee6', '#b8d0fa', 4), crCyan: ramp('#1c6470', '#5fd3e0', '#c4f4fa', 4),
+  crAmber: ramp('#6a4210', '#e6a23c', '#ffe0a0', 4), crGreen: ramp('#1c5238', '#59c08a', '#b8f0d4', 4), crInk: ramp('#0c0e18', '#262a3c', '#565c74', 3) };
 const BANDS = [
   { name: 'sky', ramps: [R.sky, R.cloud], cool: false, s2To: '#586e88' },
   { name: 'ground', ramps: [R.snow, R.rock, R.rockW], cool: false },
@@ -202,6 +208,7 @@ const BANDS = [
   { name: 'green', ramps: [R.green, R.pine], cool: false },
   { name: 'ice', ramps: [R.ice], cool: false },
   { name: 'stoneD', ramps: [R.stoneD], cool: false },
+  { name: 'critter', ramps: [CR.critter, CR.crBlue, CR.crCyan, CR.crAmber, CR.crGreen, CR.crInk], cool: false },
 ];
 function init() {
   const PAL = K.palette(BANDS, { mode: 'full' });

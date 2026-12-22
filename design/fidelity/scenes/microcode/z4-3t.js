@@ -16,8 +16,9 @@ const BANDS = [
   { name: 'wood', ramps: [[C0, C1, C2, C3]], ...LIFT },
   { name: 'sea', ramps: [[C0, C1, C2]], ...DROP },
   { name: 'lamp', ramps: [[C2, C3]], cool: false },
+  { name: 'critter', ramps: [[C0, C1, C2, C3]], cool: false },
 ];
-const RAMPS = { void: [C0, C1], stone: [C0, C1, C2], cut: [C1, C2, C3], crystal: [C1, C2, C3], fresh: [C2, C3], iron: [C0, C1, C2], wood: [C0, C1, C2, C3], sea: [C0, C1, C2], lamp: [C2, C3] };
+const RAMPS = { void: [C0, C1], stone: [C0, C1, C2], cut: [C1, C2, C3], crystal: [C1, C2, C3], fresh: [C2, C3], iron: [C0, C1, C2], wood: [C0, C1, C2, C3], sea: [C0, C1, C2], lamp: [C2, C3], critter: [C0, C1, C2, C3] };
 const CZ = 11, RR = 3.2, RS = 2.8, ROOM = 10.5;      // lens centre z; brass rail, shutter ring and room radii
 let PAL = null, MT = null;
 function init() {
@@ -80,6 +81,7 @@ const TH = (label, o, rows) => { const c = { ...DEF, ...o }; return { label, ...
 function paint(img, fl, P, t, mask) {
   const p = shot(P), key = JSON.stringify(p); let w = worlds.get(key); if (!w) { w = world(p); worlds.set(key, w); }
   w.update(fl.motion !== false ? t : 0);
+  if (window.SP_MODE === 'props') P3.furnish('microcode/z4-3t', w.scene, w.cam, fl.motion !== false ? t : 0, { K, PAL, R: RAMPS }); // the props page: its critters (props3t/microcode.critters.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.13, grain: 0.01, edge: 0.4, crease: 0.25, ao: 0.4 });
 }
 // a faceted cone band: from radius r0 at y0 to r1 at y1, `n` facets

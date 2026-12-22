@@ -9,7 +9,8 @@ const B = '#0c0c0c', Wt = '#ffffff', TAU = Math.PI * 2;
 const h2 = K.hash2, vn = K.vnoise;
 const G0 = '#0c0c0c', G1 = '#464646', G2 = '#828282', G3 = '#bebebe', G4 = '#f0f0f0';   // the 'gray' mode's five levels
 const BW = { ramps: [[G0, G1, G2, G3, G4]], cool: false, s2To: G4, s2k: 0, s2s: 1 };
-const BANDS = ['sky', 'rock', 'tower', 'water', 'lamp', 'crystal', 'dark'].map((name) => ({ name, ...BW }));
+const CRIT = { critter: ['#000000', '#464646', '#828282', '#bebebe', '#e8eeff'] };   // the Bit-Mote's white and ink, only for the critters
+const BANDS = ['sky', 'rock', 'tower', 'water', 'lamp', 'crystal', 'dark'].map((name) => ({ name, ...BW })).concat({ name: 'critter', ramps: [CRIT.critter], cool: false });
 const WATER_Y = -1.3;                                   // the sea; the landing is at y 0
 const T = { x: 0, z: 32, h: 22, r0: 3.2, r1: 2.0 }, TK = 1.4;   // Y: the lighthouse is the hero, larger and nearer      // the lighthouse (its islet is at y -1.3 + 4)
 const ISLE = { x: 0, z: 32, r: 11, top: 3.4 };
@@ -375,6 +376,7 @@ const shot = (P) => ({ ...DEF, ...P });
 function paint(img, fl, P, t, mask) {
   const p = shot(P), key = JSON.stringify(p); let w = worlds.get(key); if (!w) { w = world(p); worlds.set(key, w); }
   w.update(fl.motion !== false ? t : 0);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('ring-3/z6-3t', w.scene, w.cam, fl.motion !== false ? t : 0, { K, PAL: PAL, R: CRIT }); } // the props page: the layer's critters (props3t/ring-3.critters.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.12, grain: 0, edge: 0.7, crease: 0.4, ao: 0.25 });
 }
 SCENES['ring-3/z6-3t'] = {
@@ -383,7 +385,7 @@ SCENES['ring-3/z6-3t'] = {
   card: 'Z6 = Z5 with the owner\'s note ("there are now just odd holes on the ceiling that i can tell are boats but not immediately obvious as such. remove them, and remove that sun from the top, making the ripples/distortion wider. the god rays help a lot but the sea still looks funky"): the keel, mast, whale, fins and the anchor chain that hung from them are gone, and so are the sun disc, its halo and the glint net around it. The water ceiling is now one smooth unlit surface with ripple cells about three times wider and softer, drifting on two slow waves with a broad swell of brightness; it is brightest overhead and sinks with distance into the same dark grey as the fog. The rock fogs to that water too, its fog colour rising from dark grey at the sea to mid grey under the surface, so the far walls and pillars dissolve into one body of water; the left wall stands further off. The twelve thin god rays stay, now near-parallel and spread across the whole ceiling, as if from the bright surface rather than one point. Was: Z5 = Z4 with the owner\'s note ("the god rays have gotten out of hand, keep them less literal opaque beam of light and more like god rays, sparser"): the seven solid dithered wedges are gone. In their place twelve thin shafts hang from the water ceiling around the sun, each a faint additive veil (the rock, the hull and the tower show through), soft at both sides, brightest just under the surface and gone before the sea, every other pixel row left out as pixel-art shafts are. They lean away from the sun so they fan gently, their inner streaks drift and each one breathes on its own 7 to 13 s cycle with a slight sway. The sun disc, its halo and glints stay. Sound: wet rock, stone tower, water overhead and below · cavern · the beacon turns every 26 s, the god rays breathe on 7 to 13 s cycles, the sea ceiling\u2019s ripple cells drift and swell slowly (tens of seconds). Round 15, titles: three title variants were added (a quay nameboard at the landing, the name projected onto the sea overhead, the name cut into the left wall); the recommended one, the quay nameboard, is shown by default. Round 17: both kept titles were redrawn in the game\u2019s title face; the nameboard is now a lit enamel face in an iron frame, and the name cut into the wall was dropped (its letters could only be painted flat on the rock).',
   layer: 'ring-3', mode: 'gray', customPal: null,
   s2: { default: 1 },
-  ramps: { sky: [G0, G1, G2, G3, G4], rock: [G0, G1, G2, G3, G4], tower: [G0, G1, G2, G3, G4], water: [G0, G1, G2, G3, G4], lamp: [G0, G1, G2, G3, G4], crystal: [G0, G1, G2, G3, G4], dark: [G0, G1, G2, G3, G4] },
+  ramps: { critter: CRIT.critter, sky: [G0, G1, G2, G3, G4], rock: [G0, G1, G2, G3, G4], tower: [G0, G1, G2, G3, G4], water: [G0, G1, G2, G3, G4], lamp: [G0, G1, G2, G3, G4], crystal: [G0, G1, G2, G3, G4], dark: [G0, G1, G2, G3, G4] },
   takes: [
     { id: 'Z6a', name: 'A wide, slow surface', area: 'texture', refs: ['r15', 'r8', 'r12'],
       seen: 'From below, a calm sea surface shows broad soft cells of light that slide slowly (the underwater background, r15); the cave lake (r8) is lit evenly from its whole surface.',

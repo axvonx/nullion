@@ -34,6 +34,9 @@ const BANDS = [
   { name: 'sky', ramps: [R.sky], cool: false, s2To: '#5555ff' },
   ...Object.keys(R).filter((n) => n !== 'sky').map((n) => ({ name: n, ramps: [R[n]], cool: false })),
 ];
+// the Bind-Time Beetle's and the brass plug's own colours (body, ridge and prong; legs); critters only (props3t/linker.critters.js)
+R.critter = ['#000000', '#550000', '#aa5500', '#ffaa00', '#ffff55', '#ffffaa', '#ffffff'];
+BANDS.push({ name: 'critter', ramps: [R.critter, ['#000000', '#555555', '#aaaaaa', '#ffffff']], cool: false });
 const TEX = {
   wash: () => canvasTex(32, (x, y) => 0.9 + (tnoise(x / 8, y / 8, 4) - 0.5) * 0.16 + (y % 16 === 15 ? -0.06 : 0)),
   brick: () => canvasTex(64, (x, y) => {
@@ -408,6 +411,7 @@ function paint(img, fl, P, t, mask) {
   const cur = window.SP_TITLE?.['linker'] ?? TITLE_REC;
   if (!w.titles[cur]) throw new Error(`linker titles: no variant ${cur}`);
   for (const [id, g] of Object.entries(w.titles)) g.visible = id === cur;
+  if (window.SP_MODE === 'props') P3.furnish('linker/z6-3t', w.scene, w.cam, fl.motion === false ? 2 : t, { K, PAL, R }); // the props page: critters (props3t/linker.critters.js)
   const ms = K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.1, grain: 0.02, edge: 0.4, crease: 0.15, ao: 0.4 });
   return ms;
 }
@@ -426,7 +430,7 @@ SCENES['linker/z6-3t'] = {
   layer: 'linker',
   titleCase: true,
   mode: 'rgb4',
-  ramps: R,
+  ramps: (({ critter, ...set }) => set)(R), // the critters' colours stay out of the set piece's re-snap palette (grade.js gradePalette)
   s2: { default: S2_DIM },
   takes: [
     { id: 'ZK10', name: 'Spot pools between dark', area: 'light', refs: ['r4', 'r6', 'r1'],

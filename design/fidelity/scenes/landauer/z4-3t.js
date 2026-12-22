@@ -9,8 +9,8 @@
 const K = T3, { THREE, V, mat } = K;
 const K0 = '#03040a', K1 = '#101c40', K2 = '#4ca8d6', K3 = '#e6f8ff';
 const H0 = '#fff0c8', H1 = '#ffc260', H2 = '#f2922a', H3 = '#dc5a1a', H4 = '#a82a12', H5 = '#6a1410', H6 = '#2e0c14'; // the disk's heat (abyss-hot)
-const R = { void: [K0, K0, K1, K2], disk: [K0, H6, H5, H4, H3, H2, H1, H0], ring: [H2, H1, H0, H0], iron: [K0, K1, H5, H2], silt: [K0, K1, H5, H3], rock: [K0, H6, H5, H4, H3, H2], lamp: [H3, H2, H1, H0], bit: [K1, K2, K3], kt: [K0, K1, K2] };
-const BANDS = ['void', 'disk', 'iron', 'silt', 'rock', 'lamp', 'bit', 'kt'].map((n) => ({ name: n, ramps: [R[n]], cool: false }));
+const R = { void: [K0, K0, K1, K2], disk: [K0, H6, H5, H4, H3, H2, H1, H0], ring: [H2, H1, H0, H0], iron: [K0, K1, H5, H2], silt: [K0, K1, H5, H3], rock: [K0, H6, H5, H4, H3, H2], lamp: [H3, H2, H1, H0], bit: [K1, K2, K3], kt: [K0, K1, K2], critter: [K0, '#1c3468', '#2d5a94', K2, '#8cd0ea', K3] }; // critter: the Maxwell demons' own band (props page only; nothing in the set piece uses it)
+const BANDS = ['void', 'disk', 'iron', 'silt', 'rock', 'lamp', 'bit', 'kt', 'critter'].map((n) => ({ name: n, ramps: [R[n]], cool: false }));
 let PAL = null;
 const lib = () => { const L = SCENES['landauer/x3d']?.lib; if (!L) throw new Error('landauer/z3t needs landauer/x3d (its lens map and layout)'); return L; };
 const glslRamp = (name, k) => `vec3 ${name}(float p) { p = clamp(p, 0.0, 1.0) * ${(k.length - 1).toFixed(1)}; ` +
@@ -300,6 +300,7 @@ const base = () => SCENES['landauer/x3d'];
 function paint(img, fl, P, t, mask) {
   const w = world(P), m = fl.motion !== false;
   w.update(m ? t : 0, m, fl);
+  if (window.SP_MODE === 'props') P3.furnish('landauer/z4-3t', w.scene, w.cam, m ? t : 0, { K, PAL, R });
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.06, grain: 0.008, edge: 0.25, crease: 0.12, ao: 0.3 });
 }
 const B = base();
@@ -310,7 +311,7 @@ SCENES['landauer/z4-3t'] = {
   card: 'Z4 = Z with the landing moved (owner: the digit should splash in the rings, not in the hole; the splash a lot smaller): the falling digit now drops onto the bright accretion disk, on its near side between the inner and outer edge, and its orange-red ripple is a few small rings flattened in the disk\u2019s plane. Z was: Z = Y without the quartz and the stones (owner: remove the little rock and the others): the silt lip is bare, and the lone bit now falls into the event horizon, stretching as it goes, and its splash is orange-red rings spreading from the horizon. Otherwise the same black hole as X/Y: the same black hole as C3D: its lens map (bent rays through the hole’s gravity) drawn on the GPU, the disk turning slowly with its far side arched over and under the shadow; in front, real 3D lit only by the disk: the stud-link anchor chain from the ship far above, its last links stretched; the trench lip in the near corners with stones throwing shadows away from the hole; debris falling in; the lone bit and its rings of heat. Sound: iron chain, silt, dark water, glowing plasma disk, a small digit · none · the disk turns (about 18 s a turn at its inner edge, slower outside), the chain pays out link by link, and every 3.6 s the digit falls and small rings spread on the disk. Round 15, titles: three ways to carry the layer\u2019s name in the scene were added (a boundary stone, a lamp board from the ship, a lander\u2019s readout); the recommended boundary stone is shown by default.',
   layer: 'landauer', titleCase: true,
   mode: 'abyss-hot',
-  ramps: R,
+  ramps: (({ critter, ...set }) => set)(R), // without the critters' band: the graded passes re-snap to every colour listed here
   s2: { default: 0.8 },
   takes: [...B.takes.map((tk) => ({ ...tk, id: 'P' + tk.id })),
     { id: 'Z1', name: 'Bare lip', area: 'form', refs: ['r5', 'r6'], seen: 'NOAA’s dead vents (r5) leave a flat silt floor in black water; Piranesi’s plate (r6) keeps a few strong shapes and leaves the rest dark.', rule: 'The only things near the hole are the chain and the bit; no props compete with the horizon.', apply: 'The crystal cluster and all stones are removed; the silt is bare.' },

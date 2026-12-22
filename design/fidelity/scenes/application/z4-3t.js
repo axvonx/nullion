@@ -181,6 +181,7 @@ function defineScene(id, def) {
   function paint(img, fl, P, t, mask) {
     const w = world(P);
     w.update(fl.motion === false ? 0 : t);
+    if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('application/z4-3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL: state().PAL, R: { critter: CRIT.flat() } }); }
     return K.frame(w.scene, w.cam, img, { fl, pal: state().PAL, mask, spread: 0.08, grain: 0.03, edge: 0.45, crease: 0.18, ao: 0.4, ...(def.post ?? {}) });
   }
   SCENES[id] = {
@@ -194,6 +195,11 @@ function defineScene(id, def) {
 // ---- application: the alpine station and high street ---------------------------------------------------------------------------
 const { R, MID } = RM({});
 const FLOWERS = ['#f4d63a', '#ec5a98', '#a470dc', '#ffffff'];
+// The critters' own ramps (owner, 2026-12-22: "Give each scene a small critter ramp so critters keep the game's colours"),
+// built from the game's Sky Sprite and butterfly (src/layers/application.ts critters); only the props page's critters use them.
+const CRIT = [ramp('#8c2340', '#ff5f7a', '#ffe5ec', 4), ramp('#17607f', '#4cc9f0', '#e0f7ff', 4), ramp('#51308c', '#c58bff', '#f3e8ff', 4),
+  ramp('#9aa8c4', '#e4ecfa', '#ffffff', 3), ramp('#8c4a00', '#ffb000', '#ffd97a', 3), ramp('#0c0c18', '#14121e', '#46424a', 2),
+  ramp('#a8427c', '#ff9fd0', '#ffe0f0', 4), ramp('#96701c', '#ffd166', '#fff0c0', 4), ramp('#b8a878', '#fff6e0', '#ffffff', 3)];
 const BANDS = [
   { name: 'sky', ramps: [R.sky, R.cloud], cool: false, s2To: '#586e88' },
   { name: 'ground', ramps: [R.meadow, R.field, R.rock, R.rockW, R.snow, FLOWERS], cool: false },
@@ -204,6 +210,7 @@ const BANDS = [
   { name: 'glass', ramps: [R.glass, R.dark], cool: false },
   { name: 'pine', ramps: [R.pine, R.hedge, R.grass], cool: false },
   { name: 'csea', ramps: [R.csea, R.cloud], cool: false },
+  { name: 'critter', ramps: CRIT, ramp: 'wash', cool: false },
 ];
 function init() {
   const PAL = K.palette(BANDS, { mode: 'full' });

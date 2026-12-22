@@ -27,6 +27,25 @@ const RAMPS = {
   plaster: ['#000000', '#550000', '#aa5500', '#ffaa55', '#ffffaa'],
 };
 
+// ---- the bookworm blobs' colours (props3t/libraries.critters.js, drawn by props3t-bridge.js): the game sprite's body and
+// cover colours as rgb4 ramps, step 3 of 5 the colour itself. Used by the critters alone, never dimmed, and
+// added to the room's ramps only on the props page (props3t/libraries.critters.js): the graded passes re-snap the frame to
+// every ramp colour the scene holds, so merely listing these changed the accepted card.
+const CRITTER = {
+  'critter-tan': ['#550000', '#aa5500', '#aa5500', '#ffaa55', '#ffffaa'],
+  'critter-blue': ['#000055', '#0055aa', '#55aaaa', '#55aaff', '#aaffff'],
+  'critter-pink': ['#550055', '#aa5555', '#aa55aa', '#ffaaaa', '#ffffff'],
+  'critter-mint': ['#005500', '#005500', '#55aa55', '#aaffaa', '#ffffaa'],
+  'critter-lilac': ['#000055', '#5500aa', '#5555aa', '#aaaaff', '#ffaaff'],
+  'critter-red': ['#000000', '#550000', '#aa0000', '#ff5555', '#ff5555'],
+  'critter-sea': ['#000000', '#000055', '#0055aa', '#0055ff', '#0055ff'],
+  'critter-green': ['#000000', '#005500', '#005555', '#00aa55', '#00aa55'],
+  'critter-plum': ['#000000', '#550055', '#5500aa', '#aa55aa', '#aa55aa'],
+  'critter-amber': ['#000000', '#550000', '#aa5500', '#ffaa00', '#ffaa00'],
+  'critter-page': ['#555500', '#aa5555', '#aaaa55', '#ffffaa', '#ffffff'],
+  'critter-ink': ['#000000'],
+};
+
 // ---- the material pass: once per camera, from the static frame -----------------------------------------------------------
 const OV = new Map();
 const SET = ['tan', 'calf', 'oxblood', 'morocco', 'vellum', 'olive', 'bottle', 'navy', 'ebony', 'oxblood'];   // the accents; tan carries the room
@@ -293,6 +312,7 @@ const NAME = 'libraries/y';
 SCENES[NAME] = {
   ...A2,
   ramps: { ...A2.ramps, ...RAMPS },
+  critterRamps: CRITTER,
   s2: { ...A2.s2 },
   name: 'The long room, furnished',
   title: 'Libraries: the long room, sun through the rose, textured',
@@ -311,6 +331,7 @@ SCENES[NAME] = {
     const ex = A2.render.call(this, F, flags, P, t);
     if (ov) for (let i = 0; i < W * H; i++) if (F.ramp[i] === c.ramp[i] && F.tone[i] === c.tone[i] && c.Zb[i]) { F.ramp[i] = ov.ramp[i]; F.tone[i] = ov.tone[i]; F.spec[i] = ov.spec[i]; }
     drawTitle(F, ex);
+    if (window.SP_MODE === 'props') P3B.paint(NAME, this, F, ex, t);
     return ex;
   },
   post(F, flags, P, t, ex) {

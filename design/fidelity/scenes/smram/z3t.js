@@ -9,6 +9,7 @@ const C = ['#0c0a06', '#483c2e', '#86725a', '#c2b096', '#f0e6d2'];
 const RM = {
   rock: [C[0], C[0], C[1], C[1], C[2], C[3]], floor: [C[0], C[1], C[2], C[3], C[3]], iron: [C[0], C[0], C[1], C[2], C[3], C[4]],
   wood: [C[0], C[1], C[1], C[2], C[3]], brass: [C[0], C[1], C[2], C[3], C[4]], lamp: [C[3], C[4], C[4]], dark: [C[0], C[1]],
+  critter: ['#000000', '#404040', '#808080', '#c0c0c0', '#ffffff'],   // the Vault Core's silvers, only for the critters
 };
 const BANDS = [
   { name: 'void', ramp: 'dark', ramps: [RM.dark], cool: false },
@@ -18,6 +19,7 @@ const BANDS = [
   { name: 'marble', ramps: [RM.brass], cool: false, s2s: 0.9 }, { name: 'glass', ramps: [RM.lamp], cool: false, s2s: 0.9 }, { name: 'cloth', ramps: [RM.wood], cool: false },
   { name: 'pool', ramps: [RM.floor], cool: false, s2s: 0.9 },
   { name: 'lock', ramp: 'brass', ramps: [RM.brass], cool: false, s2k: 0.12, s2s: 0.98 },
+  { name: 'critter', ramps: [RM.critter], cool: false },
 ];
 const h2 = K.hash2, tn = K.tnoise, vn = K.vnoise;
 const X0 = -3.4, X1 = 3.4, Y1 = 3.1, ZF = -3.0, ZB = 4.8;      // room: side walls, ceiling, vestibule wall, back rock
@@ -288,6 +290,7 @@ function paint(img, fl, P, t, mask) {
   if (!TITLES.some((v) => v.id === cur)) throw new Error(`smram/z3t: no title variant ${cur}`);
   for (const [id, g] of w.titleGroups) g.visible = id === cur;
   w.update(fl.motion !== false ? t : 0);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('smram/z3t', w.scene, w.cam, fl.motion !== false ? t : 0, { K, PAL: PAL, R: RM }); } // the props page: the layer's critters (props3t/smram.critters.js)
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.13, grain: 0.012, edge: 0.4, crease: 0.2, ao: 0.4 });
 }
 SCENES['smram/z3t'] = {

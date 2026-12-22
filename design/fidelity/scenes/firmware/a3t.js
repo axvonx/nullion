@@ -13,6 +13,9 @@ const RM = base.ramps;
 const S2 = (n) => base.s2[n] ?? 0.86;
 const BANDS = ['void', 'plate', 'box', 'steel', 'rivet', 'dark', 'jamb', 'wheel', 'bolt', 'pipe', 'bulb', 'seam'].map((n) => (
   { name: n, ramps: [RM[n]], cool: false, s2To: G1, s2k: 0.25, s2s: n === 'bulb' ? 0.9 : S2(n) + 0.08 }));
+// the critters' own band (props3t/firmware.critters.js): the Sentinel Drone sprite's two greens, its white eye and dark eye; unused by the set piece
+const CRIT = [['#020e06', '#0a461e', '#1ea046', '#8cff9c'], ['#1ea046', '#8cff9c', '#ffffff']];
+BANDS.push({ name: 'critter', ramps: CRIT, cool: false, s2To: G1, s2k: 0.25, s2s: 0.9 });
 let PAL = null, MT = null;
 // ---- textures: light noise everywhere, no flat fills ---------------------------------------------------------------
 // floor: 4 × 4 plates per repeat (3.6 m), seams, edge rivets, per-plate tone, brushing that alternates per plate, scuffs
@@ -312,6 +315,7 @@ function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p), on = fl.motion !== false;
   const mo = base.lib.motion(t, on), m = { wheel: mo.wheel + 0.3, thr: mo.throw, sw: on ? 0.1 * Math.sin((t * TAU) / 7) : 0 };
   w.update(on ? t : 0, m);
+  if (window.SP_MODE === 'props') P3.furnish('firmware/a3t', w.scene, w.cam, on ? t : 0, { K, PAL, R: { ...RM, critter: CRIT[0] } });
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.15, grain: 0.045, edge: 0.45, crease: 0.2, ao: 0.4 });
 }
 SCENES['firmware/a3t'] = {

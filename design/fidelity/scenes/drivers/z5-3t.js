@@ -33,6 +33,14 @@ const BANDS = [
 ];
 const R = Object.fromEntries(BANDS.map((b) => [b.name, b.ramps[0]]));
 for (const n of Object.keys(R)) if (n !== 'void') R[n + '~s2'] = R[n].map((h, i, a) => a[Math.max(0, i - 1)]);
+// the critters' ramps (owner, 2026-12-22: "a small critter ramp so critters keep the game's colours"): the Bus-Beetle
+// sprite's own colours (bodies #55ffff and #ff55ff, the white crest and feet, dark eyes), used only by critters
+// (props3t/drivers.critters.js). drv-museum holds no cyan or magenta and the kit snaps every band to the mode's
+// palette, so the palette here is built in a mode of museum colours plus these; the set piece's ramps are museum
+// colours and snap to themselves.
+const CRIT = [['#0a3a3a', '#1a7a7a', '#33bbbb', '#55ffff'], ['#3a0a3a', '#7a1a7a', '#bb33bb', '#ff55ff'], ['#7a7a7a', '#bbbbbb', '#ffffff'], ['#05060a', '#1c1c24']];
+const CRIT_MODE = 'drv-museum+critter';
+BANDS.push({ name: 'critter', ramp: 'sign', ramps: CRIT, cool: false });
 let PAL = null, MT = null, SIGN = null, PUD = [];
 // ---- the stone: a3t's tablet at 0.95 scale (1.12 m wide, 1.58 m tall, 0.3 m thick), on a 0.4 m plinth, face at z SZ ----------
 const SX = -2.8, SZ = 4.2, STH = 0.3, SY = 0.4, SC = 0.95, SWM = 1.32 * SC, SHM = 1.86 * SC;
@@ -122,7 +130,9 @@ function signMap() {
 }
 function init() {
   if (PAL) return;
-  PAL = K.palette(BANDS, { mode: 'drv-museum' });
+  const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  window.NULLION.pal.addPalette(CRIT_MODE, [...Object.values(SP_PAL['drv-museum']).flat(), ...CRIT.flat()].map(rgb), 40);
+  PAL = K.palette(BANDS, { mode: CRIT_MODE });
   const M = (band, colour, o) => mat(PAL.band(band), colour, o);
   // board-marked concrete: 0.2 m boards (five to a metre), each its own tone, butt joints, tie holes on a 0.6 m grid, streaks of damp
   const boardT = K.canvasTex(60, (x, y) => {
@@ -586,6 +596,7 @@ function paint(img, fl, P, t, mask) {
   for (const [L, i] of w.lights) L.intensity = i * k;
   MT.glow.emissiveIntensity = MT.sod.emissiveIntensity = MT.tok.emissiveIntensity = k;
   w.update(fl.motion === false ? 0 : t); for (const p of PUD) p.tick(fl.motion === false ? 0 : t);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('drivers/z5-3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL, R: { ...R, critter: CRIT[2] } }); } // the props page: the critters
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, s2: false, spread: 0.09, grain: 0.012, edge: 0.4, crease: 0.14, ao: 0.5 });
 }
 function proj(p, x, y, z) { const d = z - p.ez; return [p.vx + ((x - p.ex) * p.f) / d, p.vy - ((y - p.eye) * p.f) / d]; }

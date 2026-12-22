@@ -71,6 +71,11 @@ const R = {
 // a band per material; its extra ramps are the colours that material takes under the lanterns (~w) or the pool's light (~c)
 const BANDS = [['void'], ['hull', 'hull~w', 'hull~c'], ['rib', 'rib~w', 'rib~c'], ['plate', 'plate~w', 'rib~c'], ['timber', 'timber~c'],
   ['rust'], ['slime'], ['water', 'foam'], ['foam'], ['brass'], ['lamp'], ['paint']];
+// the critters' ramps (owner, 2026-12-22: "a small critter ramp so critters keep the game's colours"): the Thread-Bot
+// sprite's own colours (steel #aaaaaa and feet #555555; visors #55ffff, #55ff55, #ffff55; the antenna's #ff5555 and
+// #ffff55), each dark to light; used only by critters (props3t/kernel-mm.critters.js), nothing in the set piece
+const CRIT = [['#0a0a0a', '#2a2a2a', '#555555', '#808080', '#aaaaaa', '#d4d4d4'], ['#0a3a3a', '#1a7a7a', '#33bbbb', '#55ffff'],
+  ['#0a3a0a', '#1a7a1a', '#33bb33', '#55ff55'], ['#4a4a10', '#aaaa33', '#ffff55'], ['#501010', '#aa3333', '#ff5555']];
 // Colours: the kit widens every band itself by the page's Colours setting (T3.setDepth), so the bands keep their base colours
 let PAL0 = null;
 // the in-game dim per band: quieter toward the material's own dark, not toward grey (the water must stay water)
@@ -78,7 +83,7 @@ const S2TO = { water: { s2To: '#12333a', s2k: 0.25, s2s: 0.9 }, foam: { s2To: '#
   timber: { s2To: '#4c2817', s2k: 0.35 }, rust: { s2To: '#451816', s2k: 0.3 }, slime: { s2To: '#15301b', s2k: 0.3 }, lamp: { s2To: '#79421e', s2k: 0.2, s2s: 0.95 }, brass: { s2To: '#4c2817', s2k: 0.3 } };
 const palAt = () => (PAL0 ??= K.palette([...BANDS.map((names) => ({ name: names[0], ramp: names[0], ramps: names.map((n) => R[n]), cool: false, ...S2TO[names[0]] })),
   { name: 'gauge', ramp: 'paint', ramps: [R.paint, R.water, ['#08090c']], cool: false },
-  { name: 'nameboard', ramp: 'rib', ramps: [R.rib, R.brass], cool: false }, { name: 'batten', ramp: 'timber', ramps: [R.timber, R.paint], cool: false }], { mode: 'cga16-muted' })); // the level board: its plate, glass and water
+  { name: 'nameboard', ramp: 'rib', ramps: [R.rib, R.brass], cool: false }, { name: 'batten', ramp: 'timber', ramps: [R.timber, R.paint], cool: false }, { name: 'critter', ramp: 'paint', ramps: CRIT, cool: false }], { mode: 'cga16-muted' })); // the level board: its plate, glass and water
 // ---- textures: one step of contrast at low frequency ---------------------------------------------------------------------
 const TEX = {
   // hull plates, one per 1.3 m frame space and 0.9 m strake: seam, double rivet rows, patched panels, rust streaks and blotches, pitting
@@ -438,6 +443,7 @@ function world(P) {
 function paint(img, fl, P, t, mask) {
   const w = world(P);
   w.update(fl.motion === false ? 0 : t, fl.tex !== false);
+  if (window.SP_MODE === 'props') { w.scene.updateMatrixWorld(); P3.furnish('kernel-mm/z3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL: palAt(), R: { ...R, critter: CRIT[0] } }); } // the props page: the critters
   return K.frame(w.scene, w.cam, img, { fl, pal: palAt(), mask, spread: 0.05, grain: 0.012, edge: 0.35, crease: 0.12, ao: 0.4 });
 }
 // moving parts, for the props: the walking beam's sweep and the falling water (c3d's boxes, from the shot's camera)

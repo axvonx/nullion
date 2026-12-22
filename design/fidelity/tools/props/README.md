@@ -9,3 +9,7 @@ All headless Chrome goes through `slot.sh` (4 shared slots; a 16 GB Mac; every t
 - `slot.sh node ppeek-sel.mjs <page.html> <out.png> <layer>` (env SEL): screenshot one element.
 - `slot.sh node errs.mjs <page.html>`: the page's load exceptions.
 - `slot.sh node insp.mjs ...`: inspector captures.
+- `slot.sh node donewhen.mjs <page.html> <outdir> [layers comma]`: every layer has a critter on day 1 and every species draws alone; writes 8 frames per layer.
+- `slot.sh node loose.mjs <page.html> [layers comma]`: no critter part comes loose from its model over 24 s (`BREAK=1` must fail).
+- `slot.sh node cards.mjs <before.html> <after.html> <layers comma>`: the accepted main-page cards match pixel for pixel.
+- `slot.sh node strip.mjs <page.html> <layer> <day> <loop s> <out.png>`: 12 frames over a loop, to look for critters lost, bunched or cut off.

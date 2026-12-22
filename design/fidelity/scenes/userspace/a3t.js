@@ -42,6 +42,8 @@ const R = {
   far: [...C('blue', 0, 1, 2), ...C('warm', 3, 4)],
   roof: C('grey', 0, 1, 2),
   tank: [...C('warm', 0, 1, 2), ...C('grey', 1)],
+  // the critters' own band (props page only; nothing in the set piece uses it): the horned daemons' sprite colours
+  critter: [...C('red', 2, 3), ...C('warm', 2, 3, 5), ...C('magenta', 2, 4), ...C('grey', 0, 2)],
 };
 // no cool twins: in CGA they collapse onto blue and grey and turn every wall the same. The lit bands quiet toward warm in
 // the game's S2 row, so the windows stay lamplight and don't go grey.
@@ -402,6 +404,7 @@ const shot = (P) => ({ vx: 215, vy: 98, f: 130, ...P });
 function paint(img, fl, P, t, mask) {
   const p = shot(P), w = world(p);
   w.update(fl.motion === false ? 0 : t);
+  if (window.SP_MODE === 'props') P3.furnish('userspace/a3t', w.scene, w.cam, fl.motion === false ? 0 : t, { K, PAL, R });
   return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.06, grain: 0.02, edge: 0.45, crease: 0.15, ao: 0.38 });
 }
 SCENES['userspace/a3t'] = {
@@ -418,7 +421,7 @@ SCENES['userspace/a3t'] = {
       why: 'It names the avenue itself, so the layer reads as the place you are standing in, and white on green is the clearest contrast in the scene.' },
     { id: 'T4', name: 'Neon over the shop', how: 'Cyan neon tubes on a dark raceway, on brackets out from the brick above the corner shop’s sign, like a bar’s neon on a wall.' },
   ],
-  ramps: R,
+  ramps: (({ critter, ...set }) => set)(R), // without the critters' band: the graded passes re-snap to every colour listed here
   s2: { default: S2_DIM },
   takes: [
     { id: 'UT1', name: 'The avenue runs to one landmark', area: 'form', refs: ['r5', 'r4', 'r8'],
