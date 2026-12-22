@@ -1,0 +1,717 @@
+{
+ "cid": "bug",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "CWE-style named code weaknesses",
+   "why": "Wikipedia's bug category only holds defects with their own article, while weakness catalogues name hundreds of finer defect classes.",
+   "answers": [
+    {
+     "name": "out-of-bounds read",
+     "aliases": [
+      "OOB read",
+      "buffer over-read",
+      "out of bounds read"
+     ]
+    },
+    {
+     "name": "out-of-bounds write",
+     "aliases": [
+      "OOB write",
+      "out of bounds write"
+     ]
+    },
+    {
+     "name": "type confusion",
+     "aliases": [
+      "type confusion bug",
+      "incompatible type access"
+     ]
+    },
+    {
+     "name": "uninitialized variable",
+     "aliases": [
+      "use of uninitialized variable",
+      "uninitialized memory read",
+      "uninitialised variable"
+     ]
+    },
+    {
+     "name": "divide by zero",
+     "aliases": [
+      "division by zero",
+      "div by zero"
+     ]
+    },
+    {
+     "name": "integer underflow",
+     "aliases": [
+      "integer wraparound",
+      "underflow"
+     ]
+    },
+    {
+     "name": "unchecked return value",
+     "aliases": [
+      "ignored return value",
+      "missing error check"
+     ]
+    },
+    {
+     "name": "operator precedence error",
+     "aliases": [
+      "operator precedence bug",
+      "precedence bug"
+     ]
+    },
+    {
+     "name": "incorrect pointer scaling",
+     "aliases": [
+      "pointer arithmetic error",
+      "pointer scaling bug"
+     ]
+    },
+    {
+     "name": "missing break statement",
+     "aliases": [
+      "switch fallthrough",
+      "accidental fallthrough",
+      "missing break"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/699.html",
+     "path": "",
+     "why": "CWE software development view, weaknesses by category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/658.html",
+     "path": "",
+     "why": "CWE weaknesses in software written in C"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security exploits",
+     "path": "",
+     "why": "holds memory and integer defect articles filed outside software bugs"
+    }
+   ]
+  },
+  {
+   "kind": "Concurrency defects from docs and papers",
+   "why": "Wikipedia files concurrency problems under concurrency control rather than software bugs, and many finer patterns have no article.",
+   "answers": [
+    {
+     "name": "livelock",
+     "aliases": [
+      "live lock"
+     ]
+    },
+    {
+     "name": "data race",
+     "aliases": [
+      "data race condition"
+     ]
+    },
+    {
+     "name": "lost wakeup",
+     "aliases": [
+      "lost wake-up",
+      "missed wakeup",
+      "lost wakeup problem"
+     ]
+    },
+    {
+     "name": "atomicity violation",
+     "aliases": [
+      "atomicity bug"
+     ]
+    },
+    {
+     "name": "order violation",
+     "aliases": [
+      "ordering violation"
+     ]
+    },
+    {
+     "name": "lock order inversion",
+     "aliases": [
+      "lock inversion",
+      "ABBA deadlock",
+      "AB-BA deadlock"
+     ]
+    },
+    {
+     "name": "starvation",
+     "aliases": [
+      "resource starvation",
+      "thread starvation"
+     ]
+    },
+    {
+     "name": "thundering herd",
+     "aliases": [
+      "thundering herd problem"
+     ]
+    },
+    {
+     "name": "goroutine leak",
+     "aliases": [
+      "leaked goroutine",
+      "thread leak"
+     ]
+    },
+    {
+     "name": "missing memory barrier",
+     "aliases": [
+      "memory ordering bug",
+      "missing barrier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency (computing)",
+     "path": "",
+     "why": "articles on concurrency problems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/557.html",
+     "path": "",
+     "why": "CWE concurrency issues category"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/Documentation/locking",
+     "path": "",
+     "why": "kernel locking docs name lock defects"
+    }
+   ]
+  },
+  {
+   "kind": "Sanitizer-reported undefined behaviour and memory errors",
+   "why": "These defect names live in compiler and sanitizer documentation, which an encyclopedia category does not index.",
+   "answers": [
+    {
+     "name": "heap buffer overflow",
+     "aliases": [
+      "heap overflow",
+      "heap-buffer-overflow"
+     ]
+    },
+    {
+     "name": "stack buffer overflow",
+     "aliases": [
+      "stack-buffer-overflow",
+      "stack smashing"
+     ]
+    },
+    {
+     "name": "use after return",
+     "aliases": [
+      "stack-use-after-return",
+      "use-after-return"
+     ]
+    },
+    {
+     "name": "use after scope",
+     "aliases": [
+      "stack-use-after-scope",
+      "use-after-scope"
+     ]
+    },
+    {
+     "name": "invalid free",
+     "aliases": [
+      "bad free",
+      "freeing invalid pointer"
+     ]
+    },
+    {
+     "name": "alloc-dealloc mismatch",
+     "aliases": [
+      "mismatched free",
+      "new/delete mismatch"
+     ]
+    },
+    {
+     "name": "signed integer overflow",
+     "aliases": [
+      "signed overflow"
+     ]
+    },
+    {
+     "name": "misaligned pointer",
+     "aliases": [
+      "unaligned access",
+      "misaligned access"
+     ]
+    },
+    {
+     "name": "static initialization order fiasco",
+     "aliases": [
+      "initialization order bug",
+      "static init order fiasco"
+     ]
+    },
+    {
+     "name": "strict aliasing violation",
+     "aliases": [
+      "aliasing violation",
+      "type punning bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm/clang/docs/AddressSanitizer.rst",
+     "path": "",
+     "why": "lists the memory errors detected"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/clang/docs/UndefinedBehaviorSanitizer.rst",
+     "path": "",
+     "why": "lists undefined behaviour checks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/google/sanitizers/wiki/AddressSanitizer",
+     "path": "",
+     "why": "index of error kinds with examples"
+    }
+   ]
+  },
+  {
+   "kind": "Hacker folklore bug names",
+   "why": "Jargon and programmer slang is recorded in hacker dictionaries and forums, mostly without separate Wikipedia articles.",
+   "answers": [
+    {
+     "name": "fencepost error",
+     "aliases": [
+      "fence post error",
+      "fencepost",
+      "lamp-post error"
+     ]
+    },
+    {
+     "name": "fandango on core",
+     "aliases": [
+      "core fandango"
+     ]
+    },
+    {
+     "name": "aliasing bug",
+     "aliases": [
+      "stale pointer bug"
+     ]
+    },
+    {
+     "name": "memory smash",
+     "aliases": [
+      "smash the stack",
+      "memory stomp"
+     ]
+    },
+    {
+     "name": "precedence lossage",
+     "aliases": [
+      "precedence loss"
+     ]
+    },
+    {
+     "name": "overrun screw",
+     "aliases": [
+      "overrun"
+     ]
+    },
+    {
+     "name": "higgs-bugson",
+     "aliases": [
+      "higgs bugson"
+     ]
+    },
+    {
+     "name": "obi-wan error",
+     "aliases": [
+      "obi wan error",
+      "off-by-one-kenobi"
+     ]
+    },
+    {
+     "name": "secondary damage",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File entries for bug slang"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC bug and programming entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://blog.codinghorror.com/new-programming-jargon/",
+     "path": "",
+     "why": "list of newer programmer slang including bug names"
+    }
+   ]
+  },
+  {
+   "kind": "Numeric and floating-point defects",
+   "why": "Wikipedia files these under numerical analysis and computer arithmetic, not under software bugs.",
+   "answers": [
+    {
+     "name": "rounding error",
+     "aliases": [
+      "round-off error",
+      "roundoff error"
+     ]
+    },
+    {
+     "name": "catastrophic cancellation",
+     "aliases": [
+      "loss of significance",
+      "cancellation error"
+     ]
+    },
+    {
+     "name": "floating-point comparison",
+     "aliases": [
+      "float equality bug",
+      "floating point equality"
+     ]
+    },
+    {
+     "name": "precision loss",
+     "aliases": [
+      "loss of precision",
+      "floating point error"
+     ]
+    },
+    {
+     "name": "integer truncation",
+     "aliases": [
+      "truncation error",
+      "numeric truncation"
+     ]
+    },
+    {
+     "name": "sign extension error",
+     "aliases": [
+      "sign extension bug",
+      "unexpected sign extension"
+     ]
+    },
+    {
+     "name": "signedness bug",
+     "aliases": [
+      "signed/unsigned mismatch",
+      "signedness error"
+     ]
+    },
+    {
+     "name": "arithmetic underflow",
+     "aliases": [
+      "floating point underflow",
+      "float underflow"
+     ]
+    },
+    {
+     "name": "NaN propagation",
+     "aliases": [
+      "NaN poisoning",
+      "NaN bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/189.html",
+     "path": "",
+     "why": "CWE numeric errors category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Numerical analysis",
+     "path": "",
+     "why": "articles on cancellation and round-off"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic",
+     "path": "",
+     "why": "articles on overflow, underflow and precision"
+    }
+   ]
+  },
+  {
+   "kind": "Date, time and text-encoding defects",
+   "why": "The category favours famous rollover events, while everyday calendar and encoding defects sit in calendar, Unicode or developer-list pages.",
+   "answers": [
+    {
+     "name": "leap year bug",
+     "aliases": [
+      "leap year problem",
+      "leap day bug"
+     ]
+    },
+    {
+     "name": "leap second bug",
+     "aliases": [
+      "leap second problem"
+     ]
+    },
+    {
+     "name": "time zone bug",
+     "aliases": [
+      "timezone bug",
+      "timezone error"
+     ]
+    },
+    {
+     "name": "daylight saving time bug",
+     "aliases": [
+      "DST bug",
+      "daylight savings bug"
+     ]
+    },
+    {
+     "name": "GPS week rollover",
+     "aliases": [
+      "GPS week number rollover",
+      "GPS rollover"
+     ]
+    },
+    {
+     "name": "mojibake",
+     "aliases": [
+      "garbled text",
+      "character encoding bug"
+     ]
+    },
+    {
+     "name": "double encoding",
+     "aliases": [
+      "double-encoding",
+      "double escaping"
+     ]
+    },
+    {
+     "name": "endianness bug",
+     "aliases": [
+      "byte order bug",
+      "endian bug",
+      "NUXI problem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "enumerates date and time defects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Character encoding",
+     "path": "",
+     "why": "articles on encoding failures such as mojibake"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "NUXI problem and byte-order entries"
+    }
+   ]
+  },
+  {
+   "kind": "Web, database and distributed-system defects",
+   "why": "These come from framework docs, database texts and engineering blogs, and are named at application level rather than as classic software bugs.",
+   "answers": [
+    {
+     "name": "N+1 query",
+     "aliases": [
+      "N+1 problem",
+      "N+1 select problem",
+      "n plus one"
+     ]
+    },
+    {
+     "name": "stale closure",
+     "aliases": [
+      "stale closure bug"
+     ]
+    },
+    {
+     "name": "hydration mismatch",
+     "aliases": [
+      "hydration error"
+     ]
+    },
+    {
+     "name": "cache stampede",
+     "aliases": [
+      "dogpiling",
+      "dog-pile effect"
+     ]
+    },
+    {
+     "name": "dirty read",
+     "aliases": [
+      "uncommitted read"
+     ]
+    },
+    {
+     "name": "lost update",
+     "aliases": [
+      "lost update problem"
+     ]
+    },
+    {
+     "name": "write skew",
+     "aliases": [
+      "write skew anomaly"
+     ]
+    },
+    {
+     "name": "phantom read",
+     "aliases": [
+      "phantom"
+     ]
+    },
+    {
+     "name": "split brain",
+     "aliases": [
+      "split-brain"
+     ]
+    },
+    {
+     "name": "connection leak",
+     "aliases": [
+      "connection pool leak",
+      "resource leak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/doc/src/sgml/mvcc.sgml",
+     "path": "",
+     "why": "defines the transaction anomalies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+     "path": "",
+     "why": "lists read phenomena"
+    },
+    {
+     "kind": "github",
+     "ref": "danluu/post-mortems",
+     "path": "README.md",
+     "why": "outage causes grouped by defect kind"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware and low-level data-corruption defects",
+   "why": "Hardware fault patterns are filed under computer memory, storage or processor topics rather than software bugs.",
+   "answers": [
+    {
+     "name": "soft error",
+     "aliases": [
+      "single event upset",
+      "SEU"
+     ]
+    },
+    {
+     "name": "rowhammer",
+     "aliases": [
+      "row hammer"
+     ]
+    },
+    {
+     "name": "bit rot",
+     "aliases": [
+      "data degradation",
+      "data rot",
+      "bitrot"
+     ]
+    },
+    {
+     "name": "silent data corruption",
+     "aliases": [
+      "SDC",
+      "silent corruption"
+     ]
+    },
+    {
+     "name": "metastability",
+     "aliases": [
+      "metastable state"
+     ]
+    },
+    {
+     "name": "stuck-at fault",
+     "aliases": [
+      "stuck bit",
+      "stuck at fault"
+     ]
+    },
+    {
+     "name": "glitch",
+     "aliases": [
+      "hardware glitch"
+     ]
+    },
+    {
+     "name": "write hole",
+     "aliases": [
+      "RAID write hole",
+      "RAID 5 write hole"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory",
+     "path": "",
+     "why": "articles on memory fault patterns"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Data quality",
+     "path": "",
+     "why": "articles on data corruption and degradation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/1194.html",
+     "path": "",
+     "why": "CWE hardware design view"
+    }
+   ]
+  }
+ ]
+}

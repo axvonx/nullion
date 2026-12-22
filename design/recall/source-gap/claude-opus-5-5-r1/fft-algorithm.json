@@ -1,0 +1,423 @@
+{
+ "cid": "fft-algorithm",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "finite-field and fast-multiplication FFTs",
+   "why": "FFTW and the code trees hold only complex floating-point FFTs, and the number-theory wiki category is broad and ships no bignum or coding-theory FFT names.",
+   "answers": [
+    {
+     "name": "Fermat number transform",
+     "aliases": [
+      "FNT"
+     ]
+    },
+    {
+     "name": "Mersenne number transform",
+     "aliases": [
+      "MNT"
+     ]
+    },
+    {
+     "name": "Fürer's algorithm",
+     "aliases": [
+      "Furer's algorithm"
+     ]
+    },
+    {
+     "name": "Harvey-van der Hoeven algorithm",
+     "aliases": [
+      "Harvey–van der Hoeven multiplication"
+     ]
+    },
+    {
+     "name": "Truncated Fourier transform",
+     "aliases": [
+      "TFT",
+      "truncated FFT"
+     ]
+    },
+    {
+     "name": "Additive FFT",
+     "aliases": [
+      "Gao-Mateer additive FFT"
+     ]
+    },
+    {
+     "name": "Cantor's additive FFT",
+     "aliases": [
+      "Cantor FFT"
+     ]
+    },
+    {
+     "name": "Pollard's finite-field FFT",
+     "aliases": [
+      "Pollard FFT"
+     ]
+    },
+    {
+     "name": "Schönhage-Strassen algorithm",
+     "aliases": [
+      "Schonhage-Strassen",
+      "SSA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic algorithms",
+     "path": "",
+     "why": "lists bignum multiplication FFTs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Discrete_Fourier_transform_over_a_ring",
+     "path": "",
+     "why": "names NTT, Fermat and Mersenne transforms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "algorithm list with multiplication FFTs"
+    }
+   ]
+  },
+  {
+   "kind": "sparse and sublinear FFTs",
+   "why": "These names come from research of the 2010s onward, after the library and kernel code was written, and no library tree or category lists them.",
+   "answers": [
+    {
+     "name": "Sparse fast Fourier transform",
+     "aliases": [
+      "sFFT",
+      "sparse FFT"
+     ]
+    },
+    {
+     "name": "FFAST",
+     "aliases": [
+      "Fast Fourier Aliasing-based Sparse Transform"
+     ]
+    },
+    {
+     "name": "R-FFAST",
+     "aliases": [
+      "robust FFAST"
+     ]
+    },
+    {
+     "name": "AAFFT",
+     "aliases": [
+      "Ann Arbor FFT"
+     ]
+    },
+    {
+     "name": "Nearly optimal sparse Fourier transform",
+     "aliases": [
+      "sFFT 2.0",
+      "sFFT-2"
+     ]
+    },
+    {
+     "name": "Sparse Fourier transform",
+     "aliases": [
+      "SFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://groups.csail.mit.edu/netmit/sFFT/",
+     "path": "",
+     "why": "MIT sFFT project, papers and variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sparse_Fourier_transform",
+     "path": "",
+     "why": "surveys the named sparse FFT algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "non-uniform and fractional FFTs",
+   "why": "FFTW's dft and rdft dirs cover equispaced grids only, so NUFFT families from imaging and physics libraries never appear.",
+   "answers": [
+    {
+     "name": "Non-uniform fast Fourier transform",
+     "aliases": [
+      "NUFFT",
+      "NFFT"
+     ]
+    },
+    {
+     "name": "Dutt-Rokhlin algorithm",
+     "aliases": [
+      "Dutt–Rokhlin NUFFT"
+     ]
+    },
+    {
+     "name": "Greengard-Lee NUFFT",
+     "aliases": [
+      "accelerated NUFFT"
+     ]
+    },
+    {
+     "name": "Fractional fast Fourier transform",
+     "aliases": [
+      "fractional FFT",
+      "FRFT"
+     ]
+    },
+    {
+     "name": "Gridding algorithm",
+     "aliases": [
+      "Kaiser-Bessel gridding"
+     ]
+    },
+    {
+     "name": "Exponential of semicircle NUFFT",
+     "aliases": [
+      "ES kernel NUFFT",
+      "FINUFFT algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-uniform_discrete_Fourier_transform",
+     "path": "",
+     "why": "names the NUFFT algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "flatironinstitute/finufft",
+     "path": "docs",
+     "why": "docs cite the NUFFT algorithm lineage"
+    },
+    {
+     "kind": "github",
+     "ref": "NFFT/nfft",
+     "path": "README.md",
+     "why": "NFFT family and its variants"
+    }
+   ]
+  },
+  {
+   "kind": "parallel and memory-hierarchy formulations",
+   "why": "These are named after the people who wrote them or by data-flow shape in the HPC literature, not as FFTW source file names or wiki category pages.",
+   "answers": [
+    {
+     "name": "Gentleman-Sande FFT",
+     "aliases": [
+      "Sande-Tukey FFT"
+     ]
+    },
+    {
+     "name": "Pease FFT",
+     "aliases": [
+      "Pease algorithm"
+     ]
+    },
+    {
+     "name": "Stockham autosort FFT",
+     "aliases": [
+      "Stockham FFT"
+     ]
+    },
+    {
+     "name": "Bailey's four-step FFT",
+     "aliases": [
+      "four-step FFT"
+     ]
+    },
+    {
+     "name": "Six-step FFT",
+     "aliases": [
+      "Bailey six-step"
+     ]
+    },
+    {
+     "name": "Cache-oblivious FFT",
+     "aliases": [
+      "Frigo cache-oblivious FFT"
+     ]
+    },
+    {
+     "name": "Singleton's mixed-radix FFT",
+     "aliases": [
+      "Singleton FFT"
+     ]
+    },
+    {
+     "name": "Korn-Lambiotte FFT",
+     "aliases": [
+      "Korn–Lambiotte algorithm"
+     ]
+    },
+    {
+     "name": "Transpose algorithm",
+     "aliases": [
+      "transpose FFT"
+     ]
+    },
+    {
+     "name": "Binary-exchange algorithm",
+     "aliases": [
+      "binary exchange FFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+     "path": "",
+     "why": "lists Stockham, Pease, Gentleman-Sande, four-step, six-step"
+    },
+    {
+     "kind": "github",
+     "ref": "FFTW/fftw3",
+     "path": "doc",
+     "why": "FFTW docs and references name these forms"
+    }
+   ]
+  },
+  {
+   "kind": "arithmetic-count and hardware-friendly radix variants",
+   "why": "These come from signal-processing papers and VLSI work, and FFTW's directory names do not carry them.",
+   "answers": [
+    {
+     "name": "Tangent FFT",
+     "aliases": [
+      "Bernstein tangent FFT"
+     ]
+    },
+    {
+     "name": "Modified split-radix FFT",
+     "aliases": [
+      "Johnson-Frigo split-radix"
+     ]
+    },
+    {
+     "name": "Conjugate-pair split-radix FFT",
+     "aliases": [
+      "conjugate-pair FFT"
+     ]
+    },
+    {
+     "name": "Radix-2^2 FFT",
+     "aliases": [
+      "radix-2 squared",
+      "R2²"
+     ]
+    },
+    {
+     "name": "Radix-2^3 FFT",
+     "aliases": [
+      "radix-2 cubed"
+     ]
+    },
+    {
+     "name": "Duhamel-Hollmann algorithm",
+     "aliases": [
+      "split-radix FFT"
+     ]
+    },
+    {
+     "name": "Sorensen real-valued split-radix FFT",
+     "aliases": [
+      "Sorensen real FFT"
+     ]
+    },
+    {
+     "name": "Bergland real FFT",
+     "aliases": [
+      "Bergland algorithm"
+     ]
+    },
+    {
+     "name": "Recursive cyclotomic factorization",
+     "aliases": [
+      "Martens algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Split-radix_FFT_algorithm",
+     "path": "",
+     "why": "names split-radix variants and arithmetic counts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+     "path": "",
+     "why": "algorithms section names these variants"
+    }
+   ]
+  },
+  {
+   "kind": "historical pre-1965 and early FFTs",
+   "why": "The code trees and library sources hold only modern implementations, and the older algorithms survive only in history-of-FFT papers.",
+   "answers": [
+    {
+     "name": "Gauss's FFT",
+     "aliases": [
+      "Gauss algorithm 1805"
+     ]
+    },
+    {
+     "name": "Danielson-Lanczos algorithm",
+     "aliases": [
+      "Danielson–Lanczos lemma"
+     ]
+    },
+    {
+     "name": "Runge-König algorithm",
+     "aliases": [
+      "Runge–König"
+     ]
+    },
+    {
+     "name": "Good's algorithm",
+     "aliases": [
+      "Good 1958 FFT"
+     ]
+    },
+    {
+     "name": "Thomas algorithm (FFT)",
+     "aliases": [
+      "Thomas prime-factor"
+     ]
+    },
+    {
+     "name": "Yavne's algorithm",
+     "aliases": [
+      "Yavne 1968"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+     "path": "",
+     "why": "history section names the early algorithms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+     "path": "",
+     "why": "history credits Gauss and Danielson-Lanczos"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "cid": "typeface",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "Commercial retail faces from contemporary foundries",
+   "why": "These are paid, closed-licence families sold directly by their foundries, so no package registry ships them, and most are too recent or niche to have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Söhne",
+     "aliases": [
+      "Soehne",
+      "Sohne"
+     ]
+    },
+    {
+     "name": "Graphik",
+     "aliases": []
+    },
+    {
+     "name": "Tiempos",
+     "aliases": [
+      "Tiempos Text",
+      "Tiempos Headline"
+     ]
+    },
+    {
+     "name": "GT Walsheim",
+     "aliases": [
+      "Walsheim"
+     ]
+    },
+    {
+     "name": "GT America",
+     "aliases": []
+    },
+    {
+     "name": "Canela",
+     "aliases": []
+    },
+    {
+     "name": "Publico",
+     "aliases": []
+    },
+    {
+     "name": "Founders Grotesk",
+     "aliases": []
+    },
+    {
+     "name": "Circular",
+     "aliases": [
+      "LL Circular",
+      "Circular Std"
+     ]
+    },
+    {
+     "name": "Neue Haas Unica",
+     "aliases": [
+      "Unica"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://klim.co.nz/fonts/",
+     "path": "",
+     "why": "Klim catalogue: Söhne, Tiempos, Founders Grotesk"
+    },
+    {
+     "kind": "url",
+     "ref": "https://commercialtype.com/catalog",
+     "path": "",
+     "why": "Commercial Type catalogue: Graphik, Publico, Canela"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.grillitype.com/typefaces",
+     "path": "",
+     "why": "Grilli Type catalogue: GT America, GT Walsheim"
+    }
+   ]
+  },
+  {
+   "kind": "Corporate and brand custom typefaces",
+   "why": "These are proprietary faces made for one company and usually not sold or packaged, so no registry lists them and the Wikipedia categories in the plan don't cover corporate typefaces.",
+   "answers": [
+    {
+     "name": "Google Sans",
+     "aliases": [
+      "Product Sans"
+     ]
+    },
+    {
+     "name": "Netflix Sans",
+     "aliases": []
+    },
+    {
+     "name": "Airbnb Cereal",
+     "aliases": [
+      "Cereal"
+     ]
+    },
+    {
+     "name": "Uber Move",
+     "aliases": []
+    },
+    {
+     "name": "YouTube Sans",
+     "aliases": []
+    },
+    {
+     "name": "SamsungOne",
+     "aliases": [
+      "Samsung One",
+      "Samsung Sans"
+     ]
+    },
+    {
+     "name": "Amazon Ember",
+     "aliases": [
+      "Ember"
+     ]
+    },
+    {
+     "name": "Intel Clear",
+     "aliases": []
+    },
+    {
+     "name": "Sharp Grotesk",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Corporate typefaces",
+     "path": "",
+     "why": "enumerates brand-commissioned faces"
+    },
+    {
+     "kind": "url",
+     "ref": "https://fontsinuse.com/",
+     "path": "",
+     "why": "documents brand typefaces by name"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary CJK, Indic and other non-Latin system fonts",
+   "why": "These ship only inside Windows or macOS, and the Latin-centred Wikipedia categories in the plan skip most of them.",
+   "answers": [
+    {
+     "name": "SimSun",
+     "aliases": [
+      "宋体",
+      "Song"
+     ]
+    },
+    {
+     "name": "Microsoft YaHei",
+     "aliases": [
+      "微软雅黑",
+      "YaHei"
+     ]
+    },
+    {
+     "name": "MS Gothic",
+     "aliases": [
+      "MS ゴシック"
+     ]
+    },
+    {
+     "name": "MS Mincho",
+     "aliases": [
+      "MS 明朝"
+     ]
+    },
+    {
+     "name": "Meiryo",
+     "aliases": [
+      "メイリオ"
+     ]
+    },
+    {
+     "name": "Hiragino Sans",
+     "aliases": [
+      "Hiragino",
+      "Hiragino Kaku Gothic"
+     ]
+    },
+    {
+     "name": "PingFang",
+     "aliases": [
+      "PingFang SC",
+      "苹方"
+     ]
+    },
+    {
+     "name": "Malgun Gothic",
+     "aliases": [
+      "맑은 고딕"
+     ]
+    },
+    {
+     "name": "Gulim",
+     "aliases": [
+      "굴림"
+     ]
+    },
+    {
+     "name": "Mangal",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+     "path": "",
+     "why": "full Windows bundled font list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:CJK typefaces",
+     "path": "",
+     "why": "Chinese, Japanese and Korean faces"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and indie coding fonts",
+   "why": "These are paid or self-distributed programming faces that Homebrew, Debian and Google Fonts can't redistribute.",
+   "answers": [
+    {
+     "name": "Operator Mono",
+     "aliases": []
+    },
+    {
+     "name": "Dank Mono",
+     "aliases": []
+    },
+    {
+     "name": "PragmataPro",
+     "aliases": [
+      "Pragmata Pro"
+     ]
+    },
+    {
+     "name": "Berkeley Mono",
+     "aliases": []
+    },
+    {
+     "name": "MonoLisa",
+     "aliases": [
+      "Mono Lisa"
+     ]
+    },
+    {
+     "name": "Input",
+     "aliases": [
+      "Input Mono"
+     ]
+    },
+    {
+     "name": "Comic Code",
+     "aliases": []
+    },
+    {
+     "name": "Cartograph CF",
+     "aliases": [
+      "Cartograph"
+     ]
+    },
+    {
+     "name": "Gintronic",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "braver/programmingfonts",
+     "path": "",
+     "why": "catalogue of programming fonts, including commercial ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.programmingfonts.org/",
+     "path": "",
+     "why": "browsable list of coding faces"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy OS and retro-computer bitmap fonts",
+   "why": "These are system bitmap faces from DOS, Windows 3.x, Amiga and classic Mac OS, so no modern registry packages them, and the Wikipedia categories in the plan don't include bitmap fonts.",
+   "answers": [
+    {
+     "name": "Topaz",
+     "aliases": [
+      "Amiga Topaz"
+     ]
+    },
+    {
+     "name": "Fixedsys",
+     "aliases": [
+      "Fixedsys Excelsior"
+     ]
+    },
+    {
+     "name": "MS Sans Serif",
+     "aliases": [
+      "Microsoft Sans Serif"
+     ]
+    },
+    {
+     "name": "Terminal",
+     "aliases": [
+      "Windows Terminal font"
+     ]
+    },
+    {
+     "name": "Charcoal",
+     "aliases": []
+    },
+    {
+     "name": "IBM VGA",
+     "aliases": [
+      "VGA 8x16",
+      "IBM VGA 8x16"
+     ]
+    },
+    {
+     "name": "Dina",
+     "aliases": []
+    },
+    {
+     "name": "Tamsyn",
+     "aliases": []
+    },
+    {
+     "name": "ProggyClean",
+     "aliases": [
+      "Proggy",
+      "Proggy Clean"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://int10h.org/oldschool-pc-fonts/fontlist/",
+     "path": "",
+     "why": "enumerates IBM PC and DOS-era bitmap fonts"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cool-retro-term",
+     "path": "app/qml/fonts",
+     "why": "ships retro terminal faces"
+    },
+    {
+     "kind": "github",
+     "ref": "Tecate/bitmap-fonts",
+     "path": "bitmap",
+     "why": "collection of bitmap font families"
+    }
+   ]
+  },
+  {
+   "kind": "Libre faces from independent foundries outside Google Fonts",
+   "why": "These are recent OFL faces published only on the foundries' own sites, never submitted to Google Fonts or packaged for Homebrew or Debian.",
+   "answers": [
+    {
+     "name": "Le Murmure",
+     "aliases": []
+    },
+    {
+     "name": "Basteleur",
+     "aliases": []
+    },
+    {
+     "name": "Ouroboros",
+     "aliases": []
+    },
+    {
+     "name": "Karrik",
+     "aliases": []
+    },
+    {
+     "name": "Terminal Grotesque",
+     "aliases": []
+    },
+    {
+     "name": "Avara",
+     "aliases": []
+    },
+    {
+     "name": "Compagnon",
+     "aliases": []
+    },
+    {
+     "name": "Fluxisch Else",
+     "aliases": []
+    },
+    {
+     "name": "Happy Times at the IKOB",
+     "aliases": [
+      "Happy Times"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://velvetyne.fr/fonts/",
+     "path": "",
+     "why": "Velvetyne libre font catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.collletttivo.it/typefaces",
+     "path": "",
+     "why": "Collletttivo libre font catalogue"
+    }
+   ]
+  },
+  {
+   "kind": "Freeware fan and entertainment display fonts",
+   "why": "These are hobbyist freeware faces from download sites like DaFont, with unclear licences that keep them out of registries and no Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Pricedown",
+     "aliases": []
+    },
+    {
+     "name": "Aniron",
+     "aliases": []
+    },
+    {
+     "name": "Ringbearer",
+     "aliases": []
+    },
+    {
+     "name": "Star Jedi",
+     "aliases": []
+    },
+    {
+     "name": "Waltograph",
+     "aliases": []
+    },
+    {
+     "name": "Harry P",
+     "aliases": []
+    },
+    {
+     "name": "Minecraftia",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.dafont.com/top.php",
+     "path": "",
+     "why": "most-downloaded freeware fonts"
+    }
+   ]
+  }
+ ]
+}

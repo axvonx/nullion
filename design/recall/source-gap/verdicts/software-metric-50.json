@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Hotspot",
+  "member": false,
+  "unsure": false,
+  "name": "Hotspot",
+  "tier": "heisenbug",
+  "why": "A named analysis concept (churn combined with complexity), not a single defined quantitative measure."
+ },
+ {
+  "guess": "All-uses coverage",
+  "member": true,
+  "unsure": false,
+  "name": "All-uses coverage",
+  "tier": "heisenbug",
+  "why": "A dataflow test-coverage criterion from Rapps and Weyuker's work."
+ },
+ {
+  "guess": "Multiple condition coverage",
+  "member": true,
+  "unsure": false,
+  "name": "Multiple condition coverage",
+  "tier": "race",
+  "why": "A named branch-logic coverage criterion in testing literature and tools such as gcov and JaCoCo."
+ },
+ {
+  "guess": "Defect detection percentage",
+  "member": true,
+  "unsure": false,
+  "name": "Defect detection percentage",
+  "tier": "race",
+  "why": "A named quality metric measuring the share of defects caught before release."
+ },
+ {
+  "guess": "Region coverage",
+  "member": true,
+  "unsure": false,
+  "name": "Region coverage",
+  "tier": "race",
+  "why": "A named code coverage metric in LLVM's llvm-cov documentation."
+ },
+ {
+  "guess": "work item age",
+  "member": true,
+  "unsure": false,
+  "name": "Work item age",
+  "tier": "race",
+  "why": "A named flow metric in Kanban practice, popularised by Daniel Vacanti."
+ },
+ {
+  "guess": "probability of failure on demand",
+  "member": true,
+  "unsure": false,
+  "name": "Probability of failure on demand",
+  "tier": "race",
+  "why": "A named reliability measure (PFD) in IEC 61508 safety standards applied to software."
+ },
+ {
+  "guess": "loop coverage",
+  "member": false,
+  "unsure": true,
+  "name": "Loop coverage",
+  "tier": "race",
+  "why": "I cannot confirm it as a standard named metric; it may be a tool-specific term."
+ },
+ {
+  "guess": "parameter value coverage",
+  "member": true,
+  "unsure": false,
+  "name": "Parameter value coverage",
+  "tier": "heisenbug",
+  "why": "A named input-space coverage criterion in Ammann and Offutt's testing literature."
+ },
+ {
+  "guess": "instructions per cycle",
+  "member": false,
+  "unsure": false,
+  "name": "Instructions per cycle",
+  "tier": "heisenbug",
+  "why": "A CPU hardware performance counter, not a software engineering metric."
+ },
+ {
+  "guess": "cycles per instruction",
+  "member": false,
+  "unsure": false,
+  "name": "Cycles per instruction",
+  "tier": "heisenbug",
+  "why": "A CPU hardware performance counter, not a software engineering metric."
+ },
+ {
+  "guess": "cache miss rate",
+  "member": false,
+  "unsure": false,
+  "name": "Cache miss rate",
+  "tier": "heisenbug",
+  "why": "A hardware cache performance counter, not a software engineering metric."
+ },
+ {
+  "guess": "frames per second",
+  "member": false,
+  "unsure": false,
+  "name": "Frames per second",
+  "tier": "heisenbug",
+  "why": "A generic rate in the excluded FPS family, not a specific named software metric."
+ },
+ {
+  "guess": "frame time",
+  "member": false,
+  "unsure": false,
+  "name": "Frame time",
+  "tier": "heisenbug",
+  "why": "A generic rendering timing measure in the excluded FPS family, not a named software metric."
+ },
+ {
+  "guess": "round-trip time",
+  "member": false,
+  "unsure": false,
+  "name": "Round-trip time",
+  "tier": "heisenbug",
+  "why": "A generic network timing measure in the excluded ping family."
+ },
+ {
+  "guess": "jitter",
+  "member": false,
+  "unsure": false,
+  "name": "Jitter",
+  "tier": "heisenbug",
+  "why": "A generic network timing measure in the excluded ping family."
+ },
+ {
+  "guess": "packet loss rate",
+  "member": false,
+  "unsure": false,
+  "name": "Packet loss rate",
+  "tier": "heisenbug",
+  "why": "A generic networking measure, not a named software engineering metric."
+ },
+ {
+  "guess": "queries per second",
+  "member": true,
+  "unsure": false,
+  "name": "Queries per second",
+  "tier": "npe",
+  "why": "A named throughput metric used in industry benchmarking of databases and services."
+ },
+ {
+  "guess": "IOPS",
+  "member": true,
+  "unsure": false,
+  "name": "IOPS",
+  "tier": "race",
+  "why": "A named storage throughput metric standard in industry benchmarking such as fio."
+ },
+ {
+  "guess": "unadjusted function points",
+  "member": true,
+  "unsure": false,
+  "name": "Unadjusted function points",
+  "tier": "race",
+  "why": "A named sizing measure from Albrecht's function point method, defined in IFPUG literature."
+ },
+ {
+  "guess": "defect rejection ratio",
+  "member": false,
+  "unsure": true,
+  "name": "Defect rejection ratio",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as an established named metric."
+ },
+ {
+  "guess": "defect injection rate",
+  "member": true,
+  "unsure": false,
+  "name": "Defect injection rate",
+  "tier": "heisenbug",
+  "why": "A named process metric in Humphrey's Personal Software Process."
+ },
+ {
+  "guess": "phase containment effectiveness",
+  "member": true,
+  "unsure": false,
+  "name": "Phase containment effectiveness",
+  "tier": "heisenbug",
+  "why": "A named defect-containment metric in Humphrey's software quality work."
+ },
+ {
+  "guess": "schedule performance index",
+  "member": true,
+  "unsure": false,
+  "name": "Schedule performance index",
+  "tier": "race",
+  "why": "A named earned value management index (SPI) in PMBOK and software project management."
+ },
+ {
+  "guess": "cost performance index",
+  "member": true,
+  "unsure": false,
+  "name": "Cost performance index",
+  "tier": "race",
+  "why": "A named earned value management index (CPI) in PMBOK and software project management."
+ }
+]

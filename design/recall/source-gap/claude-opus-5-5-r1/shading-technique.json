@@ -1,0 +1,504 @@
+{
+ "cid": "shading-technique",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "real-time GI and reflection methods from industry talks",
+   "why": "Category:Global illumination algorithms lists mostly offline academic algorithms; game-industry methods presented at GDC/SIGGRAPH courses rarely get their own categorised articles.",
+   "answers": [
+    {
+     "name": "voxel cone tracing",
+     "aliases": [
+      "VXGI",
+      "voxel global illumination"
+     ]
+    },
+    {
+     "name": "light propagation volumes",
+     "aliases": [
+      "LPV"
+     ]
+    },
+    {
+     "name": "reflective shadow maps",
+     "aliases": [
+      "RSM"
+     ]
+    },
+    {
+     "name": "screen space reflections",
+     "aliases": [
+      "SSR",
+      "screen-space reflections"
+     ]
+    },
+    {
+     "name": "screen space global illumination",
+     "aliases": [
+      "SSGI"
+     ]
+    },
+    {
+     "name": "dynamic diffuse global illumination",
+     "aliases": [
+      "DDGI"
+     ]
+    },
+    {
+     "name": "ReSTIR",
+     "aliases": [
+      "reservoir-based spatiotemporal importance resampling"
+     ]
+    },
+    {
+     "name": "irradiance volumes",
+     "aliases": [
+      "irradiance probes",
+      "light probes"
+     ]
+    },
+    {
+     "name": "image-based lighting",
+     "aliases": [
+      "IBL"
+     ]
+    },
+    {
+     "name": "precomputed radiance transfer",
+     "aliases": [
+      "PRT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Global_illumination",
+     "path": "",
+     "why": "article lists real-time GI approaches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Image-based_lighting",
+     "path": "",
+     "why": "IBL and probe methods"
+    }
+   ]
+  },
+  {
+   "kind": "shadow mapping variants",
+   "why": "The categories hold shadow mapping and shadow volumes as single articles; the many filtered, cascaded and soft-shadow variants live inside those articles, not as members.",
+   "answers": [
+    {
+     "name": "percentage-closer filtering",
+     "aliases": [
+      "PCF"
+     ]
+    },
+    {
+     "name": "percentage-closer soft shadows",
+     "aliases": [
+      "PCSS"
+     ]
+    },
+    {
+     "name": "variance shadow maps",
+     "aliases": [
+      "VSM",
+      "variance shadow mapping"
+     ]
+    },
+    {
+     "name": "exponential shadow maps",
+     "aliases": [
+      "ESM"
+     ]
+    },
+    {
+     "name": "cascaded shadow maps",
+     "aliases": [
+      "CSM",
+      "parallel-split shadow maps",
+      "PSSM"
+     ]
+    },
+    {
+     "name": "moment shadow mapping",
+     "aliases": [
+      "MSM"
+     ]
+    },
+    {
+     "name": "contact shadows",
+     "aliases": [
+      "screen-space shadows"
+     ]
+    },
+    {
+     "name": "perspective shadow maps",
+     "aliases": [
+      "PSM"
+     ]
+    },
+    {
+     "name": "ray-traced shadows",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shadow_mapping",
+     "path": "",
+     "why": "lists shadow map variants and filtering methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Soft_shadows",
+     "path": "",
+     "why": "soft-shadow techniques"
+    }
+   ]
+  },
+  {
+   "kind": "microfacet and empirical BRDF models",
+   "why": "Category:Shading holds a few named reflectance-model articles, but most BRDFs and distribution terms only appear in the BRDF and specular-highlight articles.",
+   "answers": [
+    {
+     "name": "GGX",
+     "aliases": [
+      "Trowbridge-Reitz",
+      "GGX distribution"
+     ]
+    },
+    {
+     "name": "Beckmann distribution",
+     "aliases": [
+      "Beckmann model"
+     ]
+    },
+    {
+     "name": "Ward model",
+     "aliases": [
+      "Ward anisotropic BRDF"
+     ]
+    },
+    {
+     "name": "Ashikhmin-Shirley model",
+     "aliases": [
+      "Ashikhmin-Shirley BRDF"
+     ]
+    },
+    {
+     "name": "Disney principled BRDF",
+     "aliases": [
+      "Disney BRDF",
+      "principled BSDF"
+     ]
+    },
+    {
+     "name": "Schlick's approximation",
+     "aliases": [
+      "Schlick Fresnel"
+     ]
+    },
+    {
+     "name": "Lambertian reflectance",
+     "aliases": [
+      "Lambert shading",
+      "Lambertian shading"
+     ]
+    },
+    {
+     "name": "Torrance-Sparrow model",
+     "aliases": []
+    },
+    {
+     "name": "Hapke model",
+     "aliases": [
+      "Hapke BRDF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+     "path": "",
+     "why": "section lists BRDF models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Specular_highlight",
+     "path": "",
+     "why": "lists microfacet distributions"
+    }
+   ]
+  },
+  {
+   "kind": "screen-space ambient occlusion variants",
+   "why": "Vendor and engine AO methods (NVIDIA, Crytek, Activision) are documented inside the SSAO article rather than as categorised pages.",
+   "answers": [
+    {
+     "name": "screen space ambient occlusion",
+     "aliases": [
+      "SSAO"
+     ]
+    },
+    {
+     "name": "horizon-based ambient occlusion",
+     "aliases": [
+      "HBAO",
+      "HBAO+"
+     ]
+    },
+    {
+     "name": "ground-truth ambient occlusion",
+     "aliases": [
+      "GTAO"
+     ]
+    },
+    {
+     "name": "screen space directional occlusion",
+     "aliases": [
+      "SSDO"
+     ]
+    },
+    {
+     "name": "voxel ambient occlusion",
+     "aliases": [
+      "VXAO"
+     ]
+    },
+    {
+     "name": "multi-resolution screen-space ambient occlusion",
+     "aliases": [
+      "MSSAO"
+     ]
+    },
+    {
+     "name": "scalable ambient obscurance",
+     "aliases": [
+      "SAO"
+     ]
+    },
+    {
+     "name": "ray-traced ambient occlusion",
+     "aliases": [
+      "RTAO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Screen_space_ambient_occlusion",
+     "path": "",
+     "why": "lists SSAO variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ambient_occlusion",
+     "path": "",
+     "why": "AO method overview"
+    }
+   ]
+  },
+  {
+   "kind": "forward and deferred pipeline variants",
+   "why": "Pipeline organisation schemes are named in engine talks and vendor docs; Wikipedia covers deferred shading but few siblings.",
+   "answers": [
+    {
+     "name": "forward+",
+     "aliases": [
+      "forward plus",
+      "tiled forward shading"
+     ]
+    },
+    {
+     "name": "tiled deferred shading",
+     "aliases": [
+      "tiled shading"
+     ]
+    },
+    {
+     "name": "deferred lighting",
+     "aliases": [
+      "light pre-pass",
+      "light prepass rendering"
+     ]
+    },
+    {
+     "name": "texture-space shading",
+     "aliases": [
+      "TSS",
+      "object-space shading"
+     ]
+    },
+    {
+     "name": "variable-rate shading",
+     "aliases": [
+      "VRS"
+     ]
+    },
+    {
+     "name": "decoupled shading",
+     "aliases": []
+    },
+    {
+     "name": "forward rendering",
+     "aliases": [
+      "forward shading"
+     ]
+    },
+    {
+     "name": "inferred lighting",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deferred_shading",
+     "path": "",
+     "why": "describes deferred variants and alternatives"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Variable-rate_shading",
+     "path": "",
+     "why": "VRS and related schemes"
+    }
+   ]
+  },
+  {
+   "kind": "non-photorealistic shading models",
+   "why": "Stylised shading is categorised under non-photorealistic rendering, not Shading, so only cel shading reaches the bank.",
+   "answers": [
+    {
+     "name": "Gooch shading",
+     "aliases": [
+      "Gooch tone shading",
+      "cool-to-warm shading"
+     ]
+    },
+    {
+     "name": "hatching",
+     "aliases": [
+      "real-time hatching",
+      "cross-hatching"
+     ]
+    },
+    {
+     "name": "X-Toon",
+     "aliases": [
+      "extended toon shading"
+     ]
+    },
+    {
+     "name": "MatCap",
+     "aliases": [
+      "lit sphere",
+      "material capture"
+     ]
+    },
+    {
+     "name": "rim lighting",
+     "aliases": [
+      "Fresnel rim",
+      "rim shading"
+     ]
+    },
+    {
+     "name": "stippling",
+     "aliases": [
+      "stipple rendering"
+     ]
+    },
+    {
+     "name": "half-Lambert",
+     "aliases": [
+      "wrapped diffuse",
+      "wrap lighting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-photorealistic rendering",
+     "path": "",
+     "why": "NPR techniques"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-photorealistic_rendering",
+     "path": "",
+     "why": "lists NPR shading methods"
+    }
+   ]
+  },
+  {
+   "kind": "hair, skin and cloth material shading",
+   "why": "Specialised character-material models come from SIGGRAPH papers and are rarely standalone categorised articles.",
+   "answers": [
+    {
+     "name": "Kajiya-Kay model",
+     "aliases": [
+      "Kajiya-Kay hair shading"
+     ]
+    },
+    {
+     "name": "Marschner hair model",
+     "aliases": [
+      "Marschner model"
+     ]
+    },
+    {
+     "name": "texture-space diffusion",
+     "aliases": []
+    },
+    {
+     "name": "screen-space subsurface scattering",
+     "aliases": [
+      "SSSSS",
+      "separable subsurface scattering"
+     ]
+    },
+    {
+     "name": "pre-integrated skin shading",
+     "aliases": []
+    },
+    {
+     "name": "Charlie sheen",
+     "aliases": [
+      "sheen BRDF",
+      "velvet shading"
+     ]
+    },
+    {
+     "name": "dipole approximation",
+     "aliases": [
+      "Jensen dipole",
+      "BSSRDF dipole"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Subsurface_scattering",
+     "path": "",
+     "why": "lists SSS rendering methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function",
+     "path": "",
+     "why": "BSSRDF and related models"
+    }
+   ]
+  }
+ ]
+}

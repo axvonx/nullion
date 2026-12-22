@@ -1,0 +1,472 @@
+{
+ "cid": "penetration-testing-tool",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "C2 and red-team implant frameworks",
+   "why": "Commercial and post-2015 command-and-control frameworks are rarely in the Wikipedia security-testing category and do not match head words like scanner or cracker.",
+   "answers": [
+    {
+     "name": "Cobalt Strike",
+     "aliases": [
+      "cobaltstrike",
+      "CS"
+     ]
+    },
+    {
+     "name": "Havoc",
+     "aliases": [
+      "Havoc C2",
+      "Havoc Framework"
+     ]
+    },
+    {
+     "name": "Mythic",
+     "aliases": [
+      "Mythic C2"
+     ]
+    },
+    {
+     "name": "Covenant",
+     "aliases": [
+      "Covenant C2"
+     ]
+    },
+    {
+     "name": "Brute Ratel C4",
+     "aliases": [
+      "Brute Ratel",
+      "BRc4"
+     ]
+    },
+    {
+     "name": "PoshC2",
+     "aliases": [
+      "Posh C2"
+     ]
+    },
+    {
+     "name": "Merlin",
+     "aliases": [
+      "Merlin C2"
+     ]
+    },
+    {
+     "name": "Pupy",
+     "aliases": [
+      "pupy RAT"
+     ]
+    },
+    {
+     "name": "Koadic",
+     "aliases": [
+      "Koadic C3"
+     ]
+    },
+    {
+     "name": "Nighthawk",
+     "aliases": [
+      "Nighthawk C2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://howto.thec2matrix.com",
+     "path": "",
+     "why": "C2 Matrix lists C2 frameworks by name"
+    },
+    {
+     "kind": "github",
+     "ref": "enaqx/awesome-pentest",
+     "path": "README.md",
+     "why": "curated pentest tool list with a C2 section"
+    }
+   ]
+  },
+  {
+   "kind": ".NET/C# offensive Windows tooling",
+   "why": "GhostPack-style C# tools live in GitHub orgs, not Wikipedia, and their names (Seatbelt, Snaffler) carry no category head word.",
+   "answers": [
+    {
+     "name": "Seatbelt",
+     "aliases": []
+    },
+    {
+     "name": "SharpHound",
+     "aliases": [
+      "SharpHound.exe"
+     ]
+    },
+    {
+     "name": "Certify",
+     "aliases": [
+      "Certify.exe"
+     ]
+    },
+    {
+     "name": "SharpUp",
+     "aliases": []
+    },
+    {
+     "name": "SharpDPAPI",
+     "aliases": []
+    },
+    {
+     "name": "Snaffler",
+     "aliases": []
+    },
+    {
+     "name": "SharpView",
+     "aliases": []
+    },
+    {
+     "name": "Whisker",
+     "aliases": []
+    },
+    {
+     "name": "Inveigh",
+     "aliases": [
+      "InveighZero"
+     ]
+    },
+    {
+     "name": "SafetyKatz",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Flangvik/SharpCollection",
+     "path": "README.md",
+     "why": "enumerates compiled C# offensive tools by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/GhostPack",
+     "path": "",
+     "why": "GhostPack org repo list"
+    }
+   ]
+  },
+  {
+   "kind": "Python and Go Active Directory attack tools beyond Impacket",
+   "why": "The only listing is impacket/examples, so standalone AD tools from other projects are missed.",
+   "answers": [
+    {
+     "name": "Certipy",
+     "aliases": [
+      "certipy-ad"
+     ]
+    },
+    {
+     "name": "Kerbrute",
+     "aliases": []
+    },
+    {
+     "name": "NetExec",
+     "aliases": [
+      "nxc"
+     ]
+    },
+    {
+     "name": "Coercer",
+     "aliases": []
+    },
+    {
+     "name": "ldapdomaindump",
+     "aliases": []
+    },
+    {
+     "name": "BloodHound.py",
+     "aliases": [
+      "bloodhound-python"
+     ]
+    },
+    {
+     "name": "mitm6",
+     "aliases": []
+    },
+    {
+     "name": "Evil-WinRM",
+     "aliases": [
+      "evil-winrm"
+     ]
+    },
+    {
+     "name": "pywhisker",
+     "aliases": []
+    },
+    {
+     "name": "enum4linux",
+     "aliases": [
+      "enum4linux-ng"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "enaqx/awesome-pentest",
+     "path": "README.md",
+     "why": "lists AD and Windows tools by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/swisskyrepo/InternalAllTheThings",
+     "path": "",
+     "why": "AD attack pages name the tools used"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud and Kubernetes security testing tools",
+   "why": "Cloud-era tools are recent and seldom categorized on Wikipedia, and their names lack scanner or toolkit heads.",
+   "answers": [
+    {
+     "name": "Pacu",
+     "aliases": []
+    },
+    {
+     "name": "ScoutSuite",
+     "aliases": [
+      "Scout Suite",
+      "Scout2"
+     ]
+    },
+    {
+     "name": "Prowler",
+     "aliases": []
+    },
+    {
+     "name": "CloudFox",
+     "aliases": []
+    },
+    {
+     "name": "ROADtools",
+     "aliases": [
+      "ROADrecon"
+     ]
+    },
+    {
+     "name": "AADInternals",
+     "aliases": []
+    },
+    {
+     "name": "Stormspotter",
+     "aliases": []
+    },
+    {
+     "name": "kube-hunter",
+     "aliases": []
+    },
+    {
+     "name": "Peirates",
+     "aliases": []
+    },
+    {
+     "name": "GraphRunner",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "4ndersonLin/awesome-cloud-security",
+     "path": "README.md",
+     "why": "curated list of cloud security tools"
+    },
+    {
+     "kind": "github",
+     "ref": "enaqx/awesome-pentest",
+     "path": "README.md",
+     "why": "has cloud tool entries"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile app testing and instrumentation tools",
+   "why": "Mobile tooling sits in Android/iOS reversing ecosystems that none of the sources cover.",
+   "answers": [
+    {
+     "name": "Frida",
+     "aliases": []
+    },
+    {
+     "name": "Objection",
+     "aliases": []
+    },
+    {
+     "name": "MobSF",
+     "aliases": [
+      "Mobile Security Framework"
+     ]
+    },
+    {
+     "name": "Drozer",
+     "aliases": []
+    },
+    {
+     "name": "apktool",
+     "aliases": [
+      "Apktool"
+     ]
+    },
+    {
+     "name": "jadx",
+     "aliases": [
+      "JADX"
+     ]
+    },
+    {
+     "name": "Cycript",
+     "aliases": []
+    },
+    {
+     "name": "Needle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vaib25vicky/awesome-mobile-security",
+     "path": "README.md",
+     "why": "enumerates Android and iOS security tools"
+    }
+   ]
+  },
+  {
+   "kind": "Modern Go/Rust web recon and content-discovery CLIs",
+   "why": "Recent single-binary tools (ProjectDiscovery, tomnomnom) postdate the Wikipedia category and use bare names.",
+   "answers": [
+    {
+     "name": "httpx",
+     "aliases": []
+    },
+    {
+     "name": "naabu",
+     "aliases": []
+    },
+    {
+     "name": "katana",
+     "aliases": []
+    },
+    {
+     "name": "dnsx",
+     "aliases": []
+    },
+    {
+     "name": "feroxbuster",
+     "aliases": []
+    },
+    {
+     "name": "dirsearch",
+     "aliases": []
+    },
+    {
+     "name": "Arjun",
+     "aliases": []
+    },
+    {
+     "name": "dalfox",
+     "aliases": [
+      "DalFox"
+     ]
+    },
+    {
+     "name": "waybackurls",
+     "aliases": []
+    },
+    {
+     "name": "RustScan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/projectdiscovery",
+     "path": "",
+     "why": "org repo list of recon tools"
+    },
+    {
+     "kind": "github",
+     "ref": "enaqx/awesome-pentest",
+     "path": "README.md",
+     "why": "lists recon and discovery tools"
+    }
+   ]
+  },
+  {
+   "kind": "Privilege escalation and pivoting/tunneling tools",
+   "why": "Post-exploitation helper tools are GitHub scripts with no category head word and no Wikipedia articles.",
+   "answers": [
+    {
+     "name": "LinPEAS",
+     "aliases": [
+      "linpeas.sh",
+      "PEASS-ng"
+     ]
+    },
+    {
+     "name": "WinPEAS",
+     "aliases": [
+      "winPEAS"
+     ]
+    },
+    {
+     "name": "LinEnum",
+     "aliases": []
+    },
+    {
+     "name": "linux-exploit-suggester",
+     "aliases": [
+      "les"
+     ]
+    },
+    {
+     "name": "pspy",
+     "aliases": []
+    },
+    {
+     "name": "Chisel",
+     "aliases": []
+    },
+    {
+     "name": "Ligolo-ng",
+     "aliases": [
+      "ligolo"
+     ]
+    },
+    {
+     "name": "sshuttle",
+     "aliases": []
+    },
+    {
+     "name": "proxychains",
+     "aliases": [
+      "proxychains-ng"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "enaqx/awesome-pentest",
+     "path": "README.md",
+     "why": "lists post-exploitation and tunneling tools"
+    },
+    {
+     "kind": "github",
+     "ref": "carlospolop/PEASS-ng",
+     "path": "README.md",
+     "why": "names linPEAS and winPEAS"
+    }
+   ]
+  }
+ ]
+}

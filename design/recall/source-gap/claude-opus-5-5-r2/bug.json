@@ -1,0 +1,470 @@
+{
+ "cid": "bug",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "CWE weakness classes for code defects",
+   "why": "Category:Software bugs holds only defects with their own Wikipedia article, while the MITRE CWE catalogue names hundreds of defect classes that have no article.",
+   "answers": [
+    {
+     "name": "type confusion",
+     "aliases": [
+      "type confusion bug"
+     ]
+    },
+    {
+     "name": "uninitialized variable",
+     "aliases": [
+      "use of uninitialized variable",
+      "uninitialised variable"
+     ]
+    },
+    {
+     "name": "dangling pointer",
+     "aliases": [
+      "stale pointer"
+     ]
+    },
+    {
+     "name": "wild pointer",
+     "aliases": []
+    },
+    {
+     "name": "integer underflow",
+     "aliases": [
+      "integer wraparound"
+     ]
+    },
+    {
+     "name": "signedness error",
+     "aliases": [
+      "signedness bug",
+      "signed/unsigned mismatch"
+     ]
+    },
+    {
+     "name": "out-of-bounds read",
+     "aliases": [
+      "OOB read",
+      "buffer over-read"
+     ]
+    },
+    {
+     "name": "format string bug",
+     "aliases": [
+      "format string vulnerability",
+      "uncontrolled format string"
+     ]
+    },
+    {
+     "name": "divide by zero",
+     "aliases": [
+      "division by zero"
+     ]
+    },
+    {
+     "name": "missing null terminator",
+     "aliases": [
+      "improper null termination"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/699.html",
+     "path": "",
+     "why": "CWE Software Development view lists defect classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/1399.html",
+     "path": "",
+     "why": "CWE comprehensive categorization of memory and numeric weaknesses"
+    }
+   ]
+  },
+  {
+   "kind": "Linux kernel commit-log defect vocabulary",
+   "why": "Kernel maintainers name defect kinds in commit messages and docs (Fixes: tags), not in Wikipedia articles.",
+   "answers": [
+    {
+     "name": "refcount leak",
+     "aliases": [
+      "reference count leak",
+      "reference leak"
+     ]
+    },
+    {
+     "name": "double fetch",
+     "aliases": [
+      "double-fetch bug"
+     ]
+    },
+    {
+     "name": "sleep in atomic context",
+     "aliases": [
+      "sleeping in atomic context",
+      "scheduling while atomic"
+     ]
+    },
+    {
+     "name": "missing unlock",
+     "aliases": [
+      "lock leak"
+     ]
+    },
+    {
+     "name": "info leak",
+     "aliases": [
+      "information leak",
+      "kernel infoleak"
+     ]
+    },
+    {
+     "name": "stack exhaustion",
+     "aliases": []
+    },
+    {
+     "name": "lockdep splat",
+     "aliases": [
+      "lock inversion",
+      "AB-BA deadlock"
+     ]
+    },
+    {
+     "name": "missing memory barrier",
+     "aliases": [
+      "memory ordering bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation/process",
+     "why": "patch guidance names defect kinds"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation/locking",
+     "why": "lock-misuse defect kinds"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "Documentation/memory-barriers.txt",
+     "why": "ordering defect vocabulary"
+    }
+   ]
+  },
+  {
+   "kind": "Concurrency bugs from the research literature",
+   "why": "Papers such as Lu et al. 2008 name concurrency bug kinds that have no Wikipedia page of their own, so the category omits them.",
+   "answers": [
+    {
+     "name": "livelock",
+     "aliases": []
+    },
+    {
+     "name": "data race",
+     "aliases": []
+    },
+    {
+     "name": "atomicity violation",
+     "aliases": []
+    },
+    {
+     "name": "order violation",
+     "aliases": []
+    },
+    {
+     "name": "lost update",
+     "aliases": []
+    },
+    {
+     "name": "lost wakeup",
+     "aliases": [
+      "missed wakeup"
+     ]
+    },
+    {
+     "name": "starvation",
+     "aliases": [
+      "resource starvation"
+     ]
+    },
+    {
+     "name": "lock convoy",
+     "aliases": []
+    },
+    {
+     "name": "double-checked locking bug",
+     "aliases": [
+      "broken double-checked locking"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lock_(computer_science).links.txt",
+     "path": "",
+     "why": "links concurrency failure articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency (computer science)",
+     "path": "",
+     "why": "concurrency failure modes"
+    }
+   ]
+  },
+  {
+   "kind": "Hacker folklore bug names",
+   "why": "Jargon File and FOLDOC slang names were coined in hacker culture, are rarely Wikipedia articles, and so are absent from the category.",
+   "answers": [
+    {
+     "name": "fencepost error",
+     "aliases": [
+      "fence post error"
+     ]
+    },
+    {
+     "name": "fandango on core",
+     "aliases": []
+    },
+    {
+     "name": "memory smash",
+     "aliases": []
+    },
+    {
+     "name": "overrun screw",
+     "aliases": []
+    },
+    {
+     "name": "aliasing bug",
+     "aliases": []
+    },
+    {
+     "name": "precedence lossage",
+     "aliases": []
+    },
+    {
+     "name": "stale pointer bug",
+     "aliases": []
+    },
+    {
+     "name": "core leak",
+     "aliases": []
+    },
+    {
+     "name": "bit rot",
+     "aliases": [
+      "software rot",
+      "bitrot"
+     ]
+    },
+    {
+     "name": "smash the stack",
+     "aliases": [
+      "stack smashing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File entries for bug kinds"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC defect slang"
+    }
+   ]
+  },
+  {
+   "kind": "Date and time storage bugs beyond Y2K",
+   "why": "The category gives only the famous rollovers their own pages and lists most others inside a single article.",
+   "answers": [
+    {
+     "name": "Y2K22",
+     "aliases": [
+      "year 2022 problem"
+     ]
+    },
+    {
+     "name": "Y10K",
+     "aliases": [
+      "year 10000 problem"
+     ]
+    },
+    {
+     "name": "year 2036 problem",
+     "aliases": [
+      "NTP rollover"
+     ]
+    },
+    {
+     "name": "GPS week number rollover",
+     "aliases": [
+      "GPS rollover"
+     ]
+    },
+    {
+     "name": "leap second bug",
+     "aliases": []
+    },
+    {
+     "name": "leap year bug",
+     "aliases": [
+      "leap year problem"
+     ]
+    },
+    {
+     "name": "year 1900 problem",
+     "aliases": []
+    },
+    {
+     "name": "daylight saving time bug",
+     "aliases": [
+      "DST bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+     "path": "",
+     "why": "enumerates time and date bug kinds"
+    }
+   ]
+  },
+  {
+   "kind": "Floating-point and numeric representation defects",
+   "why": "Numeric-analysis error kinds sit under numerical analysis and computer arithmetic categories, not under software bugs.",
+   "answers": [
+    {
+     "name": "catastrophic cancellation",
+     "aliases": [
+      "loss of significance"
+     ]
+    },
+    {
+     "name": "round-off error",
+     "aliases": [
+      "rounding error"
+     ]
+    },
+    {
+     "name": "truncation error",
+     "aliases": [
+      "integer truncation"
+     ]
+    },
+    {
+     "name": "sign extension bug",
+     "aliases": []
+    },
+    {
+     "name": "endianness bug",
+     "aliases": [
+      "byte order bug"
+     ]
+    },
+    {
+     "name": "arithmetic underflow",
+     "aliases": [
+      "floating-point underflow"
+     ]
+    },
+    {
+     "name": "precision loss",
+     "aliases": [
+      "loss of precision"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic",
+     "path": "",
+     "why": "numeric defect articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Numerical analysis",
+     "path": "",
+     "why": "error kinds"
+    }
+   ]
+  },
+  {
+   "kind": "Video game and rendering glitch types",
+   "why": "Game-medium defect kinds are filed under video game terminology and graphics categories, not under software bugs.",
+   "answers": [
+    {
+     "name": "z-fighting",
+     "aliases": [
+      "stitching"
+     ]
+    },
+    {
+     "name": "softlock",
+     "aliases": [
+      "soft lock"
+     ]
+    },
+    {
+     "name": "clipping",
+     "aliases": [
+      "noclip glitch",
+      "clipping glitch"
+     ]
+    },
+    {
+     "name": "pop-in",
+     "aliases": [
+      "texture pop-in",
+      "popping"
+     ]
+    },
+    {
+     "name": "screen tearing",
+     "aliases": [
+      "tearing"
+     ]
+    },
+    {
+     "name": "hardlock",
+     "aliases": [
+      "hard lock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game glitches",
+     "path": "",
+     "why": "glitch type articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game terminology",
+     "path": "",
+     "why": "glitch vocabulary"
+    }
+   ]
+  }
+ ]
+}

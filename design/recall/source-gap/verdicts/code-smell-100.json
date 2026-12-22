@@ -1,0 +1,50 @@
+[
+ {
+  "guess": "Div Soup",
+  "member": true,
+  "unsure": false,
+  "name": "Div Soup",
+  "tier": "race",
+  "why": "Folk name for HTML built from generic div elements instead of semantic markup, used in web-development writing and talk."
+ },
+ {
+  "guess": "Classitis",
+  "member": true,
+  "unsure": false,
+  "name": "Classitis",
+  "tier": "heisenbug",
+  "why": "Ousterhout's named symptom from A Philosophy of Software Design: treating classes as always good, which yields many shallow classes."
+ },
+ {
+  "guess": "Tag Soup",
+  "member": true,
+  "unsure": false,
+  "name": "Tag Soup",
+  "tier": "leak",
+  "why": "Folk term for malformed, poorly structured HTML markup, widely used in web-development writing."
+ },
+ {
+  "guess": "Undoing Styles",
+  "member": false,
+  "unsure": true,
+  "name": "Undoing Styles",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named CSS smell, so it goes to a reviewer."
+ },
+ {
+  "guess": "Overqualified Selectors",
+  "member": false,
+  "unsure": true,
+  "name": "Overqualified Selectors",
+  "tier": "race",
+  "why": "Known from CSS linting as a rule name, which is out of scope, but it may also be a generic folk smell, so a reviewer should decide."
+ },
+ {
+  "guess": "Specificity Wars",
+  "member": true,
+  "unsure": false,
+  "name": "Specificity Wars",
+  "tier": "race",
+  "why": "Folk term from CSS writing for escalating selector specificity (ID selectors, !important) used to override styles, a named symptom of poor stylesheet structure."
+ }
+]

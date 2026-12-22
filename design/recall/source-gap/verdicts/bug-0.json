@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "memory smash",
+  "member": false,
+  "unsure": true,
+  "name": "memory smash",
+  "tier": "race",
+  "why": "May be a colloquial form of stack smashing, but I do not recognise it as a standard named defect kind."
+ },
+ {
+  "guess": "precedence lossage",
+  "member": true,
+  "unsure": false,
+  "name": "precedence lossage",
+  "tier": "race",
+  "why": "A Jargon File term for a defect caused by operator precedence being misread in code."
+ },
+ {
+  "guess": "overrun screw",
+  "member": true,
+  "unsure": false,
+  "name": "overrun screw",
+  "tier": "race",
+  "why": "A Jargon File folk term for a fencepost-style array overrun defect."
+ },
+ {
+  "guess": "use-after-return",
+  "member": true,
+  "unsure": false,
+  "name": "use-after-return",
+  "tier": "race",
+  "why": "A named memory-safety defect: using stack memory after its function has returned."
+ },
+ {
+  "guess": "misaligned access",
+  "member": true,
+  "unsure": false,
+  "name": "misaligned access",
+  "tier": "race",
+  "why": "A named defect where data is read or written at an address violating its alignment requirement."
+ },
+ {
+  "guess": "strict aliasing violation",
+  "member": true,
+  "unsure": false,
+  "name": "strict aliasing violation",
+  "tier": "race",
+  "why": "A named C defect class defined by the C standard's effective-type rules."
+ },
+ {
+  "guess": "starvation",
+  "member": true,
+  "unsure": false,
+  "name": "starvation",
+  "tier": "leak",
+  "why": "A named concurrency failure in OS and textbook literature where a process is indefinitely denied resources."
+ },
+ {
+  "guess": "lost update",
+  "member": true,
+  "unsure": false,
+  "name": "lost update",
+  "tier": "race",
+  "why": "A named concurrency defect where one write overwrites another without seeing it, standard in database literature."
+ },
+ {
+  "guess": "lock convoy",
+  "member": true,
+  "unsure": false,
+  "name": "lock convoy",
+  "tier": "heisenbug",
+  "why": "A named concurrency pathology from the locking literature (Blasgen et al.), though it is closer to a performance defect."
+ },
+ {
+  "guess": "atomicity violation",
+  "member": true,
+  "unsure": false,
+  "name": "atomicity violation",
+  "tier": "race",
+  "why": "A named concurrency bug pattern from the empirical bug-study literature (Lu et al.)."
+ },
+ {
+  "guess": "order violation",
+  "member": true,
+  "unsure": false,
+  "name": "order violation",
+  "tier": "race",
+  "why": "A named concurrency bug pattern from the empirical bug-study literature (Lu et al.)."
+ },
+ {
+  "guess": "lock inversion",
+  "member": true,
+  "unsure": false,
+  "name": "lock inversion",
+  "tier": "race",
+  "why": "A named deadlock-causing defect where locks are acquired in inconsistent order, common in concurrency docs."
+ },
+ {
+  "guess": "leap second bug",
+  "member": true,
+  "unsure": false,
+  "name": "leap second bug",
+  "tier": "race",
+  "why": "A named timing defect class where code mishandles the inserted or removed leap second."
+ },
+ {
+  "guess": "Year 2036 problem",
+  "member": false,
+  "unsure": true,
+  "name": "Year 2036 problem",
+  "tier": "race",
+  "why": "Plausibly a named rollover defect (NTP era or similar), but I cannot confirm it is an established name."
+ },
+ {
+  "guess": "Y10K",
+  "member": true,
+  "unsure": false,
+  "name": "Y10K",
+  "tier": "race",
+  "why": "A named date-representation defect, the Year 10,000 problem, a variant of Y2K."
+ },
+ {
+  "guess": "Y2K22",
+  "member": false,
+  "unsure": true,
+  "name": "Y2K22",
+  "tier": "race",
+  "why": "Refers to a specific 2022 date-rollover incident rather than a clearly established defect kind, and I cannot confirm it."
+ },
+ {
+  "guess": "arithmetic underflow",
+  "member": true,
+  "unsure": false,
+  "name": "arithmetic underflow",
+  "tier": "race",
+  "why": "A named numeric defect class where a value falls below its representable range."
+ },
+ {
+  "guess": "signedness bug",
+  "member": true,
+  "unsure": false,
+  "name": "signedness bug",
+  "tier": "race",
+  "why": "A named numeric defect class arising from confusing signed and unsigned integer types."
+ },
+ {
+  "guess": "sign extension bug",
+  "member": true,
+  "unsure": false,
+  "name": "sign extension bug",
+  "tier": "race",
+  "why": "A named data-representation defect where a value is wrongly sign-extended when widened."
+ },
+ {
+  "guess": "truncation error",
+  "member": false,
+  "unsure": true,
+  "name": "truncation error",
+  "tier": "leak",
+  "why": "The term is established in numerics for discretisation error, but it may or may not be meant as a software defect kind."
+ },
+ {
+  "guess": "endianness bug",
+  "member": true,
+  "unsure": false,
+  "name": "endianness bug",
+  "tier": "race",
+  "why": "A named data-representation defect from mishandling byte order across architectures."
+ },
+ {
+  "guess": "missing bounds check",
+  "member": false,
+  "unsure": false,
+  "name": "missing bounds check",
+  "tier": "",
+  "why": "A descriptive cause rather than a named kind; the named defect would be buffer overflow."
+ },
+ {
+  "guess": "infinite recursion",
+  "member": true,
+  "unsure": false,
+  "name": "infinite recursion",
+  "tier": "npe",
+  "why": "A named control-flow defect, the recursive analogue of an infinite loop, widely documented."
+ },
+ {
+  "guess": "dead code",
+  "member": false,
+  "unsure": false,
+  "name": "dead code",
+  "tier": "",
+  "why": "A code-quality or smell term rather than a defect kind, which the scope excludes."
+ },
+ {
+  "guess": "softlock",
+  "member": false,
+  "unsure": false,
+  "name": "softlock",
+  "tier": "",
+  "why": "A gameplay symptom (progress blocked) rather than a named code defect kind, which the scope excludes."
+ }
+]

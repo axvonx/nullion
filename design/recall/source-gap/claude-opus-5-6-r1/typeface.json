@@ -1,0 +1,556 @@
+{
+ "cid": "typeface",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Retail faces from independent commercial foundries",
+   "why": "Registries list only free or freely downloadable fonts, and Wikipedia covers few paid faces from contemporary foundries.",
+   "answers": [
+    {
+     "name": "Söhne",
+     "aliases": [
+      "Sohne",
+      "Soehne"
+     ]
+    },
+    {
+     "name": "Tiempos",
+     "aliases": [
+      "Tiempos Text",
+      "Tiempos Headline"
+     ]
+    },
+    {
+     "name": "Founders Grotesk",
+     "aliases": []
+    },
+    {
+     "name": "Domaine",
+     "aliases": [
+      "Domaine Display",
+      "Domaine Text"
+     ]
+    },
+    {
+     "name": "Canela",
+     "aliases": []
+    },
+    {
+     "name": "Druk",
+     "aliases": []
+    },
+    {
+     "name": "Graphik",
+     "aliases": []
+    },
+    {
+     "name": "GT America",
+     "aliases": [
+      "America"
+     ]
+    },
+    {
+     "name": "GT Walsheim",
+     "aliases": [
+      "Walsheim"
+     ]
+    },
+    {
+     "name": "Apercu",
+     "aliases": [
+      "Aperçu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://klim.co.nz/fonts/",
+     "path": "",
+     "why": "Klim's full retail catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://commercialtype.com/catalog",
+     "path": "",
+     "why": "Commercial Type's catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.grillitype.com/typefaces",
+     "path": "",
+     "why": "Grilli Type's catalogue"
+    }
+   ]
+  },
+  {
+   "kind": "Non-Latin faces bundled with Windows and macOS",
+   "why": "They are proprietary and ship inside the operating system, so no package registry carries them, and English Wikipedia's style categories lean Latin.",
+   "answers": [
+    {
+     "name": "MS Gothic",
+     "aliases": [
+      "MS PGothic"
+     ]
+    },
+    {
+     "name": "MS Mincho",
+     "aliases": [
+      "MS PMincho"
+     ]
+    },
+    {
+     "name": "Yu Gothic",
+     "aliases": [
+      "YuGothic"
+     ]
+    },
+    {
+     "name": "SimHei",
+     "aliases": []
+    },
+    {
+     "name": "Microsoft JhengHei",
+     "aliases": [
+      "JhengHei"
+     ]
+    },
+    {
+     "name": "Malgun Gothic",
+     "aliases": []
+    },
+    {
+     "name": "Nirmala UI",
+     "aliases": [
+      "Nirmala"
+     ]
+    },
+    {
+     "name": "Leelawadee",
+     "aliases": [
+      "Leelawadee UI"
+     ]
+    },
+    {
+     "name": "Hiragino Mincho",
+     "aliases": [
+      "Hiragino Mincho ProN"
+     ]
+    },
+    {
+     "name": "Apple SD Gothic Neo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+     "path": "",
+     "why": "Every Windows 11 font, including regional feature packs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
+     "path": "",
+     "why": "macOS bundled faces by script"
+    }
+   ]
+  },
+  {
+   "kind": "Microsoft Office bundled and cloud faces",
+   "why": "They are licensed with Office rather than distributed as packages, and many have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "Jokerman",
+     "aliases": []
+    },
+    {
+     "name": "Chiller",
+     "aliases": []
+    },
+    {
+     "name": "Ravie",
+     "aliases": []
+    },
+    {
+     "name": "Gigi",
+     "aliases": []
+    },
+    {
+     "name": "Magneto",
+     "aliases": []
+    },
+    {
+     "name": "Viner Hand ITC",
+     "aliases": [
+      "Viner Hand"
+     ]
+    },
+    {
+     "name": "Tenorite",
+     "aliases": []
+    },
+    {
+     "name": "Grandview",
+     "aliases": []
+    },
+    {
+     "name": "Seaford",
+     "aliases": []
+    },
+    {
+     "name": "Skeena",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/typography/font-list/",
+     "path": "",
+     "why": "Microsoft's index of families shipped with its products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+     "path": "",
+     "why": "Table of Office cloud fonts"
+    }
+   ]
+  },
+  {
+   "kind": "TeX and LaTeX font families",
+   "why": "They are distributed through CTAN and TeX Live, whose Debian packages are named texlive-* rather than fonts-*.",
+   "answers": [
+    {
+     "name": "Concrete Roman",
+     "aliases": [
+      "Concrete",
+      "Computer Concrete"
+     ]
+    },
+    {
+     "name": "Iwona",
+     "aliases": []
+    },
+    {
+     "name": "Kurier",
+     "aliases": []
+    },
+    {
+     "name": "Antykwa Toruńska",
+     "aliases": [
+      "Antykwa Torunska"
+     ]
+    },
+    {
+     "name": "Antykwa Półtawskiego",
+     "aliases": [
+      "Antykwa Poltawskiego"
+     ]
+    },
+    {
+     "name": "Kp-Fonts",
+     "aliases": [
+      "KpFonts",
+      "Kepler Fonts"
+     ]
+    },
+    {
+     "name": "TeX Gyre Pagella",
+     "aliases": [
+      "Pagella"
+     ]
+    },
+    {
+     "name": "TeX Gyre Termes",
+     "aliases": [
+      "Termes"
+     ]
+    },
+    {
+     "name": "Bera Mono",
+     "aliases": []
+    },
+    {
+     "name": "Venturis ADF",
+     "aliases": [
+      "Venturis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tug.org/FontCatalogue/allfonts.html",
+     "path": "",
+     "why": "LaTeX Font Catalogue, all families"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ctan.org/topic/font",
+     "path": "",
+     "why": "CTAN font packages"
+    }
+   ]
+  },
+  {
+   "kind": "Bitmap terminal and legacy system screen fonts",
+   "why": "They ship as X11 packages, hobby repositories, kernel sources or ROMs, mostly outside fonts-* naming and modern font registries.",
+   "answers": [
+    {
+     "name": "Tamsyn",
+     "aliases": []
+    },
+    {
+     "name": "Tamzen",
+     "aliases": []
+    },
+    {
+     "name": "Dina",
+     "aliases": []
+    },
+    {
+     "name": "Proggy Clean",
+     "aliases": [
+      "ProggyClean",
+      "Proggy"
+     ]
+    },
+    {
+     "name": "Spleen",
+     "aliases": []
+    },
+    {
+     "name": "Scientifica",
+     "aliases": []
+    },
+    {
+     "name": "Unscii",
+     "aliases": []
+    },
+    {
+     "name": "Topaz",
+     "aliases": [
+      "Amiga Topaz"
+     ]
+    },
+    {
+     "name": "Sun 12x22",
+     "aliases": [
+      "Sun12x22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Tecate/bitmap-fonts",
+     "path": "bitmap",
+     "why": "One directory per bitmap family"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/lib/fonts",
+     "path": "",
+     "why": "Linux console built-in fonts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://int10h.org/oldschool-pc-fonts/fontlist/",
+     "path": "",
+     "why": "Index of PC ROM and DOS-era fonts"
+    }
+   ]
+  },
+  {
+   "kind": "Freeware display and fan fonts from download sites",
+   "why": "Their personal-use or unclear licences keep them out of open registries, and few are notable enough for Wikipedia.",
+   "answers": [
+    {
+     "name": "Bleeding Cowboys",
+     "aliases": []
+    },
+    {
+     "name": "Pricedown",
+     "aliases": [
+      "GTA font"
+     ]
+    },
+    {
+     "name": "Star Jedi",
+     "aliases": []
+    },
+    {
+     "name": "Waltograph",
+     "aliases": [
+      "Walt Disney font"
+     ]
+    },
+    {
+     "name": "Harry P",
+     "aliases": [
+      "Harry Potter font"
+     ]
+    },
+    {
+     "name": "Chopin Script",
+     "aliases": []
+    },
+    {
+     "name": "Minecraftia",
+     "aliases": []
+    },
+    {
+     "name": "28 Days Later",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.dafont.com/top.php",
+     "path": "",
+     "why": "Most downloaded DaFont fonts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.1001fonts.com/top-fonts.html",
+     "path": "",
+     "why": "Ranked freeware fonts"
+    }
+   ]
+  },
+  {
+   "kind": "Corporate and device brand typefaces",
+   "why": "Companies commission them for their own products and often never release them through a public registry.",
+   "answers": [
+    {
+     "name": "Airbnb Cereal",
+     "aliases": [
+      "Cereal"
+     ]
+    },
+    {
+     "name": "Netflix Sans",
+     "aliases": []
+    },
+    {
+     "name": "Amazon Ember",
+     "aliases": [
+      "Ember"
+     ]
+    },
+    {
+     "name": "Bookerly",
+     "aliases": []
+    },
+    {
+     "name": "Uber Move",
+     "aliases": []
+    },
+    {
+     "name": "SamsungOne",
+     "aliases": [
+      "Samsung One"
+     ]
+    },
+    {
+     "name": "BBC Reith",
+     "aliases": [
+      "Reith",
+      "BBC Reith Sans"
+     ]
+    },
+    {
+     "name": "YouTube Sans",
+     "aliases": []
+    },
+    {
+     "name": "MiSans",
+     "aliases": [
+      "Mi Sans"
+     ]
+    },
+    {
+     "name": "OPPO Sans",
+     "aliases": [
+      "OPPOSans"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Corporate typefaces",
+     "path": "",
+     "why": "Commissioned brand faces"
+    },
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/free-font",
+     "path": "README.md",
+     "why": "Lists Chinese vendor faces such as MiSans and OPPO Sans"
+    }
+   ]
+  },
+  {
+   "kind": "Phototype and dry-transfer display faces",
+   "why": "They come from Letraset and photolettering catalogues, an era and medium the listed style and vendor categories do not target.",
+   "answers": [
+    {
+     "name": "Data 70",
+     "aliases": [
+      "Data Seventy"
+     ]
+    },
+    {
+     "name": "Countdown",
+     "aliases": []
+    },
+    {
+     "name": "Shatter",
+     "aliases": []
+    },
+    {
+     "name": "Baby Teeth",
+     "aliases": [
+      "Babyteeth"
+     ]
+    },
+    {
+     "name": "Frankfurter",
+     "aliases": []
+    },
+    {
+     "name": "Bottleneck",
+     "aliases": []
+    },
+    {
+     "name": "Pump",
+     "aliases": []
+    },
+    {
+     "name": "Block Up",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Letraset typefaces",
+     "path": "",
+     "why": "Letraset dry-transfer faces"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Photocomposition typefaces",
+     "path": "",
+     "why": "Phototypesetting-era faces"
+    }
+   ]
+  }
+ ]
+}

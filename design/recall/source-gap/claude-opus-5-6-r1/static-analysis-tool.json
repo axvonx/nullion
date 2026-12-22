@@ -1,0 +1,592 @@
+{
+ "cid": "static-analysis-tool",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "linters and analysers shipped through language package managers (npm, PyPI, Packagist, Hex, gems, Swift and Kotlin tooling)",
+   "why": "Distro package categories and C-heavy source trees rarely cover tools installed through a language's own package manager, and many are too new or niche for Wikipedia.",
+   "answers": [
+    {
+     "name": "Oxlint",
+     "aliases": [
+      "oxc",
+      "oxc linter"
+     ]
+    },
+    {
+     "name": "Biome",
+     "aliases": [
+      "biomejs",
+      "biome lint"
+     ]
+    },
+    {
+     "name": "SwiftLint",
+     "aliases": [
+      "swift lint"
+     ]
+    },
+    {
+     "name": "detekt",
+     "aliases": []
+    },
+    {
+     "name": "Credo",
+     "aliases": [
+      "elixir credo"
+     ]
+    },
+    {
+     "name": "PHPStan",
+     "aliases": [
+      "php stan"
+     ]
+    },
+    {
+     "name": "Psalm",
+     "aliases": [
+      "vimeo psalm"
+     ]
+    },
+    {
+     "name": "Reek",
+     "aliases": [
+      "ruby reek"
+     ]
+    },
+    {
+     "name": "Luacheck",
+     "aliases": [
+      "lua check"
+     ]
+    },
+    {
+     "name": "clj-kondo",
+     "aliases": [
+      "clj kondo"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "README.md",
+     "why": "large list of analysers grouped by language"
+    },
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "data/tools",
+     "why": "one YAML file per tool"
+    }
+   ]
+  },
+  {
+   "kind": "commercial SAST and code-quality products",
+   "why": "Proprietary products are not packaged by Linux distros or named in open source trees, and Wikipedia often files them under the company.",
+   "answers": [
+    {
+     "name": "Checkmarx",
+     "aliases": [
+      "Checkmarx SAST",
+      "CxSAST"
+     ]
+    },
+    {
+     "name": "Fortify Static Code Analyzer",
+     "aliases": [
+      "Fortify",
+      "Fortify SCA"
+     ]
+    },
+    {
+     "name": "Veracode",
+     "aliases": [
+      "Veracode Static Analysis"
+     ]
+    },
+    {
+     "name": "Klocwork",
+     "aliases": [
+      "Perforce Klocwork"
+     ]
+    },
+    {
+     "name": "CodeSonar",
+     "aliases": [
+      "GrammaTech CodeSonar"
+     ]
+    },
+    {
+     "name": "Snyk Code",
+     "aliases": [
+      "Snyk",
+      "DeepCode"
+     ]
+    },
+    {
+     "name": "Kiuwan",
+     "aliases": [
+      "Kiuwan Code Security"
+     ]
+    },
+    {
+     "name": "HCL AppScan Source",
+     "aliases": [
+      "AppScan",
+      "IBM AppScan Source"
+     ]
+    },
+    {
+     "name": "Parasoft C/C++test",
+     "aliases": [
+      "Parasoft",
+      "C++test"
+     ]
+    },
+    {
+     "name": "DeepSource",
+     "aliases": [
+      "deep source"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+     "path": "",
+     "why": "OWASP table of SAST tools, including commercial ones"
+    },
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "README.md",
+     "why": "marks proprietary tools"
+    }
+   ]
+  },
+  {
+   "kind": "infrastructure-as-code, container and CI config analysers",
+   "why": "These cloud-era tools ship as Go binaries or Python packages and check Terraform, Dockerfiles and Kubernetes manifests, which the systems source trees and older categories do not touch.",
+   "answers": [
+    {
+     "name": "Checkov",
+     "aliases": [
+      "bridgecrew checkov"
+     ]
+    },
+    {
+     "name": "tfsec",
+     "aliases": [
+      "tf sec"
+     ]
+    },
+    {
+     "name": "TFLint",
+     "aliases": [
+      "tf lint"
+     ]
+    },
+    {
+     "name": "Hadolint",
+     "aliases": [
+      "haskell dockerfile linter"
+     ]
+    },
+    {
+     "name": "KICS",
+     "aliases": [
+      "Keeping Infrastructure as Code Secure"
+     ]
+    },
+    {
+     "name": "Terrascan",
+     "aliases": []
+    },
+    {
+     "name": "KubeLinter",
+     "aliases": [
+      "kube-linter"
+     ]
+    },
+    {
+     "name": "cfn-lint",
+     "aliases": [
+      "cloudformation linter",
+      "cfn-python-lint"
+     ]
+    },
+    {
+     "name": "actionlint",
+     "aliases": [
+      "action lint"
+     ]
+    },
+    {
+     "name": "zizmor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "README.md",
+     "why": "has container, config and CI sections"
+    },
+    {
+     "kind": "github",
+     "ref": "shuaibiyy/awesome-terraform",
+     "path": "README.md",
+     "why": "lists Terraform linters and scanners"
+    }
+   ]
+  },
+  {
+   "kind": "academic software verifiers and model checkers",
+   "why": "They live in papers and competition reports under their own names, described as verifiers or model checkers rather than linters or static analysers.",
+   "answers": [
+    {
+     "name": "CPAchecker",
+     "aliases": [
+      "CPA checker"
+     ]
+    },
+    {
+     "name": "Ultimate Automizer",
+     "aliases": [
+      "UAutomizer",
+      "Automizer"
+     ]
+    },
+    {
+     "name": "ESBMC",
+     "aliases": [
+      "Efficient SMT-based Bounded Model Checker"
+     ]
+    },
+    {
+     "name": "Goblint",
+     "aliases": []
+    },
+    {
+     "name": "Mopsa",
+     "aliases": [
+      "mopsa-analyzer"
+     ]
+    },
+    {
+     "name": "SMACK",
+     "aliases": [
+      "smack verifier"
+     ]
+    },
+    {
+     "name": "2LS",
+     "aliases": []
+    },
+    {
+     "name": "SeaHorn",
+     "aliases": [
+      "sea horn"
+     ]
+    },
+    {
+     "name": "BLAST",
+     "aliases": [
+      "Berkeley Lazy Abstraction Software Verification Tool"
+     ]
+    },
+    {
+     "name": "SLAM",
+     "aliases": [
+      "SLAM project",
+      "Static Driver Verifier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sv-comp.sosy-lab.org/2024/systems.php",
+     "path": "",
+     "why": "SV-COMP participating verifiers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Model checkers",
+     "path": "",
+     "why": "model checking tools with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Android and mobile app analysers",
+   "why": "They come from security research and app-pentest circles and are distributed on GitHub, outside the desktop and server packages harvested.",
+   "answers": [
+    {
+     "name": "FlowDroid",
+     "aliases": [
+      "flow droid"
+     ]
+    },
+    {
+     "name": "Amandroid",
+     "aliases": [
+      "Argus-SAF"
+     ]
+    },
+    {
+     "name": "MobSF",
+     "aliases": [
+      "Mobile Security Framework"
+     ]
+    },
+    {
+     "name": "QARK",
+     "aliases": [
+      "Quick Android Review Kit"
+     ]
+    },
+    {
+     "name": "Androguard",
+     "aliases": []
+    },
+    {
+     "name": "AndroBugs",
+     "aliases": [
+      "AndroBugs Framework"
+     ]
+    },
+    {
+     "name": "DroidSafe",
+     "aliases": []
+    },
+    {
+     "name": "IccTA",
+     "aliases": []
+    },
+    {
+     "name": "Mariana Trench",
+     "aliases": [
+      "mariana-trench"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ashishb/android-security-awesome",
+     "path": "README.md",
+     "why": "has a static analysis tools section"
+    }
+   ]
+  },
+  {
+   "kind": "smart contract analysers",
+   "why": "Blockchain tooling is recent and has its own ecosystem, which none of the source trees, distro categories or wiki categories cover.",
+   "answers": [
+    {
+     "name": "Slither",
+     "aliases": [
+      "crytic slither"
+     ]
+    },
+    {
+     "name": "Mythril",
+     "aliases": [
+      "myth"
+     ]
+    },
+    {
+     "name": "Securify",
+     "aliases": [
+      "Securify2"
+     ]
+    },
+    {
+     "name": "Oyente",
+     "aliases": []
+    },
+    {
+     "name": "SmartCheck",
+     "aliases": [
+      "smart check"
+     ]
+    },
+    {
+     "name": "Solhint",
+     "aliases": [
+      "sol hint"
+     ]
+    },
+    {
+     "name": "Ethlint",
+     "aliases": [
+      "Solium"
+     ]
+    },
+    {
+     "name": "Aderyn",
+     "aliases": [
+      "cyfrin aderyn"
+     ]
+    },
+    {
+     "name": "MadMax",
+     "aliases": []
+    },
+    {
+     "name": "Vandal",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "crytic/awesome-ethereum-security",
+     "path": "README.md",
+     "why": "lists Ethereum security tools"
+    },
+    {
+     "kind": "github",
+     "ref": "smartbugs/smartbugs",
+     "path": "README.md",
+     "why": "table of integrated contract analysers"
+    }
+   ]
+  },
+  {
+   "kind": "single-purpose Go analysers",
+   "why": "They are mostly run through golangci-lint or go install, so distros package the aggregator and not the individual tools.",
+   "answers": [
+    {
+     "name": "Staticcheck",
+     "aliases": [
+      "honnef staticcheck"
+     ]
+    },
+    {
+     "name": "errcheck",
+     "aliases": [
+      "err check"
+     ]
+    },
+    {
+     "name": "gosec",
+     "aliases": [
+      "Go Security Checker"
+     ]
+    },
+    {
+     "name": "ineffassign",
+     "aliases": []
+    },
+    {
+     "name": "revive",
+     "aliases": []
+    },
+    {
+     "name": "bodyclose",
+     "aliases": []
+    },
+    {
+     "name": "NilAway",
+     "aliases": [
+      "uber nilaway"
+     ]
+    },
+    {
+     "name": "exhaustive",
+     "aliases": []
+    },
+    {
+     "name": "go-critic",
+     "aliases": [
+      "gocritic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golangci/golangci-lint",
+     "path": ".golangci.reference.yml",
+     "why": "names every bundled linter"
+    },
+    {
+     "kind": "url",
+     "ref": "https://golangci-lint.run/docs/linters/",
+     "path": "",
+     "why": "linter list with descriptions"
+    }
+   ]
+  },
+  {
+   "kind": "SQL and hardware description language linters",
+   "why": "Database and chip-design code sits outside general software development, so its checkers appear in neither the C-centred trees nor the general analysis categories.",
+   "answers": [
+    {
+     "name": "SQLFluff",
+     "aliases": [
+      "sql fluff"
+     ]
+    },
+    {
+     "name": "Squawk",
+     "aliases": [
+      "squawk-cli"
+     ]
+    },
+    {
+     "name": "TSQLLint",
+     "aliases": [
+      "tsql lint"
+     ]
+    },
+    {
+     "name": "sqlcheck",
+     "aliases": [
+      "sql check"
+     ]
+    },
+    {
+     "name": "svlint",
+     "aliases": [
+      "sv lint"
+     ]
+    },
+    {
+     "name": "Verible",
+     "aliases": [
+      "verible-verilog-lint"
+     ]
+    },
+    {
+     "name": "SpyGlass",
+     "aliases": [
+      "Synopsys SpyGlass",
+      "SpyGlass Lint"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "README.md",
+     "why": "has SQL and Verilog/SystemVerilog sections"
+    },
+    {
+     "kind": "github",
+     "ref": "dense-analysis/ale",
+     "path": "supported-tools.md",
+     "why": "lists linters by language, including SQL and Verilog"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+ {
+  "guess": "fs.mqueue.queues_max",
+  "member": true,
+  "unsure": false,
+  "name": "fs.mqueue.queues_max",
+  "tier": "race",
+  "why": "A real POSIX message queue sysctl under /proc/sys/fs/mqueue/, documented in the kernel's admin-guide fs.rst."
+ }
+]

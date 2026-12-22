@@ -1,0 +1,408 @@
+{
+ "cid": "historical-cipher",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pin-wheel and other non-rotor cipher machines",
+   "why": "Category:Rotor machines lists only rotor designs, so Hagelin pin-wheel and lug-cage machines and other non-rotor mechanisms fall outside it.",
+   "answers": [
+    {
+     "name": "Hagelin C-36",
+     "aliases": [
+      "C-36",
+      "C-35"
+     ]
+    },
+    {
+     "name": "Hagelin C-38",
+     "aliases": [
+      "C-38",
+      "BC-38"
+     ]
+    },
+    {
+     "name": "Hagelin CX-52",
+     "aliases": [
+      "CX-52",
+      "C-52"
+     ]
+    },
+    {
+     "name": "Hagelin CD-57",
+     "aliases": [
+      "CD-57"
+     ]
+    },
+    {
+     "name": "Hagelin B-21",
+     "aliases": [
+      "B-21"
+     ]
+    },
+    {
+     "name": "Hagelin B-211",
+     "aliases": [
+      "B-211"
+     ]
+    },
+    {
+     "name": "M-209",
+     "aliases": [
+      "Hagelin M-209",
+      "CSP-1500"
+     ]
+    },
+    {
+     "name": "Kryha machine",
+     "aliases": [
+      "Kryha",
+      "Kryha Standard"
+     ]
+    },
+    {
+     "name": "Siemens T52",
+     "aliases": [
+      "Geheimschreiber",
+      "Sturgeon",
+      "T52"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Encryption devices",
+     "path": "",
+     "why": "cipher machines of all mechanisms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptomuseum.com/crypto/hagelin/index.htm",
+     "path": "",
+     "why": "enumerates Hagelin machine models"
+    }
+   ]
+  },
+  {
+   "kind": "Twentieth-century military hand field ciphers",
+   "why": "Category:Classical ciphers and pycipher cover textbook classical methods, not the named manual systems that armies and agents used from WWI to the Cold War.",
+   "answers": [
+    {
+     "name": "VIC cipher",
+     "aliases": [
+      "VIC"
+     ]
+    },
+    {
+     "name": "Double Playfair",
+     "aliases": [
+      "Doppelkastenschlüssel",
+      "Two-square cipher"
+     ]
+    },
+    {
+     "name": "Übchi",
+     "aliases": [
+      "Ubchi",
+      "double transposition"
+     ]
+    },
+    {
+     "name": "Straddling checkerboard",
+     "aliases": [
+      "straddle checkerboard"
+     ]
+    },
+    {
+     "name": "Reservehandverfahren",
+     "aliases": [
+      "RHV"
+     ]
+    },
+    {
+     "name": "Slidex",
+     "aliases": []
+    },
+    {
+     "name": "DRYAD",
+     "aliases": [
+      "DRYAD numeral cipher"
+     ]
+    },
+    {
+     "name": "Chaocipher",
+     "aliases": []
+    },
+    {
+     "name": "Navajo code talkers' code",
+     "aliases": [
+      "Navajo code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "links named historical systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptomuseum.com/crypto/index.htm",
+     "path": "",
+     "why": "museum index incl. hand systems"
+    }
+   ]
+  },
+  {
+   "kind": "Cipher disks, cylinders and strip devices",
+   "why": "Hand-operated mechanical aids are neither rotor machines nor classical cipher articles, so neither category lists them.",
+   "answers": [
+    {
+     "name": "Jefferson disk",
+     "aliases": [
+      "Jefferson wheel cipher",
+      "wheel cypher"
+     ]
+    },
+    {
+     "name": "Bazeries cylinder",
+     "aliases": [
+      "Bazeries cipher"
+     ]
+    },
+    {
+     "name": "M-94",
+     "aliases": [
+      "CSP-488"
+     ]
+    },
+    {
+     "name": "M-138-A",
+     "aliases": [
+      "M-138",
+      "strip cipher"
+     ]
+    },
+    {
+     "name": "Alberti cipher disk",
+     "aliases": [
+      "Alberti disk",
+      "formula"
+     ]
+    },
+    {
+     "name": "Wheatstone cryptograph",
+     "aliases": [
+      "Wheatstone cipher device"
+     ]
+    },
+    {
+     "name": "Confederate cipher disk",
+     "aliases": [
+      "CSA cipher disk"
+     ]
+    },
+    {
+     "name": "Cipher disk",
+     "aliases": [
+      "cipher wheel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Encryption devices",
+     "path": "",
+     "why": "includes disks and cylinders"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "links Jefferson, Wheatstone, M-94"
+    }
+   ]
+  },
+  {
+   "kind": "Teleprinter one-time-tape and early electronic online systems",
+   "why": "The Vernam-style and early electronic machines from before 1970 have no rotors and aren't classical, so all three sources skip them.",
+   "answers": [
+    {
+     "name": "Vernam cipher",
+     "aliases": [
+      "Vernam"
+     ]
+    },
+    {
+     "name": "One-time pad",
+     "aliases": [
+      "OTP",
+      "one-time tape"
+     ]
+    },
+    {
+     "name": "Rockex",
+     "aliases": [
+      "Telekrypton"
+     ]
+    },
+    {
+     "name": "SIGTOT",
+     "aliases": []
+    },
+    {
+     "name": "5-UCO",
+     "aliases": []
+    },
+    {
+     "name": "Siemens T43",
+     "aliases": [
+      "T43"
+     ]
+    },
+    {
+     "name": "KW-26",
+     "aliases": [
+      "ROMULUS"
+     ]
+    },
+    {
+     "name": "KW-37",
+     "aliases": [
+      "JASON"
+     ]
+    },
+    {
+     "name": "KW-7",
+     "aliases": [
+      "ORESTES"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:National Security Agency encryption devices",
+     "path": "",
+     "why": "NSA KW/KL series"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Stream_cipher.links.txt",
+     "path": "",
+     "why": "links Vernam and one-time pad"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese stepping-switch and national machines",
+   "why": "Japanese machines built on stepping switches or half-rotors are rarely filed under rotor machines, and their US codenames go unlisted.",
+   "answers": [
+    {
+     "name": "Purple",
+     "aliases": [
+      "Type B Cipher Machine",
+      "97-shiki obun inji-ki"
+     ]
+    },
+    {
+     "name": "Red",
+     "aliases": [
+      "Type A Cipher Machine",
+      "Type 91"
+     ]
+    },
+    {
+     "name": "JADE",
+     "aliases": []
+    },
+    {
+     "name": "CORAL",
+     "aliases": []
+    },
+    {
+     "name": "Orange",
+     "aliases": [
+      "Japanese naval attaché machine"
+     ]
+    },
+    {
+     "name": "Type 97 Typewriter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Encryption devices",
+     "path": "",
+     "why": "includes Type A/B machines"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "links Purple"
+    }
+   ]
+  },
+  {
+   "kind": "Early-modern named nomenclators and polyalphabetic systems",
+   "why": "Renaissance and court systems are filed under history of cryptography, not under the classical-cipher category or in pycipher's implementations.",
+   "answers": [
+    {
+     "name": "Great Cipher",
+     "aliases": [
+      "Rossignol cipher",
+      "Grand Chiffre"
+     ]
+    },
+    {
+     "name": "Alberti cipher",
+     "aliases": []
+    },
+    {
+     "name": "Trithemius cipher",
+     "aliases": [
+      "tabula recta",
+      "Trithemius tabula"
+     ]
+    },
+    {
+     "name": "Bellaso cipher",
+     "aliases": [
+      "Bellaso"
+     ]
+    },
+    {
+     "name": "Della Porta cipher",
+     "aliases": [
+      "Porta cipher"
+     ]
+    },
+    {
+     "name": "Nomenclator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "links Alberti, Trithemius, Great Cipher"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:History of cryptography",
+     "path": "",
+     "why": "historical systems"
+    }
+   ]
+  }
+ ]
+}

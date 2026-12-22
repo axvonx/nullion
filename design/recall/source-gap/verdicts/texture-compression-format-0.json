@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "ETC1A4",
+  "member": false,
+  "unsure": true,
+  "name": "ETC1A4",
+  "tier": "heisenbug",
+  "why": "I can't confirm a documented ETC1 alpha variant under this name."
+ },
+ {
+  "guess": "VTC",
+  "member": true,
+  "unsure": false,
+  "name": "VTC",
+  "tier": "race",
+  "why": "NVIDIA's Vector Texture Compression, exposed via the GL_NV_texture_compression_vtc extension."
+ },
+ {
+  "guess": "3Dc+",
+  "member": true,
+  "unsure": false,
+  "name": "3Dc+",
+  "tier": "race",
+  "why": "ATI's 3Dc+ texture compression name, used in ATI/AMD documentation."
+ },
+ {
+  "guess": "CTX1",
+  "member": true,
+  "unsure": false,
+  "name": "CTX1",
+  "tier": "heisenbug",
+  "why": "NVIDIA's two-channel block format for normal maps."
+ },
+ {
+  "guess": "DXT3A",
+  "member": false,
+  "unsure": true,
+  "name": "DXT3A",
+  "tier": "heisenbug",
+  "why": "I can't tell whether this is an established alpha-only name or just a DXT3/DXT5A-style guess."
+ },
+ {
+  "guess": "DXT5A",
+  "member": true,
+  "unsure": false,
+  "name": "DXT5A",
+  "tier": "race",
+  "why": "Common shorthand for an alpha-only DXT5-style block format, equivalent to BC4 in NVIDIA texture tools."
+ },
+ {
+  "guess": "VQ texture compression",
+  "member": true,
+  "unsure": false,
+  "name": "VQ",
+  "tier": "race",
+  "why": "Names vector-quantized texture compression, as in the Dreamcast PowerVR VQ texture format."
+ },
+ {
+  "guess": "Tex4x4",
+  "member": false,
+  "unsure": true,
+  "name": "Tex4x4",
+  "tier": "heisenbug",
+  "why": "I don't recognise this as a texture compression format name."
+ },
+ {
+  "guess": "UASTC HDR",
+  "member": true,
+  "unsure": false,
+  "name": "UASTC HDR",
+  "tier": "race",
+  "why": "The HDR mode of Basis Universal's UASTC format, named in the Basis Universal library."
+ },
+ {
+  "guess": "Oodle Texture",
+  "member": true,
+  "unsure": false,
+  "name": "Oodle Texture",
+  "tier": "race",
+  "why": "RAD Game Tools' supercompression for GPU block-compressed textures, part of the Oodle SDK."
+ },
+ {
+  "guess": "BTC",
+  "member": true,
+  "unsure": false,
+  "name": "BTC",
+  "tier": "heisenbug",
+  "why": "Shorthand for Block Truncation Coding, a named block texture compression scheme in the research literature."
+ },
+ {
+  "guess": "CCC",
+  "member": false,
+  "unsure": true,
+  "name": "CCC",
+  "tier": "heisenbug",
+  "why": "Could be Color Cell Compression or an unrelated name such as ATI's Catalyst Control Center, so I can't tell."
+ },
+ {
+  "guess": "PACKMAN",
+  "member": true,
+  "unsure": false,
+  "name": "PACKMAN",
+  "tier": "heisenbug",
+  "why": "A named mobile texture compression scheme from the research literature (Strom and Akenine-Möller)."
+ },
+ {
+  "guess": "VQ",
+  "member": true,
+  "unsure": false,
+  "name": "VQ",
+  "tier": "race",
+  "why": "Vector quantization, the name of the Dreamcast PowerVR VQ texture format."
+ },
+ {
+  "guess": "AFBC",
+  "member": true,
+  "unsure": false,
+  "name": "AFBC",
+  "tier": "race",
+  "why": "ARM Frame Buffer Compression, a named ARM Mali format that GPUs can also sample from."
+ },
+ {
+  "guess": "AFRC",
+  "member": false,
+  "unsure": true,
+  "name": "AFRC",
+  "tier": "heisenbug",
+  "why": "I'm not certain this is a named ARM texture or framebuffer compression format."
+ },
+ {
+  "guess": "UBWC",
+  "member": true,
+  "unsure": false,
+  "name": "UBWC",
+  "tier": "race",
+  "why": "Qualcomm's Universal Bandwidth Compression, a named Adreno GPU compression format."
+ },
+ {
+  "guess": "DCC",
+  "member": true,
+  "unsure": false,
+  "name": "DCC",
+  "tier": "race",
+  "why": "AMD's Delta Color Compression, a named GPU surface and texture compression format."
+ },
+ {
+  "guess": "PVRIC",
+  "member": true,
+  "unsure": false,
+  "name": "PVRIC",
+  "tier": "race",
+  "why": "Imagination's PowerVR Image Compression, a named lossless format in its documentation."
+ },
+ {
+  "guess": "CCS",
+  "member": false,
+  "unsure": true,
+  "name": "CCS",
+  "tier": "heisenbug",
+  "why": "Intel's Color Control Surface compression is a possible match, but I'm not sure it counts as a texture format."
+ },
+ {
+  "guess": "Color Cell Compression",
+  "member": true,
+  "unsure": false,
+  "name": "Color Cell Compression",
+  "tier": "heisenbug",
+  "why": "A named block colour compression scheme from a 1980s paper and an ancestor of S3TC."
+ },
+ {
+  "guess": "Block Truncation Coding",
+  "member": true,
+  "unsure": false,
+  "name": "Block Truncation Coding",
+  "tier": "heisenbug",
+  "why": "A named block image compression scheme in the research literature, used in texture coding papers."
+ },
+ {
+  "guess": "POOMA",
+  "member": false,
+  "unsure": false,
+  "name": "POOMA",
+  "tier": null,
+  "why": "POOMA is a C++ scientific computing framework, not a texture compression format."
+ },
+ {
+  "guess": "TREC",
+  "member": false,
+  "unsure": true,
+  "name": "TREC",
+  "tier": "heisenbug",
+  "why": "I don't recognise this as a texture compression format name."
+ },
+ {
+  "guess": "GST",
+  "member": false,
+  "unsure": true,
+  "name": "GST",
+  "tier": "heisenbug",
+  "why": "I don't recognise this as a texture compression format name."
+ }
+]

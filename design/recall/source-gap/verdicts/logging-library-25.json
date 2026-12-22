@@ -1,0 +1,154 @@
+[
+ {
+  "guess": "fast-logger",
+  "member": false,
+  "unsure": true,
+  "name": "fast-logger",
+  "tier": "heisenbug",
+  "why": "I can't confirm a well-known logging library by this exact name, so it goes to review."
+ },
+ {
+  "guess": "co-log",
+  "member": true,
+  "unsure": false,
+  "name": "co-log",
+  "tier": "heisenbug",
+  "why": "A Haskell logging library family (co-log-core, co-log) with public docs and packages."
+ },
+ {
+  "guess": "Logs (OCaml)",
+  "member": true,
+  "unsure": false,
+  "name": "Logs",
+  "tier": "heisenbug",
+  "why": "The OCaml logging library 'logs' by Daniel Bünzli, a published library with a documented API."
+ },
+ {
+  "guess": "bole",
+  "member": true,
+  "unsure": false,
+  "name": "bole",
+  "tier": "heisenbug",
+  "why": "A named Clojure logging library, though I am not fully certain of its details."
+ },
+ {
+  "guess": "go-logging",
+  "member": true,
+  "unsure": false,
+  "name": "go-logging",
+  "tier": "heisenbug",
+  "why": "The Go logging package github.com/op/go-logging, a published leveled logging library."
+ },
+ {
+  "guess": "NSLogger",
+  "member": true,
+  "unsure": false,
+  "name": "NSLogger",
+  "tier": "heisenbug",
+  "why": "Florent Pillet's logging library and viewer for iOS and macOS apps."
+ },
+ {
+  "guess": "LibLog",
+  "member": true,
+  "unsure": false,
+  "name": "LibLog",
+  "tier": "race",
+  "why": "Damian Hickey's .NET logging abstraction that wraps Serilog, NLog and log4net."
+ },
+ {
+  "guess": "ELMAH",
+  "member": true,
+  "unsure": false,
+  "name": "ELMAH",
+  "tier": "race",
+  "why": "Error Logging Modules and Handlers, a published ASP.NET error-logging library by Atif Aziz."
+ },
+ {
+  "guess": "Logging Application Block",
+  "member": true,
+  "unsure": false,
+  "name": "Logging Application Block",
+  "tier": "race",
+  "why": "Microsoft's Enterprise Library logging block, a named .NET logging library."
+ },
+ {
+  "guess": "simple_logger",
+  "member": false,
+  "unsure": true,
+  "name": "simple_logger",
+  "tier": "heisenbug",
+  "why": "Several small projects use this name, and I can't tell which one, if any, is a published logging library."
+ },
+ {
+  "guess": "defmt",
+  "member": true,
+  "unsure": false,
+  "name": "defmt",
+  "tier": "heisenbug",
+  "why": "Knurling's Rust logging framework for embedded targets."
+ },
+ {
+  "guess": "log4php",
+  "member": true,
+  "unsure": false,
+  "name": "log4php",
+  "tier": "heisenbug",
+  "why": "Apache's PHP port of the log4j family of logging libraries."
+ },
+ {
+  "guess": "Lograge",
+  "member": true,
+  "unsure": false,
+  "name": "Lograge",
+  "tier": "heisenbug",
+  "why": "A Ruby gem that replaces Rails' verbose request logging with a leveled, one-line format."
+ },
+ {
+  "guess": "fmtlog",
+  "member": true,
+  "unsure": false,
+  "name": "fmtlog",
+  "tier": "heisenbug",
+  "why": "A fast C++ logging library by MengRao built on fmt-style formatting."
+ },
+ {
+  "guess": "Scribe",
+  "member": false,
+  "unsure": false,
+  "name": "Scribe",
+  "tier": "",
+  "why": "Scribe is Facebook's log collection and aggregation system, which the scope excludes."
+ },
+ {
+  "guess": "Log4s",
+  "member": true,
+  "unsure": false,
+  "name": "Log4s",
+  "tier": "heisenbug",
+  "why": "A Scala logging facade over SLF4J and log4j, published on GitHub and Maven."
+ },
+ {
+  "guess": "log4cats",
+  "member": true,
+  "unsure": false,
+  "name": "log4cats",
+  "tier": "heisenbug",
+  "why": "A Scala logging abstraction for Cats Effect with pluggable backends."
+ },
+ {
+  "guess": "Timbre",
+  "member": true,
+  "unsure": false,
+  "name": "Timbre",
+  "tier": "heisenbug",
+  "why": "Peter Taoussanis's Clojure and ClojureScript logging library."
+ },
+ {
+  "guess": "MinLog",
+  "member": true,
+  "unsure": false,
+  "name": "MinLog",
+  "tier": "heisenbug",
+  "why": "Nathan Sweet's small Java logging library, used alongside Kryo."
+ }
+]

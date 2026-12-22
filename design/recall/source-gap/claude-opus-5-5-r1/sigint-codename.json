@@ -1,0 +1,534 @@
+{
+ "cid": "sigint-codename",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Shadow Brokers Windows exploits and frameworks",
+   "why": "The wiki categories carry articles only for the few famous tools (EternalBlue, DoublePulsar), not the dozens of other exploit and implant names in the 2017 Lost in Translation dump.",
+   "answers": [
+    {
+     "name": "EternalSynergy",
+     "aliases": [
+      "ETERNALSYNERGY"
+     ]
+    },
+    {
+     "name": "EternalChampion",
+     "aliases": [
+      "ETERNALCHAMPION"
+     ]
+    },
+    {
+     "name": "EmeraldThread",
+     "aliases": [
+      "EMERALDTHREAD"
+     ]
+    },
+    {
+     "name": "EducatedScholar",
+     "aliases": [
+      "EDUCATEDSCHOLAR"
+     ]
+    },
+    {
+     "name": "EclipsedWing",
+     "aliases": [
+      "ECLIPSEDWING"
+     ]
+    },
+    {
+     "name": "EnglishmanDentist",
+     "aliases": [
+      "ENGLISHMANDENTIST"
+     ]
+    },
+    {
+     "name": "ErraticGopher",
+     "aliases": [
+      "ERRATICGOPHER"
+     ]
+    },
+    {
+     "name": "EsteemAudit",
+     "aliases": [
+      "ESTEEMAUDIT"
+     ]
+    },
+    {
+     "name": "ExplodingCan",
+     "aliases": [
+      "EXPLODINGCAN"
+     ]
+    },
+    {
+     "name": "DanderSpritz",
+     "aliases": [
+      "DANDERSPRITZ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "x0rz/EQGRP_Lost_in_Translation",
+     "path": "windows",
+     "why": "full April 2017 Windows dump tree"
+    },
+    {
+     "kind": "github",
+     "ref": "misterch0c/shadowbroker",
+     "path": "windows",
+     "why": "mirror of the same dump with exploit XML configs"
+    }
+   ]
+  },
+  {
+   "kind": "GCHQ JTRIG effects tools",
+   "why": "JTRIG's tool names come from one leaked internal wiki page, and the GCHQ categories and the mass-surveillance list do not enumerate its catalog.",
+   "answers": [
+    {
+     "name": "ANGRY PIRATE",
+     "aliases": [
+      "Angry Pirate"
+     ]
+    },
+    {
+     "name": "CHANGELING",
+     "aliases": [
+      "Changeling"
+     ]
+    },
+    {
+     "name": "CLEAN SWEEP",
+     "aliases": [
+      "Clean Sweep"
+     ]
+    },
+    {
+     "name": "GESTATOR",
+     "aliases": [
+      "Gestator"
+     ]
+    },
+    {
+     "name": "HAVOK",
+     "aliases": [
+      "Havok"
+     ]
+    },
+    {
+     "name": "PREDATORS FACE",
+     "aliases": [
+      "Predators Face"
+     ]
+    },
+    {
+     "name": "ROLLING THUNDER",
+     "aliases": [
+      "Rolling Thunder"
+     ]
+    },
+    {
+     "name": "SPRING BISHOP",
+     "aliases": [
+      "Spring Bishop"
+     ]
+    },
+    {
+     "name": "UNDERPASS",
+     "aliases": [
+      "Underpass"
+     ]
+    },
+    {
+     "name": "SCRAPHEAP CHALLENGE",
+     "aliases": [
+      "Scrapheap Challenge"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+     "path": "",
+     "why": "reproduces the JTRIG tool list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Joint_Threat_Research_Intelligence_Group",
+     "path": "",
+     "why": "article lists JTRIG tools"
+    }
+   ]
+  },
+  {
+   "kind": "QUANTUM family and TAO implant names",
+   "why": "The sources name the umbrella systems and QUANTUMINSERT but not the sibling QUANTUM techniques or the TAO implants from the Snowden TAO slides.",
+   "answers": [
+    {
+     "name": "QUANTUMHAND",
+     "aliases": [
+      "QuantumHand"
+     ]
+    },
+    {
+     "name": "QUANTUMCOOKIE",
+     "aliases": [
+      "QuantumCookie"
+     ]
+    },
+    {
+     "name": "QUANTUMSQUIRREL",
+     "aliases": [
+      "QuantumSquirrel"
+     ]
+    },
+    {
+     "name": "QUANTUMDNS",
+     "aliases": [
+      "QuantumDNS"
+     ]
+    },
+    {
+     "name": "QUANTUMBOT",
+     "aliases": [
+      "QuantumBot"
+     ]
+    },
+    {
+     "name": "QUANTUMCOPPER",
+     "aliases": [
+      "QuantumCopper"
+     ]
+    },
+    {
+     "name": "QUANTUMSKY",
+     "aliases": [
+      "QuantumSky"
+     ]
+    },
+    {
+     "name": "QUANTUMSMACKDOWN",
+     "aliases": [
+      "QuantumSmackdown"
+     ]
+    },
+    {
+     "name": "UNITEDRAKE",
+     "aliases": [
+      "UnitedRake",
+      "United Rake"
+     ]
+    },
+    {
+     "name": "VALIDATOR",
+     "aliases": [
+      "Validator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/03/12/nsa-plans-infect-millions-computers-malware/",
+     "path": "",
+     "why": "TURBINE/QUANTUM story with linked slides naming variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/document/2014/03/12/one-way-quantum/",
+     "path": "",
+     "why": "'more than one way to QUANTUM' slide enumerates variants"
+    }
+   ]
+  },
+  {
+   "kind": "NSA internal databases and analyst tools",
+   "why": "Back-end repositories and analyst tools rarely have their own Wikipedia article, so the categories and the mass-surveillance list miss most of them.",
+   "answers": [
+    {
+     "name": "MARINA",
+     "aliases": [
+      "Marina"
+     ]
+    },
+    {
+     "name": "NUCLEON",
+     "aliases": [
+      "Nucleon"
+     ]
+    },
+    {
+     "name": "TRAFFICTHIEF",
+     "aliases": [
+      "TrafficThief"
+     ]
+    },
+    {
+     "name": "ANCHORY",
+     "aliases": [
+      "Anchory"
+     ]
+    },
+    {
+     "name": "ICREACH",
+     "aliases": [
+      "IC Reach"
+     ]
+    },
+    {
+     "name": "TREASURE MAP",
+     "aliases": [
+      "Treasure Map",
+      "TREASUREMAP"
+     ]
+    },
+    {
+     "name": "FASCIA",
+     "aliases": [
+      "Fascia"
+     ]
+    },
+    {
+     "name": "PRINTAURA",
+     "aliases": [
+      "PrintAura"
+     ]
+    },
+    {
+     "name": "SKIDROWE",
+     "aliases": [
+      "Skidrowe"
+     ]
+    },
+    {
+     "name": "GHOSTMACHINE",
+     "aliases": [
+      "GhostMachine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.aclu.org/nsa-documents-search",
+     "path": "",
+     "why": "searchable database of leaked documents"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.eff.org/nsa-spying/nsadocs",
+     "path": "",
+     "why": "index of leaked NSA documents by program"
+    }
+   ]
+  },
+  {
+   "kind": "Cable-partner and foreign-access SSO programs",
+   "why": "The sources cover the four headline Upstream programs but not the RAMPART family or the partner cable codenames that appear only in SSO slides.",
+   "answers": [
+    {
+     "name": "RAMPART-A",
+     "aliases": [
+      "Rampart-A",
+      "RAMPART A"
+     ]
+    },
+    {
+     "name": "RAMPART-T",
+     "aliases": [
+      "Rampart-T"
+     ]
+    },
+    {
+     "name": "RAMPART-M",
+     "aliases": [
+      "Rampart-M"
+     ]
+    },
+    {
+     "name": "RAMPART-I",
+     "aliases": [
+      "Rampart-I"
+     ]
+    },
+    {
+     "name": "WINDSTOP",
+     "aliases": [
+      "Windstop"
+     ]
+    },
+    {
+     "name": "DANCINGOASIS",
+     "aliases": [
+      "Dancing Oasis"
+     ]
+    },
+    {
+     "name": "SPINNERET",
+     "aliases": [
+      "Spinneret"
+     ]
+    },
+    {
+     "name": "MOONLIGHTPATH",
+     "aliases": [
+      "Moonlight Path"
+     ]
+    },
+    {
+     "name": "INCENSER",
+     "aliases": [
+      "Incenser"
+     ]
+    },
+    {
+     "name": "TRANSIENT THURIBLE",
+     "aliases": [
+      "Transient Thurible"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/06/18/nsa-surveillance-secret-cable-partners-revealed-rampart-a/",
+     "path": "",
+     "why": "RAMPART-A partner program documents"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/RAMPART-A",
+     "path": "",
+     "why": "article on the RAMPART family"
+    }
+   ]
+  },
+  {
+   "kind": "GCHQ web-tracking analysis tools",
+   "why": "The 2015 Karma Police disclosure named many GCHQ repositories and tools, but only Karma Police itself reached the wiki categories.",
+   "answers": [
+    {
+     "name": "MUTANT BROTH",
+     "aliases": [
+      "Mutant Broth"
+     ]
+    },
+    {
+     "name": "MEMORY HOLE",
+     "aliases": [
+      "Memory Hole"
+     ]
+    },
+    {
+     "name": "BLACK HOLE",
+     "aliases": [
+      "Black Hole"
+     ]
+    },
+    {
+     "name": "SOCIAL ANTHROPOID",
+     "aliases": [
+      "Social Anthropoid"
+     ]
+    },
+    {
+     "name": "MARBLED GECKO",
+     "aliases": [
+      "Marbled Gecko"
+     ]
+    },
+    {
+     "name": "INFINITE MONKEYS",
+     "aliases": [
+      "Infinite Monkeys"
+     ]
+    },
+    {
+     "name": "SAMUEL PEPYS",
+     "aliases": [
+      "Samuel Pepys"
+     ]
+    },
+    {
+     "name": "BLAZING SADDLES",
+     "aliases": [
+      "Blazing Saddles"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2015/09/25/gchq-radio-porn-spies-track-web-users-online-identities/",
+     "path": "",
+     "why": "Karma Police story naming the GCHQ tools"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow Brokers firewall exploits (2016 dump)",
+   "why": "The August 2016 Equation Group firewall toolkit names appear in the dump itself and in press coverage, not in wiki categories or the ANT catalog.",
+   "answers": [
+    {
+     "name": "EXTRABACON",
+     "aliases": [
+      "ExtraBacon"
+     ]
+    },
+    {
+     "name": "EPICBANANA",
+     "aliases": [
+      "EpicBanana"
+     ]
+    },
+    {
+     "name": "BENIGNCERTAIN",
+     "aliases": [
+      "BenignCertain"
+     ]
+    },
+    {
+     "name": "ESCALATEPLOWMAN",
+     "aliases": [
+      "EscalatePlowman"
+     ]
+    },
+    {
+     "name": "EGREGIOUSBLUNDER",
+     "aliases": [
+      "EgregiousBlunder"
+     ]
+    },
+    {
+     "name": "ELIGIBLEBACHELOR",
+     "aliases": [
+      "EligibleBachelor"
+     ]
+    },
+    {
+     "name": "ELIGIBLECANDIDATE",
+     "aliases": [
+      "EligibleCandidate"
+     ]
+    },
+    {
+     "name": "BANANAGLEE",
+     "aliases": [
+      "BananaGlee"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "x0rz/EQGRP",
+     "path": "Firewall",
+     "why": "August 2016 firewall dump tree"
+    }
+   ]
+  }
+ ]
+}

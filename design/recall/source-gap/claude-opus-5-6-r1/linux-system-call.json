@@ -1,0 +1,465 @@
+{
+ "cid": "linux-system-call",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Recently added calls (Linux 5.16 onwards)",
+   "why": "The mkerrisk/man-pages mirror is an old, frozen copy, so calls merged since then have no page in it.",
+   "answers": [
+    {
+     "name": "futex_waitv",
+     "aliases": []
+    },
+    {
+     "name": "cachestat",
+     "aliases": []
+    },
+    {
+     "name": "statmount",
+     "aliases": []
+    },
+    {
+     "name": "listmount",
+     "aliases": []
+    },
+    {
+     "name": "mseal",
+     "aliases": []
+    },
+    {
+     "name": "map_shadow_stack",
+     "aliases": []
+    },
+    {
+     "name": "fchmodat2",
+     "aliases": []
+    },
+    {
+     "name": "lsm_get_self_attr",
+     "aliases": []
+    },
+    {
+     "name": "setxattrat",
+     "aliases": []
+    },
+    {
+     "name": "open_tree_attr",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls/syscall_64.tbl",
+     "why": "current x86-64 table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "scripts/syscall.tbl",
+     "why": "current generic table"
+    }
+   ]
+  },
+  {
+   "kind": "Alpha OSF/1 compatibility calls",
+   "why": "They are listed only in the Alpha syscall table, and man2 does not document the OSF/1 compatibility layer.",
+   "answers": [
+    {
+     "name": "osf_getsysinfo",
+     "aliases": [
+      "getsysinfo"
+     ]
+    },
+    {
+     "name": "osf_setsysinfo",
+     "aliases": [
+      "setsysinfo"
+     ]
+    },
+    {
+     "name": "osf_sigprocmask",
+     "aliases": []
+    },
+    {
+     "name": "osf_select",
+     "aliases": []
+    },
+    {
+     "name": "osf_mount",
+     "aliases": []
+    },
+    {
+     "name": "osf_usleep_thread",
+     "aliases": []
+    },
+    {
+     "name": "osf_utsname",
+     "aliases": []
+    },
+    {
+     "name": "getxpid",
+     "aliases": []
+    },
+    {
+     "name": "getxuid",
+     "aliases": []
+    },
+    {
+     "name": "sethae",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/alpha/kernel/syscalls/syscall.tbl",
+     "why": "full Alpha table"
+    }
+   ]
+  },
+  {
+   "kind": "64-bit time variants for 32-bit architectures",
+   "why": "Man pages are filed under the base call, so the separate time64 entries in 32-bit tables get no page of their own.",
+   "answers": [
+    {
+     "name": "clock_gettime64",
+     "aliases": []
+    },
+    {
+     "name": "clock_settime64",
+     "aliases": []
+    },
+    {
+     "name": "clock_nanosleep_time64",
+     "aliases": []
+    },
+    {
+     "name": "futex_time64",
+     "aliases": []
+    },
+    {
+     "name": "ppoll_time64",
+     "aliases": []
+    },
+    {
+     "name": "pselect6_time64",
+     "aliases": []
+    },
+    {
+     "name": "recvmmsg_time64",
+     "aliases": []
+    },
+    {
+     "name": "utimensat_time64",
+     "aliases": []
+    },
+    {
+     "name": "timerfd_settime64",
+     "aliases": []
+    },
+    {
+     "name": "semtimedop_time64",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls/syscall_32.tbl",
+     "why": "i386 table, entries 403 to 423"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm/tools/syscall.tbl",
+     "why": "32-bit ARM table"
+    }
+   ]
+  },
+  {
+   "kind": "Architecture-specific calls without a man page",
+   "why": "man2 covers only some CPU-specific calls, while the rest appear only in per-architecture tables and headers.",
+   "answers": [
+    {
+     "name": "riscv_hwprobe",
+     "aliases": []
+    },
+    {
+     "name": "switch_endian",
+     "aliases": []
+    },
+    {
+     "name": "swapcontext",
+     "aliases": []
+    },
+    {
+     "name": "rtas",
+     "aliases": [
+      "ppc_rtas"
+     ]
+    },
+    {
+     "name": "utrap_install",
+     "aliases": []
+    },
+    {
+     "name": "kern_features",
+     "aliases": []
+    },
+    {
+     "name": "memory_ordering",
+     "aliases": []
+    },
+    {
+     "name": "sysmips",
+     "aliases": []
+    },
+    {
+     "name": "arc_settls",
+     "aliases": []
+    },
+    {
+     "name": "atomic_cmpxchg_32",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/powerpc/kernel/syscalls/syscall.tbl",
+     "why": "PowerPC table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/sparc/kernel/syscalls/syscall.tbl",
+     "why": "SPARC table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "scripts/syscall.tbl",
+     "why": "generic table with RISC-V and ARC entries"
+    }
+   ]
+  },
+  {
+   "kind": "Mainstream calls documented outside the old man-pages",
+   "why": "These calls shipped without a man2 page in that era, or were documented by their own library such as liburing.",
+   "answers": [
+    {
+     "name": "fsopen",
+     "aliases": []
+    },
+    {
+     "name": "fsconfig",
+     "aliases": []
+    },
+    {
+     "name": "fsmount",
+     "aliases": []
+    },
+    {
+     "name": "fspick",
+     "aliases": []
+    },
+    {
+     "name": "move_mount",
+     "aliases": []
+    },
+    {
+     "name": "open_tree",
+     "aliases": []
+    },
+    {
+     "name": "rseq",
+     "aliases": []
+    },
+    {
+     "name": "io_pgetevents",
+     "aliases": []
+    },
+    {
+     "name": "io_uring_enter",
+     "aliases": []
+    },
+    {
+     "name": "io_uring_register",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls/syscall_64.tbl",
+     "why": "lists them regardless of documentation"
+    },
+    {
+     "kind": "github",
+     "ref": "axboe/liburing",
+     "path": "man",
+     "why": "io_uring section 2 pages"
+    }
+   ]
+  },
+  {
+   "kind": "Calls of architectures removed from the kernel",
+   "why": "Blackfin and Metag were dropped in Linux 4.17, so their private calls survive only in older kernel headers, not in man2.",
+   "answers": [
+    {
+     "name": "sram_alloc",
+     "aliases": []
+    },
+    {
+     "name": "sram_free",
+     "aliases": []
+    },
+    {
+     "name": "dma_memcpy",
+     "aliases": []
+    },
+    {
+     "name": "bfin_spinlock",
+     "aliases": []
+    },
+    {
+     "name": "metag_setglobalbit",
+     "aliases": []
+    },
+    {
+     "name": "metag_set_fpu_flags",
+     "aliases": []
+    },
+    {
+     "name": "metag_set_tls",
+     "aliases": []
+    },
+    {
+     "name": "metag_get_tls",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v4.16/arch/blackfin/include/uapi/asm/unistd.h",
+     "path": "",
+     "why": "Blackfin call numbers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/torvalds/linux/v4.16/arch/metag/include/uapi/asm/unistd.h",
+     "path": "",
+     "why": "Metag call numbers"
+    }
+   ]
+  },
+  {
+   "kind": "ARM private calls",
+   "why": "They sit in a separate private number range defined in a header, outside both man2 and the normal ARM table.",
+   "answers": [
+    {
+     "name": "set_tls",
+     "aliases": [
+      "__ARM_NR_set_tls"
+     ]
+    },
+    {
+     "name": "get_tls",
+     "aliases": [
+      "__ARM_NR_get_tls"
+     ]
+    },
+    {
+     "name": "usr26",
+     "aliases": [
+      "__ARM_NR_usr26"
+     ]
+    },
+    {
+     "name": "usr32",
+     "aliases": [
+      "__ARM_NR_usr32"
+     ]
+    },
+    {
+     "name": "breakpoint",
+     "aliases": [
+      "__ARM_NR_breakpoint"
+     ]
+    },
+    {
+     "name": "cacheflush",
+     "aliases": [
+      "__ARM_NR_cacheflush"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm/include/uapi/asm/unistd.h",
+     "why": "defines the ARM private range"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy and stub table entries",
+   "why": "These reserved or obsolete slots have no man2 page, or their name is documented as a library function in section 3.",
+   "answers": [
+    {
+     "name": "epoll_ctl_old",
+     "aliases": []
+    },
+    {
+     "name": "epoll_wait_old",
+     "aliases": []
+    },
+    {
+     "name": "ulimit",
+     "aliases": []
+    },
+    {
+     "name": "profil",
+     "aliases": []
+    },
+    {
+     "name": "ftime",
+     "aliases": []
+    },
+    {
+     "name": "old_adjtimex",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls/syscall_32.tbl",
+     "why": "lists ulimit, profil and ftime"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls/syscall_64.tbl",
+     "why": "lists the old epoll slots"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/alpha/kernel/syscalls/syscall.tbl",
+     "why": "lists old_adjtimex"
+    }
+   ]
+  }
+ ]
+}

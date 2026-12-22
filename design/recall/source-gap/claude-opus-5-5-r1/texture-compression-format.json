@@ -1,0 +1,360 @@
+{
+ "cid": "texture-compression-format",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Mobile GPU vendor and Khronos ES formats",
+   "why": "The trees are desktop and server kernels with no Mesa or GLES driver code, and the wiki categories only list headline articles, so mobile vendor formats and their family names are mostly absent.",
+   "answers": [
+    {
+     "name": "PVRTC",
+     "aliases": [
+      "PVRTC1",
+      "PowerVR texture compression"
+     ]
+    },
+    {
+     "name": "PVRTC2",
+     "aliases": [
+      "PVRTC-II",
+      "PVRTCII"
+     ]
+    },
+    {
+     "name": "ATC",
+     "aliases": [
+      "ATITC",
+      "AMD texture compression",
+      "ATI texture compression"
+     ]
+    },
+    {
+     "name": "ETC1",
+     "aliases": [
+      "Ericsson Texture Compression",
+      "iPACKMAN"
+     ]
+    },
+    {
+     "name": "ETC2",
+     "aliases": []
+    },
+    {
+     "name": "EAC",
+     "aliases": [
+      "Ericsson Alpha Compression"
+     ]
+    },
+    {
+     "name": "ASTC",
+     "aliases": [
+      "Adaptive Scalable Texture Compression"
+     ]
+    },
+    {
+     "name": "ASTC HDR",
+     "aliases": [
+      "ASTC HDR profile"
+     ]
+    },
+    {
+     "name": "ETC1A4",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "BinomialLLC/basis_universal",
+     "path": "README.md",
+     "why": "lists every transcode target: ETC1/2, EAC, PVRTC1/2, ATC, ASTC, FXT1, BCn"
+    },
+    {
+     "kind": "github",
+     "ref": "KhronosGroup/Vulkan-Docs",
+     "path": "xml/vk.xml",
+     "why": "format block names for ASTC, ETC2, EAC, PVRTC (IMG) families"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy GL and D3D extension-era names",
+   "why": "Pre-DX10 and vendor OpenGL extension names (3dfx, NVIDIA, ATI) live in the GL registry and old SDKs, not in kernel trees or the two wiki categories.",
+   "answers": [
+    {
+     "name": "FXT1",
+     "aliases": [
+      "3dfx FXT1"
+     ]
+    },
+    {
+     "name": "VTC",
+     "aliases": [
+      "NV_texture_compression_vtc"
+     ]
+    },
+    {
+     "name": "LATC",
+     "aliases": [
+      "LATC1",
+      "LATC2"
+     ]
+    },
+    {
+     "name": "RGTC",
+     "aliases": [
+      "RGTC1",
+      "RGTC2"
+     ]
+    },
+    {
+     "name": "BPTC",
+     "aliases": [
+      "BPTC float"
+     ]
+    },
+    {
+     "name": "DXT2",
+     "aliases": []
+    },
+    {
+     "name": "DXT4",
+     "aliases": []
+    },
+    {
+     "name": "ATI1N",
+     "aliases": [
+      "ATI1"
+     ]
+    },
+    {
+     "name": "ATI2N",
+     "aliases": [
+      "ATI2",
+      "DXN"
+     ]
+    },
+    {
+     "name": "3Dc+",
+     "aliases": [
+      "3Dc plus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "KhronosGroup/OpenGL-Registry",
+     "path": "extensions",
+     "why": "extension specs per format: 3DFX FXT1, NV vtc, EXT latc/rgtc, ARB bptc, S3 s3tc"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/DirectXTex",
+     "path": "DDSTextureLoader/DDSTextureLoader11.cpp",
+     "why": "maps legacy DDS FourCCs (DXT2, DXT4, ATI1, ATI2, BC4U, BC5U, RXGB)"
+    }
+   ]
+  },
+  {
+   "kind": "Console and handheld native block formats",
+   "why": "Console GPU formats are documented by emulators and leaked SDK headers, which none of the OS trees or wiki categories cover.",
+   "answers": [
+    {
+     "name": "CMPR",
+     "aliases": [
+      "GameCube CMPR",
+      "GX CMPR"
+     ]
+    },
+    {
+     "name": "CTX1",
+     "aliases": []
+    },
+    {
+     "name": "DXT3A",
+     "aliases": []
+    },
+    {
+     "name": "DXT5A",
+     "aliases": []
+    },
+    {
+     "name": "DXN",
+     "aliases": [
+      "Xbox 360 DXN"
+     ]
+    },
+    {
+     "name": "VQ texture compression",
+     "aliases": [
+      "Dreamcast VQ",
+      "PVR VQ"
+     ]
+    },
+    {
+     "name": "Tex4x4",
+     "aliases": [
+      "4x4-texel compressed texture",
+      "Nintendo DS 4x4"
+     ]
+    },
+    {
+     "name": "GNF",
+     "aliases": [
+      "GNM texture format"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xenia-project/xenia",
+     "path": "src/xenia/gpu/xenos.h",
+     "why": "Xenos TextureFormat enum with CTX1, DXN, DXT3A, DXT5A"
+    },
+    {
+     "kind": "github",
+     "ref": "dolphin-emu/dolphin",
+     "path": "Source/Core/VideoCommon/TextureDecoder.h",
+     "why": "GameCube/Wii texture formats including CMPR"
+    }
+   ]
+  },
+  {
+   "kind": "Supercompressed, transcoding and RDO formats",
+   "why": "These come from game-industry libraries and the KTX2 spec, not kernels, and post-date most category pages.",
+   "answers": [
+    {
+     "name": "Basis Universal",
+     "aliases": [
+      "Basis",
+      "basisu"
+     ]
+    },
+    {
+     "name": "ETC1S",
+     "aliases": []
+    },
+    {
+     "name": "UASTC",
+     "aliases": [
+      "Universal ASTC"
+     ]
+    },
+    {
+     "name": "UASTC HDR",
+     "aliases": []
+    },
+    {
+     "name": "BasisLZ",
+     "aliases": []
+    },
+    {
+     "name": "Crunch",
+     "aliases": [
+      "CRN",
+      "crnlib"
+     ]
+    },
+    {
+     "name": "Oodle Texture",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "BinomialLLC/basis_universal",
+     "path": "README.md",
+     "why": "defines ETC1S, UASTC, UASTC HDR, BasisLZ"
+    },
+    {
+     "kind": "github",
+     "ref": "KhronosGroup/KTX-Specification",
+     "path": "ktxspec.adoc",
+     "why": "names BasisLZ supercompression and UASTC"
+    },
+    {
+     "kind": "github",
+     "ref": "BinomialLLC/crunch",
+     "path": "README.md",
+     "why": "Crunch/CRN format"
+    }
+   ]
+  },
+  {
+   "kind": "Research and paper formats",
+   "why": "Academic codecs appear in graphics papers and the Ericsson/Beers lineage, not in OS sources, and neural codecs are too recent for the categories.",
+   "answers": [
+    {
+     "name": "BTC",
+     "aliases": [
+      "Block Truncation Coding"
+     ]
+    },
+    {
+     "name": "CCC",
+     "aliases": [
+      "Color Cell Compression"
+     ]
+    },
+    {
+     "name": "PACKMAN",
+     "aliases": []
+    },
+    {
+     "name": "iPACKMAN",
+     "aliases": []
+    },
+    {
+     "name": "VQ",
+     "aliases": [
+      "vector quantization texture compression"
+     ]
+    },
+    {
+     "name": "YCoCg-DXT5",
+     "aliases": [
+      "YCoCg DXT5"
+     ]
+    },
+    {
+     "name": "NTC",
+     "aliases": [
+      "Neural Texture Compression",
+      "RTXNTC"
+     ]
+    },
+    {
+     "name": "S3TC",
+     "aliases": [
+      "DXTC",
+      "S3 Texture Compression"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Texture_compression",
+     "path": "",
+     "why": "history section names BTC, CCC, VQ, S3TC, FXT1, ETC, PVRTC, ASTC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ericsson_Texture_Compression",
+     "path": "",
+     "why": "PACKMAN and iPACKMAN lineage"
+    },
+    {
+     "kind": "github",
+     "ref": "NVIDIA-RTX/RTXNTC",
+     "path": "README.md",
+     "why": "Neural Texture Compression format"
+    }
+   ]
+  }
+ ]
+}

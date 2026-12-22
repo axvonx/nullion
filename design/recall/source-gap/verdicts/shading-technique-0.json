@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "dynamic diffuse global illumination",
+  "member": true,
+  "unsure": false,
+  "name": "Dynamic diffuse global illumination (DDGI)",
+  "tier": "race",
+  "why": "NVIDIA's real-time probe-based global illumination method (Majercik et al., 2019)."
+ },
+ {
+  "guess": "irradiance volumes",
+  "member": true,
+  "unsure": false,
+  "name": "Irradiance volumes",
+  "tier": "race",
+  "why": "Real global illumination technique storing irradiance in a 3D grid (Greger et al., 1998)."
+ },
+ {
+  "guess": "percentage-closer filtering",
+  "member": true,
+  "unsure": false,
+  "name": "Percentage-closer filtering",
+  "tier": "leak",
+  "why": "Real shadow-edge filtering method for shadow mapping (Reeves et al., 1987)."
+ },
+ {
+  "guess": "percentage-closer soft shadows",
+  "member": true,
+  "unsure": false,
+  "name": "Percentage-closer soft shadows",
+  "tier": "race",
+  "why": "Real soft-shadow technique extending PCF (Fernando, 2005)."
+ },
+ {
+  "guess": "variance shadow maps",
+  "member": true,
+  "unsure": false,
+  "name": "Variance shadow maps",
+  "tier": "race",
+  "why": "Real filterable shadow map technique (Donnelly and Lauritzen, 2006)."
+ },
+ {
+  "guess": "exponential shadow maps",
+  "member": true,
+  "unsure": false,
+  "name": "Exponential shadow maps",
+  "tier": "race",
+  "why": "Real shadow mapping variant using exponential depth comparison (Annen et al., 2007)."
+ },
+ {
+  "guess": "cascaded shadow maps",
+  "member": true,
+  "unsure": false,
+  "name": "Cascaded shadow maps",
+  "tier": "leak",
+  "why": "Real shadow technique splitting the view frustum into cascades, widely used in games."
+ },
+ {
+  "guess": "moment shadow mapping",
+  "member": true,
+  "unsure": false,
+  "name": "Moment shadow mapping",
+  "tier": "heisenbug",
+  "why": "Real shadow mapping method based on statistical moments (Peters and Klein, 2015)."
+ },
+ {
+  "guess": "contact shadows",
+  "member": true,
+  "unsure": false,
+  "name": "Contact shadows",
+  "tier": "race",
+  "why": "Named screen-space shadowing technique in real-time engines for small-scale contact shadows."
+ },
+ {
+  "guess": "perspective shadow maps",
+  "member": true,
+  "unsure": false,
+  "name": "Perspective shadow maps",
+  "tier": "heisenbug",
+  "why": "Real shadow map parameterisation technique (Stamminger and Drettakis, 2002)."
+ },
+ {
+  "guess": "ray-traced shadows",
+  "member": true,
+  "unsure": false,
+  "name": "Ray-traced shadows",
+  "tier": "leak",
+  "why": "Named shadowing approach using ray tracing, covered by the ray tracing sub-kind."
+ },
+ {
+  "guess": "Ward model",
+  "member": true,
+  "unsure": false,
+  "name": "Ward model",
+  "tier": "heisenbug",
+  "why": "Real anisotropic analytic reflectance model (Ward, 1992)."
+ },
+ {
+  "guess": "Torrance-Sparrow model",
+  "member": true,
+  "unsure": false,
+  "name": "Torrance-Sparrow model",
+  "tier": "heisenbug",
+  "why": "Real microfacet reflectance model (Torrance and Sparrow, 1967), basis of Cook-Torrance."
+ },
+ {
+  "guess": "ground-truth ambient occlusion",
+  "member": true,
+  "unsure": false,
+  "name": "Ground-truth ambient occlusion (GTAO)",
+  "tier": "race",
+  "why": "Real screen-space ambient occlusion method (Jimenez et al., 2016)."
+ },
+ {
+  "guess": "voxel ambient occlusion",
+  "member": true,
+  "unsure": false,
+  "name": "Voxel ambient occlusion (VXAO)",
+  "tier": "heisenbug",
+  "why": "Real voxel-based ambient occlusion technique from NVIDIA."
+ },
+ {
+  "guess": "multi-resolution screen-space ambient occlusion",
+  "member": false,
+  "unsure": true,
+  "name": "multi-resolution screen-space ambient occlusion",
+  "tier": "heisenbug",
+  "why": "Not recognised as a specific named technique; may be a generic description of multi-resolution SSAO variants."
+ },
+ {
+  "guess": "scalable ambient obscurance",
+  "member": true,
+  "unsure": false,
+  "name": "Scalable ambient obscurance",
+  "tier": "heisenbug",
+  "why": "Real screen-space ambient occlusion method (McGuire, 2012)."
+ },
+ {
+  "guess": "decoupled shading",
+  "member": true,
+  "unsure": false,
+  "name": "Decoupled shading",
+  "tier": "heisenbug",
+  "why": "Real shading-rate decoupling scheme in graphics pipelines (Ragan-Kelley et al., 2011)."
+ },
+ {
+  "guess": "inferred lighting",
+  "member": true,
+  "unsure": false,
+  "name": "Inferred lighting",
+  "tier": "heisenbug",
+  "why": "Real deferred-lighting variant from Volition used in game engines."
+ },
+ {
+  "guess": "X-Toon",
+  "member": true,
+  "unsure": false,
+  "name": "X-Toon",
+  "tier": "heisenbug",
+  "why": "Real extended toon shading model (Barla et al., 2006)."
+ },
+ {
+  "guess": "stippling",
+  "member": true,
+  "unsure": false,
+  "name": "Stippling",
+  "tier": "race",
+  "why": "Real non-photorealistic shading technique that renders tone with dot patterns."
+ },
+ {
+  "guess": "Marschner hair model",
+  "member": true,
+  "unsure": false,
+  "name": "Marschner hair model",
+  "tier": "heisenbug",
+  "why": "Real physically based hair shading model (Marschner et al., 2003)."
+ },
+ {
+  "guess": "texture-space diffusion",
+  "member": true,
+  "unsure": false,
+  "name": "Texture-space diffusion",
+  "tier": "heisenbug",
+  "why": "Real subsurface scattering method blurring lighting in texture space (Borshukov and Lewis, 2003)."
+ },
+ {
+  "guess": "screen-space subsurface scattering",
+  "member": true,
+  "unsure": false,
+  "name": "Screen-space subsurface scattering",
+  "tier": "race",
+  "why": "Real real-time subsurface scattering approximation (Jimenez et al., 2009)."
+ },
+ {
+  "guess": "pre-integrated skin shading",
+  "member": true,
+  "unsure": false,
+  "name": "Pre-integrated skin shading",
+  "tier": "heisenbug",
+  "why": "Real skin shading technique using pre-integrated scattering (Penner and Borshukov, 2011)."
+ }
+]

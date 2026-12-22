@@ -1,0 +1,542 @@
+{
+ "cid": "texture-compression-format",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "GPU-vendor lossless and fixed-rate surface compression",
+   "why": "These bandwidth-saving layouts are named in driver headers and vendor docs as modifiers, not under texture-compression headings.",
+   "answers": [
+    {
+     "name": "AFBC",
+     "aliases": [
+      "Arm Frame Buffer Compression",
+      "ARM Framebuffer Compression"
+     ]
+    },
+    {
+     "name": "AFRC",
+     "aliases": [
+      "Arm Fixed Rate Compression"
+     ]
+    },
+    {
+     "name": "UBWC",
+     "aliases": [
+      "Universal Bandwidth Compression",
+      "Qualcomm UBWC"
+     ]
+    },
+    {
+     "name": "DCC",
+     "aliases": [
+      "Delta Color Compression",
+      "AMD DCC"
+     ]
+    },
+    {
+     "name": "PVRIC",
+     "aliases": [
+      "PowerVR Image Compression",
+      "PVRIC4"
+     ]
+    },
+    {
+     "name": "CCS",
+     "aliases": [
+      "Color Control Surface",
+      "Intel CCS",
+      "CCS_E"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "include/uapi/drm/drm_fourcc.h",
+     "why": "vendor framebuffer modifiers with comments"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "",
+     "why": "search for drm_fourcc and AFBC docs if included"
+    }
+   ]
+  },
+  {
+   "kind": "Research paper formats",
+   "why": "Academic schemes live in graphics papers and their related-work sections, which OS source trees and wiki category titles do not list.",
+   "answers": [
+    {
+     "name": "PACKMAN",
+     "aliases": [
+      "PACKMAN texture compression"
+     ]
+    },
+    {
+     "name": "iPACKMAN",
+     "aliases": [
+      "ipackman"
+     ]
+    },
+    {
+     "name": "Color Cell Compression",
+     "aliases": [
+      "CCC",
+      "Colour Cell Compression"
+     ]
+    },
+    {
+     "name": "Block Truncation Coding",
+     "aliases": [
+      "BTC"
+     ]
+    },
+    {
+     "name": "POOMA",
+     "aliases": [
+      "POOMA texture compression"
+     ]
+    },
+    {
+     "name": "TREC",
+     "aliases": [
+      "Talisman TREC",
+      "Texture and Rendering Engine Compression"
+     ]
+    },
+    {
+     "name": "GST",
+     "aliases": [
+      "GPU-decodable Supercompressed Textures"
+     ]
+    },
+    {
+     "name": "S2TC",
+     "aliases": [
+      "Super Simple Texture Compression"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ericsson_Texture_Compression",
+     "path": "",
+     "why": "names the ETC research predecessors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Texture_compression",
+     "path": "",
+     "why": "overview with paper references"
+    }
+   ]
+  },
+  {
+   "kind": "Neural texture codecs",
+   "why": "They appeared recently in vendor SDKs and papers, after most of the harvested sources were written.",
+   "answers": [
+    {
+     "name": "Neural Texture Compression",
+     "aliases": [
+      "NTC",
+      "RTX NTC",
+      "RTX Neural Texture Compression"
+     ]
+    },
+    {
+     "name": "Neural Texture Block Compression",
+     "aliases": [
+      "NTBC"
+     ]
+    },
+    {
+     "name": "Texture Set Neural Compression",
+     "aliases": [
+      "TSNC",
+      "Intel TSNC"
+     ]
+    },
+    {
+     "name": "Block-Compressed Features",
+     "aliases": [
+      "BCf",
+      "Neural materials with block-compressed features"
+     ]
+    },
+    {
+     "name": "Neural Graphics Texture Compression",
+     "aliases": [
+      "Neural Graphics Texture Compression Supporting Random Access"
+     ]
+    },
+    {
+     "name": "Random-Access Neural Compression of Material Textures",
+     "aliases": [
+      "Random-access neural texture compression"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NVIDIA-RTX/RTXNTC",
+     "path": "README.md",
+     "why": "NVIDIA's neural texture SDK"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2305.17995",
+     "path": "",
+     "why": "NVIDIA random-access neural compression paper"
+    }
+   ]
+  },
+  {
+   "kind": "Console and early 3D hardware formats",
+   "why": "Proprietary console and 1990s card formats are documented in emulators and homebrew notes, not in the harvested OS trees.",
+   "answers": [
+    {
+     "name": "FXT1",
+     "aliases": [
+      "3dfx FXT1",
+      "3dfx texture compression"
+     ]
+    },
+    {
+     "name": "CTX1",
+     "aliases": [
+      "Xbox 360 CTX1"
+     ]
+    },
+    {
+     "name": "DXN",
+     "aliases": [
+      "Xbox 360 DXN"
+     ]
+    },
+    {
+     "name": "DXT3A",
+     "aliases": [
+      "Xbox 360 DXT3A"
+     ]
+    },
+    {
+     "name": "DXT5A",
+     "aliases": [
+      "Xbox 360 DXT5A"
+     ]
+    },
+    {
+     "name": "CMPR",
+     "aliases": [
+      "GameCube CMPR",
+      "GX CMPR"
+     ]
+    },
+    {
+     "name": "ETC1A4",
+     "aliases": [
+      "3DS ETC1A4"
+     ]
+    },
+    {
+     "name": "PowerVR VQ",
+     "aliases": [
+      "Dreamcast VQ",
+      "VQ texture compression",
+      "Vector quantization texture compression"
+     ]
+    },
+    {
+     "name": "Narrow Channel Compression",
+     "aliases": [
+      "NCC",
+      "3dfx NCC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xenia-project/xenia",
+     "path": "src/xenia/gpu/xenos.h",
+     "why": "Xbox 360 texture format enum"
+    },
+    {
+     "kind": "github",
+     "ref": "dolphin-emu/dolphin",
+     "path": "Source/Core/VideoCommon/TextureDecoder.h",
+     "why": "GameCube and Wii texture formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.3dbrew.org/wiki/GPU/Internal_Registers",
+     "path": "",
+     "why": "3DS texture formats"
+    }
+   ]
+  },
+  {
+   "kind": "Supercompressed and transcodable toolchain formats",
+   "why": "These names come from texture encoder repositories and console SDK announcements, which the plan does not harvest.",
+   "answers": [
+    {
+     "name": "UASTC HDR",
+     "aliases": [
+      "UASTC HDR 4x4"
+     ]
+    },
+    {
+     "name": "XUASTC LDR",
+     "aliases": [
+      "XUASTC"
+     ]
+    },
+    {
+     "name": "BasisLZ",
+     "aliases": [
+      "Basis LZ"
+     ]
+    },
+    {
+     "name": "CRN",
+     "aliases": [
+      "Crunch CRN",
+      ".crn"
+     ]
+    },
+    {
+     "name": "BCPack",
+     "aliases": [
+      "Xbox BCPack"
+     ]
+    },
+    {
+     "name": "Oodle Texture",
+     "aliases": [
+      "Oodle Texture RDO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "BinomialLLC/basis_universal",
+     "path": "README.md",
+     "why": "lists supported Basis formats"
+    },
+    {
+     "kind": "github",
+     "ref": "BinomialLLC/crunch",
+     "path": "README.md",
+     "why": "describes CRN and RDO DXT"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+     "path": "",
+     "why": "supercompression schemes including BasisLZ"
+    }
+   ]
+  },
+  {
+   "kind": "Channel-swizzled block formats and FourCC names",
+   "why": "These alternate names come from DDS FourCC codes, normal-map tricks and OpenGL extensions, a naming level below the main BCn articles.",
+   "answers": [
+    {
+     "name": "DXT5nm",
+     "aliases": [
+      "DXT5 normal map",
+      "BC3n"
+     ]
+    },
+    {
+     "name": "YCoCg-DXT5",
+     "aliases": [
+      "DXT5 YCoCg",
+      "YCoCg DXT"
+     ]
+    },
+    {
+     "name": "RXGB",
+     "aliases": [
+      "Doom 3 RXGB"
+     ]
+    },
+    {
+     "name": "ATI1N",
+     "aliases": [
+      "ATI1",
+      "3Dc+"
+     ]
+    },
+    {
+     "name": "ATI2N",
+     "aliases": [
+      "ATI2"
+     ]
+    },
+    {
+     "name": "RGTC",
+     "aliases": [
+      "Red-Green Texture Compression"
+     ]
+    },
+    {
+     "name": "LATC",
+     "aliases": [
+      "Luminance-Alpha Texture Compression"
+     ]
+    },
+    {
+     "name": "DXT2",
+     "aliases": []
+    },
+    {
+     "name": "DXT4",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec/dds.c",
+     "why": "DDS FourCCs and swizzled variants"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec/texturedsp.h",
+     "why": "block decoders by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/S3_Texture_Compression",
+     "path": "",
+     "why": "DXT family table"
+    }
+   ]
+  },
+  {
+   "kind": "Packed HDR texture encodings",
+   "why": "Shared-exponent, packed-float and multiplier encodings are treated as pixel formats, so compression-oriented heads and categories skip them.",
+   "answers": [
+    {
+     "name": "RGB9E5",
+     "aliases": [
+      "R9G9B9E5",
+      "shared exponent RGB"
+     ]
+    },
+    {
+     "name": "R11G11B10F",
+     "aliases": [
+      "R11F_G11F_B10F",
+      "RG11B10 float"
+     ]
+    },
+    {
+     "name": "RGBM",
+     "aliases": [
+      "RGBM encoding"
+     ]
+    },
+    {
+     "name": "RGBD",
+     "aliases": [
+      "RGBD encoding"
+     ]
+    },
+    {
+     "name": "LogLuv",
+     "aliases": [
+      "LogLuv encoding"
+     ]
+    },
+    {
+     "name": "RGBE",
+     "aliases": [
+      "Radiance RGBE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://registry.khronos.org/DataFormat/specs/1.3/dataformat.1.3.html",
+     "path": "",
+     "why": "defines packed float and shared-exponent formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://graphicrants.blogspot.com/2009/04/rgbm-color-encoding.html",
+     "path": "",
+     "why": "compares RGBM, RGBE and LogLuv"
+    }
+   ]
+  },
+  {
+   "kind": "GPU-texture video codecs",
+   "why": "VJ and live-media codecs that upload frames as compressed textures are catalogued as video codecs, not texture formats.",
+   "answers": [
+    {
+     "name": "Hap",
+     "aliases": [
+      "HAP codec",
+      "Vidvox Hap"
+     ]
+    },
+    {
+     "name": "Hap Q",
+     "aliases": [
+      "HapQ"
+     ]
+    },
+    {
+     "name": "Hap Alpha",
+     "aliases": [
+      "HapA"
+     ]
+    },
+    {
+     "name": "Hap R",
+     "aliases": [
+      "HapR"
+     ]
+    },
+    {
+     "name": "DXV",
+     "aliases": [
+      "Resolume DXV",
+      "DXV3"
+     ]
+    },
+    {
+     "name": "NotchLC",
+     "aliases": [
+      "Notch LC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Vidvox/hap",
+     "path": "documentation/HapVideoDRAFT.md",
+     "why": "Hap variants and their texture formats"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec/codec_desc.c",
+     "why": "lists Hap, DXV and NotchLC"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "fs.leases-enable",
+  "member": true,
+  "unsure": false,
+  "name": "fs.leases-enable",
+  "tier": "race",
+  "why": "Real fs sysctl that enables file leases, documented in admin-guide/sysctl/fs.rst."
+ },
+ {
+  "guess": "fs.dir-notify-enable",
+  "member": true,
+  "unsure": false,
+  "name": "fs.dir-notify-enable",
+  "tier": "heisenbug",
+  "why": "Real fs sysctl controlling directory change notification, documented in admin-guide/sysctl/fs.rst."
+ },
+ {
+  "guess": "fs.overflowuid",
+  "member": true,
+  "unsure": false,
+  "name": "fs.overflowuid",
+  "tier": "heisenbug",
+  "why": "Real overflow-UID sysctl in the kernel's fs sysctl table, alongside fs.overflowgid."
+ },
+ {
+  "guess": "net.core.netdev_budget",
+  "member": true,
+  "unsure": false,
+  "name": "net.core.netdev_budget",
+  "tier": "race",
+  "why": "Real net.core key limiting packets processed per NAPI poll, documented in admin-guide/sysctl/net.rst."
+ },
+ {
+  "guess": "net.core.busy_poll",
+  "member": true,
+  "unsure": false,
+  "name": "net.core.busy_poll",
+  "tier": "race",
+  "why": "Real net.core key for socket busy-poll timeout, documented in admin-guide/sysctl/net.rst."
+ },
+ {
+  "guess": "net.core.busy_read",
+  "member": true,
+  "unsure": false,
+  "name": "net.core.busy_read",
+  "tier": "race",
+  "why": "Real net.core key for busy-read timeout, documented in admin-guide/sysctl/net.rst."
+ },
+ {
+  "guess": "net.core.dev_weight",
+  "member": true,
+  "unsure": false,
+  "name": "net.core.dev_weight",
+  "tier": "heisenbug",
+  "why": "Real net.core key for per-device backlog weight in the kernel's net sysctl table."
+ },
+ {
+  "guess": "net.core.rps_sock_flow_entries",
+  "member": true,
+  "unsure": false,
+  "name": "net.core.rps_sock_flow_entries",
+  "tier": "heisenbug",
+  "why": "Real net.core key for RFS flow table size, documented in the networking scaling docs."
+ },
+ {
+  "guess": "net.core.bpf_jit_harden",
+  "member": true,
+  "unsure": false,
+  "name": "net.core.bpf_jit_harden",
+  "tier": "race",
+  "why": "Real net.core key hardening BPF JIT output, documented in admin-guide/sysctl/net.rst."
+ },
+ {
+  "guess": "net.unix.max_dgram_qlen",
+  "member": true,
+  "unsure": false,
+  "name": "net.unix.max_dgram_qlen",
+  "tier": "heisenbug",
+  "why": "Real unix-socket datagram queue limit, documented in admin-guide/sysctl/net.rst."
+ },
+ {
+  "guess": "net.ipv6.conf.all.disable_ipv6",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.conf.all.disable_ipv6",
+  "tier": "race",
+  "why": "Real IPv6 key under the all-interfaces conf path, documented in networking/ip-sysctl.rst; the key is disable_ipv6."
+ },
+ {
+  "guess": "net.ipv6.conf.all.accept_ra",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.conf.all.accept_ra",
+  "tier": "race",
+  "why": "Real IPv6 router-advertisement key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.conf.all.use_tempaddr",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.conf.all.use_tempaddr",
+  "tier": "heisenbug",
+  "why": "Real IPv6 privacy-address key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.conf.all.forwarding",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.conf.all.forwarding",
+  "tier": "race",
+  "why": "Real IPv6 forwarding key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.route.gc_thresh",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.route.gc_thresh",
+  "tier": "heisenbug",
+  "why": "Real IPv6 route cache garbage-collection threshold, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_count",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_count",
+  "tier": "heisenbug",
+  "why": "Real read-only conntrack entry count, documented in networking/nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_tcp_be_liberal",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_tcp_be_liberal",
+  "tier": "heisenbug",
+  "why": "Real conntrack TCP liberal-tracking key, documented in networking/nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.bridge.bridge-nf-call-iptables",
+  "member": true,
+  "unsure": false,
+  "name": "net.bridge.bridge-nf-call-iptables",
+  "tier": "race",
+  "why": "Real bridge netfilter key, present when br_netfilter is loaded and documented in the bridge networking docs."
+ },
+ {
+  "guess": "net.bridge.bridge-nf-call-ip6tables",
+  "member": true,
+  "unsure": false,
+  "name": "net.bridge.bridge-nf-call-ip6tables",
+  "tier": "race",
+  "why": "Real bridge netfilter IPv6 key, present when br_netfilter is loaded and documented in the bridge networking docs."
+ },
+ {
+  "guess": "net.ipv4.conf.all.rp_filter",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.rp_filter",
+  "tier": "race",
+  "why": "Real IPv4 reverse-path filter key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.conf.all.arp_ignore",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.arp_ignore",
+  "tier": "race",
+  "why": "Real IPv4 ARP reply-control key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.conf.all.arp_announce",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.arp_announce",
+  "tier": "heisenbug",
+  "why": "Real IPv4 ARP source-selection key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.conf.all.log_martians",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.log_martians",
+  "tier": "race",
+  "why": "Real IPv4 martian-packet logging key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.conf.all.send_redirects",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.send_redirects",
+  "tier": "heisenbug",
+  "why": "Real IPv4 ICMP redirect-sending key under conf/all, documented in networking/ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.conf.all.accept_source_route",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.accept_source_route",
+  "tier": "race",
+  "why": "Real IPv4 source-route acceptance key under conf/all, documented in networking/ip-sysctl.rst."
+ }
+]

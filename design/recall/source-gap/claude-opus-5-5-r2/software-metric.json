@@ -1,0 +1,590 @@
+{
+ "cid": "software-metric",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "Linter and static-analyser code metrics",
+   "why": "The sources cover one Rust analyser's metric set plus kernel and compiler trees, so metrics named only in Java/.NET linter and analyser docs (Checkstyle, PMD, Lanza–Marinescu detection strategies) are never listed.",
+   "answers": [
+    {
+     "name": "NPath complexity",
+     "aliases": [
+      "NPATH",
+      "npath"
+     ]
+    },
+    {
+     "name": "Non-commenting source statements",
+     "aliases": [
+      "NCSS",
+      "JavaNCSS"
+     ]
+    },
+    {
+     "name": "CRAP score",
+     "aliases": [
+      "CRAP",
+      "change risk anti-patterns",
+      "C.R.A.P."
+     ]
+    },
+    {
+     "name": "Essential complexity",
+     "aliases": [
+      "ev(G)",
+      "essential cyclomatic complexity"
+     ]
+    },
+    {
+     "name": "Class fan-out complexity",
+     "aliases": [
+      "ClassFanOutComplexity"
+     ]
+    },
+    {
+     "name": "Class data abstraction coupling",
+     "aliases": [
+      "DAC",
+      "data abstraction coupling"
+     ]
+    },
+    {
+     "name": "Boolean expression complexity",
+     "aliases": [
+      "BooleanExpressionComplexity"
+     ]
+    },
+    {
+     "name": "Access to foreign data",
+     "aliases": [
+      "ATFD"
+     ]
+    },
+    {
+     "name": "Weight of class",
+     "aliases": [
+      "WOC"
+     ]
+    },
+    {
+     "name": "Design complexity",
+     "aliases": [
+      "iv(G)",
+      "module design complexity"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "checkstyle/checkstyle",
+     "path": "src/site/xdoc/checks/metrics",
+     "why": "Checkstyle's metric checks, one page each"
+    },
+    {
+     "kind": "github",
+     "ref": "pmd/pmd",
+     "path": "docs/pages/pmd/rules/java/design.md",
+     "why": "PMD design rules: NPath, NCSS, ATFD, WOC, TCC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Essential_complexity_(numerical_measure_of_%22structuredness%22)",
+     "path": "",
+     "why": "McCabe's derived complexity measures"
+    }
+   ]
+  },
+  {
+   "kind": "Web performance and Core Web Vitals",
+   "why": "Browser and front-end metrics are defined by Google and W3C web docs, which none of these Unix source trees, code analysers or the software-metrics wiki category cover, and several are recent.",
+   "answers": [
+    {
+     "name": "Largest Contentful Paint",
+     "aliases": [
+      "LCP"
+     ]
+    },
+    {
+     "name": "Interaction to Next Paint",
+     "aliases": [
+      "INP"
+     ]
+    },
+    {
+     "name": "Cumulative Layout Shift",
+     "aliases": [
+      "CLS"
+     ]
+    },
+    {
+     "name": "First Input Delay",
+     "aliases": [
+      "FID"
+     ]
+    },
+    {
+     "name": "First Contentful Paint",
+     "aliases": [
+      "FCP"
+     ]
+    },
+    {
+     "name": "Time to First Byte",
+     "aliases": [
+      "TTFB"
+     ]
+    },
+    {
+     "name": "Time to Interactive",
+     "aliases": [
+      "TTI"
+     ]
+    },
+    {
+     "name": "Total Blocking Time",
+     "aliases": [
+      "TBT"
+     ]
+    },
+    {
+     "name": "Speed Index",
+     "aliases": [
+      "SI"
+     ]
+    },
+    {
+     "name": "First Meaningful Paint",
+     "aliases": [
+      "FMP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GoogleChrome/lighthouse",
+     "path": "core/audits/metrics",
+     "why": "one audit file per Lighthouse metric"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.dev/articles/vitals",
+     "path": "",
+     "why": "Core Web Vitals definitions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.dev/articles/user-centric-performance-metrics",
+     "path": "",
+     "why": "lists FCP, TTI, TBT, SI and the rest"
+    }
+   ]
+  },
+  {
+   "kind": "OO metric suites beyond Chidamber–Kemerer",
+   "why": "The code analyser implements only a few OO counts, and the MOOD, QMOOD and Bieman–Kang suites live in academic papers and Java tooling, not in C/Rust system trees.",
+   "answers": [
+    {
+     "name": "Method hiding factor",
+     "aliases": [
+      "MHF"
+     ]
+    },
+    {
+     "name": "Attribute hiding factor",
+     "aliases": [
+      "AHF"
+     ]
+    },
+    {
+     "name": "Method inheritance factor",
+     "aliases": [
+      "MIF"
+     ]
+    },
+    {
+     "name": "Attribute inheritance factor",
+     "aliases": [
+      "AIF"
+     ]
+    },
+    {
+     "name": "Polymorphism factor",
+     "aliases": [
+      "POF",
+      "PF"
+     ]
+    },
+    {
+     "name": "Coupling factor",
+     "aliases": [
+      "COF",
+      "CF"
+     ]
+    },
+    {
+     "name": "Tight class cohesion",
+     "aliases": [
+      "TCC"
+     ]
+    },
+    {
+     "name": "Loose class cohesion",
+     "aliases": [
+      "LCC"
+     ]
+    },
+    {
+     "name": "LCOM4",
+     "aliases": [
+      "lack of cohesion of methods 4"
+     ]
+    },
+    {
+     "name": "Cohesion among methods in class",
+     "aliases": [
+      "CAMC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mauricioaniche/ck",
+     "path": "README.md",
+     "why": "enumerates the OO metrics the ck tool computes, including TCC and LCC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.aivosto.com/project/help/pm-oo-mood.html",
+     "path": "",
+     "why": "lists the MOOD and MOOD2 metrics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.aivosto.com/project/help/pm-oo-cohesion.html",
+     "path": "",
+     "why": "cohesion metrics: LCOM variants, TCC, LCC"
+    }
+   ]
+  },
+  {
+   "kind": "DevOps, flow and SRE operations metrics",
+   "why": "Delivery and incident metrics come from recent practitioner reports and SRE books rather than code or the older wiki category, so a code-tree grep finds no definitions.",
+   "answers": [
+    {
+     "name": "Change failure rate",
+     "aliases": [
+      "CFR"
+     ]
+    },
+    {
+     "name": "Mean time to restore",
+     "aliases": [
+      "MTTR",
+      "time to restore service",
+      "failed deployment recovery time"
+     ]
+    },
+    {
+     "name": "Lead time for changes",
+     "aliases": [
+      "change lead time"
+     ]
+    },
+    {
+     "name": "Mean time to detect",
+     "aliases": [
+      "MTTD"
+     ]
+    },
+    {
+     "name": "Mean time to acknowledge",
+     "aliases": [
+      "MTTA"
+     ]
+    },
+    {
+     "name": "Mean time to failure",
+     "aliases": [
+      "MTTF"
+     ]
+    },
+    {
+     "name": "Error budget burn rate",
+     "aliases": [
+      "burn rate"
+     ]
+    },
+    {
+     "name": "Flow efficiency",
+     "aliases": []
+    },
+    {
+     "name": "Flow load",
+     "aliases": [
+      "work in progress",
+      "WIP"
+     ]
+    },
+    {
+     "name": "Flow time",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dora.dev/guides/dora-metrics-four-keys/",
+     "path": "",
+     "why": "the DORA delivery metrics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sre.google/workbook/alerting-on-slos/",
+     "path": "",
+     "why": "error budget and burn rate"
+    },
+    {
+     "kind": "url",
+     "ref": "https://flowframework.org/ffc-discover/flow-metrics/",
+     "path": "",
+     "why": "the Flow Framework metrics"
+    }
+   ]
+  },
+  {
+   "kind": "Functional size and estimation measures",
+   "why": "Functional sizing is an ISO/IFPUG standards and consultancy world with no code-tree presence, and the wiki category lists only the main few.",
+   "answers": [
+    {
+     "name": "COSMIC function points",
+     "aliases": [
+      "CFP",
+      "COSMIC FFP"
+     ]
+    },
+    {
+     "name": "IFPUG function points",
+     "aliases": [
+      "IFPUG FP",
+      "unadjusted function points",
+      "UFP"
+     ]
+    },
+    {
+     "name": "Mark II function points",
+     "aliases": [
+      "MkII FPA",
+      "Mk II"
+     ]
+    },
+    {
+     "name": "NESMA function points",
+     "aliases": [
+      "NESMA FPA"
+     ]
+    },
+    {
+     "name": "SNAP points",
+     "aliases": [
+      "SNAP",
+      "software non-functional assessment process"
+     ]
+    },
+    {
+     "name": "Feature points",
+     "aliases": []
+    },
+    {
+     "name": "Object points",
+     "aliases": [
+      "application points"
+     ]
+    },
+    {
+     "name": "Use case points",
+     "aliases": [
+      "UCP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Function_point",
+     "path": "",
+     "why": "lists the FP variants and standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/COSMIC_functional_size_measurement",
+     "path": "",
+     "why": "COSMIC method and its unit"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software metrics",
+     "path": "",
+     "why": "re-search it for sizing pages"
+    }
+   ]
+  },
+  {
+   "kind": "Repository-mining and evolution metrics",
+   "why": "These metrics come from mining-software-repositories research and git-forensics tools, which the analyser and source trees do not include.",
+   "answers": [
+    {
+     "name": "Bus factor",
+     "aliases": [
+      "truck factor",
+      "lorry factor"
+     ]
+    },
+    {
+     "name": "Change entropy",
+     "aliases": [
+      "entropy of changes"
+     ]
+    },
+    {
+     "name": "Temporal coupling",
+     "aliases": [
+      "logical coupling",
+      "change coupling"
+     ]
+    },
+    {
+     "name": "Code ownership",
+     "aliases": [
+      "entity ownership"
+     ]
+    },
+    {
+     "name": "Code age",
+     "aliases": []
+    },
+    {
+     "name": "Relative code churn",
+     "aliases": [
+      "relative churn"
+     ]
+    },
+    {
+     "name": "Sum of coupling",
+     "aliases": [
+      "SOC"
+     ]
+    },
+    {
+     "name": "Hotspot",
+     "aliases": [
+      "change hotspot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "adamtornhill/code-maat",
+     "path": "README.md",
+     "why": "lists its analyses: coupling, soc, churn, age, entity-ownership"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bus_factor",
+     "path": "",
+     "why": "bus factor definition"
+    },
+    {
+     "kind": "url",
+     "ref": "https://chaoss.community/kb-metrics-and-metrics-models/",
+     "path": "",
+     "why": "CHAOSS community health metrics"
+    }
+   ]
+  },
+  {
+   "kind": "Test adequacy and coverage criteria",
+   "why": "Coverage terms beyond those named in llvm-cov sit in testing-standard glossaries (ISTQB, DO-178C, BS 7925-2), which are not among the sources.",
+   "answers": [
+    {
+     "name": "Decision coverage",
+     "aliases": [
+      "DC"
+     ]
+    },
+    {
+     "name": "Condition coverage",
+     "aliases": [
+      "predicate coverage"
+     ]
+    },
+    {
+     "name": "Path coverage",
+     "aliases": [
+      "basis path coverage"
+     ]
+    },
+    {
+     "name": "Function coverage",
+     "aliases": [
+      "method coverage"
+     ]
+    },
+    {
+     "name": "LCSAJ coverage",
+     "aliases": [
+      "LCSAJ",
+      "TER3"
+     ]
+    },
+    {
+     "name": "All-uses coverage",
+     "aliases": [
+      "all-uses",
+      "data-flow coverage"
+     ]
+    },
+    {
+     "name": "Multiple condition coverage",
+     "aliases": [
+      "MCC"
+     ]
+    },
+    {
+     "name": "Defect detection percentage",
+     "aliases": [
+      "DDP"
+     ]
+    },
+    {
+     "name": "Region coverage",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://glossary.istqb.org/",
+     "path": "",
+     "why": "ISTQB glossary of coverage terms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_coverage",
+     "path": "",
+     "why": "lists the coverage criteria"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "llvm/docs/CommandGuide/llvm-cov.rst",
+     "why": "line, region, function, branch and MC/DC coverage"
+    }
+   ]
+  }
+ ]
+}

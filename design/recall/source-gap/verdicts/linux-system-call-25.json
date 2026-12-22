@@ -1,0 +1,26 @@
+[
+ {
+  "guess": "profil",
+  "member": false,
+  "unsure": false,
+  "name": "profil",
+  "tier": null,
+  "why": "profil(3) is a libc function that is not a syscall, so it falls under the libc-wrapper exclusion."
+ },
+ {
+  "guess": "ftime",
+  "member": false,
+  "unsure": false,
+  "name": "ftime",
+  "tier": null,
+  "why": "ftime(3) is an obsolete libc function built on gettimeofday, and Linux has no ftime syscall."
+ },
+ {
+  "guess": "old_adjtimex",
+  "member": false,
+  "unsure": true,
+  "name": "old_adjtimex",
+  "tier": "heisenbug",
+  "why": "adjtimex is a real syscall, but I cannot confirm that a separate old_adjtimex entry exists in any kernel syscall table."
+ }
+]

@@ -1,0 +1,459 @@
+{
+ "cid": "video-game-console-1990s",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Non-Nintendo cartridge handhelds",
+   "why": "The MAME path covers only Nintendo hardware and the wiki category only PlayStation, so rival handhelds from Japan, Taiwan, Hong Kong and Germany have no listing.",
+   "answers": [
+    {
+     "name": "Watara Supervision",
+     "aliases": [
+      "Supervision",
+      "QuickShot Supervision"
+     ]
+    },
+    {
+     "name": "Mega Duck",
+     "aliases": [
+      "Cougar Boy",
+      "Creatronic Mega Duck"
+     ]
+    },
+    {
+     "name": "Gamate",
+     "aliases": [
+      "Bit Corporation Gamate",
+      "Super Boy"
+     ]
+    },
+    {
+     "name": "Hartung Game Master",
+     "aliases": [
+      "Game Master",
+      "Systema 2000"
+     ]
+    },
+    {
+     "name": "WonderSwan",
+     "aliases": [
+      "Bandai WonderSwan"
+     ]
+    },
+    {
+     "name": "Neo Geo Pocket",
+     "aliases": [
+      "NGP",
+      "SNK Neo Geo Pocket"
+     ]
+    },
+    {
+     "name": "Neo Geo Pocket Color",
+     "aliases": [
+      "NGPC",
+      "Neo Geo Pocket Colour"
+     ]
+    },
+    {
+     "name": "TurboExpress",
+     "aliases": [
+      "PC Engine GT",
+      "Turbo Express"
+     ]
+    },
+    {
+     "name": "Sega Nomad",
+     "aliases": [
+      "Nomad",
+      "Genesis Nomad"
+     ]
+    },
+    {
+     "name": "Tiger Game.com",
+     "aliases": [
+      "Game.com",
+      "Game com"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Handheld game consoles",
+     "path": "",
+     "why": "enumerates handhelds across vendors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
+     "path": "",
+     "why": "handhelds listed with release years"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/mame.lst",
+     "why": "all drivers, not only Nintendo"
+    }
+   ]
+  },
+  {
+   "kind": "CD and LaserDisc multimedia consoles",
+   "why": "Consumer-electronics makers' disc players fall outside a Nintendo driver folder and a PlayStation category, and have little emulator database coverage.",
+   "answers": [
+    {
+     "name": "Tandy Video Information System",
+     "aliases": [
+      "Memorex VIS",
+      "Tandy VIS",
+      "VIS"
+     ]
+    },
+    {
+     "name": "TurboDuo",
+     "aliases": [
+      "PC Engine Duo",
+      "Turbo Duo"
+     ]
+    },
+    {
+     "name": "Philips CD-i",
+     "aliases": [
+      "CD-i",
+      "CDi"
+     ]
+    },
+    {
+     "name": "Pioneer LaserActive",
+     "aliases": [
+      "LaserActive"
+     ]
+    },
+    {
+     "name": "3DO Interactive Multiplayer",
+     "aliases": [
+      "3DO",
+      "Panasonic 3DO"
+     ]
+    },
+    {
+     "name": "PC-FX",
+     "aliases": [
+      "NEC PC-FX",
+      "PCFX"
+     ]
+    },
+    {
+     "name": "Wondermega",
+     "aliases": [
+      "Victor Wondermega",
+      "JVC X'Eye",
+      "X'Eye"
+     ]
+    },
+    {
+     "name": "Sega Multi-Mega",
+     "aliases": [
+      "Genesis CDX",
+      "Sega CDX",
+      "Multi-Mega"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:CD-ROM-based consoles",
+     "path": "",
+     "why": "enumerates disc consoles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fifth-generation video game consoles",
+     "path": "",
+     "why": "covers the mid-1990s multimedia wave"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+     "path": "",
+     "why": "home consoles listed by generation"
+    }
+   ]
+  },
+  {
+   "kind": "Consoles derived from home computers",
+   "why": "They are filed under their parent computer family (Amiga, CPC, C64, FM Towns, Macintosh), which none of the sources enumerate as consoles.",
+   "answers": [
+    {
+     "name": "Commodore 64 Games System",
+     "aliases": [
+      "C64GS",
+      "C64 Games System"
+     ]
+    },
+    {
+     "name": "Amstrad GX4000",
+     "aliases": [
+      "GX4000"
+     ]
+    },
+    {
+     "name": "Commodore CDTV",
+     "aliases": [
+      "CDTV",
+      "Amiga CDTV"
+     ]
+    },
+    {
+     "name": "Amiga CD32",
+     "aliases": [
+      "CD32",
+      "Commodore CD32"
+     ]
+    },
+    {
+     "name": "FM Towns Marty",
+     "aliases": [
+      "Fujitsu FM Towns Marty",
+      "Marty"
+     ]
+    },
+    {
+     "name": "Bandai Pippin",
+     "aliases": [
+      "Apple Pippin",
+      "Pippin",
+      "Pippin Atmark"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fourth-generation video game consoles",
+     "path": "",
+     "why": "covers early-1990s computer-based consoles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+     "path": "",
+     "why": "includes computer-derived consoles"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/mame.lst",
+     "why": "lists drivers across computer families"
+    }
+   ]
+  },
+  {
+   "kind": "Children's, educational and specialist Japanese machines",
+   "why": "They were sold as toys or learning aids, mostly only in Japan, so game-focused databases and Western category pages skip them.",
+   "answers": [
+    {
+     "name": "Sega Pico",
+     "aliases": [
+      "Pico",
+      "Kids Computer Pico"
+     ]
+    },
+    {
+     "name": "Yamaha Copera",
+     "aliases": [
+      "Copera",
+      "Mixt Book Player Copera"
+     ]
+    },
+    {
+     "name": "Konami Picno",
+     "aliases": [
+      "Picno"
+     ]
+    },
+    {
+     "name": "Bandai Playdia",
+     "aliases": [
+      "Playdia"
+     ]
+    },
+    {
+     "name": "Casio Loopy",
+     "aliases": [
+      "Loopy",
+      "My Seal Computer SV-100"
+     ]
+    },
+    {
+     "name": "Koei PasoGo",
+     "aliases": [
+      "PasoGo"
+     ]
+    },
+    {
+     "name": "Design Master Senshi Mangajukuu",
+     "aliases": [
+      "Design Master Denshi Mangajuku",
+      "Bandai Design Master"
+     ]
+    },
+    {
+     "name": "Barcode Battler",
+     "aliases": [
+      "Epoch Barcode Battler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/mame.lst",
+     "why": "lists obscure Japanese drivers"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "hash",
+     "why": "one software list per system, including niche ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+     "path": "",
+     "why": "includes Japan-only consoles"
+    }
+   ]
+  },
+  {
+   "kind": "Regional Famicom-compatible consoles",
+   "why": "Unlicensed local brands from Russia, Poland, China and elsewhere are usually treated as NES clones rather than given their own console entries.",
+   "answers": [
+    {
+     "name": "Dendy",
+     "aliases": [
+      "Dendy Junior",
+      "Dendy Classic"
+     ]
+    },
+    {
+     "name": "Pegasus",
+     "aliases": [
+      "Pegasus IQ-502",
+      "Pegasus console"
+     ]
+    },
+    {
+     "name": "Subor",
+     "aliases": [
+      "Xiaobawang",
+      "Little Tyrant"
+     ]
+    },
+    {
+     "name": "PolyStation",
+     "aliases": [
+      "Poly Station"
+     ]
+    },
+    {
+     "name": "Ending-Man Terminator",
+     "aliases": [
+      "Terminator 2",
+      "Ending Man"
+     ]
+    },
+    {
+     "name": "Golden China",
+     "aliases": [
+      "Golden China TV Game"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unlicensed Nintendo hardware",
+     "path": "",
+     "why": "enumerates clone consoles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Famiclone",
+     "path": "",
+     "why": "names clones by country"
+    }
+   ]
+  },
+  {
+   "kind": "Arcade-derived and commercially failed cartridge or CD systems",
+   "why": "Makers outside Nintendo and Sony with tiny libraries have no vendor folder or category among the current sources.",
+   "answers": [
+    {
+     "name": "Capcom Power System Changer",
+     "aliases": [
+      "CPS Changer",
+      "Capcom CPS Changer"
+     ]
+    },
+    {
+     "name": "Super A'Can",
+     "aliases": [
+      "Funtech Super A'Can",
+      "Super ACan"
+     ]
+    },
+    {
+     "name": "Tiger R-Zone",
+     "aliases": [
+      "R-Zone",
+      "RZone"
+     ]
+    },
+    {
+     "name": "Atari Jaguar",
+     "aliases": [
+      "Jaguar"
+     ]
+    },
+    {
+     "name": "Neo Geo AES",
+     "aliases": [
+      "Neo Geo",
+      "Advanced Entertainment System"
+     ]
+    },
+    {
+     "name": "Neo Geo CD",
+     "aliases": [
+      "NGCD",
+      "SNK Neo Geo CD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fifth-generation video game consoles",
+     "path": "",
+     "why": "includes failed mid-1990s systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fourth-generation video game consoles",
+     "path": "",
+     "why": "includes arcade-derived home systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+     "path": "",
+     "why": "lists minor makers with dates"
+    }
+   ]
+  }
+ ]
+}

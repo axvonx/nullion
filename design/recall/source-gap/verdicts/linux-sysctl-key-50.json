@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "net.ipv4.conf.all.proxy_arp",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.proxy_arp",
+  "tier": "race",
+  "why": "Real per-stack sysctl under /proc/sys/net/ipv4/conf/all/, documented in ip-sysctl.rst (the 'all' entry names the key, not an instance)."
+ },
+ {
+  "guess": "net.ipv4.conf.all.route_localnet",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.conf.all.route_localnet",
+  "tier": "race",
+  "why": "Real IPv4 conf sysctl documented in ip-sysctl.rst, allowing routing to 127/8."
+ },
+ {
+  "guess": "net.ipv4.neigh.default.gc_thresh1",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.neigh.default.gc_thresh1",
+  "tier": "race",
+  "why": "Real neighbour-table garbage-collection sysctl under /proc/sys/net/ipv4/neigh/default/."
+ },
+ {
+  "guess": "net.ipv4.neigh.default.base_reachable_time_ms",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.neigh.default.base_reachable_time_ms",
+  "tier": "race",
+  "why": "Real neighbour-table sysctl under /proc/sys/net/ipv4/neigh/default/ controlling reachability timing."
+ },
+ {
+  "guess": "net.mptcp.enabled",
+  "member": true,
+  "unsure": false,
+  "name": "net.mptcp.enabled",
+  "tier": "race",
+  "why": "Real MPTCP sysctl documented in Documentation/networking/mptcp-sysctl.rst."
+ },
+ {
+  "guess": "net.mptcp.checksum_enabled",
+  "member": true,
+  "unsure": false,
+  "name": "net.mptcp.checksum_enabled",
+  "tier": "race",
+  "why": "Real MPTCP sysctl documented in mptcp-sysctl.rst."
+ },
+ {
+  "guess": "net.mptcp.add_addr_timeout",
+  "member": true,
+  "unsure": false,
+  "name": "net.mptcp.add_addr_timeout",
+  "tier": "race",
+  "why": "Real MPTCP sysctl documented in mptcp-sysctl.rst."
+ },
+ {
+  "guess": "net.mptcp.scheduler",
+  "member": true,
+  "unsure": false,
+  "name": "net.mptcp.scheduler",
+  "tier": "race",
+  "why": "Real MPTCP sysctl documented in mptcp-sysctl.rst selecting the packet scheduler."
+ },
+ {
+  "guess": "net.sctp.rto_initial",
+  "member": true,
+  "unsure": false,
+  "name": "net.sctp.rto_initial",
+  "tier": "race",
+  "why": "Real SCTP sysctl defined in the kernel's SCTP sysctl table."
+ },
+ {
+  "guess": "net.sctp.addip_enable",
+  "member": true,
+  "unsure": false,
+  "name": "net.sctp.addip_enable",
+  "tier": "race",
+  "why": "Real SCTP sysctl defined in the kernel's SCTP sysctl table."
+ },
+ {
+  "guess": "net.sctp.auth_enable",
+  "member": true,
+  "unsure": false,
+  "name": "net.sctp.auth_enable",
+  "tier": "race",
+  "why": "Real SCTP sysctl defined in the kernel's SCTP sysctl table."
+ },
+ {
+  "guess": "net.sctp.hb_interval",
+  "member": true,
+  "unsure": false,
+  "name": "net.sctp.hb_interval",
+  "tier": "race",
+  "why": "Real SCTP sysctl defined in the kernel's SCTP sysctl table for heartbeat interval."
+ },
+ {
+  "guess": "net.mpls.platform_labels",
+  "member": true,
+  "unsure": false,
+  "name": "net.mpls.platform_labels",
+  "tier": "race",
+  "why": "Real MPLS sysctl documented in Documentation/networking/mpls-sysctl.rst."
+ },
+ {
+  "guess": "fs.xfs.xfssyncd_centisecs",
+  "member": true,
+  "unsure": false,
+  "name": "fs.xfs.xfssyncd_centisecs",
+  "tier": "heisenbug",
+  "why": "Real XFS sysctl under /proc/sys/fs/xfs/ listed in admin-guide/xfs.rst."
+ },
+ {
+  "guess": "fs.xfs.error_level",
+  "member": true,
+  "unsure": false,
+  "name": "fs.xfs.error_level",
+  "tier": "heisenbug",
+  "why": "Real XFS sysctl under /proc/sys/fs/xfs/ documented in admin-guide/xfs.rst."
+ },
+ {
+  "guess": "fs.xfs.panic_mask",
+  "member": true,
+  "unsure": false,
+  "name": "fs.xfs.panic_mask",
+  "tier": "heisenbug",
+  "why": "Real XFS sysctl under /proc/sys/fs/xfs/ documented in admin-guide/xfs.rst."
+ },
+ {
+  "guess": "fs.xfs.inherit_noatime",
+  "member": true,
+  "unsure": false,
+  "name": "fs.xfs.inherit_noatime",
+  "tier": "heisenbug",
+  "why": "Real XFS sysctl under /proc/sys/fs/xfs/ documented in admin-guide/xfs.rst."
+ },
+ {
+  "guess": "fs.xfs.rotorstep",
+  "member": true,
+  "unsure": false,
+  "name": "fs.xfs.rotorstep",
+  "tier": "heisenbug",
+  "why": "Real XFS sysctl under /proc/sys/fs/xfs/ documented in admin-guide/xfs.rst."
+ },
+ {
+  "guess": "fs.nfs.nlm_grace_period",
+  "member": true,
+  "unsure": false,
+  "name": "fs.nfs.nlm_grace_period",
+  "tier": "heisenbug",
+  "why": "Real NFS/lockd sysctl under /proc/sys/fs/nfs/ defined in the kernel's NFS sysctl table."
+ },
+ {
+  "guess": "fs.nfs.nlm_tcpport",
+  "member": true,
+  "unsure": false,
+  "name": "fs.nfs.nlm_tcpport",
+  "tier": "heisenbug",
+  "why": "Real NFS/lockd sysctl under /proc/sys/fs/nfs/ defined in the kernel's NFS sysctl table."
+ },
+ {
+  "guess": "sunrpc.tcp_slot_table_entries",
+  "member": true,
+  "unsure": false,
+  "name": "sunrpc.tcp_slot_table_entries",
+  "tier": "heisenbug",
+  "why": "Real sunrpc sysctl under /proc/sys/sunrpc/ defined in net/sunrpc."
+ },
+ {
+  "guess": "sunrpc.rpc_debug",
+  "member": true,
+  "unsure": false,
+  "name": "sunrpc.rpc_debug",
+  "tier": "heisenbug",
+  "why": "Real sunrpc debug sysctl under /proc/sys/sunrpc/ defined in net/sunrpc."
+ },
+ {
+  "guess": "fs.fuse.max_pages_limit",
+  "member": true,
+  "unsure": false,
+  "name": "fs.fuse.max_pages_limit",
+  "tier": "heisenbug",
+  "why": "Real FUSE sysctl under /proc/sys/fs/fuse/ defined in fs/fuse."
+ },
+ {
+  "guess": "dev.cdrom.autoclose",
+  "member": true,
+  "unsure": false,
+  "name": "dev.cdrom.autoclose",
+  "tier": "heisenbug",
+  "why": "Real device sysctl under /proc/sys/dev/cdrom/ documented in the CD-ROM driver docs."
+ },
+ {
+  "guess": "dev.cdrom.autoeject",
+  "member": true,
+  "unsure": false,
+  "name": "dev.cdrom.autoeject",
+  "tier": "heisenbug",
+  "why": "Real device sysctl under /proc/sys/dev/cdrom/ documented in the CD-ROM driver docs."
+ }
+]

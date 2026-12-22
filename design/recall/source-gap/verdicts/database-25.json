@@ -1,0 +1,18 @@
+[
+ {
+  "guess": "VAX DBMS",
+  "member": true,
+  "unsure": false,
+  "name": "VAX DBMS",
+  "tier": "race",
+  "why": "Digital Equipment Corporation's CODASYL network DBMS for VAX systems, a named commercial database product."
+ },
+ {
+  "guess": "System 1022",
+  "member": false,
+  "unsure": true,
+  "name": "System 1022",
+  "tier": "heisenbug",
+  "why": "Not a DBMS I recognise, so it goes to a reviewer to check whether it is a named database system."
+ }
+]

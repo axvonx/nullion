@@ -1,0 +1,154 @@
+[
+ {
+  "guess": "Neural Texture Block Compression",
+  "member": true,
+  "unsure": false,
+  "name": "Neural Texture Block Compression",
+  "tier": "heisenbug",
+  "why": "NVIDIA's named neural block texture codec from published research on GPU texture compression."
+ },
+ {
+  "guess": "Texture Set Neural Compression",
+  "member": true,
+  "unsure": false,
+  "name": "Texture Set Neural Compression",
+  "tier": "heisenbug",
+  "why": "Named neural texture-set codec from NVIDIA research papers on GPU material textures."
+ },
+ {
+  "guess": "Block-Compressed Features",
+  "member": false,
+  "unsure": true,
+  "name": "Block-Compressed Features",
+  "tier": "heisenbug",
+  "why": "Reads as a generic description of block compression, not a recognised named format."
+ },
+ {
+  "guess": "Neural Graphics Texture Compression",
+  "member": false,
+  "unsure": false,
+  "name": "Neural Graphics Texture Compression",
+  "tier": "heisenbug",
+  "why": "Descriptive umbrella phrase for neural texture compression, not a specific named format."
+ },
+ {
+  "guess": "Random-Access Neural Compression of Material Textures",
+  "member": false,
+  "unsure": false,
+  "name": "Random-Access Neural Compression of Material Textures",
+  "tier": "heisenbug",
+  "why": "This is a paper title describing a method, not the name of a texture format."
+ },
+ {
+  "guess": "PowerVR VQ",
+  "member": true,
+  "unsure": false,
+  "name": "PowerVR VQ",
+  "tier": "race",
+  "why": "PowerVR's vector-quantised texture compression (Dreamcast-era PVR VQ), a named vendor format."
+ },
+ {
+  "guess": "Narrow Channel Compression",
+  "member": false,
+  "unsure": true,
+  "name": "Narrow Channel Compression",
+  "tier": "heisenbug",
+  "why": "Not a format name I can place; may be a generic description of channel-reduced compression."
+ },
+ {
+  "guess": "XUASTC LDR",
+  "member": true,
+  "unsure": false,
+  "name": "XUASTC LDR",
+  "tier": "race",
+  "why": "Basis Universal transcode target format (extended UASTC, low dynamic range)."
+ },
+ {
+  "guess": "BCPack",
+  "member": true,
+  "unsure": false,
+  "name": "BCPack",
+  "tier": "race",
+  "why": "Microsoft's hardware-decompressed BC texture packing format for Xbox Series consoles."
+ },
+ {
+  "guess": "RXGB",
+  "member": false,
+  "unsure": true,
+  "name": "RXGB",
+  "tier": "heisenbug",
+  "why": "A channel-swizzle naming convention for normal maps in DXT5/BC3, unclear if it counts as a format."
+ },
+ {
+  "guess": "R11G11B10F",
+  "member": false,
+  "unsure": false,
+  "name": "R11G11B10F",
+  "tier": "heisenbug",
+  "why": "An uncompressed float pixel format and API enum name, not a compression format."
+ },
+ {
+  "guess": "RGBD",
+  "member": true,
+  "unsure": false,
+  "name": "RGBD",
+  "tier": "race",
+  "why": "Named HDR texture encoding (RGB plus a depth-style scale channel) used in game engines."
+ },
+ {
+  "guess": "LogLuv",
+  "member": true,
+  "unsure": false,
+  "name": "LogLuv",
+  "tier": "heisenbug",
+  "why": "Named log-luminance HDR encoding (Greg Ward) used for HDR texture and image storage."
+ },
+ {
+  "guess": "Hap",
+  "member": true,
+  "unsure": false,
+  "name": "Hap",
+  "tier": "race",
+  "why": "Named GPU-texture video codec built on DXT/BC block-compressed frames."
+ },
+ {
+  "guess": "Hap Q",
+  "member": false,
+  "unsure": false,
+  "name": "Hap Q",
+  "tier": "race",
+  "why": "A variant of the Hap family, and the scope counts formats by base name, not variant."
+ },
+ {
+  "guess": "Hap Alpha",
+  "member": false,
+  "unsure": false,
+  "name": "Hap Alpha",
+  "tier": "race",
+  "why": "A variant of the Hap family, and the scope counts formats by base name, not variant."
+ },
+ {
+  "guess": "Hap R",
+  "member": false,
+  "unsure": false,
+  "name": "Hap R",
+  "tier": "race",
+  "why": "A variant of the Hap family, and the scope counts formats by base name, not variant."
+ },
+ {
+  "guess": "DXV",
+  "member": true,
+  "unsure": false,
+  "name": "DXV",
+  "tier": "race",
+  "why": "Resolume's named GPU-texture video codec, storing block-compressed frames for playback."
+ },
+ {
+  "guess": "NotchLC",
+  "member": true,
+  "unsure": false,
+  "name": "NotchLC",
+  "tier": "heisenbug",
+  "why": "Notch's named GPU-texture video codec, decoded directly into block-compressed textures."
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Dameng",
+  "member": true,
+  "unsure": false,
+  "name": "Dameng",
+  "tier": "race",
+  "why": "Dameng (DM Database) is a named Chinese relational DBMS from the Dameng company."
+ },
+ {
+  "guess": "Postgres Pro",
+  "member": true,
+  "unsure": false,
+  "name": "Postgres Pro",
+  "tier": "race",
+  "why": "Postgres Pro is a named commercial PostgreSQL-based DBMS from Russia."
+ },
+ {
+  "guess": "Marqo",
+  "member": false,
+  "unsure": false,
+  "name": "Marqo",
+  "tier": null,
+  "why": "Marqo is marketed as a vector search engine, which the scope puts out."
+ },
+ {
+  "guess": "Peloton",
+  "member": false,
+  "unsure": true,
+  "name": "Peloton",
+  "tier": "heisenbug",
+  "why": "I cannot place a database product named Peloton, so it goes to review."
+ },
+ {
+  "guess": "WatermelonDB",
+  "member": true,
+  "unsure": false,
+  "name": "WatermelonDB",
+  "tier": "race",
+  "why": "WatermelonDB is a named reactive database library for React Native, built on SQLite."
+ },
+ {
+  "guess": "Couchbase Lite",
+  "member": true,
+  "unsure": false,
+  "name": "Couchbase Lite",
+  "tier": "race",
+  "why": "Couchbase Lite is a named embedded NoSQL database from Couchbase."
+ },
+ {
+  "guess": "D3",
+  "member": false,
+  "unsure": false,
+  "name": "D3",
+  "tier": null,
+  "why": "D3 is a JavaScript visualisation library, not a database system."
+ },
+ {
+  "guess": "ScarletDME",
+  "member": true,
+  "unsure": false,
+  "name": "ScarletDME",
+  "tier": "heisenbug",
+  "why": "ScarletDME is a named open-source multivalue DBMS descended from Pick-style DME."
+ },
+ {
+  "guess": "DMS-1100",
+  "member": true,
+  "unsure": false,
+  "name": "DMS-1100",
+  "tier": "heisenbug",
+  "why": "DMS-1100 is a named Univac/Sperry network DBMS for the 1100-series mainframes."
+ },
+ {
+  "guess": "DM",
+  "member": false,
+  "unsure": true,
+  "name": "DM",
+  "tier": "race",
+  "why": "DM is ambiguous and may abbreviate Dameng, so it goes to review."
+ },
+ {
+  "guess": "ShenTong",
+  "member": true,
+  "unsure": false,
+  "name": "Shentong",
+  "tier": "heisenbug",
+  "why": "Shentong (ShenTong) is a named Chinese relational DBMS."
+ },
+ {
+  "guess": "Vespa",
+  "member": false,
+  "unsure": false,
+  "name": "Vespa",
+  "tier": null,
+  "why": "Vespa is a search and serving engine, which the scope puts out."
+ },
+ {
+  "guess": "Zilliz Cloud",
+  "member": true,
+  "unsure": false,
+  "name": "Zilliz Cloud",
+  "tier": "race",
+  "why": "Zilliz Cloud is a hosted vector database service sold under its own product name."
+ },
+ {
+  "guess": "Graphite",
+  "member": false,
+  "unsure": true,
+  "name": "Graphite",
+  "tier": "race",
+  "why": "Graphite is a metrics system with a Whisper time-series store, so its membership needs review."
+ },
+ {
+  "guess": "PFS:File",
+  "member": true,
+  "unsure": false,
+  "name": "PFS:File",
+  "tier": "heisenbug",
+  "why": "PFS:File is a named 1980s flat-file DBMS from Software Publishing."
+ },
+ {
+  "guess": "Kexi",
+  "member": true,
+  "unsure": false,
+  "name": "Kexi",
+  "tier": "race",
+  "why": "Kexi is a named KDE desktop database application, comparable to Access."
+ },
+ {
+  "guess": "Hive",
+  "member": true,
+  "unsure": false,
+  "name": "Apache Hive",
+  "tier": "race",
+  "why": "Apache Hive is a named data warehouse system with a SQL query engine over Hadoop."
+ },
+ {
+  "guess": "Isar",
+  "member": true,
+  "unsure": false,
+  "name": "Isar",
+  "tier": "heisenbug",
+  "why": "Isar is a named embedded NoSQL database for Flutter."
+ },
+ {
+  "guess": "HighGo",
+  "member": true,
+  "unsure": false,
+  "name": "HighGo",
+  "tier": "heisenbug",
+  "why": "HighGo is a named Chinese PostgreSQL-based DBMS."
+ },
+ {
+  "guess": "DB Master",
+  "member": true,
+  "unsure": false,
+  "name": "DB Master",
+  "tier": "heisenbug",
+  "why": "DB Master is a named dBASE-compatible DBMS from Stoneware."
+ },
+ {
+  "guess": "Cardbox",
+  "member": true,
+  "unsure": false,
+  "name": "Cardbox",
+  "tier": "heisenbug",
+  "why": "Cardbox is a named desktop card-index database program."
+ },
+ {
+  "guess": "VP-Info",
+  "member": false,
+  "unsure": true,
+  "name": "VP-Info",
+  "tier": "heisenbug",
+  "why": "I cannot confirm VP-Info as a named database product, so it goes to review."
+ },
+ {
+  "guess": "RapidFile",
+  "member": false,
+  "unsure": true,
+  "name": "RapidFile",
+  "tier": "heisenbug",
+  "why": "I cannot confirm RapidFile as a named database product, so it goes to review."
+ },
+ {
+  "guess": "Bank Street Filer",
+  "member": true,
+  "unsure": false,
+  "name": "Bank Street Filer",
+  "tier": "heisenbug",
+  "why": "Bank Street Filer is a named 1980s database program from the Bank Street Writer family."
+ },
+ {
+  "guess": "IDS/II",
+  "member": true,
+  "unsure": false,
+  "name": "IDS/II",
+  "tier": "heisenbug",
+  "why": "IDS/II is a named Honeywell network DBMS for mainframes."
+ }
+]

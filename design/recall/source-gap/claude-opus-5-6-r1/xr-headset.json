@@ -1,0 +1,651 @@
+{
+ "cid": "xr-headset",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Military aviation helmet-mounted displays",
+   "why": "The Wikipedia categories used are consumer VR/AR and wearables, while pilot helmet displays are filed under avionics and military equipment.",
+   "answers": [
+    {
+     "name": "JHMCS",
+     "aliases": [
+      "Joint Helmet Mounted Cueing System"
+     ]
+    },
+    {
+     "name": "IHADSS",
+     "aliases": [
+      "Integrated Helmet and Display Sighting System",
+      "Apache helmet"
+     ]
+    },
+    {
+     "name": "F-35 HMDS",
+     "aliases": [
+      "F-35 Helmet Mounted Display System",
+      "F-35 helmet",
+      "F-35 Gen III Helmet"
+     ]
+    },
+    {
+     "name": "TopOwl",
+     "aliases": [
+      "Thales TopOwl",
+      "Top Owl"
+     ]
+    },
+    {
+     "name": "Striker",
+     "aliases": [
+      "BAE Striker",
+      "Striker II",
+      "Striker helmet"
+     ]
+    },
+    {
+     "name": "Scorpion HMCS",
+     "aliases": [
+      "Thales Scorpion",
+      "Scorpion Helmet Mounted Cueing System"
+     ]
+    },
+    {
+     "name": "Elbit DASH",
+     "aliases": [
+      "DASH",
+      "Display and Sight Helmet",
+      "DASH III"
+     ]
+    },
+    {
+     "name": "VCASS",
+     "aliases": [
+      "Visually Coupled Airborne Systems Simulator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+     "path": "",
+     "why": "Describes fielded systems one by one"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Helmet-mounted displays",
+     "path": "",
+     "why": "Category for this kind, if populated"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese consumer AR and display glasses",
+   "why": "Many of these recent vendors lack an English Wikipedia article per product, and OpenHMD has drivers for few of them.",
+   "answers": [
+    {
+     "name": "Viture",
+     "aliases": [
+      "Viture One",
+      "Viture Pro",
+      "Viture Luma"
+     ]
+    },
+    {
+     "name": "RayNeo",
+     "aliases": [
+      "TCL RayNeo",
+      "RayNeo Air",
+      "RayNeo X2",
+      "TCL NXTWEAR"
+     ]
+    },
+    {
+     "name": "Rokid Max",
+     "aliases": [
+      "Rokid",
+      "Rokid Air",
+      "Rokid Glasses"
+     ]
+    },
+    {
+     "name": "INMO Air",
+     "aliases": [
+      "INMO",
+      "INMO Air 2",
+      "INMO Air 3"
+     ]
+    },
+    {
+     "name": "Even Realities G1",
+     "aliases": [
+      "Even G1",
+      "Even Realities",
+      "Even G2"
+     ]
+    },
+    {
+     "name": "OPPO Air Glass",
+     "aliases": [
+      "Air Glass",
+      "OPPO Air Glass 2"
+     ]
+    },
+    {
+     "name": "Meizu MYVU",
+     "aliases": [
+      "MYVU",
+      "StarV Air"
+     ]
+    },
+    {
+     "name": "MAD Gaze",
+     "aliases": [
+      "MAD Gaze Glow",
+      "MAD Gaze Vader"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vr-compare.com/ar",
+     "path": "",
+     "why": "Database of AR glasses by vendor"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smartglasses",
+     "path": "",
+     "why": "Lists smart glasses products"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise and industrial smart glasses",
+   "why": "They are sold to businesses and covered in trade press, so consumer-leaning categories and open-source driver lists skip them.",
+   "answers": [
+    {
+     "name": "RealWear HMT-1",
+     "aliases": [
+      "HMT-1",
+      "RealWear",
+      "RealWear Navigator"
+     ]
+    },
+    {
+     "name": "Vuzix Blade",
+     "aliases": [
+      "Blade",
+      "Vuzix Blade 2"
+     ]
+    },
+    {
+     "name": "Vuzix M400",
+     "aliases": [
+      "Vuzix M-Series",
+      "Vuzix M100",
+      "Vuzix M300"
+     ]
+    },
+    {
+     "name": "ODG R-7",
+     "aliases": [
+      "Osterhout R-7",
+      "ODG R-9",
+      "ODG smartglasses"
+     ]
+    },
+    {
+     "name": "ThirdEye X2",
+     "aliases": [
+      "ThirdEye Gen X2",
+      "X2 MR Glasses"
+     ]
+    },
+    {
+     "name": "Toshiba dynaEdge",
+     "aliases": [
+      "dynaEdge",
+      "dynaEdge AR100"
+     ]
+    },
+    {
+     "name": "Iristick",
+     "aliases": [
+      "Iristick.Z1",
+      "Iristick G2",
+      "Iristick H1"
+     ]
+    },
+    {
+     "name": "Golden-i",
+     "aliases": [
+      "Kopin Golden-i"
+     ]
+    },
+    {
+     "name": "Optinvent ORA",
+     "aliases": [
+      "ORA-1",
+      "ORA-2",
+      "Optinvent"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vr-compare.com/ar",
+     "path": "",
+     "why": "Covers enterprise AR devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smartglasses",
+     "path": "",
+     "why": "Lists enterprise smart glasses"
+    }
+   ]
+  },
+  {
+   "kind": "1990s and 2000s consumer headsets and video glasses",
+   "why": "OpenHMD targets modern USB devices, and many flops of this era have no article of their own in the categories used.",
+   "answers": [
+    {
+     "name": "Virtual i-O i-glasses",
+     "aliases": [
+      "i-glasses",
+      "iGlasses",
+      "Virtual IO i-glasses"
+     ]
+    },
+    {
+     "name": "VictorMaxx CyberMaxx",
+     "aliases": [
+      "CyberMaxx",
+      "Cybermaxx"
+     ]
+    },
+    {
+     "name": "VictorMaxx StuntMaster",
+     "aliases": [
+      "StuntMaster",
+      "Stuntmaster VR"
+     ]
+    },
+    {
+     "name": "Sega VR",
+     "aliases": [
+      "Sega VR headset"
+     ]
+    },
+    {
+     "name": "Atari Jaguar VR",
+     "aliases": [
+      "Jaguar VR"
+     ]
+    },
+    {
+     "name": "Sony Glasstron",
+     "aliases": [
+      "Glasstron"
+     ]
+    },
+    {
+     "name": "Philips Scuba",
+     "aliases": [
+      "Scuba VR",
+      "Philips Scuba VR"
+     ]
+    },
+    {
+     "name": "Olympus Eye-Trek",
+     "aliases": [
+      "Eye-Trek"
+     ]
+    },
+    {
+     "name": "eMagin Z800 3DVisor",
+     "aliases": [
+      "eMagin Z800",
+      "Z800",
+      "3DVisor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Head-mounted_display",
+     "path": "",
+     "why": "Covers historical HMDs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_reality_headset",
+     "path": "",
+     "why": "History section names early headsets"
+    }
+   ]
+  },
+  {
+   "kind": "Phone-shell VR viewers from third parties",
+   "why": "The Google and Oculus categories cover Cardboard, Daydream View and Gear VR, but not the mass of cheap third-party shells.",
+   "answers": [
+    {
+     "name": "Merge VR",
+     "aliases": [
+      "Merge VR Goggles",
+      "Merge Headset"
+     ]
+    },
+    {
+     "name": "Zeiss VR One",
+     "aliases": [
+      "VR One",
+      "VR One Plus"
+     ]
+    },
+    {
+     "name": "View-Master VR",
+     "aliases": [
+      "Mattel View-Master VR",
+      "View-Master Virtual Reality"
+     ]
+    },
+    {
+     "name": "Homido",
+     "aliases": [
+      "Homido V2",
+      "Homido VR"
+     ]
+    },
+    {
+     "name": "BoboVR",
+     "aliases": [
+      "BoboVR Z4",
+      "Xiaozhai BoboVR"
+     ]
+    },
+    {
+     "name": "VR Box",
+     "aliases": [
+      "VRBox"
+     ]
+    },
+    {
+     "name": "Freefly VR",
+     "aliases": [
+      "Freefly",
+      "Freefly VR headset"
+     ]
+    },
+    {
+     "name": "Durovis Dive",
+     "aliases": [
+      "Dive"
+     ]
+    },
+    {
+     "name": "LG 360 VR",
+     "aliases": [
+      "360 VR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets",
+     "path": "",
+     "why": "Comparison includes mobile headsets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://vr-compare.com/vr",
+     "path": "",
+     "why": "Database of VR headsets by type"
+    }
+   ]
+  },
+  {
+   "kind": "Small-vendor PC VR and Asian standalone VR headsets",
+   "why": "Startup and China-market headsets often lack Wikipedia articles, and OpenHMD supports only a handful of them.",
+   "answers": [
+    {
+     "name": "Bigscreen Beyond",
+     "aliases": [
+      "Beyond",
+      "Bigscreen Beyond 2"
+     ]
+    },
+    {
+     "name": "StarVR",
+     "aliases": [
+      "StarVR One"
+     ]
+    },
+    {
+     "name": "VRgineers XTAL",
+     "aliases": [
+      "XTAL",
+      "XTAL 3"
+     ]
+    },
+    {
+     "name": "Somnium VR1",
+     "aliases": [
+      "VR1"
+     ]
+    },
+    {
+     "name": "MeganeX",
+     "aliases": [
+      "Shiftall MeganeX",
+      "MeganeX superlight"
+     ]
+    },
+    {
+     "name": "FOVE 0",
+     "aliases": [
+      "FOVE",
+      "Fove VR"
+     ]
+    },
+    {
+     "name": "DPVR",
+     "aliases": [
+      "DeePoon",
+      "DPVR E4",
+      "DeePoon E2"
+     ]
+    },
+    {
+     "name": "iQIYI Qiyu",
+     "aliases": [
+      "Qiyu",
+      "iQUT",
+      "Qiyu Dream"
+     ]
+    },
+    {
+     "name": "Huawei VR Glass",
+     "aliases": [
+      "VR Glass"
+     ]
+    },
+    {
+     "name": "3Glasses",
+     "aliases": [
+      "3Glasses D2",
+      "3Glasses Blubur"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vr-compare.com/vr",
+     "path": "",
+     "why": "Broad headset database including small vendors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets",
+     "path": "",
+     "why": "Tabulates tethered and standalone headsets"
+    }
+   ]
+  },
+  {
+   "kind": "Professional and laboratory HMDs",
+   "why": "These were sold to simulation and research labs and appear in papers and vendor sheets rather than consumer categories.",
+   "answers": [
+    {
+     "name": "nVisor",
+     "aliases": [
+      "NVIS nVisor SX",
+      "nVisor SX60",
+      "nVisor ST"
+     ]
+    },
+    {
+     "name": "Kaiser ProView",
+     "aliases": [
+      "ProView",
+      "ProView XL50",
+      "Kaiser Electro-Optics ProView"
+     ]
+    },
+    {
+     "name": "Virtual Research V8",
+     "aliases": [
+      "V8 HMD",
+      "Virtual Research VR4"
+     ]
+    },
+    {
+     "name": "Virtual Research Flight Helmet",
+     "aliases": [
+      "Flight Helmet"
+     ]
+    },
+    {
+     "name": "LEEP Cyberface",
+     "aliases": [
+      "Cyberface",
+      "Cyberface 2"
+     ]
+    },
+    {
+     "name": "Sensics piSight",
+     "aliases": [
+      "piSight"
+     ]
+    },
+    {
+     "name": "Sensics zSight",
+     "aliases": [
+      "zSight"
+     ]
+    },
+    {
+     "name": "Private Eye",
+     "aliases": [
+      "Reflection Technology Private Eye"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Head-mounted_display",
+     "path": "",
+     "why": "Covers professional HMD makers and uses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.vrs.org.uk/virtual-reality-gear/head-mounted-displays/",
+     "path": "",
+     "why": "Overview of HMDs by type"
+    }
+   ]
+  },
+  {
+   "kind": "Sports and helmet AR displays",
+   "why": "They are marketed as cycling, swimming, ski or motorcycle gear, so VR/AR and vendor categories rarely include them.",
+   "answers": [
+    {
+     "name": "Recon Jet",
+     "aliases": [
+      "Recon Instruments Jet"
+     ]
+    },
+    {
+     "name": "Recon Snow2",
+     "aliases": [
+      "Snow2",
+      "Recon MOD Live"
+     ]
+    },
+    {
+     "name": "Everysight Raptor",
+     "aliases": [
+      "Raptor"
+     ]
+    },
+    {
+     "name": "Everysight Maverick",
+     "aliases": [
+      "Maverick"
+     ]
+    },
+    {
+     "name": "Garmin Varia Vision",
+     "aliases": [
+      "Varia Vision"
+     ]
+    },
+    {
+     "name": "FORM Smart Swim Goggles",
+     "aliases": [
+      "FORM goggles",
+      "FORM Swim Goggles",
+      "Form Smart Swim"
+     ]
+    },
+    {
+     "name": "ENGO",
+     "aliases": [
+      "ENGO 2",
+      "ENGO 1",
+      "ENGO eyewear"
+     ]
+    },
+    {
+     "name": "Skully AR-1",
+     "aliases": [
+      "Skully",
+      "Skully helmet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smartglasses",
+     "path": "",
+     "why": "Lists sports smart glasses among products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://vr-compare.com/ar",
+     "path": "",
+     "why": "AR device database"
+    }
+   ]
+  }
+ ]
+}

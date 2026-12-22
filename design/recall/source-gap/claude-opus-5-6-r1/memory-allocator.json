@@ -1,0 +1,683 @@
+{
+ "cid": "memory-allocator",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Academic and research allocators",
+   "why": "They are known from papers and small research repos, never merged into the kernel, LLVM, folly, redis or FreeBSD trees.",
+   "answers": [
+    {
+     "name": "DieHard",
+     "aliases": [
+      "Die Hard"
+     ]
+    },
+    {
+     "name": "Mesh",
+     "aliases": [
+      "Mesh allocator",
+      "libmesh"
+     ]
+    },
+    {
+     "name": "SuperMalloc",
+     "aliases": [
+      "Super Malloc"
+     ]
+    },
+    {
+     "name": "scalloc",
+     "aliases": [
+      "scalloc allocator"
+     ]
+    },
+    {
+     "name": "Streamflow",
+     "aliases": [
+      "Streamflow allocator"
+     ]
+    },
+    {
+     "name": "FreeGuard",
+     "aliases": [
+      "Free Guard"
+     ]
+    },
+    {
+     "name": "Guarder",
+     "aliases": [
+      "Guarder allocator"
+     ]
+    },
+    {
+     "name": "FFmalloc",
+     "aliases": [
+      "ffmalloc",
+      "fast forward malloc"
+     ]
+    },
+    {
+     "name": "MarkUs",
+     "aliases": [
+      "MarkUs allocator"
+     ]
+    },
+    {
+     "name": "LRMalloc",
+     "aliases": [
+      "lrmalloc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "daanx/mimalloc-bench",
+     "path": "readme.md",
+     "why": "lists benchmarked allocators, many from papers"
+    },
+    {
+     "kind": "github",
+     "ref": "emeryberger/Malloc-Implementations",
+     "path": "allocators",
+     "why": "collection of historical and research allocators"
+    }
+   ]
+  },
+  {
+   "kind": "Allocators built into applications and language runtimes",
+   "why": "They live inside browsers, databases, interpreters and games, whose trees are not harvested and which often avoid the head words allocator and malloc.",
+   "answers": [
+    {
+     "name": "pymalloc",
+     "aliases": [
+      "Python obmalloc",
+      "obmalloc"
+     ]
+    },
+    {
+     "name": "PartitionAlloc",
+     "aliases": [
+      "Partition Alloc",
+      "Chromium PartitionAlloc"
+     ]
+    },
+    {
+     "name": "bmalloc",
+     "aliases": [
+      "WebKit bmalloc"
+     ]
+    },
+    {
+     "name": "libpas",
+     "aliases": [
+      "pas",
+      "Phil's Awesome System"
+     ]
+    },
+    {
+     "name": "mozjemalloc",
+     "aliases": [
+      "Mozilla jemalloc"
+     ]
+    },
+    {
+     "name": "Zend Memory Manager",
+     "aliases": [
+      "ZendMM",
+      "Zend MM",
+      "Zend allocator"
+     ]
+    },
+    {
+     "name": "AllocSet",
+     "aliases": [
+      "aset",
+      "PostgreSQL AllocSet",
+      "allocation set"
+     ]
+    },
+    {
+     "name": "nginx slab allocator",
+     "aliases": [
+      "ngx_slab",
+      "nginx slab"
+     ]
+    },
+    {
+     "name": "Doom zone allocator",
+     "aliases": [
+      "Z_Malloc",
+      "zone memory allocator",
+      "z_zone"
+     ]
+    },
+    {
+     "name": "memsys5",
+     "aliases": [
+      "SQLite memsys5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/backend/utils/mmgr",
+     "path": "",
+     "why": "PostgreSQL memory context allocators"
+    },
+    {
+     "kind": "github",
+     "ref": "WebKit/WebKit",
+     "path": "Source/bmalloc",
+     "why": "holds bmalloc and libpas"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython/Objects/obmalloc.c",
+     "path": "",
+     "why": "pymalloc source"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and RTOS heaps",
+   "why": "The sources are server and desktop systems code, so microcontroller kernels and small-footprint libraries are absent.",
+   "answers": [
+    {
+     "name": "FreeRTOS heap_1",
+     "aliases": [
+      "heap_1"
+     ]
+    },
+    {
+     "name": "FreeRTOS heap_2",
+     "aliases": [
+      "heap_2"
+     ]
+    },
+    {
+     "name": "FreeRTOS heap_4",
+     "aliases": [
+      "heap_4"
+     ]
+    },
+    {
+     "name": "FreeRTOS heap_5",
+     "aliases": [
+      "heap_5"
+     ]
+    },
+    {
+     "name": "TLSF",
+     "aliases": [
+      "two-level segregated fit",
+      "two level segregated fit"
+     ]
+    },
+    {
+     "name": "umm_malloc",
+     "aliases": [
+      "umm malloc"
+     ]
+    },
+    {
+     "name": "o1heap",
+     "aliases": [
+      "O(1) heap"
+     ]
+    },
+    {
+     "name": "Zephyr sys_heap",
+     "aliases": [
+      "sys_heap"
+     ]
+    },
+    {
+     "name": "newlib nano-malloc",
+     "aliases": [
+      "nano malloc",
+      "nano-mallocr",
+      "newlib-nano malloc"
+     ]
+    },
+    {
+     "name": "emmalloc",
+     "aliases": [
+      "Emscripten emmalloc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "FreeRTOS/FreeRTOS-Kernel",
+     "path": "portable/MemMang",
+     "why": "one file per heap scheme"
+    },
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "doc/kernel/memory_management",
+     "why": "documents each Zephyr allocator"
+    },
+    {
+     "kind": "github",
+     "ref": "emscripten-core/emscripten",
+     "path": "system/lib",
+     "why": "holds emmalloc and other bundled mallocs"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor and historical Unix, Windows and Apple allocators",
+   "why": "Only Linux and current FreeBSD are harvested, so Solaris, Windows, Apple, OpenBSD and replaced BSD allocators are missing.",
+   "answers": [
+    {
+     "name": "libumem",
+     "aliases": [
+      "umem",
+      "umem_alloc"
+     ]
+    },
+    {
+     "name": "mtmalloc",
+     "aliases": [
+      "libmtmalloc"
+     ]
+    },
+    {
+     "name": "bsdmalloc",
+     "aliases": [
+      "libbsdmalloc",
+      "BSD malloc",
+      "Kingsley malloc"
+     ]
+    },
+    {
+     "name": "phkmalloc",
+     "aliases": [
+      "phk malloc"
+     ]
+    },
+    {
+     "name": "otto malloc",
+     "aliases": [
+      "OpenBSD malloc",
+      "ottomalloc",
+      "omalloc"
+     ]
+    },
+    {
+     "name": "Low Fragmentation Heap",
+     "aliases": [
+      "LFH",
+      "Low-fragmentation Heap"
+     ]
+    },
+    {
+     "name": "Segment Heap",
+     "aliases": [
+      "Windows Segment Heap"
+     ]
+    },
+    {
+     "name": "nano malloc zone",
+     "aliases": [
+      "nanozone",
+      "nano zone",
+      "nanomalloc"
+     ]
+    },
+    {
+     "name": "xzone malloc",
+     "aliases": [
+      "xzm",
+      "xzone"
+     ]
+    },
+    {
+     "name": "zalloc",
+     "aliases": [
+      "XNU zone allocator",
+      "Mach zone allocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/lib",
+     "path": "",
+     "why": "libumem, libmtmalloc, libbsdmalloc and libmapmalloc directories"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/libmalloc",
+     "path": "src",
+     "why": "Apple's userland malloc zones"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu/osfmk/kern",
+     "path": "",
+     "why": "zalloc and kalloc sources"
+    }
+   ]
+  },
+  {
+   "kind": "Textbook fit policies and buddy variants",
+   "why": "Code trees name implementations, while these strategies are named in textbooks and glossaries without the words allocator or malloc.",
+   "answers": [
+    {
+     "name": "worst-fit",
+     "aliases": [
+      "worst fit"
+     ]
+    },
+    {
+     "name": "next-fit",
+     "aliases": [
+      "next fit"
+     ]
+    },
+    {
+     "name": "quick-fit",
+     "aliases": [
+      "quick fit",
+      "quickfit"
+     ]
+    },
+    {
+     "name": "half-fit",
+     "aliases": [
+      "half fit"
+     ]
+    },
+    {
+     "name": "good-fit",
+     "aliases": [
+      "good fit"
+     ]
+    },
+    {
+     "name": "Fibonacci buddy",
+     "aliases": [
+      "Fibonacci buddy system",
+      "Fibonacci buddies"
+     ]
+    },
+    {
+     "name": "binary buddy",
+     "aliases": [
+      "binary buddy system",
+      "binary buddies"
+     ]
+    },
+    {
+     "name": "weighted buddy",
+     "aliases": [
+      "weighted buddy system",
+      "weighted buddies"
+     ]
+    },
+    {
+     "name": "double buddy",
+     "aliases": [
+      "double buddy system",
+      "double buddies"
+     ]
+    },
+    {
+     "name": "address-ordered first fit",
+     "aliases": [
+      "address ordered first fit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.memorymanagement.org/mmref/alloc.html",
+     "path": "",
+     "why": "overview of allocation techniques"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dads-terms.tsv",
+     "path": "",
+     "why": "algorithm dictionary with fit and buddy entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Memory management algorithms",
+     "path": "",
+     "why": "named memory management algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Independent open-source malloc replacements",
+   "why": "They are standalone projects by single authors or companies, not vendored in any harvested tree.",
+   "answers": [
+    {
+     "name": "rpmalloc",
+     "aliases": [
+      "rp malloc"
+     ]
+    },
+    {
+     "name": "snmalloc",
+     "aliases": [
+      "sn malloc"
+     ]
+    },
+    {
+     "name": "nedmalloc",
+     "aliases": [
+      "ned malloc"
+     ]
+    },
+    {
+     "name": "ltalloc",
+     "aliases": [
+      "lt alloc"
+     ]
+    },
+    {
+     "name": "tbbmalloc",
+     "aliases": [
+      "TBB malloc",
+      "TBB scalable allocator",
+      "scalable_malloc"
+     ]
+    },
+    {
+     "name": "IsoAlloc",
+     "aliases": [
+      "iso_alloc",
+      "isoalloc"
+     ]
+    },
+    {
+     "name": "hardened_malloc",
+     "aliases": [
+      "hardened malloc",
+      "GrapheneOS malloc"
+     ]
+    },
+    {
+     "name": "lockfree-malloc",
+     "aliases": [
+      "lockfree malloc",
+      "lock-free malloc"
+     ]
+    },
+    {
+     "name": "mallocng",
+     "aliases": [
+      "musl mallocng",
+      "malloc-ng"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "daanx/mimalloc-bench",
+     "path": "readme.md",
+     "why": "describes each supported allocator"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/C_dynamic_memory_allocation",
+     "path": "",
+     "why": "implementations section"
+    }
+   ]
+  },
+  {
+   "kind": "Rust and Zig ecosystem allocators",
+   "why": "They are recent and published as crates or standard-library modules, and no Rust or Zig source is in the plan.",
+   "answers": [
+    {
+     "name": "wee_alloc",
+     "aliases": [
+      "wee alloc"
+     ]
+    },
+    {
+     "name": "talc",
+     "aliases": [
+      "talc allocator"
+     ]
+    },
+    {
+     "name": "bumpalo",
+     "aliases": [
+      "bumpalo arena"
+     ]
+    },
+    {
+     "name": "linked_list_allocator",
+     "aliases": [
+      "linked list allocator",
+      "linked-list-allocator"
+     ]
+    },
+    {
+     "name": "buddy_system_allocator",
+     "aliases": [
+      "buddy system allocator"
+     ]
+    },
+    {
+     "name": "embedded-alloc",
+     "aliases": [
+      "alloc-cortex-m",
+      "embedded alloc"
+     ]
+    },
+    {
+     "name": "Zig GeneralPurposeAllocator",
+     "aliases": [
+      "GeneralPurposeAllocator",
+      "DebugAllocator",
+      "Zig GPA"
+     ]
+    },
+    {
+     "name": "Zig ArenaAllocator",
+     "aliases": [
+      "ArenaAllocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://lib.rs/memory-management",
+     "path": "",
+     "why": "crate category listing allocators"
+    },
+    {
+     "kind": "github",
+     "ref": "ziglang/zig",
+     "path": "lib/std/heap",
+     "why": "one file per Zig allocator"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and graphics memory allocators",
+   "why": "They manage device memory and come from graphics vendors and GPU research, outside every CPU-side tree harvested.",
+   "answers": [
+    {
+     "name": "Vulkan Memory Allocator",
+     "aliases": [
+      "VMA",
+      "VulkanMemoryAllocator"
+     ]
+    },
+    {
+     "name": "D3D12 Memory Allocator",
+     "aliases": [
+      "D3D12MA",
+      "D3D12MemoryAllocator"
+     ]
+    },
+    {
+     "name": "ScatterAlloc",
+     "aliases": [
+      "Scatter Alloc"
+     ]
+    },
+    {
+     "name": "Halloc",
+     "aliases": [
+      "halloc GPU allocator"
+     ]
+    },
+    {
+     "name": "XMalloc",
+     "aliases": [
+      "XMalloc GPU allocator"
+     ]
+    },
+    {
+     "name": "Ouroboros",
+     "aliases": [
+      "Ouroboros GPU allocator"
+     ]
+    },
+    {
+     "name": "mallocMC",
+     "aliases": [
+      "malloc MC"
+     ]
+    },
+    {
+     "name": "OffsetAllocator",
+     "aliases": [
+      "Offset Allocator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GPUPeople/gpumemsurvey",
+     "path": "",
+     "why": "survey framework covering GPU memory managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gpuopen.com/vulkan-memory-allocator/",
+     "path": "",
+     "why": "AMD's graphics allocator page"
+    }
+   ]
+  }
+ ]
+}

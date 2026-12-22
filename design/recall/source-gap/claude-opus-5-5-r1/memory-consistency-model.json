@@ -1,0 +1,509 @@
+{
+ "cid": "memory-consistency-model",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "post-2010 formal research models",
+   "why": "These models exist only in POPL/PLDI papers and verification artifacts, not in Wikipedia's category or kernel and compiler source trees.",
+   "answers": [
+    {
+     "name": "RC11",
+     "aliases": [
+      "repaired C11",
+      "RC11 memory model"
+     ]
+    },
+    {
+     "name": "Promising semantics",
+     "aliases": [
+      "promising memory model",
+      "Promising 2.0"
+     ]
+    },
+    {
+     "name": "Promising-ARM",
+     "aliases": [
+      "Promising-ARM/RISC-V",
+      "promising ARM model"
+     ]
+    },
+    {
+     "name": "IMM",
+     "aliases": [
+      "intermediate memory model"
+     ]
+    },
+    {
+     "name": "ORC11",
+     "aliases": [
+      "ownership RC11"
+     ]
+    },
+    {
+     "name": "x86-CC",
+     "aliases": [
+      "x86 CC model"
+     ]
+    },
+    {
+     "name": "Flowing model",
+     "aliases": [
+      "ARM Flowing model"
+     ]
+    },
+    {
+     "name": "POP model",
+     "aliases": [
+      "partial order propagation model"
+     ]
+    },
+    {
+     "name": "Strong release-acquire",
+     "aliases": [
+      "SRA"
+     ]
+    },
+    {
+     "name": "WeakestMO",
+     "aliases": [
+      "weakest memory model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cl.cam.ac.uk/~pes20/weakmemory/",
+     "path": "",
+     "why": "Sewell group index of weak-memory model papers"
+    },
+    {
+     "kind": "github",
+     "ref": "herd/herdtools7",
+     "path": "herd/libdir",
+     "why": "cat files for named formal models"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/memory-model/Documentation/references.txt",
+     "why": "bibliography of formal model papers"
+    }
+   ]
+  },
+  {
+   "kind": "language and runtime models outside the harvested trees",
+   "why": "The source trees cover C/C++, Java and Rust only, so the Go, .NET, OCaml and web runtime models are never scanned.",
+   "answers": [
+    {
+     "name": "Go memory model",
+     "aliases": [
+      "golang memory model"
+     ]
+    },
+    {
+     "name": "C# memory model",
+     "aliases": [
+      ".NET memory model",
+      "CLI memory model",
+      "ECMA-335 memory model"
+     ]
+    },
+    {
+     "name": "OCaml memory model",
+     "aliases": [
+      "OCaml 5 memory model",
+      "Multicore OCaml memory model"
+     ]
+    },
+    {
+     "name": "JavaScript memory model",
+     "aliases": [
+      "ECMAScript memory model",
+      "SharedArrayBuffer memory model"
+     ]
+    },
+    {
+     "name": "WebAssembly memory model",
+     "aliases": [
+      "Wasm threads memory model"
+     ]
+    },
+    {
+     "name": "C++20 memory model",
+     "aliases": [
+      "C++20 atomics model"
+     ]
+    },
+    {
+     "name": "Java memory model (original)",
+     "aliases": [
+      "pre-JSR-133 Java memory model",
+      "old JMM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang",
+     "path": "doc/go_mem.html",
+     "why": "Go memory model spec"
+    },
+    {
+     "kind": "url",
+     "ref": "https://tc39.es/ecma262/#sec-memory-model",
+     "path": "",
+     "why": "ECMAScript memory model chapter"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Memory_model_(programming)",
+     "path": "",
+     "why": "lists language memory models"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and heterogeneous scoped models",
+   "why": "None of the harvested trees is a GPU driver or a Khronos spec, so the scoped models of PTX, Vulkan and HSA never appear.",
+   "answers": [
+    {
+     "name": "PTX memory model",
+     "aliases": [
+      "NVIDIA PTX memory model"
+     ]
+    },
+    {
+     "name": "CUDA memory model",
+     "aliases": [
+      "CUDA memory consistency model"
+     ]
+    },
+    {
+     "name": "Vulkan memory model",
+     "aliases": [
+      "SPIR-V memory model"
+     ]
+    },
+    {
+     "name": "OpenCL memory model",
+     "aliases": [
+      "OpenCL 2.0 memory model"
+     ]
+    },
+    {
+     "name": "HSA memory model",
+     "aliases": [
+      "HSA platform memory model"
+     ]
+    },
+    {
+     "name": "HRF-direct",
+     "aliases": [
+      "heterogeneous-race-free direct"
+     ]
+    },
+    {
+     "name": "HRF-indirect",
+     "aliases": [
+      "heterogeneous-race-free indirect"
+     ]
+    },
+    {
+     "name": "Remote scope promotion",
+     "aliases": [
+      "RSP"
+     ]
+    },
+    {
+     "name": "SYCL memory model",
+     "aliases": [
+      "SYCL 2020 memory model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "KhronosGroup/Vulkan-MemoryModel",
+     "path": "alloy",
+     "why": "formal Vulkan model"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#memory-consistency-model",
+     "path": "",
+     "why": "PTX model chapter"
+    },
+    {
+     "kind": "github",
+     "ref": "herd/herdtools7",
+     "path": "herd/libdir",
+     "why": "includes the GPU cat models"
+    }
+   ]
+  },
+  {
+   "kind": "classical literature models",
+   "why": "Many of these 1980s and 1990s models have no Wikipedia article in the category and appear only in surveys and textbooks.",
+   "answers": [
+    {
+     "name": "slow memory",
+     "aliases": [
+      "slow consistency"
+     ]
+    },
+    {
+     "name": "PRAM consistency",
+     "aliases": [
+      "PRAM",
+      "pipelined RAM",
+      "FIFO consistency"
+     ]
+    },
+    {
+     "name": "local consistency",
+     "aliases": []
+    },
+    {
+     "name": "cache consistency",
+     "aliases": [
+      "coherence (Goodman)"
+     ]
+    },
+    {
+     "name": "location consistency",
+     "aliases": [
+      "LC"
+     ]
+    },
+    {
+     "name": "hybrid consistency",
+     "aliases": []
+    },
+    {
+     "name": "processor consistency",
+     "aliases": [
+      "Goodman processor consistency"
+     ]
+    },
+    {
+     "name": "causal memory",
+     "aliases": [
+      "causal consistency"
+     ]
+    },
+    {
+     "name": "strict consistency",
+     "aliases": [
+      "atomic consistency"
+     ]
+    },
+    {
+     "name": "weak ordering",
+     "aliases": [
+      "weak consistency"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consistency_model",
+     "path": "",
+     "why": "enumerates the classical models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.hpl.hp.com/techreports/Compaq-DEC/WRL-95-7.pdf",
+     "path": "",
+     "why": "Adve-Gharachorloo tutorial"
+    }
+   ]
+  },
+  {
+   "kind": "software DSM models",
+   "why": "Distributed shared memory systems of the 1990s left no trace in modern kernels or compilers.",
+   "answers": [
+    {
+     "name": "entry consistency",
+     "aliases": [
+      "Midway entry consistency"
+     ]
+    },
+    {
+     "name": "scope consistency",
+     "aliases": [
+      "ScC"
+     ]
+    },
+    {
+     "name": "lazy release consistency",
+     "aliases": [
+      "LRC"
+     ]
+    },
+    {
+     "name": "eager release consistency",
+     "aliases": [
+      "ERC"
+     ]
+    },
+    {
+     "name": "home-based lazy release consistency",
+     "aliases": [
+      "HLRC"
+     ]
+    },
+    {
+     "name": "view-based consistency",
+     "aliases": [
+      "VBC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Release_consistency",
+     "path": "",
+     "why": "eager and lazy variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Entry_consistency",
+     "path": "",
+     "why": "entry and scope models"
+    }
+   ]
+  },
+  {
+   "kind": "DRF and properly-labeled family",
+   "why": "The data-race-free contracts are named in papers, while code comments only say 'data race'.",
+   "answers": [
+    {
+     "name": "DRF-0",
+     "aliases": [
+      "DRF0"
+     ]
+    },
+    {
+     "name": "DRF-1",
+     "aliases": [
+      "DRF1"
+     ]
+    },
+    {
+     "name": "DRFrlx",
+     "aliases": [
+      "DRF-relaxed"
+     ]
+    },
+    {
+     "name": "local DRF",
+     "aliases": [
+      "LDRF"
+     ]
+    },
+    {
+     "name": "properly labeled",
+     "aliases": [
+      "PL"
+     ]
+    },
+    {
+     "name": "PLpc",
+     "aliases": []
+    },
+    {
+     "name": "SC for DRF",
+     "aliases": [
+      "SC-DRF",
+      "DRF-SC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.hpl.hp.com/techreports/Compaq-DEC/WRL-95-7.pdf",
+     "path": "",
+     "why": "DRF and PL definitions"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "tools/memory-model/Documentation/references.txt",
+     "why": "cites DRF papers"
+    }
+   ]
+  },
+  {
+   "kind": "historical and minor ISA models",
+   "why": "Dead or niche ISAs and new extensions are barely documented in the current trees.",
+   "answers": [
+    {
+     "name": "SPARC PSO",
+     "aliases": [
+      "partial store order"
+     ]
+    },
+    {
+     "name": "SPARC RMO",
+     "aliases": [
+      "relaxed memory order"
+     ]
+    },
+    {
+     "name": "Alpha memory model",
+     "aliases": [
+      "DEC Alpha"
+     ]
+    },
+    {
+     "name": "IA-64 memory model",
+     "aliases": [
+      "Itanium memory model"
+     ]
+    },
+    {
+     "name": "IBM System/370 memory model",
+     "aliases": [
+      "IBM 370"
+     ]
+    },
+    {
+     "name": "LoongArch memory model",
+     "aliases": []
+    },
+    {
+     "name": "Ztso",
+     "aliases": [
+      "RVTSO",
+      "RISC-V TSO"
+     ]
+    },
+    {
+     "name": "ARMv7 memory model",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Memory_ordering",
+     "path": "",
+     "why": "per-ISA ordering table"
+    },
+    {
+     "kind": "github",
+     "ref": "herd/herdtools7",
+     "path": "herd/libdir",
+     "why": "ISA cat models"
+    }
+   ]
+  }
+ ]
+}

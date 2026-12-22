@@ -1,0 +1,426 @@
+{
+ "cid": "logging-library",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript and Node.js npm logging libraries",
+   "why": "The sources are openSUSE and EPEL distro package groups plus C, C++, Java and Python source trees, so packages that ship only on npm never appear.",
+   "answers": [
+    {
+     "name": "loglevel",
+     "aliases": []
+    },
+    {
+     "name": "debug",
+     "aliases": [
+      "debug.js",
+      "visionmedia debug"
+     ]
+    },
+    {
+     "name": "signale",
+     "aliases": []
+    },
+    {
+     "name": "consola",
+     "aliases": []
+    },
+    {
+     "name": "roarr",
+     "aliases": []
+    },
+    {
+     "name": "tslog",
+     "aliases": []
+    },
+    {
+     "name": "log4js",
+     "aliases": [
+      "log4js-node"
+     ]
+    },
+    {
+     "name": "npmlog",
+     "aliases": []
+    },
+    {
+     "name": "js-logger",
+     "aliases": []
+    },
+    {
+     "name": "morgan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "Has a Logging section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "Has a Logging section"
+    }
+   ]
+  },
+  {
+   "kind": "Go module logging libraries",
+   "why": "Go libraries ship as modules on GitHub rather than as distro library packages, and none of the scanned trees is a Go codebase that uses them.",
+   "answers": [
+    {
+     "name": "log15",
+     "aliases": [
+      "inconshreveable/log15"
+     ]
+    },
+    {
+     "name": "apex/log",
+     "aliases": [
+      "apex log"
+     ]
+    },
+    {
+     "name": "go-kit log",
+     "aliases": [
+      "go-kit/log"
+     ]
+    },
+    {
+     "name": "seelog",
+     "aliases": []
+    },
+    {
+     "name": "logxi",
+     "aliases": []
+    },
+    {
+     "name": "onelog",
+     "aliases": []
+    },
+    {
+     "name": "phuslu/log",
+     "aliases": []
+    },
+    {
+     "name": "charmbracelet/log",
+     "aliases": [
+      "charm log"
+     ]
+    },
+    {
+     "name": "klog",
+     "aliases": [
+      "k8s.io/klog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    }
+   ]
+  },
+  {
+   "kind": "Rust crates for logging",
+   "why": "Rust logging libraries live on crates.io, and the scanned rust tree is the compiler, not an ecosystem index.",
+   "answers": [
+    {
+     "name": "slog",
+     "aliases": [
+      "slog-rs"
+     ]
+    },
+    {
+     "name": "log4rs",
+     "aliases": []
+    },
+    {
+     "name": "simplelog",
+     "aliases": []
+    },
+    {
+     "name": "flexi_logger",
+     "aliases": [
+      "flexi-logger"
+     ]
+    },
+    {
+     "name": "pretty_env_logger",
+     "aliases": [
+      "pretty-env-logger"
+     ]
+    },
+    {
+     "name": "fern",
+     "aliases": []
+    },
+    {
+     "name": "tracing",
+     "aliases": [
+      "tokio-tracing"
+     ]
+    },
+    {
+     "name": "spdlog-rs",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    }
+   ]
+  },
+  {
+   "kind": ".NET NuGet logging libraries",
+   "why": ".NET packages ship on NuGet and are absent from openSUSE and EPEL library groups and from the open-source C, C++ and Java trees.",
+   "answers": [
+    {
+     "name": "Microsoft.Extensions.Logging",
+     "aliases": [
+      "MEL",
+      "ILogger"
+     ]
+    },
+    {
+     "name": "Common.Logging",
+     "aliases": []
+    },
+    {
+     "name": "ZLogger",
+     "aliases": []
+    },
+    {
+     "name": "Logary",
+     "aliases": []
+    },
+    {
+     "name": "Serilog",
+     "aliases": []
+    },
+    {
+     "name": "log4net",
+     "aliases": []
+    },
+    {
+     "name": "NLog",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile logging libraries (Android, iOS, Kotlin Multiplatform)",
+   "why": "Mobile libraries are distributed through Gradle, CocoaPods and SwiftPM, a platform that no distro repo or scanned tree covers.",
+   "answers": [
+    {
+     "name": "Timber",
+     "aliases": [
+      "JakeWharton Timber"
+     ]
+    },
+    {
+     "name": "CocoaLumberjack",
+     "aliases": [
+      "Lumberjack"
+     ]
+    },
+    {
+     "name": "SwiftyBeaver",
+     "aliases": []
+    },
+    {
+     "name": "XCGLogger",
+     "aliases": []
+    },
+    {
+     "name": "swift-log",
+     "aliases": [
+      "SwiftLog",
+      "Apple swift-log"
+     ]
+    },
+    {
+     "name": "Willow",
+     "aliases": []
+    },
+    {
+     "name": "Napier",
+     "aliases": []
+    },
+    {
+     "name": "Kermit",
+     "aliases": [
+      "Touchlab Kermit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    },
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    },
+    {
+     "kind": "github",
+     "ref": "JStumpp/awesome-android",
+     "path": "README.md",
+     "why": "Lists Android libraries, including Timber"
+    }
+   ]
+  },
+  {
+   "kind": "Header-only, low-latency and embedded C/C++ loggers",
+   "why": "Header-only and embedded libraries are vendored into projects rather than packaged by distros, and the scanned trees use their own internal logging.",
+   "answers": [
+    {
+     "name": "Easylogging++",
+     "aliases": [
+      "easyloggingpp"
+     ]
+    },
+    {
+     "name": "loguru (C++)",
+     "aliases": [
+      "emilk/loguru"
+     ]
+    },
+    {
+     "name": "Quill",
+     "aliases": []
+    },
+    {
+     "name": "NanoLog",
+     "aliases": []
+    },
+    {
+     "name": "g3log",
+     "aliases": []
+    },
+    {
+     "name": "reckless",
+     "aliases": []
+    },
+    {
+     "name": "log.c",
+     "aliases": [
+      "rxi/log.c"
+     ]
+    },
+    {
+     "name": "Pantheios",
+     "aliases": []
+    },
+    {
+     "name": "binlog",
+     "aliases": []
+    },
+    {
+     "name": "EasyLogger",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    }
+   ]
+  },
+  {
+   "kind": "PHP, Ruby, Perl, Erlang/Elixir and Haskell loggers",
+   "why": "The repology plan covers only Java, C/C++, Python and generic EPEL library groups, so whole language ecosystems are skipped.",
+   "answers": [
+    {
+     "name": "Monolog",
+     "aliases": []
+    },
+    {
+     "name": "KLogger",
+     "aliases": []
+    },
+    {
+     "name": "Analog",
+     "aliases": []
+    },
+    {
+     "name": "Log::Dispatch",
+     "aliases": []
+    },
+    {
+     "name": "Log::Any",
+     "aliases": []
+    },
+    {
+     "name": "lager",
+     "aliases": []
+    },
+    {
+     "name": "katip",
+     "aliases": []
+    },
+    {
+     "name": "fast-logger",
+     "aliases": []
+    },
+    {
+     "name": "co-log",
+     "aliases": []
+    },
+    {
+     "name": "Logs (OCaml)",
+     "aliases": [
+      "ocaml logs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    },
+    {
+     "kind": "github",
+     "ref": "krispo/awesome-haskell",
+     "path": "README.md",
+     "why": "Has a Logging section"
+    }
+   ]
+  }
+ ]
+}

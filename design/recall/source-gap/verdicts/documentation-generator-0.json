@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "JSDuck",
+  "member": true,
+  "unsure": false,
+  "name": "JSDuck",
+  "tier": "leak",
+  "why": "Sencha's JavaScript API documentation generator that builds reference docs from source comments."
+ },
+ {
+  "guess": "Compodoc",
+  "member": true,
+  "unsure": false,
+  "name": "Compodoc",
+  "tier": "leak",
+  "why": "Documentation generator for Angular projects that builds docs from TypeScript source and decorators."
+ },
+ {
+  "guess": "API Documenter",
+  "member": true,
+  "unsure": false,
+  "name": "API Documenter",
+  "tier": "race",
+  "why": "Microsoft's tool that generates API reference docs from API Extractor's .api.json output."
+ },
+ {
+  "guess": "React Styleguidist",
+  "member": true,
+  "unsure": false,
+  "name": "React Styleguidist",
+  "tier": "leak",
+  "why": "Builds component style guide and API docs from React component source and comments."
+ },
+ {
+  "guess": "Groc",
+  "member": true,
+  "unsure": false,
+  "name": "Groc",
+  "tier": "heisenbug",
+  "why": "Literate-style documentation generator that renders annotated source comments into HTML, a Docco-style tool."
+ },
+ {
+  "guess": "Docz",
+  "member": true,
+  "unsure": false,
+  "name": "Docz",
+  "tier": "race",
+  "why": "React tool that builds documentation sites from MDX documents and component examples."
+ },
+ {
+  "guess": "Nextra",
+  "member": true,
+  "unsure": false,
+  "name": "Nextra",
+  "tier": "leak",
+  "why": "Next.js framework for building documentation sites from Markdown and MDX."
+ },
+ {
+  "guess": "Fumadocs",
+  "member": true,
+  "unsure": false,
+  "name": "Fumadocs",
+  "tier": "race",
+  "why": "Documentation framework for Next.js that builds docs sites from MDX content."
+ },
+ {
+  "guess": "Retype",
+  "member": true,
+  "unsure": false,
+  "name": "Retype",
+  "tier": "heisenbug",
+  "why": "Documentation site generator that builds docs sites from Markdown and YAML sources."
+ },
+ {
+  "guess": "Writerside",
+  "member": true,
+  "unsure": false,
+  "name": "Writerside",
+  "tier": "race",
+  "why": "JetBrains tool that builds help and documentation sites from topic source files."
+ },
+ {
+  "guess": "Docus",
+  "member": true,
+  "unsure": false,
+  "name": "Docus",
+  "tier": "race",
+  "why": "Nuxt-based documentation theme and generator that builds docs sites from Markdown content."
+ },
+ {
+  "guess": "dumi",
+  "member": true,
+  "unsure": false,
+  "name": "dumi",
+  "tier": "race",
+  "why": "Ant Design's React component documentation tool that builds docs sites from Markdown and demos."
+ },
+ {
+  "guess": "Vocs",
+  "member": true,
+  "unsure": false,
+  "name": "Vocs",
+  "tier": "heisenbug",
+  "why": "Documentation site framework built on React and Vite for building project docs from Markdown."
+ },
+ {
+  "guess": "HonKit",
+  "member": true,
+  "unsure": false,
+  "name": "HonKit",
+  "tier": "heisenbug",
+  "why": "Open-source fork of the GitBook toolchain that builds documentation books from Markdown."
+ },
+ {
+  "guess": "Doctave",
+  "member": true,
+  "unsure": false,
+  "name": "Doctave",
+  "tier": "heisenbug",
+  "why": "Docs-as-code tool that builds documentation sites from Markdown and OpenAPI sources."
+ },
+ {
+  "guess": "RapiDoc",
+  "member": true,
+  "unsure": false,
+  "name": "RapiDoc",
+  "tier": "race",
+  "why": "Web component that renders API reference documentation from OpenAPI specs, like Redoc."
+ },
+ {
+  "guess": "Stoplight Elements",
+  "member": true,
+  "unsure": false,
+  "name": "Stoplight Elements",
+  "tier": "heisenbug",
+  "why": "React and web component library that renders OpenAPI API documentation."
+ },
+ {
+  "guess": "raml2html",
+  "member": true,
+  "unsure": false,
+  "name": "raml2html",
+  "tier": "heisenbug",
+  "why": "Generates HTML API documentation from RAML machine-readable API specifications."
+ },
+ {
+  "guess": "Spring REST Docs",
+  "member": true,
+  "unsure": false,
+  "name": "Spring REST Docs",
+  "tier": "heisenbug",
+  "why": "Generates API documentation from tests and their snippets, assembled into AsciiDoc output."
+ },
+ {
+  "guess": "Spectacle",
+  "member": false,
+  "unsure": true,
+  "name": "Spectacle",
+  "tier": "heisenbug",
+  "why": "Best known as a React slide presentation framework, though I am unsure whether a separate API documentation generator uses this name."
+ },
+ {
+  "guess": "appledoc",
+  "member": true,
+  "unsure": false,
+  "name": "appledoc",
+  "tier": "leak",
+  "why": "Objective-C documentation generator that builds API docs from source comments."
+ },
+ {
+  "guess": "Codox",
+  "member": true,
+  "unsure": false,
+  "name": "Codox",
+  "tier": "race",
+  "why": "Clojure API documentation generator that builds reference docs from source and docstrings."
+ },
+ {
+  "guess": "Documenter.jl",
+  "member": true,
+  "unsure": false,
+  "name": "Documenter.jl",
+  "tier": "race",
+  "why": "Julia documentation generator that builds docs sites from Markdown and docstrings."
+ },
+ {
+  "guess": "roxygen2",
+  "member": true,
+  "unsure": false,
+  "name": "roxygen2",
+  "tier": "leak",
+  "why": "R documentation generator that builds Rd help pages from source comments."
+ },
+ {
+  "guess": "pkgdown",
+  "member": true,
+  "unsure": false,
+  "name": "pkgdown",
+  "tier": "heisenbug",
+  "why": "R package tool that builds documentation websites from package source and help files."
+ }
+]

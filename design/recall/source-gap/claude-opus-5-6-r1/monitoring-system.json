@@ -1,0 +1,625 @@
+{
+ "cid": "monitoring-system",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "commercial SaaS observability and APM platforms",
+   "why": "The sources are Linux distro package sections and one Wikipedia category, and hosted proprietary services are never packaged by distros.",
+   "answers": [
+    {
+     "name": "Datadog",
+     "aliases": [
+      "Data Dog"
+     ]
+    },
+    {
+     "name": "New Relic",
+     "aliases": [
+      "NewRelic"
+     ]
+    },
+    {
+     "name": "Dynatrace",
+     "aliases": []
+    },
+    {
+     "name": "AppDynamics",
+     "aliases": [
+      "AppD",
+      "Cisco AppDynamics",
+      "Splunk AppDynamics"
+     ]
+    },
+    {
+     "name": "Honeycomb",
+     "aliases": [
+      "Honeycomb.io"
+     ]
+    },
+    {
+     "name": "LogicMonitor",
+     "aliases": [
+      "Logic Monitor"
+     ]
+    },
+    {
+     "name": "Instana",
+     "aliases": [
+      "IBM Instana"
+     ]
+    },
+    {
+     "name": "Sumo Logic",
+     "aliases": [
+      "SumoLogic"
+     ]
+    },
+    {
+     "name": "Scout APM",
+     "aliases": [
+      "Scout",
+      "ScoutAPM"
+     ]
+    },
+    {
+     "name": "Lightstep",
+     "aliases": [
+      "ServiceNow Cloud Observability"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Website monitoring software",
+     "path": "",
+     "why": "commercial web and application monitoring vendors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://landscape.cncf.io/data/full.json",
+     "path": "",
+     "why": "CNCF landscape observability section includes commercial vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "raw list behind the landscape's monitoring, logging and tracing sections"
+    }
+   ]
+  },
+  {
+   "kind": "enterprise and Windows network management suites",
+   "why": "Proprietary, mostly Windows or appliance products sold to IT departments do not appear in Linux package repositories.",
+   "answers": [
+    {
+     "name": "PRTG",
+     "aliases": [
+      "PRTG Network Monitor",
+      "Paessler PRTG"
+     ]
+    },
+    {
+     "name": "SolarWinds Orion",
+     "aliases": [
+      "SolarWinds",
+      "Orion",
+      "SolarWinds NPM",
+      "Network Performance Monitor"
+     ]
+    },
+    {
+     "name": "WhatsUp Gold",
+     "aliases": [
+      "WhatsUpGold"
+     ]
+    },
+    {
+     "name": "HP OpenView",
+     "aliases": [
+      "OpenView",
+      "HP OpenView Network Node Manager"
+     ]
+    },
+    {
+     "name": "IBM Tivoli Monitoring",
+     "aliases": [
+      "Tivoli Monitoring",
+      "Tivoli",
+      "ITM"
+     ]
+    },
+    {
+     "name": "System Center Operations Manager",
+     "aliases": [
+      "SCOM",
+      "Microsoft Operations Manager",
+      "MOM"
+     ]
+    },
+    {
+     "name": "ManageEngine OpManager",
+     "aliases": [
+      "OpManager"
+     ]
+    },
+    {
+     "name": "BMC Patrol",
+     "aliases": [
+      "PATROL"
+     ]
+    },
+    {
+     "name": "Netcool",
+     "aliases": [
+      "Netcool/OMNIbus",
+      "IBM Tivoli Netcool"
+     ]
+    },
+    {
+     "name": "ScienceLogic",
+     "aliases": [
+      "ScienceLogic SL1",
+      "SL1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
+     "path": "",
+     "why": "table of commercial and open network monitors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Network management",
+     "path": "",
+     "why": "enterprise network management products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:System administration",
+     "path": "",
+     "why": "operations management suites"
+    }
+   ]
+  },
+  {
+   "kind": "uptime and status monitoring services",
+   "why": "They are hosted websites rather than installable packages, so neither distro sections nor a system-monitor category lists them.",
+   "answers": [
+    {
+     "name": "Pingdom",
+     "aliases": [
+      "SolarWinds Pingdom"
+     ]
+    },
+    {
+     "name": "UptimeRobot",
+     "aliases": [
+      "Uptime Robot"
+     ]
+    },
+    {
+     "name": "StatusCake",
+     "aliases": [
+      "Status Cake"
+     ]
+    },
+    {
+     "name": "Site24x7",
+     "aliases": [
+      "ManageEngine Site24x7"
+     ]
+    },
+    {
+     "name": "Better Stack",
+     "aliases": [
+      "Better Uptime",
+      "BetterStack"
+     ]
+    },
+    {
+     "name": "Healthchecks.io",
+     "aliases": [
+      "Healthchecks"
+     ]
+    },
+    {
+     "name": "Checkly",
+     "aliases": []
+    },
+    {
+     "name": "Cronitor",
+     "aliases": []
+    },
+    {
+     "name": "Uptime.com",
+     "aliases": []
+    },
+    {
+     "name": "Catchpoint",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ripienaar/free-for-dev",
+     "path": "README.md",
+     "why": "Monitoring section lists hosted uptime services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Website monitoring software",
+     "path": "",
+     "why": "website monitoring products"
+    }
+   ]
+  },
+  {
+   "kind": "self-hosted cloud-native observability projects",
+   "why": "Recent projects ship as containers or Helm charts, so older distro sections such as Leap 15.5 omit them.",
+   "answers": [
+    {
+     "name": "SigNoz",
+     "aliases": [
+      "Sig Noz"
+     ]
+    },
+    {
+     "name": "Thanos",
+     "aliases": []
+    },
+    {
+     "name": "Cortex",
+     "aliases": [
+      "Cortex Metrics"
+     ]
+    },
+    {
+     "name": "Grafana Mimir",
+     "aliases": [
+      "Mimir"
+     ]
+    },
+    {
+     "name": "Apache SkyWalking",
+     "aliases": [
+      "SkyWalking"
+     ]
+    },
+    {
+     "name": "OpenObserve",
+     "aliases": [
+      "Open Observe"
+     ]
+    },
+    {
+     "name": "Coroot",
+     "aliases": []
+    },
+    {
+     "name": "Gatus",
+     "aliases": []
+    },
+    {
+     "name": "Beszel",
+     "aliases": []
+    },
+    {
+     "name": "HyperDX",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "observability section lists cloud-native projects"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-foss/awesome-sysadmin",
+     "path": "README.md",
+     "why": "self-hosted monitoring and metrics sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://awesome-selfhosted.net/tags/monitoring--status-pages.html",
+     "path": "",
+     "why": "self-hosted monitoring and status tools"
+    }
+   ]
+  },
+  {
+   "kind": "cloud provider native monitoring services",
+   "why": "They exist only as features inside a vendor's cloud, so they have no package and often no system-monitor article.",
+   "answers": [
+    {
+     "name": "Amazon CloudWatch",
+     "aliases": [
+      "CloudWatch",
+      "AWS CloudWatch"
+     ]
+    },
+    {
+     "name": "Azure Monitor",
+     "aliases": [
+      "Microsoft Azure Monitor"
+     ]
+    },
+    {
+     "name": "Google Cloud Monitoring",
+     "aliases": [
+      "Stackdriver",
+      "Google Stackdriver",
+      "Cloud Monitoring"
+     ]
+    },
+    {
+     "name": "AWS X-Ray",
+     "aliases": [
+      "X-Ray",
+      "Amazon X-Ray"
+     ]
+    },
+    {
+     "name": "Application Insights",
+     "aliases": [
+      "Azure Application Insights",
+      "App Insights"
+     ]
+    },
+    {
+     "name": "Google Cloud Trace",
+     "aliases": [
+      "Cloud Trace",
+      "Stackdriver Trace"
+     ]
+    },
+    {
+     "name": "Azure Log Analytics",
+     "aliases": [
+      "Log Analytics"
+     ]
+    },
+    {
+     "name": "IBM Cloud Monitoring",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/services",
+     "path": "",
+     "why": "maps AWS services to Azure equivalents, including monitoring"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+     "path": "",
+     "why": "cross-cloud service table with monitoring rows"
+    }
+   ]
+  },
+  {
+   "kind": "error and crash tracking services",
+   "why": "They are developer-facing SaaS products or language SDKs, filed under debugging or bug tracking rather than system monitoring.",
+   "answers": [
+    {
+     "name": "Sentry",
+     "aliases": [
+      "Sentry.io"
+     ]
+    },
+    {
+     "name": "Rollbar",
+     "aliases": []
+    },
+    {
+     "name": "Bugsnag",
+     "aliases": [
+      "BugSnag",
+      "Insight Hub"
+     ]
+    },
+    {
+     "name": "Airbrake",
+     "aliases": [
+      "Hoptoad"
+     ]
+    },
+    {
+     "name": "Raygun",
+     "aliases": [
+      "Raygun.io"
+     ]
+    },
+    {
+     "name": "Honeybadger",
+     "aliases": [
+      "Honeybadger.io"
+     ]
+    },
+    {
+     "name": "GlitchTip",
+     "aliases": [
+      "Glitch Tip"
+     ]
+    },
+    {
+     "name": "Crashlytics",
+     "aliases": [
+      "Firebase Crashlytics"
+     ]
+    },
+    {
+     "name": "TrackJS",
+     "aliases": [
+      "Track JS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ripienaar/free-for-dev",
+     "path": "README.md",
+     "why": "Crash and Exception Handling section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/error-monitoring",
+     "path": "",
+     "why": "topic page for error monitoring projects"
+    }
+   ]
+  },
+  {
+   "kind": "in-house systems of large tech companies",
+   "why": "They are known from papers and engineering blogs, and many were never released as packages.",
+   "answers": [
+    {
+     "name": "Borgmon",
+     "aliases": [
+      "Google Borgmon"
+     ]
+    },
+    {
+     "name": "Monarch",
+     "aliases": [
+      "Google Monarch"
+     ]
+    },
+    {
+     "name": "Dapper",
+     "aliases": [
+      "Google Dapper"
+     ]
+    },
+    {
+     "name": "Atlas",
+     "aliases": [
+      "Netflix Atlas"
+     ]
+    },
+    {
+     "name": "Gorilla",
+     "aliases": [
+      "Facebook Gorilla",
+      "Beringei"
+     ]
+    },
+    {
+     "name": "M3",
+     "aliases": [
+      "Uber M3"
+     ]
+    },
+    {
+     "name": "Scuba",
+     "aliases": [
+      "Facebook Scuba"
+     ]
+    },
+    {
+     "name": "Canopy",
+     "aliases": [
+      "Facebook Canopy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sre.google/sre-book/practical-alerting/",
+     "path": "",
+     "why": "covers Borgmon and its descendants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.vldb.org/pvldb/vol13/p3181-adams.pdf",
+     "path": "",
+     "why": "Monarch paper, whose related work names peer systems"
+    }
+   ]
+  },
+  {
+   "kind": "historical Unix, cluster and grid monitors",
+   "why": "They were abandoned or superseded before the current distro snapshots, so package sections dropped them or never had them.",
+   "answers": [
+    {
+     "name": "NetSaint",
+     "aliases": [
+      "Net Saint"
+     ]
+    },
+    {
+     "name": "Hobbit",
+     "aliases": [
+      "Hobbit Monitor",
+      "Xymon"
+     ]
+    },
+    {
+     "name": "Big Sister",
+     "aliases": [
+      "BigSister"
+     ]
+    },
+    {
+     "name": "mon",
+     "aliases": [
+      "mon service monitoring daemon"
+     ]
+    },
+    {
+     "name": "Supermon",
+     "aliases": []
+    },
+    {
+     "name": "MonALISA",
+     "aliases": [
+      "Mona Lisa"
+     ]
+    },
+    {
+     "name": "Cricket",
+     "aliases": []
+    },
+    {
+     "name": "Spong",
+     "aliases": []
+    },
+    {
+     "name": "Sun Management Center",
+     "aliases": [
+      "SunMC",
+      "Sun Enterprise SyMON",
+      "SyMON"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
+     "path": "",
+     "why": "long-running SLAC list of network monitoring tools, including old ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
+     "path": "",
+     "why": "includes older open-source monitors"
+    }
+   ]
+  }
+ ]
+}

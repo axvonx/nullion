@@ -1,0 +1,74 @@
+[
+ {
+  "guess": "terraform-docs",
+  "member": true,
+  "unsure": false,
+  "name": "terraform-docs",
+  "tier": "leak",
+  "why": "Generates module documentation from Terraform source files and their variable and output descriptions."
+ },
+ {
+  "guess": "helm-docs",
+  "member": true,
+  "unsure": false,
+  "name": "helm-docs",
+  "tier": "race",
+  "why": "Generates chart README documentation from Helm chart values.yaml comments and templates."
+ },
+ {
+  "guess": "shdoc",
+  "member": true,
+  "unsure": false,
+  "name": "shdoc",
+  "tier": "heisenbug",
+  "why": "Generates Markdown documentation from structured comments in shell scripts."
+ },
+ {
+  "guess": "postgresql_autodoc",
+  "member": false,
+  "unsure": true,
+  "name": "postgresql_autodoc",
+  "tier": "heisenbug",
+  "why": "A real tool that documents PostgreSQL schemas and their COMMENT metadata, but a database schema is not clearly source code or a documentation source tree."
+ },
+ {
+  "guess": "ansible-doctor",
+  "member": true,
+  "unsure": false,
+  "name": "ansible-doctor",
+  "tier": "heisenbug",
+  "why": "Generates Ansible role documentation from role metadata and source annotations."
+ },
+ {
+  "guess": "GhostDoc",
+  "member": false,
+  "unsure": false,
+  "name": "GhostDoc",
+  "tier": "",
+  "why": "A Visual Studio extension that writes doc comments into source code; it does not build documentation."
+ },
+ {
+  "guess": "HelpNDoc",
+  "member": false,
+  "unsure": true,
+  "name": "HelpNDoc",
+  "tier": "heisenbug",
+  "why": "A real help-authoring tool that compiles its own project into help output, but it is not clearly a source-based generator in scope."
+ },
+ {
+  "guess": "Help & Manual",
+  "member": false,
+  "unsure": true,
+  "name": "Help & Manual",
+  "tier": "heisenbug",
+  "why": "A real help-authoring tool that compiles its own project into help output, but it is not clearly a source-based generator in scope."
+ },
+ {
+  "guess": "MadCap Flare",
+  "member": false,
+  "unsure": true,
+  "name": "MadCap Flare",
+  "tier": "heisenbug",
+  "why": "A real help-authoring tool that compiles its own project into help output, but it is not clearly a source-based generator in scope."
+ }
+]

@@ -1,0 +1,466 @@
+{
+ "cid": "cad-software",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Non-English regional CAD suites",
+   "why": "English Wikipedia categories under-list CAD vendors from Russia, China, Japan and Korea that mostly have native-language pages only.",
+   "answers": [
+    {
+     "name": "KOMPAS-3D",
+     "aliases": [
+      "Kompas",
+      "КОМПАС-3D"
+     ]
+    },
+    {
+     "name": "T-FLEX CAD",
+     "aliases": [
+      "T-FLEX"
+     ]
+    },
+    {
+     "name": "nanoCAD",
+     "aliases": []
+    },
+    {
+     "name": "ZWCAD",
+     "aliases": [
+      "ZW3D"
+     ]
+    },
+    {
+     "name": "GstarCAD",
+     "aliases": []
+    },
+    {
+     "name": "CAXA",
+     "aliases": [
+      "CAXA CAD"
+     ]
+    },
+    {
+     "name": "Jw_cad",
+     "aliases": [
+      "JWCAD"
+     ]
+    },
+    {
+     "name": "iCAD SX",
+     "aliases": [
+      "iCAD"
+     ]
+    },
+    {
+     "name": "Fujitsu ICAD",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:САПР",
+     "path": "",
+     "why": "Russian CAD category lists KOMPAS, T-FLEX, nanoCAD"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:CADソフトウェア",
+     "path": "",
+     "why": "Japanese CAD category lists Jw_cad, iCAD"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Category:计算机辅助设计软件",
+     "path": "",
+     "why": "Chinese CAD category lists CAXA, GstarCAD, ZWCAD"
+    }
+   ]
+  },
+  {
+   "kind": "Code-CAD libraries and GitHub projects",
+   "why": "Recent code-first CAD projects live on GitHub and rarely have Wikipedia articles or packages in kernel or BSD trees.",
+   "answers": [
+    {
+     "name": "JSCAD",
+     "aliases": [
+      "OpenJSCAD"
+     ]
+    },
+    {
+     "name": "Replicad",
+     "aliases": []
+    },
+    {
+     "name": "libfive",
+     "aliases": [
+      "Studio",
+      "libfive Studio"
+     ]
+    },
+    {
+     "name": "Curv",
+     "aliases": []
+    },
+    {
+     "name": "sdf",
+     "aliases": [
+      "fogleman/sdf"
+     ]
+    },
+    {
+     "name": "pythonOCC",
+     "aliases": [
+      "pythonocc-core"
+     ]
+    },
+    {
+     "name": "Fornjot",
+     "aliases": []
+    },
+    {
+     "name": "Zoo Design Studio",
+     "aliases": [
+      "KittyCAD",
+      "KCL"
+     ]
+    },
+    {
+     "name": "CQ-editor",
+     "aliases": []
+    },
+    {
+     "name": "ManifoldCAD",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Irev-Dev/curated-code-cad",
+     "path": "README.md",
+     "why": "curated list of code-CAD projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/code-cad",
+     "path": "",
+     "why": "GitHub topic for code CAD"
+    }
+   ]
+  },
+  {
+   "kind": "IC and VLSI layout and schematic tools",
+   "why": "Wikipedia EDA categories favour board tools and vendor companies, not individual chip-layout editors and open silicon flows.",
+   "answers": [
+    {
+     "name": "KLayout",
+     "aliases": []
+    },
+    {
+     "name": "Cadence Virtuoso",
+     "aliases": [
+      "Virtuoso"
+     ]
+    },
+    {
+     "name": "Tanner L-Edit",
+     "aliases": [
+      "L-Edit"
+     ]
+    },
+    {
+     "name": "Electric",
+     "aliases": [
+      "Electric VLSI Design System"
+     ]
+    },
+    {
+     "name": "XCircuit",
+     "aliases": []
+    },
+    {
+     "name": "Xschem",
+     "aliases": []
+    },
+    {
+     "name": "OpenROAD",
+     "aliases": []
+    },
+    {
+     "name": "LibrePCB",
+     "aliases": []
+    },
+    {
+     "name": "Horizon EDA",
+     "aliases": []
+    },
+    {
+     "name": "Fritzing",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aolofsson/awesome-opensource-hardware",
+     "path": "README.md",
+     "why": "lists open EDA and layout tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic design automation software",
+     "path": "",
+     "why": "check commercial IC tools"
+    }
+   ]
+  },
+  {
+   "kind": "Historical mainframe and minicomputer CAD systems",
+   "why": "1960s to 1980s turnkey systems often lack articles or categories and predate the Windows, Linux and macOS platform categories.",
+   "answers": [
+    {
+     "name": "CADDS",
+     "aliases": [
+      "Computervision CADDS",
+      "CADDS 4X"
+     ]
+    },
+    {
+     "name": "IGDS",
+     "aliases": [
+      "Intergraph IGDS"
+     ]
+    },
+    {
+     "name": "Applicon BRAVO",
+     "aliases": [
+      "BRAVO!"
+     ]
+    },
+    {
+     "name": "Romulus",
+     "aliases": []
+    },
+    {
+     "name": "EUCLID",
+     "aliases": [
+      "Euclid-IS"
+     ]
+    },
+    {
+     "name": "STRIM",
+     "aliases": [
+      "Strim100"
+     ]
+    },
+    {
+     "name": "ANVIL-4000",
+     "aliases": [
+      "ANVIL"
+     ]
+    },
+    {
+     "name": "PDGS",
+     "aliases": [
+      "Ford PDGS"
+     ]
+    },
+    {
+     "name": "BUILD",
+     "aliases": [
+      "Cambridge BUILD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cadhistory.net/",
+     "path": "",
+     "why": "Weisberg's CAD history covers every turnkey vendor"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
+     "path": "",
+     "why": "historical systems list"
+    }
+   ]
+  },
+  {
+   "kind": "Recent web, cloud and tablet CAD",
+   "why": "Tools released in the last few years have no Wikipedia category placement yet and are not packaged in OS trees.",
+   "answers": [
+    {
+     "name": "Plasticity",
+     "aliases": []
+    },
+    {
+     "name": "Dune 3D",
+     "aliases": []
+    },
+    {
+     "name": "Ondsel ES",
+     "aliases": [
+      "Ondsel"
+     ]
+    },
+    {
+     "name": "SelfCAD",
+     "aliases": []
+    },
+    {
+     "name": "Snaptrude",
+     "aliases": []
+    },
+    {
+     "name": "Arcol",
+     "aliases": []
+    },
+    {
+     "name": "Autodesk Forma",
+     "aliases": [
+      "Forma",
+      "Spacemaker"
+     ]
+    },
+    {
+     "name": "Chili3D",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/cad",
+     "path": "",
+     "why": "lists new open-source CAD apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_software",
+     "path": "",
+     "why": "check newer entries"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial geometry kernels",
+   "why": "Vendor-internal kernels are named in industry writing, not in software categories aimed at end-user programs.",
+   "answers": [
+    {
+     "name": "C3D",
+     "aliases": [
+      "C3D Toolkit"
+     ]
+    },
+    {
+     "name": "SMLib",
+     "aliases": []
+    },
+    {
+     "name": "Granite",
+     "aliases": [
+      "PTC Granite"
+     ]
+    },
+    {
+     "name": "ShapeManager",
+     "aliases": [
+      "Autodesk ShapeManager"
+     ]
+    },
+    {
+     "name": "CGM",
+     "aliases": [
+      "CGM Modeler"
+     ]
+    },
+    {
+     "name": "Romulus",
+     "aliases": []
+    },
+    {
+     "name": "Parasolid",
+     "aliases": []
+    },
+    {
+     "name": "ACIS",
+     "aliases": [
+      "3D ACIS Modeler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+     "path": "",
+     "why": "enumerates commercial kernels"
+    }
+   ]
+  },
+  {
+   "kind": "Structural steel, plant and marine design tools",
+   "why": "These industry tools sit outside the general, BIM and EDA categories in the plan, under shipbuilding or steel-detailing topics.",
+   "answers": [
+    {
+     "name": "Tekla Structures",
+     "aliases": [
+      "Tekla",
+      "Xsteel"
+     ]
+    },
+    {
+     "name": "Advance Steel",
+     "aliases": []
+    },
+    {
+     "name": "AVEVA E3D",
+     "aliases": [
+      "E3D",
+      "Everything3D"
+     ]
+    },
+    {
+     "name": "CADMATIC",
+     "aliases": []
+    },
+    {
+     "name": "ShipConstructor",
+     "aliases": []
+    },
+    {
+     "name": "NAPA",
+     "aliases": []
+    },
+    {
+     "name": "AutoCAD Plant 3D",
+     "aliases": [
+      "Plant 3D"
+     ]
+    },
+    {
+     "name": "Bentley OpenPlant",
+     "aliases": [
+      "OpenPlant"
+     ]
+    },
+    {
+     "name": "SDS/2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_CAD_editors_for_architecture,_engineering_and_construction",
+     "path": "",
+     "why": "lists AEC, steel and plant editors"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,651 @@
+{
+ "cid": "software-metric",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "web and user-centric performance metrics",
+   "why": "The sources cover static code analysis and academic software metrics, not browser-era metrics defined by Google and the W3C since the 2010s.",
+   "answers": [
+    {
+     "name": "Largest Contentful Paint",
+     "aliases": [
+      "LCP"
+     ]
+    },
+    {
+     "name": "Cumulative Layout Shift",
+     "aliases": [
+      "CLS"
+     ]
+    },
+    {
+     "name": "Interaction to Next Paint",
+     "aliases": [
+      "INP"
+     ]
+    },
+    {
+     "name": "First Contentful Paint",
+     "aliases": [
+      "FCP"
+     ]
+    },
+    {
+     "name": "First Input Delay",
+     "aliases": [
+      "FID"
+     ]
+    },
+    {
+     "name": "Time to First Byte",
+     "aliases": [
+      "TTFB"
+     ]
+    },
+    {
+     "name": "Total Blocking Time",
+     "aliases": [
+      "TBT"
+     ]
+    },
+    {
+     "name": "Time to Interactive",
+     "aliases": [
+      "TTI"
+     ]
+    },
+    {
+     "name": "Speed Index",
+     "aliases": [
+      "SI"
+     ]
+    },
+    {
+     "name": "First Meaningful Paint",
+     "aliases": [
+      "FMP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GoogleChrome/lighthouse",
+     "path": "core/audits/metrics",
+     "why": "one audit file per lab metric"
+    },
+    {
+     "kind": "github",
+     "ref": "GoogleChrome/web-vitals",
+     "path": "README.md",
+     "why": "defines the field metrics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.dev/articles/user-centric-performance-metrics",
+     "path": "",
+     "why": "lists the important user-centric metrics"
+    }
+   ]
+  },
+  {
+   "kind": "delivery and flow metrics (DORA, Kanban, agile)",
+   "why": "These come from DevOps reports and agile practice, while the sources are a code-analysis tool, source trees and one Wikipedia category.",
+   "answers": [
+    {
+     "name": "deployment frequency",
+     "aliases": [
+      "deploy frequency"
+     ]
+    },
+    {
+     "name": "change failure rate",
+     "aliases": [
+      "CFR",
+      "change fail rate"
+     ]
+    },
+    {
+     "name": "lead time for changes",
+     "aliases": [
+      "change lead time"
+     ]
+    },
+    {
+     "name": "failed deployment recovery time",
+     "aliases": [
+      "time to restore service"
+     ]
+    },
+    {
+     "name": "cycle time",
+     "aliases": []
+    },
+    {
+     "name": "work in progress",
+     "aliases": [
+      "WIP"
+     ]
+    },
+    {
+     "name": "flow efficiency",
+     "aliases": []
+    },
+    {
+     "name": "sprint velocity",
+     "aliases": [
+      "velocity",
+      "team velocity"
+     ]
+    },
+    {
+     "name": "work item age",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dora.dev/guides/dora-metrics-four-keys/",
+     "path": "",
+     "why": "official DORA metric definitions"
+    },
+    {
+     "kind": "github",
+     "ref": "dora-team/fourkeys",
+     "path": "README.md",
+     "why": "describes the four key metrics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://kanbanguides.org/english/",
+     "path": "",
+     "why": "Kanban Guide names the mandatory flow measures"
+    }
+   ]
+  },
+  {
+   "kind": "reliability and incident-response metrics",
+   "why": "They are named in SRE, operations and reliability engineering material, which none of the listed sources enumerates.",
+   "answers": [
+    {
+     "name": "mean time to detect",
+     "aliases": [
+      "MTTD",
+      "mean time to detection"
+     ]
+    },
+    {
+     "name": "mean time to acknowledge",
+     "aliases": [
+      "MTTA"
+     ]
+    },
+    {
+     "name": "mean time to failure",
+     "aliases": [
+      "MTTF"
+     ]
+    },
+    {
+     "name": "mean time to repair",
+     "aliases": [
+      "MTTR",
+      "mean time to recovery"
+     ]
+    },
+    {
+     "name": "mean time between failures",
+     "aliases": [
+      "MTBF"
+     ]
+    },
+    {
+     "name": "error budget burn rate",
+     "aliases": [
+      "burn rate"
+     ]
+    },
+    {
+     "name": "failure rate",
+     "aliases": [
+      "failure intensity"
+     ]
+    },
+    {
+     "name": "availability",
+     "aliases": [
+      "uptime",
+      "uptime percentage"
+     ]
+    },
+    {
+     "name": "probability of failure on demand",
+     "aliases": [
+      "POFOD",
+      "PFD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.atlassian.com/incident-management/kpis/common-metrics",
+     "path": "",
+     "why": "compares the MTTx family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sre.google/workbook/alerting-on-slos/",
+     "path": "",
+     "why": "defines error budget burn rate"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Reliability engineering",
+     "path": "",
+     "why": "articles on failure and availability measures"
+    }
+   ]
+  },
+  {
+   "kind": "object-oriented design metric suites beyond the basics",
+   "why": "rust-code-analysis implements only a small general set, and suites such as MOOD and QMOOD live in papers and Java tools rather than under their own Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Method Hiding Factor",
+     "aliases": [
+      "MHF"
+     ]
+    },
+    {
+     "name": "Attribute Hiding Factor",
+     "aliases": [
+      "AHF"
+     ]
+    },
+    {
+     "name": "Method Inheritance Factor",
+     "aliases": [
+      "MIF"
+     ]
+    },
+    {
+     "name": "Polymorphism Factor",
+     "aliases": [
+      "POF",
+      "PF"
+     ]
+    },
+    {
+     "name": "Coupling Factor",
+     "aliases": [
+      "COF",
+      "CF"
+     ]
+    },
+    {
+     "name": "Tight Class Cohesion",
+     "aliases": [
+      "TCC"
+     ]
+    },
+    {
+     "name": "Loose Class Cohesion",
+     "aliases": [
+      "LCC"
+     ]
+    },
+    {
+     "name": "Access to Foreign Data",
+     "aliases": [
+      "ATFD"
+     ]
+    },
+    {
+     "name": "Data Access Metric",
+     "aliases": [
+      "DAM"
+     ]
+    },
+    {
+     "name": "Response for a Class",
+     "aliases": [
+      "RFC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mauricioaniche/ck",
+     "path": "README.md",
+     "why": "lists class-level metrics including TCC and LCC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.aivosto.com/project/help/pm-oo-mood.html",
+     "path": "",
+     "why": "enumerates the MOOD suite"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.spinellis.gr/sw/ckjm/doc/metric.html",
+     "path": "",
+     "why": "documents the CK metrics"
+    }
+   ]
+  },
+  {
+   "kind": "test coverage and adequacy measures",
+   "why": "Coverage criteria are usually sections inside testing articles and coverage-tool manuals, not separate members of a software metrics category.",
+   "answers": [
+    {
+     "name": "path coverage",
+     "aliases": []
+    },
+    {
+     "name": "condition coverage",
+     "aliases": [
+      "predicate coverage"
+     ]
+    },
+    {
+     "name": "decision coverage",
+     "aliases": []
+    },
+    {
+     "name": "function coverage",
+     "aliases": [
+      "method coverage"
+     ]
+    },
+    {
+     "name": "modified condition/decision coverage",
+     "aliases": [
+      "MC/DC",
+      "MCDC"
+     ]
+    },
+    {
+     "name": "LCSAJ coverage",
+     "aliases": [
+      "linear code sequence and jump coverage",
+      "JJ-path coverage"
+     ]
+    },
+    {
+     "name": "loop coverage",
+     "aliases": []
+    },
+    {
+     "name": "mutation score",
+     "aliases": [
+      "mutation coverage"
+     ]
+    },
+    {
+     "name": "parameter value coverage",
+     "aliases": [
+      "PVC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_coverage",
+     "path": "",
+     "why": "lists basic and other coverage criteria"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.jacoco.org/jacoco/trunk/doc/counters.html",
+     "path": "",
+     "why": "defines a tool's coverage counters"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm/clang/docs/SourceBasedCodeCoverage.rst",
+     "path": "",
+     "why": "documents region, branch and MC/DC coverage"
+    }
+   ]
+  },
+  {
+   "kind": "runtime, hardware and network performance metrics",
+   "why": "Source trees use these names as counters and comments, and Wikipedia files them under computer or network performance rather than software metrics.",
+   "answers": [
+    {
+     "name": "instructions per cycle",
+     "aliases": [
+      "IPC"
+     ]
+    },
+    {
+     "name": "cycles per instruction",
+     "aliases": [
+      "CPI"
+     ]
+    },
+    {
+     "name": "cache miss rate",
+     "aliases": [
+      "miss rate",
+      "cache miss ratio"
+     ]
+    },
+    {
+     "name": "frames per second",
+     "aliases": [
+      "FPS",
+      "frame rate"
+     ]
+    },
+    {
+     "name": "frame time",
+     "aliases": [
+      "frametime"
+     ]
+    },
+    {
+     "name": "round-trip time",
+     "aliases": [
+      "RTT",
+      "ping"
+     ]
+    },
+    {
+     "name": "jitter",
+     "aliases": [
+      "packet delay variation"
+     ]
+    },
+    {
+     "name": "packet loss rate",
+     "aliases": [
+      "packet loss"
+     ]
+    },
+    {
+     "name": "queries per second",
+     "aliases": [
+      "QPS"
+     ]
+    },
+    {
+     "name": "IOPS",
+     "aliases": [
+      "input/output operations per second"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computer_performance",
+     "path": "",
+     "why": "surveys performance measures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Network_performance",
+     "path": "",
+     "why": "covers throughput, latency, jitter and error rate"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/tools/perf/pmu-events/arch/x86",
+     "path": "",
+     "why": "JSON files name derived CPU metrics"
+    }
+   ]
+  },
+  {
+   "kind": "functional size and estimation units",
+   "why": "These variants come from ISO standards and estimation bodies, which code-computed metric sources cannot list because they are not derived from source code.",
+   "answers": [
+    {
+     "name": "COSMIC function points",
+     "aliases": [
+      "CFP",
+      "COSMIC"
+     ]
+    },
+    {
+     "name": "use case points",
+     "aliases": [
+      "UCP"
+     ]
+    },
+    {
+     "name": "story points",
+     "aliases": []
+    },
+    {
+     "name": "object points",
+     "aliases": [
+      "application points"
+     ]
+    },
+    {
+     "name": "feature points",
+     "aliases": []
+    },
+    {
+     "name": "Mark II function points",
+     "aliases": [
+      "Mk II FPA",
+      "MK II function points"
+     ]
+    },
+    {
+     "name": "unadjusted function points",
+     "aliases": [
+      "UFP"
+     ]
+    },
+    {
+     "name": "SNAP points",
+     "aliases": [
+      "Software Non-functional Assessment Process points"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Function_point",
+     "path": "",
+     "why": "lists function point standards and variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Use_case_points",
+     "path": "",
+     "why": "defines UCP and its component measures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_development_effort_estimation",
+     "path": "",
+     "why": "surveys size-based estimation approaches"
+    }
+   ]
+  },
+  {
+   "kind": "defect-process and project-control metrics",
+   "why": "They belong to QA and project management literature, computed from bug trackers and budgets rather than code.",
+   "answers": [
+    {
+     "name": "defect removal efficiency",
+     "aliases": [
+      "DRE"
+     ]
+    },
+    {
+     "name": "defect leakage",
+     "aliases": [
+      "defect escape rate",
+      "escaped defects"
+     ]
+    },
+    {
+     "name": "defect rejection ratio",
+     "aliases": [
+      "defect rejection rate"
+     ]
+    },
+    {
+     "name": "defect injection rate",
+     "aliases": []
+    },
+    {
+     "name": "phase containment effectiveness",
+     "aliases": [
+      "PCE"
+     ]
+    },
+    {
+     "name": "schedule performance index",
+     "aliases": [
+      "SPI"
+     ]
+    },
+    {
+     "name": "cost performance index",
+     "aliases": [
+      "CPI"
+     ]
+    },
+    {
+     "name": "schedule variance",
+     "aliases": [
+      "SV"
+     ]
+    },
+    {
+     "name": "cost variance",
+     "aliases": [
+      "CV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Earned_value_management",
+     "path": "",
+     "why": "defines SPI, CPI and the variances"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.guru99.com/software-testing-metrics-complete-tutorial.html",
+     "path": "",
+     "why": "lists testing and defect metrics"
+    }
+   ]
+  }
+ ]
+}

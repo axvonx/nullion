@@ -1,0 +1,469 @@
+{
+ "cid": "time-series-database",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Industrial process historians",
+   "why": "The sources are open-source repos and generic Wikipedia categories, so proprietary OT/SCADA historians sold by industrial automation vendors never appear in them.",
+   "answers": [
+    {
+     "name": "PI System",
+     "aliases": [
+      "OSIsoft PI",
+      "AVEVA PI System",
+      "PI Data Archive",
+      "OSIsoft PI Server"
+     ]
+    },
+    {
+     "name": "AVEVA Historian",
+     "aliases": [
+      "Wonderware Historian",
+      "InSQL",
+      "IndustrialSQL Server"
+     ]
+    },
+    {
+     "name": "Proficy Historian",
+     "aliases": [
+      "GE Proficy Historian",
+      "iHistorian"
+     ]
+    },
+    {
+     "name": "Uniformance PHD",
+     "aliases": [
+      "Honeywell PHD",
+      "PHD"
+     ]
+    },
+    {
+     "name": "InfoPlus.21",
+     "aliases": [
+      "IP.21",
+      "Aspen InfoPlus.21",
+      "IP21"
+     ]
+    },
+    {
+     "name": "Canary Historian",
+     "aliases": [
+      "Canary Labs Historian",
+      "Canary"
+     ]
+    },
+    {
+     "name": "eDNA",
+     "aliases": [
+      "InStep eDNA",
+      "AVEVA eDNA"
+     ]
+    },
+    {
+     "name": "FactoryTalk Historian",
+     "aliases": [
+      "Rockwell FactoryTalk Historian"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Operational_historian",
+     "path": "",
+     "why": "article on plant historians naming vendor products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "ranking includes commercial historians"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese open-source and vendor TSDBs",
+   "why": "The harvested repos and English Wikipedia categories are Western, so engines built and mostly documented in China are thin or absent.",
+   "answers": [
+    {
+     "name": "TDengine",
+     "aliases": [
+      "TAOS"
+     ]
+    },
+    {
+     "name": "Apache IoTDB",
+     "aliases": [
+      "IoTDB"
+     ]
+    },
+    {
+     "name": "CnosDB",
+     "aliases": []
+    },
+    {
+     "name": "openGemini",
+     "aliases": []
+    },
+    {
+     "name": "GreptimeDB",
+     "aliases": [
+      "Greptime"
+     ]
+    },
+    {
+     "name": "DolphinDB",
+     "aliases": []
+    },
+    {
+     "name": "Apache HoraeDB",
+     "aliases": [
+      "CeresDB",
+      "HoraeDB"
+     ]
+    },
+    {
+     "name": "Lindorm",
+     "aliases": [
+      "Alibaba Lindorm"
+     ]
+    },
+    {
+     "name": "KWDB",
+     "aliases": [
+      "KaiwuDB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "curated list of TSDBs including Chinese projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "enumerates ranked TSDBs by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "Prometheus long-term and scale-out stores",
+   "why": "The prometheus/tsdb listing covers only the local engine, not the separate projects built for remote write and horizontal scale since 2017.",
+   "answers": [
+    {
+     "name": "Thanos",
+     "aliases": []
+    },
+    {
+     "name": "Cortex",
+     "aliases": [
+      "Cortex Metrics"
+     ]
+    },
+    {
+     "name": "Grafana Mimir",
+     "aliases": [
+      "Mimir"
+     ]
+    },
+    {
+     "name": "M3DB",
+     "aliases": [
+      "M3",
+      "Uber M3"
+     ]
+    },
+    {
+     "name": "Promscale",
+     "aliases": []
+    },
+    {
+     "name": "Grafana Metrictank",
+     "aliases": [
+      "Metrictank"
+     ]
+    },
+    {
+     "name": "Trickster",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://prometheus.io/docs/operating/integrations/",
+     "path": "",
+     "why": "lists remote storage integrations"
+    },
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "lists scale-out TSDBs"
+    }
+   ]
+  },
+  {
+   "kind": "Financial tick databases",
+   "why": "Trading-tick stores are commercial or finance-sector products that sit outside open-source monitoring repos and the generic time-series categories.",
+   "answers": [
+    {
+     "name": "kdb+",
+     "aliases": [
+      "kdb",
+      "q/kdb+"
+     ]
+    },
+    {
+     "name": "OneTick",
+     "aliases": [
+      "OneMarketData OneTick"
+     ]
+    },
+    {
+     "name": "ArcticDB",
+     "aliases": []
+    },
+    {
+     "name": "Arctic",
+     "aliases": [
+      "Man AHL Arctic"
+     ]
+    },
+    {
+     "name": "Shakti",
+     "aliases": [
+      "shakti k9"
+     ]
+    },
+    {
+     "name": "eXtremeDB",
+     "aliases": [
+      "McObject eXtremeDB"
+     ]
+    },
+    {
+     "name": "Vhayu Velocity",
+     "aliases": [
+      "Velocity"
+     ]
+    },
+    {
+     "name": "DolphinDB",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "lists kdb+, eXtremeDB, OneTick, DolphinDB"
+    },
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "includes finance-oriented stores"
+    }
+   ]
+  },
+  {
+   "kind": "Managed cloud TSDB services",
+   "why": "Hosted services have no public source tree to list, and the Wikipedia categories do not enumerate cloud product names.",
+   "answers": [
+    {
+     "name": "Amazon Timestream",
+     "aliases": [
+      "Timestream",
+      "AWS Timestream"
+     ]
+    },
+    {
+     "name": "Azure Data Explorer",
+     "aliases": [
+      "Kusto",
+      "ADX"
+     ]
+    },
+    {
+     "name": "Azure Time Series Insights",
+     "aliases": [
+      "Time Series Insights",
+      "TSI"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud TSDB",
+     "aliases": [
+      "Alibaba TSDB",
+      "HiTSDB"
+     ]
+    },
+    {
+     "name": "GaussDB(for Influx)",
+     "aliases": [
+      "Huawei GaussDB for Influx"
+     ]
+    },
+    {
+     "name": "Tencent CTSDB",
+     "aliases": [
+      "CTSDB"
+     ]
+    },
+    {
+     "name": "InfluxDB Cloud",
+     "aliases": []
+    },
+    {
+     "name": "Timescale Cloud",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "ranks managed TSDB services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_series_database",
+     "path": "",
+     "why": "lists notable TSDBs including cloud ones"
+    }
+   ]
+  },
+  {
+   "kind": "Research and in-house designs from papers",
+   "why": "Systems published only in papers or engineering talks have no repo listing and rarely get Wikipedia category membership.",
+   "answers": [
+    {
+     "name": "Gorilla",
+     "aliases": [
+      "Facebook Gorilla"
+     ]
+    },
+    {
+     "name": "Monarch",
+     "aliases": [
+      "Google Monarch"
+     ]
+    },
+    {
+     "name": "BTrDB",
+     "aliases": [
+      "Berkeley Tree Database"
+     ]
+    },
+    {
+     "name": "LittleTable",
+     "aliases": [
+      "Cisco Meraki LittleTable"
+     ]
+    },
+    {
+     "name": "ModelarDB",
+     "aliases": []
+    },
+    {
+     "name": "Chronix",
+     "aliases": []
+    },
+    {
+     "name": "Beringei",
+     "aliases": []
+    },
+    {
+     "name": "Peregreen",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=time+series+database",
+     "path": "",
+     "why": "enumerates TSDB papers by title"
+    },
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "has a papers and in-house systems section"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser 2010s open-source engines",
+   "why": "The harvest follows a few large repos, so smaller and abandoned open-source TSDBs from the 2010s boom go unlisted.",
+   "answers": [
+    {
+     "name": "Warp 10",
+     "aliases": [
+      "Warp10"
+     ]
+    },
+    {
+     "name": "SiriDB",
+     "aliases": []
+    },
+    {
+     "name": "Heroic",
+     "aliases": [
+      "Spotify Heroic"
+     ]
+    },
+    {
+     "name": "Blueflood",
+     "aliases": []
+    },
+    {
+     "name": "Riak TS",
+     "aliases": []
+    },
+    {
+     "name": "Akumuli",
+     "aliases": []
+    },
+    {
+     "name": "Axibase TSD",
+     "aliases": [
+      "ATSD"
+     ]
+    },
+    {
+     "name": "NetData dbengine",
+     "aliases": [
+      "dbengine"
+     ]
+    },
+    {
+     "name": "Hawkular Metrics",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "comprehensive open-source TSDB list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_series_database",
+     "path": "",
+     "why": "lists notable open-source TSDBs"
+    }
+   ]
+  }
+ ]
+}

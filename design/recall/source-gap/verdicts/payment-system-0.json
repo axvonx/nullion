@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "BankAxept",
+  "member": true,
+  "unsure": false,
+  "name": "BankAxept",
+  "tier": "race",
+  "why": "Norway's national domestic debit card payment scheme, run by the Norwegian banks."
+ },
+ {
+  "guess": "PASMO",
+  "member": true,
+  "unsure": false,
+  "name": "PASMO",
+  "tier": "race",
+  "why": "Tokyo transit IC card that doubles as a prepaid electronic money payment scheme."
+ },
+ {
+  "guess": "ICOCA",
+  "member": true,
+  "unsure": false,
+  "name": "ICOCA",
+  "tier": "heisenbug",
+  "why": "JR West's IC card scheme, usable as prepaid electronic money for payments."
+ },
+ {
+  "guess": "Payment Request API",
+  "member": false,
+  "unsure": false,
+  "name": "Payment Request API",
+  "tier": "heisenbug",
+  "why": "A W3C browser API, which the scope excludes as an API call rather than a payment system."
+ },
+ {
+  "guess": "Web Monetization",
+  "member": true,
+  "unsure": false,
+  "name": "Web Monetization",
+  "tier": "heisenbug",
+  "why": "W3C-proposed micropayment protocol built on Interledger for streaming payments to websites."
+ },
+ {
+  "guess": "payto URI",
+  "member": false,
+  "unsure": false,
+  "name": "payto URI",
+  "tier": "heisenbug",
+  "why": "An RFC 8905 URI format that identifies a payment account, which is a per-instance identifier rather than a system."
+ },
+ {
+  "guess": "EMVCo QR",
+  "member": true,
+  "unsure": false,
+  "name": "EMVCo QR",
+  "tier": "race",
+  "why": "EMVCo's QR code payment specification that defines how QR-based payments are made and cleared."
+ },
+ {
+  "guess": "MicroMint",
+  "member": true,
+  "unsure": false,
+  "name": "MicroMint",
+  "tier": "heisenbug",
+  "why": "Rivest and Micali's micropayment scheme from 1996 using coin-like hash collisions."
+ },
+ {
+  "guess": "iKP",
+  "member": true,
+  "unsure": false,
+  "name": "iKP",
+  "tier": "heisenbug",
+  "why": "Internet Keyed Payments protocol from IBM and MasterCard in the mid-1990s."
+ },
+ {
+  "guess": "NetCash",
+  "member": true,
+  "unsure": false,
+  "name": "Netcash",
+  "tier": "race",
+  "why": "South African payment processing and gateway company, Netcash."
+ },
+ {
+  "guess": "CAFE",
+  "member": false,
+  "unsure": true,
+  "name": "CAFE",
+  "tier": "heisenbug",
+  "why": "Unsure whether this refers to a named payment scheme or a research project, so it goes to review."
+ },
+ {
+  "guess": "Chipknip",
+  "member": true,
+  "unsure": false,
+  "name": "Chipknip",
+  "tier": "heisenbug",
+  "why": "Dutch chip-card electronic purse payment scheme."
+ },
+ {
+  "guess": "BOJ-NET",
+  "member": true,
+  "unsure": false,
+  "name": "BOJ-NET",
+  "tier": "race",
+  "why": "Bank of Japan's financial network system that carries payment and settlement messages."
+ },
+ {
+  "guess": "RITS",
+  "member": true,
+  "unsure": false,
+  "name": "RITS",
+  "tier": "race",
+  "why": "Bank of Japan's Real-time Gross Settlement system for interbank payments."
+ },
+ {
+  "guess": "Lynx",
+  "member": true,
+  "unsure": false,
+  "name": "Lynx",
+  "tier": "race",
+  "why": "Payments Canada's high-value payment clearing and settlement system."
+ },
+ {
+  "guess": "SIC",
+  "member": true,
+  "unsure": false,
+  "name": "SIC",
+  "tier": "race",
+  "why": "Swiss Interbank Clearing, Switzerland's national payment and securities settlement system."
+ },
+ {
+  "guess": "RIX",
+  "member": false,
+  "unsure": true,
+  "name": "RIX",
+  "tier": "race",
+  "why": "Possibly a Latvian interbank payment system, but not certain enough to judge."
+ },
+ {
+  "guess": "SAMOS",
+  "member": false,
+  "unsure": true,
+  "name": "SAMOS",
+  "tier": "race",
+  "why": "Not recognised as a payment system with confidence, so it goes to review."
+ },
+ {
+  "guess": "BOK-Wire+",
+  "member": true,
+  "unsure": false,
+  "name": "BOK-Wire+",
+  "tier": "race",
+  "why": "Bank of Korea's real-time gross settlement system for interbank payments."
+ },
+ {
+  "guess": "Sand Dollar",
+  "member": true,
+  "unsure": false,
+  "name": "Sand Dollar",
+  "tier": "leak",
+  "why": "The Bahamas' central bank digital currency, which the scope admits as public payment infrastructure."
+ },
+ {
+  "guess": "eNaira",
+  "member": true,
+  "unsure": false,
+  "name": "eNaira",
+  "tier": "leak",
+  "why": "Nigeria's central bank digital currency, admitted under the CBDC rule."
+ },
+ {
+  "guess": "Agent Payments Protocol",
+  "member": true,
+  "unsure": false,
+  "name": "Agent Payments Protocol",
+  "tier": "race",
+  "why": "Google's AP2 open protocol for authorising and making payments by AI agents."
+ },
+ {
+  "guess": "Agentic Commerce Protocol",
+  "member": true,
+  "unsure": false,
+  "name": "Agentic Commerce Protocol",
+  "tier": "race",
+  "why": "OpenAI and Stripe's open protocol for agent-driven checkout and payment."
+ },
+ {
+  "guess": "Project Nexus",
+  "member": true,
+  "unsure": false,
+  "name": "Project Nexus",
+  "tier": "heisenbug",
+  "why": "BIS project that links national instant payment systems, with the resulting Nexus Global Payments scheme."
+ },
+ {
+  "guess": "BI-RTGS",
+  "member": true,
+  "unsure": false,
+  "name": "BI-RTGS",
+  "tier": "race",
+  "why": "Bank Indonesia's real-time gross settlement system for interbank payments."
+ }
+]

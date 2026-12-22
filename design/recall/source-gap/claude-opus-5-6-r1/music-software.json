@@ -1,0 +1,630 @@
+{
+ "cid": "music-software",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Commercial soft synths and samplers",
+   "why": "nixpkgs packages mostly free Linux software and Wikipedia categories hold only products with their own article, so most paid plugin instruments are absent.",
+   "answers": [
+    {
+     "name": "Omnisphere",
+     "aliases": [
+      "Spectrasonics Omnisphere",
+      "Omnisphere 2"
+     ]
+    },
+    {
+     "name": "Sylenth1",
+     "aliases": [
+      "Sylenth",
+      "LennarDigital Sylenth1"
+     ]
+    },
+    {
+     "name": "Diva",
+     "aliases": [
+      "u-he Diva"
+     ]
+    },
+    {
+     "name": "Zebra2",
+     "aliases": [
+      "Zebra",
+      "u-he Zebra"
+     ]
+    },
+    {
+     "name": "Phase Plant",
+     "aliases": [
+      "Kilohearts Phase Plant"
+     ]
+    },
+    {
+     "name": "Pigments",
+     "aliases": [
+      "Arturia Pigments"
+     ]
+    },
+    {
+     "name": "Spire",
+     "aliases": [
+      "Reveal Sound Spire"
+     ]
+    },
+    {
+     "name": "Nexus",
+     "aliases": [
+      "reFX Nexus",
+      "Nexus 4"
+     ]
+    },
+    {
+     "name": "Trilian",
+     "aliases": [
+      "Spectrasonics Trilian"
+     ]
+    },
+    {
+     "name": "Battery",
+     "aliases": [
+      "Native Instruments Battery",
+      "Battery 4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.kvraudio.com/plugins/instruments",
+     "path": "",
+     "why": "largest catalogue of plugin instruments"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_music_software",
+     "path": "",
+     "why": "lists commercial synths and samplers by type"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and tablet music apps",
+   "why": "The package sources cover desktop systems only, and few App Store or Play Store music apps have a Wikipedia article.",
+   "answers": [
+    {
+     "name": "Koala Sampler",
+     "aliases": [
+      "Koala"
+     ]
+    },
+    {
+     "name": "AUM",
+     "aliases": [
+      "AUM Audio Mixer",
+      "Kymatica AUM"
+     ]
+    },
+    {
+     "name": "Cubasis",
+     "aliases": [
+      "Steinberg Cubasis",
+      "Cubasis 3"
+     ]
+    },
+    {
+     "name": "BeatMaker 3",
+     "aliases": [
+      "BeatMaker",
+      "BM3"
+     ]
+    },
+    {
+     "name": "Drambo",
+     "aliases": [
+      "BeepStreet Drambo"
+     ]
+    },
+    {
+     "name": "Loopy Pro",
+     "aliases": [
+      "Loopy",
+      "Loopy HD"
+     ]
+    },
+    {
+     "name": "NanoStudio",
+     "aliases": [
+      "NanoStudio 2"
+     ]
+    },
+    {
+     "name": "Caustic",
+     "aliases": [
+      "Caustic 3"
+     ]
+    },
+    {
+     "name": "FL Studio Mobile",
+     "aliases": [
+      "FLM"
+     ]
+    },
+    {
+     "name": "Animoog",
+     "aliases": [
+      "Animoog Z",
+      "Moog Animoog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://audiob.us/apps",
+     "path": "",
+     "why": "directory of Audiobus-compatible iOS music apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_music_software",
+     "path": "",
+     "why": "includes some mobile titles"
+    }
+   ]
+  },
+  {
+   "kind": "1980s and 1990s home-computer sequencers and composers",
+   "why": "Discontinued commercial software for the Atari ST, Amiga, C64, Apple II and DOS is in no current package repository and is usually filed on Wikipedia by platform, not by music type.",
+   "answers": [
+    {
+     "name": "Bars & Pipes",
+     "aliases": [
+      "Bars and Pipes",
+      "Bars & Pipes Professional"
+     ]
+    },
+    {
+     "name": "Deluxe Music Construction Set",
+     "aliases": [
+      "DMCS",
+      "Deluxe Music"
+     ]
+    },
+    {
+     "name": "Steinberg Pro-24",
+     "aliases": [
+      "Pro-24",
+      "Pro 24"
+     ]
+    },
+    {
+     "name": "C-Lab Creator",
+     "aliases": [
+      "Creator"
+     ]
+    },
+    {
+     "name": "C-Lab Notator",
+     "aliases": [
+      "Notator",
+      "Notator SL"
+     ]
+    },
+    {
+     "name": "Master Tracks Pro",
+     "aliases": [
+      "MasterTracks Pro",
+      "Passport Master Tracks Pro"
+     ]
+    },
+    {
+     "name": "Sequencer Plus",
+     "aliases": [
+      "Voyetra Sequencer Plus"
+     ]
+    },
+    {
+     "name": "Bank Street Music Writer",
+     "aliases": []
+    },
+    {
+     "name": "The Music Studio",
+     "aliases": [
+      "Music Studio",
+      "Activision Music Studio"
+     ]
+    },
+    {
+     "name": "Dr. T's KCS",
+     "aliases": [
+      "KCS",
+      "Keyboard Controlled Sequencer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari ST software",
+     "path": "",
+     "why": "platform category containing ST music programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga software",
+     "path": "",
+     "why": "platform category containing Amiga music programs"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/hash",
+     "path": "",
+     "why": "software lists of home-computer floppies, if present in the checkout"
+    }
+   ]
+  },
+  {
+   "kind": "Chiptune trackers for specific sound chips and consoles",
+   "why": "These are hobbyist homebrew tools released on personal sites or forums, below Wikipedia notability and rarely packaged for Linux.",
+   "answers": [
+    {
+     "name": "GoatTracker",
+     "aliases": [
+      "GoatTracker 2",
+      "Goat Tracker"
+     ]
+    },
+    {
+     "name": "DefleMask",
+     "aliases": [
+      "DefleMask Tracker"
+     ]
+    },
+    {
+     "name": "Vortex Tracker II",
+     "aliases": [
+      "Vortex Tracker",
+      "VT2"
+     ]
+    },
+    {
+     "name": "SID-Wizard",
+     "aliases": [
+      "SID Wizard"
+     ]
+    },
+    {
+     "name": "CheeseCutter",
+     "aliases": [
+      "Cheese Cutter"
+     ]
+    },
+    {
+     "name": "Arkos Tracker",
+     "aliases": [
+      "Arkos Tracker 2",
+      "Arkos Tracker 3"
+     ]
+    },
+    {
+     "name": "hUGETracker",
+     "aliases": [
+      "huge tracker"
+     ]
+    },
+    {
+     "name": "nanoloop",
+     "aliases": [
+      "nanoloop 2"
+     ]
+    },
+    {
+     "name": "Little Sound DJ",
+     "aliases": [
+      "LSDj",
+      "LittleSoundDJ"
+     ]
+    },
+    {
+     "name": "klystrack",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://woolyss.com/chipmusic-chiptunes.php",
+     "path": "",
+     "why": "long annotated list of chiptune tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Music_tracker",
+     "path": "",
+     "why": "names trackers across platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Browser-based studios and sequencers",
+   "why": "Web apps are never installed, so package repositories do not list them, and most lack a Wikipedia article.",
+   "answers": [
+    {
+     "name": "Audiotool",
+     "aliases": [
+      "Audiotool.com"
+     ]
+    },
+    {
+     "name": "Soundation",
+     "aliases": [
+      "Soundation Studio"
+     ]
+    },
+    {
+     "name": "Amped Studio",
+     "aliases": [
+      "AmpedStudio"
+     ]
+    },
+    {
+     "name": "Online Sequencer",
+     "aliases": [
+      "onlinesequencer.net"
+     ]
+    },
+    {
+     "name": "Flat",
+     "aliases": [
+      "Flat.io"
+     ]
+    },
+    {
+     "name": "JummBox",
+     "aliases": [
+      "Jummbox"
+     ]
+    },
+    {
+     "name": "UltraBox",
+     "aliases": [
+      "Ultrabox"
+     ]
+    },
+    {
+     "name": "openDAW",
+     "aliases": [
+      "open DAW"
+     ]
+    },
+    {
+     "name": "Soundtrap",
+     "aliases": [
+      "Spotify Soundtrap"
+     ]
+    },
+    {
+     "name": "BandLab",
+     "aliases": [
+      "BandLab Studio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "notthetup/awesome-webaudio",
+     "path": "README.md",
+     "why": "curated Web Audio projects and apps"
+    },
+    {
+     "kind": "github",
+     "ref": "ciconia/awesome-music",
+     "path": "README.md",
+     "why": "curated music software, including web tools"
+    }
+   ]
+  },
+  {
+   "kind": "Live-coding and algorithmic composition environments",
+   "why": "These come from academic and algorave communities and ship through GitHub, npm, PyPI or lab sites, while the Hackage query reaches only Haskell projects.",
+   "answers": [
+    {
+     "name": "Extempore",
+     "aliases": []
+    },
+    {
+     "name": "Impromptu",
+     "aliases": []
+    },
+    {
+     "name": "ixi lang",
+     "aliases": [
+      "ixilang"
+     ]
+    },
+    {
+     "name": "Overtone",
+     "aliases": []
+    },
+    {
+     "name": "Sardine",
+     "aliases": []
+    },
+    {
+     "name": "Glicol",
+     "aliases": []
+    },
+    {
+     "name": "Estuary",
+     "aliases": []
+    },
+    {
+     "name": "OpenMusic",
+     "aliases": [
+      "Open Music",
+      "IRCAM OpenMusic"
+     ]
+    },
+    {
+     "name": "Opusmodus",
+     "aliases": []
+    },
+    {
+     "name": "Common Music",
+     "aliases": [
+      "Grace"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "toplap/awesome-livecoding",
+     "path": "README.md",
+     "why": "community list of live-coding languages and tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_synthesis_environments",
+     "path": "",
+     "why": "table of synthesis languages and environments"
+    }
+   ]
+  },
+  {
+   "kind": "Singing voice synthesizers",
+   "why": "They are mostly Japanese and Chinese proprietary products filed under speech or singing synthesis, outside the harvested categories.",
+   "answers": [
+    {
+     "name": "Vocaloid",
+     "aliases": [
+      "Yamaha Vocaloid",
+      "Vocaloid 6"
+     ]
+    },
+    {
+     "name": "UTAU",
+     "aliases": [
+      "Utau"
+     ]
+    },
+    {
+     "name": "OpenUtau",
+     "aliases": [
+      "Open Utau"
+     ]
+    },
+    {
+     "name": "Synthesizer V",
+     "aliases": [
+      "SynthV",
+      "Synthesizer V Studio"
+     ]
+    },
+    {
+     "name": "CeVIO",
+     "aliases": [
+      "CeVIO AI",
+      "CeVIO Creative Studio"
+     ]
+    },
+    {
+     "name": "ACE Studio",
+     "aliases": [
+      "ACE Virtual Singer"
+     ]
+    },
+    {
+     "name": "Piapro Studio",
+     "aliases": [
+      "piapro studio"
+     ]
+    },
+    {
+     "name": "Sinsy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Singing software synthesizers",
+     "path": "",
+     "why": "category for this exact kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vocaloid",
+     "path": "",
+     "why": "names the product line and related software"
+    }
+   ]
+  },
+  {
+   "kind": "Console and handheld music-making titles",
+   "why": "They were sold as video games or cartridges, so catalogues file them under games rather than music software.",
+   "answers": [
+    {
+     "name": "MTV Music Generator",
+     "aliases": [
+      "Music 2000"
+     ]
+    },
+    {
+     "name": "Korg DS-10",
+     "aliases": [
+      "DS-10",
+      "Korg DS-10 Synthesizer"
+     ]
+    },
+    {
+     "name": "Korg M01",
+     "aliases": [
+      "M01",
+      "Korg M01D"
+     ]
+    },
+    {
+     "name": "Rytmik",
+     "aliases": [
+      "Rytmik Ultimate",
+      "Rytmik Studio"
+     ]
+    },
+    {
+     "name": "Mario Paint",
+     "aliases": [
+      "Mario Paint Composer"
+     ]
+    },
+    {
+     "name": "Electroplankton",
+     "aliases": []
+    },
+    {
+     "name": "Music: Music Creation for the PlayStation",
+     "aliases": [
+      "Music",
+      "Music PlayStation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Music generation games",
+     "path": "",
+     "why": "games whose play is making music"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MTV_Music_Generator",
+     "path": "",
+     "why": "covers the series and its related titles"
+    }
+   ]
+  }
+ ]
+}

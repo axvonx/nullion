@@ -1,0 +1,621 @@
+{
+ "cid": "memory-consistency-model",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Weak-memory models from programming-language research",
+   "why": "They live in POPL/PLDI/OOPSLA papers and proof repositories, which neither Wikipedia's category nor production source trees list.",
+   "answers": [
+    {
+     "name": "Promising semantics",
+     "aliases": [
+      "promising memory model",
+      "PS",
+      "a promising semantics for relaxed-memory concurrency"
+     ]
+    },
+    {
+     "name": "Promising 2.0",
+     "aliases": [
+      "PS 2.0",
+      "PS2",
+      "promising semantics 2.0"
+     ]
+    },
+    {
+     "name": "RC11",
+     "aliases": [
+      "repaired C11",
+      "repaired C11 memory model"
+     ]
+    },
+    {
+     "name": "IMM",
+     "aliases": [
+      "intermediate memory model"
+     ]
+    },
+    {
+     "name": "Weakestmo",
+     "aliases": [
+      "weakestmo memory model"
+     ]
+    },
+    {
+     "name": "ORC11",
+     "aliases": [
+      "operational RC11"
+     ]
+    },
+    {
+     "name": "Strong release-acquire",
+     "aliases": [
+      "SRA",
+      "strong release/acquire"
+     ]
+    },
+    {
+     "name": "Modular relaxed dependencies",
+     "aliases": [
+      "MRD",
+      "MRDC"
+     ]
+    },
+    {
+     "name": "Pomsets with preconditions",
+     "aliases": [
+      "PwP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://plv.mpi-sws.org/promising/",
+     "path": "",
+     "why": "promising semantics project page"
+    },
+    {
+     "kind": "github",
+     "ref": "weakmemory/imm",
+     "path": "README.md",
+     "why": "IMM and the models it relates to"
+    },
+    {
+     "kind": "github",
+     "ref": "herd/herdtools7",
+     "path": "herd/libdir",
+     "why": "cat files for many named models, including RC11"
+    }
+   ]
+  },
+  {
+   "kind": "Parallel-programming API and PGAS memory models",
+   "why": "HPC specifications define their own models, but the sources cover only kernels, general-purpose languages and a database.",
+   "answers": [
+    {
+     "name": "OpenMP memory model",
+     "aliases": [
+      "OpenMP",
+      "OpenMP relaxed-consistency memory model"
+     ]
+    },
+    {
+     "name": "UPC memory model",
+     "aliases": [
+      "Unified Parallel C memory model",
+      "UPC memory consistency model"
+     ]
+    },
+    {
+     "name": "Chapel memory consistency model",
+     "aliases": [
+      "Chapel memory model",
+      "Chapel MCM"
+     ]
+    },
+    {
+     "name": "OpenSHMEM memory model",
+     "aliases": [
+      "SHMEM memory model"
+     ]
+    },
+    {
+     "name": "MPI RMA memory model",
+     "aliases": [
+      "MPI-3 RMA memory model",
+      "MPI one-sided memory model"
+     ]
+    },
+    {
+     "name": "Titanium memory model",
+     "aliases": [
+      "Titanium consistency model"
+     ]
+    },
+    {
+     "name": "SYCL memory model",
+     "aliases": [
+      "SYCL 2020 memory model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://chapel-lang.org/docs/language/spec/memory-consistency-model.html",
+     "path": "",
+     "why": "Chapel model specification"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.openmp.org/spec-html/5.0/openmpsu12.html",
+     "path": "",
+     "why": "OpenMP memory model section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://registry.khronos.org/SYCL/specs/sycl-2020/html/sycl-2020.html",
+     "path": "",
+     "why": "SYCL memory model section"
+    }
+   ]
+  },
+  {
+   "kind": "Memory models of newer or less-covered languages and virtual machines",
+   "why": "The source trees cover C/C++, Java, Go and Rust, while these models sit in the specifications of languages not in the corpora.",
+   "answers": [
+    {
+     "name": "OCaml memory model",
+     "aliases": [
+      "OCaml 5 memory model",
+      "Multicore OCaml memory model"
+     ]
+    },
+    {
+     "name": "JavaScript memory model",
+     "aliases": [
+      "ECMAScript memory model",
+      "JS memory model",
+      "SharedArrayBuffer memory model"
+     ]
+    },
+    {
+     "name": "WebAssembly memory model",
+     "aliases": [
+      "Wasm memory model",
+      "WebAssembly threads memory model"
+     ]
+    },
+    {
+     "name": "Swift memory model",
+     "aliases": [
+      "Swift memory consistency model"
+     ]
+    },
+    {
+     "name": "Julia memory model",
+     "aliases": [
+      "Julia"
+     ]
+    },
+    {
+     "name": ".NET memory model",
+     "aliases": [
+      "CLR memory model",
+      "CLI memory model",
+      "ECMA-335 memory model"
+     ]
+    },
+    {
+     "name": "LLVM memory model",
+     "aliases": [
+      "LLVM IR memory model",
+      "LLVM concurrency model"
+     ]
+    },
+    {
+     "name": "Kotlin memory model",
+     "aliases": [
+      "Kotlin/Native memory model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ocaml.org/manual/5.2/memorymodel.html",
+     "path": "",
+     "why": "OCaml memory model chapter"
+    },
+    {
+     "kind": "url",
+     "ref": "https://tc39.es/ecma262/multipage/memory-model.html",
+     "path": "",
+     "why": "ECMAScript memory model chapter"
+    },
+    {
+     "kind": "url",
+     "ref": "https://research.swtch.com/plmm",
+     "path": "",
+     "why": "survey of programming-language memory models"
+    }
+   ]
+  },
+  {
+   "kind": "Distributed shared memory and multiprocessor models from 1990s papers",
+   "why": "These are named only in architecture and DSM papers or surveys, and most have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "Location consistency",
+     "aliases": [
+      "LC",
+      "Gao-Sarkar location consistency"
+     ]
+    },
+    {
+     "name": "Dag consistency",
+     "aliases": [
+      "dag-consistent shared memory",
+      "Cilk dag consistency"
+     ]
+    },
+    {
+     "name": "Hybrid consistency",
+     "aliases": [
+      "Attiya-Friedman hybrid consistency"
+     ]
+    },
+    {
+     "name": "Cache consistency",
+     "aliases": [
+      "Goodman cache consistency"
+     ]
+    },
+    {
+     "name": "Local consistency",
+     "aliases": [
+      "local memory consistency"
+     ]
+    },
+    {
+     "name": "Eager release consistency",
+     "aliases": [
+      "ERC"
+     ]
+    },
+    {
+     "name": "Home-based lazy release consistency",
+     "aliases": [
+      "HLRC",
+      "home-based LRC"
+     ]
+    },
+    {
+     "name": "Automatic update release consistency",
+     "aliases": [
+      "AURC"
+     ]
+    },
+    {
+     "name": "View-based consistency",
+     "aliases": [
+      "VC",
+      "view consistency"
+     ]
+    },
+    {
+     "name": "Delta consistency",
+     "aliases": [
+      "delta-consistency"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consistency_model",
+     "path": "",
+     "why": "article body lists models without their own pages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed shared memory",
+     "path": "",
+     "why": "DSM systems and the models they introduced"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and heterogeneous models by vendor, API and variant",
+   "why": "GPU models are defined in vendor manuals, shader specifications and papers, outside the CPU-oriented sources.",
+   "answers": [
+    {
+     "name": "HSA memory model",
+     "aliases": [
+      "Heterogeneous System Architecture memory model",
+      "HSA memory consistency model"
+     ]
+    },
+    {
+     "name": "AMDGPU memory model",
+     "aliases": [
+      "AMD GPU memory model",
+      "LLVM AMDGPU memory model"
+     ]
+    },
+    {
+     "name": "CUDA memory model",
+     "aliases": [
+      "CUDA C++ memory model",
+      "CUDA memory consistency model"
+     ]
+    },
+    {
+     "name": "WebGPU memory model",
+     "aliases": [
+      "WGSL memory model"
+     ]
+    },
+    {
+     "name": "HRF-direct",
+     "aliases": [
+      "heterogeneous-race-free direct"
+     ]
+    },
+    {
+     "name": "HRF-indirect",
+     "aliases": [
+      "heterogeneous-race-free indirect"
+     ]
+    },
+    {
+     "name": "Metal memory model",
+     "aliases": [
+      "MSL memory model",
+      "Metal Shading Language memory model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/docs/AMDGPUUsage.rst",
+     "why": "AMDGPU memory model section, refers to HSA"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/TR/WGSL/",
+     "path": "",
+     "why": "WGSL memory model section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.nvidia.com/cuda/parallel-thread-execution/index.html",
+     "path": "",
+     "why": "NVIDIA memory consistency model chapter"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe, RISC and proposed ISA models",
+   "why": "Kernel trees hold barrier code for these CPUs but rarely name the model, and academic ISA proposals never shipped in a kernel.",
+   "answers": [
+    {
+     "name": "z/Architecture memory model",
+     "aliases": [
+      "IBM Z memory model",
+      "s390x memory model",
+      "s390 memory model"
+     ]
+    },
+    {
+     "name": "IBM 370 memory model",
+     "aliases": [
+      "IBM System/370 memory model",
+      "IBM 370"
+     ]
+    },
+    {
+     "name": "MIPS memory model",
+     "aliases": [
+      "MIPS"
+     ]
+    },
+    {
+     "name": "PA-RISC memory model",
+     "aliases": [
+      "PA-RISC",
+      "HPPA memory model"
+     ]
+    },
+    {
+     "name": "LoongArch memory model",
+     "aliases": [
+      "LoongArch",
+      "Loongson memory model"
+     ]
+    },
+    {
+     "name": "RVTSO",
+     "aliases": [
+      "Ztso",
+      "RISC-V TSO",
+      "RISC-V total store ordering"
+     ]
+    },
+    {
+     "name": "WMM",
+     "aliases": [
+      "WMM memory model"
+     ]
+    },
+    {
+     "name": "GAM",
+     "aliases": [
+      "General Atomic Memory Model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "herd/herdtools7",
+     "path": "herd/libdir",
+     "why": "per-architecture cat models"
+    },
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-isa-manual",
+     "path": "src",
+     "why": "RVWMO and Ztso chapters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Memory_ordering",
+     "path": "",
+     "why": "table of ordering by architecture"
+    }
+   ]
+  },
+  {
+   "kind": "Named variants of release consistency and data-race-free models",
+   "why": "Sources name the parent model, while the abbreviated variants appear only in architecture papers and textbooks.",
+   "answers": [
+    {
+     "name": "RCsc",
+     "aliases": [
+      "release consistency with sequentially consistent synchronization"
+     ]
+    },
+    {
+     "name": "RCpc",
+     "aliases": [
+      "release consistency with processor consistent synchronization"
+     ]
+    },
+    {
+     "name": "DRFrlx",
+     "aliases": [
+      "DRF-relaxed",
+      "data-race-free-relaxed"
+     ]
+    },
+    {
+     "name": "DRFx",
+     "aliases": [
+      "DRFx memory model"
+     ]
+    },
+    {
+     "name": "SC for DRF",
+     "aliases": [
+      "DRF-SC",
+      "SC-DRF",
+      "sequential consistency for data-race-free programs"
+     ]
+    },
+    {
+     "name": "Local DRF",
+     "aliases": [
+      "LDRF",
+      "local data race freedom"
+     ]
+    },
+    {
+     "name": "PLpc",
+     "aliases": [
+      "properly labeled pc",
+      "PLpc memory model"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://research.swtch.com/hwmm",
+     "path": "",
+     "why": "hardware models survey covering DRF-SC"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.hpl.hp.com/techreports/Compaq-DEC/WRL-95-7.pdf",
+     "path": "",
+     "why": "Adve and Gharachorloo tutorial covering RCsc and RCpc"
+    }
+   ]
+  },
+  {
+   "kind": "Persistent-memory models",
+   "why": "They appeared with non-volatile memory research from about 2014 and extend ordering rules to persists, so older lists and general code omit them.",
+   "answers": [
+    {
+     "name": "Px86",
+     "aliases": [
+      "persistent x86",
+      "Px86 memory model"
+     ]
+    },
+    {
+     "name": "PTSO",
+     "aliases": [
+      "persistent TSO"
+     ]
+    },
+    {
+     "name": "PARMv8",
+     "aliases": [
+      "persistent ARMv8",
+      "PArm"
+     ]
+    },
+    {
+     "name": "Strict persistency",
+     "aliases": [
+      "strict persistency model"
+     ]
+    },
+    {
+     "name": "Epoch persistency",
+     "aliases": [
+      "epoch persistency model"
+     ]
+    },
+    {
+     "name": "Buffered epoch persistency",
+     "aliases": [
+      "BEP"
+     ]
+    },
+    {
+     "name": "Strand persistency",
+     "aliases": [
+      "strand persistency model"
+     ]
+    },
+    {
+     "name": "Release persistency",
+     "aliases": [
+      "RP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://plv.mpi-sws.org/pmem/",
+     "path": "",
+     "why": "persistent memory semantics project"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.eecs.umich.edu/~twenisch/papers/isca14.pdf",
+     "path": "",
+     "why": "Memory Persistency paper defining strict, epoch and strand"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "KeStackAttachProcess",
+  "member": true,
+  "unsure": false,
+  "name": "KeStackAttachProcess",
+  "tier": "heisenbug",
+  "why": "Documented WDK kernel-mode routine for attaching the thread to another process's address space."
+ },
+ {
+  "guess": "MmProbeAndLockPages",
+  "member": true,
+  "unsure": false,
+  "name": "MmProbeAndLockPages",
+  "tier": "heisenbug",
+  "why": "Documented WDK kernel-mode routine for probing and locking user-mode memory pages."
+ },
+ {
+  "guess": "ObRegisterCallbacks",
+  "member": true,
+  "unsure": false,
+  "name": "ObRegisterCallbacks",
+  "tier": "heisenbug",
+  "why": "Documented WDK kernel-mode routine for registering object-manager pre and post callbacks."
+ },
+ {
+  "guess": "PsLookupProcessByProcessId",
+  "member": true,
+  "unsure": false,
+  "name": "PsLookupProcessByProcessId",
+  "tier": "race",
+  "why": "Documented WDK kernel-mode routine that returns a PEPROCESS for a process ID."
+ },
+ {
+  "guess": "CmRegisterCallbackEx",
+  "member": true,
+  "unsure": false,
+  "name": "CmRegisterCallbackEx",
+  "tier": "heisenbug",
+  "why": "Documented WDK kernel-mode routine for registering a configuration manager (registry) callback."
+ },
+ {
+  "guess": "SeAccessCheck",
+  "member": true,
+  "unsure": false,
+  "name": "SeAccessCheck",
+  "tier": "heisenbug",
+  "why": "Documented WDK kernel-mode security routine for checking access against a security descriptor."
+ },
+ {
+  "guess": "FltRegisterFilter",
+  "member": true,
+  "unsure": false,
+  "name": "FltRegisterFilter",
+  "tier": "heisenbug",
+  "why": "Documented Filter Manager routine in the WDK for registering a minifilter driver."
+ },
+ {
+  "guess": "GetExtendedTcpTable",
+  "member": true,
+  "unsure": false,
+  "name": "GetExtendedTcpTable",
+  "tier": "leak",
+  "why": "Documented iphlpapi function that retrieves the TCP connection table with owning process info."
+ },
+ {
+  "guess": "SendARP",
+  "member": true,
+  "unsure": false,
+  "name": "SendARP",
+  "tier": "race",
+  "why": "Documented iphlpapi function that sends an ARP request to resolve an IPv4 address."
+ },
+ {
+  "guess": "NetUserAdd",
+  "member": true,
+  "unsure": false,
+  "name": "NetUserAdd",
+  "tier": "leak",
+  "why": "Documented netapi32 (Net Management) function for adding a user account."
+ },
+ {
+  "guess": "NetShareEnum",
+  "member": true,
+  "unsure": false,
+  "name": "NetShareEnum",
+  "tier": "leak",
+  "why": "Documented netapi32 (Net Management) function for enumerating shared resources."
+ },
+ {
+  "guess": "InternetOpen",
+  "member": true,
+  "unsure": false,
+  "name": "InternetOpen",
+  "tier": "leak",
+  "why": "Documented WinINet function that initializes an internet session handle, a legacy but documented API."
+ },
+ {
+  "guess": "WNetAddConnection2",
+  "member": true,
+  "unsure": false,
+  "name": "WNetAddConnection2",
+  "tier": "leak",
+  "why": "Documented mpr (Multiple Provider Router) function for connecting to a network resource."
+ },
+ {
+  "guess": "timeBeginPeriod",
+  "member": true,
+  "unsure": false,
+  "name": "timeBeginPeriod",
+  "tier": "leak",
+  "why": "Documented winmm function that sets the timer resolution for the calling application."
+ },
+ {
+  "guess": "timeGetTime",
+  "member": true,
+  "unsure": false,
+  "name": "timeGetTime",
+  "tier": "npe",
+  "why": "Documented winmm function returning system time in milliseconds since startup."
+ },
+ {
+  "guess": "PlaySound",
+  "member": true,
+  "unsure": false,
+  "name": "PlaySound",
+  "tier": "npe",
+  "why": "Documented winmm function for playing a sound from a file, resource or alias."
+ },
+ {
+  "guess": "mciSendString",
+  "member": true,
+  "unsure": false,
+  "name": "mciSendString",
+  "tier": "race",
+  "why": "Documented winmm Media Control Interface function that sends command strings to MCI devices."
+ },
+ {
+  "guess": "waveOutOpen",
+  "member": true,
+  "unsure": false,
+  "name": "waveOutOpen",
+  "tier": "race",
+  "why": "Documented winmm waveform-audio function that opens an output device for playback."
+ },
+ {
+  "guess": "midiOutShortMsg",
+  "member": true,
+  "unsure": false,
+  "name": "midiOutShortMsg",
+  "tier": "heisenbug",
+  "why": "Documented winmm MIDI function that sends a short MIDI message to an output device."
+ },
+ {
+  "guess": "joyGetPosEx",
+  "member": true,
+  "unsure": false,
+  "name": "joyGetPosEx",
+  "tier": "heisenbug",
+  "why": "Documented winmm joystick function that retrieves extended joystick position and button state."
+ },
+ {
+  "guess": "wglCreateContext",
+  "member": true,
+  "unsure": false,
+  "name": "wglCreateContext",
+  "tier": "race",
+  "why": "Documented Windows OpenGL (WGL) function in opengl32 for creating a rendering context."
+ },
+ {
+  "guess": "D3D11CreateDevice",
+  "member": true,
+  "unsure": false,
+  "name": "D3D11CreateDevice",
+  "tier": "leak",
+  "why": "Documented Direct3D 11 function exported by d3d11.dll for creating a device."
+ },
+ {
+  "guess": "CertGetCertificateChain",
+  "member": true,
+  "unsure": false,
+  "name": "CertGetCertificateChain",
+  "tier": "race",
+  "why": "Documented crypt32 function that builds a certificate chain for a certificate context."
+ },
+ {
+  "guess": "PFXImportCertStore",
+  "member": true,
+  "unsure": false,
+  "name": "PFXImportCertStore",
+  "tier": "heisenbug",
+  "why": "Documented crypt32 function that imports a PFX blob into a certificate store."
+ },
+ {
+  "guess": "PathFileExists",
+  "member": true,
+  "unsure": false,
+  "name": "PathFileExists",
+  "tier": "npe",
+  "why": "Documented (legacy) shlwapi function that checks whether a file or path exists."
+ }
+]

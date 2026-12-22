@@ -1,0 +1,499 @@
+{
+ "cid": "database",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "Chinese domestic DBMSs",
+   "why": "The sources are English Wikipedia categories and lists, which barely cover databases marketed mainly in China under xinchuang/domestic-substitution policy.",
+   "answers": [
+    {
+     "name": "DM",
+     "aliases": [
+      "Dameng",
+      "DM8",
+      "Dameng Database"
+     ]
+    },
+    {
+     "name": "KingbaseES",
+     "aliases": [
+      "Kingbase",
+      "人大金仓"
+     ]
+    },
+    {
+     "name": "GBase",
+     "aliases": [
+      "GBase 8s",
+      "GBase 8a",
+      "南大通用"
+     ]
+    },
+    {
+     "name": "openGauss",
+     "aliases": []
+    },
+    {
+     "name": "GaussDB",
+     "aliases": [
+      "Huawei GaussDB"
+     ]
+    },
+    {
+     "name": "PolarDB",
+     "aliases": [
+      "Alibaba PolarDB"
+     ]
+    },
+    {
+     "name": "OceanBase",
+     "aliases": []
+    },
+    {
+     "name": "TDengine",
+     "aliases": []
+    },
+    {
+     "name": "ShenTong",
+     "aliases": [
+      "Oscar",
+      "神通数据库"
+     ]
+    },
+    {
+     "name": "TDSQL",
+     "aliases": [
+      "Tencent TDSQL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?country=china",
+     "path": "",
+     "why": "Database of Databases filtered by country of origin"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Category:数据库管理系统",
+     "path": "",
+     "why": "Chinese Wikipedia DBMS category, which lists domestic products"
+    }
+   ]
+  },
+  {
+   "kind": "Vector databases",
+   "why": "Most appeared after 2019 with the LLM wave, so they are missing from the older relational and NoSQL categories.",
+   "answers": [
+    {
+     "name": "Milvus",
+     "aliases": []
+    },
+    {
+     "name": "Qdrant",
+     "aliases": []
+    },
+    {
+     "name": "Weaviate",
+     "aliases": []
+    },
+    {
+     "name": "Chroma",
+     "aliases": [
+      "ChromaDB"
+     ]
+    },
+    {
+     "name": "Pinecone",
+     "aliases": []
+    },
+    {
+     "name": "LanceDB",
+     "aliases": []
+    },
+    {
+     "name": "Vespa",
+     "aliases": [
+      "Vespa.ai"
+     ]
+    },
+    {
+     "name": "Zilliz Cloud",
+     "aliases": [
+      "Zilliz"
+     ]
+    },
+    {
+     "name": "Marqo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vector_database",
+     "path": "",
+     "why": "Article has an enumerated list of vector DBMSs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?data-model=vector",
+     "path": "",
+     "why": "Database of Databases filtered by vector data model"
+    }
+   ]
+  },
+  {
+   "kind": "Hosted cloud database services",
+   "why": "Cloud products are categorised under vendor or cloud-platform pages rather than DBMS categories, and many are recent.",
+   "answers": [
+    {
+     "name": "Amazon Aurora",
+     "aliases": [
+      "Aurora"
+     ]
+    },
+    {
+     "name": "Google AlloyDB",
+     "aliases": [
+      "AlloyDB"
+     ]
+    },
+    {
+     "name": "Cloud Firestore",
+     "aliases": [
+      "Firestore"
+     ]
+    },
+    {
+     "name": "Firebase Realtime Database",
+     "aliases": []
+    },
+    {
+     "name": "Amazon Timestream",
+     "aliases": [
+      "Timestream"
+     ]
+    },
+    {
+     "name": "Amazon Keyspaces",
+     "aliases": []
+    },
+    {
+     "name": "Azure SQL Database",
+     "aliases": []
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Neon Postgres"
+     ]
+    },
+    {
+     "name": "PlanetScale",
+     "aliases": []
+    },
+    {
+     "name": "Google Cloud Bigtable",
+     "aliases": [
+      "Bigtable",
+      "Cloud Bigtable"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Amazon Web Services",
+     "path": "",
+     "why": "Lists the AWS database services by product name"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Google Cloud",
+     "path": "",
+     "why": "Lists Google's hosted database products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft cloud services",
+     "path": "",
+     "why": "Lists the Azure database services"
+    }
+   ]
+  },
+  {
+   "kind": "Time-series databases",
+   "why": "TSDBs are sorted into time-series or monitoring categories, not the relational, NoSQL or general DBMS categories that were harvested.",
+   "answers": [
+    {
+     "name": "QuestDB",
+     "aliases": []
+    },
+    {
+     "name": "VictoriaMetrics",
+     "aliases": []
+    },
+    {
+     "name": "TimescaleDB",
+     "aliases": [
+      "Timescale"
+     ]
+    },
+    {
+     "name": "GreptimeDB",
+     "aliases": []
+    },
+    {
+     "name": "Apache IoTDB",
+     "aliases": [
+      "IoTDB"
+     ]
+    },
+    {
+     "name": "OpenTSDB",
+     "aliases": []
+    },
+    {
+     "name": "Graphite",
+     "aliases": [
+      "Whisper"
+     ]
+    },
+    {
+     "name": "Kdb+",
+     "aliases": [
+      "kdb",
+      "kdb+"
+     ]
+    },
+    {
+     "name": "M3DB",
+     "aliases": [
+      "M3"
+     ]
+    },
+    {
+     "name": "Apache Druid",
+     "aliases": [
+      "Druid"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "Enumerates TSDBs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?data-model=time-series",
+     "path": "",
+     "why": "Database of Databases filtered by time-series data model"
+    }
+   ]
+  },
+  {
+   "kind": "Historical desktop and consumer databases",
+   "why": "1980s–90s PC and home-computer database programs are filed under application software, not DBMS categories, and the comparison tables track servers.",
+   "answers": [
+    {
+     "name": "Lotus Approach",
+     "aliases": [
+      "Approach"
+     ]
+    },
+    {
+     "name": "Q&A",
+     "aliases": [
+      "Symantec Q&A"
+     ]
+    },
+    {
+     "name": "Reflex",
+     "aliases": [
+      "Borland Reflex"
+     ]
+    },
+    {
+     "name": "PFS:File",
+     "aliases": [
+      "PFS File"
+     ]
+    },
+    {
+     "name": "DataEase",
+     "aliases": []
+    },
+    {
+     "name": "Superbase",
+     "aliases": []
+    },
+    {
+     "name": "Bento",
+     "aliases": [
+      "FileMaker Bento"
+     ]
+    },
+    {
+     "name": "Kexi",
+     "aliases": []
+    },
+    {
+     "name": "LibreOffice Base",
+     "aliases": [
+      "OpenOffice Base",
+      "Base"
+     ]
+    },
+    {
+     "name": "askSam",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Desktop database application development tools",
+     "path": "",
+     "why": "Enumerates desktop database products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS software",
+     "path": "",
+     "why": "Contains the DOS-era database programs"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and on-device embedded stores",
+   "why": "Mobile SDK databases are filed under mobile development rather than DBMS categories, and most are newer than the list articles.",
+   "answers": [
+    {
+     "name": "Realm",
+     "aliases": [
+      "MongoDB Realm",
+      "Realm Database"
+     ]
+    },
+    {
+     "name": "ObjectBox",
+     "aliases": []
+    },
+    {
+     "name": "Couchbase Lite",
+     "aliases": []
+    },
+    {
+     "name": "PouchDB",
+     "aliases": []
+    },
+    {
+     "name": "RxDB",
+     "aliases": []
+    },
+    {
+     "name": "Hive",
+     "aliases": [
+      "Hive (Flutter)"
+     ]
+    },
+    {
+     "name": "Isar",
+     "aliases": []
+    },
+    {
+     "name": "WatermelonDB",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "numetriclabz/awesome-db",
+     "path": "README.md",
+     "why": "Enumerates databases, including embedded and mobile ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?embeddings=embedded",
+     "path": "",
+     "why": "Database of Databases filtered to embedded systems"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Rust/Go-era KV and multi-model engines",
+   "why": "Systems launched after about 2019 often lack Wikipedia articles, so the category-based sources cannot list them.",
+   "answers": [
+    {
+     "name": "SurrealDB",
+     "aliases": []
+    },
+    {
+     "name": "TigerBeetle",
+     "aliases": []
+    },
+    {
+     "name": "Dragonfly",
+     "aliases": [
+      "DragonflyDB"
+     ]
+    },
+    {
+     "name": "Valkey",
+     "aliases": []
+    },
+    {
+     "name": "KeyDB",
+     "aliases": []
+    },
+    {
+     "name": "Garnet",
+     "aliases": [
+      "Microsoft Garnet"
+     ]
+    },
+    {
+     "name": "libSQL",
+     "aliases": [
+      "Turso"
+     ]
+    },
+    {
+     "name": "redb",
+     "aliases": []
+    },
+    {
+     "name": "sled",
+     "aliases": []
+    },
+    {
+     "name": "EdgeDB",
+     "aliases": [
+      "Gel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "numetriclabz/awesome-db",
+     "path": "README.md",
+     "why": "Curated list that includes newer engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?start-year=2019",
+     "path": "",
+     "why": "Database of Databases filtered by start year"
+    }
+   ]
+  }
+ ]
+}

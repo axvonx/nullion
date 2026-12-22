@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "LTalloc",
+  "member": false,
+  "unsure": true,
+  "name": "LTalloc",
+  "tier": "heisenbug",
+  "why": "I believe this is a research lock-free allocator, but I cannot confirm it."
+ },
+ {
+  "guess": "TBBmalloc",
+  "member": true,
+  "unsure": false,
+  "name": "TBBmalloc",
+  "tier": "race",
+  "why": "Intel's oneTBB scalable allocator, a named per-thread allocator for C++ heaps."
+ },
+ {
+  "guess": "ffmalloc",
+  "member": true,
+  "unsure": false,
+  "name": "FFmalloc",
+  "tier": "heisenbug",
+  "why": "A named allocator that prevents use-after-free by never reusing virtual addresses."
+ },
+ {
+  "guess": "SlimGuard",
+  "member": true,
+  "unsure": false,
+  "name": "SlimGuard",
+  "tier": "heisenbug",
+  "why": "A named secure, memory-efficient heap allocator from the academic literature."
+ },
+ {
+  "guess": "FreeGuard",
+  "member": true,
+  "unsure": false,
+  "name": "FreeGuard",
+  "tier": "heisenbug",
+  "why": "A named secure heap allocator (Silvestro et al.)."
+ },
+ {
+  "guess": "Guarder",
+  "member": true,
+  "unsure": false,
+  "name": "Guarder",
+  "tier": "heisenbug",
+  "why": "A named secure heap allocator (Silvestro et al., CCS 2017)."
+ },
+ {
+  "guess": "oldmalloc",
+  "member": false,
+  "unsure": true,
+  "name": "oldmalloc",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named allocator and cannot tell whether it is one."
+ },
+ {
+  "guess": "Kingsley malloc",
+  "member": true,
+  "unsure": false,
+  "name": "Kingsley allocator",
+  "tier": "race",
+  "why": "Chris Kingsley's historical power-of-two segregated allocator in BSD malloc."
+ },
+ {
+  "guess": "uClibc malloc-standard",
+  "member": true,
+  "unsure": false,
+  "name": "uClibc malloc-standard",
+  "tier": "heisenbug",
+  "why": "A named allocator implementation selectable in uClibc."
+ },
+ {
+  "guess": "uClibc malloc-simple",
+  "member": true,
+  "unsure": false,
+  "name": "uClibc malloc-simple",
+  "tier": "heisenbug",
+  "why": "A named allocator implementation selectable in uClibc."
+ },
+ {
+  "guess": "bsdmalloc",
+  "member": false,
+  "unsure": true,
+  "name": "bsdmalloc",
+  "tier": "race",
+  "why": "BSD's allocator is usually called phkmalloc, and I cannot confirm 'bsdmalloc' as a distinct named allocator."
+ },
+ {
+  "guess": "kmem",
+  "member": true,
+  "unsure": false,
+  "name": "kmem",
+  "tier": "race",
+  "why": "Solaris's slab-based kernel memory allocator, the kmem allocator from Bonwick's work."
+ },
+ {
+  "guess": "mtmalloc",
+  "member": true,
+  "unsure": false,
+  "name": "mtmalloc",
+  "tier": "heisenbug",
+  "why": "Solaris's named multithreaded malloc allocator library."
+ },
+ {
+  "guess": "mapmalloc",
+  "member": false,
+  "unsure": true,
+  "name": "mapmalloc",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named allocator."
+ },
+ {
+  "guess": "magazine layer",
+  "member": false,
+  "unsure": true,
+  "name": "magazine layer",
+  "tier": "race",
+  "why": "A per-CPU caching layer within Bonwick's slab design, not a standalone named allocator, though it may be accepted as an algorithm."
+ },
+ {
+  "guess": "NT Heap",
+  "member": true,
+  "unsure": false,
+  "name": "NT Heap",
+  "tier": "race",
+  "why": "The Windows NT heap manager, a named allocator behind HeapAlloc."
+ },
+ {
+  "guess": "libmalloc",
+  "member": true,
+  "unsure": false,
+  "name": "libmalloc",
+  "tier": "race",
+  "why": "Apple's named malloc implementation library with its scalable zone allocator."
+ },
+ {
+  "guess": "magazine malloc",
+  "member": false,
+  "unsure": true,
+  "name": "magazine malloc",
+  "tier": "race",
+  "why": "Likely a descriptive name for magazine-based allocation, and I cannot confirm it as a distinct named allocator."
+ },
+ {
+  "guess": "nano malloc",
+  "member": true,
+  "unsure": false,
+  "name": "newlib nano-malloc",
+  "tier": "heisenbug",
+  "why": "The named newlib nano-malloc allocator for embedded targets."
+ },
+ {
+  "guess": "kalloc",
+  "member": false,
+  "unsure": true,
+  "name": "kalloc",
+  "tier": "race",
+  "why": "In XNU, kalloc is an allocation interface backed by zone allocators, which the scope puts out, so it is unclear whether it counts."
+ },
+ {
+  "guess": "bmalloc",
+  "member": true,
+  "unsure": false,
+  "name": "bmalloc",
+  "tier": "race",
+  "why": "WebKit's named allocator."
+ },
+ {
+  "guess": "libpas",
+  "member": true,
+  "unsure": false,
+  "name": "libpas",
+  "tier": "heisenbug",
+  "why": "WebKit's named 'Fast Malloc' allocator library."
+ },
+ {
+  "guess": "mozjemalloc",
+  "member": true,
+  "unsure": false,
+  "name": "mozjemalloc",
+  "tier": "race",
+  "why": "Mozilla's named jemalloc fork used in Firefox."
+ },
+ {
+  "guess": "IsoHeap",
+  "member": true,
+  "unsure": false,
+  "name": "IsoHeap",
+  "tier": "heisenbug",
+  "why": "WebKit's named type-isolated heap allocator."
+ },
+ {
+  "guess": "isoalloc",
+  "member": true,
+  "unsure": false,
+  "name": "isoalloc",
+  "tier": "heisenbug",
+  "why": "A named hardened heap allocator by Chris Rohlf."
+ }
+]

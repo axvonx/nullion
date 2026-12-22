@@ -1,0 +1,538 @@
+{
+ "cid": "ci-service",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "Defunct or acquired hosted CI startups",
+   "why": "Wikipedia's category lists only services with articles, and the six source trees only mention the CI they use now, so hosted services from the 2010s that shut down or were absorbed are missing.",
+   "answers": [
+    {
+     "name": "Codeship",
+     "aliases": [
+      "CloudBees CodeShip"
+     ]
+    },
+    {
+     "name": "Shippable",
+     "aliases": []
+    },
+    {
+     "name": "Wercker",
+     "aliases": [
+      "Oracle Wercker"
+     ]
+    },
+    {
+     "name": "Snap CI",
+     "aliases": [
+      "Snap"
+     ]
+    },
+    {
+     "name": "Solano CI",
+     "aliases": [
+      "Tddium",
+      "Solano Labs"
+     ]
+    },
+    {
+     "name": "Magnum CI",
+     "aliases": []
+    },
+    {
+     "name": "BuildHive",
+     "aliases": []
+    },
+    {
+     "name": "Buddybuild",
+     "aliases": []
+    },
+    {
+     "name": "Visual Studio App Center",
+     "aliases": [
+      "App Center Build",
+      "Microsoft App Center"
+     ]
+    },
+    {
+     "name": "Hosted CI",
+     "aliases": [
+      "hostedci"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+     "path": "",
+     "why": "comparison table, includes discontinued services"
+    },
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "long list of CI services, old ones included"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and enterprise self-hosted CI servers",
+   "why": "Older commercial and pre-GitHub open-source servers rarely appear in modern source trees, and many lack Wikipedia articles.",
+   "answers": [
+    {
+     "name": "CruiseControl.NET",
+     "aliases": [
+      "CCNet"
+     ]
+    },
+    {
+     "name": "Apache Continuum",
+     "aliases": [
+      "Continuum"
+     ]
+    },
+    {
+     "name": "Apache Gump",
+     "aliases": [
+      "Gump"
+     ]
+    },
+    {
+     "name": "Tinderbox",
+     "aliases": [
+      "Mozilla Tinderbox"
+     ]
+    },
+    {
+     "name": "AnthillPro",
+     "aliases": [
+      "Anthill"
+     ]
+    },
+    {
+     "name": "Pulse",
+     "aliases": [
+      "Zutubi Pulse"
+     ]
+    },
+    {
+     "name": "Parabuild",
+     "aliases": []
+    },
+    {
+     "name": "QuickBuild",
+     "aliases": []
+    },
+    {
+     "name": "ElectricCommander",
+     "aliases": [
+      "Electric Cloud",
+      "CloudBees Flow"
+     ]
+    },
+    {
+     "name": "Team Foundation Build",
+     "aliases": [
+      "TFS Build",
+      "Team Foundation Server"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+     "path": "",
+     "why": "lists historical servers"
+    },
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "lists self-hosted servers"
+    }
+   ]
+  },
+  {
+   "kind": "Large projects' in-house CI infrastructures",
+   "why": "The trees are limited to six projects, so CI built and run by other big projects (browsers, kernel, distros) never gets harvested.",
+   "answers": [
+    {
+     "name": "LUCI",
+     "aliases": [
+      "Chromium LUCI"
+     ]
+    },
+    {
+     "name": "Taskcluster",
+     "aliases": [
+      "Mozilla Taskcluster"
+     ]
+    },
+    {
+     "name": "KernelCI",
+     "aliases": []
+    },
+    {
+     "name": "CKI",
+     "aliases": [
+      "Red Hat CKI",
+      "Continuous Kernel Integration"
+     ]
+    },
+    {
+     "name": "0-Day CI",
+     "aliases": [
+      "Intel 0-Day",
+      "kernel test robot",
+      "LKP"
+     ]
+    },
+    {
+     "name": "openQA",
+     "aliases": []
+    },
+    {
+     "name": "Prow",
+     "aliases": [
+      "Kubernetes Prow"
+     ]
+    },
+    {
+     "name": "bors-ng",
+     "aliases": [
+      "bors"
+     ]
+    },
+    {
+     "name": "Homu",
+     "aliases": []
+    },
+    {
+     "name": "PostgreSQL Buildfarm",
+     "aliases": [
+      "buildfarm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kernelci/kernelci-core",
+     "path": "README.md",
+     "why": "KernelCI and kernel CI efforts"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes-sigs/prow",
+     "path": "README.md",
+     "why": "Prow and Tide"
+    }
+   ]
+  },
+  {
+   "kind": "Kubernetes-native and cloud-native pipeline engines",
+   "why": "Recent CNCF-era engines are listed in the cloud-native landscape, not in the CI category or in C/Python source trees.",
+   "answers": [
+    {
+     "name": "Jenkins X",
+     "aliases": [
+      "JX"
+     ]
+    },
+    {
+     "name": "Tekton",
+     "aliases": [
+      "Tekton Pipelines"
+     ]
+    },
+    {
+     "name": "Argo Workflows",
+     "aliases": [
+      "Argo"
+     ]
+    },
+    {
+     "name": "Brigade",
+     "aliases": []
+    },
+    {
+     "name": "Screwdriver",
+     "aliases": [
+      "Screwdriver.cd"
+     ]
+    },
+    {
+     "name": "Agola",
+     "aliases": []
+    },
+    {
+     "name": "Gitness",
+     "aliases": [
+      "Harness Open Source"
+     ]
+    },
+    {
+     "name": "Codefresh",
+     "aliases": []
+    },
+    {
+     "name": "Harness CI",
+     "aliases": [
+      "Harness"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "Continuous Integration & Delivery category"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and app-store CI",
+   "why": "Systems and language source trees never build iOS or Android apps, so app CI vendors don't show up.",
+   "answers": [
+    {
+     "name": "Bitrise",
+     "aliases": []
+    },
+    {
+     "name": "Codemagic",
+     "aliases": [
+      "Nevercode"
+     ]
+    },
+    {
+     "name": "Xcode Cloud",
+     "aliases": []
+    },
+    {
+     "name": "Appcircle",
+     "aliases": []
+    },
+    {
+     "name": "EAS Build",
+     "aliases": [
+      "Expo EAS"
+     ]
+    },
+    {
+     "name": "Greenhouse CI",
+     "aliases": []
+    },
+    {
+     "name": "Xcode Server",
+     "aliases": [
+      "Xcode Bots"
+     ]
+    },
+    {
+     "name": "App Center Build",
+     "aliases": [
+      "Visual Studio App Center"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "Continuous Integration section"
+    },
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "mobile CI entries"
+    }
+   ]
+  },
+  {
+   "kind": "CI built into smaller forges",
+   "why": "The scope counts forge CI features by their own name, but newer or smaller forges' CI rarely gets a Wikipedia article or shows up in big projects' trees.",
+   "answers": [
+    {
+     "name": "Forgejo Actions",
+     "aliases": []
+    },
+    {
+     "name": "Gitea Actions",
+     "aliases": []
+    },
+    {
+     "name": "builds.sr.ht",
+     "aliases": [
+      "SourceHut builds",
+      "sr.ht builds"
+     ]
+    },
+    {
+     "name": "Woodpecker CI",
+     "aliases": [
+      "Woodpecker"
+     ]
+    },
+    {
+     "name": "OneDev",
+     "aliases": []
+    },
+    {
+     "name": "Gitee Go",
+     "aliases": []
+    },
+    {
+     "name": "Bitbucket Pipelines",
+     "aliases": []
+    },
+    {
+     "name": "Gerrit Zuul",
+     "aliases": [
+      "Zuul CI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "lists forge-integrated CI"
+    },
+    {
+     "kind": "url",
+     "ref": "https://man.sr.ht/builds.sr.ht/",
+     "path": "",
+     "why": "SourceHut builds docs"
+    }
+   ]
+  },
+  {
+   "kind": "Lightweight self-hosted open-source CI",
+   "why": "Small single-maintainer CI servers have no Wikipedia articles and aren't used by the six harvested projects.",
+   "answers": [
+    {
+     "name": "Laminar",
+     "aliases": [
+      "Laminar CI"
+     ]
+    },
+    {
+     "name": "Abstruse CI",
+     "aliases": [
+      "Abstruse"
+     ]
+    },
+    {
+     "name": "Strider CD",
+     "aliases": [
+      "Strider CI",
+      "Strider"
+     ]
+    },
+    {
+     "name": "Kraken CI",
+     "aliases": []
+    },
+    {
+     "name": "PHP Censor",
+     "aliases": [
+      "PHPCI"
+     ]
+    },
+    {
+     "name": "Integrity",
+     "aliases": [
+      "Integrity CI"
+     ]
+    },
+    {
+     "name": "CDS",
+     "aliases": [
+      "OVH CDS"
+     ]
+    },
+    {
+     "name": "Duty",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "self-hosted open-source CI list"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "Software Development - Continuous Integration section"
+    }
+   ]
+  },
+  {
+   "kind": "Regional cloud-vendor build services",
+   "why": "The CI category is English Wikipedia and leans toward US companies, so build services from Chinese and other cloud vendors are missing.",
+   "answers": [
+    {
+     "name": "Huawei CodeArts Build",
+     "aliases": [
+      "CodeArts",
+      "DevCloud CloudBuild"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud Flow",
+     "aliases": [
+      "Yunxiao Flow",
+      "Yunxiao"
+     ]
+    },
+    {
+     "name": "CODING CI",
+     "aliases": [
+      "Tencent CODING"
+     ]
+    },
+    {
+     "name": "OCI DevOps Build",
+     "aliases": [
+      "Oracle Cloud DevOps"
+     ]
+    },
+    {
+     "name": "IBM Cloud Continuous Delivery",
+     "aliases": [
+      "IBM Toolchain"
+     ]
+    },
+    {
+     "name": "Yandex Cloud CI",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.huaweicloud.com/intl/en-us/product/codearts.html",
+     "path": "",
+     "why": "Huawei CodeArts services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.alibabacloud.com/product/apsara-devops",
+     "path": "",
+     "why": "Alibaba DevOps/Flow"
+    }
+   ]
+  }
+ ]
+}

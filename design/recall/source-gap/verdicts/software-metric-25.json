@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "SQALE index",
+  "member": true,
+  "unsure": false,
+  "name": "SQALE index",
+  "tier": "race",
+  "why": "SQALE's technical debt index, a named measure from the SQALE method (Letouzey)."
+ },
+ {
+  "guess": "SQALE rating",
+  "member": true,
+  "unsure": false,
+  "name": "SQALE rating",
+  "tier": "race",
+  "why": "The A–E maintainability rating derived from SQALE, documented in SonarQube."
+ },
+ {
+  "guess": "remediation effort",
+  "member": true,
+  "unsure": false,
+  "name": "Remediation effort",
+  "tier": "race",
+  "why": "SQALE's effort-to-fix measure of technical debt, named in SonarQube's metrics."
+ },
+ {
+  "guess": "reliability rating",
+  "member": true,
+  "unsure": false,
+  "name": "Reliability rating",
+  "tier": "race",
+  "why": "A named A–E rating metric in SonarQube's documentation."
+ },
+ {
+  "guess": "security rating",
+  "member": true,
+  "unsure": false,
+  "name": "Security rating",
+  "tier": "race",
+  "why": "A named A–E rating metric in SonarQube's documentation."
+ },
+ {
+  "guess": "IFPUG function points",
+  "member": true,
+  "unsure": false,
+  "name": "IFPUG function points",
+  "tier": "race",
+  "why": "Function points counted under the IFPUG method (ISO/IEC 20926), a named size metric."
+ },
+ {
+  "guess": "NESMA function points",
+  "member": true,
+  "unsure": false,
+  "name": "NESMA function points",
+  "tier": "heisenbug",
+  "why": "A named function point counting variant from the NESMA standard."
+ },
+ {
+  "guess": "NPath complexity",
+  "member": true,
+  "unsure": false,
+  "name": "NPath complexity",
+  "tier": "race",
+  "why": "Nejmeh's 1988 path-counting complexity metric, a named measure in the literature."
+ },
+ {
+  "guess": "Non-commenting source statements",
+  "member": true,
+  "unsure": false,
+  "name": "Non-commenting source statements",
+  "tier": "race",
+  "why": "The NCSS size metric, named in JavaNCSS and standard size-metric usage."
+ },
+ {
+  "guess": "CRAP score",
+  "member": true,
+  "unsure": false,
+  "name": "CRAP score",
+  "tier": "leak",
+  "why": "Savoia and Evans's 2007 metric combining cyclomatic complexity and test coverage."
+ },
+ {
+  "guess": "Class fan-out complexity",
+  "member": true,
+  "unsure": false,
+  "name": "Class fan-out complexity",
+  "tier": "heisenbug",
+  "why": "A named class-level fan-out measure, as in Checkstyle's ClassFanOutComplexity documentation."
+ },
+ {
+  "guess": "Boolean expression complexity",
+  "member": true,
+  "unsure": false,
+  "name": "Boolean expression complexity",
+  "tier": "heisenbug",
+  "why": "A named complexity measure counting boolean operators, documented in Checkstyle."
+ },
+ {
+  "guess": "Access to foreign data",
+  "member": true,
+  "unsure": false,
+  "name": "Access to foreign data",
+  "tier": "heisenbug",
+  "why": "ATFD, a class-level coupling metric from Lanza and Marinescu's detection strategies."
+ },
+ {
+  "guess": "Weight of class",
+  "member": true,
+  "unsure": false,
+  "name": "Weight of class",
+  "tier": "heisenbug",
+  "why": "WOC, a class complexity metric from Baxter et al. (2006)."
+ },
+ {
+  "guess": "First Meaningful Paint",
+  "member": true,
+  "unsure": false,
+  "name": "First Meaningful Paint",
+  "tier": "race",
+  "why": "A named web performance metric defined by Google and used in Lighthouse."
+ },
+ {
+  "guess": "Attribute inheritance factor",
+  "member": true,
+  "unsure": false,
+  "name": "Attribute inheritance factor",
+  "tier": "heisenbug",
+  "why": "AIF, one of Brito e Abreu's MOOD object-oriented metrics."
+ },
+ {
+  "guess": "Mean time to acknowledge",
+  "member": true,
+  "unsure": false,
+  "name": "Mean time to acknowledge",
+  "tier": "race",
+  "why": "MTTA, a named incident-response metric used in industry practice."
+ },
+ {
+  "guess": "Flow time",
+  "member": true,
+  "unsure": false,
+  "name": "Flow time",
+  "tier": "race",
+  "why": "A named Kanban flow metric measuring elapsed time for work items."
+ },
+ {
+  "guess": "Bus factor",
+  "member": true,
+  "unsure": false,
+  "name": "Bus factor",
+  "tier": "leak",
+  "why": "A named knowledge-concentration measure, also called truck factor, studied in the literature."
+ },
+ {
+  "guess": "Change entropy",
+  "member": true,
+  "unsure": false,
+  "name": "Change entropy",
+  "tier": "heisenbug",
+  "why": "Hassan's 2009 entropy-of-changes metric for predicting faults."
+ },
+ {
+  "guess": "Temporal coupling",
+  "member": true,
+  "unsure": false,
+  "name": "Temporal coupling",
+  "tier": "race",
+  "why": "A named co-change coupling measure from version-history analysis (Gall et al.)."
+ },
+ {
+  "guess": "Code ownership",
+  "member": true,
+  "unsure": false,
+  "name": "Code ownership",
+  "tier": "race",
+  "why": "Ownership measures were defined and studied by Bird et al. (2011) and Greiler et al."
+ },
+ {
+  "guess": "Code age",
+  "member": false,
+  "unsure": true,
+  "name": "Code age",
+  "tier": "race",
+  "why": "Used as a measure in some tools, but I cannot confirm a published standard definition."
+ },
+ {
+  "guess": "Relative code churn",
+  "member": true,
+  "unsure": false,
+  "name": "Relative code churn",
+  "tier": "heisenbug",
+  "why": "Nagappan and Ball's 2005 relative code churn metrics."
+ },
+ {
+  "guess": "Sum of coupling",
+  "member": false,
+  "unsure": true,
+  "name": "Sum of coupling",
+  "tier": "race",
+  "why": "I don't recognise this as a named metric, so I cannot confirm it."
+ }
+]

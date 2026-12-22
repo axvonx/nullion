@@ -1,0 +1,688 @@
+{
+ "cid": "shading-technique",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Analytic BRDF and microfacet models from graphics papers",
+   "why": "Wikipedia gives only a few classic reflectance models their own article, and the rest appear as mentions inside the BRDF article or as code in BRDF libraries.",
+   "answers": [
+    {
+     "name": "GGX",
+     "aliases": [
+      "Trowbridge-Reitz",
+      "GGX microfacet model"
+     ]
+    },
+    {
+     "name": "Ward",
+     "aliases": [
+      "Ward anisotropic",
+      "Ward BRDF",
+      "Ward model"
+     ]
+    },
+    {
+     "name": "Ashikhmin-Shirley",
+     "aliases": [
+      "Ashikhmin-Shirley BRDF",
+      "anisotropic Phong"
+     ]
+    },
+    {
+     "name": "Disney principled BRDF",
+     "aliases": [
+      "Disney BRDF",
+      "principled BRDF",
+      "Burley BRDF"
+     ]
+    },
+    {
+     "name": "Beckmann",
+     "aliases": [
+      "Beckmann distribution",
+      "Beckmann microfacet model"
+     ]
+    },
+    {
+     "name": "Lafortune",
+     "aliases": [
+      "Lafortune model",
+      "Lafortune BRDF"
+     ]
+    },
+    {
+     "name": "He-Torrance",
+     "aliases": [
+      "He-Torrance-Sillion-Greenberg",
+      "HTSG"
+     ]
+    },
+    {
+     "name": "Torrance-Sparrow",
+     "aliases": [
+      "Torrance-Sparrow model"
+     ]
+    },
+    {
+     "name": "Hapke",
+     "aliases": [
+      "Hapke model",
+      "Hapke BRDF"
+     ]
+    },
+    {
+     "name": "Schlick",
+     "aliases": [
+      "Schlick BRDF",
+      "Schlick's approximation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wdas/brdf",
+     "path": "src/brdfs",
+     "why": "one file per BRDF model"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+     "path": "",
+     "why": "article has a list of BRDF models"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow map variants and filters",
+   "why": "The category lists shadow mapping as one article, while its many acronym variants live inside that article, papers and vendor docs.",
+   "answers": [
+    {
+     "name": "percentage-closer filtering",
+     "aliases": [
+      "PCF"
+     ]
+    },
+    {
+     "name": "percentage-closer soft shadows",
+     "aliases": [
+      "PCSS"
+     ]
+    },
+    {
+     "name": "cascaded shadow maps",
+     "aliases": [
+      "CSM",
+      "cascaded shadow mapping",
+      "parallel-split shadow maps",
+      "PSSM"
+     ]
+    },
+    {
+     "name": "variance shadow maps",
+     "aliases": [
+      "VSM",
+      "variance shadow mapping"
+     ]
+    },
+    {
+     "name": "exponential shadow maps",
+     "aliases": [
+      "ESM"
+     ]
+    },
+    {
+     "name": "exponential variance shadow maps",
+     "aliases": [
+      "EVSM"
+     ]
+    },
+    {
+     "name": "moment shadow mapping",
+     "aliases": [
+      "MSM",
+      "moment shadow maps"
+     ]
+    },
+    {
+     "name": "perspective shadow maps",
+     "aliases": [
+      "PSM"
+     ]
+    },
+    {
+     "name": "light space perspective shadow maps",
+     "aliases": [
+      "LiSPSM",
+      "LSPSM"
+     ]
+    },
+    {
+     "name": "trapezoidal shadow maps",
+     "aliases": [
+      "TSM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shadow_mapping",
+     "path": "",
+     "why": "lists shadow mapping techniques by family"
+    },
+    {
+     "kind": "github",
+     "ref": "TheRealMJP/Shadows",
+     "path": "",
+     "why": "sample comparing shadow map filters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+     "path": "",
+     "why": "vendor overview of shadow map techniques"
+    }
+   ]
+  },
+  {
+   "kind": "Real-time global illumination from games and engines",
+   "why": "The global illumination category centres on classic offline algorithms, while these recent methods are named in talks, papers and engine docs.",
+   "answers": [
+    {
+     "name": "voxel cone tracing",
+     "aliases": [
+      "VCT",
+      "VXGI",
+      "voxel global illumination"
+     ]
+    },
+    {
+     "name": "light propagation volumes",
+     "aliases": [
+      "LPV",
+      "cascaded light propagation volumes"
+     ]
+    },
+    {
+     "name": "dynamic diffuse global illumination",
+     "aliases": [
+      "DDGI",
+      "RTXGI"
+     ]
+    },
+    {
+     "name": "screen space global illumination",
+     "aliases": [
+      "SSGI"
+     ]
+    },
+    {
+     "name": "signed distance field global illumination",
+     "aliases": [
+      "SDFGI"
+     ]
+    },
+    {
+     "name": "reflective shadow maps",
+     "aliases": [
+      "RSM"
+     ]
+    },
+    {
+     "name": "radiance cascades",
+     "aliases": []
+    },
+    {
+     "name": "ReSTIR GI",
+     "aliases": [
+      "ReSTIR global illumination"
+     ]
+    },
+    {
+     "name": "surfel global illumination",
+     "aliases": [
+      "surfel GI",
+      "GIBS",
+      "global illumination based on surfels"
+     ]
+    },
+    {
+     "name": "irradiance volumes",
+     "aliases": [
+      "irradiance volume"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/introduction_to_global_illumination.html",
+     "path": "",
+     "why": "compares the engine's GI techniques"
+    },
+    {
+     "kind": "github",
+     "ref": "mrdoob/three.js",
+     "path": "examples/jsm/tsl/display",
+     "why": "one file per screen-space effect"
+    }
+   ]
+  },
+  {
+   "kind": "Monte Carlo light transport variants",
+   "why": "Only the best-known integrators have encyclopedia articles, while the later variants are named in papers and research renderers.",
+   "answers": [
+    {
+     "name": "bidirectional path tracing",
+     "aliases": [
+      "BDPT"
+     ]
+    },
+    {
+     "name": "primary sample space Metropolis light transport",
+     "aliases": [
+      "PSSMLT"
+     ]
+    },
+    {
+     "name": "vertex connection and merging",
+     "aliases": [
+      "VCM",
+      "unified path sampling"
+     ]
+    },
+    {
+     "name": "progressive photon mapping",
+     "aliases": [
+      "PPM"
+     ]
+    },
+    {
+     "name": "stochastic progressive photon mapping",
+     "aliases": [
+      "SPPM"
+     ]
+    },
+    {
+     "name": "energy redistribution path tracing",
+     "aliases": [
+      "ERPT"
+     ]
+    },
+    {
+     "name": "manifold exploration",
+     "aliases": [
+      "manifold exploration Metropolis light transport",
+      "MEMLT"
+     ]
+    },
+    {
+     "name": "instant radiosity",
+     "aliases": [
+      "virtual point lights",
+      "VPL"
+     ]
+    },
+    {
+     "name": "gradient-domain path tracing",
+     "aliases": [
+      "G-PT"
+     ]
+    },
+    {
+     "name": "ReSTIR",
+     "aliases": [
+      "reservoir-based spatiotemporal importance resampling",
+      "ReSTIR DI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mitsuba-renderer/mitsuba",
+     "path": "src/integrators",
+     "why": "one plugin per light transport algorithm"
+    },
+    {
+     "kind": "github",
+     "ref": "mmp/pbrt-v3",
+     "path": "src/integrators",
+     "why": "one file per integrator"
+    }
+   ]
+  },
+  {
+   "kind": "Ambient occlusion variants",
+   "why": "Wikipedia covers ambient occlusion and SSAO as general articles, while the vendor and paper variants have only acronyms in talks and game settings menus.",
+   "answers": [
+    {
+     "name": "horizon-based ambient occlusion",
+     "aliases": [
+      "HBAO",
+      "HBAO+"
+     ]
+    },
+    {
+     "name": "ground truth ambient occlusion",
+     "aliases": [
+      "GTAO",
+      "XeGTAO"
+     ]
+    },
+    {
+     "name": "screen space directional occlusion",
+     "aliases": [
+      "SSDO"
+     ]
+    },
+    {
+     "name": "scalable ambient obscurance",
+     "aliases": [
+      "SAO"
+     ]
+    },
+    {
+     "name": "voxel ambient occlusion",
+     "aliases": [
+      "VXAO",
+      "voxel accelerated ambient occlusion"
+     ]
+    },
+    {
+     "name": "ray traced ambient occlusion",
+     "aliases": [
+      "RTAO"
+     ]
+    },
+    {
+     "name": "multi-scale volumetric obscurance",
+     "aliases": [
+      "MSVO"
+     ]
+    },
+    {
+     "name": "distance field ambient occlusion",
+     "aliases": [
+      "DFAO"
+     ]
+    },
+    {
+     "name": "line-sweep ambient obscurance",
+     "aliases": [
+      "LSAO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ambient_occlusion",
+     "path": "",
+     "why": "article names several variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Screen_space_ambient_occlusion",
+     "path": "",
+     "why": "covers SSAO and related methods"
+    },
+    {
+     "kind": "github",
+     "ref": "mrdoob/three.js",
+     "path": "examples/jsm/postprocessing",
+     "why": "files for SSAO, SAO and GTAO passes"
+    }
+   ]
+  },
+  {
+   "kind": "Light culling and decoupled shading pipelines",
+   "why": "These schemes were named in game developer talks and GPU vendor docs, so the general rendering categories mostly stop at deferred shading.",
+   "answers": [
+    {
+     "name": "Forward+",
+     "aliases": [
+      "forward plus",
+      "tiled forward shading"
+     ]
+    },
+    {
+     "name": "tiled deferred shading",
+     "aliases": [
+      "tile-based deferred shading"
+     ]
+    },
+    {
+     "name": "light pre-pass",
+     "aliases": [
+      "deferred lighting",
+      "light prepass rendering"
+     ]
+    },
+    {
+     "name": "inferred lighting",
+     "aliases": []
+    },
+    {
+     "name": "clustered forward shading",
+     "aliases": [
+      "clustered forward rendering"
+     ]
+    },
+    {
+     "name": "variable rate shading",
+     "aliases": [
+      "VRS",
+      "coarse pixel shading"
+     ]
+    },
+    {
+     "name": "texture space shading",
+     "aliases": [
+      "TSS"
+     ]
+    },
+    {
+     "name": "object space shading",
+     "aliases": [
+      "object space lighting"
+     ]
+    },
+    {
+     "name": "deferred texturing",
+     "aliases": [
+      "deferred material shading"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deferred_shading",
+     "path": "",
+     "why": "describes deferred lighting and related variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.3dgep.com/forward-plus/",
+     "path": "",
+     "why": "compares forward, deferred and Forward+"
+    }
+   ]
+  },
+  {
+   "kind": "Skin, hair and translucency shading models",
+   "why": "Material-specific scattering models are named after paper authors or approximations and sit below the level of the general subsurface scattering article.",
+   "answers": [
+    {
+     "name": "Kajiya-Kay",
+     "aliases": [
+      "Kajiya-Kay hair shading",
+      "Kajiya-Kay model"
+     ]
+    },
+    {
+     "name": "Marschner",
+     "aliases": [
+      "Marschner hair model",
+      "Marschner hair shading"
+     ]
+    },
+    {
+     "name": "dual scattering",
+     "aliases": [
+      "dual scattering approximation"
+     ]
+    },
+    {
+     "name": "dipole diffusion",
+     "aliases": [
+      "dipole approximation",
+      "Jensen dipole"
+     ]
+    },
+    {
+     "name": "separable subsurface scattering",
+     "aliases": [
+      "SSSS",
+      "separable SSS"
+     ]
+    },
+    {
+     "name": "pre-integrated skin shading",
+     "aliases": [
+      "preintegrated skin shading"
+     ]
+    },
+    {
+     "name": "Christensen-Burley",
+     "aliases": [
+      "normalized diffusion",
+      "Burley subsurface scattering"
+     ]
+    },
+    {
+     "name": "random walk subsurface scattering",
+     "aliases": [
+      "random walk SSS"
+     ]
+    },
+    {
+     "name": "texture space diffusion",
+     "aliases": []
+    },
+    {
+     "name": "photon beam diffusion",
+     "aliases": [
+      "PBD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html",
+     "path": "",
+     "why": "lists subsurface scattering methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair_principled.html",
+     "path": "",
+     "why": "describes hair scattering models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Subsurface_scattering",
+     "path": "",
+     "why": "covers diffusion-based methods"
+    }
+   ]
+  },
+  {
+   "kind": "Stylised and artist-driven shading tricks",
+   "why": "Non-photorealistic methods fall outside the harvested categories, and artist tricks are documented in engine wikis and material libraries.",
+   "answers": [
+    {
+     "name": "Gooch shading",
+     "aliases": [
+      "cool-to-warm shading",
+      "Gooch"
+     ]
+    },
+    {
+     "name": "half Lambert",
+     "aliases": [
+      "half-Lambert",
+      "wrapped diffuse",
+      "wrap lighting"
+     ]
+    },
+    {
+     "name": "matcap",
+     "aliases": [
+      "material capture",
+      "lit sphere",
+      "MatCap shading"
+     ]
+    },
+    {
+     "name": "rim lighting",
+     "aliases": [
+      "rim shading",
+      "Fresnel rim"
+     ]
+    },
+    {
+     "name": "tonal art maps",
+     "aliases": [
+      "TAM",
+      "real-time hatching"
+     ]
+    },
+    {
+     "name": "hatching",
+     "aliases": [
+      "cross-hatching",
+      "cross-hatch shading"
+     ]
+    },
+    {
+     "name": "X-Toon",
+     "aliases": [
+      "X-Toon shading"
+     ]
+    },
+    {
+     "name": "ramp shading",
+     "aliases": [
+      "gradient ramp shading",
+      "toon ramp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-photorealistic rendering",
+     "path": "",
+     "why": "stylised rendering articles"
+    },
+    {
+     "kind": "github",
+     "ref": "mrdoob/three.js",
+     "path": "src/materials",
+     "why": "one file per material shading model, with matcap and toon"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.valvesoftware.com/wiki/Half_Lambert",
+     "path": "",
+     "why": "documents half Lambert"
+    }
+   ]
+  }
+ ]
+}

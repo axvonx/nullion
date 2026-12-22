@@ -1,0 +1,590 @@
+{
+ "cid": "ci-service",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Defunct or acquired hosted CI startups (2010s SaaS)",
+   "why": "The Wikipedia category holds only notable articles, and most short-lived SaaS vendors never had one or lost it.",
+   "answers": [
+    {
+     "name": "Wercker",
+     "aliases": [
+      "Oracle Wercker",
+      "Oracle Container Pipelines"
+     ]
+    },
+    {
+     "name": "Shippable",
+     "aliases": [
+      "Shippable CI"
+     ]
+    },
+    {
+     "name": "Codeship",
+     "aliases": [
+      "CloudBees CodeShip"
+     ]
+    },
+    {
+     "name": "Snap CI",
+     "aliases": [
+      "Snap-CI",
+      "ThoughtWorks Snap"
+     ]
+    },
+    {
+     "name": "Magnum CI",
+     "aliases": [
+      "MagnumCI"
+     ]
+    },
+    {
+     "name": "Solano CI",
+     "aliases": [
+      "Solano Labs",
+      "Tddium"
+     ]
+    },
+    {
+     "name": "BuildHive",
+     "aliases": [
+      "CloudBees BuildHive"
+     ]
+    },
+    {
+     "name": "LayerCI",
+     "aliases": [
+      "Layer CI",
+      "webapp.io"
+     ]
+    },
+    {
+     "name": "Vexor",
+     "aliases": [
+      "Vexor CI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "watson/ci-info",
+     "path": "vendors.json",
+     "why": "detects CI vendors by environment variable, dead ones included"
+    },
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "",
+     "why": "list of hosted CI services"
+    },
+    {
+     "kind": "github",
+     "ref": "ripienaar/free-for-dev",
+     "path": "README.md",
+     "why": "CI and CD section of free SaaS tiers"
+    }
+   ]
+  },
+  {
+   "kind": "Small open-source self-hosted CI servers",
+   "why": "Hobby and niche servers live in GitHub repos and awesome lists, not in Wikipedia or large C and Rust source trees.",
+   "answers": [
+    {
+     "name": "PHP Censor",
+     "aliases": [
+      "PHPCensor"
+     ]
+    },
+    {
+     "name": "PHPCI",
+     "aliases": [
+      "PHP CI"
+     ]
+    },
+    {
+     "name": "Abstruse CI",
+     "aliases": [
+      "Abstruse"
+     ]
+    },
+    {
+     "name": "Kraken CI",
+     "aliases": [
+      "Kraken"
+     ]
+    },
+    {
+     "name": "Gaia",
+     "aliases": [
+      "Gaia Pipeline"
+     ]
+    },
+    {
+     "name": "CDS",
+     "aliases": [
+      "OVH CDS",
+      "Continuous Delivery Service"
+     ]
+    },
+    {
+     "name": "Crow CI",
+     "aliases": [
+      "Crow"
+     ]
+    },
+    {
+     "name": "dsari",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "",
+     "why": "covers self-hosted CI servers"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-foss/awesome-sysadmin",
+     "path": "README.md",
+     "why": "continuous integration section, open source only"
+    },
+    {
+     "kind": "github",
+     "ref": "cicdops/awesome-ciandcd",
+     "path": "README.md",
+     "why": "CI and CD tool list"
+    }
+   ]
+  },
+  {
+   "kind": "First-generation CI servers of the 2000s",
+   "why": "These predate GitHub and modern CI config files, and many have no surviving Wikipedia article.",
+   "answers": [
+    {
+     "name": "CruiseControl.NET",
+     "aliases": [
+      "CCNet",
+      "CC.NET"
+     ]
+    },
+    {
+     "name": "CruiseControl.rb",
+     "aliases": [
+      "CCRB"
+     ]
+    },
+    {
+     "name": "Apache Continuum",
+     "aliases": [
+      "Continuum"
+     ]
+    },
+    {
+     "name": "Apache Gump",
+     "aliases": [
+      "Gump"
+     ]
+    },
+    {
+     "name": "Tinderbox",
+     "aliases": [
+      "Mozilla Tinderbox"
+     ]
+    },
+    {
+     "name": "Luntbuild",
+     "aliases": []
+    },
+    {
+     "name": "AnthillPro",
+     "aliases": [
+      "Anthill Pro",
+      "Anthill"
+     ]
+    },
+    {
+     "name": "Draco.NET",
+     "aliases": [
+      "Draco"
+     ]
+    },
+    {
+     "name": "Bitten",
+     "aliases": [
+      "Trac Bitten"
+     ]
+    },
+    {
+     "name": "CI Joe",
+     "aliases": [
+      "cijoe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+     "path": "",
+     "why": "comparison table with older servers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://martinfowler.com/articles/originalContinuousIntegration.html",
+     "path": "",
+     "why": "early CI article from this era"
+    }
+   ]
+  },
+  {
+   "kind": "CI systems built inside large companies and projects",
+   "why": "They are named in their owners' engineering docs and repos, and the source trees harvested belong to other projects.",
+   "answers": [
+    {
+     "name": "Prow",
+     "aliases": [
+      "Kubernetes Prow"
+     ]
+    },
+    {
+     "name": "Taskcluster",
+     "aliases": [
+      "Mozilla Taskcluster"
+     ]
+    },
+    {
+     "name": "Evergreen",
+     "aliases": [
+      "MongoDB Evergreen",
+      "Evergreen CI"
+     ]
+    },
+    {
+     "name": "LUCI",
+     "aliases": [
+      "Chromium LUCI",
+      "Layered Universal Continuous Integration"
+     ]
+    },
+    {
+     "name": "Screwdriver",
+     "aliases": [
+      "Screwdriver.cd",
+      "Yahoo Screwdriver"
+     ]
+    },
+    {
+     "name": "Vela",
+     "aliases": [
+      "Target Vela",
+      "go-vela"
+     ]
+    },
+    {
+     "name": "Kokoro",
+     "aliases": [
+      "Google Kokoro"
+     ]
+    },
+    {
+     "name": "Sandcastle",
+     "aliases": [
+      "Facebook Sandcastle",
+      "Meta Sandcastle"
+     ]
+    },
+    {
+     "name": "KernelCI",
+     "aliases": [
+      "Kernel CI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "watson/ci-info",
+     "path": "vendors.json",
+     "why": "includes Prow, Screwdriver, Taskcluster and Vela"
+    },
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "continuous integration and delivery category"
+    }
+   ]
+  },
+  {
+   "kind": "CI built into smaller forges and DevOps suites",
+   "why": "The feature is documented under its parent platform, so a category of standalone articles does not list it.",
+   "answers": [
+    {
+     "name": "Forgejo Actions",
+     "aliases": [
+      "Codeberg Actions"
+     ]
+    },
+    {
+     "name": "builds.sr.ht",
+     "aliases": [
+      "SourceHut builds",
+      "sr.ht builds"
+     ]
+    },
+    {
+     "name": "OneDev",
+     "aliases": [
+      "OneDev CI"
+     ]
+    },
+    {
+     "name": "JetBrains Space Automation",
+     "aliases": [
+      "Space Automation"
+     ]
+    },
+    {
+     "name": "Harbormaster",
+     "aliases": [
+      "Phabricator Harbormaster"
+     ]
+    },
+    {
+     "name": "Harness CI",
+     "aliases": [
+      "Harness Continuous Integration"
+     ]
+    },
+    {
+     "name": "Radicle CI",
+     "aliases": [
+      "Radicle CI broker"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "watson/ci-info",
+     "path": "vendors.json",
+     "why": "includes forge-built CI such as SourceHut"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+     "path": "",
+     "why": "lists forges to trace built-in CI from"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and game build CI",
+   "why": "App and game build services are marketed to app developers, away from the systems code and general CI pages harvested.",
+   "answers": [
+    {
+     "name": "Unity Build Automation",
+     "aliases": [
+      "Unity Cloud Build"
+     ]
+    },
+    {
+     "name": "Buddybuild",
+     "aliases": [
+      "buddybuild"
+     ]
+    },
+    {
+     "name": "Visual Studio App Center",
+     "aliases": [
+      "App Center",
+      "App Center Build"
+     ]
+    },
+    {
+     "name": "Appcircle",
+     "aliases": [
+      "Appcircle CI"
+     ]
+    },
+    {
+     "name": "EAS Build",
+     "aliases": [
+      "Expo Application Services",
+      "Expo EAS"
+     ]
+    },
+    {
+     "name": "Nevercode",
+     "aliases": [
+      "Greenhouse CI"
+     ]
+    },
+    {
+     "name": "Ionic Appflow",
+     "aliases": [
+      "Appflow",
+      "Ionic Pro"
+     ]
+    },
+    {
+     "name": "Horde",
+     "aliases": [
+      "Unreal Horde",
+      "Unreal Engine Horde"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "watson/ci-info",
+     "path": "vendors.json",
+     "why": "includes Appcircle, Nevercode, App Center and Expo"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.fastlane.tools/best-practices/continuous-integration/",
+     "path": "",
+     "why": "lists CI services used for mobile builds"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese cloud and vendor CI",
+   "why": "English Wikipedia and Western source trees rarely name CI products sold mainly in China.",
+   "answers": [
+    {
+     "name": "BK-CI",
+     "aliases": [
+      "BlueKing CI",
+      "bk-ci",
+      "Tencent BK-CI"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud Flow",
+     "aliases": [
+      "Yunxiao Flow",
+      "Apsara DevOps Flow"
+     ]
+    },
+    {
+     "name": "CODING CI",
+     "aliases": [
+      "Tencent CODING",
+      "CODING Continuous Integration"
+     ]
+    },
+    {
+     "name": "Gitee Go",
+     "aliases": [
+      "GiteeGo"
+     ]
+    },
+    {
+     "name": "Huawei CodeArts Build",
+     "aliases": [
+      "CodeArts Build",
+      "CloudBuild"
+     ]
+    },
+    {
+     "name": "flow.ci",
+     "aliases": [
+      "flowci",
+      "flow-platform-x"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "CI and CD category includes Chinese vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "TencentBlueKing/bk-ci",
+     "path": "README.md",
+     "why": "confirms BK-CI only"
+    }
+   ]
+  },
+  {
+   "kind": "Nix, Guix and language-ecosystem CI",
+   "why": "They serve one package ecosystem and are listed only in that community's own pages.",
+   "answers": [
+    {
+     "name": "Hercules CI",
+     "aliases": [
+      "hercules-ci"
+     ]
+    },
+    {
+     "name": "Garnix",
+     "aliases": [
+      "garnix CI"
+     ]
+    },
+    {
+     "name": "Cuirass",
+     "aliases": [
+      "GNU Guix Cuirass",
+      "Guix Cuirass"
+     ]
+    },
+    {
+     "name": "OfBorg",
+     "aliases": [
+      "ofborg"
+     ]
+    },
+    {
+     "name": "buildbot-nix",
+     "aliases": [
+      "Buildbot Nix"
+     ]
+    },
+    {
+     "name": "OCaml-CI",
+     "aliases": [
+      "ocaml-ci"
+     ]
+    },
+    {
+     "name": "debci",
+     "aliases": [
+      "Debian CI",
+      "ci.debian.net"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nix-community/awesome-nix",
+     "path": "README.md",
+     "why": "lists Nix CI tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.nixos.org/wiki/Continuous_Integration",
+     "path": "",
+     "why": "Nix wiki page on CI options"
+    },
+    {
+     "kind": "url",
+     "ref": "https://guix.gnu.org/manual/en/html_node/Continuous-Integration.html",
+     "path": "",
+     "why": "documents Cuirass"
+    }
+   ]
+  }
+ ]
+}

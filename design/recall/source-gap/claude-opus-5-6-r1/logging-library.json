@@ -1,0 +1,675 @@
+{
+ "cid": "logging-library",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript and TypeScript loggers from npm",
+   "why": "The repology slices cover Java, C/C++, Python and general distro libraries, and npm packages are rarely packaged by distros.",
+   "answers": [
+    {
+     "name": "loglevel",
+     "aliases": [
+      "loglevel.js"
+     ]
+    },
+    {
+     "name": "Signale",
+     "aliases": [
+      "signale.js"
+     ]
+    },
+    {
+     "name": "Consola",
+     "aliases": [
+      "unjs consola"
+     ]
+    },
+    {
+     "name": "tslog",
+     "aliases": [
+      "ts-log"
+     ]
+    },
+    {
+     "name": "Roarr",
+     "aliases": [
+      "roarr.js"
+     ]
+    },
+    {
+     "name": "npmlog",
+     "aliases": [
+      "npm log"
+     ]
+    },
+    {
+     "name": "log4js",
+     "aliases": [
+      "log4js-node",
+      "log4javascript node"
+     ]
+    },
+    {
+     "name": "bole",
+     "aliases": [
+      "node bole"
+     ]
+    },
+    {
+     "name": "debug",
+     "aliases": [
+      "debug.js",
+      "debug-js",
+      "visionmedia debug"
+     ]
+    },
+    {
+     "name": "js-logger",
+     "aliases": [
+      "jslogger"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome-nodejs",
+     "path": "readme.md",
+     "why": "Logging section"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "log section of the README"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.npmjs.com/search?q=keywords:logger",
+     "path": "",
+     "why": "npm packages tagged logger"
+    }
+   ]
+  },
+  {
+   "kind": "Go logging modules",
+   "why": "Go modules are fetched from source hosts and compiled in statically, so distro library categories and the chosen source trees barely list them.",
+   "answers": [
+    {
+     "name": "logrus",
+     "aliases": [
+      "sirupsen/logrus"
+     ]
+    },
+    {
+     "name": "zerolog",
+     "aliases": [
+      "rs/zerolog"
+     ]
+    },
+    {
+     "name": "zap",
+     "aliases": [
+      "uber-go/zap",
+      "uber zap"
+     ]
+    },
+    {
+     "name": "log15",
+     "aliases": [
+      "inconshreveable/log15"
+     ]
+    },
+    {
+     "name": "apex/log",
+     "aliases": [
+      "apex log"
+     ]
+    },
+    {
+     "name": "seelog",
+     "aliases": [
+      "cihub/seelog"
+     ]
+    },
+    {
+     "name": "go-logging",
+     "aliases": [
+      "op/go-logging"
+     ]
+    },
+    {
+     "name": "logr",
+     "aliases": [
+      "go-logr"
+     ]
+    },
+    {
+     "name": "klog",
+     "aliases": [
+      "kubernetes klog"
+     ]
+    },
+    {
+     "name": "slog",
+     "aliases": [
+      "log/slog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "large Logging section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/search?q=logging",
+     "path": "",
+     "why": "Go module index search"
+    }
+   ]
+  },
+  {
+   "kind": "iOS, Android and Kotlin Multiplatform loggers",
+   "why": "Mobile libraries ship through CocoaPods, Swift Package Manager and Maven, which Linux distro repos and server-side source trees do not cover.",
+   "answers": [
+    {
+     "name": "Timber",
+     "aliases": [
+      "JakeWharton/timber",
+      "Android Timber"
+     ]
+    },
+    {
+     "name": "CocoaLumberjack",
+     "aliases": [
+      "Cocoa Lumberjack",
+      "Lumberjack"
+     ]
+    },
+    {
+     "name": "SwiftyBeaver",
+     "aliases": [
+      "Swifty Beaver"
+     ]
+    },
+    {
+     "name": "XCGLogger",
+     "aliases": [
+      "XCG Logger"
+     ]
+    },
+    {
+     "name": "SwiftLog",
+     "aliases": [
+      "swift-log",
+      "apple/swift-log"
+     ]
+    },
+    {
+     "name": "NSLogger",
+     "aliases": [
+      "NS Logger"
+     ]
+    },
+    {
+     "name": "Napier",
+     "aliases": [
+      "AAkira/Napier"
+     ]
+    },
+    {
+     "name": "Kermit",
+     "aliases": [
+      "touchlab Kermit"
+     ]
+    },
+    {
+     "name": "Willow",
+     "aliases": [
+      "Nike Willow"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "Logging section"
+    },
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "Swift logging libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/logging?l=kotlin",
+     "path": "",
+     "why": "Kotlin and Android loggers"
+    }
+   ]
+  },
+  {
+   "kind": ".NET logging libraries and abstractions",
+   "why": "They are distributed on NuGet, and no .NET repo, category or source tree is in the plan.",
+   "answers": [
+    {
+     "name": "Serilog",
+     "aliases": [
+      "serilog.net"
+     ]
+    },
+    {
+     "name": "NLog",
+     "aliases": [
+      "N Log"
+     ]
+    },
+    {
+     "name": "log4net",
+     "aliases": [
+      "Apache log4net"
+     ]
+    },
+    {
+     "name": "Microsoft.Extensions.Logging",
+     "aliases": [
+      "MEL",
+      "ILogger",
+      "ASP.NET Core logging"
+     ]
+    },
+    {
+     "name": "Common.Logging",
+     "aliases": [
+      "Common.Logging .NET"
+     ]
+    },
+    {
+     "name": "LibLog",
+     "aliases": [
+      "Lib Log"
+     ]
+    },
+    {
+     "name": "ZLogger",
+     "aliases": [
+      "Cysharp ZLogger"
+     ]
+    },
+    {
+     "name": "ELMAH",
+     "aliases": [
+      "Error Logging Modules and Handlers"
+     ]
+    },
+    {
+     "name": "Logging Application Block",
+     "aliases": [
+      "Enterprise Library Logging",
+      "Microsoft Enterprise Library Logging Application Block"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Logging section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nuget.org/packages?q=logging",
+     "path": "",
+     "why": "NuGet package search"
+    }
+   ]
+  },
+  {
+   "kind": "Rust logging crates",
+   "why": "Crates live on crates.io and are linked statically, so distro library categories seldom name them and no Rust source is in the plan.",
+   "answers": [
+    {
+     "name": "env_logger",
+     "aliases": [
+      "env logger"
+     ]
+    },
+    {
+     "name": "fern",
+     "aliases": [
+      "fern-rs"
+     ]
+    },
+    {
+     "name": "tracing",
+     "aliases": [
+      "tokio tracing",
+      "tokio-rs/tracing"
+     ]
+    },
+    {
+     "name": "log4rs",
+     "aliases": [
+      "log4 rs"
+     ]
+    },
+    {
+     "name": "flexi_logger",
+     "aliases": [
+      "flexi logger"
+     ]
+    },
+    {
+     "name": "simplelog",
+     "aliases": [
+      "simplelog.rs"
+     ]
+    },
+    {
+     "name": "slog-rs",
+     "aliases": [
+      "slog"
+     ]
+    },
+    {
+     "name": "pretty_env_logger",
+     "aliases": [
+      "pretty env logger"
+     ]
+    },
+    {
+     "name": "simple_logger",
+     "aliases": [
+      "simple logger"
+     ]
+    },
+    {
+     "name": "defmt",
+     "aliases": [
+      "deferred formatting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-lang/log",
+     "path": "README.md",
+     "why": "lists the compatible logger implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "Logging section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/categories/development-tools::debugging",
+     "path": "",
+     "why": "crates.io category holding loggers"
+    }
+   ]
+  },
+  {
+   "kind": "Ruby, PHP, Perl and Erlang/Elixir loggers",
+   "why": "RubyGems, Packagist, CPAN and Hex have no repology category, head noun or source tree in the plan.",
+   "answers": [
+    {
+     "name": "Monolog",
+     "aliases": [
+      "Seldaek/monolog"
+     ]
+    },
+    {
+     "name": "log4php",
+     "aliases": [
+      "Apache log4php"
+     ]
+    },
+    {
+     "name": "KLogger",
+     "aliases": [
+      "katzgrau/KLogger"
+     ]
+    },
+    {
+     "name": "Log::Log4perl",
+     "aliases": [
+      "Log4perl"
+     ]
+    },
+    {
+     "name": "Log::Dispatch",
+     "aliases": [
+      "Log-Dispatch"
+     ]
+    },
+    {
+     "name": "Log::Any",
+     "aliases": [
+      "Log-Any"
+     ]
+    },
+    {
+     "name": "Lograge",
+     "aliases": [
+      "roidrage/lograge"
+     ]
+    },
+    {
+     "name": "Semantic Logger",
+     "aliases": [
+      "semantic_logger"
+     ]
+    },
+    {
+     "name": "Log4r",
+     "aliases": [
+      "log4 r"
+     ]
+    },
+    {
+     "name": "Lager",
+     "aliases": [
+      "erlang-lager",
+      "basho lager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Ruby Logging section"
+    },
+    {
+     "kind": "github",
+     "ref": "ziadoz/awesome-php",
+     "path": "README.md",
+     "why": "PHP Logging section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://metacpan.org/search?q=Log%3A%3A",
+     "path": "",
+     "why": "CPAN Log:: namespace"
+    }
+   ]
+  },
+  {
+   "kind": "GitHub-era C and C++ loggers, including header-only and embedded",
+   "why": "They are vendored into projects as source rather than packaged as distro libraries, and the big C++ trees scanned use only their own loggers.",
+   "answers": [
+    {
+     "name": "Quill",
+     "aliases": [
+      "odygrd/quill"
+     ]
+    },
+    {
+     "name": "Easylogging++",
+     "aliases": [
+      "easyloggingpp",
+      "easylogging"
+     ]
+    },
+    {
+     "name": "G3log",
+     "aliases": [
+      "g3logger"
+     ]
+    },
+    {
+     "name": "NanoLog",
+     "aliases": [
+      "Nano Log"
+     ]
+    },
+    {
+     "name": "fmtlog",
+     "aliases": [
+      "fmt log"
+     ]
+    },
+    {
+     "name": "log.c",
+     "aliases": [
+      "rxi/log.c",
+      "rxi log"
+     ]
+    },
+    {
+     "name": "Pantheios",
+     "aliases": [
+      "Pantheios logging"
+     ]
+    },
+    {
+     "name": "EasyLogger",
+     "aliases": [
+      "armink/EasyLogger"
+     ]
+    },
+    {
+     "name": "plog",
+     "aliases": [
+      "SergiusTheBest/plog"
+     ]
+    },
+    {
+     "name": "reckless",
+     "aliases": [
+      "mattiasflodin/reckless"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "Logging section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/logging?l=c%2B%2B",
+     "path": "",
+     "why": "C++ repos tagged logging"
+    }
+   ]
+  },
+  {
+   "kind": "Scala, Kotlin, Clojure and newer JVM loggers and wrappers",
+   "why": "They are published to Maven Central or Clojars, while the openSUSE Java category holds mainly older libraries needed to build distro packages.",
+   "answers": [
+    {
+     "name": "Flogger",
+     "aliases": [
+      "Google Flogger",
+      "Fluent Logger"
+     ]
+    },
+    {
+     "name": "kotlin-logging",
+     "aliases": [
+      "KotlinLogging",
+      "oshai kotlin-logging"
+     ]
+    },
+    {
+     "name": "Scala Logging",
+     "aliases": [
+      "scala-logging"
+     ]
+    },
+    {
+     "name": "Scribe",
+     "aliases": [
+      "outr/scribe"
+     ]
+    },
+    {
+     "name": "Log4s",
+     "aliases": [
+      "log4s scala"
+     ]
+    },
+    {
+     "name": "log4cats",
+     "aliases": [
+      "log 4 cats"
+     ]
+    },
+    {
+     "name": "Timbre",
+     "aliases": [
+      "taoensso timbre"
+     ]
+    },
+    {
+     "name": "tinylog",
+     "aliases": [
+      "tiny log"
+     ]
+    },
+    {
+     "name": "MinLog",
+     "aliases": [
+      "EsotericSoftware minlog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Logging section"
+    },
+    {
+     "kind": "github",
+     "ref": "lauris/awesome-scala",
+     "path": "README.md",
+     "why": "Scala logging libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://mvnrepository.com/open-source/logging-frameworks",
+     "path": "",
+     "why": "Maven logging frameworks category"
+    }
+   ]
+  }
+ ]
+}

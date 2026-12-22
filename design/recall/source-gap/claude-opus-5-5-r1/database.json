@@ -1,0 +1,460 @@
+{
+ "cid": "database",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese and Russian domestic DBMSs",
+   "why": "English Wikipedia categories and comparison tables mostly cover Western vendors, so national-market products from China's xinchuang push and Russian import-substitution rarely get English articles.",
+   "answers": [
+    {
+     "name": "OceanBase",
+     "aliases": []
+    },
+    {
+     "name": "openGauss",
+     "aliases": []
+    },
+    {
+     "name": "GaussDB",
+     "aliases": [
+      "Huawei GaussDB"
+     ]
+    },
+    {
+     "name": "Dameng",
+     "aliases": [
+      "DM",
+      "DM8",
+      "DM Database"
+     ]
+    },
+    {
+     "name": "KingbaseES",
+     "aliases": [
+      "Kingbase"
+     ]
+    },
+    {
+     "name": "GBase",
+     "aliases": [
+      "GBase 8a",
+      "GBase 8s"
+     ]
+    },
+    {
+     "name": "PolarDB",
+     "aliases": [
+      "Alibaba PolarDB"
+     ]
+    },
+    {
+     "name": "Postgres Pro",
+     "aliases": [
+      "PostgresPro"
+     ]
+    },
+    {
+     "name": "YDB",
+     "aliases": [
+      "Yandex Database"
+     ]
+    },
+    {
+     "name": "Tarantool",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.modb.pro/dbRank",
+     "path": "",
+     "why": "ranks Chinese domestic databases by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?country=china",
+     "path": "",
+     "why": "lists DBMSs by country of origin"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?country=russia",
+     "path": "",
+     "why": "lists Russian DBMSs"
+    }
+   ]
+  },
+  {
+   "kind": "Vector databases",
+   "why": "Most vector databases appeared after 2019 with the LLM boom, so they are too recent for older relational and NoSQL categories.",
+   "answers": [
+    {
+     "name": "Milvus",
+     "aliases": []
+    },
+    {
+     "name": "Qdrant",
+     "aliases": []
+    },
+    {
+     "name": "Weaviate",
+     "aliases": []
+    },
+    {
+     "name": "Chroma",
+     "aliases": [
+      "ChromaDB"
+     ]
+    },
+    {
+     "name": "Pinecone",
+     "aliases": []
+    },
+    {
+     "name": "LanceDB",
+     "aliases": []
+    },
+    {
+     "name": "Vald",
+     "aliases": []
+    },
+    {
+     "name": "Marqo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "erikbern/ann-benchmarks",
+     "path": "ann_benchmarks/algorithms",
+     "why": "one directory per benchmarked vector engine"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?type=vector",
+     "path": "",
+     "why": "enumerates vector DBMSs"
+    }
+   ]
+  },
+  {
+   "kind": "Time-series databases",
+   "why": "Time-series systems fall under a separate category that is neither relational nor tagged NoSQL, so the harvested categories skip most of them.",
+   "answers": [
+    {
+     "name": "InfluxDB",
+     "aliases": []
+    },
+    {
+     "name": "TimescaleDB",
+     "aliases": [
+      "Timescale"
+     ]
+    },
+    {
+     "name": "QuestDB",
+     "aliases": []
+    },
+    {
+     "name": "VictoriaMetrics",
+     "aliases": []
+    },
+    {
+     "name": "TDengine",
+     "aliases": []
+    },
+    {
+     "name": "Apache IoTDB",
+     "aliases": [
+      "IoTDB"
+     ]
+    },
+    {
+     "name": "GridDB",
+     "aliases": []
+    },
+    {
+     "name": "OpenTSDB",
+     "aliases": []
+    },
+    {
+     "name": "GreptimeDB",
+     "aliases": []
+    },
+    {
+     "name": "M3DB",
+     "aliases": [
+      "M3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Time series databases",
+     "path": "",
+     "why": "Wikipedia category for TSDBs"
+    },
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "large curated TSDB list"
+    }
+   ]
+  },
+  {
+   "kind": "Named research prototypes from papers",
+   "why": "Academic systems known only from SIGMOD/VLDB papers rarely have Wikipedia pages, and the scope's 'papers' source kind is not harvested at all.",
+   "answers": [
+    {
+     "name": "H-Store",
+     "aliases": []
+    },
+    {
+     "name": "C-Store",
+     "aliases": []
+    },
+    {
+     "name": "HyPer",
+     "aliases": []
+    },
+    {
+     "name": "Umbra",
+     "aliases": []
+    },
+    {
+     "name": "Silo",
+     "aliases": []
+    },
+    {
+     "name": "Peloton",
+     "aliases": []
+    },
+    {
+     "name": "NoisePage",
+     "aliases": []
+    },
+    {
+     "name": "Hyrise",
+     "aliases": []
+    },
+    {
+     "name": "Calvin",
+     "aliases": []
+    },
+    {
+     "name": "Shore-MT",
+     "aliases": [
+      "Shore"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?type=academic",
+     "path": "",
+     "why": "enumerates academic and research DBMSs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://15721.courses.cs.cmu.edu/spring2024/schedule.html",
+     "path": "",
+     "why": "reading list naming research systems"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and client-side embedded databases",
+   "why": "App and browser-side stores are documented as SDK libraries, not as DBMS articles, so the categories miss them.",
+   "answers": [
+    {
+     "name": "Realm",
+     "aliases": [
+      "Realm Database",
+      "Atlas Device SDK"
+     ]
+    },
+    {
+     "name": "ObjectBox",
+     "aliases": []
+    },
+    {
+     "name": "PouchDB",
+     "aliases": []
+    },
+    {
+     "name": "RxDB",
+     "aliases": []
+    },
+    {
+     "name": "WatermelonDB",
+     "aliases": []
+    },
+    {
+     "name": "Couchbase Lite",
+     "aliases": []
+    },
+    {
+     "name": "LokiJS",
+     "aliases": []
+    },
+    {
+     "name": "LMDB",
+     "aliases": [
+      "Lightning Memory-Mapped Database"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded databases",
+     "path": "",
+     "why": "category of embeddable database libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse?embeds=true",
+     "path": "",
+     "why": "lists embedded DBMSs"
+    }
+   ]
+  },
+  {
+   "kind": "Pick and MultiValue databases",
+   "why": "Pick-family systems belong to an older non-relational lineage that predates the NoSQL label, so neither the relational lists nor the NoSQL category file them.",
+   "answers": [
+    {
+     "name": "UniVerse",
+     "aliases": [
+      "Rocket UniVerse"
+     ]
+    },
+    {
+     "name": "UniData",
+     "aliases": []
+    },
+    {
+     "name": "jBASE",
+     "aliases": []
+    },
+    {
+     "name": "OpenQM",
+     "aliases": [
+      "QM"
+     ]
+    },
+    {
+     "name": "D3",
+     "aliases": [
+      "Pick D3"
+     ]
+    },
+    {
+     "name": "Reality",
+     "aliases": [
+      "Northgate Reality"
+     ]
+    },
+    {
+     "name": "ScarletDME",
+     "aliases": []
+    },
+    {
+     "name": "mvBase",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MultiValue_database",
+     "path": "",
+     "why": "lists MultiValue implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pick_operating_system",
+     "path": "",
+     "why": "names Pick derivatives"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe hierarchical and network (CODASYL) DBMSs",
+   "why": "These products from the 1960s to 1980s are pre-relational and pre-NoSQL, so neither the relational lists nor the NoSQL category cover them.",
+   "answers": [
+    {
+     "name": "IMS",
+     "aliases": [
+      "IBM IMS",
+      "Information Management System"
+     ]
+    },
+    {
+     "name": "IDMS",
+     "aliases": [
+      "CA IDMS"
+     ]
+    },
+    {
+     "name": "Adabas",
+     "aliases": []
+    },
+    {
+     "name": "Model 204",
+     "aliases": [
+      "M204"
+     ]
+    },
+    {
+     "name": "Datacom/DB",
+     "aliases": [
+      "CA Datacom"
+     ]
+    },
+    {
+     "name": "TOTAL",
+     "aliases": [
+      "Cincom TOTAL"
+     ]
+    },
+    {
+     "name": "SUPRA",
+     "aliases": [
+      "Cincom SUPRA"
+     ]
+    },
+    {
+     "name": "DMS-1100",
+     "aliases": []
+    },
+    {
+     "name": "IDS",
+     "aliases": [
+      "Integrated Data Store"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CODASYL",
+     "path": "",
+     "why": "names CODASYL network DBMSs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hierarchical_database_model",
+     "path": "",
+     "why": "names hierarchical DBMSs"
+    }
+   ]
+  }
+ ]
+}

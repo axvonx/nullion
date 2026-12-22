@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Thomas algorithm (FFT)",
+  "member": false,
+  "unsure": false,
+  "name": "Thomas algorithm (FFT)",
+  "tier": "",
+  "why": "The Thomas algorithm is a tridiagonal linear-system solver, not an FFT."
+ },
+ {
+  "guess": "Gao-Mateer FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Gao-Mateer additive FFT",
+  "tier": "heisenbug",
+  "why": "Gao and Mateer's additive FFT over finite fields (2010) is a named fast transform in the literature."
+ },
+ {
+  "guess": "Lin-Chung-Han FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Lin-Chung-Han FFT",
+  "tier": "heisenbug",
+  "why": "The Lin-Chung-Han (LCH) additive FFT for Reed-Solomon codes (2014) is a named fast transform in the literature."
+ },
+ {
+  "guess": "Circle FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Circle FFT",
+  "tier": "heisenbug",
+  "why": "Haböck's Circle FFT, used in Circle STARKs, is a named FFT over the circle group."
+ },
+ {
+  "guess": "ECFFT",
+  "member": true,
+  "unsure": false,
+  "name": "ECFFT",
+  "tier": "heisenbug",
+  "why": "The elliptic-curve FFT (ECFFT) from StarkWare-linked research is a named fast transform."
+ },
+ {
+  "guess": "Frobenius FFT",
+  "member": false,
+  "unsure": true,
+  "name": "Frobenius FFT",
+  "tier": "heisenbug",
+  "why": "I cannot confirm a named Frobenius-based FFT in the literature."
+ },
+ {
+  "guess": "Radix-2/8 split-radix FFT",
+  "member": false,
+  "unsure": true,
+  "name": "Radix-2/8 split-radix FFT",
+  "tier": "race",
+  "why": "It may be a split-radix variant, but I cannot confirm it as a standard named algorithm."
+ },
+ {
+  "guess": "Quick Fourier transform",
+  "member": false,
+  "unsure": false,
+  "name": "Quick Fourier transform",
+  "tier": "",
+  "why": "This is a generic description of FFTs with no specific named algorithm behind it."
+ },
+ {
+  "guess": "Decimation-in-time-frequency FFT",
+  "member": false,
+  "unsure": false,
+  "name": "Decimation-in-time-frequency FFT",
+  "tier": "",
+  "why": "This describes a combination of DIT and DIF ideas rather than a single named algorithm."
+ },
+ {
+  "guess": "Nonuniform FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Nonuniform FFT (NUFFT)",
+  "tier": "race",
+  "why": "NUFFT is a named family of fast algorithms for nonuniform DFTs, as in the literature by Dutt, Rokhlin and Greengard."
+ },
+ {
+  "guess": "Min-max NUFFT",
+  "member": true,
+  "unsure": false,
+  "name": "Min-max NUFFT",
+  "tier": "heisenbug",
+  "why": "Fessler and Sutton's min-max interpolation NUFFT (2003) is a named algorithm."
+ },
+ {
+  "guess": "Transpose FFT",
+  "member": false,
+  "unsure": false,
+  "name": "Transpose FFT",
+  "tier": "",
+  "why": "This is a generic term for transpose-based FFT steps, with no single named algorithm behind it."
+ },
+ {
+  "guess": "Binary-exchange FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Binary-exchange FFT",
+  "tier": "heisenbug",
+  "why": "The binary-exchange algorithm is a named parallel FFT formulation from Van Loan's framework."
+ },
+ {
+  "guess": "Pencil decomposition FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Pencil decomposition FFT",
+  "tier": "heisenbug",
+  "why": "Pencil decomposition is a named parallel multidimensional FFT scheme used in libraries such as P3DFFT."
+ },
+ {
+  "guess": "Slab decomposition FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Slab decomposition FFT",
+  "tier": "heisenbug",
+  "why": "Slab decomposition is a named parallel multidimensional FFT scheme used in libraries."
+ },
+ {
+  "guess": "SOI FFT",
+  "member": true,
+  "unsure": false,
+  "name": "SOI FFT",
+  "tier": "heisenbug",
+  "why": "The SOI (segmented-operator) FFT by Tang et al. is a named low-communication parallel 1-D FFT."
+ },
+ {
+  "guess": "FMM-FFT",
+  "member": true,
+  "unsure": false,
+  "name": "FMM-FFT",
+  "tier": "heisenbug",
+  "why": "The FMM-FFT combines the fast multipole method with FFT to compute the DFT, as named in the literature."
+ },
+ {
+  "guess": "Singleton's FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Singleton's FFT",
+  "tier": "race",
+  "why": "Singleton's mixed-radix FFT (1967-69) is a named algorithm in the FFT literature."
+ },
+ {
+  "guess": "Kolba-Parks algorithm",
+  "member": true,
+  "unsure": false,
+  "name": "Kolba-Parks algorithm",
+  "tier": "race",
+  "why": "Kolba and Parks' 1977 prime-factor FFT algorithm is a named variant in the literature."
+ },
+ {
+  "guess": "Burrus-Eschenbacher algorithm",
+  "member": true,
+  "unsure": false,
+  "name": "Burrus-Eschenbacher algorithm",
+  "tier": "race",
+  "why": "Burrus and Eschenbacher's 1981 in-place prime-factor FFT is a named algorithm."
+ },
+ {
+  "guess": "Zoom FFT",
+  "member": false,
+  "unsure": false,
+  "name": "Zoom FFT",
+  "tier": "",
+  "why": "Zoom FFT is a band-limited spectrum-analysis technique, not a named FFT algorithm in the literature."
+ },
+ {
+  "guess": "Markel's pruned FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Markel's pruned FFT",
+  "tier": "race",
+  "why": "Markel's 1971 FFT pruning is a named pruned-FFT algorithm."
+ },
+ {
+  "guess": "Skinner's pruned FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Skinner's pruned FFT",
+  "tier": "heisenbug",
+  "why": "Skinner's 1976 pruned decimation-in-time FFT is a named pruned-FFT algorithm."
+ },
+ {
+  "guess": "Transform decomposition",
+  "member": false,
+  "unsure": false,
+  "name": "Transform decomposition",
+  "tier": "",
+  "why": "This is a generic decomposition technique with no specific named algorithm behind it."
+ },
+ {
+  "guess": "Sliding Goertzel",
+  "member": false,
+  "unsure": true,
+  "name": "Sliding Goertzel",
+  "tier": "heisenbug",
+  "why": "It may be a sliding variant of the Goertzel algorithm, but I cannot confirm it as a standard named algorithm."
+ }
+]

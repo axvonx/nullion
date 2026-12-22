@@ -1,0 +1,598 @@
+{
+ "cid": "sigint-codename",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "GCHQ JTRIG effects and collection tools",
+   "why": "The leaked JTRIG tools catalogue names well over a hundred tools, almost none with a Wikipedia article or category entry.",
+   "answers": [
+    {
+     "name": "ANGRY PIRATE",
+     "aliases": [
+      "ANGRYPIRATE"
+     ]
+    },
+    {
+     "name": "ROLLING THUNDER",
+     "aliases": [
+      "ROLLINGTHUNDER"
+     ]
+    },
+    {
+     "name": "PREDATORS FACE",
+     "aliases": [
+      "PREDATOR'S FACE"
+     ]
+    },
+    {
+     "name": "SWAMP DONKEY",
+     "aliases": [
+      "SWAMPDONKEY"
+     ]
+    },
+    {
+     "name": "UNDERPASS",
+     "aliases": []
+    },
+    {
+     "name": "SLIPSTREAM",
+     "aliases": []
+    },
+    {
+     "name": "GESTATOR",
+     "aliases": []
+    },
+    {
+     "name": "WARPATH",
+     "aliases": []
+    },
+    {
+     "name": "MINIATURE HERO",
+     "aliases": [
+      "MINIATUREHERO"
+     ]
+    },
+    {
+     "name": "SPRING BISHOP",
+     "aliases": [
+      "SPRINGBISHOP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+     "path": "",
+     "why": "Reports and embeds the JTRIG tools list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Joint_Threat_Research_Intelligence_Group",
+     "path": "",
+     "why": "Article covering JTRIG operations and tools"
+    }
+   ]
+  },
+  {
+   "kind": "NSA databases and processing systems",
+   "why": "Back-end systems appear only as labels on leaked slides, so category listings of article titles miss them.",
+   "answers": [
+    {
+     "name": "MARINA",
+     "aliases": []
+    },
+    {
+     "name": "NUCLEON",
+     "aliases": []
+    },
+    {
+     "name": "TRAFFICTHIEF",
+     "aliases": [
+      "TRAFFIC THIEF"
+     ]
+    },
+    {
+     "name": "PRINTAURA",
+     "aliases": [
+      "PRINT AURA"
+     ]
+    },
+    {
+     "name": "FALLOUT",
+     "aliases": []
+    },
+    {
+     "name": "CONVEYANCE",
+     "aliases": []
+    },
+    {
+     "name": "FASCIA",
+     "aliases": []
+    },
+    {
+     "name": "ANCHORY",
+     "aliases": []
+    },
+    {
+     "name": "OCTAVE",
+     "aliases": []
+    },
+    {
+     "name": "ICREACH",
+     "aliases": [
+      "IC REACH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+     "path": "",
+     "why": "Large alphabetical list of NSA nicknames and codewords"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PRISM",
+     "path": "",
+     "why": "Describes the PRISM dataflow systems"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow Brokers Windows exploits and frameworks",
+   "why": "Wikipedia gives articles to only the few famous tools, while the April 2017 dump names dozens as files and directories.",
+   "answers": [
+    {
+     "name": "ETERNALSYNERGY",
+     "aliases": [
+      "Eternal Synergy"
+     ]
+    },
+    {
+     "name": "ETERNALCHAMPION",
+     "aliases": [
+      "Eternal Champion"
+     ]
+    },
+    {
+     "name": "EMERALDTHREAD",
+     "aliases": [
+      "Emerald Thread"
+     ]
+    },
+    {
+     "name": "ESKIMOROLL",
+     "aliases": [
+      "Eskimo Roll"
+     ]
+    },
+    {
+     "name": "EDUCATEDSCHOLAR",
+     "aliases": [
+      "Educated Scholar"
+     ]
+    },
+    {
+     "name": "ENGLISHMANSDENTIST",
+     "aliases": [
+      "Englishman's Dentist"
+     ]
+    },
+    {
+     "name": "ESTEEMAUDIT",
+     "aliases": [
+      "Esteem Audit"
+     ]
+    },
+    {
+     "name": "EXPLODINGCAN",
+     "aliases": [
+      "Exploding Can"
+     ]
+    },
+    {
+     "name": "ERRATICGOPHER",
+     "aliases": [
+      "Erratic Gopher"
+     ]
+    },
+    {
+     "name": "DANDERSPRITZ",
+     "aliases": [
+      "DanderSpritz"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "misterch0c/shadowbroker",
+     "path": "windows",
+     "why": "Mirror of the Windows dump, with a README glossary at the root"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+     "path": "",
+     "why": "Summarises each leak and its tools"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow Brokers firewall exploits and implants",
+   "why": "The August 2016 dump targeted Cisco, Fortinet, Juniper and TOPSEC firewalls, and its tools are named in vendor advisories and repositories rather than Wikipedia categories.",
+   "answers": [
+    {
+     "name": "EXTRABACON",
+     "aliases": [
+      "Extra Bacon"
+     ]
+    },
+    {
+     "name": "EPICBANANA",
+     "aliases": [
+      "Epic Banana"
+     ]
+    },
+    {
+     "name": "EGREGIOUSBLUNDER",
+     "aliases": [
+      "Egregious Blunder"
+     ]
+    },
+    {
+     "name": "ELIGIBLEBACHELOR",
+     "aliases": [
+      "Eligible Bachelor"
+     ]
+    },
+    {
+     "name": "ESCALATEPLOWMAN",
+     "aliases": [
+      "Escalate Plowman"
+     ]
+    },
+    {
+     "name": "BENIGNCERTAIN",
+     "aliases": [
+      "Benign Certain"
+     ]
+    },
+    {
+     "name": "BANANAGLEE",
+     "aliases": [
+      "Banana Glee"
+     ]
+    },
+    {
+     "name": "BLATSTING",
+     "aliases": []
+    },
+    {
+     "name": "BUZZDIRECTION",
+     "aliases": [
+      "Buzz Direction"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://musalbas.com/blog/2016/08/16/equation-group-firewall-operations-catalogue.html",
+     "path": "",
+     "why": "Catalogue of every tool in the firewall dump"
+    },
+    {
+     "kind": "github",
+     "ref": "x0rz/EQGRP",
+     "path": "",
+     "why": "Mirror of leaked Equation Group files"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow Brokers Unix, Solaris and mail server tools",
+   "why": "These older Unix tools came from the password-protected archive decrypted in April 2017 and got little press beyond security research.",
+   "answers": [
+    {
+     "name": "EBBISLAND",
+     "aliases": [
+      "Ebb Island"
+     ]
+    },
+    {
+     "name": "EXTREMEPARR",
+     "aliases": [
+      "Extreme Parr"
+     ]
+    },
+    {
+     "name": "EARLYSHOVEL",
+     "aliases": [
+      "Early Shovel"
+     ]
+    },
+    {
+     "name": "ECHOWRECKER",
+     "aliases": [
+      "Echo Wrecker"
+     ]
+    },
+    {
+     "name": "ELECTRICSLIDE",
+     "aliases": [
+      "Electric Slide"
+     ]
+    },
+    {
+     "name": "ENVISIONCOLLISION",
+     "aliases": [
+      "Envision Collision"
+     ]
+    },
+    {
+     "name": "NOPEN",
+     "aliases": []
+    },
+    {
+     "name": "PITCHIMPAIR",
+     "aliases": [
+      "Pitch Impair"
+     ]
+    },
+    {
+     "name": "STOICSURGEON",
+     "aliases": [
+      "Stoic Surgeon"
+     ]
+    },
+    {
+     "name": "DEWDROP",
+     "aliases": [
+      "Dew Drop"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "x0rz/EQGRP",
+     "path": "Linux",
+     "why": "Decrypted Unix tool archive"
+    },
+    {
+     "kind": "github",
+     "ref": "x0rz/EQGRP",
+     "path": "README.md",
+     "why": "Describes the tools by name"
+    }
+   ]
+  },
+  {
+   "kind": "QUANTUM variants and TAO implant plugins",
+   "why": "These are components below the level of an article, named only in leaked TAO slides outside the ANT catalog.",
+   "answers": [
+    {
+     "name": "QUANTUMTHEORY",
+     "aliases": [
+      "Quantum Theory"
+     ]
+    },
+    {
+     "name": "QUANTUMBOT",
+     "aliases": [
+      "Quantum Bot"
+     ]
+    },
+    {
+     "name": "QUANTUMCOPPER",
+     "aliases": [
+      "Quantum Copper"
+     ]
+    },
+    {
+     "name": "QUANTUMSKY",
+     "aliases": [
+      "Quantum Sky"
+     ]
+    },
+    {
+     "name": "UNITEDRAKE",
+     "aliases": [
+      "United Rake"
+     ]
+    },
+    {
+     "name": "VALIDATOR",
+     "aliases": []
+    },
+    {
+     "name": "HAMMERCHANT",
+     "aliases": [
+      "Hammer Chant"
+     ]
+    },
+    {
+     "name": "FOGGYBOTTOM",
+     "aliases": [
+      "Foggy Bottom"
+     ]
+    },
+    {
+     "name": "SALVAGERABBIT",
+     "aliases": [
+      "Salvage Rabbit"
+     ]
+    },
+    {
+     "name": "WILLOWVIXEN",
+     "aliases": [
+      "Willow Vixen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/03/12/nsa-plans-infect-millions-computers-malware/",
+     "path": "",
+     "why": "Describes TURBINE and the implant plugins"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+     "path": "",
+     "why": "Lists QUANTUM variants and TAO names"
+    }
+   ]
+  },
+  {
+   "kind": "GCHQ web metadata stores and analytics",
+   "why": "They were revealed together in the 2015 Karma Police documents, and the sources list only the headline program.",
+   "answers": [
+    {
+     "name": "BLACK HOLE",
+     "aliases": [
+      "BLACKHOLE"
+     ]
+    },
+    {
+     "name": "MUTANT BROTH",
+     "aliases": [
+      "MUTANTBROTH"
+     ]
+    },
+    {
+     "name": "SAMUEL PEPYS",
+     "aliases": [
+      "SAMUELPEPYS"
+     ]
+    },
+    {
+     "name": "SOCIAL ANTHROPOID",
+     "aliases": [
+      "SOCIALANTHROPOID"
+     ]
+    },
+    {
+     "name": "MEMORY HOLE",
+     "aliases": [
+      "MEMORYHOLE"
+     ]
+    },
+    {
+     "name": "MARBLED GECKO",
+     "aliases": [
+      "MARBLEDGECKO"
+     ]
+    },
+    {
+     "name": "INFINITE MONKEYS",
+     "aliases": [
+      "INFINITEMONKEYS"
+     ]
+    },
+    {
+     "name": "AUTOASSOC",
+     "aliases": [
+      "AUTO ASSOC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2015/09/25/gchq-radio-porn-spies-track-web-users-online-identities/",
+     "path": "",
+     "why": "Names and explains the systems around Karma Police"
+    }
+   ]
+  },
+  {
+   "kind": "Phone implants and airborne or satellite geolocation",
+   "why": "Smartphone plugins and drone or satellite targeting systems surfaced in individual press stories, not in mass surveillance lists.",
+   "answers": [
+    {
+     "name": "NOSEY SMURF",
+     "aliases": [
+      "NOSEYSMURF",
+      "Nosy Smurf"
+     ]
+    },
+    {
+     "name": "TRACKER SMURF",
+     "aliases": [
+      "TRACKERSMURF"
+     ]
+    },
+    {
+     "name": "DREAMY SMURF",
+     "aliases": [
+      "DREAMYSMURF"
+     ]
+    },
+    {
+     "name": "PARANOID SMURF",
+     "aliases": [
+      "PARANOIDSMURF"
+     ]
+    },
+    {
+     "name": "WARRIOR PRIDE",
+     "aliases": [
+      "WARRIORPRIDE"
+     ]
+    },
+    {
+     "name": "GILGAMESH",
+     "aliases": []
+    },
+    {
+     "name": "SHENANIGANS",
+     "aliases": []
+    },
+    {
+     "name": "VICTORYDANCE",
+     "aliases": [
+      "Victory Dance"
+     ]
+    },
+    {
+     "name": "GHOSTHUNTER",
+     "aliases": [
+      "Ghost Hunter"
+     ]
+    },
+    {
+     "name": "GHOSTWOLF",
+     "aliases": [
+      "Ghost Wolf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/02/10/the-nsas-secret-role/",
+     "path": "",
+     "why": "Names the drone geolocation systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2016/09/06/nsa-menwith-hill-targeted-killing-surveillance/",
+     "path": "",
+     "why": "Names the satellite geolocation programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.theguardian.com/world/2014/jan/27/nsa-gchq-smartphone-app-angry-birds-personal-data",
+     "path": "",
+     "why": "Names the Smurf phone plugins"
+    }
+   ]
+  }
+ ]
+}

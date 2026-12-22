@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "CAXA",
+  "member": true,
+  "unsure": false,
+  "name": "CAXA",
+  "tier": "race",
+  "why": "CAXA is a Chinese CAD/CAM suite (CAXA Electronic Draft, CAXA 3D) that experts list as CAD software."
+ },
+ {
+  "guess": "Jw_cad",
+  "member": true,
+  "unsure": false,
+  "name": "Jw_cad",
+  "tier": "race",
+  "why": "Jw_cad is a long-running free Japanese 2D drafting CAD program."
+ },
+ {
+  "guess": "Fujitsu ICAD",
+  "member": false,
+  "unsure": true,
+  "name": "Fujitsu ICAD",
+  "tier": "heisenbug",
+  "why": "I cannot confirm a Fujitsu product by this name as a CAD system."
+ },
+ {
+  "guess": "Replicad",
+  "member": true,
+  "unsure": false,
+  "name": "Replicad",
+  "tier": "race",
+  "why": "Replicad is a JavaScript code-CAD library built on OpenCascade."
+ },
+ {
+  "guess": "Curv",
+  "member": true,
+  "unsure": false,
+  "name": "Curv",
+  "tier": "heisenbug",
+  "why": "Curv is a functional-language geometry and CAD system by Doug Moen."
+ },
+ {
+  "guess": "sdf",
+  "member": false,
+  "unsure": false,
+  "name": "sdf",
+  "tier": "heisenbug",
+  "why": "SDF is a generic term for signed distance functions, not a named CAD program."
+ },
+ {
+  "guess": "pythonOCC",
+  "member": true,
+  "unsure": false,
+  "name": "pythonOCC",
+  "tier": "race",
+  "why": "pythonOCC is a Python binding library for the OpenCASCADE CAD kernel."
+ },
+ {
+  "guess": "Fornjot",
+  "member": true,
+  "unsure": false,
+  "name": "Fornjot",
+  "tier": "heisenbug",
+  "why": "Fornjot is an open-source Rust B-rep CAD kernel and program."
+ },
+ {
+  "guess": "Zoo Design Studio",
+  "member": true,
+  "unsure": false,
+  "name": "Zoo Design Studio",
+  "tier": "race",
+  "why": "Zoo Design Studio (from Zoo, formerly KittyCAD) is a text-to-CAD design tool."
+ },
+ {
+  "guess": "ManifoldCAD",
+  "member": true,
+  "unsure": false,
+  "name": "ManifoldCAD",
+  "tier": "race",
+  "why": "ManifoldCAD is a web-based, OpenSCAD-style code CAD tool built on the Manifold library."
+ },
+ {
+  "guess": "KLayout",
+  "member": true,
+  "unsure": false,
+  "name": "KLayout",
+  "tier": "race",
+  "why": "KLayout is an open-source IC layout editor, an EDA/ECAD design tool."
+ },
+ {
+  "guess": "Tanner L-Edit",
+  "member": true,
+  "unsure": false,
+  "name": "Tanner L-Edit",
+  "tier": "race",
+  "why": "Tanner L-Edit is an IC layout editor from Tanner EDA, an ECAD tool."
+ },
+ {
+  "guess": "Xschem",
+  "member": true,
+  "unsure": false,
+  "name": "Xschem",
+  "tier": "race",
+  "why": "Xschem is an open-source schematic capture EDA tool."
+ },
+ {
+  "guess": "Applicon BRAVO",
+  "member": true,
+  "unsure": false,
+  "name": "Applicon BRAVO",
+  "tier": "heisenbug",
+  "why": "Applicon BRAVO was a historical CAD/CAM system from Applicon."
+ },
+ {
+  "guess": "STRIM",
+  "member": false,
+  "unsure": true,
+  "name": "STRIM",
+  "tier": "heisenbug",
+  "why": "I cannot identify a CAD program by this name."
+ },
+ {
+  "guess": "PDGS",
+  "member": false,
+  "unsure": true,
+  "name": "PDGS",
+  "tier": "heisenbug",
+  "why": "PDGS may be a historical plant-design CAD system, but I cannot confirm it."
+ },
+ {
+  "guess": "BUILD",
+  "member": false,
+  "unsure": false,
+  "name": "BUILD",
+  "tier": "heisenbug",
+  "why": "BUILD is a generic word, not a named CAD program."
+ },
+ {
+  "guess": "Dune 3D",
+  "member": true,
+  "unsure": false,
+  "name": "Dune 3D",
+  "tier": "heisenbug",
+  "why": "Dune 3D is an open-source parametric 3D CAD program for electronics enclosures and KiCad."
+ },
+ {
+  "guess": "Ondsel ES",
+  "member": true,
+  "unsure": false,
+  "name": "Ondsel ES",
+  "tier": "heisenbug",
+  "why": "Ondsel ES is a FreeCAD-based CAD distribution from Ondsel."
+ },
+ {
+  "guess": "Snaptrude",
+  "member": true,
+  "unsure": false,
+  "name": "Snaptrude",
+  "tier": "heisenbug",
+  "why": "Snaptrude is a web-based architecture and BIM design tool."
+ },
+ {
+  "guess": "Arcol",
+  "member": true,
+  "unsure": false,
+  "name": "Arcol",
+  "tier": "heisenbug",
+  "why": "Arcol is a cloud platform for collaborative architectural and BIM design."
+ },
+ {
+  "guess": "Autodesk Forma",
+  "member": true,
+  "unsure": false,
+  "name": "Autodesk Forma",
+  "tier": "race",
+  "why": "Autodesk Forma (formerly Spacemaker) is a building design platform for early-stage architecture."
+ },
+ {
+  "guess": "Chili3D",
+  "member": true,
+  "unsure": false,
+  "name": "Chili3D",
+  "tier": "heisenbug",
+  "why": "Chili3D is an open-source web-based 3D CAD application."
+ },
+ {
+  "guess": "Granite",
+  "member": false,
+  "unsure": true,
+  "name": "Granite",
+  "tier": "heisenbug",
+  "why": "I cannot confirm a CAD program or kernel by this name."
+ },
+ {
+  "guess": "CGM",
+  "member": false,
+  "unsure": true,
+  "name": "CGM",
+  "tier": "heisenbug",
+  "why": "CGM may be a geometry kernel (Dassault's Convergent Geometric Modeler), but the name is ambiguous."
+ }
+]

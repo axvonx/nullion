@@ -1,0 +1,324 @@
+{
+ "cid": "video-game-console-1990s",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "Western multimedia and failed niche home consoles",
+   "why": "The MAME listing covers only Nintendo drivers and the wiki category covers only PlayStation. libretro dats cover only systems with active emulator cores, so CD-multimedia and short-lived Western machines are mostly absent.",
+   "answers": [
+    {
+     "name": "Philips CD-i",
+     "aliases": [
+      "CD-i",
+      "CDi",
+      "Compact Disc Interactive"
+     ]
+    },
+    {
+     "name": "3DO Interactive Multiplayer",
+     "aliases": [
+      "3DO",
+      "Panasonic 3DO"
+     ]
+    },
+    {
+     "name": "Amiga CD32",
+     "aliases": [
+      "CD32",
+      "Commodore CD32"
+     ]
+    },
+    {
+     "name": "Commodore CDTV",
+     "aliases": [
+      "CDTV",
+      "Amiga CDTV"
+     ]
+    },
+    {
+     "name": "Memorex VIS",
+     "aliases": [
+      "Tandy VIS",
+      "VIS",
+      "Video Information System"
+     ]
+    },
+    {
+     "name": "Pioneer LaserActive",
+     "aliases": [
+      "LaserActive"
+     ]
+    },
+    {
+     "name": "Bandai Pippin",
+     "aliases": [
+      "Apple Pippin",
+      "Pippin",
+      "Pippin Atmark",
+      "Pippin @WORLD"
+     ]
+    },
+    {
+     "name": "Amstrad GX4000",
+     "aliases": [
+      "GX4000"
+     ]
+    },
+    {
+     "name": "Commodore 64 Games System",
+     "aliases": [
+      "C64GS",
+      "C64 Games System"
+     ]
+    },
+    {
+     "name": "Tiger R-Zone",
+     "aliases": [
+      "R-Zone"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fifth-generation video game consoles",
+     "path": "",
+     "why": "lists 1993-1999 home consoles incl. CD multimedia"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fourth-generation video game consoles",
+     "path": "",
+     "why": "lists 1987-1996 consoles incl. CDTV, CD-i, GX4000, C64GS"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "hash",
+     "why": "MAME software-list XMLs name each emulated console incl. obscure ones"
+    }
+   ]
+  },
+  {
+   "kind": "Non-Nintendo handheld consoles",
+   "why": "The Nintendo-only MAME directory and the PlayStation wiki category contain no third-party handhelds. libretro covers few of them, under vendor-prefixed names.",
+   "answers": [
+    {
+     "name": "Neo Geo Pocket",
+     "aliases": [
+      "NGP",
+      "SNK Neo Geo Pocket"
+     ]
+    },
+    {
+     "name": "Neo Geo Pocket Color",
+     "aliases": [
+      "NGPC",
+      "Neo Geo Pocket Colour"
+     ]
+    },
+    {
+     "name": "WonderSwan",
+     "aliases": [
+      "Bandai WonderSwan"
+     ]
+    },
+    {
+     "name": "Watara Supervision",
+     "aliases": [
+      "Supervision",
+      "QuickShot Supervision"
+     ]
+    },
+    {
+     "name": "Mega Duck",
+     "aliases": [
+      "Cougar Boy",
+      "Welback Mega Duck"
+     ]
+    },
+    {
+     "name": "Gamate",
+     "aliases": [
+      "Bit Corporation Gamate"
+     ]
+    },
+    {
+     "name": "Game Master",
+     "aliases": [
+      "Hartung Game Master"
+     ]
+    },
+    {
+     "name": "Tiger Game.com",
+     "aliases": [
+      "Game.com",
+      "Game com"
+     ]
+    },
+    {
+     "name": "Sega Nomad",
+     "aliases": [
+      "Nomad"
+     ]
+    },
+    {
+     "name": "Game Gear",
+     "aliases": [
+      "Sega Game Gear"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Handheld game consoles",
+     "path": "",
+     "why": "enumerates handheld consoles of every vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "hash",
+     "why": "softlists such as ngp.xml, wswan.xml, svision.xml, megaduck.xml, gamate.xml, gamecom.xml"
+    }
+   ]
+  },
+  {
+   "kind": "Mainstream non-Nintendo, non-Sony home consoles",
+   "why": "Two of the three sources are vendor-locked to Nintendo and Sony. libretro names systems as 'Vendor - System' file titles that a harvester may not map to console names.",
+   "answers": [
+    {
+     "name": "Sega Saturn",
+     "aliases": [
+      "Saturn"
+     ]
+    },
+    {
+     "name": "Dreamcast",
+     "aliases": [
+      "Sega Dreamcast"
+     ]
+    },
+    {
+     "name": "Sega Genesis",
+     "aliases": [
+      "Mega Drive",
+      "Sega Mega Drive",
+      "Genesis"
+     ]
+    },
+    {
+     "name": "Atari Jaguar",
+     "aliases": [
+      "Jaguar"
+     ]
+    },
+    {
+     "name": "Neo Geo AES",
+     "aliases": [
+      "Neo Geo",
+      "AES",
+      "Neo-Geo Advanced Entertainment System"
+     ]
+    },
+    {
+     "name": "Neo Geo CD",
+     "aliases": [
+      "Neo-Geo CD",
+      "NGCD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fourth-generation video game consoles",
+     "path": "",
+     "why": "Genesis, Neo Geo AES"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fifth-generation video game consoles",
+     "path": "",
+     "why": "Saturn, Jaguar, Neo Geo CD"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sixth-generation video game consoles",
+     "path": "",
+     "why": "Dreamcast (1998)"
+    }
+   ]
+  },
+  {
+   "kind": "Japan- and Asia-only consoles",
+   "why": "These machines were never sold in the West and mostly lack libretro cores. Neither the Nintendo directory nor the PlayStation category reaches them.",
+   "answers": [
+    {
+     "name": "Casio Loopy",
+     "aliases": [
+      "Loopy",
+      "My Seal Computer SV-100"
+     ]
+    },
+    {
+     "name": "Bandai Playdia",
+     "aliases": [
+      "Playdia",
+      "Quick Interactive System"
+     ]
+    },
+    {
+     "name": "Super A'Can",
+     "aliases": [
+      "Funtech Super A'Can",
+      "Super Acan"
+     ]
+    },
+    {
+     "name": "Sega Pico",
+     "aliases": [
+      "Pico",
+      "Kids Computer Pico"
+     ]
+    },
+    {
+     "name": "PC-FX",
+     "aliases": [
+      "NEC PC-FX",
+      "PCFX"
+     ]
+    },
+    {
+     "name": "FM Towns Marty",
+     "aliases": [
+      "Marty",
+      "Fujitsu FM Towns Marty"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fifth-generation video game consoles",
+     "path": "",
+     "why": "includes PC-FX, Playdia, Loopy, Super A'Can, Marty"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fourth-generation video game consoles",
+     "path": "",
+     "why": "includes Sega Pico"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "hash",
+     "why": "softlists such as casloopy.xml, supracan.xml, pico.xml, pcfx.xml, fmtowns_cd.xml"
+    }
+   ]
+  }
+ ]
+}

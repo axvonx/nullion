@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "bors-ng",
+  "member": false,
+  "unsure": false,
+  "name": "bors-ng",
+  "tier": "race",
+  "why": "A merge-queue bot that gates merges on external CI rather than building and testing code itself."
+ },
+ {
+  "guess": "Homu",
+  "member": false,
+  "unsure": false,
+  "name": "Homu",
+  "tier": "race",
+  "why": "A merge bot from the Rust project's bors lineage that relies on external CI rather than acting as one."
+ },
+ {
+  "guess": "Gitness",
+  "member": false,
+  "unsure": false,
+  "name": "Gitness",
+  "tier": "race",
+  "why": "A code hosting platform whose pipelines are a built-in feature, not a CI service under its own name."
+ },
+ {
+  "guess": "OneDev",
+  "member": false,
+  "unsure": false,
+  "name": "OneDev",
+  "tier": "race",
+  "why": "A self-hosted Git server and forge; its CI/CD is a platform feature, not a separately named CI service."
+ },
+ {
+  "guess": "Gitee Go",
+  "member": true,
+  "unsure": false,
+  "name": "Gitee Go",
+  "tier": "race",
+  "why": "Gitee's CI/CD service, named by its own product name."
+ },
+ {
+  "guess": "PHP Censor",
+  "member": true,
+  "unsure": false,
+  "name": "PHP Censor",
+  "tier": "race",
+  "why": "A self-hosted continuous integration server for PHP projects, the former name of PHPCI."
+ },
+ {
+  "guess": "Integrity",
+  "member": false,
+  "unsure": true,
+  "name": "Integrity",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named CI service."
+ },
+ {
+  "guess": "Duty",
+  "member": false,
+  "unsure": true,
+  "name": "Duty",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named CI service."
+ },
+ {
+  "guess": "Alibaba Cloud Flow",
+  "member": true,
+  "unsure": false,
+  "name": "Alibaba Cloud Flow",
+  "tier": "race",
+  "why": "Alibaba Cloud's pipeline-based CI/CD product, part of its Yunxiao DevOps suite."
+ },
+ {
+  "guess": "CODING CI",
+  "member": true,
+  "unsure": false,
+  "name": "CODING CI",
+  "tier": "race",
+  "why": "The continuous integration feature of Tencent's CODING DevOps platform, named by its own product name."
+ },
+ {
+  "guess": "OCI DevOps Build",
+  "member": true,
+  "unsure": false,
+  "name": "OCI DevOps Build",
+  "tier": "race",
+  "why": "Oracle Cloud Infrastructure's managed build pipeline service, a cloud build service named by its product."
+ },
+ {
+  "guess": "IBM Cloud Continuous Delivery",
+  "member": true,
+  "unsure": false,
+  "name": "IBM Cloud Continuous Delivery",
+  "tier": "race",
+  "why": "IBM's named cloud toolchain service that provides build and test pipelines alongside deployment."
+ },
+ {
+  "guess": "Yandex Cloud CI",
+  "member": false,
+  "unsure": true,
+  "name": "Yandex Cloud CI",
+  "tier": "race",
+  "why": "I cannot confirm whether this is a distinct named CI product or a generic description of Yandex's CI/CD features."
+ },
+ {
+  "guess": "PHPCI",
+  "member": true,
+  "unsure": false,
+  "name": "PHPCI",
+  "tier": "race",
+  "why": "A self-hosted continuous integration server for PHP projects, the project now known by this name."
+ },
+ {
+  "guess": "Gaia",
+  "member": false,
+  "unsure": true,
+  "name": "Gaia",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named CI service."
+ },
+ {
+  "guess": "Draco.NET",
+  "member": true,
+  "unsure": false,
+  "name": "Draco.NET",
+  "tier": "heisenbug",
+  "why": "A self-hosted continuous integration server for .NET projects."
+ },
+ {
+  "guess": "CI Joe",
+  "member": true,
+  "unsure": false,
+  "name": "CI Joe",
+  "tier": "heisenbug",
+  "why": "An early self-hosted continuous integration server, historically used with Ruby projects."
+ },
+ {
+  "guess": "Evergreen",
+  "member": false,
+  "unsure": true,
+  "name": "Evergreen",
+  "tier": "heisenbug",
+  "why": "I cannot confirm this as a named CI service and do not recognise it confidently."
+ },
+ {
+  "guess": "Kokoro",
+  "member": true,
+  "unsure": false,
+  "name": "Kokoro",
+  "tier": "heisenbug",
+  "why": "Google's internal continuous integration system, documented in its engineering literature."
+ },
+ {
+  "guess": "Sandcastle",
+  "member": false,
+  "unsure": false,
+  "name": "Sandcastle",
+  "tier": "heisenbug",
+  "why": "A documentation-building tool from Microsoft's ecosystem, not a CI service."
+ },
+ {
+  "guess": "JetBrains Space Automation",
+  "member": true,
+  "unsure": false,
+  "name": "JetBrains Space Automation",
+  "tier": "race",
+  "why": "The CI/CD automation feature of JetBrains Space, named by its own product name."
+ },
+ {
+  "guess": "Radicle CI",
+  "member": false,
+  "unsure": true,
+  "name": "Radicle CI",
+  "tier": "heisenbug",
+  "why": "I believe Radicle has CI integration, but I cannot confirm it is a distinct named CI service."
+ },
+ {
+  "guess": "Unity Build Automation",
+  "member": true,
+  "unsure": false,
+  "name": "Unity Build Automation",
+  "tier": "race",
+  "why": "Unity's cloud build and CI service, named by its own product name."
+ },
+ {
+  "guess": "Horde",
+  "member": false,
+  "unsure": false,
+  "name": "Horde",
+  "tier": "heisenbug",
+  "why": "A PHP web framework and groupware suite, not a CI service."
+ },
+ {
+  "guess": "BK-CI",
+  "member": true,
+  "unsure": false,
+  "name": "BK-CI",
+  "tier": "heisenbug",
+  "why": "Tencent's open-source continuous integration platform, part of the BlueKing suite."
+ }
+]

@@ -1,0 +1,637 @@
+{
+ "cid": "documentation-generator",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language-bundled and community generators for functional and newer languages",
+   "why": "Distro doc categories and the Wikipedia category favour C, Java and Python-era tools, while these ship inside a compiler toolchain or a language's own package registry.",
+   "answers": [
+    {
+     "name": "Haddock",
+     "aliases": [
+      "haskell haddock"
+     ]
+    },
+    {
+     "name": "ExDoc",
+     "aliases": [
+      "ex_doc",
+      "exdoc"
+     ]
+    },
+    {
+     "name": "EDoc",
+     "aliases": [
+      "erlang edoc"
+     ]
+    },
+    {
+     "name": "odoc",
+     "aliases": [
+      "ocaml odoc"
+     ]
+    },
+    {
+     "name": "OCamldoc",
+     "aliases": [
+      "ocamldoc"
+     ]
+    },
+    {
+     "name": "Scaladoc",
+     "aliases": [
+      "scala doc"
+     ]
+    },
+    {
+     "name": "Documenter.jl",
+     "aliases": [
+      "Documenter",
+      "julia documenter"
+     ]
+    },
+    {
+     "name": "Codox",
+     "aliases": [
+      "clojure codox"
+     ]
+    },
+    {
+     "name": "Scribble",
+     "aliases": [
+      "racket scribble"
+     ]
+    },
+    {
+     "name": "roxygen2",
+     "aliases": [
+      "roxygen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Comparison of documentation generators",
+     "path": "",
+     "why": "table of generators by language"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
+     "path": "",
+     "why": "same table as a page, with language columns"
+    },
+    {
+     "kind": "url",
+     "ref": "https://hex.pm/packages?search=doc",
+     "path": "",
+     "why": "Elixir and Erlang registry listing"
+    }
+   ]
+  },
+  {
+   "kind": "OpenAPI, AsyncAPI and GraphQL reference renderers",
+   "why": "They are npm or web projects that read a spec rather than source code, so distros do not package them and they are filed under API tooling.",
+   "answers": [
+    {
+     "name": "Swagger UI",
+     "aliases": [
+      "swagger-ui"
+     ]
+    },
+    {
+     "name": "Scalar",
+     "aliases": [
+      "scalar api reference"
+     ]
+    },
+    {
+     "name": "RapiDoc",
+     "aliases": [
+      "rapi-doc"
+     ]
+    },
+    {
+     "name": "Slate",
+     "aliases": [
+      "slatedocs"
+     ]
+    },
+    {
+     "name": "Stoplight Elements",
+     "aliases": [
+      "elements"
+     ]
+    },
+    {
+     "name": "SpectaQL",
+     "aliases": [
+      "spectaql"
+     ]
+    },
+    {
+     "name": "graphdoc",
+     "aliases": [
+      "graphql graphdoc"
+     ]
+    },
+    {
+     "name": "Magidoc",
+     "aliases": [
+      "magidoc graphql"
+     ]
+    },
+    {
+     "name": "Aglio",
+     "aliases": [
+      "aglio api blueprint"
+     ]
+    },
+    {
+     "name": "apiDoc",
+     "aliases": [
+      "apidocjs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://openapi.tools/",
+     "path": "",
+     "why": "OpenAPI tool list with a documentation section"
+    },
+    {
+     "kind": "github",
+     "ref": "APIs-guru/awesome-openapi3",
+     "path": "README.md",
+     "why": "lists OpenAPI documentation renderers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/api-documentation",
+     "path": "",
+     "why": "topic listing of API doc tools"
+    }
+   ]
+  },
+  {
+   "kind": "JavaScript and web-ecosystem API extractors and component doc builders",
+   "why": "They are distributed only through npm, which none of the harvested distro categories or source trees enumerate.",
+   "answers": [
+    {
+     "name": "documentation.js",
+     "aliases": [
+      "documentationjs"
+     ]
+    },
+    {
+     "name": "ESDoc",
+     "aliases": [
+      "esdoc"
+     ]
+    },
+    {
+     "name": "Compodoc",
+     "aliases": [
+      "angular compodoc"
+     ]
+    },
+    {
+     "name": "API Extractor",
+     "aliases": [
+      "microsoft api extractor",
+      "api-extractor"
+     ]
+    },
+    {
+     "name": "React Styleguidist",
+     "aliases": [
+      "styleguidist"
+     ]
+    },
+    {
+     "name": "Docz",
+     "aliases": [
+      "docz"
+     ]
+    },
+    {
+     "name": "SassDoc",
+     "aliases": [
+      "sassdoc"
+     ]
+    },
+    {
+     "name": "YUIDoc",
+     "aliases": [
+      "yui doc"
+     ]
+    },
+    {
+     "name": "Dgeni",
+     "aliases": [
+      "dgeni"
+     ]
+    },
+    {
+     "name": "jsdoc-to-markdown",
+     "aliases": [
+      "jsdoc2md"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/documentation-generator",
+     "path": "",
+     "why": "topic listing dominated by web tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.npmjs.com/search?q=keywords:documentation-generator",
+     "path": "",
+     "why": "npm keyword listing"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "may carry a documentation tools section"
+    }
+   ]
+  },
+  {
+   "kind": "Apple, mobile and JVM-successor platform generators",
+   "why": "They ship with Xcode, Homebrew, CocoaPods, Gradle or pub.dev, not in Linux distro doc categories.",
+   "answers": [
+    {
+     "name": "DocC",
+     "aliases": [
+      "swift-docc",
+      "apple docc"
+     ]
+    },
+    {
+     "name": "Jazzy",
+     "aliases": [
+      "realm jazzy"
+     ]
+    },
+    {
+     "name": "HeaderDoc",
+     "aliases": [
+      "headerdoc2html"
+     ]
+    },
+    {
+     "name": "appledoc",
+     "aliases": [
+      "apple doc"
+     ]
+    },
+    {
+     "name": "swift-doc",
+     "aliases": [
+      "swiftdoc"
+     ]
+    },
+    {
+     "name": "Dokka",
+     "aliases": [
+      "kotlin dokka"
+     ]
+    },
+    {
+     "name": "dartdoc",
+     "aliases": [
+      "dart doc"
+     ]
+    },
+    {
+     "name": "Groovydoc",
+     "aliases": [
+      "groovy doc"
+     ]
+    },
+    {
+     "name": "AutoGSDoc",
+     "aliases": [
+      "autogsdoc",
+      "gnustep autogsdoc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "Swift tool list that may include documentation tools"
+    },
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "iOS list with documentation tooling"
+    },
+    {
+     "kind": "github",
+     "ref": "KotlinBy/awesome-kotlin",
+     "path": "README.md",
+     "why": "Kotlin tool list"
+    }
+   ]
+  },
+  {
+   "kind": "Recent docs-site frameworks",
+   "why": "They appeared in the 2020s as npm, PyPI or Cargo projects, after the Wikipedia category and the openSUSE Leap snapshots settled.",
+   "answers": [
+    {
+     "name": "Nextra",
+     "aliases": [
+      "nextra docs"
+     ]
+    },
+    {
+     "name": "Fumadocs",
+     "aliases": [
+      "fuma docs"
+     ]
+    },
+    {
+     "name": "Zensical",
+     "aliases": [
+      "zensical"
+     ]
+    },
+    {
+     "name": "Docus",
+     "aliases": [
+      "nuxt docus"
+     ]
+    },
+    {
+     "name": "Dumi",
+     "aliases": [
+      "umijs dumi"
+     ]
+    },
+    {
+     "name": "Vocs",
+     "aliases": [
+      "vocs"
+     ]
+    },
+    {
+     "name": "Retype",
+     "aliases": [
+      "retypeapp"
+     ]
+    },
+    {
+     "name": "Quarkdown",
+     "aliases": [
+      "quarkdown"
+     ]
+    },
+    {
+     "name": "Doctave",
+     "aliases": [
+      "doctave cli"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/documentation-site",
+     "path": "",
+     "why": "topic listing of docs-site builders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://jamstack.org/generators/",
+     "path": "",
+     "why": "generator directory that includes docs-focused builders"
+    }
+   ]
+  },
+  {
+   "kind": "Literate-style and annotated-source generators",
+   "why": "They are small per-language ports of one idea, usually filed under literate programming rather than documentation generators.",
+   "answers": [
+    {
+     "name": "Docco",
+     "aliases": [
+      "docco"
+     ]
+    },
+    {
+     "name": "Pycco",
+     "aliases": [
+      "pycco"
+     ]
+    },
+    {
+     "name": "Rocco",
+     "aliases": [
+      "rocco"
+     ]
+    },
+    {
+     "name": "Groc",
+     "aliases": [
+      "groc"
+     ]
+    },
+    {
+     "name": "Marginalia",
+     "aliases": [
+      "clojure marginalia"
+     ]
+    },
+    {
+     "name": "Shocco",
+     "aliases": [
+      "shocco"
+     ]
+    },
+    {
+     "name": "Literate.jl",
+     "aliases": [
+      "Literate"
+     ]
+    },
+    {
+     "name": "Sphinx-Gallery",
+     "aliases": [
+      "sphinx gallery"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ashkenas.com/docco/",
+     "path": "",
+     "why": "Docco page names its ports in other languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Literate programming",
+     "path": "",
+     "why": "category for the parent idea"
+    }
+   ]
+  },
+  {
+   "kind": "Database, infrastructure and shell-script documenters",
+   "why": "Their input is a schema, Terraform module, Helm chart or script, so they are catalogued under database or DevOps tooling.",
+   "answers": [
+    {
+     "name": "SchemaSpy",
+     "aliases": [
+      "schema spy"
+     ]
+    },
+    {
+     "name": "tbls",
+     "aliases": [
+      "tbls"
+     ]
+    },
+    {
+     "name": "terraform-docs",
+     "aliases": [
+      "terraform docs",
+      "tfdocs"
+     ]
+    },
+    {
+     "name": "helm-docs",
+     "aliases": [
+      "helm docs"
+     ]
+    },
+    {
+     "name": "shdoc",
+     "aliases": [
+      "shdoc"
+     ]
+    },
+    {
+     "name": "protoc-gen-doc",
+     "aliases": [
+      "protobuf doc generator"
+     ]
+    },
+    {
+     "name": "postgresql_autodoc",
+     "aliases": [
+      "postgresql autodoc"
+     ]
+    },
+    {
+     "name": "ansible-doctor",
+     "aliases": [
+      "ansible doctor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "shuaibiyy/awesome-tf",
+     "path": "README.md",
+     "why": "Terraform tool list including doc tools"
+    },
+    {
+     "kind": "github",
+     "ref": "dhamaniasad/awesome-postgres",
+     "path": "README.md",
+     "why": "Postgres list with schema documentation tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/documentation-tool",
+     "path": "",
+     "why": "cross-domain topic listing"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and proprietary Windows-era documentation tools",
+   "why": "Closed-source licences keep them out of distro repositories, the free-software category and the open source trees.",
+   "answers": [
+    {
+     "name": "Doc-O-Matic",
+     "aliases": [
+      "docomatic",
+      "doc o matic"
+     ]
+    },
+    {
+     "name": "GhostDoc",
+     "aliases": [
+      "ghost doc"
+     ]
+    },
+    {
+     "name": "Document! X",
+     "aliases": [
+      "Document X",
+      "documentx"
+     ]
+    },
+    {
+     "name": "VSdocman",
+     "aliases": [
+      "vs docman"
+     ]
+    },
+    {
+     "name": "Imagix 4D",
+     "aliases": [
+      "imagix"
+     ]
+    },
+    {
+     "name": "HelpNDoc",
+     "aliases": [
+      "help n doc"
+     ]
+    },
+    {
+     "name": "Help & Manual",
+     "aliases": [
+      "help and manual"
+     ]
+    },
+    {
+     "name": "MadCap Flare",
+     "aliases": [
+      "flare"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
+     "path": "",
+     "why": "licence column includes proprietary tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_help_authoring_tools",
+     "path": "",
+     "why": "enumerates commercial help builders"
+    }
+   ]
+  }
+ ]
+}

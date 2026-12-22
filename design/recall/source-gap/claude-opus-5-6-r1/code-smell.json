@@ -1,0 +1,580 @@
+{
+ "cid": "code-smell",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SQL and database design antipatterns",
+   "why": "The sources cover object-oriented code, general anti-patterns and xUnit tests, not schema or query smells such as those in Karwin's SQL Antipatterns.",
+   "answers": [
+    {
+     "name": "Jaywalking",
+     "aliases": [
+      "Comma-Separated List Column",
+      "Multi-Valued Attribute"
+     ]
+    },
+    {
+     "name": "Naive Trees",
+     "aliases": [
+      "Naive Tree",
+      "Adjacency List Antipattern"
+     ]
+    },
+    {
+     "name": "Entity-Attribute-Value",
+     "aliases": [
+      "EAV",
+      "Open Schema"
+     ]
+    },
+    {
+     "name": "Polymorphic Associations",
+     "aliases": [
+      "Polymorphic Association",
+      "Promiscuous Association"
+     ]
+    },
+    {
+     "name": "Multicolumn Attributes",
+     "aliases": [
+      "Multi-Column Attributes"
+     ]
+    },
+    {
+     "name": "Metadata Tribbles",
+     "aliases": []
+    },
+    {
+     "name": "Keyless Entry",
+     "aliases": [
+      "Missing Foreign Keys"
+     ]
+    },
+    {
+     "name": "Index Shotgun",
+     "aliases": []
+    },
+    {
+     "name": "Spaghetti Query",
+     "aliases": []
+    },
+    {
+     "name": "Implicit Columns",
+     "aliases": [
+      "SELECT *",
+      "Select Star"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jarulraj/sqlcheck",
+     "path": "README.md",
+     "why": "SQL anti-pattern detector that lists its patterns"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pragprog.com/titles/bksap1/sql-antipatterns-volume-1/",
+     "path": "",
+     "why": "Karwin's book page, chapters named per antipattern"
+    }
+   ]
+  },
+  {
+   "kind": "Test smells beyond the xUnit Patterns book",
+   "why": "The only test source is Meszaros's list, so later research catalogues and the folk TDD anti-pattern list are absent.",
+   "answers": [
+    {
+     "name": "Sleepy Test",
+     "aliases": [
+      "Sleeping Test"
+     ]
+    },
+    {
+     "name": "Empty Test",
+     "aliases": []
+    },
+    {
+     "name": "Ignored Test",
+     "aliases": [
+      "Skipped Test",
+      "Disabled Test"
+     ]
+    },
+    {
+     "name": "Redundant Assertion",
+     "aliases": []
+    },
+    {
+     "name": "Redundant Print",
+     "aliases": [
+      "Print Statement in Test"
+     ]
+    },
+    {
+     "name": "Constructor Initialization",
+     "aliases": []
+    },
+    {
+     "name": "The Liar",
+     "aliases": [
+      "Liar"
+     ]
+    },
+    {
+     "name": "Excessive Setup",
+     "aliases": [
+      "The Mother Hen"
+     ]
+    },
+    {
+     "name": "The Mockery",
+     "aliases": [
+      "Mockery",
+      "Excessive Mocking"
+     ]
+    },
+    {
+     "name": "The Local Hero",
+     "aliases": [
+      "Local Hero"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://testsmells.org/pages/testsmells.html",
+     "path": "",
+     "why": "Catalogue of unit test smells with definitions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://stackoverflow.com/questions/333682/unit-testing-anti-patterns-catalogue",
+     "path": "",
+     "why": "Community catalogue of the folk TDD anti-patterns"
+    }
+   ]
+  },
+  {
+   "kind": "AntiPatterns book development and architecture entries",
+   "why": "Wikipedia's category lists only anti-patterns with their own article, so most names from the 1998 Brown et al. book are missing.",
+   "answers": [
+    {
+     "name": "Poltergeists",
+     "aliases": [
+      "Poltergeist",
+      "Gypsy Wagon"
+     ]
+    },
+    {
+     "name": "Functional Decomposition",
+     "aliases": [
+      "No Object-Oriented AntiPattern"
+     ]
+    },
+    {
+     "name": "Swiss Army Knife",
+     "aliases": [
+      "Kitchen Sink"
+     ]
+    },
+    {
+     "name": "Stovepipe System",
+     "aliases": [
+      "Stovepipe"
+     ]
+    },
+    {
+     "name": "Stovepipe Enterprise",
+     "aliases": [
+      "Islands of Automation"
+     ]
+    },
+    {
+     "name": "Input Kludge",
+     "aliases": []
+    },
+    {
+     "name": "Walking through a Minefield",
+     "aliases": [
+      "Walking Through a Mine Field"
+     ]
+    },
+    {
+     "name": "Continuous Obsolescence",
+     "aliases": []
+    },
+    {
+     "name": "Ambiguous Viewpoint",
+     "aliases": []
+    },
+    {
+     "name": "Jumble",
+     "aliases": [
+      "The Jumble"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sourcemaking.com/antipatterns/software-development-antipatterns",
+     "path": "",
+     "why": "Lists the book's development antipatterns"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sourcemaking.com/antipatterns/software-architecture-antipatterns",
+     "path": "",
+     "why": "Lists the book's architecture antipatterns"
+    }
+   ]
+  },
+  {
+   "kind": "Folk programmer-slang smells",
+   "why": "These names spread through blogs and forums, so they have no Wikipedia article and no entry in a formal catalogue.",
+   "answers": [
+    {
+     "name": "Stringly Typed",
+     "aliases": [
+      "Stringly-Typed Code"
+     ]
+    },
+    {
+     "name": "Yoda Conditions",
+     "aliases": [
+      "Yoda Condition",
+      "Yoda Notation"
+     ]
+    },
+    {
+     "name": "Pokémon Exception Handling",
+     "aliases": [
+      "Pokemon Exception Handling",
+      "Gotta Catch 'Em All"
+     ]
+    },
+    {
+     "name": "Smurf Naming Convention",
+     "aliases": [
+      "Smurf Naming"
+     ]
+    },
+    {
+     "name": "Baklava Code",
+     "aliases": [
+      "Too Many Layers"
+     ]
+    },
+    {
+     "name": "Lasagna Code",
+     "aliases": [
+      "Lasagne Code"
+     ]
+    },
+    {
+     "name": "Ravioli Code",
+     "aliases": []
+    },
+    {
+     "name": "Hydra Code",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://blog.codinghorror.com/new-programming-jargon/",
+     "path": "",
+     "why": "List of programmer slang that includes many smell names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Spaghetti_code",
+     "path": "",
+     "why": "Describes the pasta-named variants in its body"
+    }
+   ]
+  },
+  {
+   "kind": "Architecture and microservice smells",
+   "why": "The sources work at class, method and test level, while these smells concern components and services and mostly come from recent papers.",
+   "answers": [
+    {
+     "name": "Distributed Monolith",
+     "aliases": [
+      "Microservice Monolith"
+     ]
+    },
+    {
+     "name": "Cyclic Dependency",
+     "aliases": [
+      "Circular Dependency",
+      "Cyclic Dependencies"
+     ]
+    },
+    {
+     "name": "Hub-Like Dependency",
+     "aliases": [
+      "Hublike Dependency"
+     ]
+    },
+    {
+     "name": "Unstable Dependency",
+     "aliases": [
+      "Unstable Dependencies"
+     ]
+    },
+    {
+     "name": "God Component",
+     "aliases": []
+    },
+    {
+     "name": "Shared Persistence",
+     "aliases": [
+      "Shared Database"
+     ]
+    },
+    {
+     "name": "Nanoservice",
+     "aliases": [
+      "Nanoservices",
+      "Nano Service"
+     ]
+    },
+    {
+     "name": "Wrong Cuts",
+     "aliases": [
+      "Wrong Cut"
+     ]
+    },
+    {
+     "name": "Hard-Coded Endpoints",
+     "aliases": [
+      "Hardcoded Endpoints"
+     ]
+    },
+    {
+     "name": "Scattered Functionality",
+     "aliases": [
+      "Scattered Parasitic Functionality"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tusharma.in/smells/",
+     "path": "",
+     "why": "Smell taxonomy with an architecture section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/1908.04101",
+     "path": "",
+     "why": "Possible microservices anti-patterns taxonomy paper; check the ID"
+    }
+   ]
+  },
+  {
+   "kind": "Design smells by violated principle",
+   "why": "The Suryanarayana, Samarthyam and Sharma catalogue uses its own abstraction, encapsulation, modularization and hierarchy names, which Fowler-derived lists omit.",
+   "answers": [
+    {
+     "name": "Missing Abstraction",
+     "aliases": []
+    },
+    {
+     "name": "Imperative Abstraction",
+     "aliases": []
+    },
+    {
+     "name": "Multifaceted Abstraction",
+     "aliases": []
+    },
+    {
+     "name": "Unutilized Abstraction",
+     "aliases": [
+      "Unused Abstraction"
+     ]
+    },
+    {
+     "name": "Deficient Encapsulation",
+     "aliases": []
+    },
+    {
+     "name": "Leaky Encapsulation",
+     "aliases": []
+    },
+    {
+     "name": "Broken Modularization",
+     "aliases": []
+    },
+    {
+     "name": "Insufficient Modularization",
+     "aliases": []
+    },
+    {
+     "name": "Rebellious Hierarchy",
+     "aliases": []
+    },
+    {
+     "name": "Cyclic Hierarchy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tusharma.in/smells/",
+     "path": "",
+     "why": "Taxonomy by an author of the design smells book"
+    },
+    {
+     "kind": "github",
+     "ref": "tushartushar/DesigniteJava",
+     "path": "README.md",
+     "why": "Detector that lists its supported design smells"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud and performance antipatterns",
+   "why": "These are published in vendor guidance and performance-engineering papers about runtime and I/O design, not in refactoring catalogues.",
+   "answers": [
+    {
+     "name": "Chatty I/O",
+     "aliases": [
+      "Chatty IO",
+      "Chatty Interface"
+     ]
+    },
+    {
+     "name": "Busy Database",
+     "aliases": []
+    },
+    {
+     "name": "Busy Front End",
+     "aliases": [
+      "Busy Frontend"
+     ]
+    },
+    {
+     "name": "Extraneous Fetching",
+     "aliases": [
+      "Overfetching",
+      "Over-fetching"
+     ]
+    },
+    {
+     "name": "Improper Instantiation",
+     "aliases": []
+    },
+    {
+     "name": "Monolithic Persistence",
+     "aliases": []
+    },
+    {
+     "name": "No Caching",
+     "aliases": [
+      "Missing Caching"
+     ]
+    },
+    {
+     "name": "Retry Storm",
+     "aliases": [
+      "Retry Storms"
+     ]
+    },
+    {
+     "name": "Synchronous I/O",
+     "aliases": [
+      "Synchronous IO",
+      "Blocking I/O"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/architecture-center",
+     "path": "docs/antipatterns",
+     "why": "One directory per performance antipattern"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+     "path": "",
+     "why": "Index page listing the antipatterns"
+    }
+   ]
+  },
+  {
+   "kind": "Front-end smells in JavaScript, React, HTML and CSS",
+   "why": "The sources assume Java-style classes, so markup, stylesheet, callback and component smells do not appear.",
+   "answers": [
+    {
+     "name": "Callback Hell",
+     "aliases": [
+      "Pyramid of Doom"
+     ]
+    },
+    {
+     "name": "Prop Drilling",
+     "aliases": [
+      "Props Drilling"
+     ]
+    },
+    {
+     "name": "Div Soup",
+     "aliases": [
+      "Divitis"
+     ]
+    },
+    {
+     "name": "Classitis",
+     "aliases": []
+    },
+    {
+     "name": "Tag Soup",
+     "aliases": []
+    },
+    {
+     "name": "Undoing Styles",
+     "aliases": [
+      "Undoing CSS"
+     ]
+    },
+    {
+     "name": "Overqualified Selectors",
+     "aliases": [
+      "Qualified Selectors"
+     ]
+    },
+    {
+     "name": "Specificity Wars",
+     "aliases": [
+      "Specificity War"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://csswizardry.com/2012/11/code-smells-in-css/",
+     "path": "",
+     "why": "Enumerates CSS code smells"
+    },
+    {
+     "kind": "url",
+     "ref": "http://callbackhell.com/",
+     "path": "",
+     "why": "Reference page for callback hell"
+    }
+   ]
+  }
+ ]
+}

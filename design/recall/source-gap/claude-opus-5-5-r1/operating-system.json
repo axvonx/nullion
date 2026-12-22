@@ -1,0 +1,511 @@
+{
+ "cid": "operating-system",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Embedded and real-time operating systems",
+   "why": "The sources are categories for Unix variants, mobile and microkernels plus a general list that favours desktop and server families, so most small RTOSes for microcontrollers and IoT boards are missing.",
+   "answers": [
+    {
+     "name": "FreeRTOS",
+     "aliases": [
+      "Amazon FreeRTOS"
+     ]
+    },
+    {
+     "name": "Zephyr",
+     "aliases": [
+      "Zephyr RTOS",
+      "Zephyr OS"
+     ]
+    },
+    {
+     "name": "ThreadX",
+     "aliases": [
+      "Azure RTOS",
+      "Eclipse ThreadX"
+     ]
+    },
+    {
+     "name": "RIOT",
+     "aliases": [
+      "RIOT OS"
+     ]
+    },
+    {
+     "name": "Contiki",
+     "aliases": [
+      "Contiki OS",
+      "Contiki-NG"
+     ]
+    },
+    {
+     "name": "NuttX",
+     "aliases": [
+      "Apache NuttX"
+     ]
+    },
+    {
+     "name": "ChibiOS/RT",
+     "aliases": [
+      "ChibiOS"
+     ]
+    },
+    {
+     "name": "µC/OS",
+     "aliases": [
+      "uC/OS",
+      "MicroC/OS",
+      "uC/OS-II",
+      "Micrium OS"
+     ]
+    },
+    {
+     "name": "RTEMS",
+     "aliases": []
+    },
+    {
+     "name": "TinyOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time operating systems",
+     "path": "",
+     "why": "enumerates RTOSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded operating systems",
+     "path": "",
+     "why": "enumerates embedded OSes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems",
+     "path": "",
+     "why": "table of RTOS names"
+    }
+   ]
+  },
+  {
+   "kind": "Hobby and amateur OS projects",
+   "why": "Hobby kernels rarely get Wikipedia articles or category tags, so a curated wiki list and three categories leave out most of them.",
+   "answers": [
+    {
+     "name": "SerenityOS",
+     "aliases": [
+      "Serenity"
+     ]
+    },
+    {
+     "name": "ToaruOS",
+     "aliases": [
+      "Toaru"
+     ]
+    },
+    {
+     "name": "KolibriOS",
+     "aliases": [
+      "Kolibri"
+     ]
+    },
+    {
+     "name": "MenuetOS",
+     "aliases": [
+      "Menuet"
+     ]
+    },
+    {
+     "name": "Visopsys",
+     "aliases": []
+    },
+    {
+     "name": "skiftOS",
+     "aliases": [
+      "skift"
+     ]
+    },
+    {
+     "name": "Managarm",
+     "aliases": []
+    },
+    {
+     "name": "SkyOS",
+     "aliases": []
+    },
+    {
+     "name": "Sortix",
+     "aliases": []
+    },
+    {
+     "name": "Essence",
+     "aliases": [
+      "Essence OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/Projects",
+     "path": "",
+     "why": "OSDev community project list"
+    },
+    {
+     "kind": "github",
+     "ref": "jubalh/awesome-os",
+     "path": "README.md",
+     "why": "curated open-source OS list"
+    }
+   ]
+  },
+  {
+   "kind": "Minicomputer and mainframe vendor OSes",
+   "why": "The categories are Unix-, mobile- and microkernel-centric, and the general list covers proprietary minicomputer and mainframe systems from many vendors only thinly.",
+   "answers": [
+    {
+     "name": "AOS/VS",
+     "aliases": [
+      "AOS"
+     ]
+    },
+    {
+     "name": "RDOS",
+     "aliases": []
+    },
+    {
+     "name": "PRIMOS",
+     "aliases": []
+    },
+    {
+     "name": "Burroughs MCP",
+     "aliases": [
+      "MCP",
+      "Master Control Program"
+     ]
+    },
+    {
+     "name": "GECOS",
+     "aliases": [
+      "GCOS"
+     ]
+    },
+    {
+     "name": "EXEC 8",
+     "aliases": [
+      "OS 2200",
+      "OS 1100"
+     ]
+    },
+    {
+     "name": "NOS",
+     "aliases": [
+      "CDC NOS",
+      "Network Operating System"
+     ]
+    },
+    {
+     "name": "Kronos",
+     "aliases": [
+      "CDC Kronos"
+     ]
+    },
+    {
+     "name": "MPE",
+     "aliases": [
+      "MPE/iX",
+      "Multi-Programming Executive"
+     ]
+    },
+    {
+     "name": "Pick",
+     "aliases": [
+      "Pick operating system"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Time-sharing operating systems",
+     "path": "",
+     "why": "enumerates timesharing OSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe operating systems",
+     "path": "",
+     "why": "enumerates IBM mainframe OSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued operating systems",
+     "path": "",
+     "why": "covers historical vendor OSes"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit home computer and disk operating systems",
+   "why": "Home-computer DOSes are mostly redirects or small articles that are neither Unix variants nor mobile, so the current sources mostly miss them.",
+   "answers": [
+    {
+     "name": "TRSDOS",
+     "aliases": [
+      "TRS-DOS"
+     ]
+    },
+    {
+     "name": "NewDos/80",
+     "aliases": [
+      "NEWDOS"
+     ]
+    },
+    {
+     "name": "LDOS",
+     "aliases": []
+    },
+    {
+     "name": "ProDOS",
+     "aliases": []
+    },
+    {
+     "name": "Apple DOS",
+     "aliases": []
+    },
+    {
+     "name": "Atari DOS",
+     "aliases": []
+    },
+    {
+     "name": "SpartaDOS",
+     "aliases": [
+      "SpartaDOS X"
+     ]
+    },
+    {
+     "name": "FLEX",
+     "aliases": [
+      "TSC FLEX"
+     ]
+    },
+    {
+     "name": "MSX-DOS",
+     "aliases": []
+    },
+    {
+     "name": "SymbOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk operating systems",
+     "path": "",
+     "why": "enumerates DOS-type systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hobbyist operating systems",
+     "path": "",
+     "why": "retro and hobbyist OS articles"
+    }
+   ]
+  },
+  {
+   "kind": "Rust-era and recent research kernels",
+   "why": "Recent projects (2020s) have few or no Wikipedia articles yet, so wiki-derived lists lag behind them.",
+   "answers": [
+    {
+     "name": "Theseus",
+     "aliases": [
+      "Theseus OS"
+     ]
+    },
+    {
+     "name": "Tock",
+     "aliases": [
+      "Tock OS"
+     ]
+    },
+    {
+     "name": "Hubris",
+     "aliases": []
+    },
+    {
+     "name": "Asterinas",
+     "aliases": []
+    },
+    {
+     "name": "Ironclad",
+     "aliases": []
+    },
+    {
+     "name": "Kerla",
+     "aliases": []
+    },
+    {
+     "name": "Twizzler",
+     "aliases": []
+    },
+    {
+     "name": "Hermit",
+     "aliases": [
+      "HermitCore",
+      "RustyHermit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flosse/rust-os-comparison",
+     "path": "README.md",
+     "why": "lists Rust OS projects"
+    },
+    {
+     "kind": "github",
+     "ref": "jubalh/awesome-os",
+     "path": "README.md",
+     "why": "includes recent research kernels"
+    }
+   ]
+  },
+  {
+   "kind": "Unikernels and library operating systems",
+   "why": "Unikernels sit between OS and runtime and are not filed under Unix variants, mobile or microkernels.",
+   "answers": [
+    {
+     "name": "MirageOS",
+     "aliases": [
+      "Mirage"
+     ]
+    },
+    {
+     "name": "IncludeOS",
+     "aliases": []
+    },
+    {
+     "name": "Unikraft",
+     "aliases": []
+    },
+    {
+     "name": "OSv",
+     "aliases": []
+    },
+    {
+     "name": "Nanos",
+     "aliases": [
+      "NanoVMs Nanos"
+     ]
+    },
+    {
+     "name": "ClickOS",
+     "aliases": []
+    },
+    {
+     "name": "Rumprun",
+     "aliases": [
+      "rump kernel"
+     ]
+    },
+    {
+     "name": "Drawbridge",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cetic/unikernels",
+     "path": "README.md",
+     "why": "enumerates unikernel projects"
+    },
+    {
+     "kind": "url",
+     "ref": "http://unikernel.org/projects/",
+     "path": "",
+     "why": "unikernel project directory"
+    }
+   ]
+  },
+  {
+   "kind": "Console, TV and wearable device OSes",
+   "why": "Device-specific system software for consoles, TVs and watches is neither mobile-categorised nor Unix-categorised and is usually named only inside product articles.",
+   "answers": [
+    {
+     "name": "watchOS",
+     "aliases": []
+    },
+    {
+     "name": "tvOS",
+     "aliases": []
+    },
+    {
+     "name": "visionOS",
+     "aliases": []
+    },
+    {
+     "name": "Horizon",
+     "aliases": [
+      "Nintendo Switch system software",
+      "Horizon OS"
+     ]
+    },
+    {
+     "name": "Orbis OS",
+     "aliases": [
+      "PlayStation 4 system software"
+     ]
+    },
+    {
+     "name": "Roku OS",
+     "aliases": []
+    },
+    {
+     "name": "Pebble OS",
+     "aliases": [
+      "PebbleOS"
+     ]
+    },
+    {
+     "name": "LiteOS",
+     "aliases": [
+      "Huawei LiteOS"
+     ]
+    },
+    {
+     "name": "Wear OS",
+     "aliases": [
+      "Android Wear"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Game console operating systems",
+     "path": "",
+     "why": "enumerates console OSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart TV",
+     "path": "",
+     "why": "TV platform OS articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded operating systems",
+     "path": "",
+     "why": "device OSes"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "guess": "alloc-dealloc mismatch",
+  "member": true,
+  "unsure": false,
+  "name": "alloc-dealloc mismatch",
+  "tier": "race",
+  "why": "Mismatched allocation and deallocation routines is a named memory-management defect class (CWE-762, Clang's mismatched-deallocator checks)."
+ },
+ {
+  "guess": "signed integer overflow",
+  "member": true,
+  "unsure": false,
+  "name": "signed integer overflow",
+  "tier": "leak",
+  "why": "A named arithmetic defect class (CWE-190) with undefined behaviour in C and C++."
+ },
+ {
+  "guess": "misaligned pointer",
+  "member": true,
+  "unsure": false,
+  "name": "misaligned pointer",
+  "tier": "race",
+  "why": "A named memory-access defect where a pointer violates its type's alignment requirement, documented in C and CERT guidance."
+ },
+ {
+  "guess": "static initialization order fiasco",
+  "member": true,
+  "unsure": false,
+  "name": "static initialization order fiasco",
+  "tier": "heisenbug",
+  "why": "A named C++ defect class described in the C++ FAQ and Stroustrup's writings."
+ },
+ {
+  "guess": "obi-wan error",
+  "member": false,
+  "unsure": true,
+  "name": "obi-wan error",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as an established named defect kind, so it goes to review."
+ },
+ {
+  "guess": "secondary damage",
+  "member": false,
+  "unsure": true,
+  "name": "secondary damage",
+  "tier": "heisenbug",
+  "why": "I cannot place this as a named software defect kind, so it goes to review."
+ },
+ {
+  "guess": "floating-point comparison",
+  "member": false,
+  "unsure": false,
+  "name": "floating-point comparison",
+  "tier": "race",
+  "why": "This describes a pitfall topic rather than a single named defect kind."
+ },
+ {
+  "guess": "integer truncation",
+  "member": true,
+  "unsure": false,
+  "name": "integer truncation",
+  "tier": "race",
+  "why": "A named numeric defect class (CWE-197, numeric truncation error)."
+ },
+ {
+  "guess": "NaN propagation",
+  "member": false,
+  "unsure": false,
+  "name": "NaN propagation",
+  "tier": "race",
+  "why": "This names a behaviour or symptom of NaN values rather than a named defect kind."
+ },
+ {
+  "guess": "double encoding",
+  "member": false,
+  "unsure": true,
+  "name": "double encoding",
+  "tier": "race",
+  "why": "Mainly a named attack or bypass technique; whether it is a defect kind is unclear, so it goes to review."
+ },
+ {
+  "guess": "N+1 query",
+  "member": false,
+  "unsure": false,
+  "name": "N+1 query",
+  "tier": "npe",
+  "why": "This is a named performance anti-pattern, which falls under the out-of-scope code-smell and practice terms."
+ },
+ {
+  "guess": "stale closure",
+  "member": true,
+  "unsure": false,
+  "name": "stale closure",
+  "tier": "race",
+  "why": "A named defect pattern in JavaScript and React where a closure captures outdated values."
+ },
+ {
+  "guess": "hydration mismatch",
+  "member": false,
+  "unsure": false,
+  "name": "hydration mismatch",
+  "tier": "race",
+  "why": "This is essentially a React error message and symptom, which is out of scope."
+ },
+ {
+  "guess": "cache stampede",
+  "member": true,
+  "unsure": false,
+  "name": "cache stampede",
+  "tier": "race",
+  "why": "A named concurrency failure pattern where many requests hit an expired cache key at once (also called dogpiling)."
+ },
+ {
+  "guess": "dirty read",
+  "member": true,
+  "unsure": false,
+  "name": "dirty read",
+  "tier": "race",
+  "why": "A named isolation anomaly defined in the ANSI SQL standard."
+ },
+ {
+  "guess": "write skew",
+  "member": true,
+  "unsure": false,
+  "name": "write skew",
+  "tier": "heisenbug",
+  "why": "A named snapshot-isolation anomaly from Berenson et al.'s paper on isolation levels."
+ },
+ {
+  "guess": "phantom read",
+  "member": true,
+  "unsure": false,
+  "name": "phantom read",
+  "tier": "race",
+  "why": "A named isolation anomaly defined in the ANSI SQL standard."
+ },
+ {
+  "guess": "split brain",
+  "member": true,
+  "unsure": false,
+  "name": "split brain",
+  "tier": "race",
+  "why": "A named distributed-systems failure where partitioned nodes each act as the primary, documented widely in cluster literature."
+ },
+ {
+  "guess": "soft error",
+  "member": true,
+  "unsure": false,
+  "name": "soft error",
+  "tier": "leak",
+  "why": "A named transient hardware fault, such as a bit flip from radiation, in reliability literature."
+ },
+ {
+  "guess": "rowhammer",
+  "member": true,
+  "unsure": false,
+  "name": "Rowhammer",
+  "tier": "race",
+  "why": "A named DRAM disturbance error with a substantial research literature, from the 2014 Kim et al. paper."
+ },
+ {
+  "guess": "metastability",
+  "member": false,
+  "unsure": true,
+  "name": "metastability",
+  "tier": "heisenbug",
+  "why": "This is a named failure mode in hardware and systems literature, but I am not certain it counts as a defect kind here."
+ },
+ {
+  "guess": "stuck-at fault",
+  "member": true,
+  "unsure": false,
+  "name": "stuck-at fault",
+  "tier": "heisenbug",
+  "why": "A named hardware fault model in testing literature, listed as a defect kind under the scope's hardware-defect clause."
+ },
+ {
+  "guess": "glitch",
+  "member": false,
+  "unsure": false,
+  "name": "glitch",
+  "tier": "npe",
+  "why": "This is a generic informal word for any fault rather than a named defect kind."
+ },
+ {
+  "guess": "write hole",
+  "member": true,
+  "unsure": false,
+  "name": "write hole",
+  "tier": "heisenbug",
+  "why": "A named RAID and storage defect where a power loss leaves parity inconsistent with data."
+ }
+]

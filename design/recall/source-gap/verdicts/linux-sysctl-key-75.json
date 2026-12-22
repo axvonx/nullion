@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "dev.cdrom.check_media",
+  "member": true,
+  "unsure": false,
+  "name": "dev.cdrom.check_media",
+  "tier": "heisenbug",
+  "why": "A real CD-ROM driver sysctl under /proc/sys/dev/cdrom/ from drivers/cdrom/cdrom.c."
+ },
+ {
+  "guess": "dev.cdrom.info",
+  "member": true,
+  "unsure": false,
+  "name": "dev.cdrom.info",
+  "tier": "heisenbug",
+  "why": "A read-only CD-ROM driver status file under /proc/sys/dev/cdrom/ from drivers/cdrom/cdrom.c."
+ },
+ {
+  "guess": "dev.tty.legacy_tiocsti",
+  "member": true,
+  "unsure": false,
+  "name": "dev.tty.legacy_tiocsti",
+  "tier": "heisenbug",
+  "why": "A tty sysctl added in Linux 6.2 to control the legacy TIOCSTI ioctl, under /proc/sys/dev/tty/."
+ },
+ {
+  "guess": "dev.scsi.logging_level",
+  "member": true,
+  "unsure": false,
+  "name": "dev.scsi.logging_level",
+  "tier": "heisenbug",
+  "why": "A SCSI logging sysctl under /proc/sys/dev/scsi/ defined in the SCSI midlayer."
+ },
+ {
+  "guess": "dev.hpet.max-user-freq",
+  "member": true,
+  "unsure": false,
+  "name": "dev.hpet.max-user-freq",
+  "tier": "heisenbug",
+  "why": "An HPET driver sysctl under /proc/sys/dev/hpet/ that caps user timer frequency."
+ },
+ {
+  "guess": "dev.i915.perf_stream_paranoid",
+  "member": true,
+  "unsure": false,
+  "name": "dev.i915.perf_stream_paranoid",
+  "tier": "heisenbug",
+  "why": "An Intel i915 perf sysctl under /proc/sys/dev/i915/ from drivers/gpu/drm/i915/i915_perf.c."
+ },
+ {
+  "guess": "dev.i915.oa_max_sample_rate",
+  "member": true,
+  "unsure": false,
+  "name": "dev.i915.oa_max_sample_rate",
+  "tier": "heisenbug",
+  "why": "An Intel i915 OA sampling sysctl under /proc/sys/dev/i915/ from i915_perf.c."
+ },
+ {
+  "guess": "abi.sve_default_vector_length",
+  "member": true,
+  "unsure": false,
+  "name": "abi.sve_default_vector_length",
+  "tier": "heisenbug",
+  "why": "An arm64 SVE sysctl under /proc/sys/abi/, documented in the arm64 SVE kernel docs."
+ },
+ {
+  "guess": "abi.sme_default_vector_length",
+  "member": true,
+  "unsure": false,
+  "name": "abi.sme_default_vector_length",
+  "tier": "heisenbug",
+  "why": "An arm64 SME sysctl under /proc/sys/abi/, documented in the arm64 SME kernel docs."
+ },
+ {
+  "guess": "abi.cp15_barrier",
+  "member": true,
+  "unsure": false,
+  "name": "abi.cp15_barrier",
+  "tier": "heisenbug",
+  "why": "A deprecated-instruction emulation sysctl under /proc/sys/abi/ from arm64 armv8_deprecated.c."
+ },
+ {
+  "guess": "abi.swp",
+  "member": true,
+  "unsure": false,
+  "name": "abi.swp",
+  "tier": "heisenbug",
+  "why": "An ARM SWP-emulation sysctl under /proc/sys/abi/ from arch/arm/kernel/swp_emulate.c."
+ },
+ {
+  "guess": "abi.setend",
+  "member": true,
+  "unsure": false,
+  "name": "abi.setend",
+  "tier": "heisenbug",
+  "why": "An arm64 deprecated SETEND emulation sysctl under /proc/sys/abi/ from armv8_deprecated.c."
+ },
+ {
+  "guess": "abi.tagged_addr_disabled",
+  "member": false,
+  "unsure": true,
+  "name": "abi.tagged_addr_disabled",
+  "tier": "heisenbug",
+  "why": "I cannot confirm this key exists in any kernel or its docs, so it goes to review."
+ },
+ {
+  "guess": "abi.riscv_v_default_allow",
+  "member": true,
+  "unsure": false,
+  "name": "abi.riscv_v_default_allow",
+  "tier": "heisenbug",
+  "why": "A RISC-V vector-extension sysctl under /proc/sys/abi/, documented in the RISC-V vector kernel docs."
+ },
+ {
+  "guess": "vm.cmm_pages",
+  "member": true,
+  "unsure": false,
+  "name": "vm.cmm_pages",
+  "tier": "heisenbug",
+  "why": "An s390 cooperative memory management sysctl under /proc/sys/vm/ from arch/s390/mm/cmm.c."
+ },
+ {
+  "guess": "vm.cmm_timeout",
+  "member": true,
+  "unsure": false,
+  "name": "vm.cmm_timeout",
+  "tier": "heisenbug",
+  "why": "An s390 cooperative memory management sysctl under /proc/sys/vm/ from arch/s390/mm/cmm.c."
+ },
+ {
+  "guess": "kernel.keys.maxkeys",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.keys.maxkeys",
+  "tier": "race",
+  "why": "A kernel keyrings limit documented in Documentation/security/keys/core.rst."
+ },
+ {
+  "guess": "kernel.keys.root_maxbytes",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.keys.root_maxbytes",
+  "tier": "race",
+  "why": "A kernel keyrings quota documented in Documentation/security/keys/core.rst."
+ },
+ {
+  "guess": "kernel.keys.gc_delay",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.keys.gc_delay",
+  "tier": "race",
+  "why": "A kernel keyrings garbage-collection delay documented in Documentation/security/keys/core.rst."
+ },
+ {
+  "guess": "kernel.random.boot_id",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.random.boot_id",
+  "tier": "leak",
+  "why": "A random-subsystem sysctl listed in Documentation/admin-guide/sysctl/kernel.rst that holds a per-boot UUID."
+ },
+ {
+  "guess": "kernel.random.entropy_avail",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.random.entropy_avail",
+  "tier": "race",
+  "why": "A random-subsystem sysctl listed in Documentation/admin-guide/sysctl/kernel.rst that reports available entropy."
+ },
+ {
+  "guess": "kernel.random.uuid",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.random.uuid",
+  "tier": "race",
+  "why": "A random-subsystem sysctl listed in Documentation/admin-guide/sysctl/kernel.rst that yields a fresh UUID on each read."
+ },
+ {
+  "guess": "kernel.seccomp.actions_avail",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.seccomp.actions_avail",
+  "tier": "leak",
+  "why": "A seccomp sysctl under /proc/sys/kernel/seccomp/ listing supported filter actions, documented in the seccomp filter docs."
+ },
+ {
+  "guess": "kernel.seccomp.actions_logged",
+  "member": true,
+  "unsure": false,
+  "name": "kernel.seccomp.actions_logged",
+  "tier": "leak",
+  "why": "A seccomp sysctl under /proc/sys/kernel/seccomp/ listing actions that can be logged, documented in the seccomp filter docs."
+ },
+ {
+  "guess": "fs.mqueue.msgsize_max",
+  "member": true,
+  "unsure": false,
+  "name": "fs.mqueue.msgsize_max",
+  "tier": "race",
+  "why": "A POSIX message queue limit under /proc/sys/fs/mqueue/, documented in mq_overview(7) and the kernel's mqueue sysctl table."
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Promising-ARM",
+  "member": true,
+  "unsure": false,
+  "name": "Promising-ARM",
+  "tier": "race",
+  "why": "Promising semantics variant for ARM from Pichon-Pharabod and Sewell's PLDI 2019 line of work, a named relaxed-memory model."
+ },
+ {
+  "guess": "ORC11",
+  "member": false,
+  "unsure": true,
+  "name": "ORC11",
+  "tier": "heisenbug",
+  "why": "I recall an ORC11 name from the Lahav and Vafeiadis C11 SC-atomics line of work but cannot confirm it as a named model."
+ },
+ {
+  "guess": "x86-CC",
+  "member": false,
+  "unsure": true,
+  "name": "x86-CC",
+  "tier": "heisenbug",
+  "why": "I cannot confirm x86-CC as a named shared-memory model in the x86 literature."
+ },
+ {
+  "guess": "Flowing model",
+  "member": false,
+  "unsure": true,
+  "name": "Flowing model",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named memory consistency model."
+ },
+ {
+  "guess": "POP model",
+  "member": false,
+  "unsure": true,
+  "name": "POP model",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named memory consistency model."
+ },
+ {
+  "guess": "Strong release-acquire",
+  "member": true,
+  "unsure": false,
+  "name": "Strong release-acquire",
+  "tier": "race",
+  "why": "Strong release-acquire (SRA) is a named variant of release-acquire ordering from the Lahav and Vafeiadis line of C11 models."
+ },
+ {
+  "guess": "WeakestMO",
+  "member": false,
+  "unsure": true,
+  "name": "WeakestMO",
+  "tier": "heisenbug",
+  "why": "I recall WeakestMO as a memory-order semantics or tool name but cannot confirm it as a named model."
+ },
+ {
+  "guess": "C++20 memory model",
+  "member": true,
+  "unsure": false,
+  "name": "C++20 memory model",
+  "tier": "npe",
+  "why": "The C++ standard's memory model was revised for C++20 (P0668), and the revised model is commonly named as such."
+ },
+ {
+  "guess": "Remote scope promotion",
+  "member": false,
+  "unsure": false,
+  "name": "Remote scope promotion",
+  "tier": "race",
+  "why": "Remote-scope promotion is a synchronization mechanism for GPU scoped atomics, not a named consistency model."
+ },
+ {
+  "guess": "SYCL memory model",
+  "member": true,
+  "unsure": false,
+  "name": "SYCL memory model",
+  "tier": "race",
+  "why": "SYCL 2020 defines a named memory model for accelerators, based on the C++ memory model."
+ },
+ {
+  "guess": "local consistency",
+  "member": false,
+  "unsure": false,
+  "name": "local consistency",
+  "tier": "heisenbug",
+  "why": "This is a generic term, not a named memory consistency model in the literature."
+ },
+ {
+  "guess": "cache consistency",
+  "member": false,
+  "unsure": false,
+  "name": "cache consistency",
+  "tier": "heisenbug",
+  "why": "This describes per-location coherence, which is excluded by the scope's Out list."
+ },
+ {
+  "guess": "view-based consistency",
+  "member": false,
+  "unsure": true,
+  "name": "view-based consistency",
+  "tier": "heisenbug",
+  "why": "I cannot tell whether this is a named model in the literature or a generic description."
+ },
+ {
+  "guess": "DRFrlx",
+  "member": true,
+  "unsure": false,
+  "name": "DRFrlx",
+  "tier": "race",
+  "why": "DRFrlx is a named data-race-free model for C++-style relaxed atomics from the Adve and Sinclair line of work."
+ },
+ {
+  "guess": "local DRF",
+  "member": true,
+  "unsure": false,
+  "name": "Local DRF",
+  "tier": "race",
+  "why": "Local DRF is a named data-race-free guarantee and model from Dolan et al.'s work on bounding data races in OCaml."
+ },
+ {
+  "guess": "properly labeled",
+  "member": true,
+  "unsure": false,
+  "name": "Properly labeled (PL) model",
+  "tier": "race",
+  "why": "The properly labeled model is a named class of programs and ordering rules from Gharachorloo et al.'s release consistency work."
+ },
+ {
+  "guess": "PLpc",
+  "member": false,
+  "unsure": true,
+  "name": "PLpc",
+  "tier": "heisenbug",
+  "why": "I cannot confirm PLpc as a named model, though it may be a variant of properly labeled semantics."
+ },
+ {
+  "guess": "IBM System/370 memory model",
+  "member": true,
+  "unsure": false,
+  "name": "IBM System/370 memory model",
+  "tier": "race",
+  "why": "The System/370 memory model is a named IBM ordering model that the literature describes as TSO-like."
+ },
+ {
+  "guess": "Promising 2.0",
+  "member": true,
+  "unsure": false,
+  "name": "Promising 2.0",
+  "tier": "race",
+  "why": "Promising 2.0 is a named revised Promising semantics for C++ relaxed memory from Lee et al. (PLDI 2020)."
+ },
+ {
+  "guess": "Modular relaxed dependencies",
+  "member": false,
+  "unsure": true,
+  "name": "Modular relaxed dependencies",
+  "tier": "heisenbug",
+  "why": "I recall this as a relaxed-memory paper title but cannot confirm it as a named model."
+ },
+ {
+  "guess": "Pomsets with preconditions",
+  "member": false,
+  "unsure": true,
+  "name": "Pomsets with preconditions",
+  "tier": "heisenbug",
+  "why": "I recall a pomset-based memory semantics of this name but cannot confirm it as a named model."
+ },
+ {
+  "guess": "Chapel memory consistency model",
+  "member": true,
+  "unsure": false,
+  "name": "Chapel memory consistency model",
+  "tier": "race",
+  "why": "The Chapel language specification defines a named memory consistency model for its parallel constructs."
+ },
+ {
+  "guess": "OpenSHMEM memory model",
+  "member": true,
+  "unsure": false,
+  "name": "OpenSHMEM memory model",
+  "tier": "race",
+  "why": "The OpenSHMEM specification defines a named memory model for one-sided shared-memory operations."
+ },
+ {
+  "guess": "MPI RMA memory model",
+  "member": true,
+  "unsure": false,
+  "name": "MPI RMA memory model",
+  "tier": "race",
+  "why": "MPI-3 defines the named RMA memory model, with unified and separate variants, for one-sided communication."
+ },
+ {
+  "guess": "Titanium memory model",
+  "member": false,
+  "unsure": true,
+  "name": "Titanium memory model",
+  "tier": "heisenbug",
+  "why": "I recall a Titanium memory model from the PGAS literature but cannot confirm it as a named model."
+ }
+]

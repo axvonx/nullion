@@ -1,0 +1,90 @@
+[
+ {
+  "guess": "Chimp",
+  "member": false,
+  "unsure": false,
+  "name": "Chimp",
+  "tier": "",
+  "why": "Chimp is a floating-point compression scheme from a paper, not a store, and the scope admits compression schemes only as the core of a store."
+ },
+ {
+  "guess": "Sprintz",
+  "member": false,
+  "unsure": false,
+  "name": "Sprintz",
+  "tier": "",
+  "why": "Sprintz is a compression scheme for IoT sensor data, not a store, so it falls outside the scope's rule for compression schemes."
+ },
+ {
+  "guess": "tsdb",
+  "member": false,
+  "unsure": true,
+  "name": "tsdb",
+  "tier": "off-by-one",
+  "why": "This is an abbreviation of the generic term 'time-series database', though it could refer to Prometheus's TSDB, which is in scope."
+ },
+ {
+  "guess": "Amazon Managed Service for Prometheus",
+  "member": true,
+  "unsure": false,
+  "name": "Amazon Managed Service for Prometheus",
+  "tier": "race",
+  "why": "This is AWS's managed time-series metrics store, a managed cloud service in scope."
+ },
+ {
+  "guess": "Google Cloud Managed Service for Prometheus",
+  "member": true,
+  "unsure": false,
+  "name": "Google Cloud Managed Service for Prometheus",
+  "tier": "race",
+  "why": "This is Google's managed Prometheus-compatible metrics store, a managed cloud service in scope."
+ },
+ {
+  "guess": "Hosted Graphite",
+  "member": true,
+  "unsure": false,
+  "name": "Hosted Graphite",
+  "tier": "race",
+  "why": "This is a hosted service for Graphite metrics storage, a managed cloud service in scope."
+ },
+ {
+  "guess": "TempoDB",
+  "member": true,
+  "unsure": false,
+  "name": "TempoDB",
+  "tier": "heisenbug",
+  "why": "TempoDB was a commercial time-series database-as-a-service."
+ },
+ {
+  "guess": "MarketStore",
+  "member": true,
+  "unsure": false,
+  "name": "MarketStore",
+  "tier": "heisenbug",
+  "why": "MarketStore is an open-source time-series database for financial market data, originally from Alpaca."
+ },
+ {
+  "guess": "tstorage",
+  "member": true,
+  "unsure": false,
+  "name": "tstorage",
+  "tier": "heisenbug",
+  "why": "tstorage is an embedded Go time-series storage engine."
+ },
+ {
+  "guess": "FlashDB",
+  "member": true,
+  "unsure": false,
+  "name": "FlashDB",
+  "tier": "heisenbug",
+  "why": "FlashDB is an embedded database for flash memory with a time-series database mode."
+ },
+ {
+  "guess": "Oracle TimeSeries",
+  "member": false,
+  "unsure": true,
+  "name": "Oracle TimeSeries",
+  "tier": "race",
+  "why": "Oracle has time-series features, but I can't confirm a standalone named time-series store under this name."
+ }
+]

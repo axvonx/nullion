@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "stackprof",
+  "member": true,
+  "unsure": false,
+  "name": "StackProf",
+  "tier": "race",
+  "why": "Ruby sampling profiler, a named tool with public docs and a GitHub repository."
+ },
+ {
+  "guess": "XHProf",
+  "member": true,
+  "unsure": false,
+  "name": "XHProf",
+  "tier": "race",
+  "why": "PHP hierarchical profiler originally released by Facebook."
+ },
+ {
+  "guess": "0x",
+  "member": true,
+  "unsure": false,
+  "name": "0x",
+  "tier": "heisenbug",
+  "why": "Node.js flame graph profiling tool by David Mark Clements."
+ },
+ {
+  "guess": "honest-profiler",
+  "member": true,
+  "unsure": false,
+  "name": "honest-profiler",
+  "tier": "heisenbug",
+  "why": "Low-overhead sampling profiler for the JVM by Richard Warburton."
+ },
+ {
+  "guess": "ANTS Performance Profiler",
+  "member": true,
+  "unsure": false,
+  "name": "ANTS Performance Profiler",
+  "tier": "race",
+  "why": "Commercial .NET performance profiler sold by Red Gate."
+ },
+ {
+  "guess": "PerfView",
+  "member": true,
+  "unsure": false,
+  "name": "PerfView",
+  "tier": "race",
+  "why": "Microsoft's performance analysis tool for .NET and Windows, built on ETW sampling and tracing."
+ },
+ {
+  "guess": "mpiP",
+  "member": true,
+  "unsure": false,
+  "name": "mpiP",
+  "tier": "heisenbug",
+  "why": "Lightweight MPI profiling library from Lawrence Livermore National Laboratory."
+ },
+ {
+  "guess": "Caliper",
+  "member": true,
+  "unsure": false,
+  "name": "Caliper",
+  "tier": "race",
+  "why": "Performance analysis and annotation library from Lawrence Livermore National Laboratory."
+ },
+ {
+  "guess": "Open|SpeedShop",
+  "member": true,
+  "unsure": false,
+  "name": "OpenSpeedShop",
+  "tier": "heisenbug",
+  "why": "Open-source HPC performance analysis tool suite, descended from SGI's SpeedShop."
+ },
+ {
+  "guess": "DCPI",
+  "member": true,
+  "unsure": false,
+  "name": "DCPI",
+  "tier": "heisenbug",
+  "why": "Digital Continuous Profiling Infrastructure from DEC Systems Research, a sampling profiler using hardware counters."
+ },
+ {
+  "guess": "ATOM",
+  "member": false,
+  "unsure": true,
+  "name": "ATOM",
+  "tier": "heisenbug",
+  "why": "DEC binary instrumentation toolkit used to build profilers, but it is primarily an instrumentation framework, so membership is unclear."
+ },
+ {
+  "guess": "SpeedShop",
+  "member": true,
+  "unsure": false,
+  "name": "SpeedShop",
+  "tier": "heisenbug",
+  "why": "SGI's performance profiling suite, the predecessor of Open|SpeedShop."
+ },
+ {
+  "guess": "BoundsChecker",
+  "member": true,
+  "unsure": false,
+  "name": "BoundsChecker",
+  "tier": "race",
+  "why": "Compuware/NuMega memory and error checking tool that includes profiling features."
+ },
+ {
+  "guess": "Nsight Systems",
+  "member": true,
+  "unsure": false,
+  "name": "Nsight Systems",
+  "tier": "race",
+  "why": "NVIDIA's system-wide performance profiler for CPUs and GPUs."
+ },
+ {
+  "guess": "Radeon GPU Profiler",
+  "member": true,
+  "unsure": false,
+  "name": "Radeon GPU Profiler",
+  "tier": "heisenbug",
+  "why": "AMD's GPU performance profiler for DirectX, Vulkan and other APIs."
+ },
+ {
+  "guess": "PIX",
+  "member": true,
+  "unsure": false,
+  "name": "PIX",
+  "tier": "race",
+  "why": "Microsoft's Windows tool for GPU graphics debugging and performance profiling."
+ },
+ {
+  "guess": "Arm Streamline",
+  "member": true,
+  "unsure": false,
+  "name": "Arm Streamline",
+  "tier": "heisenbug",
+  "why": "Arm's sampling performance analyser using hardware counters."
+ },
+ {
+  "guess": "Optick",
+  "member": true,
+  "unsure": false,
+  "name": "Optick",
+  "tier": "heisenbug",
+  "why": "C++ frame profiler library for games by Vadim Slyusarev."
+ },
+ {
+  "guess": "Remotery",
+  "member": true,
+  "unsure": false,
+  "name": "Remotery",
+  "tier": "heisenbug",
+  "why": "Single-file C profiler with a web-based viewer, by Celtoys."
+ },
+ {
+  "guess": "microprofile",
+  "member": true,
+  "unsure": false,
+  "name": "MicroProfile",
+  "tier": "heisenbug",
+  "why": "Lightweight C/C++ profiler library by Jonas Meyer."
+ },
+ {
+  "guess": "easy_profiler",
+  "member": true,
+  "unsure": false,
+  "name": "easy_profiler",
+  "tier": "heisenbug",
+  "why": "Lightweight C++ hierarchical profiler with a GUI viewer, by Victor Zarubkin."
+ },
+ {
+  "guess": "Unreal Insights",
+  "member": true,
+  "unsure": false,
+  "name": "Unreal Insights",
+  "tier": "race",
+  "why": "Epic Games' tracing and profiling tool for Unreal Engine."
+ },
+ {
+  "guess": "Very Sleepy",
+  "member": true,
+  "unsure": false,
+  "name": "Very Sleepy",
+  "tier": "heisenbug",
+  "why": "Windows CPU sampling profiler by Richard Mitton."
+ },
+ {
+  "guess": "Google-Wide Profiling",
+  "member": true,
+  "unsure": false,
+  "name": "Google-Wide Profiling",
+  "tier": "heisenbug",
+  "why": "Google's continuous fleet-wide sampling profiler, described in a 2010 IEEE Micro paper."
+ },
+ {
+  "guess": "Elastic Universal Profiling",
+  "member": true,
+  "unsure": false,
+  "name": "Elastic Universal Profiling",
+  "tier": "heisenbug",
+  "why": "Elastic's eBPF-based continuous profiler for production hosts."
+ }
+]

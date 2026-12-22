@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Mythic",
+  "member": true,
+  "unsure": false,
+  "name": "Mythic",
+  "tier": "race",
+  "why": "Open-source cross-platform command-and-control framework used by red teams."
+ },
+ {
+  "guess": "Brute Ratel C4",
+  "member": true,
+  "unsure": false,
+  "name": "Brute Ratel C4",
+  "tier": "heisenbug",
+  "why": "Commercial red team command-and-control framework, known as Brute Ratel."
+ },
+ {
+  "guess": "Nighthawk",
+  "member": true,
+  "unsure": false,
+  "name": "Nighthawk",
+  "tier": "heisenbug",
+  "why": "MDSec's commercial command-and-control and red team framework."
+ },
+ {
+  "guess": "Seatbelt",
+  "member": true,
+  "unsure": false,
+  "name": "Seatbelt",
+  "tier": "heisenbug",
+  "why": "GhostPack C# tool for Windows host security enumeration used in red teaming."
+ },
+ {
+  "guess": "Certify",
+  "member": true,
+  "unsure": false,
+  "name": "Certify",
+  "tier": "race",
+  "why": "GhostPack tool for finding and abusing misconfigured Active Directory Certificate Services."
+ },
+ {
+  "guess": "SharpUp",
+  "member": true,
+  "unsure": false,
+  "name": "SharpUp",
+  "tier": "heisenbug",
+  "why": "GhostPack C# port of PowerUp for Windows privilege escalation checks."
+ },
+ {
+  "guess": "SharpDPAPI",
+  "member": true,
+  "unsure": false,
+  "name": "SharpDPAPI",
+  "tier": "heisenbug",
+  "why": "C# tool for extracting DPAPI secrets on Windows, used in post-exploitation."
+ },
+ {
+  "guess": "SharpView",
+  "member": true,
+  "unsure": false,
+  "name": "SharpView",
+  "tier": "race",
+  "why": "C# port of PowerView for Active Directory enumeration."
+ },
+ {
+  "guess": "Whisker",
+  "member": true,
+  "unsure": false,
+  "name": "Whisker",
+  "tier": "heisenbug",
+  "why": "Tool for abusing Active Directory shadow credentials, used by red teams."
+ },
+ {
+  "guess": "SafetyKatz",
+  "member": true,
+  "unsure": false,
+  "name": "SafetyKatz",
+  "tier": "heisenbug",
+  "why": "Credential-dumping tool combining SafetyDump and SharpKatz, a Mimikatz-style red team tool."
+ },
+ {
+  "guess": "pywhisker",
+  "member": true,
+  "unsure": false,
+  "name": "pywhisker",
+  "tier": "heisenbug",
+  "why": "Python implementation of Whisker for abusing Active Directory shadow credentials."
+ },
+ {
+  "guess": "CloudFox",
+  "member": true,
+  "unsure": false,
+  "name": "CloudFox",
+  "tier": "heisenbug",
+  "why": "BishopFox open-source tool for cloud security enumeration used by pentesters."
+ },
+ {
+  "guess": "AADInternals",
+  "member": true,
+  "unsure": false,
+  "name": "AADInternals",
+  "tier": "heisenbug",
+  "why": "PowerShell toolkit for administering and attacking Azure AD and Entra ID, used in security testing."
+ },
+ {
+  "guess": "Stormspotter",
+  "member": true,
+  "unsure": false,
+  "name": "Stormspotter",
+  "tier": "heisenbug",
+  "why": "Microsoft's open-source Azure red team tool that visualises attack surfaces as graphs."
+ },
+ {
+  "guess": "GraphRunner",
+  "member": true,
+  "unsure": false,
+  "name": "GraphRunner",
+  "tier": "heisenbug",
+  "why": "Black Hills InfoSec post-exploitation toolset for Microsoft 365 via the Graph API."
+ },
+ {
+  "guess": "jadx",
+  "member": true,
+  "unsure": false,
+  "name": "jadx",
+  "tier": "race",
+  "why": "Open-source Android and Java decompiler widely used in mobile app security testing."
+ },
+ {
+  "guess": "Cycript",
+  "member": true,
+  "unsure": false,
+  "name": "Cycript",
+  "tier": "heisenbug",
+  "why": "Runtime injection tool mixing JavaScript and Objective-C, used in iOS app security testing."
+ },
+ {
+  "guess": "sshuttle",
+  "member": false,
+  "unsure": false,
+  "name": "sshuttle",
+  "tier": "",
+  "why": "A transparent SSH-based VPN tunnel, not a tool for finding or exploiting weaknesses."
+ },
+ {
+  "guess": "WebInspect",
+  "member": true,
+  "unsure": false,
+  "name": "WebInspect",
+  "tier": "race",
+  "why": "Commercial dynamic web application security scanner."
+ },
+ {
+  "guess": "Qualys VMDR",
+  "member": true,
+  "unsure": false,
+  "name": "Qualys VMDR",
+  "tier": "leak",
+  "why": "Qualys commercial vulnerability management and scanning product."
+ },
+ {
+  "guess": "InsightAppSec",
+  "member": true,
+  "unsure": false,
+  "name": "InsightAppSec",
+  "tier": "heisenbug",
+  "why": "Rapid7 commercial dynamic application security testing tool."
+ },
+ {
+  "guess": "Detectify",
+  "member": true,
+  "unsure": false,
+  "name": "Detectify",
+  "tier": "heisenbug",
+  "why": "Commercial SaaS web application vulnerability scanner."
+ },
+ {
+  "guess": "Intruder",
+  "member": true,
+  "unsure": false,
+  "name": "Intruder",
+  "tier": "heisenbug",
+  "why": "Intruder.io commercial cloud vulnerability scanner."
+ },
+ {
+  "guess": "Goby",
+  "member": true,
+  "unsure": false,
+  "name": "Goby",
+  "tier": "heisenbug",
+  "why": "Network asset discovery and vulnerability scanning tool used in security testing."
+ },
+ {
+  "guess": "AntSword",
+  "member": true,
+  "unsure": false,
+  "name": "AntSword",
+  "tier": "heisenbug",
+  "why": "Open-source webshell management tool used for exploitation in web security testing."
+ }
+]

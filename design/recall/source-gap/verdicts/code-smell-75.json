@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Walking through a Minefield",
+  "member": false,
+  "unsure": false,
+  "name": "Walking through a Minefield",
+  "tier": "",
+  "why": "A metaphor for fragile code, not a named smell in any catalogue or list."
+ },
+ {
+  "guess": "Jumble",
+  "member": false,
+  "unsure": false,
+  "name": "Jumble",
+  "tier": "",
+  "why": "Not a recognised named smell; it is a vague label."
+ },
+ {
+  "guess": "Stringly Typed",
+  "member": true,
+  "unsure": false,
+  "name": "Stringly Typed",
+  "tier": "race",
+  "why": "A widely used folk smell for using strings where proper types belong."
+ },
+ {
+  "guess": "Yoda Conditions",
+  "member": false,
+  "unsure": false,
+  "name": "Yoda Conditions",
+  "tier": "",
+  "why": "A style convention for comparison order, not a named symptom of poor design."
+ },
+ {
+  "guess": "Pokémon Exception Handling",
+  "member": true,
+  "unsure": false,
+  "name": "Pokémon Exception Handling",
+  "tier": "race",
+  "why": "A named anti-pattern: catching every exception type to 'catch them all'."
+ },
+ {
+  "guess": "Smurf Naming Convention",
+  "member": false,
+  "unsure": true,
+  "name": "Smurf Naming Convention",
+  "tier": "heisenbug",
+  "why": "I cannot confirm this as a standard named smell; it needs a reviewer's check."
+ },
+ {
+  "guess": "Baklava Code",
+  "member": true,
+  "unsure": false,
+  "name": "Baklava Code",
+  "tier": "race",
+  "why": "A named folk smell for deeply layered, nested code."
+ },
+ {
+  "guess": "Hydra Code",
+  "member": false,
+  "unsure": true,
+  "name": "Hydra Code",
+  "tier": "heisenbug",
+  "why": "I cannot confirm this as a standard named smell; it needs a reviewer's check."
+ },
+ {
+  "guess": "Hub-Like Dependency",
+  "member": true,
+  "unsure": false,
+  "name": "Hub-Like Dependency",
+  "tier": "heisenbug",
+  "why": "A named architectural anti-pattern from the AntiPatterns literature."
+ },
+ {
+  "guess": "God Component",
+  "member": true,
+  "unsure": false,
+  "name": "God Component",
+  "tier": "leak",
+  "why": "A widely used name for the God Class smell applied to components."
+ },
+ {
+  "guess": "Nanoservice",
+  "member": true,
+  "unsure": false,
+  "name": "Nanoservice",
+  "tier": "race",
+  "why": "A named microservices anti-pattern: services too small to justify their overhead."
+ },
+ {
+  "guess": "Scattered Functionality",
+  "member": true,
+  "unsure": false,
+  "name": "Scattered Functionality",
+  "tier": "race",
+  "why": "A named architectural anti-pattern from the AntiPatterns literature, close to Shotgun Surgery."
+ },
+ {
+  "guess": "Imperative Abstraction",
+  "member": true,
+  "unsure": false,
+  "name": "Imperative Abstraction",
+  "tier": "heisenbug",
+  "why": "A named anti-pattern listed in the AntiPatterns catalogues, where operations are modelled as classes."
+ },
+ {
+  "guess": "Insufficient Modularization",
+  "member": true,
+  "unsure": false,
+  "name": "Insufficient Modularization",
+  "tier": "heisenbug",
+  "why": "A named architectural anti-pattern from the AntiPatterns literature."
+ },
+ {
+  "guess": "Cyclic Hierarchy",
+  "member": false,
+  "unsure": true,
+  "name": "Cyclic Hierarchy",
+  "tier": "heisenbug",
+  "why": "I cannot confirm this as a standard named smell; it needs a reviewer's check."
+ },
+ {
+  "guess": "Chatty I/O",
+  "member": true,
+  "unsure": false,
+  "name": "Chatty I/O",
+  "tier": "heisenbug",
+  "why": "A named performance anti-pattern from Smith and Williams."
+ },
+ {
+  "guess": "Busy Database",
+  "member": true,
+  "unsure": false,
+  "name": "Busy Database",
+  "tier": "heisenbug",
+  "why": "A named performance anti-pattern from Smith and Williams."
+ },
+ {
+  "guess": "Busy Front End",
+  "member": true,
+  "unsure": false,
+  "name": "Busy Front End",
+  "tier": "heisenbug",
+  "why": "A named performance anti-pattern from Smith and Williams."
+ },
+ {
+  "guess": "Extraneous Fetching",
+  "member": true,
+  "unsure": false,
+  "name": "Extraneous Fetching",
+  "tier": "heisenbug",
+  "why": "A named performance anti-pattern from Smith and Williams."
+ },
+ {
+  "guess": "Improper Instantiation",
+  "member": true,
+  "unsure": false,
+  "name": "Improper Instantiation",
+  "tier": "heisenbug",
+  "why": "A named performance anti-pattern from Smith and Williams."
+ },
+ {
+  "guess": "Monolithic Persistence",
+  "member": true,
+  "unsure": false,
+  "name": "Monolithic Persistence",
+  "tier": "heisenbug",
+  "why": "A named microservices anti-pattern for a shared monolithic data store."
+ },
+ {
+  "guess": "No Caching",
+  "member": true,
+  "unsure": false,
+  "name": "No Caching",
+  "tier": "heisenbug",
+  "why": "A named performance anti-pattern from Smith and Williams."
+ },
+ {
+  "guess": "Retry Storm",
+  "member": false,
+  "unsure": true,
+  "name": "Retry Storm",
+  "tier": "heisenbug",
+  "why": "It is a known distributed-systems failure pattern, but I am not sure it is catalogued as a named smell."
+ },
+ {
+  "guess": "Synchronous I/O",
+  "member": false,
+  "unsure": false,
+  "name": "Synchronous I/O",
+  "tier": "",
+  "why": "A general concept or practice, not a named smell in the catalogues."
+ },
+ {
+  "guess": "Prop Drilling",
+  "member": true,
+  "unsure": false,
+  "name": "Prop Drilling",
+  "tier": "leak",
+  "why": "A widely used folk smell for passing props through many layers that do not need them."
+ }
+]

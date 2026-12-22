@@ -1,0 +1,402 @@
+{
+ "cid": "typeface",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Commercial retail faces from independent foundries",
+   "why": "Paid desktop and web licences from modern foundries never reach Google Fonts, Homebrew or Debian, and most of these faces have no Wikipedia article, so no source lists them.",
+   "answers": [
+    {
+     "name": "Söhne",
+     "aliases": [
+      "Sohne"
+     ]
+    },
+    {
+     "name": "Tiempos",
+     "aliases": [
+      "Tiempos Text",
+      "Tiempos Headline"
+     ]
+    },
+    {
+     "name": "Founders Grotesk",
+     "aliases": []
+    },
+    {
+     "name": "GT Walsheim",
+     "aliases": [
+      "Walsheim"
+     ]
+    },
+    {
+     "name": "GT America",
+     "aliases": []
+    },
+    {
+     "name": "Apercu",
+     "aliases": []
+    },
+    {
+     "name": "Canela",
+     "aliases": []
+    },
+    {
+     "name": "Druk",
+     "aliases": []
+    },
+    {
+     "name": "Calibre",
+     "aliases": []
+    },
+    {
+     "name": "Atlas Grotesk",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://klim.co.nz/fonts/",
+     "path": "",
+     "why": "Klim catalogue: Söhne, Tiempos, Founders Grotesk, Calibre"
+    },
+    {
+     "kind": "url",
+     "ref": "https://commercialtype.com/catalog",
+     "path": "",
+     "why": "Commercial Type catalogue: Canela, Druk, Atlas Grotesk"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.grillitype.com/typefaces",
+     "path": "",
+     "why": "Grilli Type catalogue: GT Walsheim, GT America"
+    }
+   ]
+  },
+  {
+   "kind": "Retro and indie bitmap terminal fonts",
+   "why": "Pixel fonts for old home computers and hobby terminals spread as BDF or PCF files on GitHub or in xfonts-* packages, not fonts-*, and rarely get Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Topaz",
+     "aliases": [
+      "Amiga Topaz"
+     ]
+    },
+    {
+     "name": "Fixedsys Excelsior",
+     "aliases": [
+      "Fixedsys"
+     ]
+    },
+    {
+     "name": "ProggyClean",
+     "aliases": [
+      "Proggy Clean",
+      "Proggy"
+     ]
+    },
+    {
+     "name": "Tamsyn",
+     "aliases": []
+    },
+    {
+     "name": "Cozette",
+     "aliases": []
+    },
+    {
+     "name": "Spleen",
+     "aliases": []
+    },
+    {
+     "name": "Dina",
+     "aliases": []
+    },
+    {
+     "name": "GohuFont",
+     "aliases": [
+      "Gohu"
+     ]
+    },
+    {
+     "name": "Scientifica",
+     "aliases": []
+    },
+    {
+     "name": "Tewi",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Tecate/bitmap-fonts",
+     "path": "bitmap",
+     "why": "collection of indie bitmap terminal fonts"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cool-retro-term",
+     "path": "app/qml/fonts",
+     "why": "bundled retro terminal faces"
+    },
+    {
+     "kind": "url",
+     "ref": "https://int10h.org/oldschool-pc-fonts/fontlist/",
+     "path": "",
+     "why": "enumerates old PC and BIOS bitmap faces"
+    }
+   ]
+  },
+  {
+   "kind": "CJK system faces",
+   "why": "The harvested Wikipedia categories are Latin style and vendor buckets, and these proprietary OS faces sit only in East Asian typeface categories.",
+   "answers": [
+    {
+     "name": "Hiragino",
+     "aliases": [
+      "Hiragino Sans",
+      "Hiragino Mincho"
+     ]
+    },
+    {
+     "name": "Osaka",
+     "aliases": []
+    },
+    {
+     "name": "PingFang",
+     "aliases": [
+      "PingFang SC"
+     ]
+    },
+    {
+     "name": "Apple SD Gothic Neo",
+     "aliases": []
+    },
+    {
+     "name": "Gulim",
+     "aliases": []
+    },
+    {
+     "name": "Batang",
+     "aliases": []
+    },
+    {
+     "name": "Dotum",
+     "aliases": []
+    },
+    {
+     "name": "MingLiU",
+     "aliases": []
+    },
+    {
+     "name": "SimSun",
+     "aliases": []
+    },
+    {
+     "name": "Yu Gothic",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:CJK typefaces",
+     "path": "",
+     "why": "East Asian typefaces"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_CJK_fonts",
+     "path": "",
+     "why": "enumerates CJK fonts by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Microsoft Windows and Office cloud fonts",
+   "why": "Office cloud fonts and newer Windows faces are proprietary downloads with no package listing, and most are too recent for Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Aptos",
+     "aliases": [
+      "Bierstadt"
+     ]
+    },
+    {
+     "name": "Grandview",
+     "aliases": []
+    },
+    {
+     "name": "Seaford",
+     "aliases": []
+    },
+    {
+     "name": "Tenorite",
+     "aliases": []
+    },
+    {
+     "name": "Skeena",
+     "aliases": []
+    },
+    {
+     "name": "Sitka",
+     "aliases": []
+    },
+    {
+     "name": "Bahnschrift",
+     "aliases": []
+    },
+    {
+     "name": "Segoe UI Variable",
+     "aliases": []
+    },
+    {
+     "name": "Segoe Fluent Icons",
+     "aliases": []
+    },
+    {
+     "name": "Ink Free",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/typography/font-list/",
+     "path": "",
+     "why": "Microsoft's full font list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_Microsoft_Windows",
+     "path": "",
+     "why": "enumerates Windows-bundled faces"
+    }
+   ]
+  },
+  {
+   "kind": "Apple-bundled macOS display and script faces",
+   "why": "Faces licensed only for macOS are not packaged anywhere, and many lack articles in the Apple typefaces category.",
+   "answers": [
+    {
+     "name": "Apple Chancery",
+     "aliases": []
+    },
+    {
+     "name": "Herculanum",
+     "aliases": []
+    },
+    {
+     "name": "Marker Felt",
+     "aliases": []
+    },
+    {
+     "name": "Noteworthy",
+     "aliases": []
+    },
+    {
+     "name": "Chalkduster",
+     "aliases": []
+    },
+    {
+     "name": "Phosphate",
+     "aliases": []
+    },
+    {
+     "name": "Trattatello",
+     "aliases": []
+    },
+    {
+     "name": "SignPainter",
+     "aliases": []
+    },
+    {
+     "name": "Bradley Hand",
+     "aliases": []
+    },
+    {
+     "name": "SF Mono",
+     "aliases": [
+      "San Francisco Mono"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
+     "path": "",
+     "why": "enumerates macOS-bundled faces"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/fonts/system-fonts/",
+     "path": "",
+     "why": "Apple's system font list"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary tech-brand corporate typefaces",
+   "why": "In-house brand faces are not publicly licensed or packaged, and the harvested categories do not include corporate typefaces.",
+   "answers": [
+    {
+     "name": "Google Sans",
+     "aliases": [
+      "Product Sans"
+     ]
+    },
+    {
+     "name": "Netflix Sans",
+     "aliases": []
+    },
+    {
+     "name": "Airbnb Cereal",
+     "aliases": [
+      "Cereal"
+     ]
+    },
+    {
+     "name": "Uber Move",
+     "aliases": []
+    },
+    {
+     "name": "Amazon Ember",
+     "aliases": []
+    },
+    {
+     "name": "SamsungOne",
+     "aliases": [
+      "Samsung One"
+     ]
+    },
+    {
+     "name": "Chirp",
+     "aliases": []
+    },
+    {
+     "name": "BBC Reith",
+     "aliases": [
+      "Reith"
+     ]
+    },
+    {
+     "name": "YouTube Sans",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Corporate typefaces",
+     "path": "",
+     "why": "brand-commissioned typefaces"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "cid": "operating-system",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "embedded and real-time operating systems",
+   "why": "The sources list general-purpose, mobile, Unix and microkernel systems, so RTOSes for microcontrollers and IoT devices, which fit none of those categories, are mostly absent.",
+   "answers": [
+    {
+     "name": "FreeRTOS",
+     "aliases": [
+      "Amazon FreeRTOS"
+     ]
+    },
+    {
+     "name": "Zephyr",
+     "aliases": [
+      "Zephyr RTOS",
+      "Zephyr OS"
+     ]
+    },
+    {
+     "name": "ThreadX",
+     "aliases": [
+      "Azure RTOS",
+      "Eclipse ThreadX"
+     ]
+    },
+    {
+     "name": "RTEMS",
+     "aliases": []
+    },
+    {
+     "name": "NuttX",
+     "aliases": [
+      "Apache NuttX"
+     ]
+    },
+    {
+     "name": "ChibiOS",
+     "aliases": [
+      "ChibiOS/RT"
+     ]
+    },
+    {
+     "name": "embOS",
+     "aliases": []
+    },
+    {
+     "name": "RIOT",
+     "aliases": [
+      "RIOT OS"
+     ]
+    },
+    {
+     "name": "Contiki",
+     "aliases": [
+      "Contiki-NG"
+     ]
+    },
+    {
+     "name": "TinyOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time operating systems",
+     "path": "",
+     "why": "enumerates RTOSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded operating systems",
+     "path": "",
+     "why": "enumerates embedded OSes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "older RTOS entries"
+    }
+   ]
+  },
+  {
+   "kind": "hobby and independent OS projects",
+   "why": "Hobby kernels live on GitHub and OSDev and rarely get Wikipedia articles, so the curated list and the categories skip most of them.",
+   "answers": [
+    {
+     "name": "ToaruOS",
+     "aliases": [
+      "Toaru"
+     ]
+    },
+    {
+     "name": "Sortix",
+     "aliases": []
+    },
+    {
+     "name": "Managarm",
+     "aliases": []
+    },
+    {
+     "name": "SkiftOS",
+     "aliases": [
+      "skift"
+     ]
+    },
+    {
+     "name": "Visopsys",
+     "aliases": []
+    },
+    {
+     "name": "KolibriOS",
+     "aliases": [
+      "Kolibri"
+     ]
+    },
+    {
+     "name": "MenuetOS",
+     "aliases": [
+      "Menuet"
+     ]
+    },
+    {
+     "name": "SerenityOS",
+     "aliases": [
+      "Serenity"
+     ]
+    },
+    {
+     "name": "Essence",
+     "aliases": [
+      "Essence OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jubalh/awesome-os",
+     "path": "README.md",
+     "why": "curated open-source OS list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/Projects",
+     "path": "",
+     "why": "OSDev hobby project list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hobbyist operating systems",
+     "path": "",
+     "why": "hobby OSes with articles"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit home computer disk operating systems",
+   "why": "Era: these were small vendor or third-party DOSes for 1970s and 1980s micros, outside the Unix, mobile and microkernel families, and the main list names few of them.",
+   "answers": [
+    {
+     "name": "TRSDOS",
+     "aliases": [
+      "TRS-DOS"
+     ]
+    },
+    {
+     "name": "LDOS",
+     "aliases": []
+    },
+    {
+     "name": "NewDOS/80",
+     "aliases": [
+      "NewDOS"
+     ]
+    },
+    {
+     "name": "Atari DOS",
+     "aliases": []
+    },
+    {
+     "name": "SpartaDOS",
+     "aliases": [
+      "SpartaDOS X"
+     ]
+    },
+    {
+     "name": "MSX-DOS",
+     "aliases": []
+    },
+    {
+     "name": "Apple DOS",
+     "aliases": []
+    },
+    {
+     "name": "ProDOS",
+     "aliases": []
+    },
+    {
+     "name": "SymbOS",
+     "aliases": []
+    },
+    {
+     "name": "Sinclair QDOS",
+     "aliases": [
+      "QDOS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk operating systems",
+     "path": "",
+     "why": "enumerates DOS-type systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II operating systems",
+     "path": "",
+     "why": "Apple II systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "historic OS entries"
+    }
+   ]
+  },
+  {
+   "kind": "vendor minicomputer and mainframe OSes",
+   "why": "Proprietary systems from DEC, DG, Prime, HP, ICL, Siemens and Tandem are neither Unix variants nor microkernels, and the main list covers them only partly.",
+   "answers": [
+    {
+     "name": "AOS/VS",
+     "aliases": [
+      "AOS"
+     ]
+    },
+    {
+     "name": "RDOS",
+     "aliases": []
+    },
+    {
+     "name": "PRIMOS",
+     "aliases": []
+    },
+    {
+     "name": "MPE",
+     "aliases": [
+      "MPE/iX",
+      "HP 3000 MPE"
+     ]
+    },
+    {
+     "name": "RSTS/E",
+     "aliases": [
+      "RSTS"
+     ]
+    },
+    {
+     "name": "RSX-11",
+     "aliases": []
+    },
+    {
+     "name": "BS2000",
+     "aliases": [
+      "BS2000/OSD"
+     ]
+    },
+    {
+     "name": "ICL VME",
+     "aliases": [
+      "VME"
+     ]
+    },
+    {
+     "name": "George 3",
+     "aliases": [
+      "GEORGE"
+     ]
+    },
+    {
+     "name": "NonStop OS",
+     "aliases": [
+      "Guardian",
+      "NonStop Kernel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Time-sharing operating systems",
+     "path": "",
+     "why": "historic timesharing OSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DEC operating systems",
+     "path": "",
+     "why": "DEC family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe operating systems",
+     "path": "",
+     "why": "IBM family"
+    }
+   ]
+  },
+  {
+   "kind": "distributed and research OSes",
+   "why": "Research systems that are neither microkernels nor Unix variants, such as distributed, single-address-space and language-based OSes, fall between all four sources.",
+   "answers": [
+    {
+     "name": "Amoeba",
+     "aliases": []
+    },
+    {
+     "name": "Sprite",
+     "aliases": []
+    },
+    {
+     "name": "LOCUS",
+     "aliases": []
+    },
+    {
+     "name": "V-System",
+     "aliases": [
+      "V"
+     ]
+    },
+    {
+     "name": "Singularity",
+     "aliases": []
+    },
+    {
+     "name": "Nemesis",
+     "aliases": []
+    },
+    {
+     "name": "SPIN",
+     "aliases": []
+    },
+    {
+     "name": "Theseus",
+     "aliases": [
+      "Theseus OS"
+     ]
+    },
+    {
+     "name": "Inferno",
+     "aliases": []
+    },
+    {
+     "name": "KeyKOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed operating systems",
+     "path": "",
+     "why": "distributed OSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Capability systems",
+     "path": "",
+     "why": "capability OSes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "SOSP and OSDI research venues"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet and Eastern Bloc OSes",
+   "why": "Country: these systems are documented mainly in Russian-language sources and are absent from English list pages unless they were Unix variants.",
+   "answers": [
+    {
+     "name": "DISPAK",
+     "aliases": [
+      "Dispak"
+     ]
+    },
+    {
+     "name": "Dubna monitor system",
+     "aliases": [
+      "Dubna"
+     ]
+    },
+    {
+     "name": "OS ES",
+     "aliases": [
+      "ОС ЕС"
+     ]
+    },
+    {
+     "name": "DOS ES",
+     "aliases": [
+      "ДОС ЕС"
+     ]
+    },
+    {
+     "name": "RAFOS",
+     "aliases": [
+      "РАФОС"
+     ]
+    },
+    {
+     "name": "OS RV",
+     "aliases": [
+      "ОС РВ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computing in the Soviet Union",
+     "path": "",
+     "why": "Soviet computing articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Операционные_системы",
+     "path": "",
+     "why": "Russian OS category"
+    }
+   ]
+  }
+ ]
+}

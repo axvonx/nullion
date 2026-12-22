@@ -1,0 +1,98 @@
+[
+ {
+  "guess": "Gromark cipher",
+  "member": true,
+  "unsure": false,
+  "name": "Gromark cipher",
+  "tier": "race",
+  "why": "A periodic polyalphabetic cipher from the Gronsfeld/Quagmire family, documented in cryptographic histories from the mid-20th century."
+ },
+ {
+  "guess": "Morbit cipher",
+  "member": false,
+  "unsure": true,
+  "name": "Morbit cipher",
+  "tier": "race",
+  "why": "A Morse-based fractionating cipher, but I can't confirm it was documented before roughly 1970."
+ },
+ {
+  "guess": "Phillips cipher",
+  "member": false,
+  "unsure": true,
+  "name": "Phillips cipher",
+  "tier": "heisenbug",
+  "why": "I can't confidently place this as a documented named classical cipher."
+ },
+ {
+  "guess": "Quagmire III",
+  "member": true,
+  "unsure": false,
+  "name": "Quagmire III",
+  "tier": "heisenbug",
+  "why": "One of the Quagmire I to IV keyed-alphabet cipher variants, named as a system in cryptographic literature."
+ },
+ {
+  "guess": "Grandpré cipher",
+  "member": false,
+  "unsure": true,
+  "name": "Grandpré cipher",
+  "tier": "heisenbug",
+  "why": "I don't recognise this as a documented cipher system, so I can't confirm it."
+ },
+ {
+  "guess": "Swagman cipher",
+  "member": false,
+  "unsure": true,
+  "name": "Swagman cipher",
+  "tier": "heisenbug",
+  "why": "I don't recognise this name as a documented historical cipher."
+ },
+ {
+  "guess": "Mexican Army cipher disk",
+  "member": false,
+  "unsure": true,
+  "name": "Mexican Army cipher disk",
+  "tier": "heisenbug",
+  "why": "A military cipher disk may exist, but I can't confirm its documentation or exact name."
+ },
+ {
+  "guess": "ETCRRM",
+  "member": false,
+  "unsure": false,
+  "name": "ETCRRM",
+  "tier": "heisenbug",
+  "why": "Not a recognised cipher name; it appears to be a string of letters."
+ },
+ {
+  "guess": "KY-3",
+  "member": false,
+  "unsure": false,
+  "name": "KY-3",
+  "tier": "heisenbug",
+  "why": "A secure voice device rather than a system for secret writing, so it falls outside the scope."
+ },
+ {
+  "guess": "Albam",
+  "member": true,
+  "unsure": false,
+  "name": "Albam",
+  "tier": "race",
+  "why": "A Hebrew letter-substitution cipher in the Atbash family, documented in cryptographic references."
+ },
+ {
+  "guess": "Atbah",
+  "member": true,
+  "unsure": false,
+  "name": "Atbah",
+  "tier": "race",
+  "why": "A Hebrew letter-substitution cipher in the Atbash family, documented in cryptographic references."
+ },
+ {
+  "guess": "Templar cipher",
+  "member": true,
+  "unsure": false,
+  "name": "Templar cipher",
+  "tier": "race",
+  "why": "A historical grid-based substitution cipher associated with the Knights Templar and Freemasonry, documented in cipher references."
+ }
+]

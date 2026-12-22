@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "InfoPlus.21",
+  "member": true,
+  "unsure": false,
+  "name": "InfoPlus.21",
+  "tier": "heisenbug",
+  "why": "AspenTech's industrial process historian, a time-series store for plant measurements."
+ },
+ {
+  "guess": "eDNA",
+  "member": false,
+  "unsure": true,
+  "name": "eDNA",
+  "tier": "heisenbug",
+  "why": "Possibly an industrial time-series historian, but I cannot confirm it."
+ },
+ {
+  "guess": "FactoryTalk Historian",
+  "member": true,
+  "unsure": false,
+  "name": "FactoryTalk Historian",
+  "tier": "race",
+  "why": "Rockwell Automation's industrial time-series historian product."
+ },
+ {
+  "guess": "CnosDB",
+  "member": true,
+  "unsure": false,
+  "name": "CnosDB",
+  "tier": "race",
+  "why": "Open-source time-series database designed for IoT and metrics data."
+ },
+ {
+  "guess": "KWDB",
+  "member": false,
+  "unsure": true,
+  "name": "KWDB",
+  "tier": "heisenbug",
+  "why": "A multi-model IoT database that may include time-series storage, but I cannot confirm its scope."
+ },
+ {
+  "guess": "Promscale",
+  "member": true,
+  "unsure": false,
+  "name": "Promscale",
+  "tier": "race",
+  "why": "Timescale's long-term storage backend for Prometheus, built on TimescaleDB."
+ },
+ {
+  "guess": "Trickster",
+  "member": false,
+  "unsure": false,
+  "name": "Trickster",
+  "tier": "",
+  "why": "A caching reverse proxy for Prometheus-compatible stores, not a store itself."
+ },
+ {
+  "guess": "OneTick",
+  "member": true,
+  "unsure": false,
+  "name": "OneTick",
+  "tier": "race",
+  "why": "Time-series database for financial tick data, originally from OneMarketData and later Intel."
+ },
+ {
+  "guess": "ArcticDB",
+  "member": true,
+  "unsure": false,
+  "name": "ArcticDB",
+  "tier": "race",
+  "why": "Man Group's open-source DataFrame time-series database."
+ },
+ {
+  "guess": "Shakti",
+  "member": true,
+  "unsure": false,
+  "name": "Shakti",
+  "tier": "heisenbug",
+  "why": "Columnar time-series database built on the Shakti language, a kdb-style design."
+ },
+ {
+  "guess": "eXtremeDB",
+  "member": false,
+  "unsure": false,
+  "name": "eXtremeDB",
+  "tier": "",
+  "why": "General-purpose embedded in-memory database, not primarily a time-series store."
+ },
+ {
+  "guess": "Vhayu Velocity",
+  "member": true,
+  "unsure": false,
+  "name": "Vhayu Velocity",
+  "tier": "heisenbug",
+  "why": "Vhayu Technologies' tick-data time-series database."
+ },
+ {
+  "guess": "Azure Time Series Insights",
+  "member": true,
+  "unsure": false,
+  "name": "Azure Time Series Insights",
+  "tier": "race",
+  "why": "Microsoft's managed time-series database and analytics service on Azure."
+ },
+ {
+  "guess": "Alibaba Cloud TSDB",
+  "member": true,
+  "unsure": false,
+  "name": "Alibaba Cloud TSDB",
+  "tier": "race",
+  "why": "Alibaba Cloud's managed time-series database service."
+ },
+ {
+  "guess": "GaussDB(for Influx)",
+  "member": true,
+  "unsure": false,
+  "name": "GaussDB(for Influx)",
+  "tier": "heisenbug",
+  "why": "Huawei Cloud's managed time-series database, compatible with InfluxDB."
+ },
+ {
+  "guess": "Tencent CTSDB",
+  "member": true,
+  "unsure": false,
+  "name": "Tencent CTSDB",
+  "tier": "heisenbug",
+  "why": "Tencent Cloud's managed Cloud Time Series Database service."
+ },
+ {
+  "guess": "InfluxDB Cloud",
+  "member": true,
+  "unsure": false,
+  "name": "InfluxDB Cloud",
+  "tier": "npe",
+  "why": "InfluxData's managed cloud deployment of the InfluxDB time-series store."
+ },
+ {
+  "guess": "Timescale Cloud",
+  "member": true,
+  "unsure": false,
+  "name": "Timescale Cloud",
+  "tier": "npe",
+  "why": "Timescale's managed cloud service for TimescaleDB, now called Tiger Cloud."
+ },
+ {
+  "guess": "LittleTable",
+  "member": true,
+  "unsure": false,
+  "name": "LittleTable",
+  "tier": "heisenbug",
+  "why": "Cisco Meraki's time-series storage system, described in its engineering writeup."
+ },
+ {
+  "guess": "Peregreen",
+  "member": false,
+  "unsure": true,
+  "name": "Peregreen",
+  "tier": "heisenbug",
+  "why": "Possibly a time-series store, but I do not recognise it well enough to confirm."
+ },
+ {
+  "guess": "NetData dbengine",
+  "member": true,
+  "unsure": false,
+  "name": "Netdata dbengine",
+  "tier": "race",
+  "why": "Netdata's time-series storage engine, named as the store behind its metrics."
+ },
+ {
+  "guess": "Exaquantum",
+  "member": false,
+  "unsure": true,
+  "name": "Exaquantum",
+  "tier": "heisenbug",
+  "why": "Possibly a Yokogawa process historian, but I cannot confirm it."
+ },
+ {
+  "guess": "ByteSeries",
+  "member": false,
+  "unsure": true,
+  "name": "ByteSeries",
+  "tier": "heisenbug",
+  "why": "Possibly a time-series storage design, but I do not recognise it well enough to confirm."
+ },
+ {
+  "guess": "Heracles",
+  "member": false,
+  "unsure": true,
+  "name": "Heracles",
+  "tier": "heisenbug",
+  "why": "I cannot identify a time-series store by this name."
+ },
+ {
+  "guess": "TimeUnion",
+  "member": false,
+  "unsure": true,
+  "name": "TimeUnion",
+  "tier": "heisenbug",
+  "why": "Possibly a research time-series storage design, but I cannot confirm it."
+ }
+]

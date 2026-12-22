@@ -1,0 +1,459 @@
+{
+ "cid": "documentation-generator",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JavaScript and front-end ecosystem doc generators",
+   "why": "These ship through npm rather than Linux distro repos, and Wikipedia's categories list only a few of them.",
+   "answers": [
+    {
+     "name": "documentation.js",
+     "aliases": [
+      "documentationjs"
+     ]
+    },
+    {
+     "name": "ESDoc",
+     "aliases": []
+    },
+    {
+     "name": "YUIDoc",
+     "aliases": [
+      "yuidocjs"
+     ]
+    },
+    {
+     "name": "JSDuck",
+     "aliases": []
+    },
+    {
+     "name": "Docco",
+     "aliases": []
+    },
+    {
+     "name": "Compodoc",
+     "aliases": [
+      "@compodoc/compodoc"
+     ]
+    },
+    {
+     "name": "API Documenter",
+     "aliases": [
+      "api-documenter",
+      "@microsoft/api-documenter"
+     ]
+    },
+    {
+     "name": "React Styleguidist",
+     "aliases": [
+      "Styleguidist"
+     ]
+    },
+    {
+     "name": "Groc",
+     "aliases": []
+    },
+    {
+     "name": "Docz",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "Has a Documentation section listing npm doc tools"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-react",
+     "path": "",
+     "why": "Lists React component documentation tools"
+    },
+    {
+     "kind": "github",
+     "ref": "sorrycc/awesome-javascript",
+     "path": "README.md",
+     "why": "Upstream list with a Documentation section"
+    }
+   ]
+  },
+  {
+   "kind": "Recent documentation-site frameworks",
+   "why": "Most appeared after 2019 and are installed from npm or as products, so distro categories and Wikipedia have not caught up.",
+   "answers": [
+    {
+     "name": "Nextra",
+     "aliases": []
+    },
+    {
+     "name": "Fumadocs",
+     "aliases": []
+    },
+    {
+     "name": "Retype",
+     "aliases": []
+    },
+    {
+     "name": "Writerside",
+     "aliases": [
+      "JetBrains Writerside"
+     ]
+    },
+    {
+     "name": "Docus",
+     "aliases": []
+    },
+    {
+     "name": "dumi",
+     "aliases": []
+    },
+    {
+     "name": "Vocs",
+     "aliases": []
+    },
+    {
+     "name": "HonKit",
+     "aliases": []
+    },
+    {
+     "name": "Doctave",
+     "aliases": []
+    },
+    {
+     "name": "Docsify",
+     "aliases": [
+      "docsify"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "testthedocs/awesome-docs",
+     "path": "README.md",
+     "why": "Lists docs-as-code site builders"
+    },
+    {
+     "kind": "github",
+     "ref": "PharkMillups/beautiful-docs",
+     "path": "README.md",
+     "why": "Lists documentation tools"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "path": "",
+     "why": "Lists Vue-based docs site builders"
+    }
+   ]
+  },
+  {
+   "kind": "HTTP API and OpenAPI doc renderers",
+   "why": "These are web apps and npm packages for API specs, not distro packages, and fall outside the source-tree and Wikipedia harvest.",
+   "answers": [
+    {
+     "name": "Swagger UI",
+     "aliases": [
+      "swagger-ui"
+     ]
+    },
+    {
+     "name": "apiDoc",
+     "aliases": [
+      "apidoc",
+      "apidocjs"
+     ]
+    },
+    {
+     "name": "Slate",
+     "aliases": []
+    },
+    {
+     "name": "RapiDoc",
+     "aliases": []
+    },
+    {
+     "name": "Scalar",
+     "aliases": [
+      "Scalar API Reference"
+     ]
+    },
+    {
+     "name": "Stoplight Elements",
+     "aliases": [
+      "Elements"
+     ]
+    },
+    {
+     "name": "Aglio",
+     "aliases": []
+    },
+    {
+     "name": "raml2html",
+     "aliases": []
+    },
+    {
+     "name": "Spring REST Docs",
+     "aliases": []
+    },
+    {
+     "name": "Spectacle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://openapi.tools/",
+     "path": "",
+     "why": "Lists OpenAPI documentation tools"
+    },
+    {
+     "kind": "github",
+     "ref": "apisyouwonthate/openapi.tools",
+     "path": "",
+     "why": "Data source behind openapi.tools"
+    }
+   ]
+  },
+  {
+   "kind": "Apple, mobile and JVM-alternative language generators",
+   "why": "These run on macOS or through Gradle and SwiftPM, so Linux distro categories and the open-source trees in the corpus do not list them.",
+   "answers": [
+    {
+     "name": "DocC",
+     "aliases": [
+      "Swift-DocC"
+     ]
+    },
+    {
+     "name": "Jazzy",
+     "aliases": [
+      "jazzy"
+     ]
+    },
+    {
+     "name": "HeaderDoc",
+     "aliases": [
+      "headerdoc2html"
+     ]
+    },
+    {
+     "name": "appledoc",
+     "aliases": []
+    },
+    {
+     "name": "swift-doc",
+     "aliases": []
+    },
+    {
+     "name": "Dokka",
+     "aliases": []
+    },
+    {
+     "name": "dartdoc",
+     "aliases": [
+      "dart doc"
+     ]
+    },
+    {
+     "name": "Scaladoc",
+     "aliases": [
+      "scaladoc"
+     ]
+    },
+    {
+     "name": "Groovydoc",
+     "aliases": [
+      "groovydoc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "Has a Documentation section"
+    },
+    {
+     "kind": "github",
+     "ref": "KotlinBy/awesome-kotlin",
+     "path": "README.md",
+     "why": "Lists Kotlin documentation tools"
+    }
+   ]
+  },
+  {
+   "kind": "Functional and scientific language generators",
+   "why": "These ship through Hackage, Hex, opam, CRAN, Julia or LuaRocks, which the four distro categories and the kernel and compiler trees miss.",
+   "answers": [
+    {
+     "name": "Haddock",
+     "aliases": []
+    },
+    {
+     "name": "ExDoc",
+     "aliases": [
+      "ex_doc"
+     ]
+    },
+    {
+     "name": "odoc",
+     "aliases": []
+    },
+    {
+     "name": "EDoc",
+     "aliases": [
+      "edoc"
+     ]
+    },
+    {
+     "name": "Codox",
+     "aliases": []
+    },
+    {
+     "name": "Documenter.jl",
+     "aliases": [
+      "Documenter"
+     ]
+    },
+    {
+     "name": "roxygen2",
+     "aliases": [
+      "roxygen"
+     ]
+    },
+    {
+     "name": "pkgdown",
+     "aliases": []
+    },
+    {
+     "name": "LDoc",
+     "aliases": []
+    },
+    {
+     "name": "Scribble",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
+     "path": "",
+     "why": "Per-language table of generators"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "Language entries name their doc tools"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and Windows-era proprietary generators",
+   "why": "These are closed-source Windows products, so open-source distro repos and free-software categories do not list them.",
+   "answers": [
+    {
+     "name": "Doc-O-Matic",
+     "aliases": []
+    },
+    {
+     "name": "Document! X",
+     "aliases": [
+      "DocumentX"
+     ]
+    },
+    {
+     "name": "VSdocman",
+     "aliases": []
+    },
+    {
+     "name": "DocFlex/Javadoc",
+     "aliases": [
+      "DocFlex"
+     ]
+    },
+    {
+     "name": "PasDoc",
+     "aliases": []
+    },
+    {
+     "name": "DelphiCodeToDoc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
+     "path": "",
+     "why": "Includes proprietary generators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Documentation generators",
+     "path": "",
+     "why": "Recheck for proprietary entries"
+    }
+   ]
+  },
+  {
+   "kind": "Python generators outside the stdlib and distros",
+   "why": "These live on PyPI, and the cpython tree and distro categories list only the big ones such as Sphinx and pydoc.",
+   "answers": [
+    {
+     "name": "pydoctor",
+     "aliases": []
+    },
+    {
+     "name": "pdoc3",
+     "aliases": []
+    },
+    {
+     "name": "portray",
+     "aliases": []
+    },
+    {
+     "name": "handsdown",
+     "aliases": []
+    },
+    {
+     "name": "lazydocs",
+     "aliases": []
+    },
+    {
+     "name": "HappyDoc",
+     "aliases": []
+    },
+    {
+     "name": "pydoc-markdown",
+     "aliases": []
+    },
+    {
+     "name": "pydoc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "Has a Documentation section"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "path": "",
+     "why": "Has stdlib pydoc"
+    }
+   ]
+  }
+ ]
+}

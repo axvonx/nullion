@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Parabuild",
+  "member": true,
+  "unsure": false,
+  "name": "Parabuild",
+  "tier": "race",
+  "why": "Parabuild is a real commercial self-hosted build and CI server from Viewtier Systems."
+ },
+ {
+  "guess": "CruiseControl.NET",
+  "member": true,
+  "unsure": false,
+  "name": "CruiseControl.NET",
+  "tier": "race",
+  "why": "CruiseControl.NET is a real historical .NET continuous integration server."
+ },
+ {
+  "guess": "CruiseControl.rb",
+  "member": true,
+  "unsure": false,
+  "name": "CruiseControl.rb",
+  "tier": "race",
+  "why": "CruiseControl.rb is a real historical Ruby continuous integration server."
+ },
+ {
+  "guess": "Luntbuild",
+  "member": true,
+  "unsure": false,
+  "name": "Luntbuild",
+  "tier": "heisenbug",
+  "why": "Luntbuild was a real Java build and continuous integration server."
+ },
+ {
+  "guess": "LUCI",
+  "member": true,
+  "unsure": false,
+  "name": "LUCI",
+  "tier": "heisenbug",
+  "why": "LUCI is Chromium's continuous integration and build system, documented by the Chromium project."
+ },
+ {
+  "guess": "KernelCI",
+  "member": true,
+  "unsure": false,
+  "name": "KernelCI",
+  "tier": "heisenbug",
+  "why": "KernelCI is a real open-source continuous integration system that builds and tests Linux kernel branches."
+ },
+ {
+  "guess": "0-day kernel test robot",
+  "member": true,
+  "unsure": false,
+  "name": "0-day kernel test robot",
+  "tier": "heisenbug",
+  "why": "Intel's 0-day kernel test robot is a real automated build and test service for kernel changes."
+ },
+ {
+  "guess": "PostgreSQL Buildfarm",
+  "member": true,
+  "unsure": false,
+  "name": "PostgreSQL Buildfarm",
+  "tier": "heisenbug",
+  "why": "The PostgreSQL Buildfarm is a real automated build and test system that runs on every commit."
+ },
+ {
+  "guess": "Harbormaster",
+  "member": true,
+  "unsure": false,
+  "name": "Harbormaster",
+  "tier": "heisenbug",
+  "why": "Harbormaster is the real build and CI system in the Phabricator suite."
+ },
+ {
+  "guess": "Koji",
+  "member": false,
+  "unsure": false,
+  "name": "Koji",
+  "tier": "",
+  "why": "Koji is a package build system for RPM distributions, which is a build system rather than a CI service."
+ },
+ {
+  "guess": "Open Build Service",
+  "member": false,
+  "unsure": true,
+  "name": "Open Build Service",
+  "tier": "race",
+  "why": "Open Build Service is a real package build platform, and it is unclear whether it counts as a CI service."
+ },
+ {
+  "guess": "Copr",
+  "member": false,
+  "unsure": false,
+  "name": "Copr",
+  "tier": "",
+  "why": "Copr is Fedora's package build service, which is a build system rather than a CI service."
+ },
+ {
+  "guess": "debci",
+  "member": true,
+  "unsure": false,
+  "name": "debci",
+  "tier": "heisenbug",
+  "why": "debci is Debian's real automated package testing system that runs continuously."
+ },
+ {
+  "guess": "Launchpad build farm",
+  "member": false,
+  "unsure": true,
+  "name": "Launchpad build farm",
+  "tier": "heisenbug",
+  "why": "The Launchpad build farm is a real package build service, and it is unclear whether it counts as a CI service."
+ },
+ {
+  "guess": "Poudriere",
+  "member": false,
+  "unsure": false,
+  "name": "Poudriere",
+  "tier": "",
+  "why": "Poudriere is a FreeBSD package build tool rather than a CI service."
+ },
+ {
+  "guess": "Ionic Appflow",
+  "member": true,
+  "unsure": false,
+  "name": "Ionic Appflow",
+  "tier": "race",
+  "why": "Ionic Appflow is a real hosted CI and CD service for mobile apps."
+ },
+ {
+  "guess": "Xcode Server",
+  "member": true,
+  "unsure": false,
+  "name": "Xcode Server",
+  "tier": "race",
+  "why": "Xcode Server was Apple's real historical CI service built into Xcode, the predecessor of Xcode Cloud."
+ },
+ {
+  "guess": "Jenkins X",
+  "member": true,
+  "unsure": false,
+  "name": "Jenkins X",
+  "tier": "race",
+  "why": "Jenkins X is a real CI/CD system for Kubernetes that grew out of Jenkins."
+ },
+ {
+  "guess": "OpenShift Pipelines",
+  "member": true,
+  "unsure": false,
+  "name": "OpenShift Pipelines",
+  "tier": "race",
+  "why": "OpenShift Pipelines is Red Hat's real CI/CD feature, named by its product."
+ },
+ {
+  "guess": "BuildHive",
+  "member": false,
+  "unsure": true,
+  "name": "BuildHive",
+  "tier": "heisenbug",
+  "why": "I do not recognise BuildHive as a known CI service, so it needs review."
+ },
+ {
+  "guess": "Hosted CI",
+  "member": false,
+  "unsure": false,
+  "name": "Hosted CI",
+  "tier": "",
+  "why": "Hosted CI is a generic term, not a named service."
+ },
+ {
+  "guess": "ElectricCommander",
+  "member": true,
+  "unsure": false,
+  "name": "ElectricCommander",
+  "tier": "heisenbug",
+  "why": "ElectricCommander was a real Electric Cloud build and CI automation product."
+ },
+ {
+  "guess": "CKI",
+  "member": true,
+  "unsure": false,
+  "name": "CKI",
+  "tier": "heisenbug",
+  "why": "CKI, the Continuous Kernel Integration project from Red Hat, is a real kernel CI system."
+ },
+ {
+  "guess": "0-Day CI",
+  "member": true,
+  "unsure": false,
+  "name": "0-Day CI",
+  "tier": "heisenbug",
+  "why": "0-Day CI is Intel's real automated build and test service for kernel changes."
+ },
+ {
+  "guess": "openQA",
+  "member": false,
+  "unsure": true,
+  "name": "openQA",
+  "tier": "heisenbug",
+  "why": "openQA is a real automated testing system used with CI, but it is closer to a test framework, so it needs review."
+ }
+]

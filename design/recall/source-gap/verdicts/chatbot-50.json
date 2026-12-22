@@ -1,0 +1,26 @@
+[
+ {
+  "guess": "SUSI.AI",
+  "member": true,
+  "unsure": false,
+  "name": "SUSI.AI",
+  "tier": "heisenbug",
+  "why": "Open-source voice and chat personal assistant from FOSSASIA, running on Android and Raspberry Pi."
+ },
+ {
+  "guess": "Rhasspy",
+  "member": false,
+  "unsure": false,
+  "name": "Rhasspy",
+  "tier": "",
+  "why": "A self-hosted toolkit of voice assistant services for building assistants, which falls under the out-of-scope frameworks rule."
+ },
+ {
+  "guess": "Khoj",
+  "member": true,
+  "unsure": false,
+  "name": "Khoj",
+  "tier": "heisenbug",
+  "why": "Open-source AI assistant that holds chat conversations over a user's notes and documents, presented as a 'second brain' copilot."
+ }
+]

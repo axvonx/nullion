@@ -1,0 +1,515 @@
+{
+ "cid": "win32-api-function",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Graphics, game and media entry points (DirectX, DWM, XInput, Media Foundation)",
+   "why": "src/win32 holds conceptual docs, not the per-function reference, and names like D3D11CreateDevice contain none of the harvest heads (Handle, Window, Device-as-suffix aside), so factory-style DirectX entry points slip through.",
+   "answers": [
+    {
+     "name": "D3D11CreateDeviceAndSwapChain",
+     "aliases": []
+    },
+    {
+     "name": "D3D12CreateDevice",
+     "aliases": []
+    },
+    {
+     "name": "D3D12GetDebugInterface",
+     "aliases": []
+    },
+    {
+     "name": "CreateDXGIFactory1",
+     "aliases": [
+      "CreateDXGIFactory",
+      "CreateDXGIFactory2"
+     ]
+    },
+    {
+     "name": "D2D1CreateFactory",
+     "aliases": []
+    },
+    {
+     "name": "DWriteCreateFactory",
+     "aliases": []
+    },
+    {
+     "name": "D3DCompile",
+     "aliases": []
+    },
+    {
+     "name": "XInputGetState",
+     "aliases": []
+    },
+    {
+     "name": "DwmExtendFrameIntoClientArea",
+     "aliases": []
+    },
+    {
+     "name": "MFStartup",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/d3d11",
+     "why": "per-function reference for D3D11 entry points"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/dwmapi",
+     "why": "DWM function reference"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/xinput",
+     "why": "XInput function reference"
+    }
+   ]
+  },
+  {
+   "kind": "Kernel-mode WDK routines outside the head words (Ke, Mm, Io, Ps, Wdf)",
+   "why": "Local windows-driver-docs is the conceptual driver guide; the DDI reference lives in a separate repo, and routines like KeAcquireSpinLock or IoCompleteRequest match no harvest head.",
+   "answers": [
+    {
+     "name": "KeAcquireSpinLock",
+     "aliases": []
+    },
+    {
+     "name": "KeWaitForSingleObject",
+     "aliases": []
+    },
+    {
+     "name": "KeBugCheckEx",
+     "aliases": []
+    },
+    {
+     "name": "IoCompleteRequest",
+     "aliases": []
+    },
+    {
+     "name": "IoCallDriver",
+     "aliases": []
+    },
+    {
+     "name": "MmMapIoSpace",
+     "aliases": []
+    },
+    {
+     "name": "MmGetSystemRoutineAddress",
+     "aliases": []
+    },
+    {
+     "name": "PsSetCreateProcessNotifyRoutineEx",
+     "aliases": [
+      "PsSetCreateProcessNotifyRoutine"
+     ]
+    },
+    {
+     "name": "ObReferenceObjectByHandle",
+     "aliases": []
+    },
+    {
+     "name": "WdfDriverCreate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs-ddi",
+     "path": "wdk-ddi-src/content/wdm",
+     "why": "per-routine WDM DDI reference"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs-ddi",
+     "path": "wdk-ddi-src/content/ntddk",
+     "why": "Ps*/Ke* routines in ntddk.h"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs-ddi",
+     "path": "wdk-ddi-src/content/wdfdriver",
+     "why": "KMDF driver object functions"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptography functions (CryptoAPI, CNG, DPAPI, certificates)",
+   "why": "Crypt*, BCrypt*, NCrypt* and Cert* names carry no harvest head and are only listed in the per-header reference pages.",
+   "answers": [
+    {
+     "name": "BCryptOpenAlgorithmProvider",
+     "aliases": []
+    },
+    {
+     "name": "BCryptGenRandom",
+     "aliases": []
+    },
+    {
+     "name": "BCryptHashData",
+     "aliases": []
+    },
+    {
+     "name": "NCryptOpenStorageProvider",
+     "aliases": []
+    },
+    {
+     "name": "CryptProtectData",
+     "aliases": []
+    },
+    {
+     "name": "CryptUnprotectData",
+     "aliases": []
+    },
+    {
+     "name": "CertOpenStore",
+     "aliases": []
+    },
+    {
+     "name": "CertFindCertificateInStore",
+     "aliases": []
+    },
+    {
+     "name": "CryptBinaryToStringW",
+     "aliases": [
+      "CryptBinaryToString",
+      "CryptBinaryToStringA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/bcrypt",
+     "why": "CNG function reference"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/wincrypt",
+     "why": "CryptoAPI and certificate functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/dpapi",
+     "why": "CryptProtectData family"
+    }
+   ]
+  },
+  {
+   "kind": "HTTP, internet and IP helper functions (WinHTTP, WinINet, IP Helper, DNS, URLMon)",
+   "why": "Only Winsock fits the Socket head; the higher-level network libraries use prefixes like WinHttp, Internet, Dns and Get*Addresses that no head catches.",
+   "answers": [
+    {
+     "name": "WinHttpOpen",
+     "aliases": []
+    },
+    {
+     "name": "WinHttpSendRequest",
+     "aliases": []
+    },
+    {
+     "name": "WinHttpReceiveResponse",
+     "aliases": []
+    },
+    {
+     "name": "InternetOpenW",
+     "aliases": [
+      "InternetOpen",
+      "InternetOpenA"
+     ]
+    },
+    {
+     "name": "InternetReadFile",
+     "aliases": []
+    },
+    {
+     "name": "HttpOpenRequestW",
+     "aliases": [
+      "HttpOpenRequest",
+      "HttpOpenRequestA"
+     ]
+    },
+    {
+     "name": "GetAdaptersAddresses",
+     "aliases": []
+    },
+    {
+     "name": "IcmpSendEcho",
+     "aliases": []
+    },
+    {
+     "name": "DnsQuery_W",
+     "aliases": [
+      "DnsQuery",
+      "DnsQuery_A"
+     ]
+    },
+    {
+     "name": "URLDownloadToFileW",
+     "aliases": [
+      "URLDownloadToFile",
+      "URLDownloadToFileA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/winhttp",
+     "why": "WinHTTP function reference"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/wininet",
+     "why": "WinINet function reference"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/iphlpapi",
+     "why": "IP Helper function reference"
+    }
+   ]
+  },
+  {
+   "kind": "Diagnostics and debugging (DbgHelp, PSAPI, ETW)",
+   "why": "Debugging and tracing libraries use Sym*, MiniDump*, Enum* and Event* names that the head words never match.",
+   "answers": [
+    {
+     "name": "MiniDumpWriteDump",
+     "aliases": []
+    },
+    {
+     "name": "SymInitialize",
+     "aliases": []
+    },
+    {
+     "name": "SymFromAddr",
+     "aliases": []
+    },
+    {
+     "name": "StackWalk64",
+     "aliases": [
+      "StackWalk",
+      "StackWalkEx"
+     ]
+    },
+    {
+     "name": "UnDecorateSymbolName",
+     "aliases": []
+    },
+    {
+     "name": "EnumProcessModules",
+     "aliases": [
+      "K32EnumProcessModules"
+     ]
+    },
+    {
+     "name": "GetModuleFileNameExW",
+     "aliases": [
+      "GetModuleFileNameEx"
+     ]
+    },
+    {
+     "name": "EventRegister",
+     "aliases": []
+    },
+    {
+     "name": "StartTraceW",
+     "aliases": [
+      "StartTrace"
+     ]
+    },
+    {
+     "name": "OutputDebugStringW",
+     "aliases": [
+      "OutputDebugString",
+      "OutputDebugStringA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/dbghelp",
+     "why": "DbgHelp function reference"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/psapi",
+     "why": "PSAPI function reference"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/evntrace",
+     "why": "ETW controller and consumer functions"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Windows 10/11 additions (pseudoconsole, new memory, DPI)",
+   "why": "Recent functions are under-covered by the Wikipedia category and the older conceptual pages, and names like CreatePseudoConsole or VirtualAlloc2 dodge the heads.",
+   "answers": [
+    {
+     "name": "CreatePseudoConsole",
+     "aliases": []
+    },
+    {
+     "name": "ResizePseudoConsole",
+     "aliases": []
+    },
+    {
+     "name": "ClosePseudoConsole",
+     "aliases": []
+    },
+    {
+     "name": "VirtualAlloc2",
+     "aliases": []
+    },
+    {
+     "name": "MapViewOfFile3",
+     "aliases": []
+    },
+    {
+     "name": "CreateFile2",
+     "aliases": []
+    },
+    {
+     "name": "PrefetchVirtualMemory",
+     "aliases": []
+    },
+    {
+     "name": "SetProcessDpiAwarenessContext",
+     "aliases": []
+    },
+    {
+     "name": "GetDpiForWindow",
+     "aliases": []
+    },
+    {
+     "name": "GetSystemCpuSetInformation",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/consoleapi",
+     "why": "pseudoconsole function pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/memoryapi",
+     "why": "VirtualAlloc2, MapViewOfFile3 and others"
+    },
+    {
+     "kind": "local",
+     "ref": "src/microsoft-terminal",
+     "path": "",
+     "why": "ConPTY code calls the pseudoconsole API"
+    }
+   ]
+  },
+  {
+   "kind": "Shell helper functions (shlwapi, shellapi)",
+   "why": "Path*, Str*, SHFile* and Shell_* utilities match no harvest head and appear only in the per-header reference.",
+   "answers": [
+    {
+     "name": "PathFileExistsW",
+     "aliases": [
+      "PathFileExists",
+      "PathFileExistsA"
+     ]
+    },
+    {
+     "name": "PathCombineW",
+     "aliases": [
+      "PathCombine",
+      "PathCombineA"
+     ]
+    },
+    {
+     "name": "PathRemoveFileSpecW",
+     "aliases": [
+      "PathRemoveFileSpec"
+     ]
+    },
+    {
+     "name": "StrCmpLogicalW",
+     "aliases": []
+    },
+    {
+     "name": "SHFileOperationW",
+     "aliases": [
+      "SHFileOperation",
+      "SHFileOperationA"
+     ]
+    },
+    {
+     "name": "SHCreateDirectoryExW",
+     "aliases": [
+      "SHCreateDirectoryEx"
+     ]
+    },
+    {
+     "name": "Shell_NotifyIconW",
+     "aliases": [
+      "Shell_NotifyIcon",
+      "Shell_NotifyIconA"
+     ]
+    },
+    {
+     "name": "DragQueryFileW",
+     "aliases": [
+      "DragQueryFile",
+      "DragQueryFileA"
+     ]
+    },
+    {
+     "name": "SHBrowseForFolderW",
+     "aliases": [
+      "SHBrowseForFolder"
+     ]
+    },
+    {
+     "name": "ExtractIconW",
+     "aliases": [
+      "ExtractIcon",
+      "ExtractIconA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/shlwapi",
+     "why": "lightweight shell utility functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/shellapi",
+     "why": "shellapi.h functions"
+    }
+   ]
+  }
+ ]
+}

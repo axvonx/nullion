@@ -1,0 +1,42 @@
+[
+ {
+  "guess": "exhaustive",
+  "member": false,
+  "unsure": true,
+  "name": "exhaustive",
+  "tier": "heisenbug",
+  "why": "I don't recognise this as a named static analysis tool; it may be a generic word or a niche project."
+ },
+ {
+  "guess": "sqlcheck",
+  "member": true,
+  "unsure": false,
+  "name": "sqlcheck",
+  "tier": "race",
+  "why": "sqlcheck is a published open-source tool that statically detects anti-patterns in SQL queries without running them."
+ },
+ {
+  "guess": "svlint",
+  "member": true,
+  "unsure": false,
+  "name": "svlint",
+  "tier": "heisenbug",
+  "why": "svlint is an open-source linter for SystemVerilog that checks source code without simulating it."
+ },
+ {
+  "guess": "Verible",
+  "member": true,
+  "unsure": false,
+  "name": "Verible",
+  "tier": "race",
+  "why": "Verible is Google's SystemVerilog tool suite, whose verible-verilog-lint checks source code statically."
+ },
+ {
+  "guess": "SpyGlass",
+  "member": true,
+  "unsure": false,
+  "name": "SpyGlass",
+  "tier": "race",
+  "why": "Synopsys SpyGlass is a commercial static analysis and lint tool for hardware description language (RTL) code."
+ }
+]

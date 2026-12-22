@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Missing Abstraction",
+  "member": true,
+  "unsure": false,
+  "name": "Missing Abstraction",
+  "tier": "race",
+  "why": "Named design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Multifaceted Abstraction",
+  "member": true,
+  "unsure": false,
+  "name": "Multifaceted Abstraction",
+  "tier": "heisenbug",
+  "why": "Named abstraction design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Unutilized Abstraction",
+  "member": true,
+  "unsure": false,
+  "name": "Unutilized Abstraction",
+  "tier": "heisenbug",
+  "why": "Named abstraction design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Deficient Encapsulation",
+  "member": true,
+  "unsure": false,
+  "name": "Deficient Encapsulation",
+  "tier": "race",
+  "why": "Named encapsulation design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Leaky Encapsulation",
+  "member": true,
+  "unsure": false,
+  "name": "Leaky Encapsulation",
+  "tier": "race",
+  "why": "Named encapsulation design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Broken Modularization",
+  "member": true,
+  "unsure": false,
+  "name": "Broken Modularization",
+  "tier": "heisenbug",
+  "why": "Named modularization design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Hub-like Modularization",
+  "member": true,
+  "unsure": false,
+  "name": "Hub-like Modularization",
+  "tier": "heisenbug",
+  "why": "Named modularization design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Rebellious Hierarchy",
+  "member": true,
+  "unsure": false,
+  "name": "Rebellious Hierarchy",
+  "tier": "heisenbug",
+  "why": "Named hierarchy design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Wide Hierarchy",
+  "member": true,
+  "unsure": false,
+  "name": "Wide Hierarchy",
+  "tier": "heisenbug",
+  "why": "Named hierarchy design smell in Suryanarayana et al.'s Refactoring for Software Design Smells."
+ },
+ {
+  "guess": "Chain Indexing",
+  "member": true,
+  "unsure": false,
+  "name": "Chain Indexing",
+  "tier": "heisenbug",
+  "why": "Named ML/pandas code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "NaN Equivalence Comparison Misused",
+  "member": true,
+  "unsure": false,
+  "name": "NaN Equivalence Comparison Misused",
+  "tier": "heisenbug",
+  "why": "Named ML code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "Unnecessary Iteration",
+  "member": true,
+  "unsure": false,
+  "name": "Unnecessary Iteration",
+  "tier": "race",
+  "why": "Named ML/pandas code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "Hyperparameter Not Explicitly Set",
+  "member": true,
+  "unsure": false,
+  "name": "Hyperparameter Not Explicitly Set",
+  "tier": "heisenbug",
+  "why": "Named ML code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "Randomness Uncontrolled",
+  "member": true,
+  "unsure": false,
+  "name": "Randomness Uncontrolled",
+  "tier": "heisenbug",
+  "why": "Named ML code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "Gradients Not Cleared Before Backward Propagation",
+  "member": true,
+  "unsure": false,
+  "name": "Gradients Not Cleared Before Backward Propagation",
+  "tier": "heisenbug",
+  "why": "Named ML code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "Training / Evaluation Mode Improper Toggling",
+  "member": true,
+  "unsure": false,
+  "name": "Training/Evaluation Mode Improper Toggling",
+  "tier": "heisenbug",
+  "why": "Named ML code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "In-Place APIs Misused",
+  "member": true,
+  "unsure": false,
+  "name": "In-Place APIs Misused",
+  "tier": "heisenbug",
+  "why": "Named ML code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "No Scaling Before Scaling-sensitive Operation",
+  "member": true,
+  "unsure": false,
+  "name": "No Scaling Before Scaling-sensitive Operation",
+  "tier": "heisenbug",
+  "why": "Named ML code smell in Tang et al.'s catalogue of code smells for machine learning applications."
+ },
+ {
+  "guess": "Memory Not Freed",
+  "member": false,
+  "unsure": true,
+  "name": "Memory Not Freed",
+  "tier": "leak",
+  "why": "Close to the excluded memory leak bug, though it appears as a named ML smell; reviewer to check."
+ },
+ {
+  "guess": "Sleepy Test",
+  "member": true,
+  "unsure": false,
+  "name": "Sleepy Test",
+  "tier": "heisenbug",
+  "why": "Named test smell in the tsDetect test-smell catalogue (Peruma et al.)."
+ },
+ {
+  "guess": "Empty Test",
+  "member": true,
+  "unsure": false,
+  "name": "Empty Test",
+  "tier": "race",
+  "why": "Named test smell in the tsDetect test-smell catalogue (Peruma et al.)."
+ },
+ {
+  "guess": "Ignored Test",
+  "member": true,
+  "unsure": false,
+  "name": "Ignored Test",
+  "tier": "race",
+  "why": "Named test smell in the tsDetect test-smell catalogue (Peruma et al.)."
+ },
+ {
+  "guess": "Redundant Print",
+  "member": true,
+  "unsure": false,
+  "name": "Redundant Print",
+  "tier": "heisenbug",
+  "why": "Named test smell in the tsDetect test-smell catalogue (Peruma et al.)."
+ },
+ {
+  "guess": "Duplicate Assert",
+  "member": true,
+  "unsure": false,
+  "name": "Duplicate Assert",
+  "tier": "race",
+  "why": "Named test smell in the tsDetect test-smell catalogue (Peruma et al.)."
+ },
+ {
+  "guess": "Constructor Initialization",
+  "member": true,
+  "unsure": false,
+  "name": "Constructor Initialization",
+  "tier": "heisenbug",
+  "why": "Named test smell in the tsDetect test-smell catalogue (Peruma et al.)."
+ }
+]

@@ -1,0 +1,313 @@
+{
+ "cid": "linux-system-call",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "32-bit time64 syscall variants",
+   "why": "The y2038 *_time64 entries exist only in the 32-bit syscall tables and have no man2 pages of their own, so neither man2 nor the wiki category lists them.",
+   "answers": [
+    {
+     "name": "clock_gettime64",
+     "aliases": []
+    },
+    {
+     "name": "clock_settime64",
+     "aliases": []
+    },
+    {
+     "name": "clock_nanosleep_time64",
+     "aliases": []
+    },
+    {
+     "name": "futex_time64",
+     "aliases": []
+    },
+    {
+     "name": "ppoll_time64",
+     "aliases": []
+    },
+    {
+     "name": "pselect6_time64",
+     "aliases": []
+    },
+    {
+     "name": "utimensat_time64",
+     "aliases": []
+    },
+    {
+     "name": "recvmmsg_time64",
+     "aliases": []
+    },
+    {
+     "name": "semtimedop_time64",
+     "aliases": []
+    },
+    {
+     "name": "io_pgetevents_time64",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/entry/syscalls/syscall_32.tbl",
+     "path": "",
+     "why": "i386 table with all *_time64 entries"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/arm/tools/syscall.tbl",
+     "path": "",
+     "why": "ARM table with time64 variants"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/scripts/syscall.tbl",
+     "path": "",
+     "why": "generic table with time64 entries"
+    }
+   ]
+  },
+  {
+   "kind": "recent syscalls newer than man-pages",
+   "why": "man-pages lags the kernel, so calls merged in recent releases have no man2 page yet and the wiki category rarely lists them.",
+   "answers": [
+    {
+     "name": "cachestat",
+     "aliases": []
+    },
+    {
+     "name": "futex_waitv",
+     "aliases": []
+    },
+    {
+     "name": "futex_wake",
+     "aliases": []
+    },
+    {
+     "name": "futex_requeue",
+     "aliases": []
+    },
+    {
+     "name": "map_shadow_stack",
+     "aliases": []
+    },
+    {
+     "name": "listmount",
+     "aliases": []
+    },
+    {
+     "name": "statmount",
+     "aliases": []
+    },
+    {
+     "name": "lsm_get_self_attr",
+     "aliases": []
+    },
+    {
+     "name": "lsm_list_modules",
+     "aliases": []
+    },
+    {
+     "name": "getxattrat",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/x86/entry/syscalls/syscall_64.tbl",
+     "path": "",
+     "why": "x86-64 table has the newest calls at its end"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/scripts/syscall.tbl",
+     "path": "",
+     "why": "generic table for newer architectures"
+    }
+   ]
+  },
+  {
+   "kind": "Alpha OSF/1 compatibility calls",
+   "why": "Alpha's osf_* and getx* calls appear only in the Alpha syscall table and are not documented in man2.",
+   "answers": [
+    {
+     "name": "osf_getsysinfo",
+     "aliases": []
+    },
+    {
+     "name": "osf_setsysinfo",
+     "aliases": []
+    },
+    {
+     "name": "osf_statfs",
+     "aliases": []
+    },
+    {
+     "name": "osf_getdirentries",
+     "aliases": []
+    },
+    {
+     "name": "osf_select",
+     "aliases": []
+    },
+    {
+     "name": "osf_mount",
+     "aliases": []
+    },
+    {
+     "name": "osf_sigprocmask",
+     "aliases": []
+    },
+    {
+     "name": "osf_utsname",
+     "aliases": []
+    },
+    {
+     "name": "getxpid",
+     "aliases": []
+    },
+    {
+     "name": "getxuid",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/alpha/kernel/syscalls/syscall.tbl",
+     "path": "",
+     "why": "Alpha syscall table"
+    }
+   ]
+  },
+  {
+   "kind": "PowerPC, s390 and SPARC private calls",
+   "why": "These arch-private entries exist only in their own architectures' tables and mostly lack man2 pages.",
+   "answers": [
+    {
+     "name": "switch_endian",
+     "aliases": []
+    },
+    {
+     "name": "swapcontext",
+     "aliases": []
+    },
+    {
+     "name": "sys_debug_setcontext",
+     "aliases": [
+      "debug_setcontext"
+     ]
+    },
+    {
+     "name": "rtas",
+     "aliases": []
+    },
+    {
+     "name": "multiplexer",
+     "aliases": []
+    },
+    {
+     "name": "s390_runtime_instr",
+     "aliases": []
+    },
+    {
+     "name": "s390_pci_mmio_read",
+     "aliases": []
+    },
+    {
+     "name": "s390_pci_mmio_write",
+     "aliases": []
+    },
+    {
+     "name": "utrap_install",
+     "aliases": []
+    },
+    {
+     "name": "kern_features",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/powerpc/kernel/syscalls/syscall.tbl",
+     "path": "",
+     "why": "PowerPC table"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/s390/kernel/syscalls/syscall.tbl",
+     "path": "",
+     "why": "s390 table"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/sparc/kernel/syscalls/syscall.tbl",
+     "path": "",
+     "why": "SPARC table"
+    }
+   ]
+  },
+  {
+   "kind": "RISC-V, m68k, ARC and MIPS private calls",
+   "why": "These are defined in per-arch uapi unistd headers or tables that man2 does not enumerate.",
+   "answers": [
+    {
+     "name": "riscv_flush_icache",
+     "aliases": []
+    },
+    {
+     "name": "riscv_hwprobe",
+     "aliases": []
+    },
+    {
+     "name": "atomic_cmpxchg_32",
+     "aliases": []
+    },
+    {
+     "name": "atomic_barrier",
+     "aliases": []
+    },
+    {
+     "name": "arc_settls",
+     "aliases": []
+    },
+    {
+     "name": "arc_gettls",
+     "aliases": []
+    },
+    {
+     "name": "arc_usr_cmpxchg",
+     "aliases": []
+    },
+    {
+     "name": "sysmips",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/riscv/include/uapi/asm/unistd.h",
+     "path": "",
+     "why": "RISC-V private syscalls"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/m68k/kernel/syscalls/syscall.tbl",
+     "path": "",
+     "why": "m68k table"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/arch/arc/include/uapi/asm/unistd.h",
+     "path": "",
+     "why": "ARC private syscalls"
+    }
+   ]
+  }
+ ]
+}

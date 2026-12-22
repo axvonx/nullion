@@ -1,0 +1,564 @@
+{
+ "cid": "win32-api-function",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "GDI drawing and user32 input/UI functions with other nouns",
+   "why": "The src/win32 tree holds conceptual docs, not the per-function reference (sdk-api), and the head nouns (Handle, Window, Key...) skip functions named for pens, regions, carets, menus or bare verbs.",
+   "answers": [
+    {
+     "name": "SetPixel",
+     "aliases": []
+    },
+    {
+     "name": "ExtFloodFill",
+     "aliases": []
+    },
+    {
+     "name": "PolyBezier",
+     "aliases": []
+    },
+    {
+     "name": "StretchBlt",
+     "aliases": []
+    },
+    {
+     "name": "CreateRoundRectRgn",
+     "aliases": []
+    },
+    {
+     "name": "GetAsyncKeyState",
+     "aliases": []
+    },
+    {
+     "name": "SetCursorPos",
+     "aliases": []
+    },
+    {
+     "name": "TrackPopupMenu",
+     "aliases": []
+    },
+    {
+     "name": "FlashWindowEx",
+     "aliases": []
+    },
+    {
+     "name": "SwapMouseButton",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/wingdi",
+     "why": "one nf-wingdi-* file per GDI function"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/winuser",
+     "why": "one nf-winuser-* file per user32 function"
+    }
+   ]
+  },
+  {
+   "kind": "WDK kernel-mode support routines (Ke, Mm, Ob, Ps, Cm, Se, Flt)",
+   "why": "src/windows-driver-docs is the conceptual driver guide; the routine reference lives in the separate windows-driver-docs-ddi repo.",
+   "answers": [
+    {
+     "name": "KeAcquireInStackQueuedSpinLock",
+     "aliases": []
+    },
+    {
+     "name": "KeStackAttachProcess",
+     "aliases": []
+    },
+    {
+     "name": "MmGetSystemRoutineAddress",
+     "aliases": []
+    },
+    {
+     "name": "MmProbeAndLockPages",
+     "aliases": []
+    },
+    {
+     "name": "ObRegisterCallbacks",
+     "aliases": []
+    },
+    {
+     "name": "PsSetCreateProcessNotifyRoutineEx",
+     "aliases": []
+    },
+    {
+     "name": "PsLookupProcessByProcessId",
+     "aliases": []
+    },
+    {
+     "name": "CmRegisterCallbackEx",
+     "aliases": []
+    },
+    {
+     "name": "SeAccessCheck",
+     "aliases": []
+    },
+    {
+     "name": "FltRegisterFilter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs-ddi",
+     "path": "wdk-ddi-src/content/wdm",
+     "why": "reference file per WDM routine"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs-ddi",
+     "path": "wdk-ddi-src/content/ntifs",
+     "why": "file-system and process routines"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs-ddi",
+     "path": "wdk-ddi-src/content/fltkernel",
+     "why": "filter manager Flt* routines"
+    }
+   ]
+  },
+  {
+   "kind": "Network management, IP Helper and HTTP client functions",
+   "why": "Their reference is in sdk-api under separate headers, and the only networking head noun is Socket.",
+   "answers": [
+    {
+     "name": "GetAdaptersAddresses",
+     "aliases": []
+    },
+    {
+     "name": "GetExtendedTcpTable",
+     "aliases": []
+    },
+    {
+     "name": "IcmpSendEcho",
+     "aliases": []
+    },
+    {
+     "name": "SendARP",
+     "aliases": []
+    },
+    {
+     "name": "NetUserAdd",
+     "aliases": []
+    },
+    {
+     "name": "NetShareEnum",
+     "aliases": []
+    },
+    {
+     "name": "WinHttpOpen",
+     "aliases": []
+    },
+    {
+     "name": "InternetOpen",
+     "aliases": [
+      "InternetOpenA",
+      "InternetOpenW"
+     ]
+    },
+    {
+     "name": "InternetReadFile",
+     "aliases": []
+    },
+    {
+     "name": "WNetAddConnection2",
+     "aliases": [
+      "WNetAddConnection2A",
+      "WNetAddConnection2W"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/iphlpapi",
+     "why": "IP Helper functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/wininet",
+     "why": "WinINet functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/lmaccess",
+     "why": "NetUser* and NetGroup* functions"
+    }
+   ]
+  },
+  {
+   "kind": "Multimedia, graphics and game entry points",
+   "why": "They are exported by winmm, d3d, opengl32 and xinput DLLs, outside the core object nouns the plan searches for.",
+   "answers": [
+    {
+     "name": "timeBeginPeriod",
+     "aliases": []
+    },
+    {
+     "name": "timeGetTime",
+     "aliases": []
+    },
+    {
+     "name": "PlaySound",
+     "aliases": [
+      "PlaySoundA",
+      "PlaySoundW"
+     ]
+    },
+    {
+     "name": "mciSendString",
+     "aliases": [
+      "mciSendStringA",
+      "mciSendStringW"
+     ]
+    },
+    {
+     "name": "waveOutOpen",
+     "aliases": []
+    },
+    {
+     "name": "midiOutShortMsg",
+     "aliases": []
+    },
+    {
+     "name": "joyGetPosEx",
+     "aliases": []
+    },
+    {
+     "name": "wglCreateContext",
+     "aliases": []
+    },
+    {
+     "name": "D3D11CreateDevice",
+     "aliases": []
+    },
+    {
+     "name": "XInputGetState",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "wine-mirror/wine",
+     "path": "dlls/winmm/winmm.spec",
+     "why": "winmm export list; filter to documented names"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/mmeapi",
+     "why": "wave and MIDI functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/timeapi",
+     "why": "multimedia timer functions"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptography, certificate and data-protection functions",
+   "why": "CNG, CryptoAPI and DPAPI names use nouns such as Hash, Cert and Data, and their reference pages sit in sdk-api.",
+   "answers": [
+    {
+     "name": "BCryptGenRandom",
+     "aliases": []
+    },
+    {
+     "name": "BCryptOpenAlgorithmProvider",
+     "aliases": []
+    },
+    {
+     "name": "BCryptHashData",
+     "aliases": []
+    },
+    {
+     "name": "NCryptOpenStorageProvider",
+     "aliases": []
+    },
+    {
+     "name": "CryptGenRandom",
+     "aliases": []
+    },
+    {
+     "name": "CryptProtectData",
+     "aliases": []
+    },
+    {
+     "name": "CryptUnprotectData",
+     "aliases": []
+    },
+    {
+     "name": "CertOpenStore",
+     "aliases": []
+    },
+    {
+     "name": "CertGetCertificateChain",
+     "aliases": []
+    },
+    {
+     "name": "PFXImportCertStore",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/bcrypt",
+     "why": "CNG primitives"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/wincrypt",
+     "why": "CryptoAPI and Cert* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/dpapi",
+     "why": "data-protection functions"
+    }
+   ]
+  },
+  {
+   "kind": "Shell path, string and COM automation helpers",
+   "why": "Small utility functions in shlwapi and oleaut32 get only reference pages, with no conceptual article or matching object noun.",
+   "answers": [
+    {
+     "name": "PathFileExists",
+     "aliases": [
+      "PathFileExistsA",
+      "PathFileExistsW"
+     ]
+    },
+    {
+     "name": "PathCombine",
+     "aliases": [
+      "PathCombineA",
+      "PathCombineW"
+     ]
+    },
+    {
+     "name": "PathCanonicalize",
+     "aliases": [
+      "PathCanonicalizeA",
+      "PathCanonicalizeW"
+     ]
+    },
+    {
+     "name": "StrCmpLogicalW",
+     "aliases": [
+      "StrCmpLogical"
+     ]
+    },
+    {
+     "name": "StrFormatByteSizeW",
+     "aliases": [
+      "StrFormatByteSize",
+      "StrFormatByteSizeA"
+     ]
+    },
+    {
+     "name": "SHAutoComplete",
+     "aliases": []
+    },
+    {
+     "name": "SysAllocString",
+     "aliases": []
+    },
+    {
+     "name": "VariantChangeType",
+     "aliases": []
+    },
+    {
+     "name": "SafeArrayCreate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/shlwapi",
+     "why": "Path*, Str* and SH* helpers"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/oleauto",
+     "why": "BSTR, VARIANT and SAFEARRAY functions"
+    }
+   ]
+  },
+  {
+   "kind": "Debugging, symbol, tracing and performance functions",
+   "why": "DbgHelp, PSAPI, PDH and ETW are side libraries whose names use nouns such as Sym, Dump, Counter and Trace.",
+   "answers": [
+    {
+     "name": "MiniDumpWriteDump",
+     "aliases": []
+    },
+    {
+     "name": "StackWalk64",
+     "aliases": [
+      "StackWalk"
+     ]
+    },
+    {
+     "name": "SymInitialize",
+     "aliases": [
+      "SymInitializeW"
+     ]
+    },
+    {
+     "name": "SymFromAddr",
+     "aliases": [
+      "SymFromAddrW"
+     ]
+    },
+    {
+     "name": "UnDecorateSymbolName",
+     "aliases": [
+      "UnDecorateSymbolNameW"
+     ]
+    },
+    {
+     "name": "ImageNtHeader",
+     "aliases": []
+    },
+    {
+     "name": "EnumProcessModules",
+     "aliases": [
+      "K32EnumProcessModules"
+     ]
+    },
+    {
+     "name": "PdhOpenQuery",
+     "aliases": [
+      "PdhOpenQueryA",
+      "PdhOpenQueryW"
+     ]
+    },
+    {
+     "name": "PdhCollectQueryData",
+     "aliases": []
+    },
+    {
+     "name": "StartTrace",
+     "aliases": [
+      "StartTraceA",
+      "StartTraceW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/dbghelp",
+     "why": "symbol and stack functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/psapi",
+     "why": "process status functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/pdh",
+     "why": "performance counter functions"
+    }
+   ]
+  },
+  {
+   "kind": "Functions added in Windows 8, 10 and 11",
+   "why": "The Wikipedia category and older conceptual articles centre on classic Win32, so recent additions appear mostly in the sdk-api reference.",
+   "answers": [
+    {
+     "name": "VirtualAlloc2",
+     "aliases": []
+    },
+    {
+     "name": "MapViewOfFile3",
+     "aliases": []
+    },
+    {
+     "name": "CreatePseudoConsole",
+     "aliases": []
+    },
+    {
+     "name": "SetThreadDescription",
+     "aliases": []
+    },
+    {
+     "name": "GetDpiForWindow",
+     "aliases": []
+    },
+    {
+     "name": "SetProcessDpiAwarenessContext",
+     "aliases": []
+    },
+    {
+     "name": "GetSystemTimePreciseAsFileTime",
+     "aliases": []
+    },
+    {
+     "name": "PrefetchVirtualMemory",
+     "aliases": []
+    },
+    {
+     "name": "GetTempPath2",
+     "aliases": [
+      "GetTempPath2A",
+      "GetTempPath2W"
+     ]
+    },
+    {
+     "name": "IsWow64Process2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/memoryapi",
+     "why": "newer memory functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/processthreadsapi",
+     "why": "newer process and thread functions"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sdk-api",
+     "path": "sdk-api-src/content/winuser",
+     "why": "per-monitor DPI functions"
+    }
+   ]
+  }
+ ]
+}

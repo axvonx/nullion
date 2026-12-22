@@ -1,0 +1,577 @@
+{
+ "cid": "payment-system",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "National RTGS and central-bank settlement systems",
+   "why": "The gateway repos only list merchant connectors, and the wiki payment categories hold few of the country-level wholesale systems, which are mostly named inside list articles.",
+   "answers": [
+    {
+     "name": "BOJ-NET",
+     "aliases": [
+      "BOJNET",
+      "Bank of Japan Financial Network System"
+     ]
+    },
+    {
+     "name": "Lynx",
+     "aliases": [
+      "Lynx Canada"
+     ]
+    },
+    {
+     "name": "Large Value Transfer System",
+     "aliases": [
+      "LVTS"
+     ]
+    },
+    {
+     "name": "MEPS+",
+     "aliases": [
+      "MEPS",
+      "MAS Electronic Payment System"
+     ]
+    },
+    {
+     "name": "BI-RTGS",
+     "aliases": [
+      "Bank Indonesia RTGS"
+     ]
+    },
+    {
+     "name": "BAHTNET",
+     "aliases": [
+      "Bank of Thailand Automated High-value Transfer Network"
+     ]
+    },
+    {
+     "name": "Swiss Interbank Clearing",
+     "aliases": [
+      "SIC"
+     ]
+    },
+    {
+     "name": "RITS",
+     "aliases": [
+      "Reserve Bank Information and Transfer System"
+     ]
+    },
+    {
+     "name": "SORBNET2",
+     "aliases": [
+      "SORBNET"
+     ]
+    },
+    {
+     "name": "BOK-Wire+",
+     "aliases": [
+      "BOK-Wire"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time gross settlement",
+     "path": "",
+     "why": "members are RTGS systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+     "path": "",
+     "why": "lists existing systems by country"
+    }
+   ]
+  },
+  {
+   "kind": "National instant payment schemes",
+   "why": "Many are recent bank-run account-to-account rails that global card gateways do not expose as connectors and that often lack their own categorised article.",
+   "answers": [
+    {
+     "name": "PromptPay",
+     "aliases": [
+      "Prompt Pay"
+     ]
+    },
+    {
+     "name": "DuitNow",
+     "aliases": [
+      "Duit Now"
+     ]
+    },
+    {
+     "name": "BI-FAST",
+     "aliases": [
+      "BI FAST"
+     ]
+    },
+    {
+     "name": "InstaPay",
+     "aliases": [
+      "Insta Pay"
+     ]
+    },
+    {
+     "name": "Raast",
+     "aliases": []
+    },
+    {
+     "name": "New Payments Platform",
+     "aliases": [
+      "NPP"
+     ]
+    },
+    {
+     "name": "SPEI",
+     "aliases": [
+      "Sistema de Pagos Electrónicos Interbancarios"
+     ]
+    },
+    {
+     "name": "Bizum",
+     "aliases": []
+    },
+    {
+     "name": "PayShap",
+     "aliases": [
+      "Pay Shap"
+     ]
+    },
+    {
+     "name": "Express Elixir",
+     "aliases": [
+      "Elixir Express"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Instant_payment",
+     "path": "",
+     "why": "names instant schemes by country"
+    }
+   ]
+  },
+  {
+   "kind": "National debit card schemes and ATM interbank networks",
+   "why": "Domestic switches sit behind acquirers rather than appearing as gateways, and Wikipedia files them under interbank networks and debit cards.",
+   "answers": [
+    {
+     "name": "Girocard",
+     "aliases": [
+      "electronic cash"
+     ]
+    },
+    {
+     "name": "Bancomat",
+     "aliases": [
+      "PagoBancomat"
+     ]
+    },
+    {
+     "name": "Dankort",
+     "aliases": []
+    },
+    {
+     "name": "BankAxept",
+     "aliases": [
+      "Bank Axept"
+     ]
+    },
+    {
+     "name": "Troy",
+     "aliases": [
+      "Türkiye'nin Ödeme Yöntemi"
+     ]
+    },
+    {
+     "name": "Multibanco",
+     "aliases": []
+    },
+    {
+     "name": "Pulse",
+     "aliases": [
+      "PULSE network"
+     ]
+    },
+    {
+     "name": "NYCE",
+     "aliases": [
+      "New York Currency Exchange"
+     ]
+    },
+    {
+     "name": "Cirrus",
+     "aliases": [
+      "Cirrus network"
+     ]
+    },
+    {
+     "name": "Verve",
+     "aliases": [
+      "Verve card"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Interbank networks",
+     "path": "",
+     "why": "ATM and debit networks worldwide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Interbank_network",
+     "path": "",
+     "why": "covers networks by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Debit_card",
+     "path": "",
+     "why": "describes national debit schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Research e-cash and micropayment protocols",
+   "why": "These 1980s-2000s schemes live in papers and were never commercial connectors, and most have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "PayWord",
+     "aliases": [
+      "Pay Word"
+     ]
+    },
+    {
+     "name": "MicroMint",
+     "aliases": [
+      "Micro Mint"
+     ]
+    },
+    {
+     "name": "Millicent",
+     "aliases": [
+      "MilliCent"
+     ]
+    },
+    {
+     "name": "NetBill",
+     "aliases": [
+      "Net Bill"
+     ]
+    },
+    {
+     "name": "NetCash",
+     "aliases": [
+      "Net Cash"
+     ]
+    },
+    {
+     "name": "NetCheque",
+     "aliases": [
+      "Net Cheque"
+     ]
+    },
+    {
+     "name": "iKP",
+     "aliases": [
+      "Internet Keyed Payments"
+     ]
+    },
+    {
+     "name": "Peppercoin",
+     "aliases": []
+    },
+    {
+     "name": "CyberCoin",
+     "aliases": [
+      "Cyber Coin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://ntrg.cs.tcd.ie/mepeirce/project.html",
+     "path": "",
+     "why": "index of network payment mechanisms and digital cash"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.w3.org/ECommerce/Micropayments/",
+     "path": "",
+     "why": "W3C micropayments overview"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Micropayment",
+     "path": "",
+     "why": "history of micropayment systems"
+    }
+   ]
+  },
+  {
+   "kind": "Transit and stored-value smart card schemes",
+   "why": "Prepaid contactless schemes are categorised as smart cards or fare collection, not payments, and are not online gateways.",
+   "answers": [
+    {
+     "name": "Suica",
+     "aliases": []
+    },
+    {
+     "name": "PASMO",
+     "aliases": []
+    },
+    {
+     "name": "ICOCA",
+     "aliases": []
+    },
+    {
+     "name": "Oyster card",
+     "aliases": [
+      "Oyster"
+     ]
+    },
+    {
+     "name": "EZ-Link",
+     "aliases": [
+      "EZ Link"
+     ]
+    },
+    {
+     "name": "T-money",
+     "aliases": [
+      "Tmoney"
+     ]
+    },
+    {
+     "name": "EasyCard",
+     "aliases": [
+      "Easy Card"
+     ]
+    },
+    {
+     "name": "Nanaco",
+     "aliases": []
+    },
+    {
+     "name": "Rakuten Edy",
+     "aliases": [
+      "Edy"
+     ]
+    },
+    {
+     "name": "Chipknip",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Contactless smart cards",
+     "path": "",
+     "why": "members are stored-value card schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_smart_cards",
+     "path": "",
+     "why": "enumerates smart cards by region"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source payment engines, switches and libraries",
+   "why": "The repos used list the providers they connect to, not peer projects, and most such software has no Wikipedia article.",
+   "answers": [
+    {
+     "name": "Kill Bill",
+     "aliases": [
+      "Killbill"
+     ]
+    },
+    {
+     "name": "BTCPay Server",
+     "aliases": [
+      "BTCPay"
+     ]
+    },
+    {
+     "name": "Mojaloop",
+     "aliases": []
+    },
+    {
+     "name": "Rafiki",
+     "aliases": [
+      "Interledger Rafiki"
+     ]
+    },
+    {
+     "name": "jPOS",
+     "aliases": []
+    },
+    {
+     "name": "Omnipay",
+     "aliases": [
+      "PHP Omnipay"
+     ]
+    },
+    {
+     "name": "Payum",
+     "aliases": []
+    },
+    {
+     "name": "Cyclos",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/payments",
+     "path": "",
+     "why": "open-source payment projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/payment-gateway",
+     "path": "",
+     "why": "open-source gateways and libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Agentic and HTTP-native payment protocols",
+   "why": "They appeared from 2025 on, as specifications rather than processors, so connector folders and wiki categories lag behind them.",
+   "answers": [
+    {
+     "name": "x402",
+     "aliases": [
+      "x402 protocol"
+     ]
+    },
+    {
+     "name": "Agent Payments Protocol",
+     "aliases": [
+      "AP2"
+     ]
+    },
+    {
+     "name": "Agentic Commerce Protocol",
+     "aliases": [
+      "ACP"
+     ]
+    },
+    {
+     "name": "L402",
+     "aliases": [
+      "LSAT"
+     ]
+    },
+    {
+     "name": "Visa Intelligent Commerce",
+     "aliases": []
+    },
+    {
+     "name": "Mastercard Agent Pay",
+     "aliases": [
+      "Agent Pay"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google-agentic-commerce/AP2",
+     "path": "README.md",
+     "why": "AP2 specification repo"
+    },
+    {
+     "kind": "github",
+     "ref": "coinbase/x402",
+     "path": "README.md",
+     "why": "x402 specification repo"
+    },
+    {
+     "kind": "github",
+     "ref": "agentic-commerce-protocol/agentic-commerce-protocol",
+     "path": "README.md",
+     "why": "ACP specification repo"
+    }
+   ]
+  },
+  {
+   "kind": "Central bank digital currency systems and pilots",
+   "why": "They are recent public projects categorised as digital currencies, and no merchant gateway repo covers them as a group.",
+   "answers": [
+    {
+     "name": "e-CNY",
+     "aliases": [
+      "Digital yuan",
+      "Digital renminbi",
+      "DCEP"
+     ]
+    },
+    {
+     "name": "Sand Dollar",
+     "aliases": [
+      "Bahamian Sand Dollar"
+     ]
+    },
+    {
+     "name": "eNaira",
+     "aliases": [
+      "e-Naira"
+     ]
+    },
+    {
+     "name": "JAM-DEX",
+     "aliases": [
+      "JamDex"
+     ]
+    },
+    {
+     "name": "DCash",
+     "aliases": [
+      "D-Cash"
+     ]
+    },
+    {
+     "name": "mBridge",
+     "aliases": [
+      "Project mBridge"
+     ]
+    },
+    {
+     "name": "Bakong",
+     "aliases": []
+    },
+    {
+     "name": "Drex",
+     "aliases": [
+      "Digital real"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Central bank digital currencies",
+     "path": "",
+     "why": "members are CBDC projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
+     "path": "",
+     "why": "names CBDCs by country"
+    }
+   ]
+  }
+ ]
+}

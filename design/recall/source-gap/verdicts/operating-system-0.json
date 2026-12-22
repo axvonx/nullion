@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Hubris",
+  "member": true,
+  "unsure": false,
+  "name": "Hubris",
+  "tier": "race",
+  "why": "Hubris is Oxide Computer's open-source embedded Rust operating system kernel for microcontrollers."
+ },
+ {
+  "guess": "Asterinas",
+  "member": true,
+  "unsure": false,
+  "name": "Asterinas",
+  "tier": "heisenbug",
+  "why": "Asterinas is a Linux-compatible operating system kernel written in Rust, documented in its project repository and papers."
+ },
+ {
+  "guess": "Ironclad",
+  "member": false,
+  "unsure": true,
+  "name": "Ironclad",
+  "tier": "heisenbug",
+  "why": "Ironclad is a verified software stack from Microsoft Research, and I cannot confirm whether it counts as a complete OS or kernel."
+ },
+ {
+  "guess": "Kerla",
+  "member": true,
+  "unsure": false,
+  "name": "Kerla",
+  "tier": "heisenbug",
+  "why": "Kerla is a Linux-compatible monolithic kernel written in Rust, published in its project repository."
+ },
+ {
+  "guess": "Twizzler",
+  "member": true,
+  "unsure": false,
+  "name": "Twizzler",
+  "tier": "race",
+  "why": "Twizzler is a research operating system built around persistent objects, described in academic papers from the University of Pennsylvania."
+ },
+ {
+  "guess": "Hermit",
+  "member": true,
+  "unsure": false,
+  "name": "HermitOS",
+  "tier": "heisenbug",
+  "why": "HermitOS (RustyHermit) is a Rust unikernel that works as a standalone kernel, documented in its project repository and papers."
+ },
+ {
+  "guess": "Unikraft",
+  "member": false,
+  "unsure": true,
+  "name": "Unikraft",
+  "tier": "heisenbug",
+  "why": "Unikraft is a unikernel development kit, and I cannot tell whether an expert would count it as an OS rather than a build toolkit."
+ },
+ {
+  "guess": "Nanos",
+  "member": true,
+  "unsure": false,
+  "name": "Nanos",
+  "tier": "heisenbug",
+  "why": "Nanos is a Linux-compatible unikernel kernel from NanoVMs, documented in its project materials."
+ },
+ {
+  "guess": "ClickOS",
+  "member": true,
+  "unsure": false,
+  "name": "ClickOS",
+  "tier": "heisenbug",
+  "why": "ClickOS is a tiny operating system for network function virtualization, described in a NSDI paper by Martins et al."
+ },
+ {
+  "guess": "Drawbridge",
+  "member": true,
+  "unsure": false,
+  "name": "Drawbridge",
+  "tier": "heisenbug",
+  "why": "Drawbridge is a Microsoft Research library operating system, described in a 2011 paper by Porter et al."
+ },
+ {
+  "guess": "Pebble OS",
+  "member": true,
+  "unsure": false,
+  "name": "PebbleOS",
+  "tier": "race",
+  "why": "PebbleOS is the operating system that ran on Pebble smartwatches, documented in the open-source Pebble firmware project."
+ },
+ {
+  "guess": "embOS",
+  "member": true,
+  "unsure": false,
+  "name": "embOS",
+  "tier": "race",
+  "why": "embOS is SEGGER's commercial real-time operating system for embedded systems."
+ },
+ {
+  "guess": "DISPAK",
+  "member": false,
+  "unsure": true,
+  "name": "DISPAK",
+  "tier": "heisenbug",
+  "why": "I do not recognise DISPAK well enough to confirm it as a named operating system."
+ },
+ {
+  "guess": "Dubna monitor system",
+  "member": false,
+  "unsure": true,
+  "name": "Dubna monitor system",
+  "tier": "heisenbug",
+  "why": "The Dubna monitor was a Soviet-era batch monitor for JINR computers, but I cannot confirm the details well enough to be sure."
+ },
+ {
+  "guess": "DOS ES",
+  "member": true,
+  "unsure": false,
+  "name": "DOS/ES",
+  "tier": "heisenbug",
+  "why": "DOS/ES is a Japanese mainframe operating system for Fujitsu and Hitachi ES/9000-series machines."
+ },
+ {
+  "guess": "RAFOS",
+  "member": false,
+  "unsure": true,
+  "name": "RAFOS",
+  "tier": "heisenbug",
+  "why": "I do not recognise RAFOS well enough to confirm it as a named operating system."
+ },
+ {
+  "guess": "OS RV",
+  "member": false,
+  "unsure": true,
+  "name": "OS RV",
+  "tier": "heisenbug",
+  "why": "This may be the Russian real-time OS (OSRV), but I cannot confirm it well enough to be sure."
+ },
+ {
+  "guess": "Vinix",
+  "member": false,
+  "unsure": true,
+  "name": "Vinix",
+  "tier": "heisenbug",
+  "why": "Vinix may be a hobby Unix-like kernel project, but I cannot confirm it well enough to be sure."
+ },
+ {
+  "guess": "MOROS",
+  "member": true,
+  "unsure": false,
+  "name": "MOROS",
+  "tier": "heisenbug",
+  "why": "MOROS is a multitasking hobby operating system written in Rust, published in its project repository."
+ },
+ {
+  "guess": "TencentOS Tiny",
+  "member": true,
+  "unsure": false,
+  "name": "TencentOS Tiny",
+  "tier": "race",
+  "why": "TencentOS Tiny is Tencent's open-source real-time operating system for IoT devices, documented in its project repository."
+ },
+ {
+  "guess": "scmRTOS",
+  "member": true,
+  "unsure": false,
+  "name": "scmRTOS",
+  "tier": "heisenbug",
+  "why": "scmRTOS is an open-source real-time operating system for microcontrollers, documented in its project repository."
+ },
+ {
+  "guess": "DragonOS",
+  "member": true,
+  "unsure": false,
+  "name": "DragonOS",
+  "tier": "heisenbug",
+  "why": "DragonOS is an open-source operating system kernel written in Rust, documented in its project repository."
+ },
+ {
+  "guess": "rCore",
+  "member": true,
+  "unsure": false,
+  "name": "rCore",
+  "tier": "heisenbug",
+  "why": "rCore is a Rust teaching operating system from Tsinghua University, documented in its project repository and course materials."
+ },
+ {
+  "guess": "ArceOS",
+  "member": true,
+  "unsure": false,
+  "name": "ArceOS",
+  "tier": "heisenbug",
+  "why": "ArceOS is a modular operating system written in Rust, documented in its project repository and papers."
+ },
+ {
+  "guess": "Maestro",
+  "member": true,
+  "unsure": false,
+  "name": "Maestro",
+  "tier": "heisenbug",
+  "why": "Maestro is a Unix-like kernel written in Rust, published as an open-source project on GitHub."
+ }
+]

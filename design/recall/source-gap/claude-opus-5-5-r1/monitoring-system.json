@@ -1,0 +1,544 @@
+{
+ "cid": "monitoring-system",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "commercial SaaS observability and APM vendors",
+   "why": "Repology lists only distro packages and the kernel and BSD trees hold no product names, so closed-source hosted platforms never appear.",
+   "answers": [
+    {
+     "name": "Datadog",
+     "aliases": [
+      "DataDog"
+     ]
+    },
+    {
+     "name": "Instana",
+     "aliases": [
+      "IBM Instana"
+     ]
+    },
+    {
+     "name": "Lightstep",
+     "aliases": [
+      "LightStep",
+      "ServiceNow Cloud Observability"
+     ]
+    },
+    {
+     "name": "Sumo Logic",
+     "aliases": [
+      "SumoLogic"
+     ]
+    },
+    {
+     "name": "Chronosphere",
+     "aliases": []
+    },
+    {
+     "name": "LogicMonitor",
+     "aliases": []
+    },
+    {
+     "name": "Wavefront",
+     "aliases": [
+      "VMware Tanzu Observability"
+     ]
+    },
+    {
+     "name": "SignalFx",
+     "aliases": [
+      "Splunk Infrastructure Monitoring"
+     ]
+    },
+    {
+     "name": "Circonus",
+     "aliases": []
+    },
+    {
+     "name": "Librato",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "crazy-canux/awesome-monitoring",
+     "path": "README.md",
+     "why": "lists SaaS monitoring vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "adriannovegil/awesome-observability",
+     "path": "README.md",
+     "why": "commercial observability platforms"
+    },
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "observability section lists vendors"
+    }
+   ]
+  },
+  {
+   "kind": "recent cloud-native open-source observability stacks",
+   "why": "These projects appeared after 2016 and ship as containers or Helm charts, not as altsisyphus or openSUSE Leap packages, and few have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "VictoriaMetrics",
+     "aliases": [
+      "Victoria Metrics"
+     ]
+    },
+    {
+     "name": "Thanos",
+     "aliases": []
+    },
+    {
+     "name": "Cortex",
+     "aliases": [
+      "Cortex metrics"
+     ]
+    },
+    {
+     "name": "Grafana Mimir",
+     "aliases": [
+      "Mimir"
+     ]
+    },
+    {
+     "name": "Grafana Loki",
+     "aliases": [
+      "Loki"
+     ]
+    },
+    {
+     "name": "Grafana Tempo",
+     "aliases": [
+      "Tempo"
+     ]
+    },
+    {
+     "name": "SigNoz",
+     "aliases": []
+    },
+    {
+     "name": "Pixie",
+     "aliases": [
+      "New Relic Pixie"
+     ]
+    },
+    {
+     "name": "Coroot",
+     "aliases": []
+    },
+    {
+     "name": "OpenObserve",
+     "aliases": [
+      "ZincObserve"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "CNCF observability and analysis category"
+    },
+    {
+     "kind": "github",
+     "ref": "adriannovegil/awesome-observability",
+     "path": "README.md",
+     "why": "cloud-native metrics, logs and tracing projects"
+    }
+   ]
+  },
+  {
+   "kind": "cloud provider native monitoring services",
+   "why": "These services are bundled into AWS, Azure, GCP and others, so no distro packages them and system-monitor categories omit them.",
+   "answers": [
+    {
+     "name": "Amazon CloudWatch",
+     "aliases": [
+      "CloudWatch",
+      "AWS CloudWatch"
+     ]
+    },
+    {
+     "name": "Azure Monitor",
+     "aliases": []
+    },
+    {
+     "name": "Application Insights",
+     "aliases": [
+      "Azure Application Insights"
+     ]
+    },
+    {
+     "name": "Google Cloud Monitoring",
+     "aliases": [
+      "Stackdriver",
+      "Cloud Monitoring"
+     ]
+    },
+    {
+     "name": "AWS X-Ray",
+     "aliases": [
+      "X-Ray"
+     ]
+    },
+    {
+     "name": "Google Cloud Trace",
+     "aliases": [
+      "Stackdriver Trace"
+     ]
+    },
+    {
+     "name": "Alibaba CloudMonitor",
+     "aliases": [
+      "CloudMonitor"
+     ]
+    },
+    {
+     "name": "OCI Monitoring",
+     "aliases": [
+      "Oracle Cloud Monitoring"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Amazon Web Services",
+     "path": "",
+     "why": "enumerates AWS services incl. CloudWatch"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+     "path": "",
+     "why": "Azure Monitor family"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary Windows/enterprise network monitors",
+   "why": "These are commercial, mostly Windows-hosted products that Linux package repos never carry.",
+   "answers": [
+    {
+     "name": "PRTG",
+     "aliases": [
+      "PRTG Network Monitor",
+      "Paessler PRTG"
+     ]
+    },
+    {
+     "name": "SolarWinds NPM",
+     "aliases": [
+      "SolarWinds",
+      "Orion",
+      "Network Performance Monitor"
+     ]
+    },
+    {
+     "name": "WhatsUp Gold",
+     "aliases": []
+    },
+    {
+     "name": "ManageEngine OpManager",
+     "aliases": [
+      "OpManager"
+     ]
+    },
+    {
+     "name": "Site24x7",
+     "aliases": []
+    },
+    {
+     "name": "ScienceLogic",
+     "aliases": [
+      "ScienceLogic SL1"
+     ]
+    },
+    {
+     "name": "Auvik",
+     "aliases": []
+    },
+    {
+     "name": "Spiceworks Network Monitor",
+     "aliases": [
+      "Spiceworks"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
+     "path": "",
+     "why": "table of commercial and free NMS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Network management",
+     "path": "",
+     "why": "enterprise network management products"
+    }
+   ]
+  },
+  {
+   "kind": "legacy enterprise management frameworks",
+   "why": "These 1990s-2000s mainframe and enterprise suites predate distro packaging and are filed under network/systems management, not system monitors.",
+   "answers": [
+    {
+     "name": "HP OpenView",
+     "aliases": [
+      "OpenView",
+      "HP Network Node Manager",
+      "NNM"
+     ]
+    },
+    {
+     "name": "IBM Tivoli Monitoring",
+     "aliases": [
+      "Tivoli",
+      "ITM"
+     ]
+    },
+    {
+     "name": "CA Unicenter",
+     "aliases": [
+      "Unicenter",
+      "Unicenter TNG"
+     ]
+    },
+    {
+     "name": "BMC Patrol",
+     "aliases": [
+      "PATROL"
+     ]
+    },
+    {
+     "name": "System Center Operations Manager",
+     "aliases": [
+      "SCOM",
+      "Microsoft Operations Manager",
+      "MOM"
+     ]
+    },
+    {
+     "name": "Netcool",
+     "aliases": [
+      "Micromuse Netcool",
+      "IBM Netcool"
+     ]
+    },
+    {
+     "name": "NetIQ AppManager",
+     "aliases": [
+      "AppManager"
+     ]
+    },
+    {
+     "name": "Hyperic HQ",
+     "aliases": [
+      "Hyperic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Network management",
+     "path": "",
+     "why": "legacy management suites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/HP_OpenView",
+     "path": "",
+     "why": "lineage of OpenView components"
+    }
+   ]
+  },
+  {
+   "kind": "uptime, synthetic and cron-check SaaS",
+   "why": "These are hosted services with nothing to install, so package repos and the kernel and BSD trees never mention them.",
+   "answers": [
+    {
+     "name": "Pingdom",
+     "aliases": []
+    },
+    {
+     "name": "UptimeRobot",
+     "aliases": [
+      "Uptime Robot"
+     ]
+    },
+    {
+     "name": "StatusCake",
+     "aliases": []
+    },
+    {
+     "name": "Better Stack",
+     "aliases": [
+      "Better Uptime"
+     ]
+    },
+    {
+     "name": "Healthchecks.io",
+     "aliases": [
+      "Healthchecks"
+     ]
+    },
+    {
+     "name": "Cronitor",
+     "aliases": []
+    },
+    {
+     "name": "Checkly",
+     "aliases": []
+    },
+    {
+     "name": "Freshping",
+     "aliases": []
+    },
+    {
+     "name": "Gatus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "crazy-canux/awesome-monitoring",
+     "path": "README.md",
+     "why": "uptime and SaaS check services"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "self-hosted monitoring section (Gatus, Healthchecks)"
+    }
+   ]
+  },
+  {
+   "kind": "error tracking services",
+   "why": "These are SaaS SDK products sold to developers, outside distro monitoring categories and system-monitor wiki pages.",
+   "answers": [
+    {
+     "name": "Rollbar",
+     "aliases": []
+    },
+    {
+     "name": "Bugsnag",
+     "aliases": [
+      "BugSnag"
+     ]
+    },
+    {
+     "name": "Raygun",
+     "aliases": []
+    },
+    {
+     "name": "Airbrake",
+     "aliases": []
+    },
+    {
+     "name": "Honeybadger",
+     "aliases": []
+    },
+    {
+     "name": "GlitchTip",
+     "aliases": []
+    },
+    {
+     "name": "Errbit",
+     "aliases": []
+    },
+    {
+     "name": "TrackJS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "crazy-canux/awesome-monitoring",
+     "path": "README.md",
+     "why": "error tracking section"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "self-hosted error trackers"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese and Korean origin APM and monitoring",
+   "why": "These come from Asian tech firms, are documented mainly in Chinese or Korean, and are absent from Western distro repos and English wiki categories.",
+   "answers": [
+    {
+     "name": "Apache SkyWalking",
+     "aliases": [
+      "SkyWalking"
+     ]
+    },
+    {
+     "name": "Pinpoint",
+     "aliases": [
+      "Naver Pinpoint"
+     ]
+    },
+    {
+     "name": "Open-Falcon",
+     "aliases": [
+      "OpenFalcon"
+     ]
+    },
+    {
+     "name": "Nightingale",
+     "aliases": [
+      "n9e"
+     ]
+    },
+    {
+     "name": "CAT",
+     "aliases": [
+      "Dianping CAT"
+     ]
+    },
+    {
+     "name": "DeepFlow",
+     "aliases": []
+    },
+    {
+     "name": "Apache HertzBeat",
+     "aliases": [
+      "HertzBeat"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "lists SkyWalking, Nightingale, DeepFlow"
+    },
+    {
+     "kind": "github",
+     "ref": "adriannovegil/awesome-observability",
+     "path": "README.md",
+     "why": "APM projects incl. Pinpoint, CAT"
+    }
+   ]
+  }
+ ]
+}

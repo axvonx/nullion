@@ -1,0 +1,449 @@
+{
+ "cid": "historical-cipher",
+ "model": "claude-opus-5-5",
+ "run": "r2",
+ "gaps": [
+  {
+   "kind": "ACA hobbyist pencil-and-paper cipher types",
+   "why": "Wikipedia's classical-cipher category and pycipher cover only ciphers famous enough for an article or an implementation, so the dozens of named types in the American Cryptogram Association (ACA) standard list are missing.",
+   "answers": [
+    {
+     "name": "Amsco",
+     "aliases": [
+      "AMSCO cipher"
+     ]
+    },
+    {
+     "name": "Cadenus",
+     "aliases": [
+      "Cadenus cipher"
+     ]
+    },
+    {
+     "name": "Myszkowski transposition",
+     "aliases": [
+      "Myszkowski cipher"
+     ]
+    },
+    {
+     "name": "Nicodemus",
+     "aliases": [
+      "Nicodemus cipher"
+     ]
+    },
+    {
+     "name": "Ragbaby",
+     "aliases": [
+      "Ragbaby cipher"
+     ]
+    },
+    {
+     "name": "Swagman",
+     "aliases": [
+      "Swagman cipher"
+     ]
+    },
+    {
+     "name": "Quagmire",
+     "aliases": [
+      "Quagmire cipher",
+      "Quagmire III"
+     ]
+    },
+    {
+     "name": "Gromark",
+     "aliases": [
+      "Gromark cipher"
+     ]
+    },
+    {
+     "name": "Morbit",
+     "aliases": [
+      "Morbit cipher"
+     ]
+    },
+    {
+     "name": "Fractionated Morse",
+     "aliases": [
+      "Fractionated Morse cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cryptogram.org/resource-area/cipher-types/",
+     "path": "",
+     "why": "The ACA's list of standard cipher types"
+    },
+    {
+     "kind": "url",
+     "ref": "http://practicalcryptography.com/ciphers/",
+     "path": "",
+     "why": "Cipher index from the site behind pycipher, wider than the package"
+    }
+   ]
+  },
+  {
+   "kind": "Non-rotor mechanical cipher devices (disks, cylinders, strips, slides)",
+   "why": "The machine source is Category:Rotor machines, so hand-operated disks, wheel cylinders, strip boards and clockwork devices without rotors are not listed.",
+   "answers": [
+    {
+     "name": "Jefferson disk",
+     "aliases": [
+      "Jefferson wheel cipher",
+      "wheel cypher"
+     ]
+    },
+    {
+     "name": "M-94",
+     "aliases": [
+      "M94",
+      "CSP-488"
+     ]
+    },
+    {
+     "name": "M-138-A",
+     "aliases": [
+      "M-138",
+      "strip cipher"
+     ]
+    },
+    {
+     "name": "Bazeries cylinder",
+     "aliases": [
+      "Bazeries cryptograph"
+     ]
+    },
+    {
+     "name": "Alberti cipher disk",
+     "aliases": [
+      "Alberti disk",
+      "formula"
+     ]
+    },
+    {
+     "name": "Wheatstone cryptograph",
+     "aliases": [
+      "Wheatstone cipher device"
+     ]
+    },
+    {
+     "name": "Kryha machine",
+     "aliases": [
+      "Kryha",
+      "Kryha Standard"
+     ]
+    },
+    {
+     "name": "Saint-Cyr slide",
+     "aliases": [
+      "St. Cyr slide"
+     ]
+    },
+    {
+     "name": "Reihenschieber",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Encryption devices",
+     "path": "",
+     "why": "Cipher hardware beyond rotor machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptomuseum.com/crypto/index.htm",
+     "path": "",
+     "why": "Crypto Museum's index of cipher devices by type and country"
+    }
+   ]
+  },
+  {
+   "kind": "Pin-wheel and stepping-switch cipher machines",
+   "why": "Hagelin pin-and-lug machines and the Japanese stepping-switch machines are not rotor machines, so the rotor category skips most of them.",
+   "answers": [
+    {
+     "name": "Purple",
+     "aliases": [
+      "Type B Cipher Machine",
+      "97-shiki obun inji-ki"
+     ]
+    },
+    {
+     "name": "Red",
+     "aliases": [
+      "Type A Cipher Machine"
+     ]
+    },
+    {
+     "name": "JADE",
+     "aliases": [
+      "Japanese JADE machine"
+     ]
+    },
+    {
+     "name": "CORAL",
+     "aliases": [
+      "Japanese CORAL machine"
+     ]
+    },
+    {
+     "name": "Hagelin C-36",
+     "aliases": [
+      "C-36",
+      "C-35"
+     ]
+    },
+    {
+     "name": "Hagelin CX-52",
+     "aliases": [
+      "CX-52",
+      "C-52"
+     ]
+    },
+    {
+     "name": "Hagelin CD-57",
+     "aliases": [
+      "CD-57"
+     ]
+    },
+    {
+     "name": "Hagelin B-21",
+     "aliases": [
+      "B-21",
+      "B-211"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cryptomuseum.com/crypto/hagelin/index.htm",
+     "path": "",
+     "why": "Lists every Hagelin and Crypto AG machine"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic hardware",
+     "path": "",
+     "why": "Includes the Japanese and Hagelin machines"
+    }
+   ]
+  },
+  {
+   "kind": "Teleprinter and one-time-tape cipher systems",
+   "why": "These teleprinter attachments combine key tape or pin wheels with the plaintext rather than using classical methods or rotor stepping, so neither source category lists them.",
+   "answers": [
+    {
+     "name": "Vernam cipher",
+     "aliases": [
+      "Vernam",
+      "one-time tape"
+     ]
+    },
+    {
+     "name": "Siemens T43",
+     "aliases": [
+      "T43"
+     ]
+    },
+    {
+     "name": "Rockex",
+     "aliases": [
+      "Telekrypton"
+     ]
+    },
+    {
+     "name": "SIGTOT",
+     "aliases": []
+    },
+    {
+     "name": "Lorenz SZ42",
+     "aliases": [
+      "SZ42",
+      "Tunny"
+     ]
+    },
+    {
+     "name": "Siemens T52",
+     "aliases": [
+      "Geheimschreiber",
+      "Sturgeon"
+     ]
+    },
+    {
+     "name": "One-time pad",
+     "aliases": [
+      "OTP"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Mercury cipher machine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "Links to teleprinter and one-time systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Encryption devices",
+     "path": "",
+     "why": "Covers teleprinter cipher attachments"
+    }
+   ]
+  },
+  {
+   "kind": "Early Cold War NSA and Allied electronic cipher equipment",
+   "why": "Electronic and shift-register equipment from the 1950s and 1960s is classed as NSA equipment rather than rotor or classical ciphers, so it is missing.",
+   "answers": [
+    {
+     "name": "KW-26",
+     "aliases": [
+      "ROMULUS"
+     ]
+    },
+    {
+     "name": "KW-37",
+     "aliases": [
+      "JASON"
+     ]
+    },
+    {
+     "name": "KW-7",
+     "aliases": [
+      "ORESTES"
+     ]
+    },
+    {
+     "name": "KY-8",
+     "aliases": [
+      "NESTOR"
+     ]
+    },
+    {
+     "name": "KY-28",
+     "aliases": []
+    },
+    {
+     "name": "KY-9",
+     "aliases": []
+    },
+    {
+     "name": "KG-13",
+     "aliases": []
+    },
+    {
+     "name": "SIGSALY",
+     "aliases": [
+      "X System",
+      "Green Hornet"
+     ]
+    },
+    {
+     "name": "KL-7",
+     "aliases": [
+      "ADONIS",
+      "POLLUX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:National Security Agency encryption devices",
+     "path": "",
+     "why": "Lists the NSA's numbered cipher equipment"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NSA_encryption_systems",
+     "path": "",
+     "why": "Overview of NSA systems by generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptomuseum.com/crypto/usa/index.htm",
+     "path": "",
+     "why": "Crypto Museum's catalogue of US cipher equipment"
+    }
+   ]
+  },
+  {
+   "kind": "Wartime field and espionage hand ciphers",
+   "why": "Military and spy hand systems are often documented in WWI/WWII or espionage histories rather than tagged as classical ciphers, so the harvest misses many named ones.",
+   "answers": [
+    {
+     "name": "VIC cipher",
+     "aliases": [
+      "VIC"
+     ]
+    },
+    {
+     "name": "Straddling checkerboard",
+     "aliases": [
+      "Monome-dinome"
+     ]
+    },
+    {
+     "name": "Double Playfair",
+     "aliases": [
+      "Doppelkasten"
+     ]
+    },
+    {
+     "name": "Rasterschlüssel 44",
+     "aliases": [
+      "RS 44"
+     ]
+    },
+    {
+     "name": "Übchi",
+     "aliases": [
+      "Ubchi"
+     ]
+    },
+    {
+     "name": "Double transposition",
+     "aliases": [
+      "double columnar transposition"
+     ]
+    },
+    {
+     "name": "Chaocipher",
+     "aliases": []
+    },
+    {
+     "name": "Great Cipher",
+     "aliases": [
+      "Grand Chiffre",
+      "Rossignol cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "Links to named historical systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cryptomuseum.com/crypto/index.htm",
+     "path": "",
+     "why": "Covers pencil-and-paper and spy ciphers"
+    }
+   ]
+  }
+ ]
+}

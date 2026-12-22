@@ -1,0 +1,42 @@
+[
+ {
+  "guess": "OpenPlant Modeler",
+  "member": true,
+  "unsure": false,
+  "name": "OpenPlant Modeler",
+  "tier": "race",
+  "why": "Bentley's 3D plant and piping design CAD application, in the plant design category with AVEVA PDMS and SmartPlant 3D."
+ },
+ {
+  "guess": "CADWorx",
+  "member": true,
+  "unsure": false,
+  "name": "CADWorx",
+  "tier": "race",
+  "why": "COADE's plant design CAD add-on suite (CADWorx Plant, P&ID) for AutoCAD, a named plant design tool."
+ },
+ {
+  "guess": "EPLAN Electric P8",
+  "member": true,
+  "unsure": false,
+  "name": "EPLAN Electric P8",
+  "tier": "race",
+  "why": "EPLAN's electrical schematic and control cabinet ECAD program, a named product in the electronic design category."
+ },
+ {
+  "guess": "Convergence Geometric Modeler",
+  "member": true,
+  "unsure": false,
+  "name": "Convergence Geometric Modeler",
+  "tier": "heisenbug",
+  "why": "The CGM geometric modeling kernel used in CATIA, a named CAD kernel in the geometry kernel category alongside Parasolid and ACIS."
+ },
+ {
+  "guess": "openNURBS",
+  "member": false,
+  "unsure": true,
+  "name": "openNURBS",
+  "tier": "heisenbug",
+  "why": "McNeel's C++ NURBS library mainly reads and writes the .3dm file format, which is out of scope, so a reviewer should decide whether it counts as a CAD library."
+ }
+]

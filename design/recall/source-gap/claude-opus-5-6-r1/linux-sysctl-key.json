@@ -1,0 +1,702 @@
+{
+ "cid": "linux-sysctl-key",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "net.ipv6 stack keys",
+   "why": "The spec's sub-kinds and the harvest heads centre on net.ipv4 and net.core, and IPv6 keys live in separate tables and in ip-sysctl.rst under wildcard headings.",
+   "answers": [
+    {
+     "name": "net.ipv6.bindv6only",
+     "aliases": [
+      "bindv6only",
+      "/proc/sys/net/ipv6/bindv6only"
+     ]
+    },
+    {
+     "name": "net.ipv6.conf.all.disable_ipv6",
+     "aliases": [
+      "disable_ipv6",
+      "net.ipv6.conf.default.disable_ipv6"
+     ]
+    },
+    {
+     "name": "net.ipv6.conf.all.accept_ra",
+     "aliases": [
+      "accept_ra",
+      "net.ipv6.conf.default.accept_ra"
+     ]
+    },
+    {
+     "name": "net.ipv6.conf.all.use_tempaddr",
+     "aliases": [
+      "use_tempaddr",
+      "net.ipv6.conf.default.use_tempaddr"
+     ]
+    },
+    {
+     "name": "net.ipv6.conf.all.forwarding",
+     "aliases": [
+      "net.ipv6.conf.default.forwarding"
+     ]
+    },
+    {
+     "name": "net.ipv6.auto_flowlabels",
+     "aliases": [
+      "auto_flowlabels"
+     ]
+    },
+    {
+     "name": "net.ipv6.flowlabel_consistency",
+     "aliases": [
+      "flowlabel_consistency"
+     ]
+    },
+    {
+     "name": "net.ipv6.idgen_retries",
+     "aliases": [
+      "idgen_retries"
+     ]
+    },
+    {
+     "name": "net.ipv6.anycast_src_echo_reply",
+     "aliases": [
+      "anycast_src_echo_reply"
+     ]
+    },
+    {
+     "name": "net.ipv6.route.gc_thresh",
+     "aliases": [
+      "/proc/sys/net/ipv6/route/gc_thresh"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/networking/ip-sysctl.rst",
+     "why": "documents the IPv6 keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv6/addrconf.c",
+     "why": "table of per-interface IPv6 keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv6/sysctl_net_ipv6.c",
+     "why": "table of global IPv6 keys"
+    }
+   ]
+  },
+  {
+   "kind": "netfilter, conntrack and bridge keys",
+   "why": "They are registered by optional modules and documented in a networking file outside admin-guide/sysctl.",
+   "answers": [
+    {
+     "name": "net.netfilter.nf_conntrack_max",
+     "aliases": [
+      "nf_conntrack_max",
+      "net.nf_conntrack_max"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_buckets",
+     "aliases": [
+      "nf_conntrack_buckets"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_count",
+     "aliases": [
+      "nf_conntrack_count"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_acct",
+     "aliases": [
+      "nf_conntrack_acct"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_checksum",
+     "aliases": [
+      "nf_conntrack_checksum"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_tcp_loose",
+     "aliases": [
+      "nf_conntrack_tcp_loose"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_tcp_be_liberal",
+     "aliases": [
+      "nf_conntrack_tcp_be_liberal"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_tcp_timeout_established",
+     "aliases": [
+      "nf_conntrack_tcp_timeout_established"
+     ]
+    },
+    {
+     "name": "net.bridge.bridge-nf-call-iptables",
+     "aliases": [
+      "bridge-nf-call-iptables"
+     ]
+    },
+    {
+     "name": "net.bridge.bridge-nf-call-ip6tables",
+     "aliases": [
+      "bridge-nf-call-ip6tables"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/networking/nf_conntrack-sysctl.rst",
+     "why": "lists the conntrack keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/netfilter/nf_conntrack_standalone.c",
+     "why": "conntrack sysctl table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/bridge/br_netfilter_hooks.c",
+     "why": "bridge-nf sysctl table"
+    }
+   ]
+  },
+  {
+   "kind": "per-interface and neighbour template keys (conf.all, neigh.default)",
+   "why": "Their names are built by macros and nested under conf or neigh directories, so the full dotted key rarely appears as text.",
+   "answers": [
+    {
+     "name": "net.ipv4.conf.all.rp_filter",
+     "aliases": [
+      "rp_filter",
+      "net.ipv4.conf.default.rp_filter"
+     ]
+    },
+    {
+     "name": "net.ipv4.conf.all.arp_ignore",
+     "aliases": [
+      "arp_ignore",
+      "net.ipv4.conf.default.arp_ignore"
+     ]
+    },
+    {
+     "name": "net.ipv4.conf.all.arp_announce",
+     "aliases": [
+      "arp_announce",
+      "net.ipv4.conf.default.arp_announce"
+     ]
+    },
+    {
+     "name": "net.ipv4.conf.all.log_martians",
+     "aliases": [
+      "log_martians",
+      "net.ipv4.conf.default.log_martians"
+     ]
+    },
+    {
+     "name": "net.ipv4.conf.all.send_redirects",
+     "aliases": [
+      "send_redirects",
+      "net.ipv4.conf.default.send_redirects"
+     ]
+    },
+    {
+     "name": "net.ipv4.conf.all.accept_source_route",
+     "aliases": [
+      "accept_source_route",
+      "net.ipv4.conf.default.accept_source_route"
+     ]
+    },
+    {
+     "name": "net.ipv4.conf.all.proxy_arp",
+     "aliases": [
+      "proxy_arp",
+      "net.ipv4.conf.default.proxy_arp"
+     ]
+    },
+    {
+     "name": "net.ipv4.conf.all.route_localnet",
+     "aliases": [
+      "route_localnet",
+      "net.ipv4.conf.default.route_localnet"
+     ]
+    },
+    {
+     "name": "net.ipv4.neigh.default.gc_thresh1",
+     "aliases": [
+      "gc_thresh1"
+     ]
+    },
+    {
+     "name": "net.ipv4.neigh.default.base_reachable_time_ms",
+     "aliases": [
+      "base_reachable_time_ms"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv4/devinet.c",
+     "why": "macro table of conf keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/core/neighbour.c",
+     "why": "table of neigh keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/networking/ip-sysctl.rst",
+     "why": "documents conf and neigh keys"
+    }
+   ]
+  },
+  {
+   "kind": "other network protocol subtrees (SCTP, MPTCP, MPLS, Unix sockets)",
+   "why": "Each protocol registers its own net.* directory in its own source file, outside the ipv4 and core tables the harvest heads point to.",
+   "answers": [
+    {
+     "name": "net.mptcp.enabled",
+     "aliases": [
+      "/proc/sys/net/mptcp/enabled"
+     ]
+    },
+    {
+     "name": "net.mptcp.checksum_enabled",
+     "aliases": [
+      "/proc/sys/net/mptcp/checksum_enabled"
+     ]
+    },
+    {
+     "name": "net.mptcp.add_addr_timeout",
+     "aliases": [
+      "add_addr_timeout"
+     ]
+    },
+    {
+     "name": "net.mptcp.scheduler",
+     "aliases": [
+      "/proc/sys/net/mptcp/scheduler"
+     ]
+    },
+    {
+     "name": "net.sctp.rto_initial",
+     "aliases": [
+      "rto_initial"
+     ]
+    },
+    {
+     "name": "net.sctp.addip_enable",
+     "aliases": [
+      "addip_enable"
+     ]
+    },
+    {
+     "name": "net.sctp.auth_enable",
+     "aliases": [
+      "/proc/sys/net/sctp/auth_enable"
+     ]
+    },
+    {
+     "name": "net.sctp.hb_interval",
+     "aliases": [
+      "hb_interval"
+     ]
+    },
+    {
+     "name": "net.mpls.platform_labels",
+     "aliases": [
+      "platform_labels"
+     ]
+    },
+    {
+     "name": "net.unix.max_dgram_qlen",
+     "aliases": [
+      "max_dgram_qlen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/networking/mptcp-sysctl.rst",
+     "why": "lists the MPTCP keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/sctp/sysctl.c",
+     "why": "SCTP sysctl table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/networking/ip-sysctl.rst",
+     "why": "covers SCTP and Unix socket keys"
+    }
+   ]
+  },
+  {
+   "kind": "keys from individual filesystems and network file services",
+   "why": "XFS, NFS lockd, SunRPC and FUSE register their own tables, with docs scattered outside the main fs.* page.",
+   "answers": [
+    {
+     "name": "fs.xfs.xfssyncd_centisecs",
+     "aliases": [
+      "xfssyncd_centisecs"
+     ]
+    },
+    {
+     "name": "fs.xfs.error_level",
+     "aliases": [
+      "/proc/sys/fs/xfs/error_level"
+     ]
+    },
+    {
+     "name": "fs.xfs.panic_mask",
+     "aliases": [
+      "/proc/sys/fs/xfs/panic_mask"
+     ]
+    },
+    {
+     "name": "fs.xfs.inherit_noatime",
+     "aliases": [
+      "inherit_noatime"
+     ]
+    },
+    {
+     "name": "fs.xfs.rotorstep",
+     "aliases": [
+      "rotorstep"
+     ]
+    },
+    {
+     "name": "fs.nfs.nlm_grace_period",
+     "aliases": [
+      "nlm_grace_period"
+     ]
+    },
+    {
+     "name": "fs.nfs.nlm_tcpport",
+     "aliases": [
+      "nlm_tcpport"
+     ]
+    },
+    {
+     "name": "sunrpc.tcp_slot_table_entries",
+     "aliases": [
+      "tcp_slot_table_entries"
+     ]
+    },
+    {
+     "name": "sunrpc.rpc_debug",
+     "aliases": [
+      "rpc_debug"
+     ]
+    },
+    {
+     "name": "fs.fuse.max_pages_limit",
+     "aliases": [
+      "/proc/sys/fs/fuse/max_pages_limit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/admin-guide/xfs.rst",
+     "why": "lists the fs.xfs keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "fs/lockd/svc.c",
+     "why": "lockd sysctl table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/sunrpc/xprtsock.c",
+     "why": "SunRPC transport sysctl table"
+    }
+   ]
+  },
+  {
+   "kind": "dev.* device driver keys",
+   "why": "They are defined inside individual drivers and mostly absent from the core kernel, vm and net tables.",
+   "answers": [
+    {
+     "name": "dev.cdrom.autoclose",
+     "aliases": [
+      "/proc/sys/dev/cdrom/autoclose"
+     ]
+    },
+    {
+     "name": "dev.cdrom.autoeject",
+     "aliases": [
+      "/proc/sys/dev/cdrom/autoeject"
+     ]
+    },
+    {
+     "name": "dev.cdrom.check_media",
+     "aliases": [
+      "/proc/sys/dev/cdrom/check_media"
+     ]
+    },
+    {
+     "name": "dev.cdrom.info",
+     "aliases": [
+      "/proc/sys/dev/cdrom/info"
+     ]
+    },
+    {
+     "name": "dev.tty.ldisc_autoload",
+     "aliases": [
+      "ldisc_autoload"
+     ]
+    },
+    {
+     "name": "dev.tty.legacy_tiocsti",
+     "aliases": [
+      "legacy_tiocsti"
+     ]
+    },
+    {
+     "name": "dev.scsi.logging_level",
+     "aliases": [
+      "/proc/sys/dev/scsi/logging_level"
+     ]
+    },
+    {
+     "name": "dev.hpet.max-user-freq",
+     "aliases": [
+      "/proc/sys/dev/hpet/max-user-freq"
+     ]
+    },
+    {
+     "name": "dev.i915.perf_stream_paranoid",
+     "aliases": [
+      "perf_stream_paranoid"
+     ]
+    },
+    {
+     "name": "dev.i915.oa_max_sample_rate",
+     "aliases": [
+      "oa_max_sample_rate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/cdrom/cdrom.c",
+     "why": "dev.cdrom table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/tty/tty_io.c",
+     "why": "dev.tty table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm/i915/i915_perf.c",
+     "why": "dev.i915 table"
+    }
+   ]
+  },
+  {
+   "kind": "architecture-specific keys (arm64, s390, RISC-V)",
+   "why": "They are registered under arch/ and documented in per-architecture docs rather than the general sysctl pages.",
+   "answers": [
+    {
+     "name": "abi.sve_default_vector_length",
+     "aliases": [
+      "sve_default_vector_length"
+     ]
+    },
+    {
+     "name": "abi.sme_default_vector_length",
+     "aliases": [
+      "sme_default_vector_length"
+     ]
+    },
+    {
+     "name": "abi.cp15_barrier",
+     "aliases": [
+      "cp15_barrier"
+     ]
+    },
+    {
+     "name": "abi.swp",
+     "aliases": [
+      "/proc/sys/abi/swp"
+     ]
+    },
+    {
+     "name": "abi.setend",
+     "aliases": [
+      "/proc/sys/abi/setend"
+     ]
+    },
+    {
+     "name": "abi.tagged_addr_disabled",
+     "aliases": [
+      "tagged_addr_disabled"
+     ]
+    },
+    {
+     "name": "abi.riscv_v_default_allow",
+     "aliases": [
+      "riscv_v_default_allow"
+     ]
+    },
+    {
+     "name": "vm.cmm_pages",
+     "aliases": [
+      "cmm_pages"
+     ]
+    },
+    {
+     "name": "vm.cmm_timeout",
+     "aliases": [
+      "cmm_timeout"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/kernel/armv8_deprecated.c",
+     "why": "defines the legacy instruction keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/kernel/fpsimd.c",
+     "why": "defines the SVE and SME keys"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/s390/mm/cmm.c",
+     "why": "defines the vm.cmm keys"
+    }
+   ]
+  },
+  {
+   "kind": "nested kernel.* and fs.* subdirectory keys (keys, random, seccomp, mqueue)",
+   "why": "They sit one directory deeper in subsystem-owned tables, so docs and code show only the bare leaf name without the full dotted key.",
+   "answers": [
+    {
+     "name": "kernel.keys.maxkeys",
+     "aliases": [
+      "/proc/sys/kernel/keys/maxkeys"
+     ]
+    },
+    {
+     "name": "kernel.keys.root_maxbytes",
+     "aliases": [
+      "root_maxbytes"
+     ]
+    },
+    {
+     "name": "kernel.keys.gc_delay",
+     "aliases": [
+      "/proc/sys/kernel/keys/gc_delay"
+     ]
+    },
+    {
+     "name": "kernel.random.boot_id",
+     "aliases": [
+      "/proc/sys/kernel/random/boot_id"
+     ]
+    },
+    {
+     "name": "kernel.random.entropy_avail",
+     "aliases": [
+      "entropy_avail"
+     ]
+    },
+    {
+     "name": "kernel.random.uuid",
+     "aliases": [
+      "/proc/sys/kernel/random/uuid"
+     ]
+    },
+    {
+     "name": "kernel.seccomp.actions_avail",
+     "aliases": [
+      "actions_avail"
+     ]
+    },
+    {
+     "name": "kernel.seccomp.actions_logged",
+     "aliases": [
+      "actions_logged"
+     ]
+    },
+    {
+     "name": "fs.mqueue.msgsize_max",
+     "aliases": [
+      "/proc/sys/fs/mqueue/msgsize_max"
+     ]
+    },
+    {
+     "name": "fs.mqueue.queues_max",
+     "aliases": [
+      "/proc/sys/fs/mqueue/queues_max"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "security/keys/sysctl.c",
+     "why": "kernel.keys table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/char/random.c",
+     "why": "kernel.random table"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "ipc/mq_sysctl.c",
+     "why": "fs.mqueue table"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "cid": "ci-service",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Defunct hosted CI SaaS of the 2010s",
+   "why": "Wikipedia's CI category and source trees record mainly surviving or open-source products, so hosted startups that were shut down or absorbed, often without their own article, leave no trace.",
+   "answers": [
+    {
+     "name": "Codeship",
+     "aliases": [
+      "CodeShip",
+      "CloudBees CodeShip"
+     ]
+    },
+    {
+     "name": "Shippable",
+     "aliases": []
+    },
+    {
+     "name": "Wercker",
+     "aliases": [
+      "Oracle Wercker"
+     ]
+    },
+    {
+     "name": "Snap CI",
+     "aliases": [
+      "SnapCI"
+     ]
+    },
+    {
+     "name": "Magnum CI",
+     "aliases": []
+    },
+    {
+     "name": "Solano CI",
+     "aliases": [
+      "Tddium",
+      "Solano Labs"
+     ]
+    },
+    {
+     "name": "Visual Studio Team Services",
+     "aliases": [
+      "VSTS",
+      "Visual Studio Online"
+     ]
+    },
+    {
+     "name": "Greenhouse CI",
+     "aliases": [
+      "Nevercode"
+     ]
+    },
+    {
+     "name": "Buddybuild",
+     "aliases": [
+      "buddybuild"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "Curated list of hosted and self-hosted CI services, including retired ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+     "path": "",
+     "why": "Comparison table names many commercial CI products"
+    }
+   ]
+  },
+  {
+   "kind": "Java-era commercial and Apache CI servers",
+   "why": "Pre-2012 self-hosted servers with thin or deleted Wikipedia pages are absent from CPython, LLVM, and Rust trees, which mention only the CI they use.",
+   "answers": [
+    {
+     "name": "Apache Continuum",
+     "aliases": [
+      "Continuum"
+     ]
+    },
+    {
+     "name": "Apache Gump",
+     "aliases": [
+      "Gump"
+     ]
+    },
+    {
+     "name": "AnthillPro",
+     "aliases": [
+      "Anthill Pro",
+      "Anthill"
+     ]
+    },
+    {
+     "name": "Pulse",
+     "aliases": [
+      "Zutubi Pulse"
+     ]
+    },
+    {
+     "name": "QuickBuild",
+     "aliases": [
+      "PMEase QuickBuild"
+     ]
+    },
+    {
+     "name": "Parabuild",
+     "aliases": []
+    },
+    {
+     "name": "CruiseControl.NET",
+     "aliases": [
+      "CCNet"
+     ]
+    },
+    {
+     "name": "CruiseControl.rb",
+     "aliases": []
+    },
+    {
+     "name": "Luntbuild",
+     "aliases": []
+    },
+    {
+     "name": "Team Foundation Build",
+     "aliases": [
+      "TFS Build",
+      "Team Build"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+     "path": "",
+     "why": "Lists legacy servers such as Continuum, AnthillPro, Pulse, QuickBuild and Parabuild"
+    },
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "Has a section on self-hosted CI servers"
+    }
+   ]
+  },
+  {
+   "kind": "Large open-source projects' in-house CI systems",
+   "why": "Mozilla, Chromium, kernel and Postgres CI is named in project docs and mailing lists, not under the CI Wikipedia category, and most of these projects are outside the harvested trees.",
+   "answers": [
+    {
+     "name": "Tinderbox",
+     "aliases": [
+      "Mozilla Tinderbox"
+     ]
+    },
+    {
+     "name": "Taskcluster",
+     "aliases": [
+      "TaskCluster"
+     ]
+    },
+    {
+     "name": "LUCI",
+     "aliases": [
+      "Chrome LUCI"
+     ]
+    },
+    {
+     "name": "KernelCI",
+     "aliases": [
+      "kernelci"
+     ]
+    },
+    {
+     "name": "0-day kernel test robot",
+     "aliases": [
+      "kernel test robot",
+      "0day bot",
+      "LKP"
+     ]
+    },
+    {
+     "name": "PostgreSQL Buildfarm",
+     "aliases": [
+      "pgbuildfarm",
+      "Buildfarm"
+     ]
+    },
+    {
+     "name": "Prow",
+     "aliases": [
+      "Kubernetes Prow"
+     ]
+    },
+    {
+     "name": "Screwdriver",
+     "aliases": [
+      "Screwdriver.cd"
+     ]
+    },
+    {
+     "name": "Harbormaster",
+     "aliases": [
+      "Phabricator Harbormaster"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "Documentation/process",
+     "why": "Kernel process docs name KernelCI and the 0-day test robot"
+    },
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/tools",
+     "why": "Postgres tooling references the buildfarm"
+    },
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "Lists project-born CI systems such as Prow and Screwdriver"
+    }
+   ]
+  },
+  {
+   "kind": "Distribution and package build farms",
+   "why": "Linux distributions run gating build farms documented in their own wikis, which none of the planned trees or the CI category enumerate.",
+   "answers": [
+    {
+     "name": "Koji",
+     "aliases": [
+      "Fedora Koji"
+     ]
+    },
+    {
+     "name": "Open Build Service",
+     "aliases": [
+      "OBS",
+      "openSUSE Build Service"
+     ]
+    },
+    {
+     "name": "Copr",
+     "aliases": [
+      "Fedora Copr"
+     ]
+    },
+    {
+     "name": "debci",
+     "aliases": [
+      "ci.debian.net",
+      "Debian CI"
+     ]
+    },
+    {
+     "name": "Launchpad build farm",
+     "aliases": [
+      "Launchpad builds",
+      "lpci",
+      "Launchpad CI"
+     ]
+    },
+    {
+     "name": "Hydra",
+     "aliases": [
+      "NixOS Hydra"
+     ]
+    },
+    {
+     "name": "Poudriere",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd",
+     "path": "",
+     "why": "The FreeBSD tree mentions poudriere and its package builders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Open_Build_Service",
+     "path": "",
+     "why": "Article on OBS that links to related build farms"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile app CI services",
+   "why": "Mobile CI is vendor SaaS that native code trees never touch, and most of it lacks Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Visual Studio App Center",
+     "aliases": [
+      "App Center",
+      "App Center Build",
+      "HockeyApp"
+     ]
+    },
+    {
+     "name": "Appcircle",
+     "aliases": []
+    },
+    {
+     "name": "EAS Build",
+     "aliases": [
+      "Expo EAS",
+      "Expo Application Services"
+     ]
+    },
+    {
+     "name": "Ionic Appflow",
+     "aliases": [
+      "Appflow"
+     ]
+    },
+    {
+     "name": "Xcode Server",
+     "aliases": [
+      "Xcode Bots"
+     ]
+    },
+    {
+     "name": "Nevercode",
+     "aliases": []
+    },
+    {
+     "name": "Buddybuild",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "Includes mobile-focused CI services"
+    },
+    {
+     "kind": "github",
+     "ref": "vsouza/awesome-ios",
+     "path": "README.md",
+     "why": "Has a Continuous Integration section listing iOS CI services"
+    }
+   ]
+  },
+  {
+   "kind": "Recent cloud-native and container-first CI engines",
+   "why": "Engines launched after about 2018 often appear only in CNCF landscapes and GitHub, after the Wikipedia category and project trees settled.",
+   "answers": [
+    {
+     "name": "Jenkins X",
+     "aliases": [
+      "JX"
+     ]
+    },
+    {
+     "name": "Dagger",
+     "aliases": [
+      "Dagger CI",
+      "dagger.io"
+     ]
+    },
+    {
+     "name": "Earthly CI",
+     "aliases": [
+      "Earthly"
+     ]
+    },
+    {
+     "name": "Brigade",
+     "aliases": []
+    },
+    {
+     "name": "OpenShift Pipelines",
+     "aliases": [
+      "Red Hat OpenShift Pipelines"
+     ]
+    },
+    {
+     "name": "Harness CI",
+     "aliases": [
+      "Harness"
+     ]
+    },
+    {
+     "name": "Codefresh",
+     "aliases": []
+    },
+    {
+     "name": "Abstruse CI",
+     "aliases": [
+      "Abstruse"
+     ]
+    },
+    {
+     "name": "Forgejo Actions",
+     "aliases": []
+    },
+    {
+     "name": "builds.sr.ht",
+     "aliases": [
+      "SourceHut builds",
+      "sr.ht builds"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "The CNCF landscape has a 'Continuous Integration & Delivery' category"
+    },
+    {
+     "kind": "github",
+     "ref": "ligurio/awesome-ci",
+     "path": "README.md",
+     "why": "Lists newer open-source CI engines"
+    }
+   ]
+  }
+ ]
+}

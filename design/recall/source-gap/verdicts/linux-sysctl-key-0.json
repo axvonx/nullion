@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "net.ipv4.tcp_congestion_control",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.tcp_congestion_control",
+  "tier": "npe",
+  "why": "Real IPv4 sysctl selecting the TCP congestion control algorithm, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.tcp_window_scaling",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.tcp_window_scaling",
+  "tier": "leak",
+  "why": "Real IPv4 sysctl enabling TCP window scaling, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.tcp_slow_start_after_idle",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.tcp_slow_start_after_idle",
+  "tier": "race",
+  "why": "Real IPv4 sysctl controlling slow start after idle, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv4.tcp_ecn",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv4.tcp_ecn",
+  "tier": "race",
+  "why": "Real IPv4 sysctl controlling ECN negotiation for TCP, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_tcp_timeout_established",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_tcp_timeout_established",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl for established TCP timeout, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_buckets",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_buckets",
+  "tier": "heisenbug",
+  "why": "Real conntrack hash table size key, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_acct",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_acct",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl enabling per-flow byte and packet accounting, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_helper",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_helper",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl controlling automatic helper assignment, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_checksum",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_checksum",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl for checksum verification, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_tcp_loose",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_tcp_loose",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl for loose TCP connection pickup, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_timestamp",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_timestamp",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl enabling flow timestamps, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_log_invalid",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_log_invalid",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl for logging invalid packets, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "net.netfilter.nf_conntrack_events",
+  "member": true,
+  "unsure": false,
+  "name": "net.netfilter.nf_conntrack_events",
+  "tier": "heisenbug",
+  "why": "Real conntrack sysctl enabling event delivery, documented in nf_conntrack-sysctl.rst."
+ },
+ {
+  "guess": "vm.laptop_mode",
+  "member": true,
+  "unsure": false,
+  "name": "vm.laptop_mode",
+  "tier": "race",
+  "why": "Real vm sysctl controlling laptop mode writeback, documented in admin-guide/sysctl/vm.rst."
+ },
+ {
+  "guess": "net.ipv6.bindv6only",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.bindv6only",
+  "tier": "race",
+  "why": "Real IPv6 sysctl making IPv6 sockets IPv6-only, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.ip_nonlocal_bind",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.ip_nonlocal_bind",
+  "tier": "race",
+  "why": "Real IPv6 sysctl allowing binds to nonlocal addresses, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.flowlabel_consistency",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.flowlabel_consistency",
+  "tier": "heisenbug",
+  "why": "Real IPv6 sysctl for flow label consistency, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.auto_flowlabels",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.auto_flowlabels",
+  "tier": "heisenbug",
+  "why": "Real IPv6 sysctl for automatic flow labels, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.icmp.ratelimit",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.icmp.ratelimit",
+  "tier": "heisenbug",
+  "why": "Real IPv6 ICMP rate-limit sysctl, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.fib_multipath_hash_policy",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.fib_multipath_hash_policy",
+  "tier": "heisenbug",
+  "why": "Real IPv6 sysctl selecting multipath hash policy, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.anycast_src_echo_reply",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.anycast_src_echo_reply",
+  "tier": "heisenbug",
+  "why": "Real IPv6 sysctl controlling echo replies from anycast sources, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.idgen_retries",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.idgen_retries",
+  "tier": "heisenbug",
+  "why": "Real IPv6 sysctl for retries in IPv6 ID generation, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "net.ipv6.seg6_flowlabel",
+  "member": true,
+  "unsure": false,
+  "name": "net.ipv6.seg6_flowlabel",
+  "tier": "heisenbug",
+  "why": "Real IPv6 SRv6 sysctl for flow label handling, documented in ip-sysctl.rst."
+ },
+ {
+  "guess": "fs.aio-nr",
+  "member": true,
+  "unsure": false,
+  "name": "fs.aio-nr",
+  "tier": "heisenbug",
+  "why": "Real read-only fs sysctl reporting current AIO requests, documented in admin-guide/sysctl/fs.rst."
+ },
+ {
+  "guess": "fs.lease-break-time",
+  "member": true,
+  "unsure": false,
+  "name": "fs.lease-break-time",
+  "tier": "heisenbug",
+  "why": "Real fs sysctl setting the file lease break timeout, documented in admin-guide/sysctl/fs.rst."
+ }
+]

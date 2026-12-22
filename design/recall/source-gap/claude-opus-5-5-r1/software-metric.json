@@ -1,0 +1,496 @@
+{
+ "cid": "software-metric",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "delivery and flow metrics (DevOps/agile)",
+   "why": "Code-analysis repos and source trees measure code rather than teams, and the Wikipedia software-metrics category barely covers DevOps or flow-era process measures.",
+   "answers": [
+    {
+     "name": "deployment frequency",
+     "aliases": [
+      "deploy frequency"
+     ]
+    },
+    {
+     "name": "change failure rate",
+     "aliases": [
+      "CFR"
+     ]
+    },
+    {
+     "name": "lead time for changes",
+     "aliases": [
+      "change lead time"
+     ]
+    },
+    {
+     "name": "failed deployment recovery time",
+     "aliases": [
+      "time to restore service"
+     ]
+    },
+    {
+     "name": "cycle time",
+     "aliases": []
+    },
+    {
+     "name": "flow efficiency",
+     "aliases": []
+    },
+    {
+     "name": "flow velocity",
+     "aliases": []
+    },
+    {
+     "name": "flow load",
+     "aliases": []
+    },
+    {
+     "name": "work in progress",
+     "aliases": [
+      "WIP"
+     ]
+    },
+    {
+     "name": "sprint velocity",
+     "aliases": [
+      "velocity"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dora.dev/guides/dora-metrics-four-keys/",
+     "path": "",
+     "why": "canonical DORA metric list"
+    },
+    {
+     "kind": "github",
+     "ref": "dora-team/fourkeys",
+     "path": "README.md",
+     "why": "defines the four key metrics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://flowframework.org/flow-metrics/",
+     "path": "",
+     "why": "Kersten Flow Framework metrics"
+    }
+   ]
+  },
+  {
+   "kind": "web performance metrics (Core Web Vitals, Lighthouse)",
+   "why": "These are recent, vendor-defined browser metrics that appear in none of the listed trees or older literature categories.",
+   "answers": [
+    {
+     "name": "Largest Contentful Paint",
+     "aliases": [
+      "LCP"
+     ]
+    },
+    {
+     "name": "Cumulative Layout Shift",
+     "aliases": [
+      "CLS"
+     ]
+    },
+    {
+     "name": "Interaction to Next Paint",
+     "aliases": [
+      "INP"
+     ]
+    },
+    {
+     "name": "First Input Delay",
+     "aliases": [
+      "FID"
+     ]
+    },
+    {
+     "name": "First Contentful Paint",
+     "aliases": [
+      "FCP"
+     ]
+    },
+    {
+     "name": "Time to First Byte",
+     "aliases": [
+      "TTFB"
+     ]
+    },
+    {
+     "name": "Time to Interactive",
+     "aliases": [
+      "TTI"
+     ]
+    },
+    {
+     "name": "Total Blocking Time",
+     "aliases": [
+      "TBT"
+     ]
+    },
+    {
+     "name": "Speed Index",
+     "aliases": []
+    },
+    {
+     "name": "Core Web Vitals",
+     "aliases": [
+      "CWV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GoogleChrome/web-vitals",
+     "path": "src",
+     "why": "one module per vital"
+    },
+    {
+     "kind": "github",
+     "ref": "GoogleChrome/lighthouse",
+     "path": "core/audits/metrics",
+     "why": "one audit file per Lighthouse metric"
+    }
+   ]
+  },
+  {
+   "kind": "SRE and operational reliability metrics",
+   "why": "Source trees mention latency only as identifiers, and incident or SLO practice is documented in operations books rather than in code or the metrics category.",
+   "answers": [
+    {
+     "name": "MTTF",
+     "aliases": [
+      "mean time to failure"
+     ]
+    },
+    {
+     "name": "MTTD",
+     "aliases": [
+      "mean time to detect"
+     ]
+    },
+    {
+     "name": "MTTA",
+     "aliases": [
+      "mean time to acknowledge"
+     ]
+    },
+    {
+     "name": "MTTR",
+     "aliases": [
+      "mean time to repair",
+      "mean time to recovery"
+     ]
+    },
+    {
+     "name": "error budget burn rate",
+     "aliases": [
+      "burn rate"
+     ]
+    },
+    {
+     "name": "Apdex",
+     "aliases": [
+      "application performance index"
+     ]
+    },
+    {
+     "name": "p99 latency",
+     "aliases": [
+      "99th percentile latency",
+      "tail latency"
+     ]
+    },
+    {
+     "name": "availability nines",
+     "aliases": [
+      "five nines",
+      "nines"
+     ]
+    },
+    {
+     "name": "FIT rate",
+     "aliases": [
+      "failures in time"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sre.google/sre-book/service-level-objectives/",
+     "path": "",
+     "why": "SLI and SLO metric definitions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Reliability engineering",
+     "path": "",
+     "why": "MTBF, MTTF, MTTR and FIT articles"
+    }
+   ]
+  },
+  {
+   "kind": "test coverage criteria",
+   "why": "rust-code-analysis computes no coverage, and coverage criteria are filed under testing rather than metrics categories.",
+   "answers": [
+    {
+     "name": "MC/DC",
+     "aliases": [
+      "modified condition/decision coverage"
+     ]
+    },
+    {
+     "name": "branch coverage",
+     "aliases": []
+    },
+    {
+     "name": "condition coverage",
+     "aliases": []
+    },
+    {
+     "name": "decision coverage",
+     "aliases": []
+    },
+    {
+     "name": "path coverage",
+     "aliases": []
+    },
+    {
+     "name": "statement coverage",
+     "aliases": [
+      "line coverage"
+     ]
+    },
+    {
+     "name": "function coverage",
+     "aliases": []
+    },
+    {
+     "name": "LCSAJ coverage",
+     "aliases": [
+      "LCSAJ"
+     ]
+    },
+    {
+     "name": "mutation score",
+     "aliases": [
+      "mutation coverage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Code_coverage",
+     "path": "",
+     "why": "lists the coverage criteria"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Modified_condition/decision_coverage",
+     "path": "",
+     "why": "MC/DC family"
+    }
+   ]
+  },
+  {
+   "kind": "class and package design metric suites beyond CK",
+   "why": "rust-code-analysis implements only a few object-oriented metrics, and the MOOD, QMOOD and cohesion variants live in papers and Java tools.",
+   "answers": [
+    {
+     "name": "tight class cohesion",
+     "aliases": [
+      "TCC"
+     ]
+    },
+    {
+     "name": "loose class cohesion",
+     "aliases": [
+      "LCC"
+     ]
+    },
+    {
+     "name": "LCOM4",
+     "aliases": []
+    },
+    {
+     "name": "abstractness",
+     "aliases": [
+      "Martin's A"
+     ]
+    },
+    {
+     "name": "distance from the main sequence",
+     "aliases": [
+      "D",
+      "normalized distance"
+     ]
+    },
+    {
+     "name": "method hiding factor",
+     "aliases": [
+      "MHF"
+     ]
+    },
+    {
+     "name": "attribute hiding factor",
+     "aliases": [
+      "AHF"
+     ]
+    },
+    {
+     "name": "method inheritance factor",
+     "aliases": [
+      "MIF"
+     ]
+    },
+    {
+     "name": "cohesion among methods of class",
+     "aliases": [
+      "CAM"
+     ]
+    },
+    {
+     "name": "data access metric",
+     "aliases": [
+      "DAM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mauricioaniche/ck",
+     "path": "README.md",
+     "why": "enumerates CK, TCC/LCC, LCOM* and related metrics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_package_metrics",
+     "path": "",
+     "why": "Martin's package metrics"
+    }
+   ]
+  },
+  {
+   "kind": "static-analysis debt and rating metrics",
+   "why": "Vendor tool metrics such as SonarQube's are defined in the vendors' API code, which no listed source contains.",
+   "answers": [
+    {
+     "name": "technical debt ratio",
+     "aliases": [
+      "debt ratio"
+     ]
+    },
+    {
+     "name": "SQALE index",
+     "aliases": [
+      "SQALE"
+     ]
+    },
+    {
+     "name": "SQALE rating",
+     "aliases": [
+      "maintainability rating"
+     ]
+    },
+    {
+     "name": "duplicated lines density",
+     "aliases": [
+      "duplication percentage"
+     ]
+    },
+    {
+     "name": "remediation effort",
+     "aliases": []
+    },
+    {
+     "name": "reliability rating",
+     "aliases": []
+    },
+    {
+     "name": "security rating",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SonarSource/sonar-plugin-api",
+     "path": "plugin-api/src/main/java/org/sonar/api/measures/CoreMetrics.java",
+     "why": "every Sonar core metric is defined here"
+    }
+   ]
+  },
+  {
+   "kind": "functional size and estimation measures",
+   "why": "Code-level analysers cannot compute specification-based size, and many of these standard variants have no article in the metrics category.",
+   "answers": [
+    {
+     "name": "COSMIC function points",
+     "aliases": [
+      "COSMIC",
+      "CFP"
+     ]
+    },
+    {
+     "name": "IFPUG function points",
+     "aliases": [
+      "IFPUG FP"
+     ]
+    },
+    {
+     "name": "Mark II function points",
+     "aliases": [
+      "MkII FPA"
+     ]
+    },
+    {
+     "name": "NESMA function points",
+     "aliases": [
+      "NESMA"
+     ]
+    },
+    {
+     "name": "use case points",
+     "aliases": [
+      "UCP"
+     ]
+    },
+    {
+     "name": "story points",
+     "aliases": []
+    },
+    {
+     "name": "object points",
+     "aliases": []
+    },
+    {
+     "name": "feature points",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Function_point",
+     "path": "",
+     "why": "lists the function point variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Use_Case_Points",
+     "path": "",
+     "why": "use case points"
+    }
+   ]
+  }
+ ]
+}

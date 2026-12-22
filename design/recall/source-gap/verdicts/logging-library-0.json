@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "debug",
+  "member": false,
+  "unsure": false,
+  "name": "debug",
+  "tier": null,
+  "why": "A real Node.js debug-output utility, but it has namespaces rather than log levels, so it is not a leveled logger."
+ },
+ {
+  "guess": "roarr",
+  "member": true,
+  "unsure": false,
+  "name": "Roarr",
+  "tier": "heisenbug",
+  "why": "A structured JavaScript logging library (gajus/roarr)."
+ },
+ {
+  "guess": "npmlog",
+  "member": true,
+  "unsure": false,
+  "name": "npmlog",
+  "tier": "race",
+  "why": "The leveled logging library used by the npm CLI."
+ },
+ {
+  "guess": "js-logger",
+  "member": true,
+  "unsure": false,
+  "name": "js-logger",
+  "tier": "race",
+  "why": "A leveled JavaScript logging library with pluggable handlers."
+ },
+ {
+  "guess": "morgan",
+  "member": true,
+  "unsure": false,
+  "name": "morgan",
+  "tier": "race",
+  "why": "A well-known Node/Express HTTP request logging middleware library."
+ },
+ {
+  "guess": "apex/log",
+  "member": true,
+  "unsure": false,
+  "name": "apex/log",
+  "tier": "heisenbug",
+  "why": "A structured Go logging library from the Apex project."
+ },
+ {
+  "guess": "logxi",
+  "member": true,
+  "unsure": false,
+  "name": "logxi",
+  "tier": "heisenbug",
+  "why": "A leveled Go logging library (mgutz/logxi)."
+ },
+ {
+  "guess": "onelog",
+  "member": true,
+  "unsure": false,
+  "name": "onelog",
+  "tier": "heisenbug",
+  "why": "A minimal, fast Node.js logging library published on npm."
+ },
+ {
+  "guess": "simplelog",
+  "member": true,
+  "unsure": false,
+  "name": "simplelog",
+  "tier": "heisenbug",
+  "why": "A Rust logging crate that implements the log facade."
+ },
+ {
+  "guess": "pretty_env_logger",
+  "member": true,
+  "unsure": false,
+  "name": "pretty_env_logger",
+  "tier": "race",
+  "why": "A Rust logger crate that formats env_logger output with colour and pretty printing."
+ },
+ {
+  "guess": "spdlog-rs",
+  "member": true,
+  "unsure": false,
+  "name": "spdlog-rs",
+  "tier": "heisenbug",
+  "why": "A Rust port of the C++ spdlog logging library."
+ },
+ {
+  "guess": "Common.Logging",
+  "member": true,
+  "unsure": false,
+  "name": "Common.Logging",
+  "tier": "race",
+  "why": "A .NET logging facade that abstracts over several logging frameworks."
+ },
+ {
+  "guess": "ZLogger",
+  "member": true,
+  "unsure": false,
+  "name": "ZLogger",
+  "tier": "heisenbug",
+  "why": "A zero-allocation high-performance .NET logging library (Cysharp)."
+ },
+ {
+  "guess": "Logary",
+  "member": true,
+  "unsure": false,
+  "name": "Logary",
+  "tier": "heisenbug",
+  "why": "A structured logging and metrics library for .NET and F# by Henrik Feldt."
+ },
+ {
+  "guess": "Willow",
+  "member": false,
+  "unsure": true,
+  "name": "Willow",
+  "tier": "heisenbug",
+  "why": "I cannot confidently identify a specific logging library by this name."
+ },
+ {
+  "guess": "Napier",
+  "member": true,
+  "unsure": false,
+  "name": "Napier",
+  "tier": "heisenbug",
+  "why": "A Kotlin Multiplatform logging library by AAkira."
+ },
+ {
+  "guess": "Kermit",
+  "member": true,
+  "unsure": false,
+  "name": "Kermit",
+  "tier": "heisenbug",
+  "why": "A Kotlin Multiplatform logging library by Touchlab."
+ },
+ {
+  "guess": "loguru (C++)",
+  "member": true,
+  "unsure": false,
+  "name": "loguru (C++)",
+  "tier": "heisenbug",
+  "why": "Emil Ernerfeldt's C++ logging library, distinct from the Python loguru."
+ },
+ {
+  "guess": "reckless",
+  "member": true,
+  "unsure": false,
+  "name": "reckless",
+  "tier": "heisenbug",
+  "why": "A logging library for the D programming language."
+ },
+ {
+  "guess": "log.c",
+  "member": true,
+  "unsure": false,
+  "name": "log.c",
+  "tier": "heisenbug",
+  "why": "A small C logging library by rxi."
+ },
+ {
+  "guess": "Pantheios",
+  "member": true,
+  "unsure": false,
+  "name": "Pantheios",
+  "tier": "heisenbug",
+  "why": "A C++ diagnostic logging library."
+ },
+ {
+  "guess": "binlog",
+  "member": false,
+  "unsure": true,
+  "name": "binlog",
+  "tier": "heisenbug",
+  "why": "I cannot confidently identify a specific logging library by this name."
+ },
+ {
+  "guess": "KLogger",
+  "member": true,
+  "unsure": false,
+  "name": "KLogger",
+  "tier": "race",
+  "why": "The logger interface of the Kotlin logging library kotlin-logging."
+ },
+ {
+  "guess": "Analog",
+  "member": false,
+  "unsure": true,
+  "name": "Analog",
+  "tier": "heisenbug",
+  "why": "I cannot confidently identify a specific logging library by this name."
+ },
+ {
+  "guess": "katip",
+  "member": true,
+  "unsure": false,
+  "name": "katip",
+  "tier": "heisenbug",
+  "why": "A structured logging library for Haskell."
+ }
+]

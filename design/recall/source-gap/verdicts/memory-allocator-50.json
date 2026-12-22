@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "newlib nano-malloc",
+  "member": true,
+  "unsure": false,
+  "name": "newlib nano-malloc",
+  "tier": "heisenbug",
+  "why": "Newlib's size-reduced embedded allocator, listed in scope under embedded allocators."
+ },
+ {
+  "guess": "emmalloc",
+  "member": true,
+  "unsure": false,
+  "name": "emmalloc",
+  "tier": "heisenbug",
+  "why": "Emscripten's compact malloc implementation for WebAssembly linear memory, a C-style heap."
+ },
+ {
+  "guess": "nano malloc zone",
+  "member": true,
+  "unsure": false,
+  "name": "nano malloc zone",
+  "tier": "heisenbug",
+  "why": "Apple libmalloc's small-allocation zone (MallocNanoZone), a named allocator inside the system malloc."
+ },
+ {
+  "guess": "xzone malloc",
+  "member": true,
+  "unsure": false,
+  "name": "xzone malloc",
+  "tier": "heisenbug",
+  "why": "Apple's memory-safety-focused libmalloc allocator introduced in recent OS releases."
+ },
+ {
+  "guess": "good-fit",
+  "member": true,
+  "unsure": false,
+  "name": "good-fit",
+  "tier": "heisenbug",
+  "why": "Kuszmaul's named good-fit allocation algorithm, a fit strategy for C-style heaps."
+ },
+ {
+  "guess": "Fibonacci buddy",
+  "member": true,
+  "unsure": false,
+  "name": "Fibonacci buddy system",
+  "tier": "heisenbug",
+  "why": "A named buddy-system variant that splits blocks by Fibonacci sizes, from the classic literature."
+ },
+ {
+  "guess": "binary buddy",
+  "member": true,
+  "unsure": false,
+  "name": "binary buddy system",
+  "tier": "npe",
+  "why": "The standard buddy system, which splits blocks into powers of two."
+ },
+ {
+  "guess": "weighted buddy",
+  "member": true,
+  "unsure": false,
+  "name": "weighted buddy system",
+  "tier": "heisenbug",
+  "why": "A named buddy-system variant with weighted block sizes, described in the allocator literature."
+ },
+ {
+  "guess": "double buddy",
+  "member": true,
+  "unsure": false,
+  "name": "double buddy system",
+  "tier": "heisenbug",
+  "why": "A named buddy-system variant covered in classic allocator texts such as Knuth's TAOCP."
+ },
+ {
+  "guess": "address-ordered first fit",
+  "member": true,
+  "unsure": false,
+  "name": "address-ordered first fit",
+  "tier": "heisenbug",
+  "why": "A named first-fit placement strategy that keeps the free list sorted by address."
+ },
+ {
+  "guess": "lockfree-malloc",
+  "member": true,
+  "unsure": false,
+  "name": "lockfree-malloc",
+  "tier": "heisenbug",
+  "why": "Maged Michael's named lock-free dynamic memory allocator for C heaps."
+ },
+ {
+  "guess": "wee_alloc",
+  "member": true,
+  "unsure": false,
+  "name": "wee_alloc",
+  "tier": "heisenbug",
+  "why": "A small Rust allocator for WebAssembly linear memory, which acts as a C-style heap."
+ },
+ {
+  "guess": "talc",
+  "member": true,
+  "unsure": false,
+  "name": "talc",
+  "tier": "heisenbug",
+  "why": "A named Rust allocator crate for no_std and embedded heaps."
+ },
+ {
+  "guess": "bumpalo",
+  "member": true,
+  "unsure": false,
+  "name": "bumpalo",
+  "tier": "heisenbug",
+  "why": "A named bump-allocation arena crate, within the arena allocator scope."
+ },
+ {
+  "guess": "linked_list_allocator",
+  "member": true,
+  "unsure": false,
+  "name": "linked_list_allocator",
+  "tier": "heisenbug",
+  "why": "A named Rust allocator crate built on a free-list design for no_std heaps."
+ },
+ {
+  "guess": "embedded-alloc",
+  "member": true,
+  "unsure": false,
+  "name": "embedded-alloc",
+  "tier": "heisenbug",
+  "why": "A named Rust crate providing allocator implementations for embedded targets."
+ },
+ {
+  "guess": "Zig GeneralPurposeAllocator",
+  "member": true,
+  "unsure": false,
+  "name": "Zig GeneralPurposeAllocator",
+  "tier": "race",
+  "why": "Zig's named general-purpose allocator in its standard library, usable as a C-style heap."
+ },
+ {
+  "guess": "Vulkan Memory Allocator",
+  "member": false,
+  "unsure": false,
+  "name": "Vulkan Memory Allocator",
+  "tier": "",
+  "why": "A real library, but it manages GPU device memory for Vulkan, not a C-style heap."
+ },
+ {
+  "guess": "D3D12 Memory Allocator",
+  "member": false,
+  "unsure": false,
+  "name": "D3D12 Memory Allocator",
+  "tier": "",
+  "why": "A real library, but it manages GPU device memory for Direct3D 12, not a C-style heap."
+ },
+ {
+  "guess": "ScatterAlloc",
+  "member": true,
+  "unsure": false,
+  "name": "ScatterAlloc",
+  "tier": "heisenbug",
+  "why": "A named dynamic allocator for GPU device-side heaps, from published research."
+ },
+ {
+  "guess": "Halloc",
+  "member": true,
+  "unsure": false,
+  "name": "Halloc",
+  "tier": "heisenbug",
+  "why": "A named dynamic allocator for CUDA device-side heaps, from published research."
+ },
+ {
+  "guess": "XMalloc",
+  "member": true,
+  "unsure": false,
+  "name": "XMalloc",
+  "tier": "heisenbug",
+  "why": "A named GPU malloc implementation from published research."
+ },
+ {
+  "guess": "Ouroboros",
+  "member": true,
+  "unsure": false,
+  "name": "Ouroboros",
+  "tier": "heisenbug",
+  "why": "A named scalable dynamic memory allocator for GPUs, from published research."
+ },
+ {
+  "guess": "mallocMC",
+  "member": true,
+  "unsure": false,
+  "name": "mallocMC",
+  "tier": "heisenbug",
+  "why": "A named GPU memory allocator framework from published research and code."
+ },
+ {
+  "guess": "OffsetAllocator",
+  "member": true,
+  "unsure": false,
+  "name": "OffsetAllocator",
+  "tier": "heisenbug",
+  "why": "A named TLSF-style offset allocator, a fit allocator over a range of buffer offsets."
+ }
+]

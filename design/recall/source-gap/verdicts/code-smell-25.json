@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Unknown Test",
+  "member": true,
+  "unsure": false,
+  "name": "Unknown Test",
+  "tier": "heisenbug",
+  "why": "A named xUnit/test-smell pattern where a test has no meaningful assertion or check."
+ },
+ {
+  "guess": "Resource Optimism",
+  "member": true,
+  "unsure": false,
+  "name": "Resource Optimism",
+  "tier": "heisenbug",
+  "why": "A named test smell from Meszaros's xUnit Test Patterns: tests assume shared resources are available."
+ },
+ {
+  "guess": "Leaking Inner Class",
+  "member": true,
+  "unsure": false,
+  "name": "Leaking Inner Class",
+  "tier": "race",
+  "why": "A named Android code smell from the Reimann et al. catalogue: a non-static inner class holding an outer Activity reference."
+ },
+ {
+  "guess": "Member Ignoring Method",
+  "member": true,
+  "unsure": false,
+  "name": "Member Ignoring Method",
+  "tier": "heisenbug",
+  "why": "A named Android code smell from the Reimann et al. catalogue: an instance method that never uses instance state."
+ },
+ {
+  "guess": "Internal Getter/Setter",
+  "member": true,
+  "unsure": false,
+  "name": "Internal Getter/Setter",
+  "tier": "heisenbug",
+  "why": "A named Android code smell from the Reimann et al. catalogue: a class calling its own getters and setters internally."
+ },
+ {
+  "guess": "Heavy AsyncTask",
+  "member": true,
+  "unsure": false,
+  "name": "Heavy AsyncTask",
+  "tier": "race",
+  "why": "A named Android code smell from the Reimann et al. catalogue: long-running work placed inside an AsyncTask."
+ },
+ {
+  "guess": "No Low Memory Resolver",
+  "member": true,
+  "unsure": false,
+  "name": "No Low Memory Resolver",
+  "tier": "heisenbug",
+  "why": "A named Android code smell from the Reimann et al. catalogue: no handling of onLowMemory callbacks."
+ },
+ {
+  "guess": "Init OnDraw",
+  "member": true,
+  "unsure": false,
+  "name": "Init OnDraw",
+  "tier": "heisenbug",
+  "why": "A named Android code smell from the Reimann et al. catalogue: object allocation inside onDraw."
+ },
+ {
+  "guess": "UI Overdraw",
+  "member": true,
+  "unsure": false,
+  "name": "UI Overdraw",
+  "tier": "race",
+  "why": "A named Android performance smell from the Reimann et al. catalogue: redundant drawing of hidden UI layers."
+ },
+ {
+  "guess": "Durable Wakelock",
+  "member": true,
+  "unsure": false,
+  "name": "Durable Wakelock",
+  "tier": "heisenbug",
+  "why": "A named Android energy smell from the Reimann et al. catalogue: a wakelock held for too long."
+ },
+ {
+  "guess": "Data Transmission Without Compression",
+  "member": true,
+  "unsure": false,
+  "name": "Data Transmission Without Compression",
+  "tier": "heisenbug",
+  "why": "A named Android energy/performance smell from the Reimann et al. catalogue: sending data uncompressed."
+ },
+ {
+  "guess": "Keyless Entry",
+  "member": true,
+  "unsure": false,
+  "name": "Keyless Entry",
+  "tier": "heisenbug",
+  "why": "A named database smell from Karwin's SQL Antipatterns: a table declared without a primary or foreign key."
+ },
+ {
+  "guess": "Entity-Attribute-Value",
+  "member": true,
+  "unsure": false,
+  "name": "Entity-Attribute-Value",
+  "tier": "race",
+  "why": "A named database smell from Karwin's SQL Antipatterns: storing attributes as generic name-value rows."
+ },
+ {
+  "guess": "Polymorphic Associations",
+  "member": true,
+  "unsure": false,
+  "name": "Polymorphic Associations",
+  "tier": "race",
+  "why": "A named database smell from Karwin's SQL Antipatterns: a foreign key that can reference rows in several tables."
+ },
+ {
+  "guess": "Multicolumn Attributes",
+  "member": true,
+  "unsure": false,
+  "name": "Multicolumn Attributes",
+  "tier": "heisenbug",
+  "why": "A named database smell from Karwin's SQL Antipatterns: repeating columns for the same attribute."
+ },
+ {
+  "guess": "31 Flavors",
+  "member": true,
+  "unsure": false,
+  "name": "31 Flavors",
+  "tier": "heisenbug",
+  "why": "A named database smell from Karwin's SQL Antipatterns: an enumerated value check that makes adding values hard."
+ },
+ {
+  "guess": "Poor Man's Search Engine",
+  "member": true,
+  "unsure": false,
+  "name": "Poor Man's Search Engine",
+  "tier": "race",
+  "why": "A named database smell from Karwin's SQL Antipatterns: using LIKE or regex for full-text search."
+ },
+ {
+  "guess": "Distributed Monolith",
+  "member": true,
+  "unsure": false,
+  "name": "Distributed Monolith",
+  "tier": "race",
+  "why": "A named microservice smell from Taibi et al.'s microservice bad-smell catalogue: services too tightly coupled to deploy independently."
+ },
+ {
+  "guess": "Shared Persistence",
+  "member": true,
+  "unsure": false,
+  "name": "Shared Persistence",
+  "tier": "race",
+  "why": "A named microservice smell from Taibi et al.'s catalogue: services sharing one database."
+ },
+ {
+  "guess": "Wrong Cuts",
+  "member": true,
+  "unsure": false,
+  "name": "Wrong Cuts",
+  "tier": "heisenbug",
+  "why": "A named microservice smell from Taibi et al.'s catalogue: services split along technical rather than business lines."
+ },
+ {
+  "guess": "Nanoservices",
+  "member": true,
+  "unsure": false,
+  "name": "Nanoservices",
+  "tier": "race",
+  "why": "A named microservice smell from Taibi et al.'s catalogue: services so small their overhead outweighs their value."
+ },
+ {
+  "guess": "Hardcoded Endpoints",
+  "member": true,
+  "unsure": false,
+  "name": "Hardcoded Endpoints",
+  "tier": "race",
+  "why": "A named microservice smell from Taibi et al.'s catalogue: service addresses fixed in code."
+ },
+ {
+  "guess": "Inappropriate Service Intimacy",
+  "member": true,
+  "unsure": false,
+  "name": "Inappropriate Service Intimacy",
+  "tier": "heisenbug",
+  "why": "A named microservice smell from Taibi et al.'s catalogue: one service reaching into another's internal data."
+ },
+ {
+  "guess": "Unstable Dependency",
+  "member": false,
+  "unsure": true,
+  "name": "Unstable Dependency",
+  "tier": "heisenbug",
+  "why": "Likely a named dependency smell, but I cannot confirm its source."
+ },
+ {
+  "guess": "Microservice Greedy",
+  "member": true,
+  "unsure": false,
+  "name": "Microservice Greedy",
+  "tier": "heisenbug",
+  "why": "A named microservice smell from Taibi et al.'s catalogue: a service that takes on too many responsibilities."
+ }
+]

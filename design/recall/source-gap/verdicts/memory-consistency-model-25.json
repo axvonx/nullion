@@ -1,0 +1,178 @@
+[
+ {
+  "guess": "Swift memory model",
+  "member": false,
+  "unsure": false,
+  "name": "Swift memory model",
+  "tier": "",
+  "why": "Swift atomics follow the C11/C++11 model, with no separate named model of its own."
+ },
+ {
+  "guess": "Julia memory model",
+  "member": false,
+  "unsure": false,
+  "name": "Julia memory model",
+  "tier": "",
+  "why": "Julia's atomic ordering is C11-style and has no separate named model."
+ },
+ {
+  "guess": ".NET memory model",
+  "member": true,
+  "unsure": false,
+  "name": ".NET memory model",
+  "tier": "race",
+  "why": "The CLI/.NET memory model is documented by Microsoft and ECMA-335, and is the basis of the C# model."
+ },
+ {
+  "guess": "Kotlin memory model",
+  "member": false,
+  "unsure": true,
+  "name": "Kotlin memory model",
+  "tier": "race",
+  "why": "Kotlin/Native's memory model concerns object sharing rather than ordering, so it is unclear whether it counts as a named model."
+ },
+ {
+  "guess": "Dag consistency",
+  "member": true,
+  "unsure": false,
+  "name": "Dag consistency",
+  "tier": "heisenbug",
+  "why": "Blumofe et al. (1996) defined dag-consistent distributed shared memory for Cilk."
+ },
+ {
+  "guess": "Delta consistency",
+  "member": true,
+  "unsure": false,
+  "name": "Delta consistency",
+  "tier": "heisenbug",
+  "why": "A timed shared-memory consistency model from Torres-Rojas, Ahamad and Raynal (1999)."
+ },
+ {
+  "guess": "WebGPU memory model",
+  "member": true,
+  "unsure": false,
+  "name": "WebGPU memory model",
+  "tier": "race",
+  "why": "The WGSL specification defines a memory model with workgroup and device scopes."
+ },
+ {
+  "guess": "Metal memory model",
+  "member": false,
+  "unsure": true,
+  "name": "Metal memory model",
+  "tier": "race",
+  "why": "Metal Shading Language has memory ordering and scopes, but I cannot confirm a named model."
+ },
+ {
+  "guess": "IBM 370 memory model",
+  "member": true,
+  "unsure": false,
+  "name": "IBM 370 memory model",
+  "tier": "race",
+  "why": "The IBM System/370 storage ordering model is a TSO-like model discussed in the literature."
+ },
+ {
+  "guess": "MIPS memory model",
+  "member": true,
+  "unsure": false,
+  "name": "MIPS memory model",
+  "tier": "race",
+  "why": "The MIPS architecture defines a weakly ordered memory model, with SYNC as its ordering instruction."
+ },
+ {
+  "guess": "PA-RISC memory model",
+  "member": true,
+  "unsure": false,
+  "name": "PA-RISC memory model",
+  "tier": "heisenbug",
+  "why": "The HP PA-RISC architecture defines a weak memory ordering model."
+ },
+ {
+  "guess": "WMM",
+  "member": false,
+  "unsure": true,
+  "name": "WMM",
+  "tier": "race",
+  "why": "Usually shorthand for the generic term 'weak memory model', though it may name a specific paper's model."
+ },
+ {
+  "guess": "GAM",
+  "member": false,
+  "unsure": true,
+  "name": "GAM",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a memory model and it may come from a specific paper."
+ },
+ {
+  "guess": "DRFx",
+  "member": true,
+  "unsure": false,
+  "name": "DRFx",
+  "tier": "race",
+  "why": "Marino et al. (PLDI 2013) defined DRFx as a memory model for concurrent languages."
+ },
+ {
+  "guess": "Px86",
+  "member": false,
+  "unsure": false,
+  "name": "Px86",
+  "tier": "",
+  "why": "A persistency model for non-volatile memory (Raad et al., 2020) that orders durability, not visibility to threads."
+ },
+ {
+  "guess": "PTSO",
+  "member": false,
+  "unsure": true,
+  "name": "PTSO",
+  "tier": "race",
+  "why": "It may be an abbreviation for SPARC partial store order, but the abbreviation is unclear."
+ },
+ {
+  "guess": "PARMv8",
+  "member": false,
+  "unsure": false,
+  "name": "PARMv8",
+  "tier": "",
+  "why": "A typo of ARMv8, not a distinct named model."
+ },
+ {
+  "guess": "Strict persistency",
+  "member": false,
+  "unsure": false,
+  "name": "Strict persistency",
+  "tier": "",
+  "why": "A persistency model that orders durability to NVM, not visibility to threads."
+ },
+ {
+  "guess": "Epoch persistency",
+  "member": false,
+  "unsure": false,
+  "name": "Epoch persistency",
+  "tier": "",
+  "why": "A persistency model that orders durability to NVM, not visibility to threads."
+ },
+ {
+  "guess": "Buffered epoch persistency",
+  "member": false,
+  "unsure": false,
+  "name": "Buffered epoch persistency",
+  "tier": "",
+  "why": "A persistency model that orders durability to NVM, not visibility to threads."
+ },
+ {
+  "guess": "Strand persistency",
+  "member": false,
+  "unsure": false,
+  "name": "Strand persistency",
+  "tier": "",
+  "why": "A persistency model that orders durability to NVM, not visibility to threads."
+ },
+ {
+  "guess": "Release persistency",
+  "member": false,
+  "unsure": false,
+  "name": "Release persistency",
+  "tier": "",
+  "why": "A persistency model that orders durability to NVM, not visibility to threads."
+ }
+]

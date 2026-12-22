@@ -25,6 +25,7 @@ import re
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -104,6 +105,7 @@ def text_hits(text: str, missing: list[str]) -> list[str]:
     return [m for m in missing if any(k in w for k in pipeline._norm(m) for w in words)]
 
 
+URL_CAP = 4_000_000
 RELEVANT_MIN, RELEVANT_SHARE = 3, 0.05  # tier answers a listing must share with the bank, in count and as a share
 
 
@@ -157,11 +159,15 @@ def check_source(s: dict, keys: set[str], missing: list[str], tier: set[str] | N
                 return {"exists": True, "hits": hits, "note": f"a file ({p.stat().st_size} bytes) naming {len(hits)} of the "
                         f"missing{(' (' + ', '.join(hits[:6]) + ')') if hits else ''}: needs an extract regex to harvest"}
         elif kind == "url":
-            req = urllib.request.Request(ref, headers={"User-Agent": UA}, method="GET")
+            req = urllib.request.Request(urllib.parse.quote(ref, safe=":/?#[]@!$&'()*+,;=%"), headers={"User-Agent": UA}, method="GET")
             with urllib.request.urlopen(req, timeout=30) as r:
-                body = r.read(4_000_000).decode(errors="replace")
+                raw = r.read(URL_CAP + 1)
+            if raw.startswith(b"%PDF"):  # compressed text: a search finds noise ("M3") and misses what is there
+                return {"exists": True, "hits": [], "note": "a PDF: opened, not searched"}
+            cut = f", only the first {URL_CAP} read" if len(raw) > URL_CAP else ""
+            body = raw[:URL_CAP].decode(errors="replace")
             hits = text_hits(re.sub(r"<[^>]+>", " ", body), missing)
-            return {"exists": True, "hits": hits, "note": f"HTTP 200, {len(body)} bytes, naming {len(hits)} of the "
+            return {"exists": True, "hits": hits, "note": f"HTTP 200, {len(body)} bytes{cut}, naming {len(hits)} of the "
                     f"missing{(' (' + ', '.join(hits[:6]) + ')') if hits else ''}: needs fetching (fetch-references.py) and an extract"}
         else:
             return {"exists": False, "note": f"unknown kind {kind!r}"}

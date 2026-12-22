@@ -1,0 +1,626 @@
+{
+ "cid": "profiler",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language-ecosystem package profilers (Python, Ruby, PHP, JavaScript, R)",
+   "why": "The sources are system package lists, C/C++ trees and Wikipedia articles, so profilers shipped through PyPI, RubyGems, npm, PECL or CRAN never appear.",
+   "answers": [
+    {
+     "name": "py-spy",
+     "aliases": [
+      "pyspy"
+     ]
+    },
+    {
+     "name": "Scalene",
+     "aliases": [
+      "scalene profiler"
+     ]
+    },
+    {
+     "name": "line_profiler",
+     "aliases": [
+      "kernprof",
+      "line profiler"
+     ]
+    },
+    {
+     "name": "memory_profiler",
+     "aliases": [
+      "memory profiler",
+      "mprof"
+     ]
+    },
+    {
+     "name": "Pyinstrument",
+     "aliases": []
+    },
+    {
+     "name": "Memray",
+     "aliases": [
+      "Bloomberg Memray"
+     ]
+    },
+    {
+     "name": "rbspy",
+     "aliases": []
+    },
+    {
+     "name": "StackProf",
+     "aliases": [
+      "stackprof"
+     ]
+    },
+    {
+     "name": "Xdebug",
+     "aliases": [
+      "Xdebug profiler"
+     ]
+    },
+    {
+     "name": "Clinic.js",
+     "aliases": [
+      "clinic",
+      "clinic flame",
+      "clinic doctor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/profiler",
+     "path": "",
+     "why": "lists profiler repos across languages"
+    },
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "may list Python profilers"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "lists Ruby performance tools"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and graphics frame profilers",
+   "why": "The sources cover CPU, kernel and system tooling, while GPU profilers come from vendor SDKs and developer portals.",
+   "answers": [
+    {
+     "name": "NVIDIA Nsight Systems",
+     "aliases": [
+      "Nsight Systems",
+      "nsys"
+     ]
+    },
+    {
+     "name": "NVIDIA Nsight Compute",
+     "aliases": [
+      "Nsight Compute",
+      "ncu"
+     ]
+    },
+    {
+     "name": "NVIDIA Nsight Graphics",
+     "aliases": [
+      "Nsight Graphics",
+      "Nsight"
+     ]
+    },
+    {
+     "name": "nvprof",
+     "aliases": [
+      "NVIDIA Visual Profiler",
+      "nvvp"
+     ]
+    },
+    {
+     "name": "Radeon GPU Profiler",
+     "aliases": [
+      "RGP",
+      "AMD RGP"
+     ]
+    },
+    {
+     "name": "rocprof",
+     "aliases": [
+      "ROCProfiler",
+      "rocprofv3"
+     ]
+    },
+    {
+     "name": "Intel Graphics Performance Analyzers",
+     "aliases": [
+      "Intel GPA",
+      "GPA"
+     ]
+    },
+    {
+     "name": "Snapdragon Profiler",
+     "aliases": [
+      "Qualcomm Snapdragon Profiler"
+     ]
+    },
+    {
+     "name": "PIX",
+     "aliases": [
+      "PIX for Windows",
+      "Microsoft PIX"
+     ]
+    },
+    {
+     "name": "Arm Streamline",
+     "aliases": [
+      "Streamline",
+      "Streamline Performance Analyzer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.nvidia.com/tools-overview",
+     "path": "",
+     "why": "NVIDIA developer tools list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gpuopen.com/tools/",
+     "path": "",
+     "why": "AMD GPU tools list"
+    }
+   ]
+  },
+  {
+   "kind": "HPC and parallel (MPI/OpenMP) performance tools",
+   "why": "These come from national labs and universities and are installed through Spack or site modules, not the desktop distro categories used here.",
+   "answers": [
+    {
+     "name": "TAU",
+     "aliases": [
+      "Tuning and Analysis Utilities",
+      "TAU Performance System"
+     ]
+    },
+    {
+     "name": "HPCToolkit",
+     "aliases": [
+      "hpcrun",
+      "hpcviewer"
+     ]
+    },
+    {
+     "name": "Scalasca",
+     "aliases": []
+    },
+    {
+     "name": "Extrae",
+     "aliases": []
+    },
+    {
+     "name": "Paraver",
+     "aliases": []
+    },
+    {
+     "name": "mpiP",
+     "aliases": []
+    },
+    {
+     "name": "Caliper",
+     "aliases": [
+      "LLNL Caliper"
+     ]
+    },
+    {
+     "name": "Open|SpeedShop",
+     "aliases": [
+      "OpenSpeedShop",
+      "Open SpeedShop"
+     ]
+    },
+    {
+     "name": "Linaro MAP",
+     "aliases": [
+      "Arm MAP",
+      "Allinea MAP"
+     ]
+    },
+    {
+     "name": "CrayPat",
+     "aliases": [
+      "Cray Performance Analysis Tools",
+      "perftools"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.vi-hps.org/tools/tools.html",
+     "path": "",
+     "why": "VI-HPS catalogue of HPC performance tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://hpc.llnl.gov/software/development-environment-software",
+     "path": "",
+     "why": "LLNL development tool list"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial JVM and .NET profilers",
+   "why": "Proprietary IDE-vendor products are absent from open-source trees and distro repositories, and many have no Wikipedia article in the category.",
+   "answers": [
+    {
+     "name": "YourKit",
+     "aliases": [
+      "YourKit Java Profiler"
+     ]
+    },
+    {
+     "name": "JProfiler",
+     "aliases": []
+    },
+    {
+     "name": "dotTrace",
+     "aliases": [
+      "JetBrains dotTrace"
+     ]
+    },
+    {
+     "name": "dotMemory",
+     "aliases": [
+      "JetBrains dotMemory"
+     ]
+    },
+    {
+     "name": "ANTS Performance Profiler",
+     "aliases": [
+      "ANTS",
+      "Redgate ANTS"
+     ]
+    },
+    {
+     "name": "PerfView",
+     "aliases": []
+    },
+    {
+     "name": "async-profiler",
+     "aliases": [
+      "asyncprofiler"
+     ]
+    },
+    {
+     "name": "Eclipse Memory Analyzer",
+     "aliases": [
+      "Eclipse MAT",
+      "MAT"
+     ]
+    },
+    {
+     "name": "CLR Profiler",
+     "aliases": [
+      "CLRProfiler"
+     ]
+    },
+    {
+     "name": "SciTech .NET Memory Profiler",
+     "aliases": [
+      ".NET Memory Profiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "List of performance analysis tools",
+     "path": "",
+     "why": "has Java and .NET sections"
+    },
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "lists Java performance tools"
+    },
+    {
+     "kind": "github",
+     "ref": "adamsitnik/awesome-dot-net-performance",
+     "path": "README.md",
+     "why": "lists .NET profilers"
+    }
+   ]
+  },
+  {
+   "kind": "Continuous and fleet-wide profilers",
+   "why": "These are recent cloud-native services distributed as containers or hosted products, not as system packages or kernel tools.",
+   "answers": [
+    {
+     "name": "Parca",
+     "aliases": [
+      "Parca Agent"
+     ]
+    },
+    {
+     "name": "Pyroscope",
+     "aliases": [
+      "Grafana Pyroscope"
+     ]
+    },
+    {
+     "name": "Google-Wide Profiling",
+     "aliases": [
+      "GWP"
+     ]
+    },
+    {
+     "name": "Google Cloud Profiler",
+     "aliases": [
+      "Cloud Profiler",
+      "Stackdriver Profiler"
+     ]
+    },
+    {
+     "name": "Amazon CodeGuru Profiler",
+     "aliases": [
+      "CodeGuru Profiler",
+      "CodeGuru"
+     ]
+    },
+    {
+     "name": "Prodfiler",
+     "aliases": [
+      "Elastic Universal Profiling",
+      "Universal Profiling"
+     ]
+    },
+    {
+     "name": "gProfiler",
+     "aliases": [
+      "Granulate gProfiler",
+      "Intel gProfiler"
+     ]
+    },
+    {
+     "name": "Strobelight",
+     "aliases": [
+      "Meta Strobelight"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ebpf.io/applications/",
+     "path": "",
+     "why": "lists eBPF projects including profilers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://landscape.cncf.io/",
+     "path": "",
+     "why": "has a continuous profiling group"
+    }
+   ]
+  },
+  {
+   "kind": "Game-engine and embedded instrumentation profilers",
+   "why": "They ship inside engines or as drop-in C++ libraries, which neither distro categories nor OS source trees enumerate.",
+   "answers": [
+    {
+     "name": "Unity Profiler",
+     "aliases": [
+      "Unity's profiler"
+     ]
+    },
+    {
+     "name": "Unreal Insights",
+     "aliases": [
+      "Unreal Engine Insights"
+     ]
+    },
+    {
+     "name": "Optick",
+     "aliases": [
+      "Brofiler"
+     ]
+    },
+    {
+     "name": "Superluminal",
+     "aliases": [
+      "Superluminal Performance"
+     ]
+    },
+    {
+     "name": "Remotery",
+     "aliases": []
+    },
+    {
+     "name": "microprofile",
+     "aliases": [
+      "MicroProfile"
+     ]
+    },
+    {
+     "name": "easy_profiler",
+     "aliases": [
+      "easy profiler",
+      "easyprofiler"
+     ]
+    },
+    {
+     "name": "RAD Telemetry",
+     "aliases": [
+      "Telemetry"
+     ]
+    },
+    {
+     "name": "Very Sleepy",
+     "aliases": [
+      "VerySleepy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "lists C++ profiling libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/profiler?l=c%2B%2B",
+     "path": "",
+     "why": "C++ profiler repos"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and proprietary Unix/workstation profilers",
+   "why": "Vendor tools from IRIX, Tru64, HP-UX, Solaris and early Windows predate or sit outside the open-source trees and current package lists.",
+   "answers": [
+    {
+     "name": "prof",
+     "aliases": [
+      "Unix prof"
+     ]
+    },
+    {
+     "name": "Quantify",
+     "aliases": [
+      "Rational Quantify",
+      "IBM Rational Quantify"
+     ]
+    },
+    {
+     "name": "Shark",
+     "aliases": [
+      "Apple Shark"
+     ]
+    },
+    {
+     "name": "SpeedShop",
+     "aliases": [
+      "SGI SpeedShop",
+      "ssrun"
+     ]
+    },
+    {
+     "name": "pixie",
+     "aliases": [
+      "MIPS pixie"
+     ]
+    },
+    {
+     "name": "DCPI",
+     "aliases": [
+      "Digital Continuous Profiling Infrastructure"
+     ]
+    },
+    {
+     "name": "HP Caliper",
+     "aliases": [
+      "Caliper"
+     ]
+    },
+    {
+     "name": "Oracle Developer Studio Performance Analyzer",
+     "aliases": [
+      "Sun Studio Performance Analyzer",
+      "Performance Analyzer"
+     ]
+    },
+    {
+     "name": "AMD CodeAnalyst",
+     "aliases": [
+      "CodeAnalyst"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "List of performance analysis tools",
+     "path": "",
+     "why": "includes proprietary and discontinued tools"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/man",
+     "why": "man pages for inherited Unix profilers"
+    }
+   ]
+  },
+  {
+   "kind": "Research-literature profilers",
+   "why": "The plan has no paper source, so systems named only in PLDI, OSDI, SOSP or ASPLOS papers are not harvested.",
+   "answers": [
+    {
+     "name": "Coz",
+     "aliases": [
+      "coz-profiler",
+      "causal profiler Coz"
+     ]
+    },
+    {
+     "name": "ATOM",
+     "aliases": [
+      "Analysis Tools with OM"
+     ]
+    },
+    {
+     "name": "QPT",
+     "aliases": [
+      "Quick Profiler and Tracer"
+     ]
+    },
+    {
+     "name": "Paradyn",
+     "aliases": []
+    },
+    {
+     "name": "Cachegrind",
+     "aliases": []
+    },
+    {
+     "name": "DJXPerf",
+     "aliases": []
+    },
+    {
+     "name": "Whodunit",
+     "aliases": []
+    },
+    {
+     "name": "AlgoProf",
+     "aliases": [
+      "algorithmic profiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=profiler",
+     "path": "",
+     "why": "paper titles naming profilers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/plasma-umass",
+     "path": "",
+     "why": "lab that publishes Coz and Scalene"
+    }
+   ]
+  }
+ ]
+}

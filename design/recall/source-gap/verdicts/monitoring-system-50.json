@@ -1,0 +1,34 @@
+[
+ {
+  "guess": "Canopy",
+  "member": true,
+  "unsure": false,
+  "name": "Canopy",
+  "tier": "race",
+  "why": "Meta's end-to-end performance tracing and analysis system, described in a 2017 SOSP paper."
+ },
+ {
+  "guess": "Supermon",
+  "member": true,
+  "unsure": false,
+  "name": "Supermon",
+  "tier": "heisenbug",
+  "why": "A high-performance cluster monitoring system developed at Los Alamos National Laboratory, described in a 2002 paper."
+ },
+ {
+  "guess": "MonALISA",
+  "member": true,
+  "unsure": false,
+  "name": "MonALISA",
+  "tier": "race",
+  "why": "The Monitoring Agents using a Large Integrated Services Architecture system used for grid and distributed computing monitoring, developed at CERN and Caltech."
+ },
+ {
+  "guess": "Spong",
+  "member": false,
+  "unsure": true,
+  "name": "Spong",
+  "tier": "heisenbug",
+  "why": "I believe this may be a Unix or network monitoring tool, but I cannot confirm it, so it goes to a reviewer."
+ }
+]

@@ -1,0 +1,591 @@
+{
+ "cid": "penetration-testing-tool",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Commercial scanners and security testing products",
+   "why": "Repo and open-source oriented listings skip closed, licensed products that have no public code.",
+   "answers": [
+    {
+     "name": "Acunetix",
+     "aliases": [
+      "AWVS",
+      "Acunetix WVS",
+      "Acunetix Web Vulnerability Scanner"
+     ]
+    },
+    {
+     "name": "Invicti",
+     "aliases": [
+      "Netsparker"
+     ]
+    },
+    {
+     "name": "HCL AppScan",
+     "aliases": [
+      "AppScan",
+      "IBM AppScan",
+      "Rational AppScan"
+     ]
+    },
+    {
+     "name": "WebInspect",
+     "aliases": [
+      "Fortify WebInspect",
+      "HP WebInspect",
+      "OpenText WebInspect"
+     ]
+    },
+    {
+     "name": "Qualys VMDR",
+     "aliases": [
+      "Qualys",
+      "QualysGuard"
+     ]
+    },
+    {
+     "name": "InsightVM",
+     "aliases": [
+      "Rapid7 InsightVM"
+     ]
+    },
+    {
+     "name": "InsightAppSec",
+     "aliases": [
+      "Rapid7 InsightAppSec"
+     ]
+    },
+    {
+     "name": "Pentera",
+     "aliases": [
+      "Pcysys"
+     ]
+    },
+    {
+     "name": "Detectify",
+     "aliases": []
+    },
+    {
+     "name": "Intruder",
+     "aliases": [
+      "Intruder.io"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://owasp.org/www-community/Vulnerability_Scanning_Tools",
+     "path": "",
+     "why": "OWASP table of scanners including commercial ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sectools.org/tag/web-scanners/",
+     "path": "",
+     "why": "ranked web scanners, commercial included"
+    }
+   ]
+  },
+  {
+   "kind": "Command-and-control frameworks",
+   "why": "Red-team C2 is catalogued by adversary-emulation sources, not by security testing categories or scanner and cracker keywords.",
+   "answers": [
+    {
+     "name": "Cobalt Strike",
+     "aliases": [
+      "CobaltStrike"
+     ]
+    },
+    {
+     "name": "Brute Ratel C4",
+     "aliases": [
+      "Brute Ratel",
+      "BRc4"
+     ]
+    },
+    {
+     "name": "Havoc",
+     "aliases": [
+      "Havoc C2",
+      "Havoc Framework"
+     ]
+    },
+    {
+     "name": "Mythic",
+     "aliases": [
+      "Mythic C2",
+      "Apfell"
+     ]
+    },
+    {
+     "name": "Covenant",
+     "aliases": [
+      "Covenant C2"
+     ]
+    },
+    {
+     "name": "PoshC2",
+     "aliases": [
+      "Posh C2"
+     ]
+    },
+    {
+     "name": "Merlin",
+     "aliases": [
+      "Merlin C2"
+     ]
+    },
+    {
+     "name": "Koadic",
+     "aliases": [
+      "Koadic C3"
+     ]
+    },
+    {
+     "name": "SILENTTRINITY",
+     "aliases": [
+      "Silent Trinity"
+     ]
+    },
+    {
+     "name": "Pupy",
+     "aliases": [
+      "Pupy RAT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "ATT&CK software entries of type tool and malware"
+    },
+    {
+     "kind": "github",
+     "ref": "tcostam/awesome-command-control",
+     "path": "README.md",
+     "why": "list of C2 frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese-community tools",
+   "why": "They are documented mostly in Chinese and circulate through Chinese lists that English sources rarely index.",
+   "answers": [
+    {
+     "name": "fscan",
+     "aliases": []
+    },
+    {
+     "name": "xray",
+     "aliases": [
+      "Chaitin xray"
+     ]
+    },
+    {
+     "name": "Goby",
+     "aliases": [
+      "Goby scanner"
+     ]
+    },
+    {
+     "name": "AntSword",
+     "aliases": [
+      "China AntSword"
+     ]
+    },
+    {
+     "name": "Behinder",
+     "aliases": [
+      "Bingxie",
+      "冰蝎"
+     ]
+    },
+    {
+     "name": "Godzilla",
+     "aliases": [
+      "Godzilla webshell",
+      "哥斯拉"
+     ]
+    },
+    {
+     "name": "Yakit",
+     "aliases": [
+      "Yak"
+     ]
+    },
+    {
+     "name": "Pocsuite3",
+     "aliases": [
+      "Pocsuite"
+     ]
+    },
+    {
+     "name": "China Chopper",
+     "aliases": [
+      "中国菜刀",
+      "Chopper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "guchangan1/All-Defense-Tool",
+     "path": "README.md",
+     "why": "large Chinese list of offensive tools"
+    }
+   ]
+  },
+  {
+   "kind": "1990s and 2000s legacy tools",
+   "why": "They predate GitHub or were Windows freeware binaries, so repo-based listings do not carry them.",
+   "answers": [
+    {
+     "name": "Cain and Abel",
+     "aliases": [
+      "Cain & Abel",
+      "Cain"
+     ]
+    },
+    {
+     "name": "L0phtCrack",
+     "aliases": [
+      "LophtCrack",
+      "LC5"
+     ]
+    },
+    {
+     "name": "SATAN",
+     "aliases": [
+      "Security Administrator Tool for Analyzing Networks"
+     ]
+    },
+    {
+     "name": "SAINT",
+     "aliases": [
+      "Security Administrator's Integrated Network Tool"
+     ]
+    },
+    {
+     "name": "NetStumbler",
+     "aliases": [
+      "Network Stumbler"
+     ]
+    },
+    {
+     "name": "SuperScan",
+     "aliases": [
+      "Foundstone SuperScan"
+     ]
+    },
+    {
+     "name": "Brutus",
+     "aliases": [
+      "Brutus AET2"
+     ]
+    },
+    {
+     "name": "pwdump",
+     "aliases": [
+      "pwdump7",
+      "fgdump"
+     ]
+    },
+    {
+     "name": "Paros Proxy",
+     "aliases": [
+      "Paros"
+     ]
+    },
+    {
+     "name": "dsniff",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sectools.org/",
+     "path": "",
+     "why": "Top 125 network security tools, survey dating from 2000"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Password cracking software",
+     "path": "",
+     "why": "includes legacy Windows crackers"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud, Entra ID and Kubernetes testing tools",
+   "why": "The sources centre on networks and hosts, while these recent tools attack cloud provider APIs and clusters.",
+   "answers": [
+    {
+     "name": "Pacu",
+     "aliases": []
+    },
+    {
+     "name": "ScoutSuite",
+     "aliases": [
+      "Scout Suite",
+      "Scout2"
+     ]
+    },
+    {
+     "name": "Prowler",
+     "aliases": []
+    },
+    {
+     "name": "CloudFox",
+     "aliases": []
+    },
+    {
+     "name": "ROADtools",
+     "aliases": [
+      "ROADrecon"
+     ]
+    },
+    {
+     "name": "AADInternals",
+     "aliases": [
+      "AAD Internals"
+     ]
+    },
+    {
+     "name": "MicroBurst",
+     "aliases": []
+    },
+    {
+     "name": "kube-hunter",
+     "aliases": [
+      "kubehunter"
+     ]
+    },
+    {
+     "name": "Peirates",
+     "aliases": []
+    },
+    {
+     "name": "CloudBrute",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "4ndersonLin/awesome-cloud-security",
+     "path": "README.md",
+     "why": "cloud security tool list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.kali.org/tools/all-tools/",
+     "path": "",
+     "why": "full Kali tool index, some cloud tools"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile app testing tools",
+   "why": "Android and iOS tools are filed under reverse engineering or mobile security, not general security testing.",
+   "answers": [
+    {
+     "name": "MobSF",
+     "aliases": [
+      "Mobile Security Framework"
+     ]
+    },
+    {
+     "name": "Frida",
+     "aliases": []
+    },
+    {
+     "name": "objection",
+     "aliases": []
+    },
+    {
+     "name": "drozer",
+     "aliases": [
+      "Mercury"
+     ]
+    },
+    {
+     "name": "Apktool",
+     "aliases": [
+      "apk tool"
+     ]
+    },
+    {
+     "name": "jadx",
+     "aliases": [
+      "jadx-gui"
+     ]
+    },
+    {
+     "name": "QARK",
+     "aliases": [
+      "Quick Android Review Kit"
+     ]
+    },
+    {
+     "name": "Needle",
+     "aliases": []
+    },
+    {
+     "name": "AndroBugs",
+     "aliases": [
+      "AndroBugs Framework"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OWASP/mastg",
+     "path": "tools",
+     "why": "one file per mobile testing tool"
+    },
+    {
+     "kind": "github",
+     "ref": "ashishb/android-security-awesome",
+     "path": "README.md",
+     "why": "Android security tool list"
+    }
+   ]
+  },
+  {
+   "kind": "RFID, Bluetooth, radio and IoT tools",
+   "why": "Hardware-facing tools live in radio and embedded communities, outside the network and web focus of the sources.",
+   "answers": [
+    {
+     "name": "mfoc",
+     "aliases": [
+      "Mifare Classic Offline Cracker"
+     ]
+    },
+    {
+     "name": "mfcuk",
+     "aliases": [
+      "MiFare Classic Universal toolKit"
+     ]
+    },
+    {
+     "name": "KillerBee",
+     "aliases": []
+    },
+    {
+     "name": "Btlejack",
+     "aliases": []
+    },
+    {
+     "name": "GATTacker",
+     "aliases": []
+    },
+    {
+     "name": "crackle",
+     "aliases": []
+    },
+    {
+     "name": "Universal Radio Hacker",
+     "aliases": [
+      "URH"
+     ]
+    },
+    {
+     "name": "RouterSploit",
+     "aliases": [
+      "Router Sploit"
+     ]
+    },
+    {
+     "name": "Proxmark3",
+     "aliases": [
+      "Proxmark",
+      "pm3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "V33RU/awesome-connected-things-sec",
+     "path": "README.md",
+     "why": "IoT, BLE, Zigbee and radio tool list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.kali.org/tools/all-tools/",
+     "path": "",
+     "why": "indexes the RFID, Bluetooth and SDR packages"
+    }
+   ]
+  },
+  {
+   "kind": "AI red-teaming and LLM-driven pentest tools",
+   "why": "They appeared mostly since 2021, after the established categories and lists took shape.",
+   "answers": [
+    {
+     "name": "garak",
+     "aliases": [
+      "NVIDIA garak"
+     ]
+    },
+    {
+     "name": "PyRIT",
+     "aliases": [
+      "Python Risk Identification Tool"
+     ]
+    },
+    {
+     "name": "promptfoo",
+     "aliases": []
+    },
+    {
+     "name": "Counterfit",
+     "aliases": [
+      "Microsoft Counterfit"
+     ]
+    },
+    {
+     "name": "PentestGPT",
+     "aliases": [
+      "Pentest GPT"
+     ]
+    },
+    {
+     "name": "PentAGI",
+     "aliases": []
+    },
+    {
+     "name": "HexStrike AI",
+     "aliases": [
+      "HexStrike"
+     ]
+    },
+    {
+     "name": "Strix",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "corca-ai/awesome-llm-security",
+     "path": "README.md",
+     "why": "LLM security list with a tools section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/ai-pentesting",
+     "path": "",
+     "why": "repos tagged as AI pentest tools"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,619 @@
+{
+ "cid": "database",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "recent open-source and startup databases",
+   "why": "Most launched after about 2015 and live on GitHub without a Wikipedia article, so category and list harvests never see them.",
+   "answers": [
+    {
+     "name": "GreptimeDB",
+     "aliases": [
+      "Greptime"
+     ]
+    },
+    {
+     "name": "Turso",
+     "aliases": [
+      "Turso Database",
+      "Limbo"
+     ]
+    },
+    {
+     "name": "libSQL",
+     "aliases": []
+    },
+    {
+     "name": "MatrixOne",
+     "aliases": [
+      "MatrixOrigin MatrixOne"
+     ]
+    },
+    {
+     "name": "GlareDB",
+     "aliases": []
+    },
+    {
+     "name": "ParadeDB",
+     "aliases": []
+    },
+    {
+     "name": "FerretDB",
+     "aliases": [
+      "MangoDB"
+     ]
+    },
+    {
+     "name": "Dolt",
+     "aliases": [
+      "DoltDB"
+     ]
+    },
+    {
+     "name": "XTDB",
+     "aliases": [
+      "Crux"
+     ]
+    },
+    {
+     "name": "ByConity",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse",
+     "path": "",
+     "why": "CMU encyclopedia of database systems"
+    },
+    {
+     "kind": "github",
+     "ref": "ClickHouse/ClickBench",
+     "path": "",
+     "why": "one directory per benchmarked analytical system"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking",
+     "path": "",
+     "why": "ranks hundreds of DBMSs, including new ones"
+    }
+   ]
+  },
+  {
+   "kind": "named research prototypes from papers",
+   "why": "Academic systems are named in papers and lab repositories, while the sources list mostly products with encyclopedia articles.",
+   "answers": [
+    {
+     "name": "Peloton",
+     "aliases": [
+      "PelotonDB"
+     ]
+    },
+    {
+     "name": "NoisePage",
+     "aliases": [
+      "Terrier"
+     ]
+    },
+    {
+     "name": "Umbra",
+     "aliases": [
+      "UmbraDB"
+     ]
+    },
+    {
+     "name": "HyPer",
+     "aliases": [
+      "HyPer DB"
+     ]
+    },
+    {
+     "name": "Hyrise",
+     "aliases": []
+    },
+    {
+     "name": "LeanStore",
+     "aliases": []
+    },
+    {
+     "name": "Quickstep",
+     "aliases": [
+      "Apache Quickstep"
+     ]
+    },
+    {
+     "name": "Shore-MT",
+     "aliases": [
+      "Shore MT"
+     ]
+    },
+    {
+     "name": "BlinkDB",
+     "aliases": []
+    },
+    {
+     "name": "Gamma",
+     "aliases": [
+      "Gamma Database Machine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse",
+     "path": "",
+     "why": "covers academic systems as well as products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/cmu-db",
+     "path": "",
+     "why": "CMU research database repositories"
+    }
+   ]
+  },
+  {
+   "kind": "vector databases",
+   "why": "The kind boomed after 2020, and the sources are organised around relational, NoSQL and graph systems.",
+   "answers": [
+    {
+     "name": "Qdrant",
+     "aliases": []
+    },
+    {
+     "name": "Weaviate",
+     "aliases": []
+    },
+    {
+     "name": "Chroma",
+     "aliases": [
+      "ChromaDB"
+     ]
+    },
+    {
+     "name": "LanceDB",
+     "aliases": [
+      "Lance DB"
+     ]
+    },
+    {
+     "name": "Pinecone",
+     "aliases": [
+      "Pinecone DB"
+     ]
+    },
+    {
+     "name": "Milvus",
+     "aliases": []
+    },
+    {
+     "name": "Vald",
+     "aliases": []
+    },
+    {
+     "name": "turbopuffer",
+     "aliases": []
+    },
+    {
+     "name": "Deep Lake",
+     "aliases": [
+      "Activeloop Deep Lake"
+     ]
+    },
+    {
+     "name": "MyScale",
+     "aliases": [
+      "MyScaleDB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zilliztech/VectorDBBench",
+     "path": "vectordb_bench/backend/clients",
+     "why": "one client directory per vector database"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/vector+dbms",
+     "path": "",
+     "why": "vector DBMS ranking"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vector_database",
+     "path": "",
+     "why": "article with a table of implementations"
+    }
+   ]
+  },
+  {
+   "kind": "embedded databases for one language or mobile platform",
+   "why": "They ship as packages in language ecosystems, which appear in awesome-lists and registries rather than in DBMS comparisons.",
+   "answers": [
+    {
+     "name": "bbolt",
+     "aliases": [
+      "BoltDB",
+      "Bolt"
+     ]
+    },
+    {
+     "name": "BadgerDB",
+     "aliases": [
+      "Badger"
+     ]
+    },
+    {
+     "name": "sled",
+     "aliases": [
+      "sled db"
+     ]
+    },
+    {
+     "name": "redb",
+     "aliases": []
+    },
+    {
+     "name": "NeDB",
+     "aliases": []
+    },
+    {
+     "name": "LokiJS",
+     "aliases": [
+      "Loki.js"
+     ]
+    },
+    {
+     "name": "TinyDB",
+     "aliases": []
+    },
+    {
+     "name": "LiteDB",
+     "aliases": []
+    },
+    {
+     "name": "ObjectBox",
+     "aliases": []
+    },
+    {
+     "name": "Isar",
+     "aliases": [
+      "Isar Database"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "section on databases implemented in Go"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "database section for Rust"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse",
+     "path": "",
+     "why": "includes embedded systems"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese domestic databases",
+   "why": "English-language Wikipedia lists and Western connector repositories cover few products sold mainly in China.",
+   "answers": [
+    {
+     "name": "Dameng",
+     "aliases": [
+      "DM8",
+      "DMDBMS",
+      "Dameng Database"
+     ]
+    },
+    {
+     "name": "KingbaseES",
+     "aliases": [
+      "Kingbase"
+     ]
+    },
+    {
+     "name": "GBase",
+     "aliases": [
+      "GBase 8a",
+      "GBase 8s"
+     ]
+    },
+    {
+     "name": "openGauss",
+     "aliases": [
+      "open Gauss"
+     ]
+    },
+    {
+     "name": "GaussDB",
+     "aliases": [
+      "Huawei GaussDB"
+     ]
+    },
+    {
+     "name": "PolarDB",
+     "aliases": [
+      "Alibaba PolarDB"
+     ]
+    },
+    {
+     "name": "TDSQL",
+     "aliases": [
+      "Tencent TDSQL"
+     ]
+    },
+    {
+     "name": "GoldenDB",
+     "aliases": [
+      "ZTE GoldenDB"
+     ]
+    },
+    {
+     "name": "SequoiaDB",
+     "aliases": []
+    },
+    {
+     "name": "HighGo",
+     "aliases": [
+      "HighGo DB",
+      "HighGo Database"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.modb.pro/dbRank",
+     "path": "",
+     "why": "monthly ranking of Chinese databases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking",
+     "path": "",
+     "why": "includes several Chinese systems"
+    }
+   ]
+  },
+  {
+   "kind": "time-series databases",
+   "why": "They are a specialised model outside the relational, NoSQL and graph categories, and many have no article.",
+   "answers": [
+    {
+     "name": "QuestDB",
+     "aliases": []
+    },
+    {
+     "name": "VictoriaMetrics",
+     "aliases": [
+      "Victoria Metrics"
+     ]
+    },
+    {
+     "name": "TDengine",
+     "aliases": []
+    },
+    {
+     "name": "Apache IoTDB",
+     "aliases": [
+      "IoTDB"
+     ]
+    },
+    {
+     "name": "OpenTSDB",
+     "aliases": []
+    },
+    {
+     "name": "KairosDB",
+     "aliases": []
+    },
+    {
+     "name": "M3DB",
+     "aliases": [
+      "M3"
+     ]
+    },
+    {
+     "name": "CnosDB",
+     "aliases": []
+    },
+    {
+     "name": "Warp 10",
+     "aliases": [
+      "Warp10"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "curated list of time-series databases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "time-series DBMS ranking"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit and DOS-era personal file managers",
+   "why": "These 1980s consumer packages were documented in magazines and software archives, and few have articles filed under DBMS categories.",
+   "answers": [
+    {
+     "name": "PFS:File",
+     "aliases": [
+      "pfs File",
+      "Professional File"
+     ]
+    },
+    {
+     "name": "DB Master",
+     "aliases": [
+      "DBMaster"
+     ]
+    },
+    {
+     "name": "DataEase",
+     "aliases": [
+      "Data Ease"
+     ]
+    },
+    {
+     "name": "askSam",
+     "aliases": [
+      "ask Sam"
+     ]
+    },
+    {
+     "name": "Cardbox",
+     "aliases": [
+      "Cardbox-Plus"
+     ]
+    },
+    {
+     "name": "VP-Info",
+     "aliases": [
+      "VP Info"
+     ]
+    },
+    {
+     "name": "RapidFile",
+     "aliases": [
+      "Rapid File"
+     ]
+    },
+    {
+     "name": "Bank Street Filer",
+     "aliases": []
+    },
+    {
+     "name": "Reflex",
+     "aliases": [
+      "Borland Reflex"
+     ]
+    },
+    {
+     "name": "Cornerstone",
+     "aliases": [
+      "Infocom Cornerstone"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://winworldpc.com/library/applications",
+     "path": "",
+     "why": "archive of vintage PC applications, including databases"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Desktop database application development tools",
+     "path": "",
+     "why": "desktop database products"
+    }
+   ]
+  },
+  {
+   "kind": "mainframe and minicomputer pre-relational systems",
+   "why": "The main lists are relational or NoSQL, so vendor-bundled network, hierarchical and inverted-file systems of the 1960s to 1980s fall between them.",
+   "answers": [
+    {
+     "name": "TurboIMAGE",
+     "aliases": [
+      "IMAGE/3000",
+      "HP IMAGE",
+      "TurboIMAGE/XL"
+     ]
+    },
+    {
+     "name": "DMS II",
+     "aliases": [
+      "DMSII",
+      "Burroughs DMS II"
+     ]
+    },
+    {
+     "name": "DMS 1100",
+     "aliases": [
+      "DMS-1100",
+      "Univac DMS 1100"
+     ]
+    },
+    {
+     "name": "System 2000",
+     "aliases": [
+      "S2000",
+      "S2K"
+     ]
+    },
+    {
+     "name": "TOTAL",
+     "aliases": [
+      "Cincom TOTAL"
+     ]
+    },
+    {
+     "name": "IDS/II",
+     "aliases": [
+      "IDS II",
+      "IDS-II"
+     ]
+    },
+    {
+     "name": "VAX DBMS",
+     "aliases": [
+      "Oracle CODASYL DBMS",
+      "DEC DBMS"
+     ]
+    },
+    {
+     "name": "System 1022",
+     "aliases": [
+      "1022"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary with entries for historical database products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CODASYL",
+     "path": "",
+     "why": "names network-model implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dbdb.io/browse",
+     "path": "",
+     "why": "includes discontinued historical systems"
+    }
+   ]
+  }
+ ]
+}

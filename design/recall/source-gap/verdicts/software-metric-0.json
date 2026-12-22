@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "failed deployment recovery time",
+  "member": true,
+  "unsure": false,
+  "name": "Failed deployment recovery time",
+  "tier": "race",
+  "why": "A DORA metric measuring how long it takes to restore service after a failed deployment."
+ },
+ {
+  "guess": "flow efficiency",
+  "member": true,
+  "unsure": false,
+  "name": "Flow efficiency",
+  "tier": "race",
+  "why": "A Kanban/flow metric: active work time divided by total lead time."
+ },
+ {
+  "guess": "flow velocity",
+  "member": true,
+  "unsure": false,
+  "name": "Flow velocity",
+  "tier": "heisenbug",
+  "why": "A flow metric from Vacanti's Actionable Agile: items completed per unit time."
+ },
+ {
+  "guess": "flow load",
+  "member": true,
+  "unsure": false,
+  "name": "Flow load",
+  "tier": "heisenbug",
+  "why": "A flow metric from Actionable Agile: the count of work items in progress."
+ },
+ {
+  "guess": "work in progress",
+  "member": true,
+  "unsure": false,
+  "name": "Work in progress",
+  "tier": "race",
+  "why": "WIP is a named Kanban flow metric, the count of items started but not finished."
+ },
+ {
+  "guess": "Largest Contentful Paint",
+  "member": true,
+  "unsure": false,
+  "name": "Largest Contentful Paint",
+  "tier": "race",
+  "why": "A named Core Web Vitals performance metric for render timing."
+ },
+ {
+  "guess": "Cumulative Layout Shift",
+  "member": true,
+  "unsure": false,
+  "name": "Cumulative Layout Shift",
+  "tier": "race",
+  "why": "A named Core Web Vitals metric measuring visual stability."
+ },
+ {
+  "guess": "Interaction to Next Paint",
+  "member": true,
+  "unsure": false,
+  "name": "Interaction to Next Paint",
+  "tier": "race",
+  "why": "A named Core Web Vitals responsiveness metric (INP)."
+ },
+ {
+  "guess": "First Input Delay",
+  "member": true,
+  "unsure": false,
+  "name": "First Input Delay",
+  "tier": "race",
+  "why": "A named Core Web Vitals responsiveness metric (FID), since superseded by INP."
+ },
+ {
+  "guess": "First Contentful Paint",
+  "member": true,
+  "unsure": false,
+  "name": "First Contentful Paint",
+  "tier": "race",
+  "why": "A named web performance metric in Lighthouse and Web Vitals documentation."
+ },
+ {
+  "guess": "Time to First Byte",
+  "member": true,
+  "unsure": false,
+  "name": "Time to First Byte",
+  "tier": "race",
+  "why": "A named web performance metric (TTFB) measuring server response latency."
+ },
+ {
+  "guess": "Time to Interactive",
+  "member": true,
+  "unsure": false,
+  "name": "Time to Interactive",
+  "tier": "race",
+  "why": "A named Lighthouse performance metric (TTI) for page interactivity."
+ },
+ {
+  "guess": "Total Blocking Time",
+  "member": true,
+  "unsure": false,
+  "name": "Total Blocking Time",
+  "tier": "heisenbug",
+  "why": "A named Lighthouse performance metric (TBT) summing main-thread blocking time."
+ },
+ {
+  "guess": "Speed Index",
+  "member": true,
+  "unsure": false,
+  "name": "Speed Index",
+  "tier": "heisenbug",
+  "why": "A named Lighthouse performance metric measuring visual load progression."
+ },
+ {
+  "guess": "Core Web Vitals",
+  "member": true,
+  "unsure": false,
+  "name": "Core Web Vitals",
+  "tier": "race",
+  "why": "A named Google metric family for loading, interactivity and visual stability."
+ },
+ {
+  "guess": "MTTA",
+  "member": true,
+  "unsure": false,
+  "name": "MTTA",
+  "tier": "race",
+  "why": "Mean time to acknowledge, a named incident-response metric in industry practice."
+ },
+ {
+  "guess": "error budget burn rate",
+  "member": true,
+  "unsure": false,
+  "name": "Error budget burn rate",
+  "tier": "heisenbug",
+  "why": "A named SRE reliability metric from the Google SRE book."
+ },
+ {
+  "guess": "FIT rate",
+  "member": true,
+  "unsure": false,
+  "name": "FIT rate",
+  "tier": "heisenbug",
+  "why": "A named reliability measure: failures per 10^9 device hours."
+ },
+ {
+  "guess": "tight class cohesion",
+  "member": true,
+  "unsure": false,
+  "name": "Tight class cohesion",
+  "tier": "heisenbug",
+  "why": "A named class cohesion metric (TCC) by Bieman and Kang."
+ },
+ {
+  "guess": "loose class cohesion",
+  "member": true,
+  "unsure": false,
+  "name": "Loose class cohesion",
+  "tier": "heisenbug",
+  "why": "A named class cohesion metric (LCC) by Bieman and Kang."
+ },
+ {
+  "guess": "LCOM4",
+  "member": true,
+  "unsure": false,
+  "name": "LCOM4",
+  "tier": "heisenbug",
+  "why": "A named variant of lack of cohesion of methods, from Hitz and Montazeri."
+ },
+ {
+  "guess": "abstractness",
+  "member": true,
+  "unsure": false,
+  "name": "Abstractness",
+  "tier": "heisenbug",
+  "why": "Martin's named package metric A, the ratio of abstract types."
+ },
+ {
+  "guess": "distance from the main sequence",
+  "member": true,
+  "unsure": false,
+  "name": "Distance from the main sequence",
+  "tier": "heisenbug",
+  "why": "Martin's named package metric D, derived from instability and abstractness."
+ },
+ {
+  "guess": "method inheritance factor",
+  "member": true,
+  "unsure": false,
+  "name": "Method inheritance factor",
+  "tier": "heisenbug",
+  "why": "A named object-oriented metric (MIF) from Abreu's MOOD suite."
+ },
+ {
+  "guess": "data access metric",
+  "member": true,
+  "unsure": false,
+  "name": "Data access metric",
+  "tier": "heisenbug",
+  "why": "A named QMOOD design metric (DAM) by Bansiya and Davis."
+ }
+]

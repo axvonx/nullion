@@ -1,0 +1,568 @@
+{
+ "cid": "operating-system",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Independent hobby OSes from the OSDev and GitHub scene",
+   "why": "The sources are all Wikipedia lists and categories, so hobby systems without a notable article never appear.",
+   "answers": [
+    {
+     "name": "Sortix",
+     "aliases": []
+    },
+    {
+     "name": "skiftOS",
+     "aliases": [
+      "skift"
+     ]
+    },
+    {
+     "name": "Managarm",
+     "aliases": []
+    },
+    {
+     "name": "ToaruOS",
+     "aliases": [
+      "Toaru",
+      "Toaru OS"
+     ]
+    },
+    {
+     "name": "Vinix",
+     "aliases": []
+    },
+    {
+     "name": "MOROS",
+     "aliases": []
+    },
+    {
+     "name": "PonyOS",
+     "aliases": [
+      "Pony OS"
+     ]
+    },
+    {
+     "name": "Essence",
+     "aliases": [
+      "Essence OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/Projects",
+     "path": "",
+     "why": "OSDev community list of hobby OS projects"
+    },
+    {
+     "kind": "github",
+     "ref": "jubalh/awesome-os",
+     "path": "README.md",
+     "why": "curated list of open source and hobby OSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hobbyist operating systems",
+     "path": "",
+     "why": "the notable hobby systems"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded and real-time kernels for microcontrollers",
+   "why": "No RTOS or embedded category is harvested, and the general list names only the best-known ones.",
+   "answers": [
+    {
+     "name": "embOS",
+     "aliases": [
+      "SEGGER embOS"
+     ]
+    },
+    {
+     "name": "Keil RTX",
+     "aliases": [
+      "RTX",
+      "RTX5",
+      "CMSIS-RTOS RTX"
+     ]
+    },
+    {
+     "name": "TI-RTOS",
+     "aliases": [
+      "SYS/BIOS",
+      "DSP/BIOS"
+     ]
+    },
+    {
+     "name": "Apache Mynewt",
+     "aliases": [
+      "Mynewt"
+     ]
+    },
+    {
+     "name": "RT-Thread",
+     "aliases": [
+      "RTThread"
+     ]
+    },
+    {
+     "name": "AliOS Things",
+     "aliases": []
+    },
+    {
+     "name": "TencentOS Tiny",
+     "aliases": [
+      "TencentOS-tiny"
+     ]
+    },
+    {
+     "name": "ERIKA Enterprise",
+     "aliases": [
+      "ERIKA",
+      "ERIKA3"
+     ]
+    },
+    {
+     "name": "scmRTOS",
+     "aliases": []
+    },
+    {
+     "name": "PX5",
+     "aliases": [
+      "PX5 RTOS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.osrtos.com/",
+     "path": "",
+     "why": "directory of open source RTOSes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time operating systems",
+     "path": "",
+     "why": "RTOS articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded operating systems",
+     "path": "",
+     "why": "embedded OS articles"
+    }
+   ]
+  },
+  {
+   "kind": "Recent kernels written in Rust",
+   "why": "Most are young GitHub or academic projects that encyclopedia lists have not caught up with.",
+   "answers": [
+    {
+     "name": "Theseus",
+     "aliases": [
+      "Theseus OS"
+     ]
+    },
+    {
+     "name": "Tock",
+     "aliases": [
+      "Tock OS",
+      "TockOS"
+     ]
+    },
+    {
+     "name": "Hubris",
+     "aliases": [
+      "Hubris OS"
+     ]
+    },
+    {
+     "name": "Asterinas",
+     "aliases": []
+    },
+    {
+     "name": "Kerla",
+     "aliases": []
+    },
+    {
+     "name": "DragonOS",
+     "aliases": [
+      "Dragon OS"
+     ]
+    },
+    {
+     "name": "rCore",
+     "aliases": [
+      "rCore OS"
+     ]
+    },
+    {
+     "name": "ArceOS",
+     "aliases": [
+      "Arce OS"
+     ]
+    },
+    {
+     "name": "Maestro",
+     "aliases": [
+      "Maestro OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flosse/rust-os-comparison",
+     "path": "README.md",
+     "why": "comparison table of Rust OSes"
+    },
+    {
+     "kind": "github",
+     "ref": "jubalh/awesome-os",
+     "path": "README.md",
+     "why": "includes Rust systems"
+    }
+   ]
+  },
+  {
+   "kind": "Disk operating systems for 8-bit home computers",
+   "why": "Third-party and vendor DOSes for single home micros fall outside the Unix, mobile and microkernel categories and are thinly covered in the general list.",
+   "answers": [
+    {
+     "name": "SpartaDOS",
+     "aliases": [
+      "SpartaDOS X"
+     ]
+    },
+    {
+     "name": "MyDOS",
+     "aliases": []
+    },
+    {
+     "name": "NewDos/80",
+     "aliases": [
+      "NewDos",
+      "NEWDOS/80"
+     ]
+    },
+    {
+     "name": "LDOS",
+     "aliases": [
+      "LS-DOS"
+     ]
+    },
+    {
+     "name": "MultiDOS",
+     "aliases": []
+    },
+    {
+     "name": "Diversi-DOS",
+     "aliases": [
+      "DiversiDOS"
+     ]
+    },
+    {
+     "name": "NitrOS-9",
+     "aliases": [
+      "NitrOS9"
+     ]
+    },
+    {
+     "name": "SymbOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk operating systems",
+     "path": "",
+     "why": "DOS-type systems by platform"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:TRS-80",
+     "path": "",
+     "why": "TRS-80 DOS articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari 8-bit computer software",
+     "path": "",
+     "why": "Atari DOS variants"
+    }
+   ]
+  },
+  {
+   "kind": "Unikernels and library operating systems",
+   "why": "They are cloud and research projects built into one application image, a class none of the harvested categories covers.",
+   "answers": [
+    {
+     "name": "MirageOS",
+     "aliases": [
+      "Mirage OS",
+      "Mirage"
+     ]
+    },
+    {
+     "name": "IncludeOS",
+     "aliases": [
+      "Include OS"
+     ]
+    },
+    {
+     "name": "Unikraft",
+     "aliases": []
+    },
+    {
+     "name": "OSv",
+     "aliases": []
+    },
+    {
+     "name": "Nanos",
+     "aliases": [
+      "NanoVMs Nanos"
+     ]
+    },
+    {
+     "name": "HermitCore",
+     "aliases": [
+      "Hermit",
+      "RustyHermit"
+     ]
+    },
+    {
+     "name": "Drawbridge",
+     "aliases": [
+      "Microsoft Drawbridge"
+     ]
+    },
+    {
+     "name": "ClickOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://unikernel.org/projects/",
+     "path": "",
+     "why": "unikernel project directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Unikernel",
+     "path": "",
+     "why": "article covering the class and its examples"
+    }
+   ]
+  },
+  {
+   "kind": "Research kernels known from systems papers",
+   "why": "These prototypes exist mainly as OSDI and SOSP papers and are often not microkernels, so the lists and the microkernel category skip them.",
+   "answers": [
+    {
+     "name": "Arrakis",
+     "aliases": []
+    },
+    {
+     "name": "IX",
+     "aliases": [
+      "IX OS"
+     ]
+    },
+    {
+     "name": "Corey",
+     "aliases": []
+    },
+    {
+     "name": "LegoOS",
+     "aliases": [
+      "Lego OS"
+     ]
+    },
+    {
+     "name": "Biscuit",
+     "aliases": []
+    },
+    {
+     "name": "Akaros",
+     "aliases": []
+    },
+    {
+     "name": "K42",
+     "aliases": []
+    },
+    {
+     "name": "Nemesis",
+     "aliases": [
+      "Nemesis OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/db/conf/osdi/osdi2014.html",
+     "path": "",
+     "why": "paper titles, including Arrakis and IX"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/db/conf/osdi/osdi2018.html",
+     "path": "",
+     "why": "paper titles, including LegoOS"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/db/conf/osdi/osdi2008.html",
+     "path": "",
+     "why": "paper titles, including Corey"
+    }
+   ]
+  },
+  {
+   "kind": "Smart card and trusted execution environment OSes",
+   "why": "They run hidden on secure chips and are sold to card and phone makers, so consumer-facing OS lists rarely name them.",
+   "answers": [
+    {
+     "name": "OP-TEE",
+     "aliases": [
+      "OPTEE",
+      "OP-TEE OS"
+     ]
+    },
+    {
+     "name": "Trusty",
+     "aliases": [
+      "Trusty TEE",
+      "Trusty OS"
+     ]
+    },
+    {
+     "name": "QSEE",
+     "aliases": [
+      "Qualcomm Secure Execution Environment",
+      "QTEE"
+     ]
+    },
+    {
+     "name": "Kinibi",
+     "aliases": [
+      "Trustonic Kinibi",
+      "t-base"
+     ]
+    },
+    {
+     "name": "MULTOS",
+     "aliases": []
+    },
+    {
+     "name": "CardOS",
+     "aliases": []
+    },
+    {
+     "name": "STARCOS",
+     "aliases": []
+    },
+    {
+     "name": "sepOS",
+     "aliases": [
+      "SEPOS",
+      "Secure Enclave OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Trusted_execution_environment",
+     "path": "",
+     "why": "covers TEE implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart cards",
+     "path": "",
+     "why": "includes card OS articles"
+    }
+   ]
+  },
+  {
+   "kind": "Router, switch and firewall vendor OSes",
+   "why": "Network equipment firmware platforms are named by vendor and are not Unix variants, mobile systems or microkernels as categorised.",
+   "answers": [
+    {
+     "name": "ScreenOS",
+     "aliases": [
+      "Juniper ScreenOS",
+      "NetScreen ScreenOS"
+     ]
+    },
+    {
+     "name": "CatOS",
+     "aliases": [
+      "Catalyst OS"
+     ]
+    },
+    {
+     "name": "Comware",
+     "aliases": [
+      "H3C Comware",
+      "HP Comware"
+     ]
+    },
+    {
+     "name": "VRP",
+     "aliases": [
+      "Versatile Routing Platform",
+      "Huawei VRP"
+     ]
+    },
+    {
+     "name": "ZyNOS",
+     "aliases": [
+      "ZyXEL ZyNOS"
+     ]
+    },
+    {
+     "name": "ExtremeXOS",
+     "aliases": [
+      "EXOS",
+      "Extreme XOS"
+     ]
+    },
+    {
+     "name": "FortiOS",
+     "aliases": [
+      "Fortinet FortiOS"
+     ]
+    },
+    {
+     "name": "PAN-OS",
+     "aliases": [
+      "PANOS",
+      "Palo Alto PAN-OS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Network operating systems",
+     "path": "",
+     "why": "network device OS articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Network_operating_system",
+     "path": "",
+     "why": "names network device OSes by vendor"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "WinHttpOpen",
+  "member": true,
+  "unsure": false,
+  "name": "WinHttpOpen",
+  "tier": "leak",
+  "why": "Documented WinHTTP session-creation function from winhttp.dll, which must be paired with WinHttpCloseHandle."
+ },
+ {
+  "guess": "WinHttpSendRequest",
+  "member": true,
+  "unsure": false,
+  "name": "WinHttpSendRequest",
+  "tier": "race",
+  "why": "Documented WinHTTP function that sends an HTTP request on a request handle."
+ },
+ {
+  "guess": "WinHttpReceiveResponse",
+  "member": true,
+  "unsure": false,
+  "name": "WinHttpReceiveResponse",
+  "tier": "race",
+  "why": "Documented WinHTTP function that waits for and receives the server's response."
+ },
+ {
+  "guess": "InternetOpenW",
+  "member": true,
+  "unsure": false,
+  "name": "InternetOpenW",
+  "tier": "leak",
+  "why": "Documented WinINet session function from wininet.dll, the wide-character form of InternetOpen."
+ },
+ {
+  "guess": "InternetReadFile",
+  "member": true,
+  "unsure": false,
+  "name": "InternetReadFile",
+  "tier": "leak",
+  "why": "Documented WinINet function for reading data from an internet handle."
+ },
+ {
+  "guess": "HttpOpenRequestW",
+  "member": true,
+  "unsure": false,
+  "name": "HttpOpenRequestW",
+  "tier": "race",
+  "why": "Documented WinINet function that opens an HTTP request handle, the wide-character form of HttpOpenRequest."
+ },
+ {
+  "guess": "GetAdaptersAddresses",
+  "member": true,
+  "unsure": false,
+  "name": "GetAdaptersAddresses",
+  "tier": "leak",
+  "why": "Documented IP Helper API function from iphlpapi.dll that retrieves network adapter addresses."
+ },
+ {
+  "guess": "IcmpSendEcho",
+  "member": true,
+  "unsure": false,
+  "name": "IcmpSendEcho",
+  "tier": "race",
+  "why": "Documented IP Helper API function that sends an ICMP echo request (ping)."
+ },
+ {
+  "guess": "DnsQuery_W",
+  "member": true,
+  "unsure": false,
+  "name": "DnsQuery_W",
+  "tier": "race",
+  "why": "Documented DNS Client API function from dnsapi.dll, the wide-character form of DnsQuery."
+ },
+ {
+  "guess": "URLDownloadToFileW",
+  "member": true,
+  "unsure": false,
+  "name": "URLDownloadToFileW",
+  "tier": "race",
+  "why": "Documented URL Moniker function from urlmon.dll that downloads a URL to a file."
+ },
+ {
+  "guess": "MiniDumpWriteDump",
+  "member": true,
+  "unsure": false,
+  "name": "MiniDumpWriteDump",
+  "tier": "race",
+  "why": "Documented DbgHelp function that writes a minidump file for a process."
+ },
+ {
+  "guess": "SymInitialize",
+  "member": true,
+  "unsure": false,
+  "name": "SymInitialize",
+  "tier": "race",
+  "why": "Documented DbgHelp function that initializes symbol handling for a process."
+ },
+ {
+  "guess": "SymFromAddr",
+  "member": true,
+  "unsure": false,
+  "name": "SymFromAddr",
+  "tier": "heisenbug",
+  "why": "Documented DbgHelp function that resolves an address to a symbol name."
+ },
+ {
+  "guess": "StackWalk64",
+  "member": true,
+  "unsure": false,
+  "name": "StackWalk64",
+  "tier": "race",
+  "why": "Documented DbgHelp function that walks a thread's call stack."
+ },
+ {
+  "guess": "UnDecorateSymbolName",
+  "member": true,
+  "unsure": false,
+  "name": "UnDecorateSymbolName",
+  "tier": "heisenbug",
+  "why": "Documented DbgHelp function that converts a decorated C++ symbol name to its readable form."
+ },
+ {
+  "guess": "EnumProcessModules",
+  "member": true,
+  "unsure": false,
+  "name": "EnumProcessModules",
+  "tier": "leak",
+  "why": "Documented PSAPI function that lists the modules loaded in a process."
+ },
+ {
+  "guess": "GetModuleFileNameExW",
+  "member": true,
+  "unsure": false,
+  "name": "GetModuleFileNameExW",
+  "tier": "race",
+  "why": "Documented PSAPI function that retrieves the file path of a module in another process, wide-character form."
+ },
+ {
+  "guess": "EventRegister",
+  "member": true,
+  "unsure": false,
+  "name": "EventRegister",
+  "tier": "heisenbug",
+  "why": "Documented ETW function in advapi32 that registers an event provider."
+ },
+ {
+  "guess": "StartTraceW",
+  "member": true,
+  "unsure": false,
+  "name": "StartTraceW",
+  "tier": "heisenbug",
+  "why": "Documented ETW function in advapi32 that starts an event tracing session, wide-character form."
+ },
+ {
+  "guess": "OutputDebugStringW",
+  "member": true,
+  "unsure": false,
+  "name": "OutputDebugStringW",
+  "tier": "leak",
+  "why": "Documented kernel32 function that sends a string to the debugger, wide-character form."
+ },
+ {
+  "guess": "CreatePseudoConsole",
+  "member": true,
+  "unsure": false,
+  "name": "CreatePseudoConsole",
+  "tier": "heisenbug",
+  "why": "Documented ConPTY function in kernel32 that creates a pseudo console."
+ },
+ {
+  "guess": "ResizePseudoConsole",
+  "member": true,
+  "unsure": false,
+  "name": "ResizePseudoConsole",
+  "tier": "heisenbug",
+  "why": "Documented ConPTY function in kernel32 that resizes a pseudo console."
+ },
+ {
+  "guess": "ClosePseudoConsole",
+  "member": true,
+  "unsure": false,
+  "name": "ClosePseudoConsole",
+  "tier": "heisenbug",
+  "why": "Documented ConPTY function in kernel32 that closes a pseudo console handle."
+ },
+ {
+  "guess": "VirtualAlloc2",
+  "member": true,
+  "unsure": false,
+  "name": "VirtualAlloc2",
+  "tier": "heisenbug",
+  "why": "Documented memory function added in Windows 10 that allocates memory with extended parameters."
+ },
+ {
+  "guess": "MapViewOfFile3",
+  "member": true,
+  "unsure": false,
+  "name": "MapViewOfFile3",
+  "tier": "heisenbug",
+  "why": "Documented memory function added in Windows 10 that maps a file view with extended parameters."
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "PrefetchVirtualMemory",
+  "member": true,
+  "unsure": false,
+  "name": "PrefetchVirtualMemory",
+  "tier": "heisenbug",
+  "why": "Documented kernel32 memory function (Windows 8+) for prefetching pages, rarely used."
+ },
+ {
+  "guess": "SetProcessDpiAwarenessContext",
+  "member": true,
+  "unsure": false,
+  "name": "SetProcessDpiAwarenessContext",
+  "tier": "race",
+  "why": "Documented user32 function (Windows 10+) for setting per-process DPI awareness."
+ },
+ {
+  "guess": "GetDpiForWindow",
+  "member": true,
+  "unsure": false,
+  "name": "GetDpiForWindow",
+  "tier": "race",
+  "why": "Documented user32 function (Windows 10+) returning a window's DPI."
+ },
+ {
+  "guess": "GetSystemCpuSetInformation",
+  "member": true,
+  "unsure": false,
+  "name": "GetSystemCpuSetInformation",
+  "tier": "heisenbug",
+  "why": "Documented kernel32 function (Windows 10+) for querying CPU set topology."
+ },
+ {
+  "guess": "PathFileExistsW",
+  "member": true,
+  "unsure": false,
+  "name": "PathFileExistsW",
+  "tier": "npe",
+  "why": "Documented shlwapi path function, part of the Windows SDK, common in older code."
+ },
+ {
+  "guess": "PathCombineW",
+  "member": true,
+  "unsure": false,
+  "name": "PathCombineW",
+  "tier": "leak",
+  "why": "Documented shlwapi function that joins two path strings."
+ },
+ {
+  "guess": "PathRemoveFileSpecW",
+  "member": true,
+  "unsure": false,
+  "name": "PathRemoveFileSpecW",
+  "tier": "race",
+  "why": "Documented shlwapi function that strips the file name from a path."
+ },
+ {
+  "guess": "StrCmpLogicalW",
+  "member": true,
+  "unsure": false,
+  "name": "StrCmpLogicalW",
+  "tier": "heisenbug",
+  "why": "Documented shlwapi function for natural-order string comparison."
+ },
+ {
+  "guess": "SHFileOperationW",
+  "member": true,
+  "unsure": false,
+  "name": "SHFileOperationW",
+  "tier": "leak",
+  "why": "Documented shell32 function for copy, move, delete and rename operations."
+ },
+ {
+  "guess": "SHCreateDirectoryExW",
+  "member": true,
+  "unsure": false,
+  "name": "SHCreateDirectoryExW",
+  "tier": "race",
+  "why": "Documented shell32 function that creates a directory tree."
+ },
+ {
+  "guess": "Shell_NotifyIconW",
+  "member": true,
+  "unsure": false,
+  "name": "Shell_NotifyIconW",
+  "tier": "leak",
+  "why": "Documented shell32 function for adding, modifying or removing taskbar tray icons."
+ },
+ {
+  "guess": "DragQueryFileW",
+  "member": true,
+  "unsure": false,
+  "name": "DragQueryFileW",
+  "tier": "race",
+  "why": "Documented shell32 function that retrieves file names from a drop handle."
+ },
+ {
+  "guess": "SHBrowseForFolderW",
+  "member": true,
+  "unsure": false,
+  "name": "SHBrowseForFolderW",
+  "tier": "leak",
+  "why": "Documented shell32 function that shows the folder picker dialog."
+ },
+ {
+  "guess": "ExtractIconW",
+  "member": true,
+  "unsure": false,
+  "name": "ExtractIconW",
+  "tier": "race",
+  "why": "Documented shell32 function that extracts an icon from a file."
+ },
+ {
+  "guess": "SetPixel",
+  "member": true,
+  "unsure": false,
+  "name": "SetPixel",
+  "tier": "npe",
+  "why": "Documented gdi32 function that sets a single pixel's colour, common in GDI tutorials."
+ },
+ {
+  "guess": "ExtFloodFill",
+  "member": true,
+  "unsure": false,
+  "name": "ExtFloodFill",
+  "tier": "race",
+  "why": "Documented gdi32 flood-fill function."
+ },
+ {
+  "guess": "PolyBezier",
+  "member": true,
+  "unsure": false,
+  "name": "PolyBezier",
+  "tier": "race",
+  "why": "Documented gdi32 function for drawing Bezier curves."
+ },
+ {
+  "guess": "StretchBlt",
+  "member": true,
+  "unsure": false,
+  "name": "StretchBlt",
+  "tier": "leak",
+  "why": "Documented gdi32 raster copy function with scaling."
+ },
+ {
+  "guess": "CreateRoundRectRgn",
+  "member": true,
+  "unsure": false,
+  "name": "CreateRoundRectRgn",
+  "tier": "race",
+  "why": "Documented gdi32 function creating a rounded-rectangle region."
+ },
+ {
+  "guess": "GetAsyncKeyState",
+  "member": true,
+  "unsure": false,
+  "name": "GetAsyncKeyState",
+  "tier": "npe",
+  "why": "Documented user32 function polling a key's state, widely used in games and input code."
+ },
+ {
+  "guess": "SetCursorPos",
+  "member": true,
+  "unsure": false,
+  "name": "SetCursorPos",
+  "tier": "leak",
+  "why": "Documented user32 function that moves the mouse cursor."
+ },
+ {
+  "guess": "TrackPopupMenu",
+  "member": true,
+  "unsure": false,
+  "name": "TrackPopupMenu",
+  "tier": "race",
+  "why": "Documented user32 function that shows a shortcut menu at a point."
+ },
+ {
+  "guess": "FlashWindowEx",
+  "member": true,
+  "unsure": false,
+  "name": "FlashWindowEx",
+  "tier": "heisenbug",
+  "why": "Documented user32 function that flashes a window's taskbar button or caption."
+ },
+ {
+  "guess": "SwapMouseButton",
+  "member": true,
+  "unsure": false,
+  "name": "SwapMouseButton",
+  "tier": "heisenbug",
+  "why": "Documented user32 function that swaps the left and right mouse buttons."
+ },
+ {
+  "guess": "KeAcquireInStackQueuedSpinLock",
+  "member": true,
+  "unsure": false,
+  "name": "KeAcquireInStackQueuedSpinLock",
+  "tier": "heisenbug",
+  "why": "Documented WDK kernel-mode spinlock routine."
+ }
+]

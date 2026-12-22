@@ -1,0 +1,496 @@
+{
+ "cid": "payment-system",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "domestic debit schemes and ATM/interbank networks",
+   "why": "Connector listings name processors rather than national card schemes, and the wiki categories fetched are not the interbank network category where these sit.",
+   "answers": [
+    {
+     "name": "Girocard",
+     "aliases": [
+      "EC-Karte",
+      "Electronic Cash"
+     ]
+    },
+    {
+     "name": "Cartes Bancaires",
+     "aliases": [
+      "CB",
+      "Carte Bleue"
+     ]
+    },
+    {
+     "name": "Bancontact",
+     "aliases": [
+      "Mister Cash",
+      "Bancontact/Mister Cash"
+     ]
+    },
+    {
+     "name": "Dankort",
+     "aliases": []
+    },
+    {
+     "name": "BankAxept",
+     "aliases": []
+    },
+    {
+     "name": "Multibanco",
+     "aliases": [
+      "SIBS"
+     ]
+    },
+    {
+     "name": "Elo",
+     "aliases": []
+    },
+    {
+     "name": "Troy",
+     "aliases": []
+    },
+    {
+     "name": "Verve",
+     "aliases": []
+    },
+    {
+     "name": "NYCE",
+     "aliases": [
+      "New York Cash Exchange"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Interbank networks",
+     "path": "",
+     "why": "enumerates national ATM/debit networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Debit card issuer stations",
+     "path": "",
+     "why": "debit schemes by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Interbank_network",
+     "path": "",
+     "why": "lists networks per country"
+    }
+   ]
+  },
+  {
+   "kind": "contactless transit and stored-value cards",
+   "why": "These are fare and e-money cards filed under transport and smart-card categories, not payment-system ones, and no gateway connects to them.",
+   "answers": [
+    {
+     "name": "Octopus",
+     "aliases": [
+      "Octopus card"
+     ]
+    },
+    {
+     "name": "Suica",
+     "aliases": []
+    },
+    {
+     "name": "PASMO",
+     "aliases": []
+    },
+    {
+     "name": "ICOCA",
+     "aliases": []
+    },
+    {
+     "name": "Edy",
+     "aliases": [
+      "Rakuten Edy"
+     ]
+    },
+    {
+     "name": "nanaco",
+     "aliases": []
+    },
+    {
+     "name": "WAON",
+     "aliases": []
+    },
+    {
+     "name": "T-money",
+     "aliases": [
+      "Tmoney"
+     ]
+    },
+    {
+     "name": "EZ-Link",
+     "aliases": []
+    },
+    {
+     "name": "EasyCard",
+     "aliases": [
+      "Yoyo card"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Contactless smart cards",
+     "path": "",
+     "why": "enumerates stored-value card schemes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fare collection systems",
+     "path": "",
+     "why": "transit payment cards by city"
+    }
+   ]
+  },
+  {
+   "kind": "payment standards and protocols",
+   "why": "The sources list operators and gateways, but standards and message protocols are documents, not companies or connectors.",
+   "answers": [
+    {
+     "name": "EMV",
+     "aliases": [
+      "Europay Mastercard Visa"
+     ]
+    },
+    {
+     "name": "3-D Secure",
+     "aliases": [
+      "3DS",
+      "Verified by Visa",
+      "Mastercard SecureCode"
+     ]
+    },
+    {
+     "name": "ISO 8583",
+     "aliases": []
+    },
+    {
+     "name": "ISO 20022",
+     "aliases": [
+      "MX messages"
+     ]
+    },
+    {
+     "name": "Secure Electronic Transaction",
+     "aliases": [
+      "SET"
+     ]
+    },
+    {
+     "name": "Internet Open Trading Protocol",
+     "aliases": [
+      "IOTP"
+     ]
+    },
+    {
+     "name": "Payment Request API",
+     "aliases": [
+      "W3C Payment Request"
+     ]
+    },
+    {
+     "name": "Web Monetization",
+     "aliases": []
+    },
+    {
+     "name": "payto URI",
+     "aliases": [
+      "payto"
+     ]
+    },
+    {
+     "name": "EMVCo QR",
+     "aliases": [
+      "EMV QR Code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "IOTP RFCs 2801-2803, payto RFC 8905"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/EMV",
+     "path": "",
+     "why": "EMV, 3DS and related standards"
+    }
+   ]
+  },
+  {
+   "kind": "research and academic payment protocols",
+   "why": "These exist only in papers, so no codebase, gateway or live-system category lists them.",
+   "answers": [
+    {
+     "name": "PayWord",
+     "aliases": []
+    },
+    {
+     "name": "MicroMint",
+     "aliases": []
+    },
+    {
+     "name": "Millicent",
+     "aliases": []
+    },
+    {
+     "name": "NetBill",
+     "aliases": []
+    },
+    {
+     "name": "iKP",
+     "aliases": [
+      "iKP protocols"
+     ]
+    },
+    {
+     "name": "NetCash",
+     "aliases": []
+    },
+    {
+     "name": "Peppercoin",
+     "aliases": []
+    },
+    {
+     "name": "Chaumian ecash",
+     "aliases": [
+      "blind-signature ecash",
+      "Chaum ecash"
+     ]
+    },
+    {
+     "name": "CAFE",
+     "aliases": [
+      "Conditional Access for Europe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Micropayment",
+     "path": "",
+     "why": "history section lists Millicent, PayWord, MicroMint, NetBill"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Micropayment",
+     "path": "",
+     "why": "micropayment schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "Financial Cryptography venue papers"
+    }
+   ]
+  },
+  {
+   "kind": "electronic purses and dot-com digital cash",
+   "why": "These schemes are defunct, from the 1990s and early 2000s, so modern connector repos omit them and wiki files them under e-money or defunct companies.",
+   "answers": [
+    {
+     "name": "Mondex",
+     "aliases": []
+    },
+    {
+     "name": "Proton",
+     "aliases": []
+    },
+    {
+     "name": "Geldkarte",
+     "aliases": []
+    },
+    {
+     "name": "Chipknip",
+     "aliases": []
+    },
+    {
+     "name": "Moneo",
+     "aliases": []
+    },
+    {
+     "name": "Visa Cash",
+     "aliases": []
+    },
+    {
+     "name": "DigiCash",
+     "aliases": [
+      "ecash"
+     ]
+    },
+    {
+     "name": "CyberCash",
+     "aliases": [
+      "CyberCoin"
+     ]
+    },
+    {
+     "name": "First Virtual",
+     "aliases": [
+      "First Virtual Holdings"
+     ]
+    },
+    {
+     "name": "Beenz",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic money",
+     "path": "",
+     "why": "e-purse and e-cash schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Electronic_money",
+     "path": "",
+     "why": "history lists purse schemes"
+    }
+   ]
+  },
+  {
+   "kind": "central bank RTGS systems and CBDCs worldwide",
+   "why": "Central bank infrastructure outside the US, EU and India is not enumerated by the fetched categories, and no gateway connects to it.",
+   "answers": [
+    {
+     "name": "BOJ-NET",
+     "aliases": []
+    },
+    {
+     "name": "RITS",
+     "aliases": [
+      "Reserve Bank Information and Transfer System"
+     ]
+    },
+    {
+     "name": "Lynx",
+     "aliases": []
+    },
+    {
+     "name": "SIC",
+     "aliases": [
+      "Swiss Interbank Clearing"
+     ]
+    },
+    {
+     "name": "RIX",
+     "aliases": []
+    },
+    {
+     "name": "SAMOS",
+     "aliases": []
+    },
+    {
+     "name": "BOK-Wire+",
+     "aliases": [
+      "BOK-Wire"
+     ]
+    },
+    {
+     "name": "e-CNY",
+     "aliases": [
+      "digital yuan",
+      "DCEP"
+     ]
+    },
+    {
+     "name": "Sand Dollar",
+     "aliases": []
+    },
+    {
+     "name": "eNaira",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+     "path": "",
+     "why": "table of RTGS systems by country"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Central bank digital currencies",
+     "path": "",
+     "why": "CBDC projects"
+    }
+   ]
+  },
+  {
+   "kind": "recent schemes and agentic payment protocols (2023+)",
+   "why": "These launched after the wiki categories and connector lists were largely written.",
+   "answers": [
+    {
+     "name": "x402",
+     "aliases": []
+    },
+    {
+     "name": "Agent Payments Protocol",
+     "aliases": [
+      "AP2"
+     ]
+    },
+    {
+     "name": "Agentic Commerce Protocol",
+     "aliases": [
+      "ACP"
+     ]
+    },
+    {
+     "name": "Wero",
+     "aliases": [
+      "European Payments Initiative",
+      "EPI"
+     ]
+    },
+    {
+     "name": "Paze",
+     "aliases": []
+    },
+    {
+     "name": "Project Nexus",
+     "aliases": [
+      "Nexus"
+     ]
+    },
+    {
+     "name": "Click to Pay",
+     "aliases": [
+      "SRC",
+      "Secure Remote Commerce"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coinbase/x402",
+     "path": "README.md",
+     "why": "x402 spec"
+    },
+    {
+     "kind": "github",
+     "ref": "google-agentic-commerce/AP2",
+     "path": "README.md",
+     "why": "AP2 spec"
+    }
+   ]
+  }
+ ]
+}

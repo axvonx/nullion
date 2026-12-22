@@ -1,0 +1,550 @@
+{
+ "cid": "music-software",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Commercial closed-source soft synths and samplers",
+   "why": "Nixpkgs, npackd and hackage package mostly free software, and the wiki category lists only the few synths with articles, so paid plugin-instrument products are missed.",
+   "answers": [
+    {
+     "name": "Omnisphere",
+     "aliases": [
+      "Spectrasonics Omnisphere"
+     ]
+    },
+    {
+     "name": "Sylenth1",
+     "aliases": [
+      "Sylenth"
+     ]
+    },
+    {
+     "name": "Spire",
+     "aliases": [
+      "Reveal Sound Spire"
+     ]
+    },
+    {
+     "name": "Diva",
+     "aliases": [
+      "u-he Diva"
+     ]
+    },
+    {
+     "name": "Pigments",
+     "aliases": [
+      "Arturia Pigments"
+     ]
+    },
+    {
+     "name": "Phase Plant",
+     "aliases": [
+      "Kilohearts Phase Plant"
+     ]
+    },
+    {
+     "name": "Nexus",
+     "aliases": [
+      "reFX Nexus"
+     ]
+    },
+    {
+     "name": "Arturia Mini V",
+     "aliases": [
+      "Minimoog V",
+      "Mini V"
+     ]
+    },
+    {
+     "name": "TAL-U-NO-LX",
+     "aliases": [
+      "TAL-U-NO-62"
+     ]
+    },
+    {
+     "name": "Repro",
+     "aliases": [
+      "u-he Repro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.kvraudio.com/plugins/instruments",
+     "path": "",
+     "why": "KVR enumerates commercial instrument plugins"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_music_software",
+     "path": "",
+     "why": "broad list including commercial synths"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile (iOS/Android) music apps",
+   "why": "None of the sources package or categorise app-store-only software.",
+   "answers": [
+    {
+     "name": "Korg Gadget",
+     "aliases": [
+      "Gadget"
+     ]
+    },
+    {
+     "name": "Koala Sampler",
+     "aliases": [
+      "Koala"
+     ]
+    },
+    {
+     "name": "Caustic",
+     "aliases": [
+      "Caustic 3"
+     ]
+    },
+    {
+     "name": "FL Studio Mobile",
+     "aliases": []
+    },
+    {
+     "name": "BeatMaker 3",
+     "aliases": [
+      "BeatMaker"
+     ]
+    },
+    {
+     "name": "Cubasis",
+     "aliases": []
+    },
+    {
+     "name": "NanoStudio",
+     "aliases": [
+      "NanoStudio 2"
+     ]
+    },
+    {
+     "name": "Animoog",
+     "aliases": [
+      "Animoog Z"
+     ]
+    },
+    {
+     "name": "Auxy",
+     "aliases": [
+      "Auxy Studio"
+     ]
+    },
+    {
+     "name": "Figure",
+     "aliases": [
+      "Propellerhead Figure",
+      "Reason Figure"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_music_software",
+     "path": "",
+     "why": "lists mobile music apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS software",
+     "path": "",
+     "why": "iOS apps with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Atari ST and Amiga era sequencers and composers",
+   "why": "These are dead-platform commercial products that are absent from modern package repos and rarely tagged in the current wiki categories.",
+   "answers": [
+    {
+     "name": "Notator",
+     "aliases": [
+      "C-Lab Notator",
+      "Notator SL"
+     ]
+    },
+    {
+     "name": "C-Lab Creator",
+     "aliases": [
+      "Creator"
+     ]
+    },
+    {
+     "name": "Steinberg Pro-24",
+     "aliases": [
+      "Pro-24",
+      "Pro 24"
+     ]
+    },
+    {
+     "name": "Bars & Pipes",
+     "aliases": [
+      "Bars and Pipes"
+     ]
+    },
+    {
+     "name": "Music-X",
+     "aliases": [
+      "Music X"
+     ]
+    },
+    {
+     "name": "Deluxe Music Construction Set",
+     "aliases": [
+      "Deluxe Music"
+     ]
+    },
+    {
+     "name": "Aegis Sonix",
+     "aliases": [
+      "Sonix"
+     ]
+    },
+    {
+     "name": "Instant Music",
+     "aliases": []
+    },
+    {
+     "name": "Master Tracks Pro",
+     "aliases": []
+    },
+    {
+     "name": "OctaMED",
+     "aliases": [
+      "MED"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari ST software",
+     "path": "",
+     "why": "enumerates ST software incl. sequencers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga software",
+     "path": "",
+     "why": "enumerates Amiga music programs"
+    }
+   ]
+  },
+  {
+   "kind": "Console and handheld music makers",
+   "why": "Game-console cartridges and homebrew ROMs are filed as video games or homebrew, not as music software or packages.",
+   "answers": [
+    {
+     "name": "Mario Paint",
+     "aliases": [
+      "Mario Paint Composer"
+     ]
+    },
+    {
+     "name": "MTV Music Generator",
+     "aliases": [
+      "Music 2000",
+      "Music Generator"
+     ]
+    },
+    {
+     "name": "Korg DS-10",
+     "aliases": [
+      "DS-10"
+     ]
+    },
+    {
+     "name": "LSDj",
+     "aliases": [
+      "Little Sound Dj",
+      "Little Sound DJ"
+     ]
+    },
+    {
+     "name": "Nanoloop",
+     "aliases": []
+    },
+    {
+     "name": "Music (Jester Interactive)",
+     "aliases": [
+      "Music"
+     ]
+    },
+    {
+     "name": "Pixelh8 Music Tech",
+     "aliases": [
+      "Music Tech"
+     ]
+    },
+    {
+     "name": "Korg M01",
+     "aliases": [
+      "M01"
+     ]
+    },
+    {
+     "name": "Wii Music",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Music video games",
+     "path": "",
+     "why": "includes music-creation games"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Chiptune",
+     "path": "",
+     "why": "names handheld chiptune tools"
+    }
+   ]
+  },
+  {
+   "kind": "Browser-based music apps",
+   "why": "Web apps are not packaged anywhere and many of them are too recent or too small for wiki categories.",
+   "answers": [
+    {
+     "name": "Audiotool",
+     "aliases": []
+    },
+    {
+     "name": "Soundation",
+     "aliases": []
+    },
+    {
+     "name": "Flat",
+     "aliases": [
+      "Flat.io"
+     ]
+    },
+    {
+     "name": "Amped Studio",
+     "aliases": []
+    },
+    {
+     "name": "JummBox",
+     "aliases": []
+    },
+    {
+     "name": "BeepBox",
+     "aliases": []
+    },
+    {
+     "name": "Chrome Music Lab",
+     "aliases": [
+      "Song Maker"
+     ]
+    },
+    {
+     "name": "Soundtrap",
+     "aliases": []
+    },
+    {
+     "name": "BandLab",
+     "aliases": []
+    },
+    {
+     "name": "Noteflight",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_music_software",
+     "path": "",
+     "why": "lists web DAWs"
+    },
+    {
+     "kind": "github",
+     "ref": "ciconia/awesome-music",
+     "path": "README.md",
+     "why": "curated music software incl. web"
+    }
+   ]
+  },
+  {
+   "kind": "Singing voice synthesizers",
+   "why": "These are mostly Japanese vendor products and voicebank engines, so they fall outside the Western DAW, synth and sequencer categories and Linux packaging.",
+   "answers": [
+    {
+     "name": "Vocaloid",
+     "aliases": []
+    },
+    {
+     "name": "UTAU",
+     "aliases": []
+    },
+    {
+     "name": "OpenUtau",
+     "aliases": []
+    },
+    {
+     "name": "Synthesizer V",
+     "aliases": [
+      "SynthV",
+      "Synthesizer V Studio"
+     ]
+    },
+    {
+     "name": "CeVIO",
+     "aliases": [
+      "CeVIO AI",
+      "CeVIO Creative Studio"
+     ]
+    },
+    {
+     "name": "Piapro Studio",
+     "aliases": []
+    },
+    {
+     "name": "NEUTRINO",
+     "aliases": []
+    },
+    {
+     "name": "VOCALOID Editor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Singing software synthesizers",
+     "path": "",
+     "why": "enumerates singing synths"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vocaloid",
+     "path": "",
+     "why": "names competing engines"
+    }
+   ]
+  },
+  {
+   "kind": "Hardware-vendor beatmaking and drum software",
+   "why": "Companion software for grooveboxes and drum production is commercial and Mac/Windows-only, so it is missing from the packages and seldom categorised.",
+   "answers": [
+    {
+     "name": "Maschine",
+     "aliases": [
+      "NI Maschine"
+     ]
+    },
+    {
+     "name": "MPC Beats",
+     "aliases": []
+    },
+    {
+     "name": "MPC Software",
+     "aliases": [
+      "MPC 2",
+      "MPC 3"
+     ]
+    },
+    {
+     "name": "Battery",
+     "aliases": [
+      "NI Battery"
+     ]
+    },
+    {
+     "name": "Superior Drummer",
+     "aliases": []
+    },
+    {
+     "name": "EZdrummer",
+     "aliases": [
+      "EZ Drummer"
+     ]
+    },
+    {
+     "name": "Addictive Drums",
+     "aliases": []
+    },
+    {
+     "name": "iMaschine",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.kvraudio.com/plugins/instruments",
+     "path": "",
+     "why": "lists drum instruments"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_music_software",
+     "path": "",
+     "why": "broad listing"
+    }
+   ]
+  },
+  {
+   "kind": "Recent live-coding environments",
+   "why": "Newer and niche live-coding tools often lack Wikipedia articles and distro packages.",
+   "answers": [
+    {
+     "name": "Strudel",
+     "aliases": []
+    },
+    {
+     "name": "Sardine",
+     "aliases": []
+    },
+    {
+     "name": "Glicol",
+     "aliases": []
+    },
+    {
+     "name": "FoxDot",
+     "aliases": []
+    },
+    {
+     "name": "Renardo",
+     "aliases": []
+    },
+    {
+     "name": "Gibber",
+     "aliases": []
+    },
+    {
+     "name": "Estuary",
+     "aliases": []
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Mercury live coding"
+     ]
+    },
+    {
+     "name": "Orca",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "toplap/awesome-livecoding",
+     "path": "README.md",
+     "why": "enumerates live-coding systems"
+    }
+   ]
+  }
+ ]
+}

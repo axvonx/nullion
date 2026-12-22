@@ -1,0 +1,130 @@
+[
+ {
+  "guess": "MyDOS",
+  "member": true,
+  "unsure": false,
+  "name": "MyDOS",
+  "tier": "race",
+  "why": "MyDOS is a DOS for Atari 8-bit computers, a complete disk operating system."
+ },
+ {
+  "guess": "MultiDOS",
+  "member": false,
+  "unsure": true,
+  "name": "MultiDOS",
+  "tier": "heisenbug",
+  "why": "I cannot confirm a well-known operating system by this name, so a reviewer should check it."
+ },
+ {
+  "guess": "Diversi-DOS",
+  "member": true,
+  "unsure": false,
+  "name": "Diversi-DOS",
+  "tier": "race",
+  "why": "Diversi-DOS was a third-party DOS for Atari 8-bit computers from Diversified Software."
+ },
+ {
+  "guess": "NitrOS-9",
+  "member": true,
+  "unsure": false,
+  "name": "NitrOS-9",
+  "tier": "heisenbug",
+  "why": "NitrOS-9 is a community-maintained variant of the OS-9 operating system for 6809-based computers."
+ },
+ {
+  "guess": "HermitCore",
+  "member": true,
+  "unsure": false,
+  "name": "HermitCore",
+  "tier": "heisenbug",
+  "why": "HermitCore is a research unikernel operating system kernel from RWTH Aachen University."
+ },
+ {
+  "guess": "Arrakis",
+  "member": true,
+  "unsure": false,
+  "name": "Arrakis",
+  "tier": "heisenbug",
+  "why": "Arrakis is a research library operating system from the University of Washington (OSDI 2014)."
+ },
+ {
+  "guess": "IX",
+  "member": true,
+  "unsure": false,
+  "name": "IX",
+  "tier": "heisenbug",
+  "why": "IX is a research protected dataplane operating system from Stanford (OSDI 2014)."
+ },
+ {
+  "guess": "Corey",
+  "member": true,
+  "unsure": false,
+  "name": "Corey",
+  "tier": "heisenbug",
+  "why": "Corey is a research operating system from MIT that was presented at OSDI 2008."
+ },
+ {
+  "guess": "Biscuit",
+  "member": true,
+  "unsure": false,
+  "name": "Biscuit",
+  "tier": "heisenbug",
+  "why": "Biscuit is a research operating system kernel written in Go (OSDI 2018)."
+ },
+ {
+  "guess": "OP-TEE",
+  "member": true,
+  "unsure": false,
+  "name": "OP-TEE",
+  "tier": "heisenbug",
+  "why": "OP-TEE (Open Portable Trusted Execution Environment) is an open-source trusted OS that runs in ARM TrustZone."
+ },
+ {
+  "guess": "Trusty",
+  "member": true,
+  "unsure": false,
+  "name": "Trusty",
+  "tier": "heisenbug",
+  "why": "Trusty is Google's trusted execution environment operating system."
+ },
+ {
+  "guess": "QSEE",
+  "member": true,
+  "unsure": false,
+  "name": "QSEE",
+  "tier": "heisenbug",
+  "why": "QSEE (Qualcomm Secure Execution Environment) is a trusted OS running on Qualcomm chipsets."
+ },
+ {
+  "guess": "Kinibi",
+  "member": true,
+  "unsure": false,
+  "name": "Kinibi",
+  "tier": "heisenbug",
+  "why": "Kinibi is Trustonic's trusted execution environment operating system."
+ },
+ {
+  "guess": "CardOS",
+  "member": true,
+  "unsure": false,
+  "name": "CardOS",
+  "tier": "heisenbug",
+  "why": "CardOS is a smart card operating system from Atos (formerly Siemens)."
+ },
+ {
+  "guess": "STARCOS",
+  "member": true,
+  "unsure": false,
+  "name": "STARCOS",
+  "tier": "heisenbug",
+  "why": "STARCOS is a smart card operating system from Giesecke & Devrient."
+ },
+ {
+  "guess": "Comware",
+  "member": true,
+  "unsure": false,
+  "name": "Comware",
+  "tier": "heisenbug",
+  "why": "Comware is H3C's network operating system for its routers and switches."
+ }
+]

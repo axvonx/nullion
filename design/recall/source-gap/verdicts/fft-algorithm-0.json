@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Fürer's algorithm",
+  "member": false,
+  "unsure": false,
+  "name": "Fürer's algorithm",
+  "tier": "heisenbug",
+  "why": "A named fast integer multiplication algorithm, not a method for computing the DFT."
+ },
+ {
+  "guess": "Harvey-van der Hoeven algorithm",
+  "member": false,
+  "unsure": false,
+  "name": "Harvey-van der Hoeven algorithm",
+  "tier": "heisenbug",
+  "why": "A named integer multiplication algorithm in O(n log n), not a DFT algorithm."
+ },
+ {
+  "guess": "Truncated Fourier transform",
+  "member": true,
+  "unsure": false,
+  "name": "Truncated Fourier transform",
+  "tier": "race",
+  "why": "Van der Hoeven's named fast algorithm for a DFT at truncated lengths, in the FFT literature."
+ },
+ {
+  "guess": "Additive FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Additive FFT",
+  "tier": "heisenbug",
+  "why": "Named FFT-style algorithm over finite fields using additive subgroups (Gao and Mateer)."
+ },
+ {
+  "guess": "Cantor's additive FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Cantor's additive FFT",
+  "tier": "heisenbug",
+  "why": "Cantor's 1989 named fast transform over GF(2^m), a finite-field FFT."
+ },
+ {
+  "guess": "FFAST",
+  "member": true,
+  "unsure": false,
+  "name": "FFAST",
+  "tier": "heisenbug",
+  "why": "Fast Fourier Aliasing-based Sparse Transform, a named sparse FFT (Pawar and Ramchandran)."
+ },
+ {
+  "guess": "R-FFAST",
+  "member": true,
+  "unsure": false,
+  "name": "R-FFAST",
+  "tier": "heisenbug",
+  "why": "Robust variant of the named FFAST sparse FFT algorithm."
+ },
+ {
+  "guess": "AAFFT",
+  "member": false,
+  "unsure": true,
+  "name": "AAFFT",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named FFT algorithm, so it needs review."
+ },
+ {
+  "guess": "Nearly optimal sparse Fourier transform",
+  "member": true,
+  "unsure": false,
+  "name": "Nearly optimal sparse Fourier transform",
+  "tier": "heisenbug",
+  "why": "Named sparse FFT algorithm by Hassanieh and colleagues (2012)."
+ },
+ {
+  "guess": "Non-uniform fast Fourier transform",
+  "member": true,
+  "unsure": false,
+  "name": "Non-uniform fast Fourier transform",
+  "tier": "leak",
+  "why": "The named NUFFT family of fast algorithms for the non-uniform DFT."
+ },
+ {
+  "guess": "Dutt-Rokhlin algorithm",
+  "member": true,
+  "unsure": false,
+  "name": "Dutt-Rokhlin algorithm",
+  "tier": "heisenbug",
+  "why": "Named 1993 fast Fourier method for non-equispaced data, a NUFFT precursor."
+ },
+ {
+  "guess": "Greengard-Lee NUFFT",
+  "member": true,
+  "unsure": false,
+  "name": "Greengard-Lee NUFFT",
+  "tier": "heisenbug",
+  "why": "Named 2004 accelerated NUFFT by Greengard and Lee."
+ },
+ {
+  "guess": "Fractional fast Fourier transform",
+  "member": true,
+  "unsure": false,
+  "name": "Fractional fast Fourier transform",
+  "tier": "heisenbug",
+  "why": "Named fast FFT-based algorithm for fractional-spaced DFT (Bailey and Swartztrauber)."
+ },
+ {
+  "guess": "Gridding algorithm",
+  "member": false,
+  "unsure": false,
+  "name": "Gridding algorithm",
+  "tier": "heisenbug",
+  "why": "A generic convolution-gridding step, not a named FFT algorithm."
+ },
+ {
+  "guess": "Exponential of semicircle NUFFT",
+  "member": true,
+  "unsure": false,
+  "name": "Exponential of semicircle NUFFT",
+  "tier": "heisenbug",
+  "why": "Named NUFFT kernel method by Barnett, Magland and van der Walt, used in FINUFFT."
+ },
+ {
+  "guess": "Transpose algorithm",
+  "member": false,
+  "unsure": false,
+  "name": "Transpose algorithm",
+  "tier": "heisenbug",
+  "why": "A generic description of transpose-based steps, not a named FFT algorithm."
+ },
+ {
+  "guess": "Binary-exchange algorithm",
+  "member": true,
+  "unsure": false,
+  "name": "Binary-exchange algorithm",
+  "tier": "heisenbug",
+  "why": "Named parallel FFT scheme from Van Loan's computational frameworks for the FFT."
+ },
+ {
+  "guess": "Tangent FFT",
+  "member": false,
+  "unsure": true,
+  "name": "Tangent FFT",
+  "tier": "heisenbug",
+  "why": "I do not recognise this as a named FFT algorithm, so it needs review."
+ },
+ {
+  "guess": "Radix-2^3 FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Radix-2^3 FFT",
+  "tier": "leak",
+  "why": "Named mixed-radix FFT variant from the radix-n literature (Bi and Jones)."
+ },
+ {
+  "guess": "Sorensen real-valued split-radix FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Sorensen real-valued split-radix FFT",
+  "tier": "race",
+  "why": "Named real-input split-radix FFT by Sorensen and colleagues (1986)."
+ },
+ {
+  "guess": "Bergland real FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Bergland real FFT",
+  "tier": "race",
+  "why": "Bergland's 1968 named FFT algorithm for real-valued series."
+ },
+ {
+  "guess": "Recursive cyclotomic factorization",
+  "member": false,
+  "unsure": true,
+  "name": "Recursive cyclotomic factorization",
+  "tier": "heisenbug",
+  "why": "It may be a named cyclotomic FFT method, but I cannot confirm it, so it needs review."
+ },
+ {
+  "guess": "Gauss's FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Gauss's FFT",
+  "tier": "leak",
+  "why": "Gauss's 1805 method for trigonometric interpolation, recognised as an early FFT."
+ },
+ {
+  "guess": "Runge-König algorithm",
+  "member": true,
+  "unsure": false,
+  "name": "Runge-König algorithm",
+  "tier": "race",
+  "why": "Runge and König's 1924 named radix-2 DFT method, a precursor of the FFT."
+ },
+ {
+  "guess": "Good's algorithm",
+  "member": true,
+  "unsure": false,
+  "name": "Good-Thomas algorithm",
+  "tier": "npe",
+  "why": "Good's index-mapped prime-factor algorithm, known as the Good-Thomas algorithm."
+ }
+]

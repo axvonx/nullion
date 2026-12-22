@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "clipping",
+  "member": true,
+  "unsure": false,
+  "name": "clipping",
+  "tier": "race",
+  "why": "Geometry clipping through surfaces is a named, widely documented class of rendering and game-engine defect."
+ },
+ {
+  "guess": "desync",
+  "member": false,
+  "unsure": true,
+  "name": "desync",
+  "tier": "race",
+  "why": "Desynchronisation is a named multiplayer failure state, but it may be a symptom rather than a defect kind."
+ },
+ {
+  "guess": "out of bounds glitch",
+  "member": false,
+  "unsure": false,
+  "name": "out of bounds glitch",
+  "tier": "race",
+  "why": "A descriptive phrase rather than a named defect kind; the underlying term out-of-bounds is not being named here."
+ },
+ {
+  "guess": "arbitrary code execution glitch",
+  "member": false,
+  "unsure": false,
+  "name": "arbitrary code execution glitch",
+  "tier": "race",
+  "why": "Arbitrary code execution is a security outcome, not a named defect kind, and this is a descriptive phrase."
+ },
+ {
+  "guess": "memory corruption glitch",
+  "member": true,
+  "unsure": false,
+  "name": "memory corruption",
+  "tier": "leak",
+  "why": "Memory corruption is a named defect class in docs and papers; the trailing 'glitch' is decorative."
+ },
+ {
+  "guess": "signedness error",
+  "member": true,
+  "unsure": false,
+  "name": "signedness error",
+  "tier": "race",
+  "why": "Signed/unsigned mismatch errors are a named defect class in compiler warnings and security literature."
+ },
+ {
+  "guess": "refcount leak",
+  "member": true,
+  "unsure": false,
+  "name": "refcount leak",
+  "tier": "race",
+  "why": "Reference count leaks are a named leak class in kernel and C/C++ documentation."
+ },
+ {
+  "guess": "double fetch",
+  "member": true,
+  "unsure": false,
+  "name": "double fetch",
+  "tier": "race",
+  "why": "Double fetch is a named kernel concurrency and TOCTOU-style defect class in security literature."
+ },
+ {
+  "guess": "sleep in atomic context",
+  "member": true,
+  "unsure": false,
+  "name": "sleep in atomic context",
+  "tier": "race",
+  "why": "Sleeping in atomic context is a named Linux kernel defect class documented in kernel guides."
+ },
+ {
+  "guess": "missing unlock",
+  "member": true,
+  "unsure": false,
+  "name": "missing unlock",
+  "tier": "race",
+  "why": "Missing unlock is a named lock-handling defect, used as a checker category in static analysers and in the literature."
+ },
+ {
+  "guess": "stack exhaustion",
+  "member": true,
+  "unsure": false,
+  "name": "stack exhaustion",
+  "tier": "leak",
+  "why": "Stack exhaustion is a named memory-error kind, a close synonym of stack overflow."
+ },
+ {
+  "guess": "lockdep splat",
+  "member": false,
+  "unsure": false,
+  "name": "lockdep splat",
+  "tier": "race",
+  "why": "Lockdep is a Linux locking-validation tool and a 'splat' is its report output, so this names a tool and its output, not a defect."
+ },
+ {
+  "guess": "missing memory barrier",
+  "member": true,
+  "unsure": false,
+  "name": "missing memory barrier",
+  "tier": "race",
+  "why": "Missing memory barrier is a named concurrency defect class in memory-model literature and kernel docs."
+ },
+ {
+  "guess": "lost wakeup",
+  "member": true,
+  "unsure": false,
+  "name": "lost wakeup",
+  "tier": "race",
+  "why": "Lost wakeup is a named concurrency defect in condition-variable and kernel documentation."
+ },
+ {
+  "guess": "core leak",
+  "member": false,
+  "unsure": true,
+  "name": "core leak",
+  "tier": "race",
+  "why": "I do not recognise 'core leak' as a standard named defect kind, so it goes to review."
+ },
+ {
+  "guess": "pop-in",
+  "member": false,
+  "unsure": false,
+  "name": "pop-in",
+  "tier": "race",
+  "why": "Texture or object pop-in is a visual symptom in games, not a named code defect kind."
+ },
+ {
+  "guess": "screen tearing",
+  "member": false,
+  "unsure": false,
+  "name": "screen tearing",
+  "tier": "race",
+  "why": "Screen tearing is a display artifact and symptom, not a named software defect kind."
+ },
+ {
+  "guess": "hardlock",
+  "member": false,
+  "unsure": false,
+  "name": "hardlock",
+  "tier": "race",
+  "why": "A hardlock is a system-freeze symptom, which the scope excludes."
+ },
+ {
+  "guess": "operator precedence error",
+  "member": true,
+  "unsure": false,
+  "name": "operator precedence error",
+  "tier": "leak",
+  "why": "Operator precedence errors are a named logic-defect class in codebases, static-analysis checkers and documentation."
+ },
+ {
+  "guess": "incorrect pointer scaling",
+  "member": false,
+  "unsure": false,
+  "name": "incorrect pointer scaling",
+  "tier": "race",
+  "why": "A descriptive phrase rather than a named defect kind; pointer scaling mistakes are not a standard named class."
+ },
+ {
+  "guess": "missing break statement",
+  "member": true,
+  "unsure": false,
+  "name": "missing break statement",
+  "tier": "leak",
+  "why": "The missing break (implicit fallthrough) defect is a named switch-statement bug class in static-analysis checkers and style docs."
+ },
+ {
+  "guess": "lock order inversion",
+  "member": true,
+  "unsure": false,
+  "name": "lock order inversion",
+  "tier": "race",
+  "why": "Lock order inversion is a named concurrency defect that leads to deadlock, used in lockdep and the literature."
+ },
+ {
+  "guess": "goroutine leak",
+  "member": true,
+  "unsure": false,
+  "name": "goroutine leak",
+  "tier": "race",
+  "why": "Goroutine leak is a named leak class in Go documentation and tooling discussions."
+ },
+ {
+  "guess": "use after scope",
+  "member": true,
+  "unsure": false,
+  "name": "use after scope",
+  "tier": "race",
+  "why": "Use after scope is a named memory-error class in C++ and AddressSanitizer documentation."
+ },
+ {
+  "guess": "invalid free",
+  "member": true,
+  "unsure": false,
+  "name": "invalid free",
+  "tier": "race",
+  "why": "Invalid free is a named memory-management defect class (freeing a pointer not allocated by the allocator), in CWE and memory-error literature."
+ }
+]

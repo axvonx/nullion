@@ -1,0 +1,90 @@
+[
+ {
+  "guess": "Behinder",
+  "member": true,
+  "unsure": false,
+  "name": "Behinder",
+  "tier": "heisenbug",
+  "why": "Open-source Chinese webshell management client (rebeyond/Behinder) used in red teaming and attack simulation."
+ },
+ {
+  "guess": "Godzilla",
+  "member": true,
+  "unsure": false,
+  "name": "Godzilla",
+  "tier": "heisenbug",
+  "why": "Open-source webshell management tool (BeichenDream/Godzilla) used in red teaming."
+ },
+ {
+  "guess": "Yakit",
+  "member": true,
+  "unsure": false,
+  "name": "Yakit",
+  "tier": "heisenbug",
+  "why": "Open-source GUI security platform from the Yaklang project (yaklang/yakit) for penetration testing and MITM work."
+ },
+ {
+  "guess": "MicroBurst",
+  "member": true,
+  "unsure": false,
+  "name": "MicroBurst",
+  "tier": "heisenbug",
+  "why": "NetSPI's PowerShell toolkit for security assessment of Microsoft Azure environments."
+ },
+ {
+  "guess": "CloudBrute",
+  "member": true,
+  "unsure": false,
+  "name": "CloudBrute",
+  "tier": "heisenbug",
+  "why": "Open-source cloud infrastructure enumeration tool (0xsha/CloudBrute) for finding a target's cloud assets."
+ },
+ {
+  "guess": "GATTacker",
+  "member": true,
+  "unsure": false,
+  "name": "GATTacker",
+  "tier": "heisenbug",
+  "why": "Research tool for man-in-the-middle and fuzzing of Bluetooth Low Energy devices, published in an academic paper."
+ },
+ {
+  "guess": "Universal Radio Hacker",
+  "member": true,
+  "unsure": false,
+  "name": "Universal Radio Hacker",
+  "tier": "heisenbug",
+  "why": "Open-source software-defined radio tool (URH) for analysing and attacking wireless protocols."
+ },
+ {
+  "guess": "PyRIT",
+  "member": true,
+  "unsure": false,
+  "name": "PyRIT",
+  "tier": "race",
+  "why": "Microsoft's open-source Python Risk Identification Tool for red teaming generative AI systems."
+ },
+ {
+  "guess": "Counterfit",
+  "member": true,
+  "unsure": false,
+  "name": "Counterfit",
+  "tier": "race",
+  "why": "Microsoft's open-source command-line tool for assessing the security of machine learning models against adversarial attacks."
+ },
+ {
+  "guess": "PentAGI",
+  "member": true,
+  "unsure": false,
+  "name": "PentAGI",
+  "tier": "heisenbug",
+  "why": "Open-source AI-driven penetration testing system from vxcontrol (github.com/vxcontrol/pentagi)."
+ },
+ {
+  "guess": "Strix",
+  "member": true,
+  "unsure": false,
+  "name": "Strix",
+  "tier": "heisenbug",
+  "why": "Open-source AI agent framework for automated security testing of web applications (usestrix/strix)."
+ }
+]

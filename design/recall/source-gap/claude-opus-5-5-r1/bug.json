@@ -1,0 +1,493 @@
+{
+ "cid": "bug",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Hacker-jargon folklore bug names",
+   "why": "Category:Software bugs holds article-level terms, so the many old jargon-file defect names with no Wikipedia article of their own are not listed.",
+   "answers": [
+    {
+     "name": "fencepost error",
+     "aliases": [
+      "fencepost bug",
+      "fence post error"
+     ]
+    },
+    {
+     "name": "fandango on core",
+     "aliases": []
+    },
+    {
+     "name": "memory smash",
+     "aliases": []
+    },
+    {
+     "name": "aliasing bug",
+     "aliases": []
+    },
+    {
+     "name": "stale pointer bug",
+     "aliases": [
+      "stale pointer"
+     ]
+    },
+    {
+     "name": "precedence lossage",
+     "aliases": []
+    },
+    {
+     "name": "overrun screw",
+     "aliases": []
+    },
+    {
+     "name": "bit rot",
+     "aliases": [
+      "software rot",
+      "bitrot"
+     ]
+    },
+    {
+     "name": "smash the stack",
+     "aliases": [
+      "stack smashing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File entries define these bug kinds"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC mirrors and extends jargon bug terms"
+    }
+   ]
+  },
+  {
+   "kind": "Memory-safety and undefined-behaviour defect classes",
+   "why": "Wikipedia folds these into a few broad articles, while compiler and weakness catalogues name each fine-grained class.",
+   "answers": [
+    {
+     "name": "dangling pointer",
+     "aliases": [
+      "dangling reference"
+     ]
+    },
+    {
+     "name": "wild pointer",
+     "aliases": []
+    },
+    {
+     "name": "uninitialized variable",
+     "aliases": [
+      "uninitialised variable",
+      "use of uninitialized memory"
+     ]
+    },
+    {
+     "name": "heap overflow",
+     "aliases": [
+      "heap buffer overflow"
+     ]
+    },
+    {
+     "name": "out-of-bounds read",
+     "aliases": [
+      "OOB read",
+      "buffer over-read"
+     ]
+    },
+    {
+     "name": "type confusion",
+     "aliases": []
+    },
+    {
+     "name": "use-after-return",
+     "aliases": [
+      "stack use after return"
+     ]
+    },
+    {
+     "name": "misaligned access",
+     "aliases": [
+      "unaligned access"
+     ]
+    },
+    {
+     "name": "strict aliasing violation",
+     "aliases": [
+      "type punning bug"
+     ]
+    },
+    {
+     "name": "null pointer dereference",
+     "aliases": [
+      "null dereference"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "clang/docs/UndefinedBehaviorSanitizer.rst",
+     "why": "lists each UB defect check by class"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "clang/docs/AddressSanitizer.rst",
+     "why": "enumerates memory error classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/1399.html",
+     "path": "",
+     "why": "CWE memory safety category"
+    }
+   ]
+  },
+  {
+   "kind": "Concurrency failure patterns",
+   "why": "The category links only the best-known concurrency articles; finer patterns live in locking literature and kernel docs.",
+   "answers": [
+    {
+     "name": "data race",
+     "aliases": []
+    },
+    {
+     "name": "livelock",
+     "aliases": []
+    },
+    {
+     "name": "starvation",
+     "aliases": [
+      "resource starvation"
+     ]
+    },
+    {
+     "name": "lost update",
+     "aliases": []
+    },
+    {
+     "name": "lock convoy",
+     "aliases": [
+      "convoying"
+     ]
+    },
+    {
+     "name": "thundering herd",
+     "aliases": [
+      "thundering herd problem"
+     ]
+    },
+    {
+     "name": "atomicity violation",
+     "aliases": []
+    },
+    {
+     "name": "order violation",
+     "aliases": []
+    },
+    {
+     "name": "lock inversion",
+     "aliases": [
+      "lock order inversion",
+      "AB-BA deadlock"
+     ]
+    },
+    {
+     "name": "double-checked locking",
+     "aliases": [
+      "broken double-checked locking"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lock_(computer_science).json",
+     "path": "",
+     "why": "names lock pathologies"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation/dev-tools/kcsan.rst",
+     "why": "defines data races"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation/locking/lockdep-design.rst",
+     "why": "lock inversion classes"
+    }
+   ]
+  },
+  {
+   "kind": "Time and date storage bugs",
+   "why": "These sit in a sibling subcategory that a single-category harvest does not descend into.",
+   "answers": [
+    {
+     "name": "leap year bug",
+     "aliases": [
+      "leap day bug"
+     ]
+    },
+    {
+     "name": "leap second bug",
+     "aliases": []
+    },
+    {
+     "name": "GPS week number rollover",
+     "aliases": [
+      "GPS rollover"
+     ]
+    },
+    {
+     "name": "Year 2036 problem",
+     "aliases": [
+      "NTP rollover",
+      "Y2036"
+     ]
+    },
+    {
+     "name": "Y10K",
+     "aliases": [
+      "year 10000 problem"
+     ]
+    },
+    {
+     "name": "Y2K22",
+     "aliases": [
+      "Y2K22 bug"
+     ]
+    },
+    {
+     "name": "daylight saving time bug",
+     "aliases": [
+      "DST bug"
+     ]
+    },
+    {
+     "name": "time zone bug",
+     "aliases": [
+      "timezone bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Time formatting and storage bugs",
+     "path": "",
+     "why": "enumerates date and time defects"
+    }
+   ]
+  },
+  {
+   "kind": "Numeric and data-representation defects",
+   "why": "Floating-point and encoding errors are filed under numerical analysis and text-encoding categories, not software bugs.",
+   "answers": [
+    {
+     "name": "catastrophic cancellation",
+     "aliases": [
+      "loss of significance"
+     ]
+    },
+    {
+     "name": "round-off error",
+     "aliases": [
+      "rounding error"
+     ]
+    },
+    {
+     "name": "integer underflow",
+     "aliases": []
+    },
+    {
+     "name": "arithmetic underflow",
+     "aliases": [
+      "floating-point underflow"
+     ]
+    },
+    {
+     "name": "division by zero",
+     "aliases": [
+      "divide by zero"
+     ]
+    },
+    {
+     "name": "signedness bug",
+     "aliases": [
+      "sign error",
+      "signed/unsigned mismatch"
+     ]
+    },
+    {
+     "name": "sign extension bug",
+     "aliases": []
+    },
+    {
+     "name": "truncation error",
+     "aliases": [
+      "integer truncation"
+     ]
+    },
+    {
+     "name": "mojibake",
+     "aliases": []
+    },
+    {
+     "name": "endianness bug",
+     "aliases": [
+      "byte order bug"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic",
+     "path": "",
+     "why": "numeric error articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines numeric error terms"
+    }
+   ]
+  },
+  {
+   "kind": "Defect-type weaknesses in the CWE catalogue",
+   "why": "MITRE CWE names hundreds of defect classes that never get Wikipedia articles, and the harvest has no CWE source.",
+   "answers": [
+    {
+     "name": "format string bug",
+     "aliases": [
+      "uncontrolled format string",
+      "format string vulnerability"
+     ]
+    },
+    {
+     "name": "path traversal",
+     "aliases": [
+      "directory traversal"
+     ]
+    },
+    {
+     "name": "missing bounds check",
+     "aliases": [
+      "improper bounds checking"
+     ]
+    },
+    {
+     "name": "resource leak",
+     "aliases": [
+      "handle leak",
+      "file descriptor leak"
+     ]
+    },
+    {
+     "name": "unchecked return value",
+     "aliases": []
+    },
+    {
+     "name": "infinite recursion",
+     "aliases": [
+      "unbounded recursion"
+     ]
+    },
+    {
+     "name": "dead code",
+     "aliases": [
+      "unreachable code"
+     ]
+    },
+    {
+     "name": "improper null termination",
+     "aliases": [
+      "missing null terminator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cwe.mitre.org/data/definitions/699.html",
+     "path": "",
+     "why": "CWE software development view"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/capec.xml",
+     "path": "",
+     "why": "cross-references CWE weakness names"
+    }
+   ]
+  },
+  {
+   "kind": "Video game glitch types",
+   "why": "Game defects are filed under a game-culture category rather than Category:Software bugs.",
+   "answers": [
+    {
+     "name": "softlock",
+     "aliases": [
+      "soft lock"
+     ]
+    },
+    {
+     "name": "z-fighting",
+     "aliases": [
+      "stitching"
+     ]
+    },
+    {
+     "name": "clipping",
+     "aliases": [
+      "clipping bug",
+      "noclip glitch"
+     ]
+    },
+    {
+     "name": "desync",
+     "aliases": [
+      "desynchronization"
+     ]
+    },
+    {
+     "name": "out of bounds glitch",
+     "aliases": [
+      "OOB glitch"
+     ]
+    },
+    {
+     "name": "arbitrary code execution glitch",
+     "aliases": [
+      "ACE"
+     ]
+    },
+    {
+     "name": "memory corruption glitch",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game glitches",
+     "path": "",
+     "why": "lists glitch kinds"
+    }
+   ]
+  }
+ ]
+}

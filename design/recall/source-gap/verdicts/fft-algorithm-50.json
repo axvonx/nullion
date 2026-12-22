@@ -1,0 +1,58 @@
+[
+ {
+  "guess": "Modulated sliding DFT",
+  "member": false,
+  "unsure": true,
+  "name": "Modulated sliding DFT",
+  "tier": "heisenbug",
+  "why": "I don't recognise this as a named FFT algorithm; sliding-DFT variants are per-bin recursions, not clearly FFTs."
+ },
+ {
+  "guess": "Hopping DFT",
+  "member": false,
+  "unsure": true,
+  "name": "Hopping DFT",
+  "tier": "heisenbug",
+  "why": "I don't recognise this name as an FFT algorithm and can't confirm a source for it."
+ },
+ {
+  "guess": "Row-column FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Row-column FFT",
+  "tier": "leak",
+  "why": "The row-column decomposition computes a multidimensional FFT as 1D FFTs along each axis, a named method in the FFT literature."
+ },
+ {
+  "guess": "Split vector-radix FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Split vector-radix FFT",
+  "tier": "race",
+  "why": "Rivard's split vector-radix algorithm is a named multidimensional FFT variant in the literature."
+ },
+ {
+  "guess": "Pseudo-polar FFT",
+  "member": true,
+  "unsure": false,
+  "name": "Pseudo-polar FFT",
+  "tier": "race",
+  "why": "Averbuch et al.'s pseudo-polar FFT is a named fast transform onto a pseudo-polar grid in the literature."
+ },
+ {
+  "guess": "Polar FFT",
+  "member": false,
+  "unsure": true,
+  "name": "Polar FFT",
+  "tier": "race",
+  "why": "Fast Fourier transforms onto polar grids exist, but I can't tell whether 'polar FFT' is a specifically named algorithm."
+ },
+ {
+  "guess": "Crystallographic FFT",
+  "member": false,
+  "unsure": false,
+  "name": "Crystallographic FFT",
+  "tier": "",
+  "why": "This describes an application of FFTs in crystallography software, not a named FFT algorithm."
+ }
+]

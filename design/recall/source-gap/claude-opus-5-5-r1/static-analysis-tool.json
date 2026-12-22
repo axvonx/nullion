@@ -1,0 +1,403 @@
+{
+ "cid": "static-analysis-tool",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language-registry linters (npm, PyPI, RubyGems, Go, PHP)",
+   "why": "The harvested sources are C/kernel source trees, two distro package groups and a Wikipedia category, so tools installed through language package managers, many of them recent, rarely show up.",
+   "answers": [
+    {
+     "name": "RuboCop",
+     "aliases": [
+      "rubocop"
+     ]
+    },
+    {
+     "name": "Ruff",
+     "aliases": [
+      "ruff"
+     ]
+    },
+    {
+     "name": "Biome",
+     "aliases": [
+      "Rome",
+      "biomejs"
+     ]
+    },
+    {
+     "name": "oxlint",
+     "aliases": [
+      "Oxc"
+     ]
+    },
+    {
+     "name": "stylelint",
+     "aliases": []
+    },
+    {
+     "name": "JSHint",
+     "aliases": [
+      "jshint"
+     ]
+    },
+    {
+     "name": "JSLint",
+     "aliases": [
+      "jslint"
+     ]
+    },
+    {
+     "name": "TSLint",
+     "aliases": [
+      "tslint"
+     ]
+    },
+    {
+     "name": "staticcheck",
+     "aliases": [
+      "Staticcheck"
+     ]
+    },
+    {
+     "name": "PHPStan",
+     "aliases": [
+      "phpstan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "data/tools",
+     "why": "one YAML file per tool, grouped by language"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+     "path": "",
+     "why": "list page organised by language, separate from the category"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial enterprise SAST products",
+   "why": "Proprietary vendor products never appear in open-source trees or distro repositories.",
+   "answers": [
+    {
+     "name": "Checkmarx",
+     "aliases": [
+      "Checkmarx CxSAST",
+      "CxSAST"
+     ]
+    },
+    {
+     "name": "Fortify Static Code Analyzer",
+     "aliases": [
+      "Fortify",
+      "Fortify SCA",
+      "HP Fortify"
+     ]
+    },
+    {
+     "name": "Veracode",
+     "aliases": []
+    },
+    {
+     "name": "Klocwork",
+     "aliases": []
+    },
+    {
+     "name": "Parasoft C/C++test",
+     "aliases": [
+      "C++test",
+      "Parasoft"
+     ]
+    },
+    {
+     "name": "SonarQube",
+     "aliases": [
+      "Sonar",
+      "SonarLint"
+     ]
+    },
+    {
+     "name": "Snyk Code",
+     "aliases": [
+      "DeepCode"
+     ]
+    },
+    {
+     "name": "CodeSonar",
+     "aliases": []
+    },
+    {
+     "name": "Kiuwan",
+     "aliases": []
+    },
+    {
+     "name": "AppScan Source",
+     "aliases": [
+      "IBM AppScan",
+      "Ounce"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+     "path": "",
+     "why": "OWASP list of commercial and open-source SAST tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nist.gov/itl/ssd/software-quality-group/source-code-security-analyzers",
+     "path": "",
+     "why": "NIST SAMATE list of source code security analysers"
+    }
+   ]
+  },
+  {
+   "kind": "Infrastructure-as-code, container and shell script checkers",
+   "why": "DevOps-era tools for Terraform, Dockerfiles, Kubernetes manifests and CI configs fall outside both the C source trees and the distro Development/Tools groups.",
+   "answers": [
+    {
+     "name": "ShellCheck",
+     "aliases": [
+      "shellcheck"
+     ]
+    },
+    {
+     "name": "hadolint",
+     "aliases": [
+      "Haskell Dockerfile Linter"
+     ]
+    },
+    {
+     "name": "Checkov",
+     "aliases": [
+      "checkov"
+     ]
+    },
+    {
+     "name": "tfsec",
+     "aliases": []
+    },
+    {
+     "name": "TFLint",
+     "aliases": [
+      "tflint"
+     ]
+    },
+    {
+     "name": "KICS",
+     "aliases": [
+      "Keeping Infrastructure as Code Secure"
+     ]
+    },
+    {
+     "name": "KubeLinter",
+     "aliases": [
+      "kube-linter"
+     ]
+    },
+    {
+     "name": "Terrascan",
+     "aliases": []
+    },
+    {
+     "name": "actionlint",
+     "aliases": []
+    },
+    {
+     "name": "ansible-lint",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "data/tools",
+     "why": "tagged entries for terraform, docker, kubernetes and shell"
+    },
+    {
+     "kind": "github",
+     "ref": "shuaibiyy/awesome-terraform",
+     "path": "README.md",
+     "why": "Terraform linters and security scanners section"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile platform analysers (Android, iOS, Kotlin, Swift)",
+   "why": "Platform SDK and mobile-ecosystem tools ship through Android Studio, CocoaPods or Gradle, not in the harvested trees or distro groups.",
+   "answers": [
+    {
+     "name": "Android Lint",
+     "aliases": [
+      "lint (Android)",
+      "AndroidLint"
+     ]
+    },
+    {
+     "name": "SwiftLint",
+     "aliases": [
+      "swiftlint"
+     ]
+    },
+    {
+     "name": "detekt",
+     "aliases": [
+      "Detekt"
+     ]
+    },
+    {
+     "name": "ktlint",
+     "aliases": []
+    },
+    {
+     "name": "OCLint",
+     "aliases": []
+    },
+    {
+     "name": "FlowDroid",
+     "aliases": []
+    },
+    {
+     "name": "Periphery",
+     "aliases": []
+    },
+    {
+     "name": "Tailor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "data/tools",
+     "why": "entries tagged kotlin, swift, objectivec and android"
+    }
+   ]
+  },
+  {
+   "kind": "Smart contract analysers (Solidity, EVM bytecode)",
+   "why": "Blockchain-era security tools come out of a separate ecosystem that none of the systems source trees or distro repositories cover.",
+   "answers": [
+    {
+     "name": "Slither",
+     "aliases": []
+    },
+    {
+     "name": "Mythril",
+     "aliases": []
+    },
+    {
+     "name": "Securify",
+     "aliases": []
+    },
+    {
+     "name": "Oyente",
+     "aliases": []
+    },
+    {
+     "name": "SmartCheck",
+     "aliases": []
+    },
+    {
+     "name": "Solhint",
+     "aliases": []
+    },
+    {
+     "name": "Aderyn",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "analysis-tools-dev/static-analysis",
+     "path": "data/tools",
+     "why": "entries tagged solidity and ethereum"
+    }
+   ]
+  },
+  {
+   "kind": "Research verifiers and software model checkers",
+   "why": "Tools named in papers and verification competitions are mostly academic prototypes that are not packaged and are only partly covered by the Wikipedia category.",
+   "answers": [
+    {
+     "name": "CPAchecker",
+     "aliases": []
+    },
+    {
+     "name": "Ultimate Automizer",
+     "aliases": [
+      "Ultimate"
+     ]
+    },
+    {
+     "name": "ESBMC",
+     "aliases": []
+    },
+    {
+     "name": "SLAM",
+     "aliases": [
+      "Static Driver Verifier",
+      "SDV"
+     ]
+    },
+    {
+     "name": "BLAST",
+     "aliases": [
+      "Berkeley Lazy Abstraction Software verification Tool"
+     ]
+    },
+    {
+     "name": "ESC/Java",
+     "aliases": [
+      "ESC/Java2",
+      "Extended Static Checker for Java"
+     ]
+    },
+    {
+     "name": "VeriFast",
+     "aliases": []
+    },
+    {
+     "name": "Prusti",
+     "aliases": []
+    },
+    {
+     "name": "Kani",
+     "aliases": [
+      "Kani Rust Verifier"
+     ]
+    },
+    {
+     "name": "MIRAI",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sv-comp.sosy-lab.org/2024/systems.php",
+     "path": "",
+     "why": "list of SV-COMP participating verifiers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Static program analysis",
+     "path": "",
+     "why": "includes model checkers and academic verifiers"
+    }
+   ]
+  }
+ ]
+}

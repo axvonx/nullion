@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "D3D11CreateDeviceAndSwapChain",
+  "member": true,
+  "unsure": false,
+  "name": "D3D11CreateDeviceAndSwapChain",
+  "tier": "leak",
+  "why": "Free function exported by d3d11.dll and documented by Microsoft in the Direct3D 11 reference."
+ },
+ {
+  "guess": "D3D12CreateDevice",
+  "member": true,
+  "unsure": false,
+  "name": "D3D12CreateDevice",
+  "tier": "leak",
+  "why": "Free function exported by d3d12.dll and documented in the Direct3D 12 reference."
+ },
+ {
+  "guess": "D3D12GetDebugInterface",
+  "member": true,
+  "unsure": false,
+  "name": "D3D12GetDebugInterface",
+  "tier": "race",
+  "why": "Free function exported by d3d12.dll and documented for enabling the D3D12 debug layer."
+ },
+ {
+  "guess": "CreateDXGIFactory1",
+  "member": true,
+  "unsure": false,
+  "name": "CreateDXGIFactory1",
+  "tier": "race",
+  "why": "Free function exported by dxgi.dll and documented in the DXGI reference."
+ },
+ {
+  "guess": "D2D1CreateFactory",
+  "member": true,
+  "unsure": false,
+  "name": "D2D1CreateFactory",
+  "tier": "race",
+  "why": "Free function exported by d2d1.dll and documented in the Direct2D reference."
+ },
+ {
+  "guess": "DWriteCreateFactory",
+  "member": true,
+  "unsure": false,
+  "name": "DWriteCreateFactory",
+  "tier": "race",
+  "why": "Free function exported by dwrite.dll and documented in the DirectWrite reference."
+ },
+ {
+  "guess": "D3DCompile",
+  "member": true,
+  "unsure": false,
+  "name": "D3DCompile",
+  "tier": "leak",
+  "why": "Free function exported by d3dcompiler_47.dll and documented in the Direct3D shader compiler reference."
+ },
+ {
+  "guess": "XInputGetState",
+  "member": true,
+  "unsure": false,
+  "name": "XInputGetState",
+  "tier": "leak",
+  "why": "Function exported by the XInput DLL and documented by Microsoft in the XInput reference."
+ },
+ {
+  "guess": "DwmExtendFrameIntoClientArea",
+  "member": true,
+  "unsure": false,
+  "name": "DwmExtendFrameIntoClientArea",
+  "tier": "race",
+  "why": "Function exported by dwmapi.dll and documented in the Desktop Window Manager reference."
+ },
+ {
+  "guess": "MFStartup",
+  "member": true,
+  "unsure": false,
+  "name": "MFStartup",
+  "tier": "race",
+  "why": "Function exported by mfplat.dll and documented in the Media Foundation reference."
+ },
+ {
+  "guess": "KeAcquireSpinLock",
+  "member": true,
+  "unsure": false,
+  "name": "KeAcquireSpinLock",
+  "tier": "leak",
+  "why": "Kernel-mode WDK routine documented by Microsoft for acquiring a spin lock."
+ },
+ {
+  "guess": "IoCompleteRequest",
+  "member": true,
+  "unsure": false,
+  "name": "IoCompleteRequest",
+  "tier": "leak",
+  "why": "Kernel-mode WDK routine documented by Microsoft for completing an IRP."
+ },
+ {
+  "guess": "IoCallDriver",
+  "member": true,
+  "unsure": false,
+  "name": "IoCallDriver",
+  "tier": "leak",
+  "why": "Kernel-mode WDK routine documented by Microsoft for sending an IRP to a driver."
+ },
+ {
+  "guess": "MmMapIoSpace",
+  "member": true,
+  "unsure": false,
+  "name": "MmMapIoSpace",
+  "tier": "race",
+  "why": "Kernel-mode WDK routine documented by Microsoft for mapping physical I/O space."
+ },
+ {
+  "guess": "MmGetSystemRoutineAddress",
+  "member": true,
+  "unsure": false,
+  "name": "MmGetSystemRoutineAddress",
+  "tier": "heisenbug",
+  "why": "Kernel-mode WDK routine documented by Microsoft for looking up exported kernel routines by name."
+ },
+ {
+  "guess": "PsSetCreateProcessNotifyRoutineEx",
+  "member": true,
+  "unsure": false,
+  "name": "PsSetCreateProcessNotifyRoutineEx",
+  "tier": "heisenbug",
+  "why": "Kernel-mode WDK routine documented by Microsoft for registering process creation notifications."
+ },
+ {
+  "guess": "WdfDriverCreate",
+  "member": true,
+  "unsure": false,
+  "name": "WdfDriverCreate",
+  "tier": "heisenbug",
+  "why": "KMDF framework function documented in the WDK for creating a driver object."
+ },
+ {
+  "guess": "BCryptOpenAlgorithmProvider",
+  "member": true,
+  "unsure": false,
+  "name": "BCryptOpenAlgorithmProvider",
+  "tier": "race",
+  "why": "Function exported by bcrypt.dll and documented in the Cryptography API: Next Generation reference."
+ },
+ {
+  "guess": "BCryptGenRandom",
+  "member": true,
+  "unsure": false,
+  "name": "BCryptGenRandom",
+  "tier": "leak",
+  "why": "Function exported by bcrypt.dll and documented as the CNG random number generator."
+ },
+ {
+  "guess": "BCryptHashData",
+  "member": true,
+  "unsure": false,
+  "name": "BCryptHashData",
+  "tier": "race",
+  "why": "Function exported by bcrypt.dll and documented in the CNG hashing reference."
+ },
+ {
+  "guess": "NCryptOpenStorageProvider",
+  "member": true,
+  "unsure": false,
+  "name": "NCryptOpenStorageProvider",
+  "tier": "race",
+  "why": "Function exported by ncrypt.dll and documented in the CNG key storage reference."
+ },
+ {
+  "guess": "CryptUnprotectData",
+  "member": true,
+  "unsure": false,
+  "name": "CryptUnprotectData",
+  "tier": "leak",
+  "why": "Function exported by crypt32.dll and documented in the DPAPI reference."
+ },
+ {
+  "guess": "CertOpenStore",
+  "member": true,
+  "unsure": false,
+  "name": "CertOpenStore",
+  "tier": "race",
+  "why": "Function exported by crypt32.dll and documented in the certificate store reference."
+ },
+ {
+  "guess": "CertFindCertificateInStore",
+  "member": true,
+  "unsure": false,
+  "name": "CertFindCertificateInStore",
+  "tier": "race",
+  "why": "Function exported by crypt32.dll and documented in the certificate store reference."
+ },
+ {
+  "guess": "CryptBinaryToStringW",
+  "member": true,
+  "unsure": false,
+  "name": "CryptBinaryToStringW",
+  "tier": "race",
+  "why": "Function exported by crypt32.dll and documented for converting binary data to a string encoding."
+ }
+]

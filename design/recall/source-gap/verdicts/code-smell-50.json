@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Hard-coded Secret",
+  "member": true,
+  "unsure": false,
+  "name": "Hard-coded secret",
+  "tier": "leak",
+  "why": "A named security smell in Rahman et al.'s 'Seven Sins' paper on infrastructure-as-code scripts."
+ },
+ {
+  "guess": "Admin by Default",
+  "member": true,
+  "unsure": false,
+  "name": "Admin by default",
+  "tier": "race",
+  "why": "A named security smell in Rahman et al.'s 'Seven Sins' paper on infrastructure-as-code scripts."
+ },
+ {
+  "guess": "Empty Password",
+  "member": true,
+  "unsure": false,
+  "name": "Empty password",
+  "tier": "race",
+  "why": "A named security smell in Rahman et al.'s 'Seven Sins' paper on infrastructure-as-code scripts."
+ },
+ {
+  "guess": "Unrestricted IP Address",
+  "member": true,
+  "unsure": false,
+  "name": "Unrestricted IP address",
+  "tier": "race",
+  "why": "A named security smell in Rahman et al.'s 'Seven Sins' paper on infrastructure-as-code scripts."
+ },
+ {
+  "guess": "Suspicious Comment",
+  "member": true,
+  "unsure": false,
+  "name": "Suspicious comment",
+  "tier": "heisenbug",
+  "why": "A named security smell in Rahman et al.'s 'Seven Sins' paper on infrastructure-as-code scripts."
+ },
+ {
+  "guess": "Use of HTTP without TLS",
+  "member": true,
+  "unsure": false,
+  "name": "Use of HTTP without TLS",
+  "tier": "race",
+  "why": "A named security smell in Rahman et al.'s 'Seven Sins' paper on infrastructure-as-code scripts."
+ },
+ {
+  "guess": "Use of Weak Cryptography Algorithms",
+  "member": true,
+  "unsure": false,
+  "name": "Use of weak cryptography algorithms",
+  "tier": "race",
+  "why": "A named security smell in Rahman et al.'s 'Seven Sins' paper on infrastructure-as-code scripts."
+ },
+ {
+  "guess": "Incomplete Conditional",
+  "member": false,
+  "unsure": true,
+  "name": "Incomplete Conditional",
+  "tier": "heisenbug",
+  "why": "I cannot place this as a standard named smell in any catalogue I know."
+ },
+ {
+  "guess": "Misplaced Attribute",
+  "member": false,
+  "unsure": true,
+  "name": "Misplaced Attribute",
+  "tier": "heisenbug",
+  "why": "I cannot place this as a standard named smell in any catalogue I know."
+ },
+ {
+  "guess": "Does More Than It Says",
+  "member": false,
+  "unsure": true,
+  "name": "Does More Than It Says",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Says More Than It Does",
+  "member": false,
+  "unsure": true,
+  "name": "Says More Than It Does",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Get Method Does Not Return",
+  "member": false,
+  "unsure": true,
+  "name": "Get Method Does Not Return",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Is Returns More Than a Boolean",
+  "member": false,
+  "unsure": true,
+  "name": "Is Returns More Than a Boolean",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Set Method Returns",
+  "member": false,
+  "unsure": true,
+  "name": "Set Method Returns",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Not Answered Question",
+  "member": false,
+  "unsure": true,
+  "name": "Not Answered Question",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Says One But Contains Many",
+  "member": false,
+  "unsure": true,
+  "name": "Says One But Contains Many",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Method Name and Return Type Are Opposite",
+  "member": false,
+  "unsure": true,
+  "name": "Method Name and Return Type Are Opposite",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Name Suggests Boolean But Type Does Not",
+  "member": false,
+  "unsure": true,
+  "name": "Name Suggests Boolean But Type Does Not",
+  "tier": "heisenbug",
+  "why": "This method-naming smell is not one I can confidently trace to a named source."
+ },
+ {
+  "guess": "Redundant Assertion",
+  "member": true,
+  "unsure": false,
+  "name": "Redundant Assertion",
+  "tier": "race",
+  "why": "A named test smell in the Peruma et al. test smell catalogue (tsDetect)."
+ },
+ {
+  "guess": "The Liar",
+  "member": true,
+  "unsure": false,
+  "name": "The Liar",
+  "tier": "race",
+  "why": "A named test smell from Greiler et al.'s survey of test smells, for tests that claim more than they check."
+ },
+ {
+  "guess": "Excessive Setup",
+  "member": true,
+  "unsure": false,
+  "name": "Excessive Setup",
+  "tier": "race",
+  "why": "A named test smell for test fixtures that set up far more than the test needs."
+ },
+ {
+  "guess": "The Mockery",
+  "member": true,
+  "unsure": false,
+  "name": "The Mockery",
+  "tier": "heisenbug",
+  "why": "A named test smell from the Greiler et al. test smell catalogue, for tests that over-rely on mocks."
+ },
+ {
+  "guess": "The Local Hero",
+  "member": true,
+  "unsure": false,
+  "name": "The Local Hero",
+  "tier": "heisenbug",
+  "why": "A named test smell from the Greiler et al. test smell catalogue, for tests that depend on local environment setup."
+ },
+ {
+  "guess": "Functional Decomposition",
+  "member": true,
+  "unsure": false,
+  "name": "Functional Decomposition",
+  "tier": "race",
+  "why": "A named object-oriented anti-pattern in the AntiPatterns books and the Wikipedia list."
+ },
+ {
+  "guess": "Stovepipe Enterprise",
+  "member": true,
+  "unsure": false,
+  "name": "Stovepipe Enterprise",
+  "tier": "heisenbug",
+  "why": "A named architecture anti-pattern in the AntiPatterns books and the Wikipedia list."
+ }
+]

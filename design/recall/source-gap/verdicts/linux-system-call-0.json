@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "futex_wake",
+  "member": true,
+  "unsure": false,
+  "name": "futex_wake",
+  "tier": "race",
+  "why": "A separate Linux syscall since 5.16, documented in futex(2) alongside futex_wait and futex_requeue."
+ },
+ {
+  "guess": "futex_requeue",
+  "member": true,
+  "unsure": false,
+  "name": "futex_requeue",
+  "tier": "heisenbug",
+  "why": "A Linux syscall added in 5.16 and documented in futex(2)."
+ },
+ {
+  "guess": "map_shadow_stack",
+  "member": true,
+  "unsure": false,
+  "name": "map_shadow_stack",
+  "tier": "heisenbug",
+  "why": "A Linux syscall added in 6.6 for x86 shadow stacks, listed in the syscall table."
+ },
+ {
+  "guess": "lsm_get_self_attr",
+  "member": true,
+  "unsure": false,
+  "name": "lsm_get_self_attr",
+  "tier": "heisenbug",
+  "why": "A Linux syscall added in 6.8 for querying LSM attributes, documented in lsm(2)."
+ },
+ {
+  "guess": "lsm_list_modules",
+  "member": true,
+  "unsure": false,
+  "name": "lsm_list_modules",
+  "tier": "heisenbug",
+  "why": "A Linux syscall added in 6.8 that lists active LSM modules, documented in lsm(2)."
+ },
+ {
+  "guess": "getxattrat",
+  "member": true,
+  "unsure": false,
+  "name": "getxattrat",
+  "tier": "heisenbug",
+  "why": "A Linux syscall added in 6.13 as an *at-style extended attribute call, listed in the syscall table."
+ },
+ {
+  "guess": "osf_getsysinfo",
+  "member": true,
+  "unsure": false,
+  "name": "osf_getsysinfo",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "osf_setsysinfo",
+  "member": true,
+  "unsure": false,
+  "name": "osf_setsysinfo",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "osf_statfs",
+  "member": true,
+  "unsure": false,
+  "name": "osf_statfs",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "osf_getdirentries",
+  "member": true,
+  "unsure": false,
+  "name": "osf_getdirentries",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "osf_select",
+  "member": true,
+  "unsure": false,
+  "name": "osf_select",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "osf_mount",
+  "member": true,
+  "unsure": false,
+  "name": "osf_mount",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "osf_sigprocmask",
+  "member": true,
+  "unsure": false,
+  "name": "osf_sigprocmask",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "osf_utsname",
+  "member": true,
+  "unsure": false,
+  "name": "osf_utsname",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "swapcontext",
+  "member": false,
+  "unsure": false,
+  "name": "swapcontext",
+  "tier": "",
+  "why": "A glibc user-space function built on signal and context primitives, not a kernel syscall."
+ },
+ {
+  "guess": "multiplexer",
+  "member": false,
+  "unsure": false,
+  "name": "multiplexer",
+  "tier": "",
+  "why": "Not a syscall name; the old multiplexers were called ipc and socketcall."
+ },
+ {
+  "guess": "kern_features",
+  "member": false,
+  "unsure": true,
+  "name": "kern_features",
+  "tier": "heisenbug",
+  "why": "I believe a sparc-specific syscall of this name exists, but I cannot confirm it from memory."
+ },
+ {
+  "guess": "riscv_hwprobe",
+  "member": true,
+  "unsure": false,
+  "name": "riscv_hwprobe",
+  "tier": "heisenbug",
+  "why": "A RISC-V syscall added in 6.4 for probing hardware features."
+ },
+ {
+  "guess": "atomic_barrier",
+  "member": true,
+  "unsure": false,
+  "name": "atomic_barrier",
+  "tier": "heisenbug",
+  "why": "An m68k-specific syscall in the kernel syscall table."
+ },
+ {
+  "guess": "mseal",
+  "member": true,
+  "unsure": false,
+  "name": "mseal",
+  "tier": "heisenbug",
+  "why": "A Linux syscall added in 6.10 that seals memory mappings, listed in the syscall table."
+ },
+ {
+  "guess": "fchmodat2",
+  "member": true,
+  "unsure": false,
+  "name": "fchmodat2",
+  "tier": "race",
+  "why": "A Linux syscall added in 6.6 that extends fchmodat with a flags argument."
+ },
+ {
+  "guess": "setxattrat",
+  "member": true,
+  "unsure": false,
+  "name": "setxattrat",
+  "tier": "heisenbug",
+  "why": "A Linux syscall added in 6.13 as an *at-style extended attribute call, listed in the syscall table."
+ },
+ {
+  "guess": "osf_usleep_thread",
+  "member": true,
+  "unsure": false,
+  "name": "osf_usleep_thread",
+  "tier": "heisenbug",
+  "why": "An OSF/1 compatibility syscall in the Alpha syscall table."
+ },
+ {
+  "guess": "memory_ordering",
+  "member": false,
+  "unsure": false,
+  "name": "memory_ordering",
+  "tier": "",
+  "why": "A concept, not a syscall; memory ordering is handled by barriers and membarrier, which are different names."
+ },
+ {
+  "guess": "ulimit",
+  "member": false,
+  "unsure": false,
+  "name": "ulimit",
+  "tier": "",
+  "why": "A shell builtin that wraps getrlimit and setrlimit, not a syscall itself."
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Chronosphere",
+  "member": true,
+  "unsure": false,
+  "name": "Chronosphere",
+  "tier": "race",
+  "why": "Commercial cloud-native observability platform built on Prometheus-style metrics, traces and alerting."
+ },
+ {
+  "guess": "Circonus",
+  "member": true,
+  "unsure": false,
+  "name": "Circonus",
+  "tier": "heisenbug",
+  "why": "Commercial monitoring and analytics platform for infrastructure and application metrics."
+ },
+ {
+  "guess": "Librato",
+  "member": true,
+  "unsure": false,
+  "name": "Librato",
+  "tier": "heisenbug",
+  "why": "Hosted metrics and monitoring service, later part of SolarWinds."
+ },
+ {
+  "guess": "VictoriaMetrics",
+  "member": true,
+  "unsure": false,
+  "name": "VictoriaMetrics",
+  "tier": "leak",
+  "why": "Open-source time-series monitoring system with its own ingestion, storage and alerting components."
+ },
+ {
+  "guess": "Thanos",
+  "member": true,
+  "unsure": false,
+  "name": "Thanos",
+  "tier": "leak",
+  "why": "Open-source long-term storage and high-availability system for Prometheus, named as a system in its own right."
+ },
+ {
+  "guess": "Cortex",
+  "member": true,
+  "unsure": false,
+  "name": "Cortex",
+  "tier": "heisenbug",
+  "why": "CNCF project providing horizontally scalable, multi-tenant long-term storage for Prometheus metrics."
+ },
+ {
+  "guess": "Grafana Mimir",
+  "member": true,
+  "unsure": false,
+  "name": "Grafana Mimir",
+  "tier": "heisenbug",
+  "why": "Open-source scalable metrics backend from Grafana Labs, successor to Cortex."
+ },
+ {
+  "guess": "Grafana Tempo",
+  "member": true,
+  "unsure": false,
+  "name": "Grafana Tempo",
+  "tier": "heisenbug",
+  "why": "Open-source distributed tracing backend from Grafana Labs."
+ },
+ {
+  "guess": "SigNoz",
+  "member": true,
+  "unsure": false,
+  "name": "SigNoz",
+  "tier": "heisenbug",
+  "why": "Open-source observability platform covering metrics, traces and logs."
+ },
+ {
+  "guess": "Pixie",
+  "member": true,
+  "unsure": false,
+  "name": "Pixie",
+  "tier": "heisenbug",
+  "why": "Open-source Kubernetes observability platform in the CNCF, originally from New Relic/Pixie Labs."
+ },
+ {
+  "guess": "Coroot",
+  "member": true,
+  "unsure": false,
+  "name": "Coroot",
+  "tier": "heisenbug",
+  "why": "Open-source observability tool that monitors services and containers with metrics, logs and traces."
+ },
+ {
+  "guess": "OpenObserve",
+  "member": true,
+  "unsure": false,
+  "name": "OpenObserve",
+  "tier": "heisenbug",
+  "why": "Open-source observability platform for logs, metrics and traces."
+ },
+ {
+  "guess": "Application Insights",
+  "member": true,
+  "unsure": false,
+  "name": "Application Insights",
+  "tier": "race",
+  "why": "Microsoft Azure application performance monitoring service, part of Azure Monitor."
+ },
+ {
+  "guess": "AWS X-Ray",
+  "member": true,
+  "unsure": false,
+  "name": "AWS X-Ray",
+  "tier": "race",
+  "why": "Amazon's distributed tracing service for analysing and monitoring applications."
+ },
+ {
+  "guess": "Google Cloud Trace",
+  "member": true,
+  "unsure": false,
+  "name": "Google Cloud Trace",
+  "tier": "race",
+  "why": "Google Cloud's distributed tracing service for latency monitoring."
+ },
+ {
+  "guess": "Alibaba CloudMonitor",
+  "member": true,
+  "unsure": false,
+  "name": "Alibaba CloudMonitor",
+  "tier": "heisenbug",
+  "why": "Alibaba Cloud's monitoring service for resources and applications."
+ },
+ {
+  "guess": "OCI Monitoring",
+  "member": true,
+  "unsure": false,
+  "name": "OCI Monitoring",
+  "tier": "heisenbug",
+  "why": "Oracle Cloud Infrastructure's metrics and alarm monitoring service."
+ },
+ {
+  "guess": "Site24x7",
+  "member": true,
+  "unsure": false,
+  "name": "Site24x7",
+  "tier": "race",
+  "why": "Zoho's SaaS monitoring suite for servers, websites, networks and applications."
+ },
+ {
+  "guess": "CA Unicenter",
+  "member": true,
+  "unsure": false,
+  "name": "CA Unicenter",
+  "tier": "heisenbug",
+  "why": "Historical enterprise systems-management suite from Computer Associates, still named by experts."
+ },
+ {
+  "guess": "BMC Patrol",
+  "member": true,
+  "unsure": false,
+  "name": "BMC PATROL",
+  "tier": "heisenbug",
+  "why": "BMC's enterprise infrastructure and application monitoring product."
+ },
+ {
+  "guess": "NetIQ AppManager",
+  "member": true,
+  "unsure": false,
+  "name": "NetIQ AppManager",
+  "tier": "heisenbug",
+  "why": "NetIQ's application and server monitoring product."
+ },
+ {
+  "guess": "Freshping",
+  "member": true,
+  "unsure": false,
+  "name": "Freshping",
+  "tier": "heisenbug",
+  "why": "Freshworks' uptime and website monitoring service."
+ },
+ {
+  "guess": "Rollbar",
+  "member": true,
+  "unsure": false,
+  "name": "Rollbar",
+  "tier": "race",
+  "why": "Error-tracking and monitoring service, comparable to Sentry, which the scope lists."
+ },
+ {
+  "guess": "Raygun",
+  "member": true,
+  "unsure": false,
+  "name": "Raygun",
+  "tier": "heisenbug",
+  "why": "Commercial application performance and error monitoring platform."
+ },
+ {
+  "guess": "Airbrake",
+  "member": true,
+  "unsure": false,
+  "name": "Airbrake",
+  "tier": "race",
+  "why": "Error monitoring service for tracking application exceptions."
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Terrascan",
+  "member": true,
+  "unsure": false,
+  "name": "Terrascan",
+  "tier": "race",
+  "why": "Static security scanner for infrastructure-as-code files such as Terraform, Kubernetes and Helm, by Tenable."
+ },
+ {
+  "guess": "Periphery",
+  "member": true,
+  "unsure": false,
+  "name": "Periphery",
+  "tier": "race",
+  "why": "Static analyser for Swift projects that finds unused declarations, by peripheryapp."
+ },
+ {
+  "guess": "Tailor",
+  "member": true,
+  "unsure": false,
+  "name": "Tailor",
+  "tier": "heisenbug",
+  "why": "Static analyser and linter for Swift source, from Sleekbyte."
+ },
+ {
+  "guess": "Mythril",
+  "member": true,
+  "unsure": false,
+  "name": "Mythril",
+  "tier": "race",
+  "why": "Security analyser for Ethereum smart contracts that uses symbolic execution on bytecode without running it."
+ },
+ {
+  "guess": "Securify",
+  "member": true,
+  "unsure": false,
+  "name": "Securify",
+  "tier": "heisenbug",
+  "why": "Static security analyser for Ethereum smart contracts from ETH Zurich (Tsankov et al., 2018)."
+ },
+ {
+  "guess": "Oyente",
+  "member": true,
+  "unsure": false,
+  "name": "Oyente",
+  "tier": "race",
+  "why": "Symbolic-execution analyser for Ethereum smart contracts, from Luu et al. (2016)."
+ },
+ {
+  "guess": "SmartCheck",
+  "member": true,
+  "unsure": false,
+  "name": "SmartCheck",
+  "tier": "heisenbug",
+  "why": "Static analysis tool for Solidity smart contracts (Tikhomirov et al., 2018)."
+ },
+ {
+  "guess": "Aderyn",
+  "member": true,
+  "unsure": false,
+  "name": "Aderyn",
+  "tier": "heisenbug",
+  "why": "Rust-based static analyser for Solidity smart contracts, by Cyfrin."
+ },
+ {
+  "guess": "Ultimate Automizer",
+  "member": true,
+  "unsure": false,
+  "name": "Ultimate Automizer",
+  "tier": "heisenbug",
+  "why": "Software verifier for C programs in the Ultimate tool suite from the University of Freiburg."
+ },
+ {
+  "guess": "MIRAI",
+  "member": true,
+  "unsure": false,
+  "name": "MIRAI",
+  "tier": "heisenbug",
+  "why": "Abstract-interpretation static analyser for Rust from Facebook (Meta)."
+ },
+ {
+  "guess": "SMACK",
+  "member": true,
+  "unsure": false,
+  "name": "SMACK",
+  "tier": "heisenbug",
+  "why": "Software verifier that checks LLVM-based programs, built on the Boogie verifier."
+ },
+ {
+  "guess": "2LS",
+  "member": true,
+  "unsure": false,
+  "name": "2LS",
+  "tier": "heisenbug",
+  "why": "Static verifier for C programs using abstract interpretation and k-induction, from Kroening's group."
+ },
+ {
+  "guess": "SeaHorn",
+  "member": true,
+  "unsure": false,
+  "name": "SeaHorn",
+  "tier": "heisenbug",
+  "why": "LLVM-based verification framework for C programs that uses Horn-clause solving."
+ },
+ {
+  "guess": "Amandroid",
+  "member": true,
+  "unsure": false,
+  "name": "Amandroid",
+  "tier": "race",
+  "why": "Static data-flow and taint analysis framework for Android apps (Wei et al., 2014)."
+ },
+ {
+  "guess": "MobSF",
+  "member": true,
+  "unsure": false,
+  "name": "MobSF",
+  "tier": "race",
+  "why": "Mobile Security Framework, which performs static analysis of Android and iOS app binaries."
+ },
+ {
+  "guess": "QARK",
+  "member": true,
+  "unsure": false,
+  "name": "QARK",
+  "tier": "heisenbug",
+  "why": "Quick Android Review Kit, a static analyser for Android app vulnerabilities, from LinkedIn."
+ },
+ {
+  "guess": "Androguard",
+  "member": true,
+  "unsure": false,
+  "name": "Androguard",
+  "tier": "race",
+  "why": "Python toolkit for static analysis and reverse engineering of Android apps."
+ },
+ {
+  "guess": "AndroBugs",
+  "member": true,
+  "unsure": false,
+  "name": "AndroBugs",
+  "tier": "heisenbug",
+  "why": "Static vulnerability analysis framework for Android APKs."
+ },
+ {
+  "guess": "DroidSafe",
+  "member": true,
+  "unsure": false,
+  "name": "DroidSafe",
+  "tier": "heisenbug",
+  "why": "Static information-flow analyser for Android apps from MIT (Gordon et al., 2015)."
+ },
+ {
+  "guess": "IccTA",
+  "member": true,
+  "unsure": false,
+  "name": "IccTA",
+  "tier": "heisenbug",
+  "why": "Static taint analyser for inter-component communication in Android apps (Li et al.)."
+ },
+ {
+  "guess": "Mariana Trench",
+  "member": true,
+  "unsure": false,
+  "name": "Mariana Trench",
+  "tier": "heisenbug",
+  "why": "Static taint-analysis tool for Android and Java bytecode, from Meta."
+ },
+ {
+  "guess": "Ethlint",
+  "member": true,
+  "unsure": false,
+  "name": "Ethlint",
+  "tier": "heisenbug",
+  "why": "Solidity linter for Ethereum smart contracts, formerly Solium, from ConsenSys."
+ },
+ {
+  "guess": "MadMax",
+  "member": true,
+  "unsure": false,
+  "name": "MadMax",
+  "tier": "heisenbug",
+  "why": "Static analyser for Ethereum EVM bytecode that detects gas-related issues (Grech et al., 2018)."
+ },
+ {
+  "guess": "Vandal",
+  "member": true,
+  "unsure": false,
+  "name": "Vandal",
+  "tier": "heisenbug",
+  "why": "Static analysis framework for Ethereum EVM bytecode (Brent et al., 2018)."
+ },
+ {
+  "guess": "NilAway",
+  "member": true,
+  "unsure": false,
+  "name": "NilAway",
+  "tier": "race",
+  "why": "Static nil-panic analyser for Go, from Uber."
+ }
+]

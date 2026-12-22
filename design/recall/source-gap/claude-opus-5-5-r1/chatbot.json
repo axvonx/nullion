@@ -1,0 +1,523 @@
+{
+ "cid": "chatbot",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Non-US voice assistants",
+   "why": "Category:Chatbots and F-Droid's AI Chat apps cover text bots, while phone and speaker assistants are filed under virtual assistants, and regional products from Russia, China, Korea and Japan are missing from both.",
+   "answers": [
+    {
+     "name": "Alice",
+     "aliases": [
+      "Yandex Alice",
+      "Алиса"
+     ]
+    },
+    {
+     "name": "Clova",
+     "aliases": [
+      "Naver Clova",
+      "LINE Clova"
+     ]
+    },
+    {
+     "name": "Xiao AI",
+     "aliases": [
+      "Xiaoai",
+      "XiaoAi",
+      "Xiao Ai Tongxue"
+     ]
+    },
+    {
+     "name": "Celia",
+     "aliases": [
+      "Huawei Celia",
+      "Xiaoyi"
+     ]
+    },
+    {
+     "name": "Tmall Genie",
+     "aliases": [
+      "AliGenie"
+     ]
+    },
+    {
+     "name": "Bixby",
+     "aliases": [
+      "S Voice",
+      "Samsung Bixby"
+     ]
+    },
+    {
+     "name": "Viv",
+     "aliases": [
+      "Viv Labs"
+     ]
+    },
+    {
+     "name": "Hound",
+     "aliases": [
+      "SoundHound Hound"
+     ]
+    },
+    {
+     "name": "Mycroft",
+     "aliases": [
+      "Mycroft AI"
+     ]
+    },
+    {
+     "name": "Braina",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "path": "",
+     "why": "enumerates voice assistant products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_assistant",
+     "path": "",
+     "why": "comparison and list of assistants by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese and other non-English LLM chat assistants",
+   "why": "The English wiki category and F-Droid lag behind regional LLM products, which ship as closed apps in China, Russia and Korea.",
+   "answers": [
+    {
+     "name": "Ernie Bot",
+     "aliases": [
+      "Wenxin Yiyan",
+      "Yiyan",
+      "ERNIE"
+     ]
+    },
+    {
+     "name": "Tongyi Qianwen",
+     "aliases": [
+      "Qwen Chat",
+      "Tongyi"
+     ]
+    },
+    {
+     "name": "Doubao",
+     "aliases": []
+    },
+    {
+     "name": "Kimi",
+     "aliases": [
+      "Kimi Chat",
+      "Moonshot Kimi"
+     ]
+    },
+    {
+     "name": "DeepSeek",
+     "aliases": [
+      "DeepSeek Chat"
+     ]
+    },
+    {
+     "name": "Yuanbao",
+     "aliases": [
+      "Tencent Yuanbao",
+      "Hunyuan"
+     ]
+    },
+    {
+     "name": "SparkDesk",
+     "aliases": [
+      "iFlytek Spark",
+      "Xinghuo"
+     ]
+    },
+    {
+     "name": "ChatGLM",
+     "aliases": [
+      "Zhipu Qingyan",
+      "GLM"
+     ]
+    },
+    {
+     "name": "GigaChat",
+     "aliases": [
+      "Sber GigaChat"
+     ]
+    },
+    {
+     "name": "Clova X",
+     "aliases": [
+      "HyperCLOVA X"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_chatbots",
+     "path": "",
+     "why": "lists chatbots by vendor and region"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_large_language_models",
+     "path": "",
+     "why": "maps models to their chat products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Large language models",
+     "path": "",
+     "why": "product pages filed under their model"
+    }
+   ]
+  },
+  {
+   "kind": "Recent LLM chat products and companions",
+   "why": "Products launched since 2023 are often missing from the wiki category, and their apps are proprietary, so F-Droid does not carry them.",
+   "answers": [
+    {
+     "name": "Grok",
+     "aliases": [
+      "xAI Grok"
+     ]
+    },
+    {
+     "name": "Le Chat",
+     "aliases": [
+      "Mistral Le Chat"
+     ]
+    },
+    {
+     "name": "Pi",
+     "aliases": [
+      "Inflection Pi"
+     ]
+    },
+    {
+     "name": "Character.AI",
+     "aliases": [
+      "Character AI",
+      "c.ai"
+     ]
+    },
+    {
+     "name": "HuggingChat",
+     "aliases": [
+      "Hugging Chat"
+     ]
+    },
+    {
+     "name": "Perplexity",
+     "aliases": [
+      "Perplexity AI"
+     ]
+    },
+    {
+     "name": "Poe",
+     "aliases": [
+      "Quora Poe"
+     ]
+    },
+    {
+     "name": "Nomi",
+     "aliases": [
+      "Nomi AI"
+     ]
+    },
+    {
+     "name": "Kindroid",
+     "aliases": []
+    },
+    {
+     "name": "Chai",
+     "aliases": [
+      "Chai AI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_chatbots",
+     "path": "",
+     "why": "includes recent LLM chat products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chatbots",
+     "path": "",
+     "why": "recheck subcategories for recent products"
+    }
+   ]
+  },
+  {
+   "kind": "Loebner-era hobbyist chatbots",
+   "why": "Many contest-winning bots of the 1990s and 2000s have no article of their own, so they appear only in contest results.",
+   "answers": [
+    {
+     "name": "Eugene Goostman",
+     "aliases": [
+      "Goostman"
+     ]
+    },
+    {
+     "name": "MegaHAL",
+     "aliases": []
+    },
+    {
+     "name": "Elbot",
+     "aliases": []
+    },
+    {
+     "name": "Albert One",
+     "aliases": []
+    },
+    {
+     "name": "Rose",
+     "aliases": [
+      "Bruce Wilcox Rose"
+     ]
+    },
+    {
+     "name": "Suzette",
+     "aliases": []
+    },
+    {
+     "name": "Julia",
+     "aliases": [
+      "Mauldin Julia"
+     ]
+    },
+    {
+     "name": "Chip Vivant",
+     "aliases": []
+    },
+    {
+     "name": "Jabberwock",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Loebner_Prize",
+     "path": "",
+     "why": "winners table names each bot"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Turing_test",
+     "path": "",
+     "why": "names bots used in Turing test trials"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise and brand virtual agents",
+   "why": "Named customer-service agents are corporate features without their own apps or articles, so neither the category nor F-Droid lists them.",
+   "answers": [
+    {
+     "name": "Erica",
+     "aliases": [
+      "Bank of America Erica"
+     ]
+    },
+    {
+     "name": "Eno",
+     "aliases": [
+      "Capital One Eno"
+     ]
+    },
+    {
+     "name": "Amelia",
+     "aliases": [
+      "IPsoft Amelia"
+     ]
+    },
+    {
+     "name": "Nina",
+     "aliases": [
+      "Nuance Nina"
+     ]
+    },
+    {
+     "name": "Ask Anna",
+     "aliases": [
+      "IKEA Anna"
+     ]
+    },
+    {
+     "name": "Sgt. Star",
+     "aliases": [
+      "SGT STAR",
+      "Sergeant Star"
+     ]
+    },
+    {
+     "name": "Jenn",
+     "aliases": [
+      "Ask Jenn",
+      "Alaska Airlines Jenn"
+     ]
+    },
+    {
+     "name": "Watson Assistant",
+     "aliases": [
+      "IBM Watson Assistant",
+      "watsonx Assistant"
+     ]
+    },
+    {
+     "name": "Agentforce",
+     "aliases": [
+      "Einstein Copilot",
+      "Salesforce Einstein Copilot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_assistant",
+     "path": "",
+     "why": "mentions named enterprise agents"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "path": "",
+     "why": "includes enterprise assistant pages"
+    }
+   ]
+  },
+  {
+   "kind": "Conversational coding assistants and agents",
+   "why": "Developer-tool assistants live in IDEs and CLIs, so they are neither in the chatbot category nor among F-Droid's AI Chat apps.",
+   "answers": [
+    {
+     "name": "GitHub Copilot",
+     "aliases": [
+      "Copilot Chat"
+     ]
+    },
+    {
+     "name": "Claude Code",
+     "aliases": []
+    },
+    {
+     "name": "Codex CLI",
+     "aliases": [
+      "OpenAI Codex"
+     ]
+    },
+    {
+     "name": "Amazon Q",
+     "aliases": [
+      "Amazon Q Developer",
+      "CodeWhisperer"
+     ]
+    },
+    {
+     "name": "Gemini Code Assist",
+     "aliases": [
+      "Duet AI"
+     ]
+    },
+    {
+     "name": "Devin",
+     "aliases": [
+      "Cognition Devin"
+     ]
+    },
+    {
+     "name": "Aider",
+     "aliases": []
+    },
+    {
+     "name": "Cline",
+     "aliases": [
+      "Claude Dev"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "e2b-dev/awesome-ai-agents",
+     "path": "README.md",
+     "why": "enumerates coding agents"
+    }
+   ]
+  },
+  {
+   "kind": "Research dialogue systems",
+   "why": "Lab systems are described in papers, so few of them are in the chatbot category and none are apps.",
+   "answers": [
+    {
+     "name": "Meena",
+     "aliases": []
+    },
+    {
+     "name": "BlenderBot",
+     "aliases": [
+      "Blender"
+     ]
+    },
+    {
+     "name": "Sparrow",
+     "aliases": [
+      "DeepMind Sparrow"
+     ]
+    },
+    {
+     "name": "LaMDA",
+     "aliases": []
+    },
+    {
+     "name": "SHRDLU",
+     "aliases": []
+    },
+    {
+     "name": "GUS",
+     "aliases": [
+      "Genial Understander System"
+     ]
+    },
+    {
+     "name": "JUPITER",
+     "aliases": [
+      "MIT Jupiter"
+     ]
+    },
+    {
+     "name": "XiaoIce",
+     "aliases": [
+      "Xiaoice",
+      "Rinna"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dialogue_system",
+     "path": "",
+     "why": "history section names systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Chatbot",
+     "path": "",
+     "why": "history lists research bots"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+[
+ {
+  "guess": "Perfetto",
+  "member": true,
+  "unsure": false,
+  "name": "Perfetto",
+  "tier": "race",
+  "why": "Google's open tracing and profiling suite, with CPU sampling and heap profiling on Android and Linux."
+ },
+ {
+  "guess": "Simpleperf",
+  "member": true,
+  "unsure": false,
+  "name": "Simpleperf",
+  "tier": "race",
+  "why": "Android's native CPU profiler, shipped in the NDK and AOSP."
+ },
+ {
+  "guess": "Android Studio Profiler",
+  "member": true,
+  "unsure": false,
+  "name": "Android Studio Profiler",
+  "tier": "npe",
+  "why": "Named built-in profiler in Android Studio that measures CPU, memory, and network use."
+ },
+ {
+  "guess": "tracemalloc",
+  "member": true,
+  "unsure": false,
+  "name": "tracemalloc",
+  "tier": "leak",
+  "why": "Python standard-library module that traces memory allocations and their origins."
+ },
+ {
+  "guess": "memory_profiler",
+  "member": true,
+  "unsure": false,
+  "name": "memory_profiler",
+  "tier": "race",
+  "why": "Named Python package that profiles line-by-line memory usage."
+ },
+ {
+  "guess": "Clinic.js",
+  "member": true,
+  "unsure": false,
+  "name": "Clinic.js",
+  "tier": "race",
+  "why": "Named Node.js profiling suite from NearForm that includes CPU and heap profiling."
+ },
+ {
+  "guess": "NVIDIA Nsight Systems",
+  "member": true,
+  "unsure": false,
+  "name": "NVIDIA Nsight Systems",
+  "tier": "race",
+  "why": "Named NVIDIA system-wide performance profiler for CPU and GPU activity."
+ },
+ {
+  "guess": "NVIDIA Nsight Graphics",
+  "member": true,
+  "unsure": false,
+  "name": "NVIDIA Nsight Graphics",
+  "tier": "heisenbug",
+  "why": "Named NVIDIA graphics debugger and profiler that measures GPU frame timing and performance."
+ },
+ {
+  "guess": "Snapdragon Profiler",
+  "member": true,
+  "unsure": false,
+  "name": "Snapdragon Profiler",
+  "tier": "heisenbug",
+  "why": "Named Qualcomm profiler for CPU, GPU, and power on Snapdragon devices."
+ },
+ {
+  "guess": "Eclipse Memory Analyzer",
+  "member": true,
+  "unsure": false,
+  "name": "Eclipse Memory Analyzer",
+  "tier": "leak",
+  "why": "Named heap dump analyzer (MAT) that reports where memory is retained."
+ },
+ {
+  "guess": "SciTech .NET Memory Profiler",
+  "member": true,
+  "unsure": false,
+  "name": "SciTech .NET Memory Profiler",
+  "tier": "leak",
+  "why": "Named commercial memory profiler for .NET applications."
+ },
+ {
+  "guess": "Google Cloud Profiler",
+  "member": true,
+  "unsure": false,
+  "name": "Google Cloud Profiler",
+  "tier": "race",
+  "why": "Named Google continuous production profiler for CPU and heap."
+ },
+ {
+  "guess": "Amazon CodeGuru Profiler",
+  "member": true,
+  "unsure": false,
+  "name": "Amazon CodeGuru Profiler",
+  "tier": "race",
+  "why": "Named AWS service that continuously profiles application CPU and latency."
+ },
+ {
+  "guess": "Prodfiler",
+  "member": true,
+  "unsure": false,
+  "name": "Prodfiler",
+  "tier": "heisenbug",
+  "why": "Named continuous whole-system profiler from Intel-era Prodfiler, later Elastic Universal Profiling."
+ },
+ {
+  "guess": "gProfiler",
+  "member": true,
+  "unsure": false,
+  "name": "gProfiler",
+  "tier": "heisenbug",
+  "why": "Named open-source continuous profiler from Granulate for production fleets."
+ },
+ {
+  "guess": "Strobelight",
+  "member": true,
+  "unsure": false,
+  "name": "Strobelight",
+  "tier": "heisenbug",
+  "why": "Named Meta profiling infrastructure built on eBPF and perf, later open-sourced."
+ },
+ {
+  "guess": "RAD Telemetry",
+  "member": false,
+  "unsure": true,
+  "name": "RAD Telemetry",
+  "tier": "heisenbug",
+  "why": "Not recognised as a profiler; needs reviewer check against sources."
+ },
+ {
+  "guess": "Coz",
+  "member": true,
+  "unsure": false,
+  "name": "Coz",
+  "tier": "heisenbug",
+  "why": "Named causal profiler from UMass Amherst that measures how speedups affect throughput."
+ },
+ {
+  "guess": "QPT",
+  "member": true,
+  "unsure": false,
+  "name": "QPT",
+  "tier": "heisenbug",
+  "why": "Named historical Quick Profiling and Tracing tool from James Larus's Wisconsin group."
+ },
+ {
+  "guess": "Paradyn",
+  "member": true,
+  "unsure": false,
+  "name": "Paradyn",
+  "tier": "heisenbug",
+  "why": "Named University of Wisconsin performance tool for dynamic profiling of running programs."
+ },
+ {
+  "guess": "DJXPerf",
+  "member": true,
+  "unsure": false,
+  "name": "DJXPerf",
+  "tier": "heisenbug",
+  "why": "Named Java profiler for object-level memory locality from a published research tool."
+ },
+ {
+  "guess": "Whodunit",
+  "member": true,
+  "unsure": false,
+  "name": "Whodunit",
+  "tier": "heisenbug",
+  "why": "Named transactional profiler for multi-tier applications from the research literature."
+ },
+ {
+  "guess": "AlgoProf",
+  "member": true,
+  "unsure": false,
+  "name": "AlgoProf",
+  "tier": "heisenbug",
+  "why": "Named algorithmic profiler from the research literature that infers input-dependent complexity."
+ }
+]

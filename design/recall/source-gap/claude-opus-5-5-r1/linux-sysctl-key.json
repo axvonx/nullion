@@ -1,0 +1,552 @@
+{
+ "cid": "linux-sysctl-key",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "IPv4 TCP/IP stack keys outside the harvest heads",
+   "why": "The plan's heads (forward, syncookies, fastopen, max, limit) only catch a few net.ipv4 keys, so the many tcp_* and ip_* tunables with other suffixes are missed.",
+   "answers": [
+    {
+     "name": "net.ipv4.tcp_congestion_control",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_congestion_control",
+      "tcp_congestion_control"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_keepalive_time",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_keepalive_time",
+      "tcp_keepalive_time"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_tw_reuse",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_tw_reuse",
+      "tcp_tw_reuse"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_fin_timeout",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_fin_timeout",
+      "tcp_fin_timeout"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_timestamps",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_timestamps",
+      "tcp_timestamps"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_window_scaling",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_window_scaling",
+      "tcp_window_scaling"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_mtu_probing",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_mtu_probing",
+      "tcp_mtu_probing"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_slow_start_after_idle",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_slow_start_after_idle",
+      "tcp_slow_start_after_idle"
+     ]
+    },
+    {
+     "name": "net.ipv4.ip_local_port_range",
+     "aliases": [
+      "/proc/sys/net/ipv4/ip_local_port_range",
+      "ip_local_port_range"
+     ]
+    },
+    {
+     "name": "net.ipv4.tcp_ecn",
+     "aliases": [
+      "/proc/sys/net/ipv4/tcp_ecn",
+      "tcp_ecn"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/networking/ip-sysctl.rst",
+     "path": "",
+     "why": "Canonical list of every net.ipv4 key"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux-admin-guide/sysctl/net.rst",
+     "path": "",
+     "why": "Admin-guide index of the net subtree"
+    }
+   ]
+  },
+  {
+   "kind": "Kernel hardening and security keys",
+   "why": "Keys such as dmesg_restrict and kptr_restrict end in restrict, paranoid or disabled, none of which is a harvest head.",
+   "answers": [
+    {
+     "name": "kernel.dmesg_restrict",
+     "aliases": [
+      "/proc/sys/kernel/dmesg_restrict",
+      "dmesg_restrict"
+     ]
+    },
+    {
+     "name": "kernel.kptr_restrict",
+     "aliases": [
+      "/proc/sys/kernel/kptr_restrict",
+      "kptr_restrict"
+     ]
+    },
+    {
+     "name": "kernel.perf_event_paranoid",
+     "aliases": [
+      "/proc/sys/kernel/perf_event_paranoid",
+      "perf_event_paranoid"
+     ]
+    },
+    {
+     "name": "kernel.unprivileged_bpf_disabled",
+     "aliases": [
+      "/proc/sys/kernel/unprivileged_bpf_disabled",
+      "unprivileged_bpf_disabled"
+     ]
+    },
+    {
+     "name": "kernel.kexec_load_disabled",
+     "aliases": [
+      "/proc/sys/kernel/kexec_load_disabled",
+      "kexec_load_disabled"
+     ]
+    },
+    {
+     "name": "kernel.modules_disabled",
+     "aliases": [
+      "/proc/sys/kernel/modules_disabled",
+      "modules_disabled"
+     ]
+    },
+    {
+     "name": "kernel.io_uring_disabled",
+     "aliases": [
+      "/proc/sys/kernel/io_uring_disabled",
+      "io_uring_disabled"
+     ]
+    },
+    {
+     "name": "kernel.core_pattern",
+     "aliases": [
+      "/proc/sys/kernel/core_pattern",
+      "core_pattern"
+     ]
+    },
+    {
+     "name": "kernel.core_uses_pid",
+     "aliases": [
+      "/proc/sys/kernel/core_uses_pid",
+      "core_uses_pid"
+     ]
+    },
+    {
+     "name": "kernel.printk",
+     "aliases": [
+      "/proc/sys/kernel/printk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/admin-guide/sysctl/kernel.rst",
+     "path": "",
+     "why": "Documents every kernel.* key"
+    }
+   ]
+  },
+  {
+   "kind": "Connection-tracking keys (net.netfilter)",
+   "why": "The netfilter subtree is documented in its own networking file, and its nf_conntrack_* names mostly end in timeout, buckets or acct, not the harvest heads.",
+   "answers": [
+    {
+     "name": "net.netfilter.nf_conntrack_tcp_timeout_established",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_tcp_timeout_established",
+      "nf_conntrack_tcp_timeout_established"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_buckets",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_buckets",
+      "nf_conntrack_buckets"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_acct",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_acct",
+      "nf_conntrack_acct"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_helper",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_helper",
+      "nf_conntrack_helper"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_checksum",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_checksum",
+      "nf_conntrack_checksum"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_tcp_loose",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_tcp_loose",
+      "nf_conntrack_tcp_loose"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_timestamp",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_timestamp",
+      "nf_conntrack_timestamp"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_log_invalid",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_log_invalid",
+      "nf_conntrack_log_invalid"
+     ]
+    },
+    {
+     "name": "net.netfilter.nf_conntrack_events",
+     "aliases": [
+      "/proc/sys/net/netfilter/nf_conntrack_events",
+      "nf_conntrack_events"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/networking/nf_conntrack-sysctl.rst",
+     "path": "",
+     "why": "Lists all net.netfilter conntrack keys"
+    }
+   ]
+  },
+  {
+   "kind": "Memory-management keys outside the heads",
+   "why": "Apart from swappiness, ratio and max, vm keys end in other words (caches, pressure, mode, cluster), so the head-driven harvest skips them.",
+   "answers": [
+    {
+     "name": "vm.drop_caches",
+     "aliases": [
+      "/proc/sys/vm/drop_caches",
+      "drop_caches"
+     ]
+    },
+    {
+     "name": "vm.vfs_cache_pressure",
+     "aliases": [
+      "/proc/sys/vm/vfs_cache_pressure",
+      "vfs_cache_pressure"
+     ]
+    },
+    {
+     "name": "vm.zone_reclaim_mode",
+     "aliases": [
+      "/proc/sys/vm/zone_reclaim_mode",
+      "zone_reclaim_mode"
+     ]
+    },
+    {
+     "name": "vm.page-cluster",
+     "aliases": [
+      "/proc/sys/vm/page-cluster",
+      "page-cluster"
+     ]
+    },
+    {
+     "name": "vm.oom_kill_allocating_task",
+     "aliases": [
+      "/proc/sys/vm/oom_kill_allocating_task",
+      "oom_kill_allocating_task"
+     ]
+    },
+    {
+     "name": "vm.compaction_proactiveness",
+     "aliases": [
+      "/proc/sys/vm/compaction_proactiveness",
+      "compaction_proactiveness"
+     ]
+    },
+    {
+     "name": "vm.watermark_scale_factor",
+     "aliases": [
+      "/proc/sys/vm/watermark_scale_factor",
+      "watermark_scale_factor"
+     ]
+    },
+    {
+     "name": "vm.laptop_mode",
+     "aliases": [
+      "/proc/sys/vm/laptop_mode",
+      "laptop_mode"
+     ]
+    },
+    {
+     "name": "vm.nr_hugepages",
+     "aliases": [
+      "/proc/sys/vm/nr_hugepages",
+      "nr_hugepages"
+     ]
+    },
+    {
+     "name": "vm.overcommit_kbytes",
+     "aliases": [
+      "/proc/sys/vm/overcommit_kbytes",
+      "overcommit_kbytes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/admin-guide/sysctl/vm.rst",
+     "path": "",
+     "why": "Documents every vm.* key"
+    }
+   ]
+  },
+  {
+   "kind": "IPv6 stack keys",
+   "why": "The harvest heads are IPv4-centred, so net.ipv6 keys, which are documented in the second half of ip-sysctl, get no hits.",
+   "answers": [
+    {
+     "name": "net.ipv6.bindv6only",
+     "aliases": [
+      "/proc/sys/net/ipv6/bindv6only",
+      "bindv6only"
+     ]
+    },
+    {
+     "name": "net.ipv6.ip_nonlocal_bind",
+     "aliases": [
+      "/proc/sys/net/ipv6/ip_nonlocal_bind"
+     ]
+    },
+    {
+     "name": "net.ipv6.flowlabel_consistency",
+     "aliases": [
+      "/proc/sys/net/ipv6/flowlabel_consistency"
+     ]
+    },
+    {
+     "name": "net.ipv6.auto_flowlabels",
+     "aliases": [
+      "/proc/sys/net/ipv6/auto_flowlabels"
+     ]
+    },
+    {
+     "name": "net.ipv6.icmp.ratelimit",
+     "aliases": [
+      "/proc/sys/net/ipv6/icmp/ratelimit"
+     ]
+    },
+    {
+     "name": "net.ipv6.fib_multipath_hash_policy",
+     "aliases": [
+      "/proc/sys/net/ipv6/fib_multipath_hash_policy"
+     ]
+    },
+    {
+     "name": "net.ipv6.anycast_src_echo_reply",
+     "aliases": [
+      "/proc/sys/net/ipv6/anycast_src_echo_reply"
+     ]
+    },
+    {
+     "name": "net.ipv6.idgen_retries",
+     "aliases": [
+      "/proc/sys/net/ipv6/idgen_retries"
+     ]
+    },
+    {
+     "name": "net.ipv6.seg6_flowlabel",
+     "aliases": [
+      "/proc/sys/net/ipv6/seg6_flowlabel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/networking/ip-sysctl.rst",
+     "path": "",
+     "why": "Has the full IPv6 section of net.ipv6 keys"
+    }
+   ]
+  },
+  {
+   "kind": "Filesystem keys outside the heads",
+   "why": "Besides file-max and inotify, the fs keys are named with enable, nr, time or protected_*, which the heads never match.",
+   "answers": [
+    {
+     "name": "fs.protected_hardlinks",
+     "aliases": [
+      "/proc/sys/fs/protected_hardlinks"
+     ]
+    },
+    {
+     "name": "fs.protected_fifos",
+     "aliases": [
+      "/proc/sys/fs/protected_fifos"
+     ]
+    },
+    {
+     "name": "fs.protected_regular",
+     "aliases": [
+      "/proc/sys/fs/protected_regular"
+     ]
+    },
+    {
+     "name": "fs.nr_open",
+     "aliases": [
+      "/proc/sys/fs/nr_open"
+     ]
+    },
+    {
+     "name": "fs.aio-nr",
+     "aliases": [
+      "/proc/sys/fs/aio-nr"
+     ]
+    },
+    {
+     "name": "fs.lease-break-time",
+     "aliases": [
+      "/proc/sys/fs/lease-break-time"
+     ]
+    },
+    {
+     "name": "fs.leases-enable",
+     "aliases": [
+      "/proc/sys/fs/leases-enable"
+     ]
+    },
+    {
+     "name": "fs.dir-notify-enable",
+     "aliases": [
+      "/proc/sys/fs/dir-notify-enable"
+     ]
+    },
+    {
+     "name": "fs.overflowuid",
+     "aliases": [
+      "/proc/sys/fs/overflowuid"
+     ]
+    },
+    {
+     "name": "fs.pipe-user-pages-soft",
+     "aliases": [
+      "/proc/sys/fs/pipe-user-pages-soft"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/admin-guide/sysctl/fs.rst",
+     "path": "",
+     "why": "Documents every fs.* key"
+    }
+   ]
+  },
+  {
+   "kind": "net.core and net.unix queue/BPF keys",
+   "why": "Apart from the *_max keys, net.core keys such as budget, weight, default_qdisc and bpf_jit_enable don't match any harvest head.",
+   "answers": [
+    {
+     "name": "net.core.netdev_budget",
+     "aliases": [
+      "/proc/sys/net/core/netdev_budget"
+     ]
+    },
+    {
+     "name": "net.core.default_qdisc",
+     "aliases": [
+      "/proc/sys/net/core/default_qdisc"
+     ]
+    },
+    {
+     "name": "net.core.bpf_jit_enable",
+     "aliases": [
+      "/proc/sys/net/core/bpf_jit_enable"
+     ]
+    },
+    {
+     "name": "net.core.busy_poll",
+     "aliases": [
+      "/proc/sys/net/core/busy_poll"
+     ]
+    },
+    {
+     "name": "net.core.busy_read",
+     "aliases": [
+      "/proc/sys/net/core/busy_read"
+     ]
+    },
+    {
+     "name": "net.core.dev_weight",
+     "aliases": [
+      "/proc/sys/net/core/dev_weight"
+     ]
+    },
+    {
+     "name": "net.core.rps_sock_flow_entries",
+     "aliases": [
+      "/proc/sys/net/core/rps_sock_flow_entries"
+     ]
+    },
+    {
+     "name": "net.core.bpf_jit_harden",
+     "aliases": [
+      "/proc/sys/net/core/bpf_jit_harden"
+     ]
+    },
+    {
+     "name": "net.unix.max_dgram_qlen",
+     "aliases": [
+      "/proc/sys/net/unix/max_dgram_qlen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux/Documentation/admin-guide/sysctl/net.rst",
+     "path": "",
+     "why": "Documents net.core and net.unix keys"
+    }
+   ]
+  }
+ ]
+}

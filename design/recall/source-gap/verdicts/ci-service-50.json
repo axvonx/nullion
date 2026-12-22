@@ -1,0 +1,50 @@
+[
+ {
+  "guess": "Hercules CI",
+  "member": true,
+  "unsure": false,
+  "name": "Hercules CI",
+  "tier": "race",
+  "why": "A hosted Nix-focused continuous integration service (hercules-ci.com) that builds and tests flakes on each change."
+ },
+ {
+  "guess": "Garnix",
+  "member": true,
+  "unsure": false,
+  "name": "garnix",
+  "tier": "heisenbug",
+  "why": "A hosted CI service for Nix flakes that builds and caches projects on each push (garnix.io)."
+ },
+ {
+  "guess": "Cuirass",
+  "member": true,
+  "unsure": false,
+  "name": "Cuirass",
+  "tier": "heisenbug",
+  "why": "GNU Guix's continuous integration and build-farm server, which builds packages automatically and reports results."
+ },
+ {
+  "guess": "OfBorg",
+  "member": true,
+  "unsure": false,
+  "name": "ofborg",
+  "tier": "heisenbug",
+  "why": "The automated build-and-test bot that checked Nixpkgs pull requests, a CI system for that project."
+ },
+ {
+  "guess": "buildbot-nix",
+  "member": false,
+  "unsure": true,
+  "name": "buildbot-nix",
+  "tier": "heisenbug",
+  "why": "A real Nix-community project that deploys a Buildbot CI server, but it may count as a configuration module rather than a CI system."
+ },
+ {
+  "guess": "OCaml-CI",
+  "member": true,
+  "unsure": false,
+  "name": "OCaml-CI",
+  "tier": "heisenbug",
+  "why": "A continuous integration service that builds and tests opam packages for the OCaml ecosystem (ocurrent/ocaml-ci)."
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "GlitchTip",
+  "member": true,
+  "unsure": false,
+  "name": "GlitchTip",
+  "tier": "race",
+  "why": "Open-source error tracking system compatible with Sentry, which falls under the APM and error-tracking sub-kind."
+ },
+ {
+  "guess": "Errbit",
+  "member": true,
+  "unsure": false,
+  "name": "Errbit",
+  "tier": "race",
+  "why": "Open-source self-hosted error catcher that collects and reports application exceptions, in the error-tracking category."
+ },
+ {
+  "guess": "TrackJS",
+  "member": true,
+  "unsure": false,
+  "name": "TrackJS",
+  "tier": "race",
+  "why": "Commercial JavaScript error monitoring product that collects and alerts on client-side errors."
+ },
+ {
+  "guess": "Open-Falcon",
+  "member": true,
+  "unsure": false,
+  "name": "Open-Falcon",
+  "tier": "race",
+  "why": "Open-source enterprise monitoring system originally built at Xiaomi, collecting metrics and alerting."
+ },
+ {
+  "guess": "CAT",
+  "member": true,
+  "unsure": false,
+  "name": "CAT",
+  "tier": "heisenbug",
+  "why": "Dianping's open-source real-time application monitoring system (Central Application Tracking) for Java services."
+ },
+ {
+  "guess": "DeepFlow",
+  "member": true,
+  "unsure": false,
+  "name": "DeepFlow",
+  "tier": "heisenbug",
+  "why": "Open-source observability platform from Yunshan Networks that collects and analyses telemetry across services."
+ },
+ {
+  "guess": "Elastic APM",
+  "member": true,
+  "unsure": false,
+  "name": "Elastic APM",
+  "tier": "race",
+  "why": "Elastic's application performance monitoring product, part of the Elastic Observability stack."
+ },
+ {
+  "guess": "Amazon Managed Service for Prometheus",
+  "member": true,
+  "unsure": false,
+  "name": "Amazon Managed Service for Prometheus",
+  "tier": "race",
+  "why": "AWS's managed commercial metrics service built on Prometheus, a named monitoring product."
+ },
+ {
+  "guess": "Azure Log Analytics",
+  "member": true,
+  "unsure": false,
+  "name": "Azure Log Analytics",
+  "tier": "race",
+  "why": "Microsoft's log collection and query service within Azure Monitor, a named commercial product."
+ },
+ {
+  "guess": "SunNet Manager",
+  "member": true,
+  "unsure": false,
+  "name": "SunNet Manager",
+  "tier": "heisenbug",
+  "why": "Historical Sun Microsystems network management and monitoring system from the 1990s."
+ },
+ {
+  "guess": "Papertrail",
+  "member": true,
+  "unsure": false,
+  "name": "Papertrail",
+  "tier": "race",
+  "why": "Hosted log management and search product (SolarWinds) that collects and alerts on logs."
+ },
+ {
+  "guess": "Logz.io",
+  "member": true,
+  "unsure": false,
+  "name": "Logz.io",
+  "tier": "race",
+  "why": "Commercial observability and log analytics platform built on the ELK stack."
+ },
+ {
+  "guess": "Seq",
+  "member": true,
+  "unsure": false,
+  "name": "Seq",
+  "tier": "race",
+  "why": "Datalust's structured log server and analysis tool for .NET applications."
+ },
+ {
+  "guess": "Mezmo",
+  "member": true,
+  "unsure": false,
+  "name": "Mezmo",
+  "tier": "race",
+  "why": "Commercial log management and observability platform, formerly LogDNA."
+ },
+ {
+  "guess": "Beszel",
+  "member": true,
+  "unsure": false,
+  "name": "Beszel",
+  "tier": "heisenbug",
+  "why": "Lightweight open-source self-hosted server monitoring hub that tracks host metrics and alerts."
+ },
+ {
+  "guess": "HyperDX",
+  "member": true,
+  "unsure": false,
+  "name": "HyperDX",
+  "tier": "heisenbug",
+  "why": "Open-source observability platform for logs, metrics and traces, built on ClickHouse."
+ },
+ {
+  "guess": "IBM Cloud Monitoring",
+  "member": true,
+  "unsure": false,
+  "name": "IBM Cloud Monitoring",
+  "tier": "race",
+  "why": "IBM's commercial cloud monitoring product for metrics, dashboards and alerts."
+ },
+ {
+  "guess": "Crashlytics",
+  "member": true,
+  "unsure": false,
+  "name": "Crashlytics",
+  "tier": "race",
+  "why": "Firebase crash and error reporting product that collects and alerts on app failures."
+ },
+ {
+  "guess": "Borgmon",
+  "member": true,
+  "unsure": false,
+  "name": "Borgmon",
+  "tier": "race",
+  "why": "Google's internal monitoring system described in the SRE book, a predecessor to Prometheus."
+ },
+ {
+  "guess": "Monarch",
+  "member": true,
+  "unsure": false,
+  "name": "Monarch",
+  "tier": "heisenbug",
+  "why": "Google's planet-scale in-memory monitoring system, described in a VLDB 2020 paper."
+ },
+ {
+  "guess": "Dapper",
+  "member": true,
+  "unsure": false,
+  "name": "Dapper",
+  "tier": "race",
+  "why": "Google's distributed tracing system, described in a 2010 paper, and the basis for many tracers."
+ },
+ {
+  "guess": "Atlas",
+  "member": true,
+  "unsure": false,
+  "name": "Atlas",
+  "tier": "heisenbug",
+  "why": "Netflix's dimensional time-series telemetry and monitoring system."
+ },
+ {
+  "guess": "Gorilla",
+  "member": false,
+  "unsure": false,
+  "name": "Gorilla",
+  "tier": "",
+  "why": "Facebook's time-series storage engine and compression scheme, which the scope rules out as a storage engine on its own."
+ },
+ {
+  "guess": "M3",
+  "member": true,
+  "unsure": false,
+  "name": "M3",
+  "tier": "heisenbug",
+  "why": "Uber's open-source metrics platform for collection, aggregation and querying of time-series metrics."
+ },
+ {
+  "guess": "Scuba",
+  "member": true,
+  "unsure": false,
+  "name": "Scuba",
+  "tier": "heisenbug",
+  "why": "Facebook's real-time event database and analysis system used for monitoring and debugging production."
+ }
+]

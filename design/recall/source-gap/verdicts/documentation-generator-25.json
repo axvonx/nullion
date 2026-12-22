@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "Scribble",
+  "member": false,
+  "unsure": false,
+  "name": "Scribble",
+  "tier": "heisenbug",
+  "why": "Scribble is a session-types protocol description language, not a documentation generator."
+ },
+ {
+  "guess": "Document! X",
+  "member": false,
+  "unsure": true,
+  "name": "Document! X",
+  "tier": "race",
+  "why": "I don't recognise this documentation tool well enough to confirm it."
+ },
+ {
+  "guess": "VSdocman",
+  "member": true,
+  "unsure": false,
+  "name": "VSdocman",
+  "tier": "leak",
+  "why": "A Visual Studio add-in that generates API documentation from source code comments."
+ },
+ {
+  "guess": "DocFlex/Javadoc",
+  "member": true,
+  "unsure": false,
+  "name": "DocFlex/Javadoc",
+  "tier": "race",
+  "why": "A commercial Javadoc doclet that generates customised API documentation from Java source."
+ },
+ {
+  "guess": "PasDoc",
+  "member": true,
+  "unsure": false,
+  "name": "PasDoc",
+  "tier": "leak",
+  "why": "A documentation generator for Pascal and Delphi source code that reads doc comments."
+ },
+ {
+  "guess": "DelphiCodeToDoc",
+  "member": true,
+  "unsure": false,
+  "name": "DelphiCodeToDoc",
+  "tier": "race",
+  "why": "A Delphi tool that generates documentation from source code and its comments."
+ },
+ {
+  "guess": "portray",
+  "member": true,
+  "unsure": false,
+  "name": "portray",
+  "tier": "race",
+  "why": "A Python package that builds MkDocs documentation sites from project docstrings and docs."
+ },
+ {
+  "guess": "handsdown",
+  "member": true,
+  "unsure": false,
+  "name": "handsdown",
+  "tier": "race",
+  "why": "A Python tool that generates Markdown API documentation from source code docstrings."
+ },
+ {
+  "guess": "lazydocs",
+  "member": true,
+  "unsure": false,
+  "name": "lazydocs",
+  "tier": "race",
+  "why": "A Python tool that generates Markdown API documentation from docstrings."
+ },
+ {
+  "guess": "HappyDoc",
+  "member": true,
+  "unsure": false,
+  "name": "HappyDoc",
+  "tier": "race",
+  "why": "A historical Python documentation generator that built docs from source code docstrings."
+ },
+ {
+  "guess": "OCamldoc",
+  "member": true,
+  "unsure": false,
+  "name": "OCamldoc",
+  "tier": "leak",
+  "why": "The OCaml documentation generator that builds API docs from source comments."
+ },
+ {
+  "guess": "API Extractor",
+  "member": true,
+  "unsure": false,
+  "name": "API Extractor",
+  "tier": "leak",
+  "why": "Microsoft's TypeScript tool that builds API documentation models and docs from source declarations and comments."
+ },
+ {
+  "guess": "SassDoc",
+  "member": true,
+  "unsure": false,
+  "name": "SassDoc",
+  "tier": "race",
+  "why": "A documentation generator for Sass that reads annotated source comments."
+ },
+ {
+  "guess": "Dgeni",
+  "member": true,
+  "unsure": false,
+  "name": "Dgeni",
+  "tier": "race",
+  "why": "A JavaScript documentation generator built as a pipeline, used by the Angular project."
+ },
+ {
+  "guess": "jsdoc-to-markdown",
+  "member": true,
+  "unsure": false,
+  "name": "jsdoc-to-markdown",
+  "tier": "race",
+  "why": "A tool that generates Markdown API documentation from JSDoc comments."
+ },
+ {
+  "guess": "AutoGSDoc",
+  "member": true,
+  "unsure": false,
+  "name": "AutoGSDoc",
+  "tier": "heisenbug",
+  "why": "The GNUstep tool that generates documentation from Objective-C source and gsdoc files."
+ },
+ {
+  "guess": "Zensical",
+  "member": false,
+  "unsure": true,
+  "name": "Zensical",
+  "tier": "race",
+  "why": "I don't recognise this name well enough to confirm it as a documentation site generator."
+ },
+ {
+  "guess": "Quarkdown",
+  "member": false,
+  "unsure": true,
+  "name": "Quarkdown",
+  "tier": "race",
+  "why": "I don't recognise this name well enough to confirm it as a documentation generator."
+ },
+ {
+  "guess": "Rocco",
+  "member": true,
+  "unsure": false,
+  "name": "Rocco",
+  "tier": "heisenbug",
+  "why": "A literate-style documentation generator in the Docco family that renders source comments beside code."
+ },
+ {
+  "guess": "Marginalia",
+  "member": true,
+  "unsure": false,
+  "name": "Marginalia",
+  "tier": "heisenbug",
+  "why": "A Clojure literate-style documentation generator that builds docs from source comments."
+ },
+ {
+  "guess": "Shocco",
+  "member": true,
+  "unsure": false,
+  "name": "Shocco",
+  "tier": "heisenbug",
+  "why": "A literate-style documentation generator for shell scripts, a shell port of Docco."
+ },
+ {
+  "guess": "Literate.jl",
+  "member": true,
+  "unsure": false,
+  "name": "Literate.jl",
+  "tier": "race",
+  "why": "A Julia package that generates documentation pages and notebooks from annotated source scripts."
+ },
+ {
+  "guess": "Sphinx-Gallery",
+  "member": true,
+  "unsure": false,
+  "name": "Sphinx-Gallery",
+  "tier": "race",
+  "why": "A Sphinx extension that builds example galleries and docs from annotated Python source scripts."
+ },
+ {
+  "guess": "SchemaSpy",
+  "member": false,
+  "unsure": false,
+  "name": "SchemaSpy",
+  "tier": "heisenbug",
+  "why": "It documents database schemas from database metadata, not from source code or its comments."
+ },
+ {
+  "guess": "tbls",
+  "member": false,
+  "unsure": false,
+  "name": "tbls",
+  "tier": "heisenbug",
+  "why": "It documents database schemas from database metadata, not from source code or its comments."
+ }
+]

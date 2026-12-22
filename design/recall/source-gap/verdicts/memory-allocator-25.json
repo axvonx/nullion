@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "heap_1",
+  "member": true,
+  "unsure": false,
+  "name": "FreeRTOS heap_1",
+  "tier": "heisenbug",
+  "why": "FreeRTOS's allocate-only heap scheme, a named embedded allocator."
+ },
+ {
+  "guess": "heap_2",
+  "member": true,
+  "unsure": false,
+  "name": "FreeRTOS heap_2",
+  "tier": "race",
+  "why": "FreeRTOS's best-fit heap scheme with no coalescing."
+ },
+ {
+  "guess": "heap_5",
+  "member": true,
+  "unsure": false,
+  "name": "FreeRTOS heap_5",
+  "tier": "race",
+  "why": "FreeRTOS's coalescing allocator that spans multiple non-contiguous regions."
+ },
+ {
+  "guess": "umm_malloc",
+  "member": true,
+  "unsure": false,
+  "name": "umm_malloc",
+  "tier": "race",
+  "why": "A named embedded malloc implementation widely used on microcontrollers such as the ESP8266."
+ },
+ {
+  "guess": "o1heap",
+  "member": true,
+  "unsure": false,
+  "name": "o1heap",
+  "tier": "heisenbug",
+  "why": "A named constant-time embedded heap allocator by Pavel Kirienko."
+ },
+ {
+  "guess": "lwmem",
+  "member": true,
+  "unsure": false,
+  "name": "lwmem",
+  "tier": "heisenbug",
+  "why": "A named lightweight embedded memory manager by Tilen Majerle."
+ },
+ {
+  "guess": "tinyalloc",
+  "member": true,
+  "unsure": false,
+  "name": "tinyalloc",
+  "tier": "race",
+  "why": "A named small-footprint embedded allocator library."
+ },
+ {
+  "guess": "sys_heap",
+  "member": true,
+  "unsure": false,
+  "name": "Zephyr sys_heap",
+  "tier": "race",
+  "why": "Zephyr RTOS's named chunk-based heap allocator."
+ },
+ {
+  "guess": "memheap",
+  "member": false,
+  "unsure": true,
+  "name": "memheap",
+  "tier": "heisenbug",
+  "why": "Unsure: it may be Open MPI's OSHMEM symmetric-heap framework, which is not a general C heap allocator."
+ },
+ {
+  "guess": "quick fit",
+  "member": true,
+  "unsure": false,
+  "name": "Quick fit",
+  "tier": "race",
+  "why": "A named segregated-list fit algorithm from Weinstock's 1976 work."
+ },
+ {
+  "guess": "Fibonacci buddy system",
+  "member": true,
+  "unsure": false,
+  "name": "Fibonacci buddy system",
+  "tier": "heisenbug",
+  "why": "A named buddy-system variant using Fibonacci-sized blocks."
+ },
+ {
+  "guess": "weighted buddy system",
+  "member": true,
+  "unsure": false,
+  "name": "Weighted buddy system",
+  "tier": "heisenbug",
+  "why": "A named buddy-system variant by Shen and Peterson."
+ },
+ {
+  "guess": "boundary tag method",
+  "member": true,
+  "unsure": false,
+  "name": "Boundary tag method",
+  "tier": "heisenbug",
+  "why": "Knuth's named dynamic storage allocation technique for coalescing free blocks."
+ },
+ {
+  "guess": "binary buddy system",
+  "member": true,
+  "unsure": false,
+  "name": "Binary buddy system",
+  "tier": "race",
+  "why": "The power-of-two form of the buddy system, a named allocation algorithm."
+ },
+ {
+  "guess": "sequential fit",
+  "member": true,
+  "unsure": false,
+  "name": "Sequential fit",
+  "tier": "heisenbug",
+  "why": "A named allocation strategy family covering first-fit, next-fit and best-fit."
+ },
+ {
+  "guess": "MarkUs",
+  "member": false,
+  "unsure": false,
+  "name": "MarkUs",
+  "tier": "heisenbug",
+  "why": "A mark-based garbage collector for C, which is out of scope."
+ },
+ {
+  "guess": "LRMalloc",
+  "member": true,
+  "unsure": false,
+  "name": "LRMalloc",
+  "tier": "heisenbug",
+  "why": "A named lock-free memory allocator by Leite and Rocha."
+ },
+ {
+  "guess": "AllocSet",
+  "member": true,
+  "unsure": false,
+  "name": "AllocSet",
+  "tier": "heisenbug",
+  "why": "PostgreSQL's named memory-context allocator in aset.c."
+ },
+ {
+  "guess": "nginx slab allocator",
+  "member": true,
+  "unsure": false,
+  "name": "nginx slab allocator",
+  "tier": "race",
+  "why": "nginx's named slab allocator for shared memory pools."
+ },
+ {
+  "guess": "memsys5",
+  "member": true,
+  "unsure": false,
+  "name": "memsys5",
+  "tier": "heisenbug",
+  "why": "SQLite's named power-of-two buddy-style memory allocator."
+ },
+ {
+  "guess": "FreeRTOS heap_1",
+  "member": true,
+  "unsure": false,
+  "name": "FreeRTOS heap_1",
+  "tier": "heisenbug",
+  "why": "FreeRTOS's allocate-only heap scheme."
+ },
+ {
+  "guess": "FreeRTOS heap_2",
+  "member": true,
+  "unsure": false,
+  "name": "FreeRTOS heap_2",
+  "tier": "race",
+  "why": "FreeRTOS's best-fit heap scheme."
+ },
+ {
+  "guess": "FreeRTOS heap_4",
+  "member": true,
+  "unsure": false,
+  "name": "FreeRTOS heap_4",
+  "tier": "leak",
+  "why": "FreeRTOS's coalescing first-fit heap scheme, already listed in the scope examples."
+ },
+ {
+  "guess": "FreeRTOS heap_5",
+  "member": true,
+  "unsure": false,
+  "name": "FreeRTOS heap_5",
+  "tier": "race",
+  "why": "FreeRTOS's heap_4 variant spanning multiple regions."
+ },
+ {
+  "guess": "Zephyr sys_heap",
+  "member": true,
+  "unsure": false,
+  "name": "Zephyr sys_heap",
+  "tier": "race",
+  "why": "Zephyr RTOS's named chunk-based heap allocator."
+ }
+]

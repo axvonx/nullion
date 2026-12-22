@@ -1,0 +1,146 @@
+[
+ {
+  "guess": "BAHTNET",
+  "member": true,
+  "unsure": false,
+  "name": "BAHTNET",
+  "tier": "race",
+  "why": "Thailand's Bank of Thailand RTGS and bank-to-bank transfer system."
+ },
+ {
+  "guess": "Swiss Interbank Clearing",
+  "member": true,
+  "unsure": false,
+  "name": "Swiss Interbank Clearing",
+  "tier": "race",
+  "why": "Switzerland's interbank payment clearing system (SIC), run by SIX."
+ },
+ {
+  "guess": "SORBNET2",
+  "member": true,
+  "unsure": false,
+  "name": "SORBNET2",
+  "tier": "heisenbug",
+  "why": "Bank of Russia's real-time gross settlement system, successor to SORBNET."
+ },
+ {
+  "guess": "DuitNow",
+  "member": true,
+  "unsure": false,
+  "name": "DuitNow",
+  "tier": "race",
+  "why": "Malaysia's instant payment and transfer scheme run by PayNet."
+ },
+ {
+  "guess": "BI-FAST",
+  "member": true,
+  "unsure": false,
+  "name": "BI-FAST",
+  "tier": "race",
+  "why": "Bank Indonesia's fast payment system for instant retail transfers."
+ },
+ {
+  "guess": "Express Elixir",
+  "member": false,
+  "unsure": true,
+  "name": "Express Elixir",
+  "tier": "heisenbug",
+  "why": "Not recognised as a payment system; Elixir is a programming language, so this may be a joke or a mix of names."
+ },
+ {
+  "guess": "NetCheque",
+  "member": true,
+  "unsure": false,
+  "name": "NetCheque",
+  "tier": "heisenbug",
+  "why": "MIT Project Athena's electronic cheque payment system (Neuman and Medvinsky, 1993)."
+ },
+ {
+  "guess": "CyberCoin",
+  "member": true,
+  "unsure": false,
+  "name": "CyberCoin",
+  "tier": "heisenbug",
+  "why": "CyberCash's micropayment scheme, described in the 1990s payment-systems literature."
+ },
+ {
+  "guess": "Omnipay",
+  "member": true,
+  "unsure": false,
+  "name": "Omnipay",
+  "tier": "race",
+  "why": "Open-source PHP payment processing library from the PHP League."
+ },
+ {
+  "guess": "Payum",
+  "member": true,
+  "unsure": false,
+  "name": "Payum",
+  "tier": "heisenbug",
+  "why": "Open-source PHP payment processing framework with gateway integrations."
+ },
+ {
+  "guess": "Cyclos",
+  "member": true,
+  "unsure": false,
+  "name": "Cyclos",
+  "tier": "heisenbug",
+  "why": "Open-source banking and payment platform software."
+ },
+ {
+  "guess": "L402",
+  "member": true,
+  "unsure": false,
+  "name": "L402",
+  "tier": "heisenbug",
+  "why": "HTTP 402-based payment protocol (formerly LSAT) that settles over Lightning, so it stays in as a protocol."
+ },
+ {
+  "guess": "Visa Intelligent Commerce",
+  "member": true,
+  "unsure": false,
+  "name": "Visa Intelligent Commerce",
+  "tier": "race",
+  "why": "Visa's named agentic commerce platform for authorising payments."
+ },
+ {
+  "guess": "Mastercard Agent Pay",
+  "member": true,
+  "unsure": false,
+  "name": "Mastercard Agent Pay",
+  "tier": "race",
+  "why": "Mastercard's named agentic payments product for authorising transactions."
+ },
+ {
+  "guess": "JAM-DEX",
+  "member": true,
+  "unsure": false,
+  "name": "JAM-DEX",
+  "tier": "heisenbug",
+  "why": "Bank of Jamaica's central bank digital currency pilot, which is in scope as a CBDC."
+ },
+ {
+  "guess": "DCash",
+  "member": true,
+  "unsure": false,
+  "name": "DCash",
+  "tier": "heisenbug",
+  "why": "Eastern Caribbean Central Bank's central bank digital currency pilot."
+ },
+ {
+  "guess": "Bakong",
+  "member": true,
+  "unsure": false,
+  "name": "Bakong",
+  "tier": "race",
+  "why": "National Bank of Cambodia's payment system, including its digital currency platform."
+ },
+ {
+  "guess": "Drex",
+  "member": true,
+  "unsure": false,
+  "name": "Drex",
+  "tier": "race",
+  "why": "Banco Central do Brasil's central bank digital currency and settlement platform project."
+ }
+]

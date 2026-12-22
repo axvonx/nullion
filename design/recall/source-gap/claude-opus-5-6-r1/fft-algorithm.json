@@ -1,0 +1,571 @@
+{
+ "cid": "fft-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Finite-field and big-integer multiplication FFTs",
+   "why": "FFTW and the system source trees hold complex floating-point code, while these come from cryptography, coding theory and computer algebra papers, many of them recent.",
+   "answers": [
+    {
+     "name": "Additive FFT",
+     "aliases": [
+      "Cantor's additive FFT",
+      "Cantor additive FFT"
+     ]
+    },
+    {
+     "name": "Gao-Mateer FFT",
+     "aliases": [
+      "Gao-Mateer additive FFT",
+      "Gao-Mateer algorithm"
+     ]
+    },
+    {
+     "name": "Lin-Chung-Han FFT",
+     "aliases": [
+      "LCH FFT",
+      "LCH additive FFT"
+     ]
+    },
+    {
+     "name": "Circle FFT",
+     "aliases": [
+      "CFFT",
+      "Circle STARK FFT"
+     ]
+    },
+    {
+     "name": "ECFFT",
+     "aliases": [
+      "Elliptic curve FFT",
+      "Elliptic curve fast Fourier transform"
+     ]
+    },
+    {
+     "name": "Truncated Fourier transform",
+     "aliases": [
+      "TFT",
+      "Truncated FFT",
+      "van der Hoeven's TFT"
+     ]
+    },
+    {
+     "name": "Frobenius FFT",
+     "aliases": [
+      "Frobenius fast Fourier transform"
+     ]
+    },
+    {
+     "name": "Cyclotomic FFT",
+     "aliases": [
+      "Cyclotomic fast Fourier transform"
+     ]
+    },
+    {
+     "name": "Irrational base discrete weighted transform",
+     "aliases": [
+      "IBDWT",
+      "Crandall-Fagin transform"
+     ]
+    },
+    {
+     "name": "Fermat number transform",
+     "aliases": [
+      "FNT",
+      "Fermat NTT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flintlib/flint",
+     "path": "doc/source/fft.rst",
+     "why": "documents truncated and Fermat-ring FFT variants"
+    },
+    {
+     "kind": "github",
+     "ref": "Plonky3/Plonky3",
+     "path": "circle",
+     "why": "circle FFT implementation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Discrete_Fourier_transform_over_a_ring",
+     "path": "",
+     "why": "covers finite-field and number-theoretic transforms"
+    }
+   ]
+  },
+  {
+   "kind": "Radix and split-radix refinements from signal-processing papers",
+   "why": "The search heads stop at radix-2 and radix-4, and FFTW names codelets by size rather than by the published variant.",
+   "answers": [
+    {
+     "name": "Radix-2^2 FFT",
+     "aliases": [
+      "radix-22",
+      "radix-2²",
+      "radix-2^2 SDF"
+     ]
+    },
+    {
+     "name": "Radix-2^3 FFT",
+     "aliases": [
+      "radix-23",
+      "radix-2³"
+     ]
+    },
+    {
+     "name": "Conjugate-pair FFT",
+     "aliases": [
+      "conjugate-pair split-radix FFT",
+      "Kamar-Elcherif FFT"
+     ]
+    },
+    {
+     "name": "Tangent FFT",
+     "aliases": [
+      "Bernstein's tangent FFT"
+     ]
+    },
+    {
+     "name": "Radix-2/8 split-radix FFT",
+     "aliases": [
+      "radix-2/8 FFT",
+      "split-radix 2/8"
+     ]
+    },
+    {
+     "name": "Radix-3 FFT",
+     "aliases": [
+      "radix-3"
+     ]
+    },
+    {
+     "name": "Radix-5 FFT",
+     "aliases": [
+      "radix-5"
+     ]
+    },
+    {
+     "name": "Rader-Brenner algorithm",
+     "aliases": [
+      "Rader-Brenner FFT"
+     ]
+    },
+    {
+     "name": "Quick Fourier transform",
+     "aliases": [
+      "QFT algorithm",
+      "Guo-Sitton-Burrus QFT"
+     ]
+    },
+    {
+     "name": "Decimation-in-time-frequency FFT",
+     "aliases": [
+      "DITF FFT",
+      "Saidi's FFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Split-radix_FFT_algorithm",
+     "path": "",
+     "why": "names split-radix variants and authors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+     "path": "",
+     "why": "surveys variants including Rader-Brenner and QFT"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.jjj.de/fxt/fxtbook.pdf",
+     "path": "",
+     "why": "book chapters on many radix variants"
+    }
+   ]
+  },
+  {
+   "kind": "Sparse and nonuniform FFTs",
+   "why": "FFTW computes only full, uniformly sampled transforms, and these approximate methods live in separate papers and specialist libraries.",
+   "answers": [
+    {
+     "name": "Sparse FFT",
+     "aliases": [
+      "sFFT",
+      "Sparse Fourier transform",
+      "SFT"
+     ]
+    },
+    {
+     "name": "Nonuniform FFT",
+     "aliases": [
+      "NUFFT",
+      "non-uniform FFT",
+      "NFFT",
+      "nonequispaced FFT",
+      "USFFT",
+      "unequally spaced FFT"
+     ]
+    },
+    {
+     "name": "FFAST",
+     "aliases": [
+      "Fast Fourier Aliasing-based Sparse Transform"
+     ]
+    },
+    {
+     "name": "AAFFT",
+     "aliases": [
+      "Ann Arbor FFT",
+      "Ann Arbor fast Fourier transform"
+     ]
+    },
+    {
+     "name": "Dutt-Rokhlin algorithm",
+     "aliases": [
+      "Dutt-Rokhlin NUFFT"
+     ]
+    },
+    {
+     "name": "Greengard-Lee NUFFT",
+     "aliases": [
+      "Gaussian gridding NUFFT",
+      "fast Gaussian gridding"
+     ]
+    },
+    {
+     "name": "Min-max NUFFT",
+     "aliases": [
+      "Fessler-Sutton NUFFT",
+      "min-max interpolation NUFFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sparse_Fourier_transform",
+     "path": "",
+     "why": "covers sparse FFT methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-uniform_discrete_Fourier_transform",
+     "path": "",
+     "why": "covers nonuniform fast algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "flatironinstitute/finufft",
+     "path": "docs",
+     "why": "docs and references on NUFFT methods"
+    }
+   ]
+  },
+  {
+   "kind": "Parallel, out-of-core and memory-hierarchy FFTs",
+   "why": "The sources include no GPU, supercomputing or distributed FFT library, and that is where these decompositions are named.",
+   "answers": [
+    {
+     "name": "Bailey's FFT",
+     "aliases": [
+      "Bailey FFT",
+      "Bailey's four-step FFT"
+     ]
+    },
+    {
+     "name": "Transpose FFT",
+     "aliases": [
+      "transpose algorithm",
+      "parallel transpose FFT"
+     ]
+    },
+    {
+     "name": "Binary-exchange FFT",
+     "aliases": [
+      "binary exchange algorithm"
+     ]
+    },
+    {
+     "name": "Cache-oblivious FFT",
+     "aliases": [
+      "cache-oblivious Cooley-Tukey"
+     ]
+    },
+    {
+     "name": "Pencil decomposition FFT",
+     "aliases": [
+      "pencil FFT",
+      "2D decomposition FFT"
+     ]
+    },
+    {
+     "name": "Slab decomposition FFT",
+     "aliases": [
+      "slab FFT",
+      "1D decomposition FFT"
+     ]
+    },
+    {
+     "name": "SOI FFT",
+     "aliases": [
+      "segment-of-interest FFT",
+      "low-communication FFT"
+     ]
+    },
+    {
+     "name": "FMM-FFT",
+     "aliases": [
+      "fast multipole FFT",
+      "FMMFFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bailey%27s_FFT_algorithm",
+     "path": "",
+     "why": "describes the four-step family"
+    },
+    {
+     "kind": "github",
+     "ref": "DTolm/VkFFT",
+     "path": "README.md",
+     "why": "lists GPU FFT algorithms used"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.ffte.jp/",
+     "path": "",
+     "why": "parallel FFT package and its algorithm papers"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and author-named FFTs",
+   "why": "Code and category listings use modern structural names, so pre-1965 precursors and Fortran-era author names appear only in histories and bibliographies.",
+   "answers": [
+    {
+     "name": "Gentleman-Sande",
+     "aliases": [
+      "Sande-Tukey",
+      "Gentleman-Sande FFT",
+      "Sande-Tukey algorithm"
+     ]
+    },
+    {
+     "name": "Danielson-Lanczos",
+     "aliases": [
+      "Danielson-Lanczos algorithm",
+      "Danielson-Lanczos lemma"
+     ]
+    },
+    {
+     "name": "Gauss's FFT",
+     "aliases": [
+      "Gauss's algorithm",
+      "Gauss FFT"
+     ]
+    },
+    {
+     "name": "Singleton's FFT",
+     "aliases": [
+      "Singleton mixed-radix FFT",
+      "Singleton's algorithm"
+     ]
+    },
+    {
+     "name": "Temperton's GPFA",
+     "aliases": [
+      "GPFA",
+      "generalized prime factor algorithm",
+      "Temperton FFT"
+     ]
+    },
+    {
+     "name": "Kolba-Parks algorithm",
+     "aliases": [
+      "Kolba-Parks prime factor FFT"
+     ]
+    },
+    {
+     "name": "Glassman's FFT",
+     "aliases": [
+      "Glassman FFT",
+      "Glassman's general N FFT"
+     ]
+    },
+    {
+     "name": "Burrus-Eschenbacher algorithm",
+     "aliases": [
+      "Burrus-Eschenbacher PFA",
+      "in-place in-order prime factor FFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+     "path": "",
+     "why": "history section names precursors and variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+     "path": "",
+     "why": "history and author-named algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Partial-spectrum, pruned and streaming algorithms",
+   "why": "FFTW computes whole blocks and has no partial-output or sample-by-sample algorithms, which are named in DSP papers and textbooks.",
+   "answers": [
+    {
+     "name": "Sliding DFT",
+     "aliases": [
+      "SDFT",
+      "sliding FFT",
+      "recursive DFT"
+     ]
+    },
+    {
+     "name": "Zoom FFT",
+     "aliases": [
+      "ZFFT",
+      "zoom fast Fourier transform"
+     ]
+    },
+    {
+     "name": "Markel's pruned FFT",
+     "aliases": [
+      "Markel pruning",
+      "Markel's FFT pruning"
+     ]
+    },
+    {
+     "name": "Skinner's pruned FFT",
+     "aliases": [
+      "Skinner pruning",
+      "Skinner's FFT pruning"
+     ]
+    },
+    {
+     "name": "Transform decomposition",
+     "aliases": [
+      "Sorensen-Burrus transform decomposition"
+     ]
+    },
+    {
+     "name": "Sliding Goertzel",
+     "aliases": [
+      "sliding Goertzel algorithm",
+      "sliding Goertzel DFT"
+     ]
+    },
+    {
+     "name": "Modulated sliding DFT",
+     "aliases": [
+      "mSDFT",
+      "modulated SDFT"
+     ]
+    },
+    {
+     "name": "Hopping DFT",
+     "aliases": [
+      "HDFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sliding_DFT",
+     "path": "",
+     "why": "sliding DFT and related forms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.fftw.org/pruned.html",
+     "path": "",
+     "why": "discusses pruned FFTs and cites the papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pruned_Fourier_transform",
+     "path": "",
+     "why": "possible page on pruned variants"
+    }
+   ]
+  },
+  {
+   "kind": "Multidimensional and non-Cartesian grid FFTs",
+   "why": "FFTW builds multidimensional transforms from 1D plans, so true multidimensional and special-lattice algorithms are never named there.",
+   "answers": [
+    {
+     "name": "Row-column FFT",
+     "aliases": [
+      "row-column algorithm",
+      "row-column method"
+     ]
+    },
+    {
+     "name": "Split vector-radix FFT",
+     "aliases": [
+      "vector split-radix FFT",
+      "split-radix vector-radix FFT"
+     ]
+    },
+    {
+     "name": "Hexagonal FFT",
+     "aliases": [
+      "HFFT",
+      "hexagonal fast Fourier transform"
+     ]
+    },
+    {
+     "name": "Pseudo-polar FFT",
+     "aliases": [
+      "pseudopolar FFT",
+      "PPFFT"
+     ]
+    },
+    {
+     "name": "Polar FFT",
+     "aliases": [
+      "polar fast Fourier transform"
+     ]
+    },
+    {
+     "name": "Crystallographic FFT",
+     "aliases": [
+      "symmetry-reduced crystallographic FFT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vector-radix_FFT_algorithm",
+     "path": "",
+     "why": "vector-radix and split vector-radix forms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hexagonal_fast_Fourier_transform",
+     "path": "",
+     "why": "hexagonal-grid FFT"
+    }
+   ]
+  }
+ ]
+}

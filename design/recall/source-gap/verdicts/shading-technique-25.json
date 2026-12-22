@@ -1,0 +1,202 @@
+[
+ {
+  "guess": "dipole approximation",
+  "member": true,
+  "unsure": false,
+  "name": "Dipole approximation",
+  "tier": "race",
+  "why": "A named subsurface scattering approximation from Jensen et al. (2001) for light transport in translucent materials."
+ },
+ {
+  "guess": "exponential variance shadow maps",
+  "member": true,
+  "unsure": false,
+  "name": "Exponential variance shadow maps",
+  "tier": "race",
+  "why": "A shadow mapping technique by Lauritzen (2008), an extension of variance shadow maps."
+ },
+ {
+  "guess": "light space perspective shadow maps",
+  "member": true,
+  "unsure": false,
+  "name": "Light space perspective shadow maps",
+  "tier": "race",
+  "why": "A shadow map parametrisation by Wimmer et al. (2004) that reallocates resolution in light space."
+ },
+ {
+  "guess": "trapezoidal shadow maps",
+  "member": true,
+  "unsure": false,
+  "name": "Trapezoidal shadow maps",
+  "tier": "race",
+  "why": "A shadow map parametrisation by Martin and Tan (2004) that warps the view to a trapezoid."
+ },
+ {
+  "guess": "signed distance field global illumination",
+  "member": true,
+  "unsure": false,
+  "name": "Signed distance field global illumination",
+  "tier": "race",
+  "why": "SDFGI, a real-time global illumination method using signed distance fields, used in Godot 4."
+ },
+ {
+  "guess": "radiance cascades",
+  "member": true,
+  "unsure": false,
+  "name": "Radiance cascades",
+  "tier": "race",
+  "why": "A global illumination method by Alexander Sannikov (2023) that uses hierarchical cascaded radiance probes."
+ },
+ {
+  "guess": "ReSTIR GI",
+  "member": true,
+  "unsure": false,
+  "name": "ReSTIR GI",
+  "tier": "race",
+  "why": "A reservoir-based resampling method for real-time path-traced global illumination from NVIDIA (2021)."
+ },
+ {
+  "guess": "surfel global illumination",
+  "member": true,
+  "unsure": false,
+  "name": "Surfel global illumination",
+  "tier": "leak",
+  "why": "A surfel-based indirect lighting approach, as in Bunnell's GPU Gems 2 chapter and later real-time systems."
+ },
+ {
+  "guess": "primary sample space Metropolis light transport",
+  "member": true,
+  "unsure": false,
+  "name": "Primary sample space Metropolis light transport",
+  "tier": "heisenbug",
+  "why": "PSSMLT, a Metropolis light transport variant by Kelemen et al. (2002)."
+ },
+ {
+  "guess": "vertex connection and merging",
+  "member": true,
+  "unsure": false,
+  "name": "Vertex connection and merging",
+  "tier": "heisenbug",
+  "why": "VCM, a bidirectional path tracing and photon mapping hybrid by Georgiev et al. (2012)."
+ },
+ {
+  "guess": "progressive photon mapping",
+  "member": true,
+  "unsure": false,
+  "name": "Progressive photon mapping",
+  "tier": "race",
+  "why": "A photon mapping algorithm by Hachisuka et al. (2008) that refines estimates over iterations."
+ },
+ {
+  "guess": "stochastic progressive photon mapping",
+  "member": true,
+  "unsure": false,
+  "name": "Stochastic progressive photon mapping",
+  "tier": "heisenbug",
+  "why": "SPPM, Hachisuka and Jensen's (2009) stochastic extension of progressive photon mapping."
+ },
+ {
+  "guess": "energy redistribution path tracing",
+  "member": true,
+  "unsure": false,
+  "name": "Energy redistribution path tracing",
+  "tier": "heisenbug",
+  "why": "ERPT, a Metropolis-style light transport method by Cline et al. (2005)."
+ },
+ {
+  "guess": "manifold exploration",
+  "member": true,
+  "unsure": false,
+  "name": "Manifold exploration",
+  "tier": "heisenbug",
+  "why": "Manifold exploration Metropolis light transport by Jakob and Marschner (2012), for specular-diffuse paths."
+ },
+ {
+  "guess": "gradient-domain path tracing",
+  "member": true,
+  "unsure": false,
+  "name": "Gradient-domain path tracing",
+  "tier": "race",
+  "why": "A gradient-domain rendering method by Kettunen et al. (2015) that reconstructs images from gradients."
+ },
+ {
+  "guess": "multi-scale volumetric obscurance",
+  "member": false,
+  "unsure": true,
+  "name": "Multi-scale volumetric obscurance",
+  "tier": "heisenbug",
+  "why": "Possibly a real ambient occlusion variant, but I cannot confirm its source or citation."
+ },
+ {
+  "guess": "distance field ambient occlusion",
+  "member": true,
+  "unsure": false,
+  "name": "Distance field ambient occlusion",
+  "tier": "race",
+  "why": "DFAO, an ambient occlusion method computed from distance fields, described by Evans (2006) and used in engines."
+ },
+ {
+  "guess": "line-sweep ambient obscurance",
+  "member": false,
+  "unsure": true,
+  "name": "Line-sweep ambient obscurance",
+  "tier": "heisenbug",
+  "why": "Possibly a real ambient occlusion technique, but I cannot confirm its source or citation."
+ },
+ {
+  "guess": "deferred texturing",
+  "member": false,
+  "unsure": true,
+  "name": "Deferred texturing",
+  "tier": "race",
+  "why": "Possibly a real visibility-buffer-style texturing scheme, but I cannot confirm it as a named technique."
+ },
+ {
+  "guess": "dual scattering",
+  "member": true,
+  "unsure": false,
+  "name": "Dual scattering",
+  "tier": "heisenbug",
+  "why": "A multiple-scattering light transport model for hair by Zinke et al. (2008)."
+ },
+ {
+  "guess": "dipole diffusion",
+  "member": true,
+  "unsure": false,
+  "name": "Dipole diffusion",
+  "tier": "race",
+  "why": "A variant name for the dipole diffusion subsurface scattering model by Jensen et al. (2001)."
+ },
+ {
+  "guess": "Christensen-Burley",
+  "member": true,
+  "unsure": false,
+  "name": "Christensen-Burley",
+  "tier": "race",
+  "why": "The Christensen-Burley normalised diffusion subsurface scattering model from Disney (2015)."
+ },
+ {
+  "guess": "random walk subsurface scattering",
+  "member": true,
+  "unsure": false,
+  "name": "Random walk subsurface scattering",
+  "tier": "heisenbug",
+  "why": "A subsurface scattering method by Chiang et al. (2016) that simulates random walks through the medium."
+ },
+ {
+  "guess": "photon beam diffusion",
+  "member": true,
+  "unsure": false,
+  "name": "Photon beam diffusion",
+  "tier": "heisenbug",
+  "why": "PBD, a subsurface scattering model by Habel et al. (2013) based on photon beams."
+ },
+ {
+  "guess": "ramp shading",
+  "member": true,
+  "unsure": false,
+  "name": "Ramp shading",
+  "tier": "leak",
+  "why": "A named stylised shading technique that maps lighting through a 1D ramp texture, common in toon and cel rendering."
+ }
+]

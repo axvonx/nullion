@@ -1,0 +1,505 @@
+{
+ "cid": "xr-headset",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese and other Asian vendor headset lines",
+   "why": "English Wikipedia categories and OpenHMD's driver list favour Western brands sold in the US, so lines sold mainly in China, Japan or Korea are rarely categorised or given drivers.",
+   "answers": [
+    {
+     "name": "DPVR",
+     "aliases": [
+      "DPVR E4",
+      "DPVR P1"
+     ]
+    },
+    {
+     "name": "Huawei VR Glass",
+     "aliases": [
+      "Huawei VR"
+     ]
+    },
+    {
+     "name": "iQIYI Qiyu",
+     "aliases": [
+      "iQIYI VR",
+      "Qiyu Dream"
+     ]
+    },
+    {
+     "name": "Nolo Sonic",
+     "aliases": [
+      "NOLO"
+     ]
+    },
+    {
+     "name": "Play For Dream",
+     "aliases": [
+      "Play For Dream MR",
+      "YVR"
+     ]
+    },
+    {
+     "name": "RayNeo",
+     "aliases": [
+      "TCL RayNeo",
+      "RayNeo X2",
+      "RayNeo Air"
+     ]
+    },
+    {
+     "name": "INMO Air",
+     "aliases": [
+      "INMO"
+     ]
+    },
+    {
+     "name": "Fove",
+     "aliases": [
+      "FOVE 0"
+     ]
+    },
+    {
+     "name": "Shiftall MeganeX",
+     "aliases": [
+      "MeganeX"
+     ]
+    },
+    {
+     "name": "Xiaomi Mi VR",
+     "aliases": [
+      "Mi VR Standalone",
+      "Mi VR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets",
+     "path": "",
+     "why": "table of headsets by vendor, including Asian brands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/monado/monado/-/tree/main/src/xrt/drivers",
+     "path": "",
+     "why": "OpenXR runtime drivers for more headsets than OpenHMD has"
+    }
+   ]
+  },
+  {
+   "kind": "enterprise and industrial AR smart glasses",
+   "why": "Enterprise glasses get little consumer press and few Wikipedia articles, and open-source drivers never support them.",
+   "answers": [
+    {
+     "name": "Vuzix Blade",
+     "aliases": [
+      "Vuzix M400",
+      "Vuzix"
+     ]
+    },
+    {
+     "name": "Kopin Golden-i",
+     "aliases": [
+      "Golden-i"
+     ]
+    },
+    {
+     "name": "ODG R-7",
+     "aliases": [
+      "Osterhout Design Group R-7",
+      "ODG smartglasses"
+     ]
+    },
+    {
+     "name": "ThirdEye Gen X2",
+     "aliases": [
+      "ThirdEye"
+     ]
+    },
+    {
+     "name": "Lenovo ThinkReality A3",
+     "aliases": [
+      "ThinkReality"
+     ]
+    },
+    {
+     "name": "Atheer AiR Glasses",
+     "aliases": [
+      "Atheer"
+     ]
+    },
+    {
+     "name": "Recon Jet",
+     "aliases": [
+      "Recon Instruments Jet"
+     ]
+    },
+    {
+     "name": "Toshiba dynaEdge",
+     "aliases": [
+      "dynaEdge AR100"
+     ]
+    },
+    {
+     "name": "RealWear Navigator",
+     "aliases": [
+      "RealWear HMT-1",
+      "RealWear"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartglasses",
+     "path": "",
+     "why": "lists smartglasses product articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smartglasses",
+     "path": "",
+     "why": "article lists enterprise models"
+    }
+   ]
+  },
+  {
+   "kind": "1990s consumer and arcade VR headsets",
+   "why": "These lines predate the Wikipedia VR categories and Linux drivers, so their articles are often uncategorised or filed under console add-ons and history.",
+   "answers": [
+    {
+     "name": "VictorMaxx CyberMaxx",
+     "aliases": [
+      "CyberMaxx",
+      "VictorMaxx StuntMaster"
+     ]
+    },
+    {
+     "name": "Virtual i-O i-glasses",
+     "aliases": [
+      "i-glasses",
+      "i-O Display i-glasses"
+     ]
+    },
+    {
+     "name": "Sega VR",
+     "aliases": [
+      "Sega VR headset"
+     ]
+    },
+    {
+     "name": "Atari Jaguar VR",
+     "aliases": [
+      "Jaguar VR"
+     ]
+    },
+    {
+     "name": "Philips Scuba",
+     "aliases": [
+      "Scuba VR"
+     ]
+    },
+    {
+     "name": "Nintendo Virtual Boy",
+     "aliases": [
+      "Virtual Boy"
+     ]
+    },
+    {
+     "name": "Forte VFX1",
+     "aliases": [
+      "VFX1 Headgear"
+     ]
+    },
+    {
+     "name": "Sony Glasstron",
+     "aliases": [
+      "Glasstron"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Head-mounted displays",
+     "path": "",
+     "why": "includes older HMD articles outside the VR headset category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_reality_headset",
+     "path": "",
+     "why": "history section names early consumer HMDs"
+    }
+   ]
+  },
+  {
+   "kind": "military and aviation helmet-mounted displays",
+   "why": "Defence HMDs are filed under avionics and weapons, not under VR, AR or wearable categories.",
+   "answers": [
+    {
+     "name": "IVAS",
+     "aliases": [
+      "Integrated Visual Augmentation System"
+     ]
+    },
+    {
+     "name": "F-35 Gen III HMDS",
+     "aliases": [
+      "F-35 helmet",
+      "HMDS"
+     ]
+    },
+    {
+     "name": "JHMCS",
+     "aliases": [
+      "Joint Helmet-Mounted Cueing System"
+     ]
+    },
+    {
+     "name": "IHADSS",
+     "aliases": [
+      "Integrated Helmet and Display Sight System"
+     ]
+    },
+    {
+     "name": "BAE Striker",
+     "aliases": [
+      "Striker II"
+     ]
+    },
+    {
+     "name": "Thales Scorpion",
+     "aliases": [
+      "Scorpion HMCS"
+     ]
+    },
+    {
+     "name": "Super Cockpit",
+     "aliases": [
+      "VCASS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+     "path": "",
+     "why": "lists military HMD systems by aircraft"
+    }
+   ]
+  },
+  {
+   "kind": "devices released 2024-2026",
+   "why": "Recent launches lack Wikipedia articles or category tags, and driver repositories have not added them yet.",
+   "answers": [
+    {
+     "name": "Bigscreen Beyond",
+     "aliases": [
+      "Beyond"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy XR",
+     "aliases": [
+      "Project Moohan"
+     ]
+    },
+    {
+     "name": "Meta Orion",
+     "aliases": [
+      "Orion"
+     ]
+    },
+    {
+     "name": "Viture",
+     "aliases": [
+      "Viture One",
+      "Viture Pro"
+     ]
+    },
+    {
+     "name": "Even Realities G1",
+     "aliases": [
+      "Even G1"
+     ]
+    },
+    {
+     "name": "Brilliant Labs Frame",
+     "aliases": [
+      "Frame",
+      "Brilliant Labs Monocle"
+     ]
+    },
+    {
+     "name": "Somnium VR1",
+     "aliases": [
+      "Somnium"
+     ]
+    },
+    {
+     "name": "Meta Ray-Ban Display",
+     "aliases": [
+      "Hypernova"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/monado/monado/-/tree/main/src/xrt/drivers",
+     "path": "",
+     "why": "drivers added for newer headsets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets",
+     "path": "",
+     "why": "updated with recent releases"
+    }
+   ]
+  },
+  {
+   "kind": "smartphone VR shells beyond the big three",
+   "why": "Third-party phone viewers have no drivers and few articles, so only the Google and Samsung shells appear.",
+   "answers": [
+    {
+     "name": "Merge VR",
+     "aliases": [
+      "Merge VR Goggles",
+      "Merge Headset"
+     ]
+    },
+    {
+     "name": "Zeiss VR One",
+     "aliases": [
+      "VR One"
+     ]
+    },
+    {
+     "name": "View-Master VR",
+     "aliases": [
+      "Mattel View-Master VR"
+     ]
+    },
+    {
+     "name": "Homido",
+     "aliases": [
+      "Homido VR"
+     ]
+    },
+    {
+     "name": "Durovis Dive",
+     "aliases": [
+      "Dive"
+     ]
+    },
+    {
+     "name": "Freefly VR",
+     "aliases": [
+      "Freefly"
+     ]
+    },
+    {
+     "name": "LG 360 VR",
+     "aliases": [
+      "LG VR"
+     ]
+    },
+    {
+     "name": "Nintendo Labo VR",
+     "aliases": [
+      "Labo VR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Google_Cardboard",
+     "path": "",
+     "why": "names third-party Cardboard-style viewers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Head-mounted displays",
+     "path": "",
+     "why": "includes some viewer articles"
+    }
+   ]
+  },
+  {
+   "kind": "early research HMDs and lab prototypes",
+   "why": "Pre-1990 systems and lab prototypes such as Meta's appear only in history articles and papers, not in product categories or driver lists.",
+   "answers": [
+    {
+     "name": "Telesphere Mask",
+     "aliases": [
+      "Heilig Telesphere Mask"
+     ]
+    },
+    {
+     "name": "Philco Headsight",
+     "aliases": [
+      "Headsight"
+     ]
+    },
+    {
+     "name": "NASA VIEW",
+     "aliases": [
+      "Virtual Interface Environment Workstation",
+      "VIVED"
+     ]
+    },
+    {
+     "name": "Half Dome",
+     "aliases": [
+      "Meta Half Dome"
+     ]
+    },
+    {
+     "name": "Holocake",
+     "aliases": [
+      "Meta Holocake"
+     ]
+    },
+    {
+     "name": "Butterscotch",
+     "aliases": [
+      "Meta Butterscotch"
+     ]
+    },
+    {
+     "name": "StarVR",
+     "aliases": [
+      "StarVR One"
+     ]
+    },
+    {
+     "name": "Sword of Damocles",
+     "aliases": [
+      "Sutherland HMD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_reality",
+     "path": "",
+     "why": "history section names early HMDs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Head-mounted_display",
+     "path": "",
+     "why": "history and research devices"
+    }
+   ]
+  }
+ ]
+}

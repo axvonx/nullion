@@ -1,0 +1,624 @@
+{
+ "cid": "cad-software",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Code-CAD languages and libraries",
+   "why": "Most live only as GitHub projects or packages without Wikipedia articles, so Wikipedia categories and the comparison list skip them.",
+   "answers": [
+    {
+     "name": "CadQuery",
+     "aliases": [
+      "cad query",
+      "CQ"
+     ]
+    },
+    {
+     "name": "build123d",
+     "aliases": [
+      "build 123d"
+     ]
+    },
+    {
+     "name": "JSCAD",
+     "aliases": [
+      "OpenJSCAD"
+     ]
+    },
+    {
+     "name": "Replicad",
+     "aliases": []
+    },
+    {
+     "name": "ImplicitCAD",
+     "aliases": [
+      "implicit cad"
+     ]
+    },
+    {
+     "name": "Cascade Studio",
+     "aliases": [
+      "CascadeStudio"
+     ]
+    },
+    {
+     "name": "libfive",
+     "aliases": [
+      "libfive Studio"
+     ]
+    },
+    {
+     "name": "Curv",
+     "aliases": []
+    },
+    {
+     "name": "SolidPython",
+     "aliases": [
+      "SolidPython2"
+     ]
+    },
+    {
+     "name": "Fornjot",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Irev-Dev/curated-code-cad",
+     "path": "README.md",
+     "why": "curated list of code-CAD projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/openscad",
+     "path": "",
+     "why": "repositories tagged around script CAD"
+    }
+   ]
+  },
+  {
+   "kind": "National-market CAD from Russia, China, Japan and Korea",
+   "why": "The sources are English Wikipedia only, which thinly covers products sold mainly in their home markets.",
+   "answers": [
+    {
+     "name": "KOMPAS-3D",
+     "aliases": [
+      "Kompas",
+      "Компас-3D"
+     ]
+    },
+    {
+     "name": "T-FLEX CAD",
+     "aliases": [
+      "T-Flex"
+     ]
+    },
+    {
+     "name": "nanoCAD",
+     "aliases": [
+      "nano cad"
+     ]
+    },
+    {
+     "name": "Renga",
+     "aliases": [
+      "Renga Architecture"
+     ]
+    },
+    {
+     "name": "CAXA",
+     "aliases": [
+      "CAXA CAD"
+     ]
+    },
+    {
+     "name": "GstarCAD",
+     "aliases": [
+      "Gstar CAD"
+     ]
+    },
+    {
+     "name": "ZW3D",
+     "aliases": [
+      "VX CAD/CAM"
+     ]
+    },
+    {
+     "name": "Jw_cad",
+     "aliases": [
+      "jwcad",
+      "JWW"
+     ]
+    },
+    {
+     "name": "iCAD SX",
+     "aliases": [
+      "iCAD"
+     ]
+    },
+    {
+     "name": "CADian",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:САПР",
+     "path": "",
+     "why": "Russian Wikipedia CAD category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/CAD",
+     "path": "",
+     "why": "Japanese CAD article naming domestic products"
+    }
+   ]
+  },
+  {
+   "kind": "Turnkey, mainframe and early PC CAD, 1960s to 1990s",
+   "why": "Defunct systems often lack their own article and appear only in the prose of histories, while the categories and comparison favour current software.",
+   "answers": [
+    {
+     "name": "CADDS",
+     "aliases": [
+      "CADDS 4",
+      "CADDS 5",
+      "Computervision CADDS"
+     ]
+    },
+    {
+     "name": "AD-2000",
+     "aliases": [
+      "AD2000"
+     ]
+    },
+    {
+     "name": "ANVIL-4000",
+     "aliases": [
+      "ANVIL",
+      "ANVIL-5000"
+     ]
+    },
+    {
+     "name": "Sketchpad III",
+     "aliases": [
+      "Sketchpad 3"
+     ]
+    },
+    {
+     "name": "IGDS",
+     "aliases": [
+      "Interactive Graphics Design System",
+      "Intergraph IGDS"
+     ]
+    },
+    {
+     "name": "Applicon Bravo",
+     "aliases": [
+      "BRAVO",
+      "Bravo3"
+     ]
+    },
+    {
+     "name": "RUCAPS",
+     "aliases": []
+    },
+    {
+     "name": "Euclid",
+     "aliases": [
+      "Euclid-IS",
+      "Euclid 3"
+     ]
+    },
+    {
+     "name": "VersaCAD",
+     "aliases": [
+      "Versa CAD"
+     ]
+    },
+    {
+     "name": "Generic CADD",
+     "aliases": [
+      "Generic CAD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://mbinfo.mbdesign.net/CAD-History.htm",
+     "path": "",
+     "why": "year-by-year CAD history naming systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_CAD_software",
+     "path": "",
+     "why": "history article naming early systems"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source chip layout, schematic and PCB-as-code tools",
+   "why": "Newer hardware-community tools are catalogued on GitHub and in distro packages rather than in Wikipedia's EDA categories.",
+   "answers": [
+    {
+     "name": "KLayout",
+     "aliases": [
+      "K Layout"
+     ]
+    },
+    {
+     "name": "Xschem",
+     "aliases": []
+    },
+    {
+     "name": "LibrePCB",
+     "aliases": [
+      "Libre PCB"
+     ]
+    },
+    {
+     "name": "Horizon EDA",
+     "aliases": [
+      "Horizon"
+     ]
+    },
+    {
+     "name": "gdsfactory",
+     "aliases": [
+      "gds factory"
+     ]
+    },
+    {
+     "name": "SKiDL",
+     "aliases": []
+    },
+    {
+     "name": "atopile",
+     "aliases": []
+    },
+    {
+     "name": "tscircuit",
+     "aliases": []
+    },
+    {
+     "name": "pcb-rnd",
+     "aliases": [
+      "pcbrnd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aolofsson/awesome-opensource-hardware",
+     "path": "README.md",
+     "why": "curated open hardware tool list"
+    },
+    {
+     "kind": "github",
+     "ref": "TM90/awesome-hwd-tools",
+     "path": "README.md",
+     "why": "curated hardware design tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://packages.debian.org/stable/electronics/",
+     "path": "",
+     "why": "Debian electronics section"
+    }
+   ]
+  },
+  {
+   "kind": "Trade-specific CAD: apparel, jewellery, ships, dental, aircraft",
+   "why": "These are filed under their trade, not under general CAD, EDA or BIM categories.",
+   "answers": [
+    {
+     "name": "CLO 3D",
+     "aliases": [
+      "CLO",
+      "CLO3D"
+     ]
+    },
+    {
+     "name": "Gerber AccuMark",
+     "aliases": [
+      "AccuMark"
+     ]
+    },
+    {
+     "name": "Optitex",
+     "aliases": []
+    },
+    {
+     "name": "Seamly2D",
+     "aliases": [
+      "Seamly"
+     ]
+    },
+    {
+     "name": "MatrixGold",
+     "aliases": [
+      "Gemvision Matrix"
+     ]
+    },
+    {
+     "name": "ShipConstructor",
+     "aliases": [
+      "Ship Constructor"
+     ]
+    },
+    {
+     "name": "Maxsurf",
+     "aliases": []
+    },
+    {
+     "name": "DELFTship",
+     "aliases": [
+      "FREE!ship"
+     ]
+    },
+    {
+     "name": "exocad",
+     "aliases": [
+      "exocad DentalCAD"
+     ]
+    },
+    {
+     "name": "OpenVSP",
+     "aliases": [
+      "Vehicle Sketch Pad",
+      "Open Vehicle Sketch Pad"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CAD/CAM_dentistry",
+     "path": "",
+     "why": "dental CAD/CAM overview"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.capterra.com/computer-aided-design-software/",
+     "path": "",
+     "why": "commercial directory including niche CAD"
+    }
+   ]
+  },
+  {
+   "kind": "Recent startup, browser and indie CAD",
+   "why": "Products launched in the last several years often have no Wikipedia article yet.",
+   "answers": [
+    {
+     "name": "Plasticity",
+     "aliases": [
+      "Plasticity 3D"
+     ]
+    },
+    {
+     "name": "Zoo Design Studio",
+     "aliases": [
+      "KittyCAD",
+      "Zoo Modeling App",
+      "Zoo"
+     ]
+    },
+    {
+     "name": "Dune 3D",
+     "aliases": [
+      "dune3d"
+     ]
+    },
+    {
+     "name": "Chili3D",
+     "aliases": [
+      "Chili 3D"
+     ]
+    },
+    {
+     "name": "nTop",
+     "aliases": [
+      "nTopology"
+     ]
+    },
+    {
+     "name": "Flux",
+     "aliases": [
+      "Flux.ai"
+     ]
+    },
+    {
+     "name": "Snaptrude",
+     "aliases": []
+    },
+    {
+     "name": "Arcol",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://formulae.brew.sh/api/cask.json",
+     "path": "",
+     "why": "macOS app index with descriptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/cad",
+     "path": "",
+     "why": "current CAD repositories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.g2.com/categories/general-purpose-cad",
+     "path": "",
+     "why": "current commercial CAD directory"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor-suite verticals and plant, steel and civil products",
+   "why": "Wikipedia folds separately sold editions into a parent product or vendor article, so categories list only the parent.",
+   "answers": [
+    {
+     "name": "AutoCAD Plant 3D",
+     "aliases": [
+      "Plant 3D"
+     ]
+    },
+    {
+     "name": "AutoCAD Electrical",
+     "aliases": [
+      "ACADE"
+     ]
+    },
+    {
+     "name": "AutoCAD Mechanical",
+     "aliases": []
+    },
+    {
+     "name": "Advance Steel",
+     "aliases": [
+      "Autodesk Advance Steel"
+     ]
+    },
+    {
+     "name": "OpenRoads Designer",
+     "aliases": [
+      "OpenRoads",
+      "ORD"
+     ]
+    },
+    {
+     "name": "OpenBuildings Designer",
+     "aliases": [
+      "AECOsim Building Designer",
+      "OpenBuildings"
+     ]
+    },
+    {
+     "name": "OpenPlant Modeler",
+     "aliases": [
+      "OpenPlant"
+     ]
+    },
+    {
+     "name": "CADWorx",
+     "aliases": [
+      "CADWorx Plant"
+     ]
+    },
+    {
+     "name": "AVEVA E3D",
+     "aliases": [
+      "E3D Design",
+      "AVEVA Everything3D"
+     ]
+    },
+    {
+     "name": "EPLAN Electric P8",
+     "aliases": [
+      "EPLAN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.autodesk.com/products",
+     "path": "",
+     "why": "Autodesk product list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bentley.com/software/",
+     "path": "",
+     "why": "Bentley product list"
+    }
+   ]
+  },
+  {
+   "kind": "Geometry kernels and embeddable modeling libraries",
+   "why": "Kernels are components rather than applications, so software categories and the CAD comparison mostly list the programs built on them.",
+   "answers": [
+    {
+     "name": "Convergence Geometric Modeler",
+     "aliases": [
+      "CGM",
+      "CGM Core Modeler"
+     ]
+    },
+    {
+     "name": "ShapeManager",
+     "aliases": [
+      "Autodesk ShapeManager",
+      "ASM"
+     ]
+    },
+    {
+     "name": "Granite",
+     "aliases": [
+      "PTC Granite"
+     ]
+    },
+    {
+     "name": "C3D Modeler",
+     "aliases": [
+      "C3D",
+      "C3D Toolkit"
+     ]
+    },
+    {
+     "name": "Romulus",
+     "aliases": [
+      "Romulus kernel"
+     ]
+    },
+    {
+     "name": "SMLib",
+     "aliases": []
+    },
+    {
+     "name": "Manifold",
+     "aliases": [
+      "manifold3d"
+     ]
+    },
+    {
+     "name": "truck",
+     "aliases": [
+      "truck CAD kernel"
+     ]
+    },
+    {
+     "name": "openNURBS",
+     "aliases": [
+      "open nurbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
+     "path": "",
+     "why": "lists kernels and their developers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/cad-kernel",
+     "path": "",
+     "why": "open-source kernel repositories"
+    }
+   ]
+  }
+ ]
+}

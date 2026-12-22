@@ -1,0 +1,487 @@
+{
+ "cid": "profiler",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Interpreted-language ecosystem profilers (Python, Ruby, PHP, JS)",
+   "why": "They ship through language package registries (PyPI, RubyGems, npm, PECL), not distro system categories or kernel and runtime source trees.",
+   "answers": [
+    {
+     "name": "py-spy",
+     "aliases": [
+      "pyspy"
+     ]
+    },
+    {
+     "name": "Scalene",
+     "aliases": []
+    },
+    {
+     "name": "pyinstrument",
+     "aliases": []
+    },
+    {
+     "name": "line_profiler",
+     "aliases": [
+      "kernprof",
+      "line-profiler"
+     ]
+    },
+    {
+     "name": "memray",
+     "aliases": []
+    },
+    {
+     "name": "rbspy",
+     "aliases": []
+    },
+    {
+     "name": "stackprof",
+     "aliases": []
+    },
+    {
+     "name": "XHProf",
+     "aliases": [
+      "xhprof"
+     ]
+    },
+    {
+     "name": "Xdebug",
+     "aliases": []
+    },
+    {
+     "name": "0x",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "debugging and profiling sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+     "path": "",
+     "why": "per-language tool tables"
+    }
+   ]
+  },
+  {
+   "kind": "JVM and .NET profilers, many commercial",
+   "why": "These are proprietary or bundled with IDEs and SDKs, so they are absent from Linux package categories, and OpenJDK only carries JFR.",
+   "answers": [
+    {
+     "name": "async-profiler",
+     "aliases": []
+    },
+    {
+     "name": "VisualVM",
+     "aliases": [
+      "Java VisualVM",
+      "jvisualvm"
+     ]
+    },
+    {
+     "name": "JProfiler",
+     "aliases": []
+    },
+    {
+     "name": "YourKit",
+     "aliases": [
+      "YourKit Java Profiler"
+     ]
+    },
+    {
+     "name": "Java Mission Control",
+     "aliases": [
+      "JMC"
+     ]
+    },
+    {
+     "name": "honest-profiler",
+     "aliases": []
+    },
+    {
+     "name": "dotTrace",
+     "aliases": []
+    },
+    {
+     "name": "dotMemory",
+     "aliases": []
+    },
+    {
+     "name": "ANTS Performance Profiler",
+     "aliases": [
+      "ANTS Profiler"
+     ]
+    },
+    {
+     "name": "PerfView",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "performance analysis section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+     "path": "",
+     "why": "Java and .NET entries"
+    }
+   ]
+  },
+  {
+   "kind": "HPC and parallel performance tools",
+   "why": "These come from the research and supercomputing community and are distributed through Spack or by national labs, not through repology system categories.",
+   "answers": [
+    {
+     "name": "TAU",
+     "aliases": [
+      "Tuning and Analysis Utilities"
+     ]
+    },
+    {
+     "name": "HPCToolkit",
+     "aliases": []
+    },
+    {
+     "name": "Scalasca",
+     "aliases": []
+    },
+    {
+     "name": "Paraver",
+     "aliases": []
+    },
+    {
+     "name": "Extrae",
+     "aliases": []
+    },
+    {
+     "name": "CrayPat",
+     "aliases": []
+    },
+    {
+     "name": "mpiP",
+     "aliases": []
+    },
+    {
+     "name": "Caliper",
+     "aliases": []
+    },
+    {
+     "name": "Open|SpeedShop",
+     "aliases": [
+      "OpenSpeedShop"
+     ]
+    },
+    {
+     "name": "Linaro MAP",
+     "aliases": [
+      "Arm MAP",
+      "Allinea MAP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.vi-hps.org/tools/",
+     "path": "",
+     "why": "VI-HPS tool catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+     "path": "",
+     "why": "multithreaded and parallel section"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and discontinued commercial profilers",
+   "why": "Their era and vendors (DEC, SGI, Sun, Rational, pre-Instruments Apple) predate the harvested trees and live packages.",
+   "answers": [
+    {
+     "name": "prof",
+     "aliases": []
+    },
+    {
+     "name": "pixie",
+     "aliases": []
+    },
+    {
+     "name": "DCPI",
+     "aliases": [
+      "Digital Continuous Profiling Infrastructure"
+     ]
+    },
+    {
+     "name": "ATOM",
+     "aliases": []
+    },
+    {
+     "name": "Rational Quantify",
+     "aliases": [
+      "Quantify"
+     ]
+    },
+    {
+     "name": "Rational Purify",
+     "aliases": [
+      "Purify"
+     ]
+    },
+    {
+     "name": "Shark",
+     "aliases": [
+      "CHUD Shark"
+     ]
+    },
+    {
+     "name": "SpeedShop",
+     "aliases": [
+      "SGI SpeedShop"
+     ]
+    },
+    {
+     "name": "BoundsChecker",
+     "aliases": []
+    },
+    {
+     "name": "Insure++",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "old tool entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+     "path": "",
+     "why": "historical entries"
+    }
+   ]
+  },
+  {
+   "kind": "GPU and graphics profilers",
+   "why": "These are vendor SDK binaries (NVIDIA, AMD, Microsoft, Arm), outside distro system categories and the kernel and compiler trees.",
+   "answers": [
+    {
+     "name": "Nsight Systems",
+     "aliases": [
+      "NVIDIA Nsight Systems",
+      "nsys"
+     ]
+    },
+    {
+     "name": "Nsight Compute",
+     "aliases": [
+      "ncu"
+     ]
+    },
+    {
+     "name": "nvprof",
+     "aliases": []
+    },
+    {
+     "name": "NVIDIA Visual Profiler",
+     "aliases": [
+      "nvvp"
+     ]
+    },
+    {
+     "name": "Radeon GPU Profiler",
+     "aliases": [
+      "RGP"
+     ]
+    },
+    {
+     "name": "PIX",
+     "aliases": [
+      "PIX on Windows"
+     ]
+    },
+    {
+     "name": "Intel GPA",
+     "aliases": [
+      "Intel Graphics Performance Analyzers"
+     ]
+    },
+    {
+     "name": "Arm Streamline",
+     "aliases": [
+      "Streamline"
+     ]
+    },
+    {
+     "name": "AMD CodeXL",
+     "aliases": [
+      "CodeXL"
+     ]
+    },
+    {
+     "name": "rocprof",
+     "aliases": [
+      "rocprofiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+     "path": "",
+     "why": "GPU tool entries"
+    }
+   ]
+  },
+  {
+   "kind": "Game-engine and frame profilers, plus Windows native tools",
+   "why": "Game-dev and Windows tooling is mostly closed source or engine-bundled, so Linux system repos and Unix source trees never list it.",
+   "answers": [
+    {
+     "name": "Superluminal",
+     "aliases": []
+    },
+    {
+     "name": "Optick",
+     "aliases": [
+      "Brofiler"
+     ]
+    },
+    {
+     "name": "Remotery",
+     "aliases": []
+    },
+    {
+     "name": "microprofile",
+     "aliases": [
+      "MicroProfile"
+     ]
+    },
+    {
+     "name": "easy_profiler",
+     "aliases": [
+      "easy profiler"
+     ]
+    },
+    {
+     "name": "Unreal Insights",
+     "aliases": []
+    },
+    {
+     "name": "Unity Profiler",
+     "aliases": []
+    },
+    {
+     "name": "Very Sleepy",
+     "aliases": []
+    },
+    {
+     "name": "Windows Performance Analyzer",
+     "aliases": [
+      "WPA",
+      "xperf",
+      "Windows Performance Toolkit"
+     ]
+    },
+    {
+     "name": "AQtime",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+     "path": "",
+     "why": "C/C++ and Windows entries"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "",
+     "why": "WPA and xperf docs"
+    }
+   ]
+  },
+  {
+   "kind": "Recent continuous and mobile profiling systems",
+   "why": "They appeared recently or ship as cloud and mobile SDK components, after or outside the harvested sources.",
+   "answers": [
+    {
+     "name": "Pyroscope",
+     "aliases": [
+      "Grafana Pyroscope"
+     ]
+    },
+    {
+     "name": "Parca",
+     "aliases": []
+    },
+    {
+     "name": "Google-Wide Profiling",
+     "aliases": [
+      "GWP"
+     ]
+    },
+    {
+     "name": "Elastic Universal Profiling",
+     "aliases": [
+      "Prodfiler"
+     ]
+    },
+    {
+     "name": "Perfetto",
+     "aliases": []
+    },
+    {
+     "name": "Simpleperf",
+     "aliases": []
+    },
+    {
+     "name": "Android Studio Profiler",
+     "aliases": [
+      "Android Profiler"
+     ]
+    },
+    {
+     "name": "tracemalloc",
+     "aliases": []
+    },
+    {
+     "name": "Samply",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "path": "",
+     "why": "tracemalloc module"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+     "path": "",
+     "why": "newer entries"
+    }
+   ]
+  }
+ ]
+}

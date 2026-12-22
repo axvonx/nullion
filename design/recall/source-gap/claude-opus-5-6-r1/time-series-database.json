@@ -1,0 +1,521 @@
+{
+ "cid": "time-series-database",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "industrial process historians",
+   "why": "Proprietary OT/SCADA products sold by automation vendors have no public repo and are rarely filed under time-series categories.",
+   "answers": [
+    {
+     "name": "PI System",
+     "aliases": [
+      "OSIsoft PI",
+      "PI Server",
+      "AVEVA PI",
+      "PI Data Archive",
+      "PI"
+     ]
+    },
+    {
+     "name": "Proficy Historian",
+     "aliases": [
+      "GE Historian",
+      "GE Proficy Historian",
+      "iHistorian"
+     ]
+    },
+    {
+     "name": "Wonderware Historian",
+     "aliases": [
+      "AVEVA Historian",
+      "IndustrialSQL Server",
+      "InSQL"
+     ]
+    },
+    {
+     "name": "FactoryTalk Historian",
+     "aliases": [
+      "Rockwell Historian",
+      "FactoryTalk Historian SE"
+     ]
+    },
+    {
+     "name": "InfoPlus.21",
+     "aliases": [
+      "IP.21",
+      "IP21",
+      "Aspen InfoPlus.21",
+      "AspenTech IP.21"
+     ]
+    },
+    {
+     "name": "Uniformance PHD",
+     "aliases": [
+      "Honeywell PHD",
+      "Process History Database"
+     ]
+    },
+    {
+     "name": "Canary Historian",
+     "aliases": [
+      "Canary Labs Historian",
+      "Canary"
+     ]
+    },
+    {
+     "name": "eDNA",
+     "aliases": [
+      "eDNA Historian",
+      "InStep eDNA"
+     ]
+    },
+    {
+     "name": "Exaquantum",
+     "aliases": [
+      "Yokogawa Exaquantum"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Operational_historian",
+     "path": "",
+     "why": "article on process historians"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Industrial automation software",
+     "path": "",
+     "why": "automation vendor products"
+    }
+   ]
+  },
+  {
+   "kind": "standalone open-source TSDB servers",
+   "why": "The listings open the source trees of a few individual stores, which name their own files rather than rival projects.",
+   "answers": [
+    {
+     "name": "GreptimeDB",
+     "aliases": [
+      "Greptime"
+     ]
+    },
+    {
+     "name": "CnosDB",
+     "aliases": []
+    },
+    {
+     "name": "openGemini",
+     "aliases": [
+      "open Gemini"
+     ]
+    },
+    {
+     "name": "SiriDB",
+     "aliases": []
+    },
+    {
+     "name": "Warp 10",
+     "aliases": [
+      "Warp10"
+     ]
+    },
+    {
+     "name": "HoraeDB",
+     "aliases": [
+      "CeresDB",
+      "Apache HoraeDB"
+     ]
+    },
+    {
+     "name": "LinDB",
+     "aliases": []
+    },
+    {
+     "name": "DalmatinerDB",
+     "aliases": [
+      "Dalmatiner"
+     ]
+    },
+    {
+     "name": "Riak TS",
+     "aliases": [
+      "RiakTS"
+     ]
+    },
+    {
+     "name": "Heroic",
+     "aliases": [
+      "Spotify Heroic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "curated TSDB list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "ranked list of time-series DBMSs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_series_database",
+     "path": "",
+     "why": "overview article with examples"
+    }
+   ]
+  },
+  {
+   "kind": "Prometheus long-term and scale-out metric backends",
+   "why": "The Prometheus listing covers only its local tsdb directory, not the separate projects that store its data remotely.",
+   "answers": [
+    {
+     "name": "Thanos",
+     "aliases": [
+      "Thanos Prometheus"
+     ]
+    },
+    {
+     "name": "Grafana Mimir",
+     "aliases": [
+      "Mimir"
+     ]
+    },
+    {
+     "name": "M3",
+     "aliases": [
+      "M3DB",
+      "Uber M3"
+     ]
+    },
+    {
+     "name": "Cortex",
+     "aliases": [
+      "Cortex Metrics",
+      "CortexMetrics"
+     ]
+    },
+    {
+     "name": "Promscale",
+     "aliases": [
+      "Timescale Promscale"
+     ]
+    },
+    {
+     "name": "FiloDB",
+     "aliases": []
+    },
+    {
+     "name": "Metrictank",
+     "aliases": [
+      "Grafana Metrictank"
+     ]
+    },
+    {
+     "name": "Khronus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://prometheus.io/docs/operating/integrations/",
+     "path": "",
+     "why": "lists remote storage integrations"
+    },
+    {
+     "kind": "github",
+     "ref": "roaldnefs/awesome-prometheus",
+     "path": "README.md",
+     "why": "curated Prometheus ecosystem list"
+    }
+   ]
+  },
+  {
+   "kind": "research prototypes and paper-only designs",
+   "why": "Academic systems are named in VLDB, SIGMOD and FAST papers, which no current source indexes.",
+   "answers": [
+    {
+     "name": "BTrDB",
+     "aliases": [
+      "Berkeley Tree Database",
+      "BTrDb"
+     ]
+    },
+    {
+     "name": "ModelarDB",
+     "aliases": [
+      "Modelar DB"
+     ]
+    },
+    {
+     "name": "ByteSeries",
+     "aliases": []
+    },
+    {
+     "name": "Heracles",
+     "aliases": []
+    },
+    {
+     "name": "TimeUnion",
+     "aliases": []
+    },
+    {
+     "name": "Chimp",
+     "aliases": [
+      "Chimp128"
+     ]
+    },
+    {
+     "name": "Sprintz",
+     "aliases": []
+    },
+    {
+     "name": "tsdb",
+     "aliases": [
+      "ntop tsdb"
+     ]
+    },
+    {
+     "name": "Peregreen",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dblp.org/search?q=time%20series%20database",
+     "path": "",
+     "why": "paper titles naming systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/a/jensen_s_1",
+     "path": "",
+     "why": "author of the TSMS survey and ModelarDB"
+    }
+   ]
+  },
+  {
+   "kind": "managed cloud and hosted services",
+   "why": "Closed services exist only in vendor product catalogues, with no source tree to list.",
+   "answers": [
+    {
+     "name": "Azure Time Series Insights",
+     "aliases": [
+      "Time Series Insights",
+      "TSI"
+     ]
+    },
+    {
+     "name": "Amazon Managed Service for Prometheus",
+     "aliases": [
+      "AMP",
+      "AWS Managed Prometheus"
+     ]
+    },
+    {
+     "name": "Google Cloud Managed Service for Prometheus",
+     "aliases": [
+      "GMP",
+      "Google Managed Prometheus"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud Lindorm",
+     "aliases": [
+      "Lindorm",
+      "LindormTSDB"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud TSDB",
+     "aliases": [
+      "Aliyun TSDB"
+     ]
+    },
+    {
+     "name": "InfluxDB Cloud",
+     "aliases": [
+      "Influx Cloud"
+     ]
+    },
+    {
+     "name": "Hosted Graphite",
+     "aliases": [
+      "HostedGraphite"
+     ]
+    },
+    {
+     "name": "TempoDB",
+     "aliases": [
+      "Tempo DB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "includes cloud services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/databases/",
+     "path": "",
+     "why": "AWS database catalogue"
+    }
+   ]
+  },
+  {
+   "kind": "financial tick databases",
+   "why": "Trading-floor stores are proprietary or finance-specific and described as tick or market data platforms, not as time-series databases.",
+   "answers": [
+    {
+     "name": "OneTick",
+     "aliases": [
+      "OneMarketData OneTick"
+     ]
+    },
+    {
+     "name": "Arctic",
+     "aliases": [
+      "ArcticDB",
+      "Man AHL Arctic"
+     ]
+    },
+    {
+     "name": "MarketStore",
+     "aliases": [
+      "Alpaca MarketStore"
+     ]
+    },
+    {
+     "name": "DolphinDB",
+     "aliases": [
+      "Dolphin DB"
+     ]
+    },
+    {
+     "name": "eXtremeDB",
+     "aliases": [
+      "McObject eXtremeDB",
+      "eXtremeDB Financial Edition"
+     ]
+    },
+    {
+     "name": "FAME",
+     "aliases": [
+      "FAME database",
+      "Forecasting Analysis and Modeling Environment"
+     ]
+    },
+    {
+     "name": "Vhayu Velocity",
+     "aliases": [
+      "Vhayu",
+      "Velocity Analytics"
+     ]
+    },
+    {
+     "name": "Shakti",
+     "aliases": [
+      "Shakti DB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/FAME_(database)",
+     "path": "",
+     "why": "the historical economic time-series database"
+    },
+    {
+     "kind": "github",
+     "ref": "wilsonfreitas/awesome-quant",
+     "path": "README.md",
+     "why": "curated quant finance tools"
+    }
+   ]
+  },
+  {
+   "kind": "embedded libraries and extensions of other databases",
+   "why": "The Postgres and Redis trees hold only core code, so third-party extensions, modules and linkable engines never appear.",
+   "answers": [
+    {
+     "name": "RedisTimeSeries",
+     "aliases": [
+      "Redis TimeSeries",
+      "Redis Time Series"
+     ]
+    },
+    {
+     "name": "Informix TimeSeries",
+     "aliases": [
+      "IBM Informix TimeSeries",
+      "Informix TimeSeries DataBlade"
+     ]
+    },
+    {
+     "name": "pg_timeseries",
+     "aliases": [
+      "Tembo pg_timeseries"
+     ]
+    },
+    {
+     "name": "tstorage",
+     "aliases": []
+    },
+    {
+     "name": "FlashDB",
+     "aliases": [
+      "Flash DB"
+     ]
+    },
+    {
+     "name": "Apache TsFile",
+     "aliases": [
+      "TsFile"
+     ]
+    },
+    {
+     "name": "GridDB",
+     "aliases": [
+      "Toshiba GridDB"
+     ]
+    },
+    {
+     "name": "Oracle TimeSeries",
+     "aliases": [
+      "Oracle Time Series cartridge",
+      "Oracle8 Time Series Cartridge"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "includes libraries and extensions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://redis.io/docs/latest/develop/data-types/timeseries/",
+     "path": "",
+     "why": "Redis time series documentation"
+    }
+   ]
+  }
+ ]
+}

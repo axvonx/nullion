@@ -1,0 +1,403 @@
+{
+ "cid": "video-game-console-1990s",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Non-Nintendo handheld consoles",
+   "why": "The MAME listing is limited to src/mame/nintendo and the wiki source is the PlayStation category, so handhelds from SNK, Bandai, Tiger, Watara, Bit Corporation and Hartung are missed unless libretro's small dat folder happens to include them.",
+   "answers": [
+    {
+     "name": "Neo Geo Pocket",
+     "aliases": [
+      "NGP"
+     ]
+    },
+    {
+     "name": "Neo Geo Pocket Color",
+     "aliases": [
+      "NGPC"
+     ]
+    },
+    {
+     "name": "WonderSwan",
+     "aliases": [
+      "Bandai WonderSwan"
+     ]
+    },
+    {
+     "name": "Watara Supervision",
+     "aliases": [
+      "Supervision",
+      "QuickShot Supervision"
+     ]
+    },
+    {
+     "name": "Gamate",
+     "aliases": [
+      "Bit Corporation Gamate"
+     ]
+    },
+    {
+     "name": "Game Master",
+     "aliases": [
+      "Hartung Game Master"
+     ]
+    },
+    {
+     "name": "Tiger R-Zone",
+     "aliases": [
+      "R-Zone"
+     ]
+    },
+    {
+     "name": "Tiger Game.com",
+     "aliases": [
+      "Game.com"
+     ]
+    },
+    {
+     "name": "Mega Duck",
+     "aliases": [
+      "Cougar Boy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "hash",
+     "why": "software lists per system: ngp.xml, wswan.xml, svision.xml, gamate.xml, gmaster.xml, rzone.xml, gamecom.xml, megaduck.xml"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Handheld game consoles",
+     "path": "",
+     "why": "enumerates handheld consoles of all vendors"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/mame/snk",
+     "path": "",
+     "why": "SNK drivers including Neo Geo Pocket"
+    }
+   ]
+  },
+  {
+   "kind": "Sega, SNK, NEC and Atari home consoles",
+   "why": "The only console-specific sources are a Nintendo-only MAME directory and a PlayStation category, so other vendors' home consoles depend on libretro's dat folder alone.",
+   "answers": [
+    {
+     "name": "Sega Saturn",
+     "aliases": [
+      "Saturn"
+     ]
+    },
+    {
+     "name": "Dreamcast",
+     "aliases": [
+      "Sega Dreamcast"
+     ]
+    },
+    {
+     "name": "Neo Geo AES",
+     "aliases": [
+      "Neo Geo",
+      "AES"
+     ]
+    },
+    {
+     "name": "Neo Geo CD",
+     "aliases": [
+      "Neo-Geo CD"
+     ]
+    },
+    {
+     "name": "Atari Jaguar",
+     "aliases": [
+      "Jaguar"
+     ]
+    },
+    {
+     "name": "Game Gear",
+     "aliases": [
+      "Sega Game Gear"
+     ]
+    },
+    {
+     "name": "Sega Nomad",
+     "aliases": [
+      "Nomad"
+     ]
+    },
+    {
+     "name": "PC-FX",
+     "aliases": [
+      "NEC PC-FX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fifth-generation video game consoles",
+     "path": "",
+     "why": "lists the mid-1990s home consoles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fourth-generation video game consoles",
+     "path": "",
+     "why": "lists the early-1990s 16-bit consoles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/mame/sega",
+     "path": "",
+     "why": "Sega drivers: Saturn, Dreamcast, Game Gear"
+    }
+   ]
+  },
+  {
+   "kind": "CD and multimedia set-top consoles",
+   "why": "These machines are rarely emulated, so they seldom appear in libretro DATs, and none of them are Nintendo or PlayStation.",
+   "answers": [
+    {
+     "name": "Philips CD-i",
+     "aliases": [
+      "CD-i",
+      "CDi"
+     ]
+    },
+    {
+     "name": "3DO Interactive Multiplayer",
+     "aliases": [
+      "3DO"
+     ]
+    },
+    {
+     "name": "Amiga CD32",
+     "aliases": [
+      "CD32"
+     ]
+    },
+    {
+     "name": "Commodore CDTV",
+     "aliases": [
+      "CDTV"
+     ]
+    },
+    {
+     "name": "Memorex VIS",
+     "aliases": [
+      "Tandy VIS",
+      "VIS"
+     ]
+    },
+    {
+     "name": "Pioneer LaserActive",
+     "aliases": [
+      "LaserActive"
+     ]
+    },
+    {
+     "name": "Bandai Pippin",
+     "aliases": [
+      "Pippin",
+      "Apple Pippin",
+      "Pippin Atmark"
+     ]
+    },
+    {
+     "name": "FM Towns Marty",
+     "aliases": [
+      "Marty"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:CD-ROM-based consoles",
+     "path": "",
+     "why": "enumerates CD-based consoles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/mame/philips",
+     "path": "",
+     "why": "CD-i driver"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "hash",
+     "why": "cdi.xml, 3do_m2.xml, cd32.xml, cdtv.xml, pippin.xml, fmtowns_cd.xml"
+    }
+   ]
+  },
+  {
+   "kind": "Educational and children's consoles",
+   "why": "Toy-market educational machines have almost no emulator or ROM-set presence, so DAT and emulator-driver sources skip them.",
+   "answers": [
+    {
+     "name": "Sega Pico",
+     "aliases": [
+      "Pico",
+      "Kids Computer Pico"
+     ]
+    },
+    {
+     "name": "Casio Loopy",
+     "aliases": [
+      "Loopy"
+     ]
+    },
+    {
+     "name": "Bandai Playdia",
+     "aliases": [
+      "Playdia"
+     ]
+    },
+    {
+     "name": "Konami Picno",
+     "aliases": [
+      "Picno"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational video game consoles",
+     "path": "",
+     "why": "enumerates learning consoles"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "hash",
+     "why": "pico.xml, casloopy.xml, picno.xml"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial failures and single-market consoles",
+   "why": "Short-lived or one-country consoles have little dump coverage, so DATs omit them, and no source here lists them by market.",
+   "answers": [
+    {
+     "name": "Super A'Can",
+     "aliases": [
+      "Funtech Super A'Can"
+     ]
+    },
+    {
+     "name": "Amstrad GX4000",
+     "aliases": [
+      "GX4000"
+     ]
+    },
+    {
+     "name": "Commodore 64 Games System",
+     "aliases": [
+      "C64GS",
+      "C64 Games System"
+     ]
+    },
+    {
+     "name": "CPS Changer",
+     "aliases": [
+      "Capcom CPS Changer"
+     ]
+    },
+    {
+     "name": "Atari Jaguar",
+     "aliases": [
+      "Jaguar"
+     ]
+    },
+    {
+     "name": "Mega Duck",
+     "aliases": [
+      "Cougar Boy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued video game consoles",
+     "path": "",
+     "why": "lists failed and short-lived consoles"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "hash",
+     "why": "supracan.xml, gx4000.xml, c64_cart.xml"
+    }
+   ]
+  },
+  {
+   "kind": "Late-1990s Nintendo hardware outside the listed directory's naming",
+   "why": "MAME groups drivers by family, so Game Boy Color sits in the Game Boy driver and may not surface as its own name.",
+   "answers": [
+    {
+     "name": "Game Boy Color",
+     "aliases": [
+      "GBC"
+     ]
+    },
+    {
+     "name": "Virtual Boy",
+     "aliases": [
+      "VB"
+     ]
+    },
+    {
+     "name": "Nintendo 64",
+     "aliases": [
+      "N64"
+     ]
+    },
+    {
+     "name": "Super Nintendo Entertainment System",
+     "aliases": [
+      "SNES",
+      "Super Nintendo",
+      "Super Famicom"
+     ]
+    },
+    {
+     "name": "Game Boy",
+     "aliases": [
+      "GB"
+     ]
+    },
+    {
+     "name": "Sega Genesis",
+     "aliases": [
+      "Genesis",
+      "Mega Drive",
+      "Sega Mega Drive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo consoles",
+     "path": "",
+     "why": "names each Nintendo console individually"
+    },
+    {
+     "kind": "github",
+     "ref": "libretro/libretro-database",
+     "path": "rdb",
+     "why": "one database per named system, broader than dat/"
+    }
+   ]
+  }
+ ]
+}

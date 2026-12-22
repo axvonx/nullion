@@ -1,0 +1,122 @@
+[
+ {
+  "guess": "PathCombine",
+  "member": true,
+  "unsure": false,
+  "name": "PathCombine",
+  "tier": "leak",
+  "why": "Documented shlwapi path function (PathCombineW/A) in the Windows API reference."
+ },
+ {
+  "guess": "PathCanonicalize",
+  "member": true,
+  "unsure": false,
+  "name": "PathCanonicalize",
+  "tier": "race",
+  "why": "Documented shlwapi path function (PathCanonicalizeW/A) in the Windows API reference."
+ },
+ {
+  "guess": "StrFormatByteSizeW",
+  "member": true,
+  "unsure": false,
+  "name": "StrFormatByteSize",
+  "tier": "heisenbug",
+  "why": "Documented shlwapi string function (StrFormatByteSizeW) in the Windows API reference."
+ },
+ {
+  "guess": "SHAutoComplete",
+  "member": true,
+  "unsure": false,
+  "name": "SHAutoComplete",
+  "tier": "race",
+  "why": "Documented shell function that enables AutoComplete on a window's edit control."
+ },
+ {
+  "guess": "SysAllocString",
+  "member": true,
+  "unsure": false,
+  "name": "SysAllocString",
+  "tier": "leak",
+  "why": "Documented OLE Automation function (oleaut32) for allocating BSTR strings."
+ },
+ {
+  "guess": "VariantChangeType",
+  "member": true,
+  "unsure": false,
+  "name": "VariantChangeType",
+  "tier": "race",
+  "why": "Documented OLE Automation function (oleaut32) for converting VARIANT types."
+ },
+ {
+  "guess": "SafeArrayCreate",
+  "member": true,
+  "unsure": false,
+  "name": "SafeArrayCreate",
+  "tier": "leak",
+  "why": "Documented OLE Automation function (oleaut32) for creating SAFEARRAY objects."
+ },
+ {
+  "guess": "ImageNtHeader",
+  "member": true,
+  "unsure": false,
+  "name": "ImageNtHeader",
+  "tier": "heisenbug",
+  "why": "Documented Image Help (dbghelp/imagehlp) function for locating a PE image's NT headers."
+ },
+ {
+  "guess": "PdhOpenQuery",
+  "member": true,
+  "unsure": false,
+  "name": "PdhOpenQuery",
+  "tier": "race",
+  "why": "Documented Performance Data Helper function exported by pdh.dll."
+ },
+ {
+  "guess": "PdhCollectQueryData",
+  "member": true,
+  "unsure": false,
+  "name": "PdhCollectQueryData",
+  "tier": "heisenbug",
+  "why": "Documented Performance Data Helper function exported by pdh.dll."
+ },
+ {
+  "guess": "StartTrace",
+  "member": true,
+  "unsure": false,
+  "name": "StartTrace",
+  "tier": "race",
+  "why": "Documented Event Tracing for Windows function (StartTraceW/A) in evntrace.h."
+ },
+ {
+  "guess": "SetThreadDescription",
+  "member": true,
+  "unsure": false,
+  "name": "SetThreadDescription",
+  "tier": "race",
+  "why": "Documented kernel32 function, available since Windows 10 version 1607."
+ },
+ {
+  "guess": "GetSystemTimePreciseAsFileTime",
+  "member": true,
+  "unsure": false,
+  "name": "GetSystemTimePreciseAsFileTime",
+  "tier": "heisenbug",
+  "why": "Documented kernel32 function, available since Windows 8."
+ },
+ {
+  "guess": "GetTempPath2",
+  "member": true,
+  "unsure": false,
+  "name": "GetTempPath2",
+  "tier": "heisenbug",
+  "why": "Documented newer fileapi function (GetTempPath2W/A) added in recent Windows 11 SDKs."
+ },
+ {
+  "guess": "IsWow64Process2",
+  "member": true,
+  "unsure": false,
+  "name": "IsWow64Process2",
+  "tier": "race",
+  "why": "Documented kernel32 function, available since Windows 10 version 1511 (updated in later builds)."
+ }
+]
