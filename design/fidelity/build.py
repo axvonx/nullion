@@ -22,7 +22,7 @@ if strays: raise SystemExit(f'scenes/ has layers not in ORDER: {strays}')
 order = a.only.split(',') if a.only else ORDER
 if a.props3t:
     a.titles = True  # accepted versions only, as on the titles page
-    if not a.only: order = [l for l in ORDER if (d / 'props3t' / f'{l}.js').exists()]
+    if not a.only: order = [l for l in ORDER if (d / 'props3t' / f'{l}.js').exists() or (d / 'props3t' / f'{l}.critters.js').exists()]  # props, critters or both
 if a.only and not a.out and not a.index: raise SystemExit('--only needs --out, or --index for a preliminary owner page')
 KINDS = {'real', 'master', 'cg', 'material'}
 
@@ -105,11 +105,12 @@ for layer, vs in wanted.items():
         assets[layer]['versions'][v] = {'refs': out}
         js.append(f'// ==== scenes/{sid}.js ====\n' + src.read_text())
 if a.props3t:
+    for f in sorted((d / 'props3t' / 'species').glob('*.js')):  # species shared by several layers (a parent's critter in its sublayers): before the layers
+        js.append(f'// ==== props3t/species/{f.name} ====\n' + f.read_text())
     for layer in wanted:
-        pf = d / 'props3t' / f'{layer}.js'
-        if not pf.exists(): raise SystemExit(f'--props3t: no {pf}')
-        js.append(f'// ==== props3t/{layer}.js ====\n' + pf.read_text())
-        cf = d / 'props3t' / f'{layer}.critters.js'  # the layer's critters (mount roam), when it has them
+        pf, cf = d / 'props3t' / f'{layer}.js', d / 'props3t' / f'{layer}.critters.js'  # its props; its critters (mount roam)
+        if not pf.exists() and not cf.exists(): raise SystemExit(f'--props3t: {layer} has neither {pf.name} nor {cf.name}')
+        if pf.exists(): js.append(f'// ==== props3t/{layer}.js ====\n' + pf.read_text())
         if cf.exists(): js.append(f'// ==== props3t/{layer}.critters.js ====\n' + cf.read_text())
     _ts = json.loads((d / 'titles-settled.json').read_text())['titles']
     js.append('window.SP_MODE = "props"; window.SP_TITLE = ' + json.dumps({k: v for k, v in _ts.items() if v}) + ';')

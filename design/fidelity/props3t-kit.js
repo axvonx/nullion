@@ -31,7 +31,8 @@ const MOUNTS = new Set(['floor', 'wall', 'hang', 'table', 'shelf', 'roam']);
 // out at once, as the game's spec) and its build gets k (0..count-1, the individual: a colour variant, a phase).
 // Its seats are routes: { id, mount: 'roam', path(t) -> { at: [x, y, z], yaw } } in scene coords, each walked by one
 // individual; a species takes count routes (the mix's and the solo view alike), and never counts against the cursor lane
-// (the game's critters cross the whole screen).
+// (the game's critters cross the whole screen). rare: n puts a species in the day's mix on about 1 day in n (the game's
+// alternate species, its rarer critters); seen alone it is always there.
 const DEG = Math.PI / 180, W = 300, H = 170;
 P3.LANE = [128, 172];
 P3.FILL = 0.28; P3.fill = {}; // the props' fill: a share of each material's own colour it glows with (P3.fill[versionId] overrides) // the cursor's lane: the game's middle, kept calm (props never stand in it in the mix)
@@ -69,7 +70,7 @@ P3.mix = (vid, layer, day) => {
   for (const s of seats) {
     if (taken.has(s.id)) continue;
     if (s.mount === 'roam') { // a species walks count free routes (that take it), or is not out today
-      const d = order.find((x) => !used.has(x.id) && x.mount === 'roam' && seats.filter((r) => r.mount === 'roam' && !taken.has(r.id) && fits(x, r)).length >= x.count);
+      const d = order.find((x) => !used.has(x.id) && x.mount === 'roam' && (!x.rare || hash(day * 11 + 3, defs.indexOf(x) * 17 + 9) < 1 / x.rare) && seats.filter((r) => r.mount === 'roam' && !taken.has(r.id) && fits(x, r)).length >= x.count);
       if (!d) continue;
       for (const r of seats.filter((r) => r.mount === 'roam' && !taken.has(r.id) && fits(d, r)).slice(0, d.count)) { out[r.id] = d.id; taken.add(r.id); }
       used.add(d.id); continue;
