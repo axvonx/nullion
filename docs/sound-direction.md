@@ -158,8 +158,9 @@ measurement and, for `fs:`, spectrogram; nobody has listened to the `fs:` ones y
 - **Materials and room:** brushed steel, plate, deposit boxes. A long, hard aisle, caged lamp overhead.
 - **Moves → sounds:** the handwheel turning a third of a turn in about 5 s, resting, then turning back, in a 16 s
   loop (a low ratchet, then a seated clunk); the lamp swinging on its rod (a rare small creak). The main moment is
-  the 24 bolts sliding a beat behind the wheel and seating: the owner said yes to it (2026-12-21) and the scene is
-  still to add it.
+  the 24 bolts sliding together, a beat behind the wheel, and seating (added 2026-12-21; the owner sees it in visuals
+  round 12). In the 16 s loop the wheel turns 0–4.8 s and back 8–12.8 s; the bolts slide out 1.28–5.76 s and home
+  9.28–13.76 s. They ease in and out, so the slide is soft and the seat is a settled clunk, not a slam.
 - **Two directions:** *close steel* (dry, at the door) and *the aisle* (the same parts answered by the boxes).
 - **Sources:** `lab:vault-door` (clank under 3 kHz, rings about 1 s, latch follows); `lab:relay-click` for the small
   parts; round 11's "Bank vault" direction.
