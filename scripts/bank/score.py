@@ -417,7 +417,7 @@ def score(cid: str, ev: Evidence | None, recency: bool = False) -> list[dict]:
     rdir = REPO / "scripts" / "bank" / "measure" / cid
     rdir.mkdir(parents=True, exist_ok=True)
     jp, hp = rdir / "familiarity-jev.json", rdir / "familiarity-haiku.json"
-    J = F.jev(b["prompt"], answers, json.loads(jp.read_text()) if jp.exists() else {})
+    J = F.jev(b["prompt"], answers, json.loads(jp.read_text()) if jp.exists() else {}, jp)
     jp.write_text(json.dumps(J, indent=1, ensure_ascii=False) + "\n")
     low = [a for a in answers if J[a["name"]]["confidence"] < ROUTE_BELOW]
     H = json.loads(hp.read_text()) if hp.exists() else {}

@@ -7,6 +7,7 @@ state point the module's path globals at a temporary directory. Run: python3 -I 
 import importlib.util
 import io
 import json
+import urllib.error
 import urllib.parse
 import contextlib
 import os
@@ -4482,3 +4483,46 @@ class RefreshClones(unittest.TestCase):
         (self.tmp / "corpora" / "wikipedia").mkdir()
         got = [p.relative_to(self.tmp / "corpora").as_posix() for p in self.FC.corpus_clones(self.tmp / "corpora")]
         self.assertEqual(got, ["kernel/linux", "src/thing"])
+
+
+class JevSurvivesADroppedConnection(unittest.TestCase):
+    """2026-12-22: one connection reset ended win32-api-function's scoring, and every score already paid for was lost."""
+
+    def setUp(self):
+        from unittest import mock
+        self.F = P.load_module("familiarity", ROOT / "scripts" / "sources" / "familiarity.py")
+        self.enterContext(mock.patch.dict(os.environ, {"TYPESAFE_API_KEY": "test"}))
+        self.enterContext(mock.patch.object(self.F.time, "sleep"))
+        self.enterContext(mock.patch.object(self.F, "JEV_JOBS", 1))
+        self.mock = mock
+        self.answers = [{"name": f"a{i}", "aliases": []} for i in range(self.F.JEV_BATCH + 1)]  # two requests
+
+    @staticmethod
+    def reply(req, timeout):
+        qs = json.loads(req.data)["questions"]
+        return io.BytesIO(json.dumps({"answers": {q: {"score": 1.0, "confidence": 0.9} for q in qs}}).encode())
+
+    def test_a_reset_is_retried(self):
+        reset = urllib.error.URLError(ConnectionResetError(54, "reset"))
+        calls = []
+
+        def once(req, timeout):
+            calls.append(1)
+            if len(calls) == 1:
+                raise reset
+            return self.reply(req, timeout)
+        with self.mock.patch.object(self.F.urllib.request, "urlopen", once):
+            self.assertEqual(len(self.F.jev("p", self.answers, {})), len(self.answers))
+        self.assertEqual(len(calls), 3)
+
+    def test_a_lasting_failure_raises_and_keeps_what_was_scored(self):
+        def second_fails(req, timeout):
+            if len(json.loads(req.data)["questions"]) == 1:
+                raise urllib.error.URLError(ConnectionResetError(54, "reset"))
+            return self.reply(req, timeout)
+        with tempfile.TemporaryDirectory() as d:
+            path = pathlib.Path(d) / "jev.json"
+            with self.mock.patch.object(self.F.urllib.request, "urlopen", second_fails):
+                with self.assertRaises(urllib.error.URLError):
+                    self.F.jev("p", self.answers, {}, path)
+            self.assertEqual(len(json.loads(path.read_text())), self.F.JEV_BATCH)
