@@ -39,7 +39,7 @@ the members; the game's matcher (`src/data/align-match.test.ts`) judged them aga
 So the pass is worth building, and `microprocessor` is where to start it.
 
 **Built and run 2026-12-21** (`scripts/bank/sibling-pass.py`): `microprocessor` 608 to 843 answers, `home-computer-1980s`
-286 to 308, `bug` got stack underflow. Of the 26 rejected chips above, 20 are accepted and 21066A is corrected to 21066. The rest: 21464 (cancelled),
+286 to 308, `bug` got stack underflow. Of the 26 rejected chips above, 20 are accepted; 21066A waits in the Inbox. The rest: 21464 (cancelled),
 R8000 (a multi-chip set), 750VX (never shown to exist), with 750GL and 750FL in the Inbox. The Amiga 1500 is from 1990
 and the 2500 is a variant, so both stay out.
 

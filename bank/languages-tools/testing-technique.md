@@ -84,7 +84,6 @@ id: testing-technique · domain: languages-tools · status: approved
 - API testing (auto)
 - Control flow testing | Control flow (auto)
 - Happy path testing | Happy path | happy flow | happy day scenario (auto)
-- Static program analysis | Static analysis (auto)
 - Benchmark testing | Benchmark (auto)
 - Agile testing | Xqa (auto)
 - Continuous testing (auto)

@@ -325,7 +325,7 @@
 | template-engine | Name a template engine | languages-tools | approved | 139 | 138 | 2 |
 | terminal-emulator | Name a terminal emulator | languages-tools | approved | 135 | 133 | 6 |
 | test-framework | Name a test framework | languages-tools | approved | 423 | 421 | 3 |
-| testing-technique | Name a software testing technique | languages-tools | approved | 166 | 164 | 10 |
+| testing-technique | Name a software testing technique | languages-tools | approved | 165 | 163 | 10 |
 | text-editor | Name a text editor | languages-tools | approved | 222 | 220 | 10 |
 | version-control-system | Name a version control system | languages-tools | approved | 79 | 77 | 1 |
 | vim-command | Name a Vim command | languages-tools | draft | 687 | 686 | 4 |

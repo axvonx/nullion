@@ -41,3 +41,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Attack patterns (suggested: race) — Wikipedia category page title; attack patterns are security attack catalog, not a named technique
 - Delta debugging (suggested: race) — Debugging technique that minimizes failure-inducing inputs after a failure; it does not test.
 - RITE Method (suggested: race) — Usability research method with users, not a defect-finding software testing technique.
+
+## 2026-12-22, by hand
+
+- Static program analysis (suggested: npe) — The prompt's ✗ chip rules out static analysis.
